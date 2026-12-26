@@ -1,0 +1,792 @@
+{
+  "sectionId": "multisystem",
+  "sectionLabel": "Multisystem",
+  "targetQuestions": 96,
+  "completedQuestions": 36,
+  "questionRange": {
+    "start": 409,
+    "end": 420
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0409",
+      "number": 409,
+      "title": "Septic cardiomyopathy",
+      "stem": "A patient with septic shock develops new global left ventricular dysfunction and persistent low cardiac output despite source control and vasopressor support. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassess hemodynamics and perfusion, optimize preload and afterload, and anticipate an inotrope when cardiac dysfunction causes persistent hypoperfusion."
+        },
+        {
+          "id": "B",
+          "text": "Stop all vasoactive support because ejection fraction is reduced."
+        },
+        {
+          "id": "C",
+          "text": "Give repeated large fluid boluses without reassessment."
+        },
+        {
+          "id": "D",
+          "text": "Treat the echocardiographic finding alone without evaluating perfusion."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Septic myocardial dysfunction with ongoing hypoperfusion may require individualized inotropic support after hemodynamic reassessment.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Reduced ejection fraction does not mean vasoactive support should be abruptly stopped."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Unselected fluid loading can worsen pulmonary edema and cardiac performance."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treatment is guided by perfusion and hemodynamics, not an isolated imaging value."
+          }
+        ]
+      },
+      "clinicalPearl": "Septic myocardial dysfunction with ongoing hypoperfusion may require individualized inotropic support after hemodynamic reassessment.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign international guidelines",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "septic cardiomyopathy",
+        "difficulty": "hard",
+        "clinicalJudgment": "Septic cardiomyopathy: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0410",
+      "number": 410,
+      "title": "Acute respiratory failure and noninvasive ventilation",
+      "stem": "A patient with COPD exacerbation is alert, cooperative, and has pH 7.28 with PaCO2 68 mm Hg despite initial medical therapy. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Immediate discharge with home oxygen."
+        },
+        {
+          "id": "B",
+          "text": "A monitored trial of bilevel noninvasive ventilation if no contraindication exists."
+        },
+        {
+          "id": "C",
+          "text": "Routine sedation to improve mask tolerance before assessing airway protection."
+        },
+        {
+          "id": "D",
+          "text": "High-flow oxygen targeting an SpO2 of 100%."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Bilevel NIV is recommended for selected COPD exacerbations with acute respiratory acidosis and can reduce intubation risk.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The patient has acute hypercapnic respiratory acidosis and needs escalation, not discharge."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Sedation can impair airway protection and should not be routine to force NIV tolerance."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Oxygen should be titrated to an appropriate target in COPD, avoiding unnecessary hyperoxia."
+          }
+        ]
+      },
+      "clinicalPearl": "Bilevel NIV is recommended for selected COPD exacerbations with acute respiratory acidosis and can reduce intubation risk.",
+      "references": [
+        {
+          "title": "Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure",
+          "organization": "ERS/ATS",
+          "year": 2017,
+          "url": "https://doi.org/10.1183/13993003.02426-2016"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute respiratory failure and noninvasive ventilation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute respiratory failure and noninvasive ventilation: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0411",
+      "number": 411,
+      "title": "Ventilator-associated barotrauma",
+      "stem": "A mechanically ventilated patient suddenly becomes hypotensive with unilateral absent breath sounds and rising peak airway pressure. What should the nurse suspect and do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume ventilator-associated pneumonia and obtain a sputum culture first."
+        },
+        {
+          "id": "B",
+          "text": "Increase tidal volume to overcome resistance."
+        },
+        {
+          "id": "C",
+          "text": "Suspect tension pneumothorax and activate emergency response for immediate decompression evaluation."
+        },
+        {
+          "id": "D",
+          "text": "Disconnect the monitor and reassess in 15 minutes."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Tension pneumothorax is a clinical emergency; urgent decompression should not await delayed imaging in an unstable patient.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Pneumonia does not usually cause abrupt unilateral breath-sound loss with acute obstructive shock."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Increasing tidal volume can worsen barotrauma and delay lifesaving treatment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "The patient is unstable and requires immediate intervention."
+          }
+        ]
+      },
+      "clinicalPearl": "Tension pneumothorax is a clinical emergency; urgent decompression should not await delayed imaging in an unstable patient.",
+      "references": [
+        {
+          "title": "BTS guideline for pleural disease",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2023-220304"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "ventilator-associated barotrauma",
+        "difficulty": "hard",
+        "clinicalJudgment": "Ventilator-associated barotrauma: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0412",
+      "number": 412,
+      "title": "Acute respiratory distress and pulmonary edema",
+      "stem": "A patient with acute cardiogenic pulmonary edema has severe dyspnea, diffuse crackles, and hypoxemia but is awake and protecting the airway. Which intervention should be anticipated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Routine large-volume crystalloid infusion."
+        },
+        {
+          "id": "B",
+          "text": "Place the patient flat to improve venous return."
+        },
+        {
+          "id": "C",
+          "text": "Delay respiratory support until chest radiograph is finalized."
+        },
+        {
+          "id": "D",
+          "text": "Provide noninvasive positive-pressure ventilation and prescribed therapy while closely reassessing response."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "NIV can improve oxygenation and reduce work of breathing in appropriate patients with acute cardiogenic pulmonary edema.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Large fluid boluses can worsen hydrostatic pulmonary edema."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Supine positioning may worsen respiratory distress."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Treatment should not be delayed for imaging when the clinical syndrome is evident."
+          }
+        ]
+      },
+      "clinicalPearl": "NIV can improve oxygenation and reduce work of breathing in appropriate patients with acute cardiogenic pulmonary edema.",
+      "references": [
+        {
+          "title": "ERS/ATS guideline for noninvasive ventilation in acute respiratory failure",
+          "organization": "ERS/ATS",
+          "year": 2017,
+          "url": "https://doi.org/10.1183/13993003.02426-2016"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute respiratory distress and pulmonary edema",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute respiratory distress and pulmonary edema: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0413",
+      "number": 413,
+      "title": "Transfusion-related acute lung injury",
+      "stem": "Within 2 hours of a plasma transfusion, a patient develops acute hypoxemia, bilateral pulmonary opacities, and fever without evidence of circulatory overload. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop the transfusion, notify the blood bank and provider, and provide supportive respiratory care."
+        },
+        {
+          "id": "B",
+          "text": "Give another unit of plasma to correct the suspected reaction."
+        },
+        {
+          "id": "C",
+          "text": "Administer a diuretic as the only treatment regardless of volume status."
+        },
+        {
+          "id": "D",
+          "text": "Document the event as expected transfusion-related fever and continue."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Suspected TRALI requires immediate cessation of transfusion, reporting, and supportive care.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Further transfusion may worsen the reaction and should not proceed without evaluation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Diuresis is not routine TRALI treatment and may worsen hypotension if not volume overloaded."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Acute hypoxemia and bilateral infiltrates after transfusion are a serious reaction, not a benign expected fever."
+          }
+        ]
+      },
+      "clinicalPearl": "Suspected TRALI requires immediate cessation of transfusion, reporting, and supportive care.",
+      "references": [
+        {
+          "title": "AABB Association Bulletin: Transfusion-related acute lung injury",
+          "organization": "AABB",
+          "year": 2023,
+          "url": "https://www.aabb.org/news-resources/resources/association-bulletins"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "transfusion-related acute lung injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Transfusion-related acute lung injury: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0414",
+      "number": 414,
+      "title": "Acute hemolytic transfusion reaction",
+      "stem": "A patient receiving packed red cells develops fever, flank pain, hypotension, and dark urine. What is the first action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Slow the transfusion and reassess in 10 minutes."
+        },
+        {
+          "id": "B",
+          "text": "Stop the transfusion immediately, keep IV access with normal saline using new tubing, and initiate the reaction protocol."
+        },
+        {
+          "id": "C",
+          "text": "Discard the blood bag before notifying the blood bank."
+        },
+        {
+          "id": "D",
+          "text": "Administer antipyretic and continue the transfusion."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Immediate cessation limits further exposure; maintain access with saline and notify the appropriate teams for investigation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Slowing does not prevent ongoing incompatible transfusion injury."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The blood product and tubing are needed for investigation and should be returned per policy."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Antipyretics do not treat hemolysis and continuing transfusion is dangerous."
+          }
+        ]
+      },
+      "clinicalPearl": "Immediate cessation limits further exposure; maintain access with saline and notify the appropriate teams for investigation.",
+      "references": [
+        {
+          "title": "AABB transfusion reaction resources",
+          "organization": "AABB",
+          "year": 2024,
+          "url": "https://www.aabb.org/news-resources/resources/association-bulletins"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute hemolytic transfusion reaction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute hemolytic transfusion reaction: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0415",
+      "number": 415,
+      "title": "Acute liver failure and cerebral edema",
+      "stem": "A patient with acute liver failure develops worsening encephalopathy and signs concerning for increased intracranial pressure. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Encourage frequent coughing and vigorous stimulation."
+        },
+        {
+          "id": "B",
+          "text": "Administer hypotonic fluids to lower serum osmolality."
+        },
+        {
+          "id": "C",
+          "text": "Urgently escalate to a liver-failure specialist team, minimize secondary brain insults, and follow neurocritical management orders."
+        },
+        {
+          "id": "D",
+          "text": "Delay escalation until a repeat ammonia level returns."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Acute liver failure with neurologic progression is a high-risk emergency requiring specialist management and careful prevention of secondary injury.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Coughing and stimulation can increase intracranial pressure."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Hypotonic fluids can worsen cerebral edema."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Clinical deterioration requires immediate action; ammonia levels do not determine urgency."
+          }
+        ]
+      },
+      "clinicalPearl": "Acute liver failure with neurologic progression is a high-risk emergency requiring specialist management and careful prevention of secondary injury.",
+      "references": [
+        {
+          "title": "AASLD position paper: management of acute liver failure",
+          "organization": "AASLD",
+          "year": 2011,
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute liver failure and cerebral edema",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute liver failure and cerebral edema: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0416",
+      "number": 416,
+      "title": "Severe pancreatitis and fluid resuscitation",
+      "stem": "A patient with acute pancreatitis has rising BUN and hemoconcentration but also develops increasing oxygen requirement and crackles after repeated fluid boluses. What is the best response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue aggressive fluid boluses until BUN normalizes."
+        },
+        {
+          "id": "B",
+          "text": "Stop all fluids permanently regardless of perfusion."
+        },
+        {
+          "id": "C",
+          "text": "Give diuretics without assessing intravascular status."
+        },
+        {
+          "id": "D",
+          "text": "Reassess volume status and perfusion frequently, individualize fluid therapy, and avoid continued unmonitored aggressive boluses."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Pancreatitis fluid resuscitation should be goal-directed and reassessed to avoid both under-resuscitation and fluid overload.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Unmonitored aggressive fluids can cause overload and worsen respiratory failure."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Fluid therapy may still be needed based on perfusion; a blanket prohibition is not appropriate."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Diuresis without assessing perfusion can worsen intravascular depletion."
+          }
+        ]
+      },
+      "clinicalPearl": "Pancreatitis fluid resuscitation should be goal-directed and reassessed to avoid both under-resuscitation and fluid overload.",
+      "references": [
+        {
+          "title": "American College of Gastroenterology guideline: management of acute pancreatitis",
+          "organization": "ACG",
+          "year": 2024,
+          "url": "https://doi.org/10.14309/ajg.0000000000002645"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "severe pancreatitis and fluid resuscitation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Severe pancreatitis and fluid resuscitation: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0417",
+      "number": 417,
+      "title": "Rhabdomyolysis and acute kidney injury",
+      "stem": "A patient with crush injury has dark urine, markedly elevated creatine kinase, and rising potassium. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Prompt isotonic crystalloid resuscitation individualized to volume status, with close urine output, renal function, and electrolyte monitoring."
+        },
+        {
+          "id": "B",
+          "text": "Restrict fluids to reduce pigment delivery to kidneys."
+        },
+        {
+          "id": "C",
+          "text": "Administer potassium supplementation to prevent arrhythmia."
+        },
+        {
+          "id": "D",
+          "text": "Wait for creatine kinase to peak before starting care."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Early appropriate fluid therapy supports renal perfusion and urine flow; monitor for overload and electrolyte complications.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Fluid restriction can increase risk of pigment-associated kidney injury when not otherwise indicated."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Potassium is often elevated in rhabdomyolysis; supplementation may be dangerous."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treatment should begin based on clinical suspicion and not wait for CK peak."
+          }
+        ]
+      },
+      "clinicalPearl": "Early appropriate fluid therapy supports renal perfusion and urine flow; monitor for overload and electrolyte complications.",
+      "references": [
+        {
+          "title": "AAST clinical consensus document on rhabdomyolysis",
+          "organization": "American Association for the Surgery of Trauma",
+          "year": 2022,
+          "url": "https://doi.org/10.1136/tsaco-2021-000836"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "rhabdomyolysis and acute kidney injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Rhabdomyolysis and acute kidney injury: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0418",
+      "number": 418,
+      "title": "Acute kidney injury and nephrotoxin stewardship",
+      "stem": "A critically ill patient develops rising creatinine after exposure to multiple nephrotoxic medications. Which action best supports renal recovery?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue all agents until creatinine doubles."
+        },
+        {
+          "id": "B",
+          "text": "Review medication necessity and dosing, adjust renally cleared drugs, and avoid additional nephrotoxic exposure when possible."
+        },
+        {
+          "id": "C",
+          "text": "Restrict all enteral nutrition."
+        },
+        {
+          "id": "D",
+          "text": "Give prophylactic dialysis solely to clear medications."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Medication reconciliation, renal dose adjustment, and avoiding further nephrotoxins are core AKI care practices.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Continuing avoidable nephrotoxins can worsen kidney injury."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Nutrition should be individualized; blanket restriction does not prevent drug-associated kidney injury."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Dialysis is not initiated prophylactically solely to clear medications without a clinical indication."
+          }
+        ]
+      },
+      "clinicalPearl": "Medication reconciliation, renal dose adjustment, and avoiding further nephrotoxins are core AKI care practices.",
+      "references": [
+        {
+          "title": "KDIGO clinical practice guideline for acute kidney injury",
+          "organization": "KDIGO",
+          "year": 2012,
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute kidney injury and nephrotoxin stewardship",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute kidney injury and nephrotoxin stewardship: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0419",
+      "number": 419,
+      "title": "Acute adrenal insufficiency and refractory shock",
+      "stem": "A patient receiving chronic steroids develops septic shock that remains poorly responsive to fluids and vasopressors. Which therapy may be indicated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Withhold glucocorticoids because they increase glucose."
+        },
+        {
+          "id": "B",
+          "text": "Give fludrocortisone alone as immediate rescue therapy."
+        },
+        {
+          "id": "C",
+          "text": "Administer IV hydrocortisone for ongoing vasopressor-dependent septic shock per protocol."
+        },
+        {
+          "id": "D",
+          "text": "Wait for a cosyntropin test before treatment."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "IV hydrocortisone may be used in septic shock with ongoing vasopressor requirement and is especially important when adrenal insufficiency is suspected.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Glucose effects are monitored and managed; they do not justify withholding indicated steroids."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Fludrocortisone alone is not acute rescue treatment for shock."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treatment should not be delayed for stimulation testing in unstable suspected adrenal crisis."
+          }
+        ]
+      },
+      "clinicalPearl": "IV hydrocortisone may be used in septic shock with ongoing vasopressor requirement and is especially important when adrenal insufficiency is suspected.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign international guidelines",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute adrenal insufficiency and refractory shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute adrenal insufficiency and refractory shock: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0420",
+      "number": 420,
+      "title": "Heat illness with exertional rhabdomyolysis",
+      "stem": "An athlete collapses during exertion, is confused, has a core temperature of 40.3°C, and has dark urine. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give antipyretics and observe."
+        },
+        {
+          "id": "B",
+          "text": "Encourage oral fluids and discharge when alert."
+        },
+        {
+          "id": "C",
+          "text": "Delay cooling until CK confirms muscle injury."
+        },
+        {
+          "id": "D",
+          "text": "Initiate immediate rapid cooling and emergency supportive care; evaluate for rhabdomyolysis and organ injury."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Rapid cooling is lifesaving; assess and manage associated renal, electrolyte, and muscle injury.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antipyretics do not treat exertional heat stroke."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral fluids and discharge are unsafe in a patient with central nervous system dysfunction and severe hyperthermia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Cooling is time-critical and must not await CK results."
+          }
+        ]
+      },
+      "clinicalPearl": "Rapid cooling is lifesaving; assess and manage associated renal, electrolyte, and muscle injury.",
+      "references": [
+        {
+          "title": "National Athletic Trainers' Association position statement: exertional heat illnesses",
+          "organization": "NATA",
+          "year": 2015,
+          "url": "https://doi.org/10.4085/1062-6050-50.9.07"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "heat illness with exertional rhabdomyolysis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Heat illness with exertional rhabdomyolysis: recognize multisystem instability, prioritize evidence-informed care, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
