@@ -27,3 +27,21 @@ test("CCRNs draft review status is preview-only and excluded from release",()=>{
  assert.ok(config.previewStatuses.includes("draft_needs_evidence_based_verification"));
  assert.ok(!config.releaseStatuses.includes("draft_needs_evidence_based_verification"));
 });
+
+test("CCRN Adult rejects Barkley Prep and CMC question IDs", () => {
+  assert.throws(() => normalizeCcrnQuestion(item({ questionId: "BARKLEY-0001" })), /Invalid CCRN Adult question ID/);
+  assert.throws(() => normalizeCcrnQuestion(item({ questionId: "CMC-0001" })), /Invalid CCRN Adult question ID/);
+});
+
+test("CCRN Adult loader rejects a Barkley or CMC bank payload", async () => {
+  for (const questionId of ["BARKLEY-0001", "CMC-0001"]) {
+    const fetchImpl = async () => ({
+      ok: true,
+      json: async () => ({ questions: [item({ questionId })] })
+    });
+    await assert.rejects(
+      loadCcrnQuestionBank({ fetchImpl, expectedCount: 1 }),
+      /Invalid CCRN Adult question ID/
+    );
+  }
+});
