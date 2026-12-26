@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **758 reference instances**. A repeat date-string scan identifies **129 pre-2022 reference instances**, mapped to **107 distinct URL/source locators** and 117 questions. There are **393 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+The current branch contains **553 questions** and **760 reference instances**. A repeat date-string scan identifies **129 pre-2022 reference instances**, mapped to **107 distinct URL/source locators** and 117 questions. There are **393 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
 
 The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **129**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
 
@@ -26,6 +26,7 @@ The earlier 131-instance count has been reconciled against the current bank. The
 - **BARKLEY-0468 — severe hypertriglyceridemia:** replaced the 2021 ACC expert-consensus source with the 2026 ACC/AHA multisociety dyslipidemia guideline (DOI 10.1161/CIR.0000000000001423).
 - **BARKLEY-0486 — polycythemia vera:** replaced the superseded 2016 WHO classification with the 2022 WHO fifth edition and 2022 International Consensus Classification.
 - **BARKLEY-0493 — oral terbinafine:** replaced the 2012 FDA label PDF with current DailyMed labeling updated August 2026.
+- **BARKLEY-0213 — olanzapine metabolic monitoring:** retained the 2004 ADA/APA consensus as foundational and paired it with the 2025 UW Psychiatry Consultation Line monitoring schedule and 2026 FDA olanzapine label.
 - **BARKLEY-0542 — hemophilia A:** removed a duplicate/misattributed NHF citation that reused the WFH DOI; retained the verified WFH third-edition guideline.
 - **BARKLEY-0543 — TTP:** retained the 2020 ISTH diagnostic guideline and replaced the treatment citation with the 2025 focused update (DOI 10.1016/j.jtha.2025.06.002).
 - **BARKLEY-0546 — febrile neutropenia:** corrected the IDSA 2010 guideline DOI to 10.1093/cid/cir073 and marked it archived/foundational; retained the separate 2018 ASCO/IDSA outpatient guideline for triage and first-dose timing.
