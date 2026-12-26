@@ -62,8 +62,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "Myxedema coma with respiratory and metabolic compromise",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize Myxedema coma with respiratory and metabolic compromise and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Identify decompensated hypothyroidism with impending respiratory failure and prioritize hormone replacement, steroid coverage, and supportive critical care.",
+        "learningObjective": "Recognize myxedema coma from hypothermia, bradycardia, hypoventilation, altered mentation, and metabolic abnormalities; prioritize IV thyroid hormone, empiric glucocorticoid coverage, and respiratory/hemodynamic support."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -78,59 +78,65 @@
     {
       "questionId": "CCRN-ADULT-0200",
       "number": 200,
-      "title": "Thyroid storm with atrial fibrillation and shock",
-      "stem": "A patient with untreated Graves disease develops fever, agitation, atrial fibrillation with rapid ventricular response, diarrhea, and hypotension. Which treatment sequence is most appropriate?",
+      "title": "Acute symptomatic hypocalcemia after thyroidectomy",
+      "stem": "Twenty-four hours after total thyroidectomy, a patient develops perioral tingling, carpopedal spasm, inspiratory stridor, and QTc prolongation. Ionized calcium is 0.78 mmol/L. Which intervention should the nurse anticipate immediately?",
       "options": [
         {
           "id": "A",
-          "text": "Administer iodine first, followed immediately by levothyroxine"
+          "text": "Observe and repeat calcium tomorrow because transient tingling is expected"
         },
         {
           "id": "B",
-          "text": "Administer a thionamide, then iodine after the thionamide, with glucocorticoids and supportive critical care"
+          "text": "Administer oral calcium only and defer ECG monitoring"
         },
         {
           "id": "C",
-          "text": "Treat with beta-blocker alone and defer antithyroid therapy"
+          "text": "Administer IV calcium gluconate with cardiac monitoring, assess airway compromise, and prepare for continued calcium replacement and active vitamin D"
         },
         {
           "id": "D",
-          "text": "Begin radioactive iodine as the immediate treatment for the unstable patient"
+          "text": "Administer IV phosphate to correct the postoperative electrolyte shift"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Thyroid storm requires rapid multimodal treatment. Give a thionamide before iodine to block new hormone synthesis, add glucocorticoids and supportive care, and individualize rate control in the setting of shock or heart failure.",
+        "correctAnswer": "Severe symptomatic hypocalcemia after thyroidectomy can cause tetany, laryngospasm/stridor, seizures, and dysrhythmias. Give IV calcium gluconate promptly with continuous cardiac monitoring, assess and support the airway, and anticipate ongoing calcium plus calcitriol as the parathyroid function and calcium level are reassessed.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Iodine given before a thionamide can provide substrate for new hormone synthesis; levothyroxine would worsen thyrotoxicosis."
+            "whyIncorrect": "Stridor, tetany, QT prolongation, and ionized calcium 0.78 mmol/L indicate a life-threatening emergency, not expected mild postoperative tingling."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Beta-blockade alone does not inhibit thyroid hormone synthesis or release and may be dangerous in decompensated cardiac failure."
+            "optionId": "B",
+            "whyIncorrect": "Oral calcium is too slow and insufficient for severe symptomatic hypocalcemia with airway and cardiac manifestations; IV replacement and monitoring are required."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Radioactive iodine is not an immediate rescue therapy and is unsuitable as acute treatment in an unstable patient."
+            "whyIncorrect": "Phosphate administration can worsen hypocalcemia and is not the treatment for acute postoperative hypoparathyroidism."
           }
         ]
       },
       "clinicalPearl": "In thyroid storm, give a thionamide before iodine; assess cardiac function before aggressive beta-blockade.",
       "references": [
         {
-          "url": "https://doi.org/10.1089/thy.2016.0229",
-          "title": "2016 American Thyroid Association Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
-          "organization": "American Thyroid Association",
-          "year": 2016
+          "title": "Evaluation and Management of Hypoparathyroidism Summary Statement and Guidelines from the Second International Workshop",
+          "organization": "Second International Workshop on Hypoparathyroidism",
+          "year": 2022,
+          "url": "https://doi.org/10.1002/jbmr.4691"
+        },
+        {
+          "title": "Best practice recommendations for the diagnosis and management of hypoparathyroidism",
+          "organization": "Metabolism",
+          "year": 2025,
+          "url": "https://www.metabolismjournal.com/article/S0026-0495(25)00204-5/fulltext"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Thyroid storm treatment sequence",
+        "subtopic": "Acute symptomatic hypocalcemia after thyroidectomy",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize Thyroid storm treatment sequence and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Identify symptomatic hypocalcemia threatening airway and cardiac stability and prioritize IV calcium with continuous monitoring.",
+        "learningObjective": "Recognize severe post-thyroidectomy hypocalcemia from tetany, stridor, QT prolongation, and low ionized calcium; initiate IV calcium with cardiac and airway monitoring and anticipate continued calcium/calcitriol therapy."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -140,7 +146,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Post-thyroidectomy hypocalcemia with stridor, tetany, or QT prolongation requires prompt IV calcium and cardiac/airway monitoring."
     },
     {
       "questionId": "CCRN-ADULT-0201",

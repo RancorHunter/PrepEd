@@ -282,59 +282,59 @@
     {
       "questionId": "CCRN-ADULT-0191",
       "number": 191,
-      "title": "Massive transfusion with citrate-induced hypocalcemia",
-      "stem": "During rapid transfusion of multiple blood components for traumatic hemorrhage, a patient develops hypotension, prolonged QT interval, and perioral tingling. Ionized calcium is markedly low. Which intervention should the nurse anticipate?",
+      "title": "Sickle cell disease with severe acute chest syndrome",
+      "stem": "An adult with sickle cell disease develops fever, pleuritic chest pain, a new pulmonary infiltrate, and worsening hypoxemia despite supplemental oxygen. The oxygen requirement is increasing and work of breathing is rising. Which management plan should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Stop all blood products permanently and give oral calcium only"
+          "text": "Encourage ambulation and withhold oxygen to avoid suppressing respiratory drive"
         },
         {
           "id": "B",
-          "text": "Administer additional citrate-containing blood components more rapidly without reassessment"
+          "text": "Use incentive spirometry alone and defer antibiotics until cultures return"
         },
         {
           "id": "C",
-          "text": "Administer IV calcium according to the massive transfusion protocol and recheck ionized calcium"
+          "text": "Provide oxygen and supportive care, start empiric antibiotics, optimize analgesia and incentive spirometry, and urgently coordinate exchange-transfusion evaluation for severe progressive disease"
         },
         {
           "id": "D",
-          "text": "Give IV magnesium as the sole correction for the low ionized calcium"
+          "text": "Administer high-dose diuretics as the sole treatment"
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Citrate in transfused blood products binds ionized calcium. During rapid or massive transfusion, citrate accumulation can cause hypocalcemia, impaired myocardial contractility, hypotension, and dysrhythmias. Treat clinically significant hypocalcemia with IV calcium per protocol and serial ionized-calcium monitoring while continuing necessary hemorrhage resuscitation.",
+        "correctAnswer": "Acute chest syndrome is a life-threatening sickle cell complication. Provide oxygen for hypoxemia, empiric antibiotics, careful analgesia, incentive spirometry, and close respiratory monitoring. With severe or rapidly progressive disease, urgent hematology/transfusion-medicine consultation for red-cell exchange is appropriate; simple transfusion may be considered in selected moderate cases.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Oral calcium is too slow and unreliable in an unstable patient with severe ionized hypocalcemia; stopping all blood products may leave hemorrhagic shock untreated."
+            "whyIncorrect": "Withholding oxygen in a hypoxemic patient is unsafe; oxygenation and close respiratory monitoring are essential."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Further rapid citrate exposure without correcting calcium or reassessing the patient can worsen myocardial and coagulation effects of hypocalcemia."
+            "whyIncorrect": "Incentive spirometry is useful but is not sufficient treatment; empiric antibiotics should not be delayed while cultures are pending in suspected acute chest syndrome."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Magnesium does not replace ionized calcium and is not the primary treatment for citrate-related hypocalcemia."
+            "whyIncorrect": "Diuretics do not treat sickling, infection, or acute chest syndrome and may worsen volume depletion unless a separate indication exists."
           }
         ]
       },
       "clinicalPearl": "Monitor ionized calcium during massive transfusion; citrate-associated hypocalcemia can worsen shock and dysrhythmias.",
       "references": [
         {
-          "url": "https://doi.org/10.1097/TA.0000000000002830",
-          "title": "The European Guideline on Management of Major Bleeding and Coagulopathy Following Trauma: Sixth Edition",
-          "organization": "European Society of Anaesthesiology and Intensive Care",
-          "year": 2023
+          "title": "American Society of Hematology 2020 guidelines for sickle cell disease: transfusion support",
+          "organization": "American Society of Hematology",
+          "year": 2020,
+          "url": "https://doi.org/10.1182/bloodadvances.2019001143"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "DIC with bleeding and component support",
+        "subtopic": "Sickle cell disease with severe acute chest syndrome",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Evaluate Massive transfusion with citrate-induced hypocalcemia using serial electrolyte values, ECG, neurologic status, and renal function; prioritize immediate stabilization and controlled correction while preventing treatment-related shifts."
+        "clinicalJudgment": "Identify severe acute chest syndrome and prioritize oxygenation, antimicrobial/supportive treatment, and urgent transfusion-medicine escalation.",
+        "learningObjective": "Recognize acute chest syndrome in sickle cell disease from fever, chest pain, new infiltrate, and worsening oxygenation; initiate supportive/infectious management and coordinate urgent exchange-transfusion evaluation for severe progression."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -344,7 +344,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Severe or rapidly progressive acute chest syndrome may require red-cell exchange in addition to oxygen, antibiotics, analgesia, and incentive spirometry."
     },
     {
       "questionId": "CCRN-ADULT-0192",
@@ -550,59 +551,65 @@
     {
       "questionId": "CCRN-ADULT-0195",
       "number": 195,
-      "title": "Acute hyponatremic encephalopathy with seizure",
-      "stem": "A patient with a rapid decline in serum sodium to 112 mEq/L develops a generalized seizure. Which intervention should the nurse anticipate as an immediate therapy?",
+      "title": "Severe hyponatremia with rapid sodium overcorrection",
+      "stem": "A patient admitted with severe chronic hyponatremia is receiving controlled hypertonic saline. After volume restoration, urine output suddenly rises to 500 mL/hr and serum sodium has increased by 8 mEq/L in six hours. Which action should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Rapid infusion of several liters of hypotonic fluid"
+          "text": "Continue the same hypertonic saline rate because the sodium remains below normal"
         },
         {
           "id": "B",
-          "text": "Fluid restriction alone while the seizure continues"
+          "text": "Stop monitoring sodium until urine output normalizes"
         },
         {
           "id": "C",
-          "text": "Routine desmopressin without hypertonic saline"
+          "text": "Administer additional hypertonic saline to normalize sodium more quickly"
         },
         {
           "id": "D",
-          "text": "Carefully administered hypertonic 3% saline bolus with close sodium and neurologic monitoring"
+          "text": "Stop hypertonic saline, urgently notify the treating team, and anticipate desmopressin and electrolyte-free water to control or relower the sodium as indicated"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Seizure with severe acute hyponatremia is symptomatic hyponatremic encephalopathy. Hypertonic 3% saline boluses are used to achieve an initial modest sodium rise sufficient to reduce cerebral edema, with frequent reassessment and strict limits to avoid overcorrection and osmotic demyelination.",
+        "correctAnswer": "A sudden aquaresis after reversal of the underlying stimulus can cause rapid sodium correction and increase the risk of osmotic demyelination, particularly in chronic severe hyponatremia. Stop active hypertonic correction, monitor sodium and urine output closely, and anticipate desmopressin with electrolyte-free water (such as D5W) when needed to halt or reverse overcorrection under expert supervision.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Hypotonic fluid further lowers serum sodium and can worsen cerebral edema and seizure activity in acute symptomatic hyponatremia."
+            "whyIncorrect": "Continuing hypertonic saline despite an 8 mEq/L rise in six hours risks exceeding safe correction limits and causing osmotic demyelination."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Fluid restriction alone is too slow for an active seizure from severe acute hyponatremia; controlled hypertonic saline is required to raise sodium promptly but safely."
+            "whyIncorrect": "Sudden high urine output is a warning sign of ongoing aquaresis and overcorrection; sodium and urine output require more frequent monitoring, not less."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Desmopressin may be used in selected strategies to control correction, but without hypertonic saline it does not provide immediate rescue for symptomatic cerebral edema."
+            "whyIncorrect": "Further hypertonic saline would accelerate correction and increase neurologic injury risk."
           }
         ]
       },
       "clinicalPearl": "For severe neurologic symptoms from hyponatremia, give controlled hypertonic saline and avoid rapid overcorrection.",
       "references": [
         {
-          "url": "https://doi.org/10.1530/EJE-13-1020",
-          "title": "Clinical Practice Guideline on Diagnosis and Treatment of Hyponatraemia",
-          "organization": "European Society of Endocrinology/ESICM/ERA-EDTA",
-          "year": 2014
+          "title": "Emergency management of severe and moderately severely symptomatic hyponatraemia in adult patients",
+          "organization": "Society for Endocrinology",
+          "year": 2022,
+          "url": "https://www.endocrinology.org/media/xhrhxhxm/emergency-management-of-severe-and-moderately-severely-symptomatic-hyponatraemia-in-adult-patients-2022.pdf"
+        },
+        {
+          "title": "Hyponatraemia—treatment standard 2024",
+          "organization": "Nephrology Dialysis Transplantation",
+          "year": 2024,
+          "url": "https://doi.org/10.1093/ndt/gfae162"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Acute symptomatic hyponatremia",
+        "subtopic": "Severe hyponatremia with rapid sodium overcorrection",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Prioritize focused assessment and evidence-based nursing care for Acute hyponatremic encephalopathy with seizure, identify the findings that signal immediate risk, escalate time-sensitive treatment, and reassess clinical response."
+        "clinicalJudgment": "Identify a dangerous correction trajectory and prioritize prevention or reversal of overcorrection to reduce osmotic demyelination risk.",
+        "learningObjective": "Recognize impending overcorrection of chronic severe hyponatremia from brisk aquaresis and a rapid sodium rise; stop hypertonic correction, intensify monitoring, and anticipate desmopressin/electrolyte-free water when indicated."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -612,7 +619,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "A sudden water diuresis can rapidly overcorrect chronic hyponatremia; stop hypertonic saline and consider desmopressin/D5W under expert guidance."
     },
     {
       "questionId": "CCRN-ADULT-0196",
@@ -662,6 +670,12 @@
           "title": "Acute Hyperkalemia in the Emergency Department: A Summary from a KDIGO Conference",
           "organization": "KDIGO",
           "year": 2020
+        },
+        {
+          "title": "UK Kidney Association Clinical Practice Guideline: Management of Hyperkalaemia in Adults",
+          "organization": "UK Kidney Association",
+          "year": 2023,
+          "url": "https://www.ukkidney.org/sites/renal.org/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223_0.pdf"
         }
       ],
       "taxonomy": {

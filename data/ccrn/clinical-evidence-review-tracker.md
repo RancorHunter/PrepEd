@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **190 / 600**
-- Pending evidence review: **410 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–190 clinical metadata refined.
+- Evidence-reviewed: **200 / 600**
+- Pending evidence review: **400 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–200 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -212,16 +212,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0188 | Evidence-reviewed — revised from a near-duplicate of question 0160 to test citrate-induced hypocalcemia during massive transfusion. 2023 European major-bleeding guideline supports ionized-calcium monitoring and calcium replacement. |
 | CCRN-ADULT-0189 | Pending evidence review |
 | CCRN-ADULT-0190 | Evidence-reviewed — revised from a near-duplicate of question 0159 to test neutropenic enterocolitis. 2021 WSES acute-abdomen-in-immunocompromised guideline supports bowel rest and broad-spectrum antibiotics, with surgery reserved for perforation/ischemia. |
-| CCRN-ADULT-0191 | Pending evidence review |
+| CCRN-ADULT-0191 | Evidence-reviewed — revised from a near-duplicate massive-transfusion hypocalcemia item to severe sickle-cell acute chest syndrome. 2020 ASH transfusion-support guideline supports red-cell exchange for severe ACS; oxygen, antibiotics, analgesia, and incentive spirometry are standard supportive care. |
 | CCRN-ADULT-0192 | Pending evidence review |
 | CCRN-ADULT-0193 | Pending evidence review |
 | CCRN-ADULT-0194 | Pending evidence review |
-| CCRN-ADULT-0195 | Pending evidence review |
-| CCRN-ADULT-0196 | Pending evidence review |
+| CCRN-ADULT-0195 | Evidence-reviewed — revised from a near-duplicate acute hyponatremic-seizure item to dangerous overcorrection after aquaresis. 2022 Society for Endocrinology guidance and 2024 treatment standard support close monitoring and controlled use of desmopressin/electrolyte-free water to prevent or reverse overcorrection. |
+| CCRN-ADULT-0196 | Evidence-reviewed — 2023 UK Kidney Association hyperkalemia guideline added to KDIGO conference guidance for IV calcium in hyperkalemia with ECG changes. |
 | CCRN-ADULT-0197 | Pending evidence review |
 | CCRN-ADULT-0198 | Pending evidence review |
 | CCRN-ADULT-0199 | Pending evidence review |
-| CCRN-ADULT-0200 | Pending evidence review |
+| CCRN-ADULT-0200 | Evidence-reviewed — revised from a near-duplicate thyroid-storm item to acute symptomatic post-thyroidectomy hypocalcemia. 2022 International Workshop and 2025 best-practice hypoparathyroidism guidance support IV calcium for stridor/tetany/QT prolongation with cardiac monitoring. |
 | CCRN-ADULT-0201 | Pending evidence review |
 | CCRN-ADULT-0202 | Pending evidence review |
 | CCRN-ADULT-0203 | Pending evidence review |
