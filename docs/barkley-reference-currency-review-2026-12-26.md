@@ -50,7 +50,9 @@ The following legacy sources remain tied to narrow definitions, classification c
 
 ## Complete locator-to-question inventory
 
-| Pre-2022 instances | Question IDs | Disposition | Source locator |
+The following table is regenerated from the **current final batch files**, after all reference replacements and corrections. It contains only source locators still present in the 553-question bank.
+
+| Pre-2022 instances | Question IDs | Disposition | Current source locator |
 |---:|---|---|---|
 | 1 | BARKLEY-0258 | Retained for claim-specific use | https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599819859885 |
 | 1 | BARKLEY-0480 | Retained for claim-specific use | https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599820909438 |
@@ -63,7 +65,6 @@ The following legacy sources remain tied to narrow definitions, classification c
 | 1 | BARKLEY-0483 | Retained for claim-specific use | https://ashpublications.org/bloodadvances/article/3/23/3829/429213/ |
 | 1 | BARKLEY-0484 | Retained for claim-specific use | https://ashpublications.org/bloodadvances/article/5/1/280/474888/ |
 | 1 | BARKLEY-0528 | Retained for claim-specific use | https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf |
-| 1 | BARKLEY-0213 | Retained for claim-specific use | https://diabetesjournals.org/care/article/27/2/596/23847/Consensus-Development-Conference-on-Antipsychotic |
 | 1 | BARKLEY-0543 | Updated/paired in this audit | https://doi.org/10.1016/j.jtha.2025.06.002 |
 | 1 | BARKLEY-0309 | Retained for claim-specific use | https://doi.org/10.1016/j.jvs.2014.04.049 |
 | 2 | BARKLEY-0550 | Retained for claim-specific use | https://doi.org/10.1053/j.gastro.2020.06.046 |
@@ -81,6 +82,8 @@ The following legacy sources remain tied to narrow definitions, classification c
 | 1 | BARKLEY-0545 | Retained for claim-specific use | https://doi.org/10.1182/bloodadvances.2018024489 |
 | 1 | BARKLEY-0546 | Updated/paired in this audit | https://doi.org/10.1200/JCO.2017.77.6211 |
 | 1 | BARKLEY-0360 | Retained for claim-specific use | https://doi.org/10.1210/jc.2014-2700 |
+| 1 | BARKLEY-0438 | Updated/paired in this audit | https://doi.org/10.1542/peds.2010-3318 |
+| 1 | BARKLEY-0213 | Updated/paired in this audit | https://doi.org/10.2337/diacare.27.2.596 |
 | 2 | BARKLEY-0265, BARKLEY-0266 | Retained for claim-specific use | https://els-jbs-prod-cdn.jbs.elsevierhealth.com/article/S0016-5085%2820%2934847-2/fulltext |
 | 1 | BARKLEY-0192 | Retained for claim-specific use | https://headachejournal.onlinelibrary.wiley.com/doi/10.1111/head.12866 |
 | 1 | BARKLEY-0189 | Retained for claim-specific use | https://headachejournal.onlinelibrary.wiley.com/doi/10.1111/head.14153 |
@@ -102,7 +105,6 @@ The following legacy sources remain tied to narrow definitions, classification c
 | 1 | BARKLEY-0494 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC9131892/ |
 | 1 | BARKLEY-0223 | Retained for claim-specific use | https://pmc.ncbi.nlm.nih.gov/articles/PMC9273041/ |
 | 1 | BARKLEY-0348 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article-lookup/doi/10.1542/peds.2021-052044 |
-| 1 | BARKLEY-0438 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/127/2/389/65189/Neurodiagnostic-Evaluation-of-the-Child-With-a |
 | 2 | BARKLEY-0336, BARKLEY-0337 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/135/5/e1337/33747/The-Evaluation-of-Suspected-Child-Physical-Abuse |
 | 2 | BARKLEY-0339, BARKLEY-0502 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/137/1/e20153597/52806/Procedures-for-the-Evaluation-of-the-Visual-System |
 | 2 | BARKLEY-0443, BARKLEY-0444 | Retained for claim-specific use | https://publications.aap.org/pediatrics/article/142/5/e20182460/38530/Child-Passenger-Safety |
