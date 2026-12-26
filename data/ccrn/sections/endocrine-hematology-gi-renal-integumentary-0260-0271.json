@@ -145,59 +145,59 @@
     {
       "questionId": "CCRN-ADULT-0262",
       "number": 262,
-      "title": "Acute cholangitis with septic shock",
-      "stem": "A patient with fever, jaundice, right upper quadrant pain, hypotension, and elevated lactate is diagnosed with acute cholangitis. After initial resuscitation and antibiotics, which definitive intervention is most important?",
+      "title": "Acute pancreatitis with early intravascular volume depletion",
+      "stem": "A patient admitted with acute pancreatitis has persistent tachycardia, rising BUN and hematocrit, dry mucous membranes, and borderline hypotension without pulmonary edema. Which intervention should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Delay drainage until bilirubin normalizes"
+          "text": "Withhold IV fluid until pancreatic enzymes normalize."
         },
         {
           "id": "B",
-          "text": "Administer cholecystokinin to promote gallbladder emptying"
+          "text": "Administer repeated large fluid boluses without reassessment until urine output is high."
         },
         {
           "id": "C",
-          "text": "Use diuretics to reduce biliary edema"
+          "text": "Start prophylactic antibiotics to prevent pancreatic infection before evaluating volume status."
         },
         {
           "id": "D",
-          "text": "Urgent biliary drainage, usually by endoscopic decompression"
+          "text": "Begin goal-directed isotonic crystalloid resuscitation, commonly lactated Ringer's, with frequent reassessment of perfusion, BUN, urine output, and signs of fluid overload."
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Acute cholangitis with septic shock requires prompt antibiotics and source control. Urgent biliary decompression, commonly by ERCP, relieves the obstructed infected biliary system; resuscitation and organ support continue concurrently.",
+        "correctAnswer": "The findings suggest intravascular volume depletion and risk for worsening pancreatitis-associated organ dysfunction. Use moderately aggressive, goal-directed isotonic crystalloid resuscitation with frequent reassessment; avoid both delayed fluid replacement and unmonitored over-resuscitation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Waiting for laboratory normalization delays source control and can worsen sepsis."
+            "whyIncorrect": "Waiting for pancreatic enzymes to normalize delays correction of hypovolemia and does not guide fluid resuscitation."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Stimulating gallbladder contraction does not relieve an obstructed infected duct and may be harmful."
+            "whyIncorrect": "Unmonitored large-volume boluses can cause fluid overload and worsen respiratory or abdominal complications; resuscitation should be goal-directed and repeatedly reassessed."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Diuretics do not provide biliary drainage or source control."
+            "whyIncorrect": "Prophylactic antibiotics are not indicated for uncomplicated acute pancreatitis and do not correct the immediate perfusion problem."
           }
         ]
       },
-      "clinicalPearl": "In severe cholangitis with shock, antibiotics are necessary but timely biliary drainage is essential source control.",
+      "clinicalPearl": "Early fluid therapy in acute pancreatitis should be goal-directed and reassessed frequently; excessive fluid can cause harm.",
       "references": [
         {
-          "title": "Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection",
-          "organization": "Tokyo Guidelines",
-          "year": 2018,
-          "url": "https://doi.org/10.1002/jhbp.512"
+          "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+          "organization": "American College of Gastroenterology",
+          "year": 2024,
+          "url": "https://doi.org/10.14309/ajg.0000000000002645"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "acute cholangitis and biliary source control",
+        "subtopic": "Acute pancreatitis and goal-directed fluid resuscitation",
         "difficulty": "hard",
         "clinicalJudgment": "Recognize obstructed biliary sepsis and prioritize definitive source control.",
-        "learningObjective": "Prioritize assessment and evidence-based nursing interventions for acute cholangitis and biliary source control in an adult critical-care setting."
+        "learningObjective": "Recognize intravascular volume depletion in acute pancreatitis and initiate goal-directed crystalloid resuscitation with frequent reassessment for benefit and overload."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -212,45 +212,45 @@
     {
       "questionId": "CCRN-ADULT-0263",
       "number": 263,
-      "title": "Acute kidney injury with severe metabolic acidosis",
-      "stem": "A patient with oliguric AKI has pH 7.08, refractory hyperkalemia, pulmonary edema, and worsening encephalopathy despite medical treatment. Which intervention should the team anticipate?",
+      "title": "Acute kidney injury associated with nephrotoxic medication exposure",
+      "stem": "A critically ill patient develops a rising creatinine and falling urine output after several days of a potentially nephrotoxic antimicrobial. There is no obstruction or shock. Which nursing action best supports kidney protection?",
       "options": [
         {
           "id": "A",
-          "text": "Continue observation until creatinine reaches a predetermined threshold"
+          "text": "Continue all medications at their current doses because serum creatinine changes lag behind kidney injury."
         },
         {
           "id": "B",
-          "text": "Administer potassium-containing IV fluids"
+          "text": "Restrict all fluids regardless of volume status to prevent further creatinine elevation."
         },
         {
           "id": "C",
-          "text": "Urgent renal replacement therapy"
+          "text": "Promptly notify the prescriber, review and minimize nephrotoxic exposures, verify renal dose adjustments, and trend urine output and kidney function."
         },
         {
           "id": "D",
-          "text": "Use a loop diuretic as the only intervention despite refractory complications"
+          "text": "Administer an NSAID for discomfort because it improves renal blood flow."
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Refractory severe metabolic acidosis, hyperkalemia, pulmonary edema, and uremic complications are accepted urgent indications for renal replacement therapy. Decisions are based on life-threatening complications and clinical trajectory rather than a single creatinine or BUN threshold.",
+        "correctAnswer": "A rising creatinine and declining urine output require prompt medication review and assessment for nephrotoxic contributors. Minimize avoidable nephrotoxins, adjust medication dosing to current renal function, assess volume and perfusion, and trend kidney function rather than continuing unchanged exposures.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Waiting for a numeric creatinine threshold can dangerously delay treatment of refractory complications."
+            "whyIncorrect": "Continuing potentially nephrotoxic drugs without reassessment may worsen kidney injury; medication dosing and exposure should be reviewed promptly as renal function changes."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Potassium-containing fluids worsen hyperkalemia and are contraindicated."
+            "whyIncorrect": "Fluid restriction is not universally appropriate and can worsen prerenal hypoperfusion if the patient is volume depleted; assess volume status and individualize fluid management."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Diuretics may be used for volume management in selected patients but do not replace dialysis when life-threatening complications are refractory."
+            "whyIncorrect": "NSAIDs can reduce renal prostaglandin-mediated perfusion and worsen AKI; they are not a kidney-protective intervention."
           }
         ]
       },
-      "clinicalPearl": "Initiate urgent renal replacement therapy for refractory life-threatening electrolyte, acid-base, volume, or uremic complications—not for creatinine alone.",
+      "clinicalPearl": "In AKI, review all medications and renal dosing early; avoid preventable nephrotoxic exposures and monitor urine output and creatinine trends.",
       "references": [
         {
           "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
@@ -261,10 +261,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "AKI urgent renal replacement indications",
+        "subtopic": "AKI recognition and nephrotoxin stewardship",
         "difficulty": "hard",
         "clinicalJudgment": "Identify refractory complications that require escalation to renal replacement therapy.",
-        "learningObjective": "Prioritize assessment and evidence-based nursing interventions for AKI urgent renal replacement indications in an adult critical-care setting."
+        "learningObjective": "Identify medication-associated AKI and reduce further kidney injury through nephrotoxin review, renal dose adjustment, and trend monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -279,59 +279,59 @@
     {
       "questionId": "CCRN-ADULT-0264",
       "number": 264,
-      "title": "Uremic pericarditis in advanced kidney failure",
-      "stem": "A patient with advanced kidney failure develops pleuritic chest pain and a pericardial friction rub. Echocardiography shows a new pericardial effusion without tamponade. Which treatment is most appropriate?",
+      "title": "Uremic encephalopathy requiring urgent renal replacement therapy",
+      "stem": "A patient with advanced kidney failure develops progressive confusion, asterixis, and myoclonus. Glucose, oxygenation, and head CT do not reveal another cause. Which intervention should the team anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "High-dose NSAIDs as the sole first-line treatment"
+          "text": "Treat presumed ICU delirium with antipsychotic medication and defer renal consultation."
         },
         {
           "id": "B",
-          "text": "Urgent initiation or intensification of dialysis with close monitoring for tamponade"
+          "text": "Urgently initiate renal replacement therapy after nephrology evaluation because uremic encephalopathy is a dialysis indication."
         },
         {
           "id": "C",
-          "text": "Immediate anticoagulation to prevent effusion progression"
+          "text": "Restrict protein intake acutely and reassess cognition in 48 hours before escalating."
         },
         {
           "id": "D",
-          "text": "Discharge with outpatient follow-up because there is no tamponade"
+          "text": "Administer a loop diuretic as definitive treatment for retained uremic neurotoxins."
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Uremic pericarditis is an indication for urgent dialysis initiation or intensification. Monitor closely for enlarging effusion and tamponade; avoid routine anticoagulation because hemorrhagic effusion is a concern, and coordinate nephrology and cardiology care.",
+        "correctAnswer": "Progressive encephalopathy with advanced renal failure is consistent with uremic encephalopathy after other urgent causes are assessed. It is an indication for prompt renal replacement therapy; monitor neurologic status and watch for dialysis disequilibrium during treatment.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "NSAIDs are not the primary treatment of uremic pericarditis and may worsen kidney injury or bleeding risk."
+            "whyIncorrect": "Attributing progressive encephalopathy to delirium without addressing severe uremia delays treatment of a reversible metabolic cause."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Anticoagulation does not treat uremic pericarditis and can increase the risk of hemorrhagic effusion."
+            "whyIncorrect": "Dietary modification does not rapidly clear retained uremic solutes and should not delay renal replacement therapy when encephalopathy is present."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Absence of tamponade does not make uremic pericarditis safe for routine outpatient management."
+            "whyIncorrect": "Loop diuretics do not remove retained uremic neurotoxins and are not definitive therapy for uremic encephalopathy."
           }
         ]
       },
-      "clinicalPearl": "Uremic pericarditis signals inadequate toxin clearance and generally requires urgent dialysis, with surveillance for tamponade.",
+      "clinicalPearl": "Uremic encephalopathy is a clinical diagnosis of exclusion and an indication for prompt renal replacement therapy.",
       "references": [
         {
-          "title": "Uremic Pericarditis",
+          "title": "Uremic Encephalopathy",
           "organization": "StatPearls/NCBI Bookshelf",
           "year": 2024,
-          "url": "https://www.ncbi.nlm.nih.gov/books/NBK536920/"
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK564327/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "uremic pericarditis",
+        "subtopic": "Uremic encephalopathy and urgent dialysis indication",
         "difficulty": "moderate",
         "clinicalJudgment": "Recognize a dialysis-responsive uremic complication and monitor for hemodynamic deterioration.",
-        "learningObjective": "Prioritize assessment and evidence-based nursing interventions for uremic pericarditis in an adult critical-care setting."
+        "learningObjective": "Recognize uremic encephalopathy as an urgent indication for renal replacement therapy and monitor neurologic response and treatment complications."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
