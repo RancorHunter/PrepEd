@@ -105,3 +105,24 @@ This is a direct data validation, **not a substitute for GitHub integrated CI**.
 
 
 **Verification note:** This report-only amendment records run 51959601726 on checkpoint commit `8be3439aaabaa776e4cf73bf4846fefb8fb7603f`. No question-bank, audit-register, taxonomy, or application-code changes followed that passing run.
+
+
+## Reopened gate verification — 2026-12-26
+
+**Verified branch head before this documentation update:** `d9c1006b8cf683a0afbfaaa71ba3cb00a5222c1c`  
+**Latest integrated CI:** [run 51960247310](https://github.com/RancorHunter/PrepEd/actions/runs/51960247310) — workflow success on this exact head.
+
+- Unit/integration test output: **188 passed, 0 failed, 0 skipped**.
+- Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
+- The two skipped steps are event-gated: `Wait for the live production application` and `Run production-hosted browser smoke tests` run only for `workflow_dispatch`, `schedule`, or `push`; this validation was triggered by `pull_request`.
+- The separate production-hosted acceptance smoke step did run with `PREPED_URL=https://preped.onrender.com`; the production page responded and Playwright passed FNP-C, ANCC FNP-BC, CMC, Barkley subject navigation, question/answer feedback, and mobile/responsive checks. It is not a CCRN production test.
+- Local browser regression, cross-certification/storage-failure checks, local preview checks, and local plus production-targeted accessibility audits passed. The six audited views reported zero violations.
+- Root cause of the two named skips is the workflow's event condition, not production unavailability. No workflow or deployment configuration change was necessary to validate the deployed FNP/CMC/Barkley application.
+
+### Undated-reference instance accounting
+
+A fresh extraction from the 13 current batch files found **761 total reference instances**. Of these, **368 reference strings contain a four-digit publication year** and **393 do not**. The 393 undated instances map to **336 distinct URL/source locators**. Every one of the 393 instances is recorded with question ID, topic, exact citation text, and source locator (when present) in [the undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json).
+
+For each of these 393 instances, the documented interim disposition is **retained for claim-specific use, publication year not established from the citation, publisher-date/currentness verification still outstanding**. This is deliberately not a claim that the sources are current or obsolete. The register is an exhaustive accounting of all undated instances, but it does **not** establish the actual publication date or active/superseded status for all 336 locators. Those publisher-level checks remain a release blocker. The existing 129 pre-2022 instances and 107 locator dispositions remain separately documented in the [reference-currency review register](barkley-reference-currency-review-2026-12-26.md).
+
+**Decision remains HOLD.** Production-hosted acceptance for the currently deployed FNP/CMC/Barkley application passed, but the complete publisher-level dating/currentness review for the 393 undated instances is not complete.
