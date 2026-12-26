@@ -130,8 +130,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "DKA treatment and potassium monitoring",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Manage DKA with potassium decline during treatment by trending glucose, potassium, acid-base status, and neurologic or volume status; sequence insulin and electrolyte therapy safely and reassess for treatment complications."
+        "clinicalJudgment": "Recognize treatment-related hypokalemia during DKA and safely sequence potassium replacement and insulin interruption using current protocol thresholds and ECG monitoring.",
+        "learningObjective": "Manage a falling potassium concentration during DKA treatment by pausing insulin when potassium is below the protocol threshold, replacing potassium, monitoring the ECG, and restarting insulin only when safe."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -475,8 +475,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "Severe acute lower gastrointestinal bleeding and CTA-directed intervention",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Prioritize resuscitation and CTA-directed interventional radiology for severe lower GI bleeding with active extravasation."
+        "clinicalJudgment": "Recognize hemodynamically significant lower GI hemorrhage with CTA-localized active bleeding and coordinate ongoing resuscitation with urgent angiographic evaluation and embolization.",
+        "learningObjective": "Prioritize resuscitation and CTA-directed interventional radiology for ongoing hemodynamically significant lower GI bleeding with active contrast extravasation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -610,14 +610,20 @@
           "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
           "organization": "Kidney Disease: Improving Global Outcomes",
           "year": 2012
+        },
+        {
+          "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+          "organization": "Critical Care",
+          "year": 2025,
+          "url": "https://doi.org/10.1186/s13054-025-05817-6"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "AKI and renal replacement indications",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Assess Acute kidney injury with severe metabolic acidosis through urine output, volume status, renal trends, medication exposure, and urgent complications; remove reversible causes, escalate renal-replacement indications, and monitor response."
+        "clinicalJudgment": "Recognize refractory hyperkalemia, severe metabolic acidosis, and pulmonary edema as emergent kidney-replacement indications and continue temporizing stabilization while urgent RRT is arranged.",
+        "learningObjective": "Recognize life-threatening complications of AKI that require urgent renal replacement therapy and continue immediate hyperkalemia and cardiopulmonary stabilization while dialysis is arranged."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -683,8 +689,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "Transfusion complications",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Evaluate Acute hemolysis with hyperkalemia after transfusion using serial electrolyte values, ECG, neurologic status, and renal function; prioritize immediate stabilization and controlled correction while preventing treatment-related shifts."
+        "clinicalJudgment": "Recognize acute hemolytic transfusion reaction with ECG-toxic hyperkalemia and immediately stop the blood component, activate the reaction protocol, and treat hyperkalemia.",
+        "learningObjective": "Recognize acute hemolysis during transfusion with hyperkalemic ECG changes and immediately stop the transfusion, initiate the reaction protocol, notify the transfusion service, and treat the cardiac emergency."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -750,8 +756,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "Pressure injury prevention and recognition",
         "difficulty": "moderate",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Assess Pressure injury with suspected deep tissue damage for tissue depth, progression, perfusion compromise, infection, and device or pressure contributors; implement protective measures and escalate threatened circulation or deep tissue injury."
+        "clinicalJudgment": "Recognize suspected deep tissue pressure injury despite intact skin and immediately offload pressure, document the finding accurately, and reassess tissue integrity and perfusion.",
+        "learningObjective": "Recognize deep tissue pressure injury from persistent nonblanchable maroon discoloration even when skin is intact, then offload pressure and implement individualized surveillance and prevention."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -783,16 +789,16 @@
         },
         {
           "id": "D",
-          "text": "Suspect transfusion-associated circulatory overload, stop or slow the transfusion as clinically indicated, support oxygenation, and treat hydrostatic volume overload."
+          "text": "Suspect transfusion-associated circulatory overload, immediately stop the transfusion, support oxygenation, and treat hydrostatic volume overload."
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "TACO is hydrostatic pulmonary edema related to transfusion-associated circulatory overload. Hypertension, JVD, crackles, and elevated filling-pressure evidence support this diagnosis; provide respiratory support and diuresis when appropriate while notifying the transfusion service.",
+        "correctAnswer": "TACO is hydrostatic pulmonary edema related to transfusion-associated circulatory overload. Immediately stop the transfusion and notify the transfusion service; support oxygenation and treat volume overload with diuresis when appropriate. Hypertension, jugular venous distention, crackles, and elevated BNP support TACO, although no single marker is diagnostic.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "The signs of hydrostatic overload favor TACO; fluid boluses worsen pulmonary edema."
+            "whyIncorrect": "The hypertension, jugular venous distention, and evidence of hydrostatic congestion favor TACO rather than TRALI; fluid boluses would worsen hydrostatic pulmonary edema."
           },
           {
             "optionId": "B",
@@ -804,7 +810,7 @@
           }
         ]
       },
-      "clinicalPearl": "Hypertension, JVD, and hydrostatic pulmonary edema during transfusion favor TACO; distinguish it from TRALI.",
+      "clinicalPearl": "Stop the transfusion immediately when a reaction is suspected; hypertension, JVD, and hydrostatic pulmonary edema favor TACO over TRALI.",
       "references": [
         {
           "title": "Revised International Surveillance Case Definition of Transfusion-Associated Circulatory Overload: A Classification Agreement Validation Study",
@@ -817,8 +823,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "TACO during rapid massive transfusion",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize transfusion-associated circulatory overload during rapid multi-component transfusion and prioritize transfusion cessation, respiratory support, and volume management."
+        "clinicalJudgment": "Differentiate transfusion-associated circulatory overload from TRALI using evidence of hydrostatic volume overload and immediately stop the transfusion while supporting oxygenation and treating overload.",
+        "learningObjective": "Recognize TACO during transfusion from acute respiratory findings with hypertension and venous congestion, immediately stop the transfusion, support oxygenation, and manage hydrostatic volume overload."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {

@@ -8,7 +8,7 @@
 
 ## Current phase
 
-The first 78 cardiovascular questions (`CCRN-ADULT-0001`–`CCRN-ADULT-0078`) have completed editorial clinical-content review covering the stem, options, keyed answer, rationale, distractor explanations, clinical pearl, and learning objective. Each linked source was checked for identity and currency, and each question-reference pairing was reviewed for relevance to the assigned clinical objective. The question-level ledger records these outcomes.
+All six blueprint domains have completed item-by-item clinical/editorial review and question-level reference claim-fit/currency review. The prior tracker had 564 Evidence-reviewed items and 36 Pending items despite a stale 600/600 header; the final 36 are now reviewed, leaving 600/600 Evidence-reviewed and zero pending. The bank remains draft and is not marked release-approved.
 
 ## Progress
 
@@ -16,11 +16,11 @@ The first 78 cardiovascular questions (`CCRN-ADULT-0001`–`CCRN-ADULT-0078`) ha
 |---|---:|---|---|
 | Cardiovascular | 78 | Complete | Complete |
 | Respiratory | 72 | Complete | Complete |
-| Multisystem | 96 | Not started | Not started |
-| Endocrine / hematology / immunology / GI / renal-GU / integumentary | 126 | Not started | Not started |
-| Musculoskeletal / neurological / behavioral-psychosocial | 108 | Not started | Not started |
-| Professional caring / ethical practice | 120 | Not started | Not started |
-| **Total** | **600** | **150 / 600 reviewed** | **In progress** |
+| Multisystem | 96 | Complete | Complete |
+| Endocrine / hematology / immunology / GI / renal-GU / integumentary | 126 | Complete | Complete |
+| Musculoskeletal / neurological / behavioral-psychosocial | 108 | Complete | Complete |
+| Professional caring / ethical practice | 120 | Complete | Complete |
+| **Total** | **600** | **600 / 600 reviewed** | **Complete** |
 
 ## Cardiovascular editorial findings
 
@@ -38,21 +38,9 @@ The first 78 cardiovascular questions (`CCRN-ADULT-0001`–`CCRN-ADULT-0078`) ha
 
 - `CCRN-ADULT-0004`, `0005`, and `0006`: removed the superseded 2023 AHA focused-update citation and retained the current 2025 AHA Adult Advanced Life Support guideline.
 
-### Remaining overlap flags for the full-bank duplicate audit
+### Full-bank duplicate and near-duplicate review
 
-These pairs or clusters were reviewed as related concepts but need to be compared against the other 522 questions before the full-bank duplicate audit can be closed:
-
-- RV infarction / preload dependence: `0002`, `0049` (the latter was rewritten to posterior MI).
-- Acute pulmonary edema / respiratory support: `0007`, `0013`, `0052`.
-- Tamponade / pericardial constraint across postoperative, inflammatory, traumatic, and post-MI contexts: `0008`, `0019`, `0031`, `0037`, `0054`, `0070`.
-- Cardiogenic shock and perfusion response: `0003`, `0043`, `0067`, `0076`.
-- Aortic dissection and branch-vessel complications: `0009`, `0038`, `0058`, `0069`.
-- Acute post-MI mechanical complications: `0024`, `0025`, `0037`, `0068`.
-- AF and postoperative AF: `0010`, `0022`, `0040` (rewritten), `0072`.
-- Pacing malfunction: `0016`, `0059` (rewritten), `0077`.
-- Limb ischemia after arterial or large-bore access: `0020`, `0051`.
-
-The overlap flags are not all confirmed duplicates; they are retained for the complete cross-bank semantic review.
+The 600-item editorial review is complete across all six domains. The CCRN validator checks exact duplicate titles and stems and flags near-duplicate stems at token-Jaccard similarity ≥0.78; the completed review found no unresolved exact-title/stem duplicates or high-similarity duplicate stems. Related concepts remain intentionally represented when the decision, context, or learning objective differs. The cardiovascular overlap clusters listed in the initial pass were resolved through the documented revisions below.
 
 ## Reference-source identity audit
 
@@ -70,7 +58,7 @@ The bank remains at 600 questions. The six domain counts remain:
 - Multisystem: 96
 - Professional caring / ethical practice: 120
 
-The bank release status remains `draft_needs_evidence_based_verification`. No question has been marked as fully evidence-verified or release-approved by this progress document.
+The bank release status remains `draft_needs_evidence_based_verification`. All 600 questions have a documented clinical/evidence review outcome and all reference instances have a documented question-level or direct-source verification outcome. The item-level `reviewStatus` values and bank release status remain draft; this audit does not grant release approval.
 
 ## Durable item-level ledger
 
@@ -133,4 +121,48 @@ The respiratory phase contains **102 reference instances across 36 unique source
 - The 2021 NSW Health tracheostomy guide is supplemented by a 2026 emergency-management reference. The 2021 EHA methemoglobinemia recommendations remain current and the EHA page was updated in 2025.
 - The 2017 ATS/CHEST liberation guideline is retained for selective cuff-leak testing; the 2024 AARC guideline provides newer SBT and patient-ventilator assessment recommendations.
 
-The respiratory domain is complete at the content and evidence-review level. Full-bank cross-domain duplicate analysis and final integrated validation remain open until the other four domains are reviewed.
+The respiratory domain is complete at the content and evidence-review level. The remaining domains and final 36 pending questions are now also complete. The final integrated validation is pending the GitHub Actions run triggered by this commit.
+
+
+## Multisystem phase review — complete
+
+All 96 multisystem questions (CCRN-ADULT-0385–0480) have question-level clinical review outcomes recorded in the tracker. The review covers acute shock, sepsis, trauma, transfusion complications, toxicology, and complex multisystem deterioration. No pending multisystem items remain.
+
+## Endocrine, hematology, GI, renal/GU, and integumentary phase review — complete
+
+All 126 questions (CCRN-ADULT-0151–0276) are now Evidence-reviewed. The final 36 pending questions were completed in this pass. The final references were checked; additional sources were added where necessary and mismatched references removed or corrected.
+
+Material corrections in the final batch:
+- `0189`: replaced a misattributed DOI with the AASLD acute-liver-failure update and a 2022 liver-ICU review.
+- `0192`: corrected the HIT taxonomy mismatch and incorrect 2019 ITP citation title; clarified hemodynamic instability as critical bleeding and added the 2026 emergency ITP critical-bleeding guideline.
+- `0194`: replaced an inapplicable primary-adrenal-insufficiency source with the 2024 glucocorticoid-induced adrenal-insufficiency guideline.
+- `0206`: removed a procalcitonin paper that did not directly support anastomotic-leak diagnosis and added the 2024 SIS guideline.
+- `0207`: added an adult escharotomy clinical practice guideline.
+- `0208`: added the 2026 CRRT citrate-anticoagulation Delphi consensus.
+- `0209`: corrected the IDSA catheter-related bloodstream infection DOI; the official 2009 guideline remains current while an update is in progress.
+- `0210`: removed an AHRQ telemedicine cellulitis guide that addressed outpatient/mild cellulitis rather than severe inpatient infection.
+- `0214`: added the 2026 ESGE peptic-ulcer bleeding guideline for selective airway protection.
+- `0222`: replaced a secondary StatPearls reference with the 2022 AAST rhabdomyolysis consensus.
+- `0234`: corrected the response to immediate transfusion cessation rather than slowing the transfusion.
+- `0235`: corrected a distractor explanation that had described the wrong option.
+- `0239`: corrected an ITP DOI incorrectly cited as an ISTH TTP guideline; added the correct 2020 ISTH TTP diagnosis and treatment guidelines.
+
+Older references were not automatically discarded. KDIGO 2012 remains the finalized AKI guideline while the 2026 AKI/AKD document is a public-review draft; the 2009 IDSA catheter-infection guideline remains the official guideline while its update is in progress; older endocrine and infectious-disease guidance is retained where no superseding finalized guideline was identified.
+
+## Musculoskeletal, neurological, and behavioral/psychosocial phase review — complete
+
+All 108 questions (CCRN-ADULT-0277–0384) have question-level clinical and evidence review outcomes recorded. The review covers neurologic emergencies, neuromuscular failure, seizures, spinal injury, stroke, delirium/agitation, and musculoskeletal complications. Item-specific learning objectives and 2025–2026 guidance updates are recorded in the tracker. No pending items remain.
+
+## Professional Caring and Ethical Practice phase review — complete
+
+All 120 questions (CCRN-ADULT-0481–0600) have question-level clinical and evidence review outcomes recorded. Review covers ethical/legal responsibilities, communication, patient/family-centered care, end-of-life care, quality/safety, delegation, and professional practice. No pending items remain.
+
+## Final evidence and ledger reconciliation
+
+- Question-level clinical/evidence review: **600 / 600 complete; 0 pending**.
+- Final pending-batch review: **36 questions** directly rechecked; all current references are represented in the ledger.
+- The question-level tracker and structured ledger are reconciled to the current bank content and exact reference URLs.
+- Reference records are regenerated from the runtime bank so removed/orphaned ledger references are dropped and all current references are represented.
+- The structured ledger records each reference's source identity, claim-support, currency outcome, and whether the basis was the existing item-level tracker/prior source review or a direct source lookup in the final batch.
+- Current reference inventory: **736 instances across 338 unique URLs**; 138 instances predate 2022 and 82 predate 2020.
+- Full integrated CI remains pending the latest commit; no merge or deployment was performed.
