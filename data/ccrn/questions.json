@@ -28742,10 +28742,10 @@
           "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
         },
         {
-          "title": "KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury and Acute Kidney Disease (public-review draft)",
-          "organization": "Kidney Disease: Improving Global Outcomes",
-          "year": 2026,
-          "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+          "title": "Medication Management in the Critically Ill Patient with Acute Kidney Injury",
+          "organization": "Critical Care Nephrology / Kidney Medicine",
+          "year": 2023,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10564345/"
         }
       ],
       "taxonomy": {
@@ -28975,59 +28975,59 @@
     {
       "questionId": "CCRN-ADULT-0422",
       "number": 422,
-      "title": "Intermediate-high-risk pulmonary embolism with right ventricular strain",
-      "stem": "A patient with acute pulmonary embolism has right ventricular dilation on echocardiography and an elevated troponin, but blood pressure remains 118/72 mm Hg, lactate is normal, and there is no shock. Which management approach is most appropriate?",
+      "title": "Fat embolism syndrome after long-bone fracture",
+      "stem": "Thirty-six hours after fixation of a femoral shaft fracture, a patient develops acute hypoxemia, confusion, fever, thrombocytopenia, and a new petechial rash over the upper chest and conjunctivae. Which complication is most likely?",
       "options": [
         {
           "id": "A",
-          "text": "Administer systemic thrombolysis immediately because any right ventricular strain requires reperfusion."
+          "text": "Acute thrombotic pulmonary embolism"
         },
         {
           "id": "B",
-          "text": "Initiate therapeutic anticoagulation in a monitored setting, reassess frequently for hemodynamic deterioration, and reserve rescue reperfusion for clinical worsening."
+          "text": "Fat embolism syndrome"
         },
         {
           "id": "C",
-          "text": "Withhold anticoagulation and place an inferior vena cava filter as the sole initial treatment."
+          "text": "Aspiration pneumonia"
         },
         {
           "id": "D",
-          "text": "Discharge the patient from monitored care because preserved blood pressure excludes clinically important PE."
+          "text": "Septic shock from the surgical wound"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Right ventricular dysfunction and myocardial injury identify an intermediate-high-risk PE phenotype, but in the absence of hemodynamic instability, therapeutic anticoagulation and close monitored observation are generally appropriate. Routine systemic thrombolysis increases major bleeding risk; consider rescue reperfusion if the patient deteriorates.",
+        "correctAnswer": "Fat embolism syndrome typically develops 24–72 hours after long-bone or pelvic fracture and is characterized by respiratory compromise, neurologic changes, and petechial rash. Thrombocytopenia and anemia may also occur. Management is primarily supportive, including oxygenation/ventilation and hemodynamic support, with ongoing fracture stabilization and evaluation for other causes of deterioration.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Right ventricular strain alone in a hemodynamically stable patient does not justify routine systemic thrombolysis because bleeding risk may outweigh benefit."
+            "whyIncorrect": "Thrombotic PE can cause hypoxemia and RV strain but does not classically produce the delayed triad of respiratory distress, neurologic changes, and petechial rash after long-bone fracture."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "An IVC filter is not a substitute for anticoagulation when anticoagulation is feasible and does not treat the existing pulmonary embolism."
+            "whyIncorrect": "Aspiration pneumonia may cause hypoxemia and fever but does not explain the characteristic petechial rash and timing after long-bone fracture."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Normotension does not eliminate risk; RV dysfunction and elevated troponin warrant close monitoring for decompensation."
+            "whyIncorrect": "Sepsis is possible after surgery but the timing and triad strongly support fat embolism syndrome; evaluate for infection if other findings suggest it."
           }
         ]
       },
-      "clinicalPearl": "For intermediate-high-risk PE without shock, anticoagulate and monitor closely; reserve systemic reperfusion for hemodynamic deterioration or another compelling indication.",
+      "clinicalPearl": "After long-bone fracture, new hypoxemia, neurologic change, and petechiae within 24–72 hours should raise concern for fat embolism syndrome; treatment is supportive.",
       "references": [
         {
-          "title": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
-          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "title": "Advances and Uncertainties in Fat Embolism Syndrome: A Review",
+          "organization": "Journal of Clinical Medicine",
           "year": 2026,
-          "url": "https://doi.org/10.1016/j.jacc.2025.11.005"
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42375760/"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "Intermediate-high-risk pulmonary embolism with right ventricular dysfunction",
+        "subtopic": "Fat embolism syndrome after long-bone fracture",
         "difficulty": "hard",
-        "clinicalJudgment": "Manage intermediate-high-risk pulmonary embolism without routine thrombolysis",
-        "learningObjective": "Recognize RV dysfunction and myocardial injury in a hemodynamically stable PE patient, initiate therapeutic anticoagulation and monitored surveillance, and reserve rescue reperfusion for clinical deterioration."
+        "clinicalJudgment": "Recognize delayed multisystem respiratory and neurologic deterioration after long-bone trauma",
+        "learningObjective": "Recognize fat embolism syndrome from delayed hypoxemia, neurologic change, and petechiae after long-bone fracture and prioritize supportive respiratory and hemodynamic care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -29310,59 +29310,59 @@
     {
       "questionId": "CCRN-ADULT-0427",
       "number": 427,
-      "title": "Acute toxic alcohol ingestion",
-      "stem": "A patient presents with visual blurring, high anion-gap metabolic acidosis, and an elevated osmolar gap after suspected illicit alcohol ingestion. Which treatment should be anticipated?",
+      "title": "Ethylene glycol poisoning with acute kidney injury",
+      "stem": "A patient is found after suspected antifreeze ingestion and develops a high-anion-gap metabolic acidosis, elevated osmol gap, hypocalcemia, calcium oxalate crystals in the urine, and rising creatinine. Which treatment should the team anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Administer ethanol-containing beverages orally."
+          "text": "Give activated charcoal alone and observe"
         },
         {
           "id": "B",
-          "text": "Initiate fomepizole promptly when toxic alcohol poisoning is strongly suspected and consult toxicology/nephrology for possible dialysis."
+          "text": "Start fomepizole promptly and arrange hemodialysis assessment for severe acidosis, kidney injury, or other EXTRIP indications"
         },
         {
           "id": "C",
-          "text": "Wait for confirmatory gas chromatography before initiating treatment."
+          "text": "Administer methylene blue as the specific antidote"
         },
         {
           "id": "D",
-          "text": "Correct the anion gap with bicarbonate alone and discharge if pH improves."
+          "text": "Give ethanol only after the patient develops seizures"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Fomepizole inhibits alcohol dehydrogenase; severe poisoning may require hemodialysis and expert consultation.",
+        "correctAnswer": "Ethylene glycol is metabolized to toxic acids that cause high-anion-gap metabolic acidosis, hypocalcemia, calcium oxalate crystalluria, and acute kidney injury. Fomepizole inhibits alcohol dehydrogenase and should be started promptly when poisoning is suspected. Consult toxicology and nephrology early; hemodialysis is indicated according to EXTRIP criteria, including severe metabolic acidosis, significant kidney impairment, or high metabolite burden.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Oral ethanol is not a safe or controlled treatment strategy."
+            "whyIncorrect": "Activated charcoal does not reliably bind ethylene glycol and is not adequate treatment for systemic poisoning."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Treatment should not be delayed when clinical suspicion is high because toxic metabolites cause serious injury."
+            "whyIncorrect": "Methylene blue is used for selected cases of methemoglobinemia, not ethylene glycol poisoning."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Bicarbonate does not prevent toxic metabolite formation or address end-organ toxicity."
+            "whyIncorrect": "Ethanol can inhibit alcohol dehydrogenase in selected settings but is not preferred over fomepizole when available; treatment must not wait for seizures."
           }
         ]
       },
-      "clinicalPearl": "Fomepizole inhibits alcohol dehydrogenase; severe poisoning may require hemodialysis and expert consultation.",
+      "clinicalPearl": "Suspected ethylene glycol poisoning requires immediate alcohol-dehydrogenase blockade with fomepizole and early dialysis assessment when severe acidosis or AKI is present.",
       "references": [
         {
-          "title": "EXTRIP Workgroup: Methanol",
+          "title": "Extracorporeal Treatment for Ethylene Glycol Poisoning: Systematic Review and Recommendations from the EXTRIP Workgroup",
           "organization": "EXTRIP Workgroup",
-          "year": 2015,
-          "url": "https://www.extrip-workgroup.org/methanol"
+          "year": 2023,
+          "url": "https://doi.org/10.1186/s13054-022-04227-2"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "acute toxic alcohol ingestion",
+        "subtopic": "Ethylene glycol poisoning and toxic alcohol-associated AKI",
         "difficulty": "hard",
-        "clinicalJudgment": "Initiate antidote and evaluate dialysis for suspected methanol poisoning",
-        "learningObjective": "Recognize suspected methanol poisoning from visual symptoms and high-anion-gap/osmolar-gap acidosis, initiate fomepizole promptly when strongly suspected, and consult toxicology/nephrology regarding dialysis."
+        "clinicalJudgment": "Identify ethylene glycol poisoning and initiate antidotal and extracorporeal treatment promptly",
+        "learningObjective": "Recognize ethylene glycol poisoning from high-anion-gap acidosis, osmol gap, hypocalcemia, calcium oxalate crystals, and AKI; initiate fomepizole and assess for hemodialysis using EXTRIP criteria."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
