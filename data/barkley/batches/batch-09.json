@@ -184,7 +184,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0404",
     "number": 404,
-    "topic": "Transition from booster seat to adult seat belt",
+    "topic": "Adult Rule of Nines: entire arm TBSA",
     "stem": "An adult sustains a burn involving the entire right arm. Using the adult Rule of Nines, what percentage of total body surface area (TBSA) is involved?",
     "options": [
       {
@@ -193,7 +193,7 @@
       },
       {
         "id": "B",
-        "text": "Baseline and periodic thyroid and liver tests, ECG monitoring, and chest imaging at baseline with prompt evaluation of pulmonary or visual symptoms"
+        "text": "9%"
       },
       {
         "id": "C",
@@ -201,41 +201,42 @@
       },
       {
         "id": "D",
-        "text": "27%"
+        "text": "36%"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "A child may transition only when the vehicle lap-and-shoulder belt fits properly: lap belt snug across the upper thighs, shoulder belt across the chest and shoulder, back against the seat, knees bending at the edge, and feet supported. This is often around 4 feet 9 inches, but fit—not height or age alone—determines readiness. At 4 feet 8 inches, this child may still need a booster.",
+      "correctAnswer": "The entire arm of an adult accounts for 9% of total body surface area: approximately 4.5% for the anterior surface and 4.5% for the posterior surface.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Approximately 4.5% represents one-half of an adult arm."
+          "whyIncorrect": "4.5% represents approximately one surface (anterior or posterior) of one adult arm, not the entire arm."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Monitoring only thyroid, hepatic, pulmonary and ocular status is imprecise: routine ECG surveillance is also important, and routine ophthalmologic testing is generally symptom-directed rather than universal."
+          "whyIncorrect": "18% is the allocation for one entire adult leg, not one arm."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not the standard adult Rule of Nines allocation for one arm."
+          "whyIncorrect": "36% represents a much larger combined body region and is not the allocation for one arm."
         }
       ]
     },
-    "clinicalPearl": "Use the 5-step seat-belt fit test: back against seat, knees bend at seat edge, feet supported, lap belt across upper thighs, shoulder belt across chest/shoulder. Many children need a booster until approximately 4 feet 9 inches and age 8–12; this 4-foot-8-inch child should remain in a booster unless all fit criteria are met. Children under 13 should ride in the rear seat.",
+    "clinicalPearl": "The adult Rule of Nines assigns 9% TBSA to each entire arm, 18% to each entire leg, 18% to the anterior trunk, 18% to the posterior trunk, and 9% to the head and neck. Count partial-thickness and deeper burns, not simple erythema. Use the Lund–Browder chart for children.",
     "references": [
       "World Health Organization. Standards and Recommendations for Burns Care in Mass Casualty Incidents. 2024. Annex 2: Wallace Rule of Nines (adult upper limb 9%). https://www.ncbi.nlm.nih.gov/books/NBK609553/",
       "NSW Agency for Clinical Innovation. Burn Size: Total Body Surface Area. February 2026: each adult arm 9%; exclude simple erythema. https://aci.health.nsw.gov.au/networks/burn-injury/resources/patient-management/size-tbsa"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
-      "subtopic": "Transition from booster seat to adult seat belt",
-      "difficulty": "moderate"
+      "subjectId": "general-primary-care",
+      "subtopic": "Adult thermal burn assessment: Rule of Nines and TBSA estimation",
+      "difficulty": "moderate",
+      "learningObjective": "Estimate adult burn total body surface area using the Rule of Nines and distinguish whole-limb from partial-surface percentages."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft"
@@ -604,7 +605,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0411",
     "number": 411,
-    "topic": "Antiretroviral therapy",
+    "topic": "Antiretroviral therapy initiation in HIV",
     "stem": "A newly diagnosed patient with HIV asks when antiretroviral therapy should begin. The patient's CD4 count is 620 cells/mm³, and the patient feels well. What is the best recommendation?",
     "options": [
       {
@@ -644,14 +645,15 @@
     },
     "clinicalPearl": "Review baseline viral load, CD4 count, resistance testing, hepatitis status, renal and hepatic function, drug interactions, and patient preferences. Discuss adherence and the benefits of sustained viral suppression.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
-      "subtopic": "Antiretroviral therapy",
-      "difficulty": "moderate"
+      "subjectId": "respiratory-infectious",
+      "subtopic": "Antiretroviral therapy initiation in HIV",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for antiretroviral therapy initiation in hiv."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft",
@@ -904,7 +906,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0416",
     "number": 416,
-    "topic": "Doxycycline",
+    "topic": "Rocky Mountain spotted fever: prompt doxycycline",
     "stem": "A 38-year-old presents with fever, severe headache, myalgia, and a rash involving the wrists and ankles after a recent tick exposure. Rocky Mountain spotted fever is suspected. What is the most appropriate treatment?",
     "options": [
       {
@@ -944,14 +946,15 @@
     },
     "clinicalPearl": "Early symptoms are nonspecific, and the classic rash may be absent initially. Treatment should be based on clinical suspicion and exposure history rather than waiting for confirmatory testing.",
     "taxonomy": {
-      "subjectId": "neurology-psychiatry",
-      "subtopic": "Doxycycline",
-      "difficulty": "moderate"
+      "subjectId": "respiratory-infectious",
+      "subtopic": "Rocky Mountain spotted fever: prompt doxycycline",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for rocky mountain spotted fever: prompt doxycycline."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "neurology-psychiatry"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft",
@@ -1267,7 +1270,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0422",
     "number": 422,
-    "topic": "Systemic fluoroquinolones carry important warnings for",
+    "topic": "Fluoroquinolone safety and restricted use",
     "stem": "A 58-year-old with uncomplicated sinus symptoms asks for ciprofloxacin because it helped during a previous illness. Which counseling point best reflects the safety concerns associated with fluoroquinolones?",
     "options": [
       {
@@ -1307,14 +1310,15 @@
     },
     "clinicalPearl": "Use fluoroquinolones only when the expected benefit outweighs the risks and the indication supports their use. Counsel patients to stop the medication and seek medical advice for new tendon pain, neuropathic symptoms, or serious neurologic effects.",
     "taxonomy": {
-      "subjectId": "preventive-health",
-      "subtopic": "Systemic fluoroquinolones carry important warnings for",
-      "difficulty": "moderate"
+      "subjectId": "general-primary-care",
+      "subtopic": "Fluoroquinolone safety and restricted use",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for fluoroquinolone safety and restricted use."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "preventive-health"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft",
@@ -1801,7 +1805,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0431",
     "number": 431,
-    "topic": "qualified medical interpreter",
+    "topic": "Qualified medical interpreter use",
     "stem": "A patient with limited English proficiency presents for a complex medication discussion. The patient's adult child offers to interpret. What is the best approach?",
     "options": [
       {
@@ -1841,14 +1845,15 @@
     },
     "clinicalPearl": "Address the patient directly, use short sentences, pause for interpretation, and confirm understanding with teach-back. Document interpreter use according to organizational policy.",
     "taxonomy": {
-      "subjectId": "pediatrics-development",
-      "subtopic": "qualified medical interpreter",
-      "difficulty": "moderate"
+      "subjectId": "professional-role-evidence",
+      "subtopic": "Qualified medical interpreter use",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for qualified medical interpreter use."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "pediatrics-development"
+        "contentDomain": "professional-role-evidence"
       }
     },
     "reviewStatus": "draft",
@@ -2396,7 +2401,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0441",
     "number": 441,
-    "topic": "Overweight",
+    "topic": "Pediatric BMI-for-age: overweight classification",
     "stem": "A 13-year-old has a BMI at the 92nd percentile for age and sex. How should this BMI category be classified?",
     "options": [
       {
@@ -2436,14 +2441,15 @@
     },
     "clinicalPearl": "Interpret BMI using age- and sex-specific growth charts in children and adolescents. Assess growth trajectory, comorbidities, family history, nutrition, activity, sleep, and psychosocial factors.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
-      "subtopic": "Overweight",
-      "difficulty": "moderate"
+      "subjectId": "endocrine-metabolic",
+      "subtopic": "Pediatric BMI-for-age: overweight classification",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for pediatric bmi-for-age: overweight classification."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "endocrine-metabolic"
       }
     },
     "reviewStatus": "draft",
