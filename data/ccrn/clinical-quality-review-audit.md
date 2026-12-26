@@ -58,10 +58,7 @@ The overlap flags are not all confirmed duplicates; they are retained for the co
 
 ## Reference-source identity audit
 
-The cardiovascular phase currently contains **112 reference instances across 43 unique source records**. Source identity, publication metadata, and accessible source pages have been independently checked for 41 unique records. Two remain unresolved for independent confirmation/accessibility:
-
-- `Intra-Aortic Balloon Pump: Principles and Clinical Applications` — NCBI Bookshelf page returned an access challenge during this audit.
-- `KDIGO Controversies Conference: Acute Hyperkalemia in the Emergency Department` — the supplied DOI did not resolve through the available source-check route in this pass.
+The cardiovascular phase currently contains **112 reference instances across 43 unique source records**. Source identity, publication metadata, and accessible source pages have now been independently checked for all 43 unique records. Two metadata problems found during this check were corrected: the IABP StatPearls entry is dated 2023 (last updated April 24, 2023), not 2024; and the KDIGO acute-hyperkalemia review's correct DOI is `10.1097/MEJ.0000000000000691`, not the unrelated DOI previously recorded. The corrected KDIGO citation now identifies the actual European Journal of Emergency Medicine review arising from a KDIGO conference.
 
 A source's existence or metadata check does not automatically establish that it supports every claim in every mapped question. The ledger therefore keeps claim-to-source support status separate and open until each question-reference pairing has been checked. Older sources are not automatically rejected; the 2012 EAST blunt cardiac injury guideline, for example, remains an identifiable professional-society guideline, with a 2024 review also cited for current context.
 
