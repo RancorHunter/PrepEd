@@ -5,7 +5,7 @@ This directory contains PrepEd's independent CCRN Adult Direct Care educational 
 - Governing blueprint: [blueprint.json](./blueprint.json), based on the AACN November 2026 Direct Care handbook.
 - Question schema: [question.schema.json](./question.schema.json).
 - Authored draft bank: **600 original questions** in 51 section batch files under [sections/](./sections/).
-- Section allocation: cardiovascular 78; respiratory 72; endocrine/hematology/GI/renal/integrumentary 126; musculoskeletal/neurological/behavioral 108; multisystem 96; professional caring and ethical practice 120.
+- Section allocation: cardiovascular 78; respiratory 72; endocrine/hematology/GI/renal/integumentary 126; musculoskeletal/neurological/behavioral 108; multisystem 96; professional caring and ethical practice 120.
 - Answer-key distribution is balanced across A-D (150 correct answers per position); options and distractor explanations are relabeled together so meaning is preserved.
 - Exam configuration: 150 items, 180 minutes; the official exam structure is 125 scored and 25 unscored pretest items. PrepEd's 25 simulated pretest items are randomly selected practice questions, not actual or known AACN pretest items.
 - Each draft includes a learning objective, blueprint domain, exam-plan category, correct-answer rationale, three mapped distractor explanations, clinical pearl, and at least one reference.
