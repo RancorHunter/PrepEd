@@ -82,7 +82,7 @@ for (const filename of files) {
     } else {
       for (const reference of q.references) {
         if (!nonempty(reference.title) || !nonempty(reference.organization)) fail(q, "reference title/organization missing");
-        if (typeof reference.url === "string" && /\\s/.test(reference.url)) fail(q, "reference URL contains whitespace");
+        if (typeof reference.url === "string" && /\s/.test(reference.url)) fail(q, "reference URL contains whitespace");
         if (!Number.isInteger(reference.year) || reference.year < 1900) fail(q, "reference year is invalid");
         try {
           const url = new URL(reference.url);
@@ -116,7 +116,7 @@ for (const filename of files) {
 
 
 const stopWords = new Set("a an the and or but to of in on at for from with without after before during is are was were has have had which what when who how why this that these those patient nurse team should must can may will do does did as by be it their its his her they them into over under".split(" "));
-const stemSets = questions.map(question => new Set((question.stem || "").toLowerCase().replace(/[^a-z0-9\\s]/g, " ").split(/\\s+/).filter(word => word.length > 2 && !stopWords.has(word))));
+const stemSets = questions.map(question => new Set((question.stem || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(word => word.length > 2 && !stopWords.has(word))));
 for (let i = 0; i < stemSets.length; i++) {
   for (let j = i + 1; j < stemSets.length; j++) {
     const left = stemSets[i], right = stemSets[j];
