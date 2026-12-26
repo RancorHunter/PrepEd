@@ -31,7 +31,7 @@ test("the shared certification selector exposes all four separate PrepEd options
 test("the shared runtime loads Barkley separately and scopes learner state",async()=>{
   const app=await readFile(new URL("../js/fnp-app.js",import.meta.url),"utf8");
   assert.ok(app.includes("if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);"));
-  assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();"));
+  assert.ok(app.includes("if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)});"));
   assert.match(app,/barkleySubjectCategories/);
   assert.match(app,/Mock Exam · 100 Questions/);
   assert.match(app,/activeSessionKey\(state\.examId,scope\)/);
