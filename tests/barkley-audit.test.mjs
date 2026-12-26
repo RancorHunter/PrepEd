@@ -147,7 +147,8 @@ test("Barkley source taxonomy follows the remaining audit-register reclassificat
     "BARKLEY-0422": ["Fluoroquinolone", "general-primary-care"],
     "BARKLEY-0431": ["interpreter", "professional-role-evidence"],
     "BARKLEY-0441": ["BMI", "endocrine-metabolic"],
-    "BARKLEY-0461": ["Montelukast", "general-primary-care"]
+    "BARKLEY-0461": ["Montelukast", "general-primary-care"],
+    "BARKLEY-0501": ["Orbital cellulitis", "eyes-ears-nose-throat"]
   };
   for (const [id, [term, subjectId]] of Object.entries(expected)) {
     const q = all.find(item => item.questionId === id);
