@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **348 / 600**
-- Pending evidence review: **252 / 600**
+- Evidence-reviewed: **372 / 600**
+- Pending evidence review: **228 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -478,30 +478,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0454 | Evidence-reviewed — World Allergy Organization 2020 guidance supports repeat IM epinephrine for persistent anaphylaxis and IV epinephrine infusion for refractory shock in a monitored setting; antihistamines/corticosteroids are not substitutes. |
 | CCRN-ADULT-0455 | Evidence-reviewed — SCCM 2025 focused PADIS update plus ICU Liberation resources support validated behavioral pain assessment (CPOT/BPS) and assessment-driven analgesia with reassessment; sedation alone does not treat pain. |
 | CCRN-ADULT-0456 | Evidence-reviewed — SCCM 2025 heat-stroke guideline supports immediate rapid active cooling and airway/circulatory support; antipyretics and passive cooling alone are inadequate. |
-| CCRN-ADULT-0457 | Pending evidence review |
-| CCRN-ADULT-0458 | Pending evidence review |
-| CCRN-ADULT-0459 | Pending evidence review |
-| CCRN-ADULT-0460 | Pending evidence review |
-| CCRN-ADULT-0461 | Pending evidence review |
-| CCRN-ADULT-0462 | Pending evidence review |
-| CCRN-ADULT-0463 | Pending evidence review |
-| CCRN-ADULT-0464 | Pending evidence review |
-| CCRN-ADULT-0465 | Pending evidence review |
-| CCRN-ADULT-0466 | Pending evidence review |
-| CCRN-ADULT-0467 | Pending evidence review |
-| CCRN-ADULT-0468 | Pending evidence review |
-| CCRN-ADULT-0469 | Pending evidence review |
-| CCRN-ADULT-0470 | Pending evidence review |
-| CCRN-ADULT-0471 | Pending evidence review |
-| CCRN-ADULT-0472 | Pending evidence review |
-| CCRN-ADULT-0473 | Pending evidence review |
-| CCRN-ADULT-0474 | Pending evidence review |
-| CCRN-ADULT-0475 | Pending evidence review |
-| CCRN-ADULT-0476 | Pending evidence review |
-| CCRN-ADULT-0477 | Pending evidence review |
-| CCRN-ADULT-0478 | Pending evidence review |
-| CCRN-ADULT-0479 | Pending evidence review |
-| CCRN-ADULT-0480 | Pending evidence review |
+| CCRN-ADULT-0457 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports corticosteroids in ongoing vasopressor-dependent septic shock; chronic glucocorticoid exposure plus hypoglycemia/hyponatremia increases concern for adrenal insufficiency. |
+| CCRN-ADULT-0458 | Evidence-reviewed — 2022 AASLD acute-liver-failure guidance supports urgent escalation for neurologic deterioration and cerebral-edema risk; the older 2011 citation was replaced with current guidance. |
+| CCRN-ADULT-0459 | Evidence-reviewed — Wilderness Medical Society 2019 accidental-hypothermia guideline supports gentle handling, continuous ECG monitoring, and controlled active rewarming in severe hypothermia. |
+| CCRN-ADULT-0460 | Evidence-reviewed — 2021 Blood DIC review supports cause-directed treatment, evaluation of thrombotic manifestations, and individualized anticoagulation decisions rather than automatic full-dose anticoagulation. |
+| CCRN-ADULT-0461 | Evidence-reviewed — 2023 European trauma bleeding guideline supports targeted fibrinogen replacement with cryoprecipitate or fibrinogen concentrate during major hemorrhage when fibrinogen is severely low. |
+| CCRN-ADULT-0462 | Evidence-reviewed — 2024 ACG acute-pancreatitis guideline supports goal-directed isotonic fluids with frequent reassessment and avoidance of unmonitored aggressive boluses or routine prophylactic antibiotics. |
+| CCRN-ADULT-0463 | Evidence-reviewed — KDIGO AKI guidance supports individualized CRRT anticoagulation; active bleeding and thrombocytopenia make reflexive systemic heparin unsafe. KDIGO 2026 update remains a public-review draft and is identified as such. |
+| CCRN-ADULT-0464 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports dynamic measures such as passive leg raise/stroke-volume response to guide fluids and avoid further empiric boluses when not fluid responsive. |
+| CCRN-ADULT-0465 | Evidence-reviewed — EXTRIP methanol guidance supports methanol as a cause of high-anion-gap acidosis and optic injury requiring urgent antidotal therapy and dialysis assessment. |
+| CCRN-ADULT-0466 | Evidence-reviewed — ACMT salicylate guidance supports recognition of mixed respiratory alkalosis and metabolic acidosis as a classic pattern of significant salicylate toxicity. |
+| CCRN-ADULT-0467 | Evidence-reviewed — ELSO ECMO guidance supports prompt circuit, oxygenator, gas-supply, and sampling assessment for abnormal post-oxygenator blood gases with specialist-team escalation. |
+| CCRN-ADULT-0468 | Evidence-reviewed — OPTN policies and donor-management principles support ongoing physiologic support in coordination with the OPO; diabetes insipidus requires sodium-, urine-output-, and volume-guided management. |
+| CCRN-ADULT-0469 | Evidence-reviewed — 2013 WSACS consensus definitions support bladder-pressure measurement when abdominal compartment syndrome is suspected; avoid additional unassessed fluid and delayed evaluation. |
+| CCRN-ADULT-0470 | Evidence-reviewed — 2026 AHA/ACC PE guideline supports advanced reperfusion evaluation for high-risk PE when systemic thrombolysis is contraindicated, including mechanical or surgical options. |
+| CCRN-ADULT-0471 | Evidence-reviewed — World Allergy Organization 2020 guidance supports immediate IM epinephrine for anaphylaxis with upper-airway compromise and shock; antihistamines and steroids are adjunctive only. |
+| CCRN-ADULT-0472 | Evidence-reviewed — Winter's formula confirms PaCO2 of 24 mm Hg is appropriate compensation for bicarbonate 10 mEq/L; treatment remains directed at the septic shock cause. |
+| CCRN-ADULT-0473 | Evidence-reviewed — Canadian Blood Services transfusion-reaction guidance supports acute hemolysis recognition; KDIGO hyperkalemia consensus supports immediate ECG and potassium assessment/treatment. The generic AABB store citation was replaced with a specific clinical guide. |
+| CCRN-ADULT-0474 | Evidence-reviewed — AHA opioid-overdose guidance supports immediate ventilatory support, opioid reduction/cessation, titrated naloxone, and monitoring for recurrence; AHA source replaces an older generic AHRQ citation. |
+| CCRN-ADULT-0475 | Evidence-reviewed — EXTRIP ethylene-glycol recommendations support toxicology-directed antidote and dialysis assessment in severe poisoning; calcium oxalate crystals may support but do not exclude the diagnosis when absent. |
+| CCRN-ADULT-0476 | Evidence-reviewed — ACMT salicylate guidance supports IV bicarbonate for serum/urine alkalinization, potassium correction, and preservation of compensatory ventilation. |
+| CCRN-ADULT-0477 | Evidence-reviewed — 2023 adult hypernatremia clinical guidance supports cause-/acuity-/volume-guided free-water replacement with frequent monitoring; unmonitored normalization is unsafe. |
+| CCRN-ADULT-0478 | Evidence-reviewed — ATA postoperative hypoparathyroidism guidance supports prompt IV calcium for symptomatic hypocalcemia with tetany and QT prolongation. |
+| CCRN-ADULT-0479 | Evidence-reviewed — 2023 ACG acute-liver-failure guidance supports targeted hemostatic support for active bleeding while avoiding prophylactic plasma solely to normalize INR. |
+| CCRN-ADULT-0480 | Evidence-reviewed — CDC 2024 carbon-monoxide guidance supports immediate 100% oxygen despite normal conventional pulse oximetry and specialist consultation for neurologic/cardiac toxicity. |
 | CCRN-ADULT-0481 | Pending evidence review |
 | CCRN-ADULT-0482 | Pending evidence review |
 | CCRN-ADULT-0483 | Pending evidence review |
