@@ -2110,7 +2110,7 @@
       "questionId": "BARKLEY-0084",
       "number": 84,
       "topic": "Proper levothyroxine administration",
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "endocrine-metabolic",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -2125,10 +2125,11 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Levothyroxine should be taken consistently on an empty stomach, typically 30–60 minutes before breakfast; calcium and iron should be separated by about 4 hours. Corrected ENT taxonomy to endocrine-metabolic.",
+      "findings": "Levothyroxine should be taken consistently on an empty stomach, typically 30–60 minutes before breakfast; calcium and iron should be separated by about 4 hours. Corrected ENT taxonomy to endocrine-metabolic. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
         "Corrected subject and exam-domain mapping to endocrine-metabolic.",
-        "Added direct authoritative source URL."
+        "Added direct authoritative source URL.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -2211,7 +2212,7 @@
       "questionId": "BARKLEY-0088",
       "number": 88,
       "topic": "Cushing syndrome",
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "endocrine-metabolic",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -2226,10 +2227,11 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Progressive discriminatory features support testing for Cushing syndrome after excluding exogenous glucocorticoid exposure; accepted first-line tests are late-night salivary cortisol, urinary free cortisol, or dexamethasone suppression. Corrected ENT taxonomy to endocrine-metabolic.",
+      "findings": "Progressive discriminatory features support testing for Cushing syndrome after excluding exogenous glucocorticoid exposure; accepted first-line tests are late-night salivary cortisol, urinary free cortisol, or dexamethasone suppression. Corrected ENT taxonomy to endocrine-metabolic. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
         "Corrected subject and exam-domain mapping to endocrine-metabolic.",
-        "Added direct authoritative source URL."
+        "Added direct authoritative source URL.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -3219,10 +3221,11 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "A painless, transilluminating scrotal swelling in an otherwise well infant is consistent with hydrocele; many infant hydroceles resolve, but follow-up is appropriate. Corrected ENT taxonomy to cardiovascular? [see taxonomy review].",
+      "findings": "A painless, transilluminating scrotal swelling in an otherwise well infant is consistent with hydrocele; many infant hydroceles resolve, but follow-up is appropriate. Pediatrics/Development is retained because the question is an infant presentation and pediatric management objective.",
       "corrections": [
         "Corrected subject and exam-domain mapping to the primary urologic/cardiovascular/obstetric learning objective.",
-        "Added direct current guideline or FDA/CDC source URL."
+        "Added direct current guideline or FDA/CDC source URL.",
+        "Confirmed Pediatrics/Development as the intended pediatric subject; removed the contradictory placeholder taxonomy note."
       ],
       "unresolved": []
     },
@@ -3230,7 +3233,7 @@
       "questionId": "BARKLEY-0128",
       "number": 128,
       "topic": "Sildenafil and nitrates",
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "cardiovascular",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -3245,10 +3248,11 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Sildenafil and nitrates are contraindicated together because of potentially profound hypotension; the current label says it is unknown when nitrates can safely be given after sildenafil. Corrected ENT taxonomy to cardiovascular.",
+      "findings": "Sildenafil and nitrates are contraindicated together because of potentially profound hypotension; the current label says it is unknown when nitrates can safely be given after sildenafil. Corrected ENT taxonomy to cardiovascular. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
         "Corrected subject and exam-domain mapping to the primary urologic/cardiovascular/obstetric learning objective.",
-        "Added direct current guideline or FDA/CDC source URL."
+        "Added direct current guideline or FDA/CDC source URL.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -8887,7 +8891,7 @@
       "questionId": "BARKLEY-0352",
       "number": 352,
       "topic": "Mitral valve prolapse",
-      "subjectId": "renal-genitourinary",
+      "subjectId": "cardiovascular",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -8902,9 +8906,11 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Found severe stem contamination: topic, all four choices, answer key, rationale, pearl and reference tested mitral valve prolapse, but stem described eating-disorder screening. Replaced the unrelated stem with a clinical presentation consistent with the existing MVP answer and rationale; corrected renal/GU taxonomy to cardiovascular.",
+      "findings": "Repaired cross-record contamination: the question stem described mitral valve prolapse, but the prior option A, answer key, rationale, and pearl described first-seizure evaluation. Replaced the mismatched option and teaching fields with the correct mitral valve prolapse answer, rationale, distractor explanations, and clinical pearl. Correct cardiovascular subject and exam mapping retained.",
       "corrections": [
-        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed.",
+        "Replaced unrelated seizure-workup option, answer rationale, and pearl with content aligned to the MVP stem; synchronized cardiovascular taxonomy and exam mapping."
       ],
       "unresolved": []
     },
@@ -8987,8 +8993,8 @@
     {
       "questionId": "BARKLEY-0356",
       "number": 356,
-      "topic": "Initial laboratory evaluation of distal symmetric polyneuropathy",
-      "subjectId": "gastrointestinal-hepatobiliary",
+      "topic": "Sarcoidosis (Löfgren syndrome)",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -9005,7 +9011,9 @@
       ],
       "findings": "Bilateral hilar lymphadenopathy plus erythema nodosum is classic for Löfgren syndrome/sarcoidosis. Corrected GI taxonomy to respiratory/infectious. ATS guideline emphasizes compatible presentation, granulomatous inflammation when needed, and exclusion of alternative causes; typical Löfgren syndrome may not require biopsy.",
       "corrections": [
-        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed.",
+        "Corrected topic/subtopic and synchronized taxonomy and exam mapping to respiratory/infectious."
       ],
       "unresolved": []
     },
@@ -9166,7 +9174,7 @@
       "questionId": "BARKLEY-0363",
       "number": 363,
       "topic": "Constipation management",
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "gastrointestinal-hepatobiliary",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -9181,9 +9189,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Chronic idiopathic constipation without alarm features: gradual psyllium/fiber when intake is low, adequate hydration and activity; PEG has a strong AGA/ACG recommendation. Corrected ENT taxonomy to GI/hepatobiliary.",
+      "findings": "Chronic idiopathic constipation without alarm features: gradual psyllium/fiber when intake is low, adequate hydration and activity; PEG has a strong AGA/ACG recommendation. Corrected ENT taxonomy to GI/hepatobiliary. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Corrected subject mapping and/or current guideline interpretation; added direct current primary sources."
+        "Corrected subject mapping and/or current guideline interpretation; added direct current primary sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -9391,7 +9400,7 @@
       "questionId": "BARKLEY-0372",
       "number": 372,
       "topic": "Paraphimosis",
-      "subjectId": "dermatology",
+      "subjectId": "renal-genitourinary",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -9406,9 +9415,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Retracted foreskin trapped behind glans with swelling and pain is paraphimosis, a urologic emergency. Corrected taxonomy from Dermatology to Renal/GU; EAU 2026 patient guidance supports prompt manual reduction and urgent intervention if unsuccessful.",
+      "findings": "Retracted foreskin trapped behind glans with swelling and pain is paraphimosis, a urologic emergency. Corrected taxonomy from Dermatology to Renal/GU; EAU 2026 patient guidance supports prompt manual reduction and urgent intervention if unsuccessful. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Corrected topic/taxonomy and/or updated current 2026 clinical guidance; added authoritative references."
+        "Corrected topic/taxonomy and/or updated current 2026 clinical guidance; added authoritative references.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -9716,7 +9726,7 @@
       "questionId": "BARKLEY-0385",
       "number": 385,
       "topic": "Return to sport after concussion",
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "neurology-psychiatry",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -9731,9 +9741,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Return to sport after concussion requires a graduated, symptom-guided six-step progression, each step generally >=24 hours, and healthcare professional authorization before stages with head-impact risk. Corrected taxonomy from EENT to Neurology/Psychiatry.",
+      "findings": "Return to sport after concussion requires a graduated, symptom-guided six-step progression, each step generally >=24 hours, and healthcare professional authorization before stages with head-impact risk. Corrected taxonomy from EENT to Neurology/Psychiatry. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Corrected diagnostic completeness, taxonomy or wording and added direct current professional guideline source(s)."
+        "Corrected diagnostic completeness, taxonomy or wording and added direct current professional guideline source(s).",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -10193,8 +10204,8 @@
     {
       "questionId": "BARKLEY-0404",
       "number": 404,
-      "topic": "Transition from booster seat to adult seat belt",
-      "subjectId": "renal-genitourinary",
+      "topic": "Adult Rule of Nines: entire arm TBSA",
+      "subjectId": "general-primary-care",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -10209,9 +10220,11 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "The answer and stem correctly state that the entire adult arm is 9% TBSA. Found unrelated amiodarone-monitoring clinical pearl; replaced it with full adult Rule of Nines allocations, exclusion of simple erythema, and pediatric Lund–Browder caveat. Corrected GU taxonomy to General Primary Care.",
+      "findings": "Repaired major cross-record contamination: the stem and references concern adult burn TBSA estimation, but the previous topic and clinical pearl described child seat-belt fit, option B described amiodarone monitoring, and the rationale described booster-seat transition. Replaced all answer choices, answer key, rationale, distractor explanations, and pearl with a coherent adult Rule of Nines item. Corrected subject to General Primary Care.",
       "corrections": [
-        "Corrected major cross-record contamination, metadata, or clinical rationale; replaced incorrect references with direct authoritative sources."
+        "Corrected major cross-record contamination, metadata, or clinical rationale; replaced incorrect references with direct authoritative sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed.",
+        "Rebuilt all answer and teaching fields to match the adult burn TBSA stem; corrected topic/subtopic, learning objective, subject taxonomy, and exam mapping."
       ],
       "unresolved": []
     },
@@ -10374,8 +10387,8 @@
     {
       "questionId": "BARKLEY-0411",
       "number": 411,
-      "topic": "Antiretroviral therapy",
-      "subjectId": "eyes-ears-nose-throat",
+      "topic": "Antiretroviral therapy initiation in HIV",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -10390,9 +10403,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "ART is recommended for all people with HIV regardless of CD4 count and should begin immediately/as soon as possible after diagnosis. Corrected EENT taxonomy to respiratory/infectious; added current NIH 2025 and CDC April 2026 sources. Clinical exceptions (e.g., cryptococcal/TB meningitis timing) require disease-specific management but are not present in this well patient.",
+      "findings": "ART is recommended for all people with HIV regardless of CD4 count and should begin immediately/as soon as possible after diagnosis. Corrected EENT taxonomy to respiratory/infectious; added current NIH 2025 and CDC April 2026 sources. Clinical exceptions (e.g., cryptococcal/TB meningitis timing) require disease-specific management but are not present in this well patient. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Verified key, four options, rationale, distractor explanations, clinical pearl, taxonomy and added authoritative sources."
+        "Verified key, four options, rationale, distractor explanations, clinical pearl, taxonomy and added authoritative sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -10500,8 +10514,8 @@
     {
       "questionId": "BARKLEY-0416",
       "number": 416,
-      "topic": "Doxycycline",
-      "subjectId": "neurology-psychiatry",
+      "topic": "Rocky Mountain spotted fever: prompt doxycycline",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -10516,9 +10530,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "RMSF requires immediate empiric doxycycline in adults and children of all ages, including <8 years; do not await serology. Corrected Neuro/Psych taxonomy to Respiratory/Infectious and renamed topic from generic 'Doxycycline' to RMSF treatment; added CDC Nov 2026 sources.",
+      "findings": "RMSF requires immediate empiric doxycycline in adults and children of all ages, including <8 years; do not await serology. Corrected Neuro/Psych taxonomy to Respiratory/Infectious and renamed topic from generic 'Doxycycline' to RMSF treatment; added CDC Nov 2026 sources. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Corrected eligibility criteria, taxonomy, or evidence nuance and added direct current guideline/label sources."
+        "Corrected eligibility criteria, taxonomy, or evidence nuance and added direct current guideline/label sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -10652,8 +10667,8 @@
     {
       "questionId": "BARKLEY-0422",
       "number": 422,
-      "topic": "Systemic fluoroquinolones carry important warnings for",
-      "subjectId": "preventive-health",
+      "topic": "Fluoroquinolone safety and restricted use",
+      "subjectId": "general-primary-care",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -10668,9 +10683,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Systemic fluoroquinolones can cause disabling tendon, peripheral nerve, CNS and other adverse effects; FDA recommends reserving them for acute bacterial sinusitis when alternatives are unavailable. Updated stem to explicitly reflect restricted-use counseling and corrected preventive-health taxonomy to General Primary Care.",
+      "findings": "Systemic fluoroquinolones can cause disabling tendon, peripheral nerve, CNS and other adverse effects; FDA recommends reserving them for acute bacterial sinusitis when alternatives are unavailable. Updated stem to explicitly reflect restricted-use counseling and corrected preventive-health taxonomy to General Primary Care. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Updated safety guidance and precise monitoring/testing detail; added direct FDA or current professional guideline references."
+        "Updated safety guidance and precise monitoring/testing detail; added direct FDA or current professional guideline references.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -10879,8 +10895,8 @@
     {
       "questionId": "BARKLEY-0431",
       "number": 431,
-      "topic": "qualified medical interpreter",
-      "subjectId": "pediatrics-development",
+      "topic": "Qualified medical interpreter use",
+      "subjectId": "professional-role-evidence",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -10895,9 +10911,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "A qualified medical interpreter is the best default for complex medication discussion. Nuance added for HHS 2024 Section 1557: an unqualified adult companion may be used only under narrow exceptions (emergency or a private patient request with a qualified interpreter also present to confirm); minors are not routine interpreters. Corrected Pediatrics taxonomy to Professional Role/Evidence.",
+      "findings": "A qualified medical interpreter is the best default for complex medication discussion. Nuance added for HHS 2024 Section 1557: an unqualified adult companion may be used only under narrow exceptions (emergency or a private patient request with a qualified interpreter also present to confirm); minors are not routine interpreters. Corrected Pediatrics taxonomy to Professional Role/Evidence. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Updated current legal/clinical requirements or diagnostic thresholds and added direct primary sources."
+        "Updated current legal/clinical requirements or diagnostic thresholds and added direct primary sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -11129,8 +11146,8 @@
     {
       "questionId": "BARKLEY-0441",
       "number": 441,
-      "topic": "Overweight",
-      "subjectId": "eyes-ears-nose-throat",
+      "topic": "Pediatric BMI-for-age: overweight classification",
+      "subjectId": "endocrine-metabolic",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -11145,9 +11162,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "A BMI-for-age at the 92nd percentile in a 13-year-old is overweight (>=85th and <95th percentile), not obesity. Corrected EENT taxonomy to Endocrine/Metabolic; CDC growth-chart source added.",
+      "findings": "A BMI-for-age at the 92nd percentile in a 13-year-old is overweight (>=85th and <95th percentile), not obesity. Corrected EENT taxonomy to Endocrine/Metabolic; CDC growth-chart source added. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
-        "Corrected taxonomy/clinical detail and added direct authoritative guideline sources."
+        "Corrected taxonomy/clinical detail and added direct authoritative guideline sources.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
@@ -11655,7 +11673,7 @@
       "questionId": "BARKLEY-0461",
       "number": 461,
       "topic": "Montelukast boxed warning: neuropsychiatric effects",
-      "subjectId": "respiratory-infectious",
+      "subjectId": "general-primary-care",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -11670,10 +11688,11 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "FDA boxed warning for montelukast includes serious neuropsychiatric events, including suicidal thoughts/behavior; FDA recommends reserving use for allergic rhinitis when alternatives are inadequate or not tolerated. Corrected EENT taxonomy to General Primary Care and completed topic label.",
+      "findings": "FDA boxed warning for montelukast includes serious neuropsychiatric events, including suicidal thoughts/behavior; FDA recommends reserving use for allergic rhinitis when alternatives are inadequate or not tolerated. Corrected EENT taxonomy to General Primary Care and completed topic label. Source taxonomy and Barkley exam-domain mapping were synchronized with the documented primary learning objective.",
       "corrections": [
         "Updated topic metadata and/or current 2026 FDA/ACC/AHA guidance; added direct authoritative sources.",
-        "Added traceable authoritative references and reconciled topic/subject metadata during validator-driven audit remediation."
+        "Added traceable authoritative references and reconciled topic/subject metadata during validator-driven audit remediation.",
+        "Synchronized source taxonomy subjectId and Barkley exam mapping with the documented clinical-review disposition; repaired topic/subtopic metadata where needed."
       ],
       "unresolved": []
     },
