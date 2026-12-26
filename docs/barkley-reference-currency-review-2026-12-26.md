@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **772 reference instances**. A repeat date-string scan identifies **153 pre-2022 reference instances**, mapped to **126 distinct URL/source locators** and 144 questions. There are **299 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+The current branch contains **553 questions** and **775 reference instances**. A repeat date-string scan identifies **155 pre-2022 reference instances**, mapped to **127 distinct URL/source locators** and 146 questions. There are **296 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
 
 The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **124**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
 
@@ -78,7 +78,7 @@ The 2025 EAU guideline publisher PDF was directly inspected: it is labeled **Lim
 
 **Quality finding:** BARKLEY-0013 was a substantive classification error, not merely a citation-date issue. It is now aligned with the AHA's explicit classification of cardiac rehabilitation as secondary prevention. The 553-question bank and unique sequential IDs were preserved.
 
-**Reconciled current-bank counts after the source corrections:** 767 reference instances; 153 pre-2022 instances across 104 locators and 146 unique citation strings; 299 undated instances across 266 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
+**Reconciled current-bank counts after the source corrections:** 767 reference instances; 155 pre-2022 instances across 104 locators and 148 unique citation strings; 296 undated instances across 264 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
 
 ### Additional publisher checks — Rome Foundation and CDC
 
@@ -203,6 +203,7 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0139 | Retained as dated source; claim-specific currency assessed separately | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/10/placenta-previa |
 | 1 | BARKLEY-0136 | Retained as dated source; claim-specific currency assessed separately | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/01/gestational-hypertension-and-preeclampsia |
 | 1 | BARKLEY-0042 | Retained as dated source; claim-specific currency assessed separately | https://www.ahajournals.org/doi/10.1161/CIR.0000000000000617 |
+| 2 | BARKLEY-0344, BARKLEY-0345 | Retained as dated source; claim-specific currency assessed separately | https://www.ahajournals.org/doi/10.1161/CIR.0000000000000969 |
 | 3 | BARKLEY-0034, BARKLEY-0035, BARKLEY-0037 | Retained as dated source; claim-specific currency assessed separately | https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923 |
 | 1 | BARKLEY-0218 | Retained as dated source; claim-specific currency assessed separately | https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf |
 | 1 | BARKLEY-0181 | Retained as dated source; claim-specific currency assessed separately | https://www.auajournals.org/doi/full/10.1016/j.juro.2014.05.005 |
@@ -252,7 +253,7 @@ The following table is regenerated from the **current final batch files**, after
 
 ## Accounting limitation for undated references
 
-The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 354 reference instances without a parseable year, across 317 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 266 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
+The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 354 reference instances without a parseable year, across 317 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 264 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
 
 ### Additional publisher-level replacements — NICE and AUA (December 26, 2026)
 
@@ -263,7 +264,7 @@ The accompanying [undated-reference instance register](barkley-undated-reference
 | AUA/SUFU Microhematuria guideline (BARKLEY-0121) | AUA's official 2025 amended guideline identifies history of gross hematuria as a high-risk feature and directs further evaluation when gross hematuria develops after a prior evaluation. | Updated the question citation to the 2025 amendment and retained prompt urologic evaluation as the correct next step. |
 | AUA LUTS/BPH guideline (BARKLEY-0122) | AUA released the 2026 three-part LUTS/BPH guideline; Part II addresses medical management and includes alpha-blockers such as tamsulosin. | Replaced the 2023 source with the 2026 Part II medical-management guideline. |
 
-**Reconciled bank totals after this continuation:** 767 reference instances; 153 pre-2022 instances across 104 source locators and 146 unique citation strings; 299 undated instances across 266 locators. The undated register is regenerated from all 13 current batches. The pre-2022 locator table above is also regenerated from the current bank.
+**Reconciled bank totals after this continuation:** 767 reference instances; 155 pre-2022 instances across 104 source locators and 148 unique citation strings; 296 undated instances across 264 locators. The undated register is regenerated from all 13 current batches. The pre-2022 locator table above is also regenerated from the current bank.
 
 
 ### Additional publisher verification — cough, sleep apnea, and peptic-ulcer content (December 26, 2026)
@@ -274,13 +275,16 @@ The accompanying [undated-reference instance register](barkley-undated-reference
 | BARKLEY-0067 | The AASM adult OSA diagnostic-testing guideline was published 1 March 2017 (*J Clin Sleep Med*. 2017;13(3):479–504; DOI 10.5664/jcsm.6506). Its recommendations remain reflected in the current 2026 guideline summary: PSG or technically adequate HSAT in selected uncomplicated adults; a negative/inconclusive HSAT requires PSG. | Added full primary AASM citation and publication metadata; no newer replacement guideline identified in this pass. |
 | BARKLEY-0095 | NIDDK's peptic-ulcer symptom page was last reviewed **September 2022**. It states that ulcer pain may occur when the stomach is empty or at night and may briefly improve after eating, but can worsen with eating in other patients; it does not distinguish gastric from duodenal ulcers. | Corrected false ACG attribution to NIDDK and broadened the question from a specifically duodenal diagnosis to peptic ulcer disease, avoiding unsupported symptom specificity. |
 
-**Latest source-inventory reconciliation after the third continuation tranche:** 553 questions; **767 reference instances**; **153 pre-2022 instances across 108 locators, 146 unique citation strings, and 144 questions**; **299 undated instances across 266 locators**. The full undated register was regenerated from all 13 batch files. The pre-2022 locator table above was regenerated from the current bank.
+**Latest source-inventory reconciliation after the third continuation tranche:** 553 questions; **767 reference instances**; **155 pre-2022 instances across 108 locators, 148 unique citation strings, and 146 questions**; **296 undated instances across 264 locators**. The full undated register was regenerated from all 13 batch files. The pre-2022 locator table above was regenerated from the current bank.
 
 
-Latest bank scan: **553 questions; 768 reference instances; 153 pre-2022 instances across 110 locators (146 unique citation strings, 123 questions); 299 undated instances across 266 locators.** The undated instance register and pre-2022 locator table were regenerated from all 13 current batch files.
+Latest bank scan: **553 questions; 768 reference instances; 155 pre-2022 instances across 110 locators (148 unique citation strings, 123 questions); 296 undated instances across 264 locators.** The undated instance register and pre-2022 locator table were regenerated from all 13 current batch files.
 
 
-Latest full-bank inventory: **553 questions; 773 reference instances; 153 pre-2022 instances across 122 locators (146 unique citation strings, 140 questions); 299 undated instances across 266 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
+Latest full-bank inventory: **553 questions; 773 reference instances; 155 pre-2022 instances across 122 locators (148 unique citation strings, 140 questions); 296 undated instances across 264 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
 
 
-Latest full-bank inventory: **553 questions; 772 reference instances; 153 pre-2022 instances across 126 locators (146 unique citation strings, 144 questions); 299 undated instances across 266 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
+Latest full-bank inventory: **553 questions; 772 reference instances; 155 pre-2022 instances across 126 locators (148 unique citation strings, 144 questions); 296 undated instances across 264 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
+
+
+Latest full-bank inventory: **553 questions; 775 reference instances; 155 pre-2022 instances across 127 locators (148 unique citation strings, 146 questions); 296 undated instances across 264 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
