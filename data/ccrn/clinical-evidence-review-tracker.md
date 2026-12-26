@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **70 / 600**
-- Pending evidence review: **530 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–70 clinical metadata refined.
+- Evidence-reviewed: **78 / 600**
+- Pending evidence review: **522 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–78 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -92,14 +92,14 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0068 | Evidence-reviewed — 2025 ACC/AHA ACS guidance supports post-MI VSD as a mechanical complication; left-to-right shunting increases pulmonary flow/RV load and can reduce systemic output. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0069 | Evidence-reviewed — 2022 ACC/AHA aortic disease guideline supports pulse deficit as a malperfusion sign in acute dissection requiring emergency escalation. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0070 | Evidence-reviewed — 2025 ESC myocarditis/pericarditis guideline supports tamponade assessment using hemodynamic findings and echocardiographic chamber collapse. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0071 | Pending evidence review |
-| CCRN-ADULT-0072 | Pending evidence review |
-| CCRN-ADULT-0073 | Pending evidence review |
-| CCRN-ADULT-0074 | Pending evidence review |
-| CCRN-ADULT-0075 | Pending evidence review |
-| CCRN-ADULT-0076 | Pending evidence review |
-| CCRN-ADULT-0077 | Pending evidence review |
-| CCRN-ADULT-0078 | Pending evidence review |
+| CCRN-ADULT-0071 | Evidence-reviewed — 2025 ACR Manual on Contrast Media supports renal-risk assessment and individualized prophylaxis/volume decisions; wording appropriately uses contrast-associated or multifactorial AKI rather than assuming contrast causation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0072 | Evidence-reviewed — 2023 ACC/AHA AF and 2024 EACTS perioperative-medication guidance support assessment of stable postoperative AF, reversible triggers, and individualized rate/rhythm and anticoagulation planning. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0073 | Evidence-reviewed — 2025 ESC/EACTS valvular guidance supports urgent monitored care for symptomatic severe aortic stenosis with pulmonary edema/shock and avoidance of abrupt preload/afterload reductions. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0074 | Evidence-reviewed — 2023 ESC endocarditis guideline supports progressive AV conduction delay as a warning sign for perivalvular extension/abscess. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0075 | Evidence-reviewed — 2024 ESC hypertension guidance supports urgent monitored treatment of hypertensive emergency with acute pulmonary edema using controlled, individualized blood-pressure reduction. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0076 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports interpreting oliguria, rising lactate, and altered mentation as persistent hypoperfusion despite a higher MAP; added current source. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0077 | Evidence-reviewed — 2025 AHA adult ALS guidance supports recognition and escalation of pacemaker malfunction; pacing spikes during intrinsic QRS complexes indicate failure to sense, not failure to capture. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0078 | Evidence-reviewed — 2023 ISHLT heart-transplant recipient and 2025 AHA adult ALS guidance support urgent stabilization and transplant-team involvement for symptomatic post-transplant bradycardia. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0079 | Pending evidence review |
 | CCRN-ADULT-0080 | Pending evidence review |
 | CCRN-ADULT-0081 | Pending evidence review |
