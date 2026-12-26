@@ -12,10 +12,10 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **20 / 600**
-- Pending evidence review: **580 / 600**
-- Stem or answer-key changes in this pass: **0**
-- Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17)
+- Evidence-reviewed: **30 / 600**
+- Pending evidence review: **570 / 600**
+- Stem or answer-key changes in this pass: **0**; six incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–30).
+- Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
 ## Item-level status
@@ -42,16 +42,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0018 | Evidence-reviewed — 2023 ESC endocarditis and 2026 AHA/ASA ischemic-stroke guidelines support urgent stroke evaluation; do not empirically anticoagulate before imaging/etiologic assessment in suspected septic embolism. |
 | CCRN-ADULT-0019 | Evidence-reviewed — 2025 ESC myocarditis/pericarditis guidance supports urgent recognition and management of tamponade physiology with hemodynamic compromise. |
 | CCRN-ADULT-0020 | Evidence-reviewed — 2024 ACC/AHA PAD guideline identifies acute limb ischemia as a vascular emergency requiring urgent evaluation for revascularization and anticoagulation unless contraindicated. |
-| CCRN-ADULT-0021 | Pending evidence review |
-| CCRN-ADULT-0022 | Pending evidence review |
-| CCRN-ADULT-0023 | Pending evidence review |
-| CCRN-ADULT-0024 | Pending evidence review |
-| CCRN-ADULT-0025 | Pending evidence review |
-| CCRN-ADULT-0026 | Pending evidence review |
-| CCRN-ADULT-0027 | Pending evidence review |
-| CCRN-ADULT-0028 | Pending evidence review |
-| CCRN-ADULT-0029 | Pending evidence review |
-| CCRN-ADULT-0030 | Pending evidence review |
+| CCRN-ADULT-0021 | Evidence-reviewed — 2026 AHA/ACC acute PE guideline supports rapid risk-based escalation, RV/hemodynamic assessment, PERT involvement, and advanced reperfusion options for high-risk presentations. |
+| CCRN-ADULT-0022 | Evidence-reviewed — 2024 EACTS perioperative medication and 2023 ACC/AHA AF guidance support assessment of stable postoperative AF, reversible triggers, and individualized rate/rhythm and anticoagulation planning. |
+| CCRN-ADULT-0023 | Evidence-reviewed — 2025 ESC/EACTS valvular guideline supports treating symptomatic severe aortic stenosis with syncope/hypotension as high risk; avoid empiric unmonitored vasodilation in this hypotensive patient. |
+| CCRN-ADULT-0024 | Evidence-reviewed — 2025 ACC/AHA ACS guideline supports urgent recognition of mechanical complications after MI; new murmur with shock and pulmonary edema warrants urgent echocardiography and specialist escalation. |
+| CCRN-ADULT-0025 | Evidence-reviewed — 2025 ACS and 2025 ESC/EACTS valvular guidance support papillary muscle rupture causing acute severe MR and pulmonary edema as a surgical emergency. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0026 | Evidence-reviewed — 2025 ESC/EACTS valvular and 2022 AHA/ACC/HFSA HF guidance support the distinction between total EF and effective forward output in acute severe MR. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0027 | Evidence-reviewed — 2022 AHA cardiogenic-shock statement and HF guidance support reducing RV afterload, avoiding excessive preload/PEEP, and preserving systemic perfusion. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0028 | Evidence-reviewed — 2022 ESC/ERS pulmonary-hypertension guidance supports correcting hypoxemia, hypercapnia, acidosis, pain, and provoking stimuli during acute RV decompensation. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0029 | Evidence-reviewed — 2023 ISHLT heart-transplant recipient guidance supports prompt transplant-team assessment for new graft dysfunction and possible rejection. Clinical-judgment metadata corrected in this commit. |
+| CCRN-ADULT-0030 | Evidence-reviewed — 2023 ISHLT transplant guidance supports recognizing altered autonomic drug response after denervation and preparing pacing/specialist-directed therapy for unstable bradycardia. Clinical-judgment metadata corrected in this commit. |
 | CCRN-ADULT-0031 | Pending evidence review |
 | CCRN-ADULT-0032 | Pending evidence review |
 | CCRN-ADULT-0033 | Pending evidence review |
