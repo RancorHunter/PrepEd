@@ -61,7 +61,7 @@ Official source: https://braintrauma.org/coma/guidelines/severe-tbi
 
 ## Limitation
 
-This pass verifies the age inventory and publisher-maintained status for selected high-frequency older sources. The separate question-level tracker and ledger record clinical/editorial and reference claim-fit review for all 600 items. The 82 pre-2020 reference instances are not automatically invalid; they remain visible currency-monitoring flags, and the 14 KDIGO AKI citations require another review when the final KDIGO AKI/AKD guideline is published. The bank remains in draft pending integrated release validation.
+This pass verifies the age inventory and publisher-maintained status for selected high-frequency older sources. The separate question-level tracker and ledger record clinical/editorial and reference claim-fit review for all 600 items. The 82 pre-2020 reference instances are not automatically invalid; they remain visible currency-monitoring flags, and the 15 KDIGO AKI citations require another review when the final KDIGO AKI/AKD guideline is published. The bank remains in draft pending integrated release validation.
 
 
 ## Date/title clarification — 2026-12-26
