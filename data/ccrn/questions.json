@@ -10844,10 +10844,10 @@
       "clinicalPearl": "In thyroid storm, give thionamide before iodine; beta blockade must be individualized in decompensated heart failure.",
       "references": [
         {
-          "url": "https://doi.org/10.1507/endocrj.EJ16-0336",
-          "title": "2016 Guidelines for the Management of Thyroid Storm from the Japan Thyroid Association and Japan Endocrine Society",
-          "organization": "Japan Thyroid Association/Japan Endocrine Society",
-          "year": 2016
+          "title": "Management of Thyroid Emergencies: Joint Consensus Statement on Management of Thyroid Storm",
+          "organization": "European Thyroid Association / British Thyroid Association / Society for Endocrinology / Welsh Endocrine and Diabetes Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1530/ETJ-26-0043"
         }
       ],
       "taxonomy": {
@@ -27435,45 +27435,45 @@
     {
       "questionId": "CCRN-ADULT-0400",
       "number": 400,
-      "title": "Ventilator-associated pneumonia prevention",
-      "stem": "A ventilated patient is stable and receiving enteral nutrition. Which intervention helps reduce ventilator-associated complications?",
+      "title": "Subglottic secretion drainage to prevent ventilator-associated pneumonia",
+      "stem": "A patient is expected to require invasive mechanical ventilation for more than 72 hours. Which airway-device strategy can reduce the risk of ventilator-associated pneumonia?",
       "options": [
         {
           "id": "A",
-          "text": "Keep the patient continuously supine."
+          "text": "Change the ventilator circuit on a fixed daily schedule"
         },
         {
           "id": "B",
-          "text": "Change ventilator circuits on a fixed daily schedule."
+          "text": "Administer prophylactic systemic antibiotics throughout ventilation"
         },
         {
           "id": "C",
-          "text": "Avoid oral care to prevent aspiration of oral solution."
+          "text": "Maintain endotracheal cuff pressure above 35 cm H2O at all times"
         },
         {
           "id": "D",
-          "text": "Elevate the head of bed 30–45 degrees when appropriate and provide regular oral care."
+          "text": "Use an endotracheal tube with a subglottic secretion-drainage port when appropriate for the anticipated duration of ventilation"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Head-of-bed elevation and oral hygiene are standard prevention-bundle components, individualized to safety.",
+        "correctAnswer": "For patients expected to require prolonged mechanical ventilation, an endotracheal tube with subglottic secretion drainage allows removal of secretions that pool above the cuff and can leak into the lower airway. The 2022 SHEA/IDSA/APIC prevention update supports this strategy in selected patients expected to require more than 48–72 hours of ventilation. It supplements, rather than replaces, oral care, sedation minimization, and daily assessment for liberation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Supine positioning can increase aspiration risk when avoidable."
+            "whyIncorrect": "Routine scheduled circuit changes are not recommended and can increase handling without reducing VAP risk."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Routine circuit changes at fixed short intervals are not recommended unless soiled or malfunctioning."
+            "whyIncorrect": "Routine prophylactic systemic antibiotics for all ventilated patients are not recommended and promote antimicrobial resistance and adverse effects."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Oral hygiene remains an important prevention measure when delivered with appropriate precautions."
+            "whyIncorrect": "Excessive cuff pressure can injure tracheal mucosa; maintain cuff pressure within the prescribed safe range rather than overinflating it."
           }
         ]
       },
-      "clinicalPearl": "Head-of-bed elevation and oral hygiene are standard prevention-bundle components, individualized to safety.",
+      "clinicalPearl": "For patients expected to require prolonged ventilation, subglottic secretion drainage can reduce microaspiration and VAP risk as part of a broader prevention bundle.",
       "references": [
         {
           "title": "Strategies to prevent ventilator-associated pneumonia: 2022 update",
@@ -27484,10 +27484,10 @@
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "ventilator-associated pneumonia prevention",
+        "subtopic": "Subglottic secretion drainage for VAP prevention",
         "difficulty": "hard",
-        "clinicalJudgment": "Apply evidence-based ventilator-associated pneumonia prevention",
-        "learningObjective": "Use appropriate head-of-bed elevation and oral hygiene as part of an individualized ventilator-associated pneumonia prevention strategy, avoiding unnecessary circuit changes and unsafe positioning."
+        "clinicalJudgment": "Select a device-based VAP-prevention strategy for anticipated prolonged ventilation",
+        "learningObjective": "Identify endotracheal tubes with subglottic secretion drainage as an evidence-based VAP-prevention option for selected patients expected to require prolonged mechanical ventilation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -27754,6 +27754,12 @@
           "organization": "WSACS",
           "year": 2013,
           "url": "https://doi.org/10.1007/s00134-013-2906-z"
+        },
+        {
+          "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
+          "organization": "International Association of Pancreatology",
+          "year": 2025,
+          "url": "https://pure.eur.nl/ws/files/209066127/International_Association_of_Pancreatology_Revised_Guidelines_on_Acute_Pancreatitis_2025.pdf"
         }
       ],
       "taxonomy": {
@@ -27910,59 +27916,59 @@
     {
       "questionId": "CCRN-ADULT-0407",
       "number": 407,
-      "title": "Adrenal crisis in critical illness",
-      "stem": "A patient with chronic glucocorticoid exposure develops refractory hypotension, vomiting, hyponatremia, hyperkalemia, and hypoglycemia during infection. What should the nurse anticipate?",
+      "title": "Myxedema coma and endocrine emergency stabilization",
+      "stem": "An older adult with longstanding hypothyroidism presents with hypothermia, bradycardia, hypotension, hyponatremia, hypoglycemia, and markedly depressed mental status after a respiratory infection. Which treatment sequence should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Withhold steroids until cortisol testing is complete."
+          "text": "Wait for thyroid-stimulating hormone to normalize before treating"
         },
         {
           "id": "B",
-          "text": "Give potassium and restrict sodium."
+          "text": "Give oral levothyroxine only and avoid glucocorticoids"
         },
         {
           "id": "C",
-          "text": "Treat as isolated septic shock without considering adrenal insufficiency."
+          "text": "Use aggressive peripheral active warming before hemodynamic stabilization"
         },
         {
           "id": "D",
-          "text": "Urgent IV hydrocortisone and isotonic fluids, with glucose and electrolyte management."
+          "text": "Give empiric stress-dose IV hydrocortisone, then IV thyroid hormone replacement, with ICU supportive care and treatment of the precipitating illness"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Adrenal crisis is life-threatening; give stress-dose glucocorticoid and fluids promptly while treating the precipitant.",
+        "correctAnswer": "This presentation is consistent with myxedema coma, a life-threatening endocrine emergency. The 2026 joint consensus recommends early empiric stress-dose glucocorticoids before IV thyroid hormone replacement because unrecognized adrenal insufficiency can precipitate adrenal crisis when thyroid hormone is given. Provide high-dependency or ICU support, cautious rewarming, glucose and electrolyte correction, ventilatory/hemodynamic support as needed, and treatment of the precipitating infection.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "In suspected adrenal crisis, treatment should not be delayed for confirmatory testing."
+            "whyIncorrect": "Treatment is clinical and urgent; waiting for TSH normalization or confirmatory testing can be fatal."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Potassium is already elevated and sodium restriction worsens volume depletion."
+            "whyIncorrect": "IV thyroid hormone is preferred initially in myxedema coma, and empiric IV glucocorticoid coverage should precede it until adrenal insufficiency is excluded."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Sepsis may trigger adrenal crisis, which requires immediate glucocorticoid and fluid treatment."
+            "whyIncorrect": "Aggressive peripheral active warming can cause vasodilation and cardiovascular collapse; use cautious supportive rewarming."
           }
         ]
       },
-      "clinicalPearl": "Adrenal crisis is life-threatening; give stress-dose glucocorticoid and fluids promptly while treating the precipitant.",
+      "clinicalPearl": "In myxedema coma, give stress-dose IV hydrocortisone before IV thyroid hormone, support airway/circulation, correct metabolic abnormalities, and treat the precipitating illness.",
       "references": [
         {
-          "title": "Adrenal insufficiency: identification and management (NICE guideline NG243)",
-          "organization": "National Institute for Health and Care Excellence",
-          "year": 2024,
-          "url": "https://www.nice.org.uk/guidance/ng243/chapter/Recommendations"
+          "title": "Management of Endocrine Emergencies: Joint Consensus Statement for Management of Myxoedema Coma",
+          "organization": "European Thyroid Association / British Thyroid Association / Society for Endocrinology / Welsh Endocrine and Diabetes Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1530/ETJ-26-0044"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "adrenal crisis in critical illness",
+        "subtopic": "Myxedema coma and initial endocrine emergency treatment",
         "difficulty": "hard",
-        "clinicalJudgment": "Treat suspected adrenal crisis without waiting for cortisol testing",
-        "learningObjective": "Recognize adrenal crisis in a patient with glucocorticoid exposure and refractory hypotension, vomiting, electrolyte abnormalities, and hypoglycemia; anticipate immediate IV hydrocortisone, isotonic fluids, and glucose/electrolyte monitoring."
+        "clinicalJudgment": "Sequence glucocorticoid and thyroid hormone replacement safely in severe hypothyroidism",
+        "learningObjective": "Recognize myxedema coma from hypothermia, bradycardia, hypotension, hyponatremia, hypoglycemia, and altered mental status; anticipate empiric IV hydrocortisone before IV thyroid hormone and ICU supportive care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -28022,6 +28028,12 @@
           "organization": "Wilderness Medical Society",
           "year": 2019,
           "url": "https://doi.org/10.1016/j.wem.2019.10.002"
+        },
+        {
+          "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001380"
         }
       ],
       "taxonomy": {
@@ -28162,6 +28174,12 @@
           "organization": "European Respiratory Society/American Thoracic Society",
           "year": 2017,
           "url": "https://doi.org/10.1183/13993003.02426-2016"
+        },
+        {
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/ajrccm/aamag302"
         }
       ],
       "taxonomy": {
@@ -28251,59 +28269,65 @@
     {
       "questionId": "CCRN-ADULT-0412",
       "number": 412,
-      "title": "Acute respiratory distress and pulmonary edema",
-      "stem": "A patient with acute cardiogenic pulmonary edema has severe dyspnea, diffuse crackles, and hypoxemia but is awake and protecting the airway. Which intervention should be anticipated?",
+      "title": "Myasthenic crisis with impending ventilatory failure",
+      "stem": "A patient with myasthenia gravis develops worsening dysphagia, a weak cough, inability to clear secretions, and progressive respiratory muscle fatigue. Forced vital capacity has fallen to 12 mL/kg, negative inspiratory force is −18 cm H2O, and PaCO2 is rising. What is the priority?",
       "options": [
         {
           "id": "A",
-          "text": "Routine large-volume crystalloid infusion."
+          "text": "Provide supplemental oxygen alone and wait for oxygen saturation to fall"
         },
         {
           "id": "B",
-          "text": "Place the patient flat to improve venous return."
+          "text": "Start noninvasive ventilation despite severe bulbar weakness and inability to clear secretions"
         },
         {
           "id": "C",
-          "text": "Delay respiratory support until chest radiograph is finalized."
+          "text": "Administer sedatives to reduce respiratory muscle workload"
         },
         {
           "id": "D",
-          "text": "Provide noninvasive positive-pressure ventilation and prescribed therapy while closely reassessing response."
+          "text": "Prepare for controlled endotracheal intubation and ICU ventilatory support before respiratory collapse"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "NIV can improve oxygenation and reduce work of breathing in appropriate patients with acute cardiogenic pulmonary edema.",
+        "correctAnswer": "Progressive bulbar dysfunction, poor secretion clearance, falling vital capacity, worsening inspiratory force, and rising PaCO2 indicate impending myasthenic crisis with ventilatory failure. A controlled, semi-elective intubation is safer than waiting for emergency collapse. NIV is most appropriate only when bulbar function and secretion clearance are adequate; it is unsafe in this patient with severe bulbar weakness.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Large fluid boluses can worsen hydrostatic pulmonary edema."
+            "whyIncorrect": "Pulse oximetry can remain deceptively normal until late in neuromuscular respiratory failure; oxygen alone does not correct ventilatory muscle weakness."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Supine positioning may worsen respiratory distress."
+            "whyIncorrect": "Severe bulbar dysfunction and inability to clear secretions increase aspiration and NIV-failure risk; controlled intubation is safer."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Treatment should not be delayed for imaging when the clinical syndrome is evident."
+            "whyIncorrect": "Sedatives can further impair airway protection and respiratory drive and do not treat neuromuscular respiratory failure."
           }
         ]
       },
-      "clinicalPearl": "NIV can improve oxygenation and reduce work of breathing in appropriate patients with acute cardiogenic pulmonary edema.",
+      "clinicalPearl": "In myasthenic crisis, trend FVC/NIF and bulbar function; severe bulbar weakness, secretion failure, hypercapnia, or worsening fatigue favor controlled early intubation rather than an unsafe NIV trial.",
       "references": [
         {
-          "title": "ERS/ATS guideline for noninvasive ventilation in acute respiratory failure",
-          "organization": "ERS/ATS",
-          "year": 2017,
-          "url": "https://doi.org/10.1183/13993003.02426-2016"
+          "title": "Association of British Neurologists Autoimmune Myasthenia Gravis Management Guidelines (2025 Update)",
+          "organization": "Association of British Neurologists",
+          "year": 2025,
+          "url": "https://doi.org/10.1136/pn-2025-004655"
+        },
+        {
+          "title": "Emergency Management for First Responders: Myasthenia Gravis",
+          "organization": "Myasthenia Gravis Foundation of America",
+          "year": 2024,
+          "url": "https://myasthenia.org/understanding-mg/learn-more-about-mg-treatments/mg-brochures/emergency-management-for-first-responders/"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "acute respiratory distress and pulmonary edema",
+        "subtopic": "Myasthenic crisis and impending ventilatory failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Provide noninvasive respiratory support for acute cardiogenic pulmonary edema",
-        "learningObjective": "Recognize acute cardiogenic pulmonary edema in an awake patient who can protect the airway and anticipate noninvasive positive-pressure ventilation with prescribed therapy and frequent reassessment."
+        "clinicalJudgment": "Recognize neuromuscular respiratory failure and choose safe airway escalation",
+        "learningObjective": "Recognize impending myasthenic crisis from bulbar weakness, poor secretion clearance, falling FVC/NIF, and rising PaCO2; prepare for controlled intubation rather than an unsafe NIV trial."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -28318,59 +28342,65 @@
     {
       "questionId": "CCRN-ADULT-0413",
       "number": 413,
-      "title": "Transfusion-related acute lung injury",
-      "stem": "Within 2 hours of a plasma transfusion, a patient develops acute hypoxemia, bilateral pulmonary opacities, and fever without evidence of circulatory overload. What is the priority?",
+      "title": "Acute hemolytic transfusion reaction during red-cell transfusion",
+      "stem": "Ten minutes after a packed red-cell transfusion begins, a patient develops fever, rigors, severe flank pain, hypotension, and dark urine. Which action is the immediate priority?",
       "options": [
         {
           "id": "A",
-          "text": "Give another unit of plasma to correct the suspected reaction."
+          "text": "Slow the transfusion and continue while giving an antipyretic"
         },
         {
           "id": "B",
-          "text": "Administer a diuretic as the only treatment regardless of volume status."
+          "text": "Administer a diuretic and restart the same unit when symptoms improve"
         },
         {
           "id": "C",
-          "text": "Stop the transfusion, notify the blood bank and provider, and provide supportive respiratory care."
+          "text": "Stop the transfusion immediately, maintain IV access with new tubing and compatible fluid, assess the patient, and notify the transfusion service"
         },
         {
           "id": "D",
-          "text": "Document the event as expected transfusion-related fever and continue."
+          "text": "Document the symptoms as an expected febrile reaction and complete the unit"
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Suspected TRALI requires immediate cessation of transfusion, reporting, and supportive care.",
+        "correctAnswer": "Fever, rigors, flank pain, hypotension, and hemoglobinuria shortly after starting red cells are concerning for an acute hemolytic transfusion reaction. Stop the transfusion immediately and do not restart the implicated unit. Maintain IV access using new tubing and compatible fluid per policy, assess and support airway/circulation, verify patient and product identification, notify the provider and transfusion service, and send the product and required blood/urine samples for investigation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Further transfusion may worsen the reaction and should not proceed without evaluation."
+            "whyIncorrect": "Continuing or merely slowing the transfusion can worsen a potentially life-threatening hemolytic reaction."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Diuresis is not routine TRALI treatment and may worsen hypotension if not volume overloaded."
+            "whyIncorrect": "A diuretic alone does not treat the reaction, and the implicated unit must not be restarted."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Acute hypoxemia and bilateral infiltrates after transfusion are a serious reaction, not a benign expected fever."
+            "whyIncorrect": "Hypotension, flank pain, and dark urine are not a benign febrile reaction; the event requires immediate cessation and investigation."
           }
         ]
       },
-      "clinicalPearl": "Suspected TRALI requires immediate cessation of transfusion, reporting, and supportive care.",
+      "clinicalPearl": "Suspected acute hemolytic transfusion reaction: stop the product, maintain IV access with new tubing, notify the transfusion service, and initiate urgent investigation/support.",
       "references": [
         {
-          "title": "A consensus redefinition of transfusion-related acute lung injury",
-          "organization": "International TRALI Consensus Panel",
-          "year": 2019,
-          "url": "https://doi.org/10.1111/trf.15311"
+          "title": "Guidelines for Transfusion and Immunohaematology Laboratory Practice",
+          "organization": "Australian and New Zealand Society of Blood Transfusion",
+          "year": 2025,
+          "url": "https://anzsbt.org.au/wp-content/uploads/2025/06/Guidelines-for-transfusion-and-immunohaematology-laboratory-practice_June-2025-PUBLISHED-1.pdf"
+        },
+        {
+          "title": "Management of Suspected Transfusion Reactions",
+          "organization": "Australian Red Cross Lifeblood",
+          "year": 2025,
+          "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "transfusion-related acute lung injury",
+        "subtopic": "Acute hemolytic transfusion reaction",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize TRALI and initiate transfusion-reaction response",
-        "learningObjective": "Recognize acute hypoxemia and bilateral pulmonary edema within the post-transfusion window without clear circulatory overload, stop the transfusion, notify the transfusion service and provider, and provide supportive respiratory care."
+        "clinicalJudgment": "Recognize and immediately manage a life-threatening acute transfusion reaction",
+        "learningObjective": "Recognize acute hemolytic transfusion reaction from early fever, rigors, flank pain, hypotension, and hemoglobinuria; stop the product, maintain IV access with new tubing, and notify the transfusion service."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -28430,6 +28460,12 @@
           "organization": "Canadian Blood Services",
           "year": 2022,
           "url": "https://professionaleducation.blood.ca/en/transfusion/clinical-guide/transfusion-reactions"
+        },
+        {
+          "title": "Guidelines for Transfusion and Immunohaematology Laboratory Practice",
+          "organization": "Australian and New Zealand Society of Blood Transfusion",
+          "year": 2025,
+          "url": "https://anzsbt.org.au/wp-content/uploads/2025/06/Guidelines-for-transfusion-and-immunohaematology-laboratory-practice_June-2025-PUBLISHED-1.pdf"
         }
       ],
       "taxonomy": {
