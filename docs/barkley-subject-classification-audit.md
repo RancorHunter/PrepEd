@@ -57,7 +57,9 @@ This pass found subject-classification errors and cross-record metadata contamin
 | BARKLEY-0441 | Eyes / Ears / Nose / Throat | Endocrine / Metabolic; pediatric BMI category | Reclassified pediatric overweight classification to Endocrine / Metabolic. |
 | BARKLEY-0461 | Respiratory / Infectious | General Primary Care; montelukast boxed warning | Reclassified medication boxed-warning counseling to General Primary Care. |
 
-For all 39 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
+| BARKLEY-0501 | Pediatrics / Development | Eyes / Ears / Nose / Throat; orbital cellulitis | Reclassified the pediatric ocular emergency to EENT, consistent with the orbital/ocular learning objective. |
+
+For all 40 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
 
 ## Reconciled inventory
 
@@ -76,13 +78,13 @@ For all 39 corrected records, question IDs and source records were preserved. Ta
 | Cardiovascular | 54 | 9.76% |
 | Dermatology | 23 | 4.16% |
 | Endocrine / Metabolic | 29 | 5.24% |
-| Eyes / Ears / Nose / Throat | 25 | 4.52% |
+| Eyes / Ears / Nose / Throat | 26 | 4.70% |
 | Gastrointestinal / Hepatobiliary | 29 | 5.24% |
 | General Primary Care | 25 | 4.52% |
 | Hematology / Immunology | 26 | 4.70% |
 | Musculoskeletal / Rheumatology | 32 | 5.79% |
 | Neurology / Psychiatry | 48 | 8.68% |
-| Pediatrics / Development | 62 | 11.21% |
+| Pediatrics / Development | 61 | 11.03% |
 | Preventive Health | 47 | 8.50% |
 | Professional Role / Evidence | 39 | 7.05% |
 | Renal / Genitourinary | 29 | 5.24% |
@@ -103,4 +105,4 @@ Percentages are calculated from 553 questions and rounded to two decimal places.
 
 ## Remaining limitation
 
-The 39 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
+The 40 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
