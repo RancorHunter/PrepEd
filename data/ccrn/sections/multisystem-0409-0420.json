@@ -78,59 +78,65 @@
     {
       "questionId": "CCRN-ADULT-0410",
       "number": 410,
-      "title": "Acute respiratory failure and noninvasive ventilation",
-      "stem": "A patient with COPD exacerbation is alert, cooperative, and has pH 7.28 with PaCO2 68 mm Hg despite initial medical therapy. Which intervention should the nurse anticipate?",
+      "title": "Obesity hypoventilation syndrome with acute hypercapnic respiratory failure",
+      "stem": "A patient with severe obesity, known obstructive sleep apnea, and chronic daytime hypercapnia is admitted with increasing somnolence and respiratory distress. Arterial blood gas shows pH 7.27 and PaCO2 72 mm Hg. The patient is awake enough to cooperate and can protect the airway. Which intervention should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Immediate discharge with home oxygen."
+          "text": "Immediate discharge with supplemental oxygen alone"
         },
         {
           "id": "B",
-          "text": "Routine sedation to improve mask tolerance before assessing airway protection."
+          "text": "Routine sedation before assessing airway protection and ventilatory response"
         },
         {
           "id": "C",
-          "text": "High-flow oxygen targeting an SpO2 of 100%."
+          "text": "High-flow oxygen targeting an SpO2 of 100% without ventilatory support"
         },
         {
           "id": "D",
-          "text": "A monitored trial of bilevel noninvasive ventilation if no contraindication exists."
+          "text": "A closely monitored trial of bilevel noninvasive ventilation if no contraindication exists, with readiness to escalate if the patient deteriorates"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Bilevel NIV is recommended for selected COPD exacerbations with acute respiratory acidosis and can reduce intubation risk.",
+        "correctAnswer": "Severe obesity with sleep-disordered breathing and awake hypercapnia raises concern for obesity hypoventilation syndrome. Acute respiratory acidosis and somnolence indicate acute-on-chronic ventilatory failure. In an alert, cooperative patient who can protect the airway, bilevel noninvasive ventilation can support ventilation while the team treats precipitating causes and closely monitors gas exchange, mental status, and work of breathing. Failure to improve or loss of airway protection requires prompt escalation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "The patient has acute hypercapnic respiratory acidosis and needs escalation, not discharge."
+            "whyIncorrect": "Supplemental oxygen alone does not correct alveolar hypoventilation and may worsen carbon dioxide retention in susceptible patients."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Sedation can impair airway protection and should not be routine to force NIV tolerance."
+            "whyIncorrect": "Sedation can impair airway protection and worsen hypoventilation; it is not a routine method to force NIV tolerance."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Oxygen should be titrated to an appropriate target in COPD, avoiding unnecessary hyperoxia."
+            "whyIncorrect": "Uncontrolled oxygen administration without ventilatory support does not address hypercapnic respiratory failure and risks hyperoxia."
           }
         ]
       },
-      "clinicalPearl": "Bilevel NIV is recommended for selected COPD exacerbations with acute respiratory acidosis and can reduce intubation risk.",
+      "clinicalPearl": "In obesity hypoventilation with acute hypercapnic acidosis, support ventilation with monitored bilevel NIV when appropriate; oxygen alone does not correct hypoventilation.",
       "references": [
         {
-          "title": "Official ERS/ATS clinical practice guidelines: noninvasive ventilation for acute respiratory failure",
-          "organization": "ERS/ATS",
+          "title": "Evaluation and Management of Obesity Hypoventilation Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2019,
+          "url": "https://doi.org/10.1164/rccm.201905-1071ST"
+        },
+        {
+          "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
+          "organization": "European Respiratory Society/American Thoracic Society",
           "year": 2017,
           "url": "https://doi.org/10.1183/13993003.02426-2016"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "acute respiratory failure and noninvasive ventilation",
+        "subtopic": "Obesity-related complications: obesity hypoventilation syndrome and acute hypercapnic respiratory failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Acute respiratory failure and noninvasive ventilation: recognize multisystem instability, prioritize evidence-informed care, and reassess response.",
-        "learningObjective": "Prioritize focused assessment and evidence-based nursing interventions for Acute respiratory failure and noninvasive ventilation, identifying the findings that require immediate action, escalation, and reassessment."
+        "clinicalJudgment": "Recognize obesity hypoventilation with acute ventilatory failure, prioritize appropriate noninvasive support, and reassess for failure.",
+        "learningObjective": "Recognize acute-on-chronic hypercapnic respiratory failure from obesity hypoventilation syndrome and prioritize monitored ventilatory support with timely escalation when NIV is ineffective or unsafe."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
