@@ -98,7 +98,7 @@ The 2025 EAU guideline publisher PDF was directly inspected: it is labeled **Lim
 The following legacy sources remain tied to narrow definitions, classification criteria, foundational research, or the last published relevant specialty guideline. They should not be treated as current treatment pathways solely because they remain cited:
 - AAP simple febrile-seizure neurodiagnostic guideline (2011): still listed in the AAP guideline collection, but the AAP states clinical practice guidelines expire after five years unless reaffirmed, revised, or retired. No explicit reaffirmation was located in this pass; retain only for the narrow definition/evaluation objective and recheck before release.
 - AAN essential-tremor treatment guideline (2011): CMS LCD L39591 states that the 2011 AAN guideline was reaffirmed in 2022. This is secondary corroboration of reaffirmation, not a direct AAN status-page capture; retain the 2011 publication date and do not imply a new guideline was issued. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=39591
-- ACOG due-date, ectopic-pregnancy, early-pregnancy-loss, placenta-previa, and obstetric-hemorrhage documents: retain only for the precise claims in the associated questions; publisher-level replacement status should be checked before a production release.
+- ACOG due-date, ectopic-pregnancy, and early-pregnancy-loss documents: 2025 reaffirmation is corroborated by external institutional listings for CO 700, PB 193, and PB 200, but direct ACOG status-page confirmation remains pending. Retain only for precise claims; do not infer active status from a live URL. ACOG placenta-previa and postpartum-hemorrhage documents remain separately claim-scoped.
 - 2004 antipsychotic metabolic-monitoring consensus: retain as historical background only; use current clinical monitoring standards and update this citation if a more current authoritative monitoring guideline is identified.
 - KDIGO 2012 AKI, AHA/ACC valvular 2020, ACR/EULAR classification, AAP visual-system, AAP child passenger, AAP child-abuse, IDSA SSTI, AAP ADHD, AASM insomnia, ASAM alcohol-withdrawal, and other specialty sources: retained only where the question's specific claim remains supported; monitor official publisher updates.
 
@@ -327,3 +327,11 @@ A fresh scan of all 13 current batch files confirms **553 questions**, **779 ref
 | BARKLEY-0139 — placenta previa | AAFP's publisher review *Late Pregnancy Bleeding* (2025;112(6):638–645; corrected March 6, 2026) explicitly advises against digital cervical examination until placental location is established. | Added this current source alongside the ACOG placenta-previa page; answer and learning objective unchanged. |
 
 **Inventory after this tranche:** 553 questions; 779 reference instances; 158 pre-2022 instances across 128 locators, 149 citation strings, and 149 questions; 285 undated instances across 258 locators and 227 questions. The reduction of two undated instances reflects replacing the duplicated, non-specific ACOG FAQ citations on BARKLEY-0133 with a publisher source carrying a verified October 2026 update date. The AAFP addition on BARKLEY-0139 is a dated current source. No question IDs or answer keys changed.
+
+
+### Additional publisher-status verification — early pregnancy loss (December 26, 2026)
+
+| Question | Publisher/status finding | Action / disposition |
+|---|---|---|
+| BARKLEY-0380 — threatened pregnancy loss | ACOG Practice Bulletin No. 200 is the relevant guideline for early pregnancy loss (2018; DOI 10.1097/AOG.0000000000002899). The Society for Maternal-Fetal Medicine's reproductive health guidance listing reports PB 200 as reaffirmed in 2025. This is secondary institutional corroboration; no direct ACOG status-page capture was obtained. ACOG's 2024 Rh D immune-globulin update modifies the separate prophylaxis topic, not the diagnostic classification tested by this question. | Expanded the citation metadata and documented the 2025 reaffirmation with source provenance. No change to the answer or clinical rationale. |
+
