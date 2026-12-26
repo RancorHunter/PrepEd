@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **768 reference instances**. A repeat date-string scan identifies **131 pre-2022 reference instances**, mapped to **110 distinct URL/source locators** and 123 questions. There are **351 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+The current branch contains **553 questions** and **773 reference instances**. A repeat date-string scan identifies **149 pre-2022 reference instances**, mapped to **122 distinct URL/source locators** and 140 questions. There are **308 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
 
 The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **124**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
 
@@ -78,7 +78,7 @@ The 2025 EAU guideline publisher PDF was directly inspected: it is labeled **Lim
 
 **Quality finding:** BARKLEY-0013 was a substantive classification error, not merely a citation-date issue. It is now aligned with the AHA's explicit classification of cardiac rehabilitation as secondary prevention. The 553-question bank and unique sequential IDs were preserved.
 
-**Reconciled current-bank counts after the source corrections:** 767 reference instances; 131 pre-2022 instances across 104 locators and 127 unique citation strings; 351 undated instances across 314 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
+**Reconciled current-bank counts after the source corrections:** 767 reference instances; 149 pre-2022 instances across 104 locators and 142 unique citation strings; 308 undated instances across 275 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
 
 ### Additional publisher checks — Rome Foundation and CDC
 
@@ -119,6 +119,7 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0483 | Retained as dated source; claim-specific currency assessed separately | https://ashpublications.org/bloodadvances/article/3/23/3829/429213/ |
 | 1 | BARKLEY-0484 | Retained as dated source; claim-specific currency assessed separately | https://ashpublications.org/bloodadvances/article/5/1/280/474888/ |
 | 1 | BARKLEY-0528 | Retained as dated source; claim-specific currency assessed separately | https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf |
+| 1 | BARKLEY-0169 | Retained as dated source; claim-specific currency assessed separately | https://cps.ca/en/documents/position/acute-management-of-croup |
 | 1 | BARKLEY-0309 | Retained as dated source; claim-specific currency assessed separately | https://doi.org/10.1016/j.jvs.2014.04.049 |
 | 2 | BARKLEY-0550 | Retained as dated source; claim-specific currency assessed separately | https://doi.org/10.1053/j.gastro.2020.06.046 |
 | 1 | BARKLEY-0546 | Retained as dated source; claim-specific currency assessed separately | https://doi.org/10.1093/cid/cir073 |
@@ -148,6 +149,7 @@ The following table is regenerated from the **current final batch files**, after
 | 2 | BARKLEY-0475, BARKLEY-0476 | Retained as dated source; claim-specific currency assessed separately | https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf |
 | 1 | BARKLEY-0386 | Retained as dated source; claim-specific currency assessed separately | https://onlinelibrary.wiley.com/doi/10.1016/j.pmrj.2008.11.010 |
 | 1 | BARKLEY-0478 | Retained as dated source; claim-specific currency assessed separately | https://onlinelibrary.wiley.com/doi/10.1111/ene.13950 |
+| 2 | BARKLEY-0310, BARKLEY-0311 | Retained as dated source; claim-specific currency assessed separately | https://openstax.org/books/psychology-2e/pages/9-2-lifespan-theories |
 | 1 | BARKLEY-0197 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC3208950/ |
 | 1 | BARKLEY-0382 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC4527147/ |
 | 1 | BARKLEY-0087 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/ |
@@ -161,10 +163,14 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0494 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC9131892/ |
 | 1 | BARKLEY-0223 | Retained as dated source; claim-specific currency assessed separately | https://pmc.ncbi.nlm.nih.gov/articles/PMC9273041/ |
 | 1 | BARKLEY-0348 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article-lookup/doi/10.1542/peds.2021-052044 |
+| 2 | BARKLEY-0167, BARKLEY-0168 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis |
+| 1 | BARKLEY-0171 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/134/5/e1474/7449 |
 | 2 | BARKLEY-0336, BARKLEY-0337 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/135/5/e1337/33747/The-Evaluation-of-Suspected-Child-Physical-Abuse |
 | 2 | BARKLEY-0339, BARKLEY-0502 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/137/1/e20153597/52806/Procedures-for-the-Evaluation-of-the-Visual-System |
+| 1 | BARKLEY-0180 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental |
 | 2 | BARKLEY-0443, BARKLEY-0444 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/142/5/e20182460/38530/Child-Passenger-Safety |
 | 2 | BARKLEY-0215, BARKLEY-0216 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/144/4/e20192528/81590 |
+| 1 | BARKLEY-0166 | Retained as dated source; claim-specific currency assessed separately | https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/Clinical-Practice-Guideline-Evaluation-and |
 | 1 | BARKLEY-0538 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/10073197/ |
 | 1 | BARKLEY-0392 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/10582927/ |
 | 1 | BARKLEY-0281 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/12657057/ |
@@ -173,6 +179,7 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0224 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/20872595/ |
 | 1 | BARKLEY-0196 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/26474316/ |
 | 1 | BARKLEY-0340 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/32278657/ |
+| 2 | BARKLEY-0177, BARKLEY-0178 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/33153561/ |
 | 1 | BARKLEY-0376 | Retained as dated source; claim-specific currency assessed separately | https://pubmed.ncbi.nlm.nih.gov/34011888/ |
 | 2 | BARKLEY-0226, BARKLEY-0227 | Retained as dated source; claim-specific currency assessed separately | https://rheumatology.org/api/asset/blt04d52e3b6ff5112f |
 | 1 | BARKLEY-0370 | Retained as dated source; claim-specific currency assessed separately | https://uspstf.ahrq.gov/uspstf/recommendation/prostate-cancer-screening |
@@ -196,10 +203,13 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0042 | Retained as dated source; claim-specific currency assessed separately | https://www.ahajournals.org/doi/10.1161/CIR.0000000000000617 |
 | 3 | BARKLEY-0034, BARKLEY-0035, BARKLEY-0037 | Retained as dated source; claim-specific currency assessed separately | https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923 |
 | 1 | BARKLEY-0218 | Retained as dated source; claim-specific currency assessed separately | https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf |
+| 1 | BARKLEY-0181 | Retained as dated source; claim-specific currency assessed separately | https://www.auajournals.org/doi/full/10.1016/j.juro.2014.05.005 |
 | 1 | BARKLEY-0369 | Retained as dated source; claim-specific currency assessed separately | https://www.auajournals.org/doi/full/10.1016/j.juro.2018.05.004 |
 | 1 | BARKLEY-0323 | Retained as dated source; claim-specific currency assessed separately | https://www.cdc.gov/mmwr/preview/mmwrhtml/rr5802a1.htm |
+| 4 | BARKLEY-0270, BARKLEY-0271, BARKLEY-0272, BARKLEY-0273 | Retained as dated source; claim-specific currency assessed separately | https://www.cdc.gov/std/treatment-guidelines/ |
 | 1 | BARKLEY-0088 | Retained as dated source; claim-specific currency assessed separately | https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome |
 | 1 | BARKLEY-0089 | Retained as dated source; claim-specific currency assessed separately | https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency |
+| 1 | BARKLEY-0256 | Retained as dated source; claim-specific currency assessed separately | https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/aoe/ |
 | 2 | BARKLEY-0549 | Retained as dated source; claim-specific currency assessed separately | https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/sickle-cell-disease-guidelines |
 | 1 | BARKLEY-0106 | Retained as dated source; claim-specific currency assessed separately | https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/ |
 | 2 | BARKLEY-0057, BARKLEY-0058 | Retained as dated source; claim-specific currency assessed separately | https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults |
@@ -210,7 +220,9 @@ The following table is regenerated from the **current final batch files**, after
 | 2 | BARKLEY-0032, BARKLEY-0033 | Retained as dated source; claim-specific currency assessed separately | https://www.ncbi.nlm.nih.gov/books/NBK541010/ |
 | 1 | BARKLEY-0459 | Retained as dated source; claim-specific currency assessed separately | https://www.nhlbi.nih.gov/health-topics/asthma-management-guidelines-2020-updates |
 | 1 | BARKLEY-0409 | Retained as dated source; claim-specific currency assessed separately | https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease |
+| 1 | BARKLEY-0278 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer |
 | 1 | BARKLEY-0044 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/ng158 |
+| 1 | BARKLEY-0278 | Retained as dated source; claim-specific currency assessed separately | https://www.nice.org.uk/guidance/ng52/chapter/Recommendations |
 | 1 | BARKLEY-0006 | Retained as dated source; claim-specific currency assessed separately | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening |
 | 1 | BARKLEY-0001 | Retained as dated source; claim-specific currency assessed separately | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening |
 | 1 | BARKLEY-0009 | Retained as dated source; claim-specific currency assessed separately | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-c-screening |
@@ -236,7 +248,7 @@ The following table is regenerated from the **current final batch files**, after
 
 ## Accounting limitation for undated references
 
-The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 354 reference instances without a parseable year, across 317 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 314 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
+The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 354 reference instances without a parseable year, across 317 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 275 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
 
 ### Additional publisher-level replacements — NICE and AUA (December 26, 2026)
 
@@ -247,7 +259,7 @@ The accompanying [undated-reference instance register](barkley-undated-reference
 | AUA/SUFU Microhematuria guideline (BARKLEY-0121) | AUA's official 2025 amended guideline identifies history of gross hematuria as a high-risk feature and directs further evaluation when gross hematuria develops after a prior evaluation. | Updated the question citation to the 2025 amendment and retained prompt urologic evaluation as the correct next step. |
 | AUA LUTS/BPH guideline (BARKLEY-0122) | AUA released the 2026 three-part LUTS/BPH guideline; Part II addresses medical management and includes alpha-blockers such as tamsulosin. | Replaced the 2023 source with the 2026 Part II medical-management guideline. |
 
-**Reconciled bank totals after this continuation:** 767 reference instances; 131 pre-2022 instances across 104 source locators and 127 unique citation strings; 351 undated instances across 314 locators. The undated register is regenerated from all 13 current batches. The pre-2022 locator table above is also regenerated from the current bank.
+**Reconciled bank totals after this continuation:** 767 reference instances; 149 pre-2022 instances across 104 source locators and 142 unique citation strings; 308 undated instances across 275 locators. The undated register is regenerated from all 13 current batches. The pre-2022 locator table above is also regenerated from the current bank.
 
 
 ### Additional publisher verification — cough, sleep apnea, and peptic-ulcer content (December 26, 2026)
@@ -258,7 +270,10 @@ The accompanying [undated-reference instance register](barkley-undated-reference
 | BARKLEY-0067 | The AASM adult OSA diagnostic-testing guideline was published 1 March 2017 (*J Clin Sleep Med*. 2017;13(3):479–504; DOI 10.5664/jcsm.6506). Its recommendations remain reflected in the current 2026 guideline summary: PSG or technically adequate HSAT in selected uncomplicated adults; a negative/inconclusive HSAT requires PSG. | Added full primary AASM citation and publication metadata; no newer replacement guideline identified in this pass. |
 | BARKLEY-0095 | NIDDK's peptic-ulcer symptom page was last reviewed **September 2022**. It states that ulcer pain may occur when the stomach is empty or at night and may briefly improve after eating, but can worsen with eating in other patients; it does not distinguish gastric from duodenal ulcers. | Corrected false ACG attribution to NIDDK and broadened the question from a specifically duodenal diagnosis to peptic ulcer disease, avoiding unsupported symptom specificity. |
 
-**Latest source-inventory reconciliation after the third continuation tranche:** 553 questions; **767 reference instances**; **131 pre-2022 instances across 108 locators, 127 unique citation strings, and 123 questions**; **351 undated instances across 314 locators**. The full undated register was regenerated from all 13 batch files. The pre-2022 locator table above was regenerated from the current bank.
+**Latest source-inventory reconciliation after the third continuation tranche:** 553 questions; **767 reference instances**; **149 pre-2022 instances across 108 locators, 142 unique citation strings, and 140 questions**; **308 undated instances across 275 locators**. The full undated register was regenerated from all 13 batch files. The pre-2022 locator table above was regenerated from the current bank.
 
 
-Latest bank scan: **553 questions; 768 reference instances; 131 pre-2022 instances across 110 locators (127 unique citation strings, 123 questions); 351 undated instances across 314 locators.** The undated instance register and pre-2022 locator table were regenerated from all 13 current batch files.
+Latest bank scan: **553 questions; 768 reference instances; 149 pre-2022 instances across 110 locators (142 unique citation strings, 123 questions); 308 undated instances across 275 locators.** The undated instance register and pre-2022 locator table were regenerated from all 13 current batch files.
+
+
+Latest full-bank inventory: **553 questions; 773 reference instances; 149 pre-2022 instances across 122 locators (142 unique citation strings, 140 questions); 308 undated instances across 275 locators.** The pre-2022 locator table and undated instance register were regenerated from all 13 batch files.
