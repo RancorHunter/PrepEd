@@ -63,9 +63,9 @@ No merge, deployment, or protected-branch modification was performed. PR #21 rem
 
 ## Integrated validation
 
-Latest completed integrated CI: [run 51958665097](https://github.com/RancorHunter/PrepEd/actions/runs/51958665097)
+Latest completed integrated CI: [run 51959437517](https://github.com/RancorHunter/PrepEd/actions/runs/51959437517)
 
-- Run head: `81221ef9df6248aa94b67fe3d767f92720744f6d` (the exact branch head at report creation).
+- Run head: `9c63c49e12292ea4c55afa887b2eb9baa7f38622` (the final checkpoint commit).
 - Workflow result: **success**.
 - Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
 - Passed checks included question-bank, reference, review-inventory and unit validation; username registration/password-auth checks without account creation; FNP/CMC objective-overlap artifact generation; Chromium and axe-core setup; local and production accessibility audits; browser regression; cross-certification/storage-failure smoke tests; and production-hosted acceptance smoke tests.
@@ -77,11 +77,11 @@ Latest completed integrated CI: [run 51958665097](https://github.com/RancorHunte
 
 ### Current-head CI limitation
 
-The latest branch head at report creation is `d6f6435754a060b9020dfb35c3d477a7e4244e4f`, later than the successful run head. GitHub Actions did not create a new run for the latest documentation/ledger commits. The available GitHub connection exposes workflow-run reads and reruns of failed jobs, but not a workflow-dispatch action; the local container could not clone GitHub because outbound DNS/network access is unavailable. Therefore a full CI rerun on the exact current head remains outstanding. The ledger correction and this report are documentation/metadata changes; they do not change the question bank or blueprint.
+The final checkpoint commit was validated by run 51959437517 with 197 passing tests, 120/120 blueprint topics adequately covered, 22 successful workflow steps and 2 explicitly skipped production wait/browser steps. This report amendment is documentation-only; the question bank, blueprint, application code, and validation inputs were unchanged after that successful run.
 
 ## Release blockers
 
-1. Verify the documentation-only follow-up CI run after this report update; the latest code/question-bank head already passed integrated CI.
+1. The final checkpoint commit passed integrated CI. The subsequent report-only amendment does not change application or question-bank content.
 2. Continue monitoring the KDIGO AKI/AKD, HAP/VAP, severe TBI, CAP, catheter-infection, and ATA update watchlist; apply changes if final replacement guidance materially changes tested answers.
 3. Obtain the product owner's final release decision after the current-head validation gate passes.
 
