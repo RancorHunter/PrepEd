@@ -353,3 +353,10 @@ A fresh scan of all 13 current batch files confirms **553 questions**, **779 ref
 |---|---|---|
 | BARKLEY-0146 — progestogen with menopausal estrogen therapy | ACOG Clinical Practice Guideline No. 13, published online October 15, 2026 (Obstet Gynecol. 2026;148(5):e345–e369; DOI 10.1097/AOG.0000000000006428), is the current ACOG menopause symptom guideline and explicitly recommends systemic estrogen with a progestogen for individuals with a uterus, or estrogen alone when endometrial protection is not needed. The Menopause Society's 2022 position statement directly states that women with an intact uterus using systemic estrogen should receive adequate progestogen for endometrial protection. | Replaced the undated ACOG FAQ citation with the current 2026 ACOG guideline and expanded the Menopause Society citation. The tested answer and rationale remain correct; no answer-key change. |
 
+
+
+### Inventory reconciliation after obstetric and menopause source corrections — December 26, 2026
+
+A fresh scan of all 13 current Barkley batch files confirms **553 questions**, **553 unique IDs**, and **781 reference instances**. Of those, **163 instances** contain a parseable pre-2022 year, spanning **133 source locators**, **154 distinct citation strings**, and **151 questions**. **279 reference instances** have no parseable year, spanning **254 source locators**; the undated instance register has been regenerated from the current question batches. Undated does not mean outdated or current: publisher date/current-status verification remains pending for these entries unless a separate question-level audit explicitly documents it.
+
+The obstetric/menopause source changes in this tranche did not change question wording, answer keys, or learning objectives. Question-level audit dispositions were updated for BARKLEY-0131, 0132, 0137, and 0146. The newest PR head after these edits has not yet produced a GitHub Actions run; the prior successful CI run on commit `0e595b99faf2dd53aafb09c1a3557f23e5f31028` does not validate these later edits. Release remains on HOLD pending latest-head CI and remaining source review.
