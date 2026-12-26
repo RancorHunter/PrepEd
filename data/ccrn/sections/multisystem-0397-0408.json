@@ -1,0 +1,792 @@
+{
+  "sectionId": "multisystem",
+  "sectionLabel": "Multisystem",
+  "targetQuestions": 96,
+  "completedQuestions": 24,
+  "questionRange": {
+    "start": 397,
+    "end": 408
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0397",
+      "number": 397,
+      "title": "ARDS prone positioning",
+      "stem": "A ventilated patient with severe ARDS remains hypoxemic despite lung-protective ventilation. Which intervention should be anticipated when not contraindicated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use prolonged prone positioning with a coordinated trained team."
+        },
+        {
+          "id": "B",
+          "text": "Increase tidal volume to normalize PaCO2."
+        },
+        {
+          "id": "C",
+          "text": "Use prolonged high-pressure recruitment maneuvers routinely."
+        },
+        {
+          "id": "D",
+          "text": "Remove PEEP to reduce intrathoracic pressure."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Prone positioning improves oxygenation and outcomes in selected severe ARDS patients.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "High tidal volumes increase ventilator-induced lung injury."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Routine prolonged high-pressure recruitment maneuvers are not recommended and may cause harm."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Removing PEEP can worsen alveolar collapse and hypoxemia."
+          }
+        ]
+      },
+      "clinicalPearl": "Prone positioning improves oxygenation and outcomes in selected severe ARDS patients.",
+      "references": [
+        {
+          "title": "ESICM ARDS guidelines",
+          "organization": "ESICM",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00134-023-07050-7"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "ards prone positioning",
+        "difficulty": "hard",
+        "clinicalJudgment": "ARDS prone positioning: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0398",
+      "number": 398,
+      "title": "ARDS plateau pressure",
+      "stem": "A patient with ARDS has plateau pressure 34 cm H2O on tidal volume near 6 mL/kg predicted body weight. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase tidal volume to improve ventilation."
+        },
+        {
+          "id": "B",
+          "text": "Assess driving pressure and compliance, then adjust ventilation to reduce plateau pressure toward the protective target."
+        },
+        {
+          "id": "C",
+          "text": "Remove all PEEP immediately."
+        },
+        {
+          "id": "D",
+          "text": "Increase respiratory rate without reassessing expiratory time."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Plateau pressure above 30 cm H2O increases ventilator-induced lung injury risk; reassess mechanics and optimize protective settings.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Increasing tidal volume can worsen volutrauma and raise plateau pressure."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Abrupt PEEP removal can cause derecruitment and hypoxemia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Rate changes require assessment of expiratory time, auto-PEEP, and acid-base status."
+          }
+        ]
+      },
+      "clinicalPearl": "Plateau pressure above 30 cm H2O increases ventilator-induced lung injury risk; reassess mechanics and optimize protective settings.",
+      "references": [
+        {
+          "title": "ARDS Network lower tidal volume ventilation trial",
+          "organization": "NEJM/ARDS Network",
+          "year": 2000,
+          "url": "https://doi.org/10.1056/NEJM200005043421801"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "ards plateau pressure",
+        "difficulty": "hard",
+        "clinicalJudgment": "ARDS plateau pressure: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0399",
+      "number": 399,
+      "title": "Dynamic hyperinflation and auto-PEEP",
+      "stem": "A patient with obstructive lung disease becomes hypotensive after ventilator adjustments. Expiratory flow does not return to baseline before the next breath. What should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Circuit disconnection causing loss of PEEP."
+        },
+        {
+          "id": "B",
+          "text": "Improved lung compliance."
+        },
+        {
+          "id": "C",
+          "text": "Dynamic hyperinflation with intrinsic PEEP impairing venous return."
+        },
+        {
+          "id": "D",
+          "text": "Acute decrease in airway resistance."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Incomplete exhalation causes air trapping, elevated intrathoracic pressure, and reduced venous return.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Circuit disconnection does not explain persistent expiratory flow and this hypotension pattern."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Improved compliance would not cause incomplete exhalation and dynamic trapping."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Reduced airway resistance generally facilitates expiration rather than causing gas trapping."
+          }
+        ]
+      },
+      "clinicalPearl": "Incomplete exhalation causes air trapping, elevated intrathoracic pressure, and reduced venous return.",
+      "references": [
+        {
+          "title": "Mechanical ventilation in obstructive lung disease",
+          "organization": "Critical Care",
+          "year": 2020,
+          "url": "https://doi.org/10.1186/s13054-020-2739-9"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "dynamic hyperinflation and auto-peep",
+        "difficulty": "hard",
+        "clinicalJudgment": "Dynamic hyperinflation and auto-PEEP: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0400",
+      "number": 400,
+      "title": "Ventilator-associated pneumonia prevention",
+      "stem": "A ventilated patient is stable and receiving enteral nutrition. Which intervention helps reduce ventilator-associated complications?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Keep the patient continuously supine."
+        },
+        {
+          "id": "B",
+          "text": "Change ventilator circuits on a fixed daily schedule."
+        },
+        {
+          "id": "C",
+          "text": "Avoid oral care to prevent aspiration of oral solution."
+        },
+        {
+          "id": "D",
+          "text": "Elevate the head of bed 30–45 degrees when appropriate and provide regular oral care."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Head-of-bed elevation and oral hygiene are standard prevention-bundle components, individualized to safety.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Supine positioning can increase aspiration risk when avoidable."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Routine circuit changes at fixed short intervals are not recommended unless soiled or malfunctioning."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Oral hygiene remains an important prevention measure when delivered with appropriate precautions."
+          }
+        ]
+      },
+      "clinicalPearl": "Head-of-bed elevation and oral hygiene are standard prevention-bundle components, individualized to safety.",
+      "references": [
+        {
+          "title": "Strategies to prevent ventilator-associated pneumonia: 2022 update",
+          "organization": "SHEA/IDSA/APIC",
+          "year": 2022,
+          "url": "https://doi.org/10.1017/ice.2022.88"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "ventilator-associated pneumonia prevention",
+        "difficulty": "hard",
+        "clinicalJudgment": "Ventilator-associated pneumonia prevention: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0401",
+      "number": 401,
+      "title": "Massive transfusion and hypocalcemia",
+      "stem": "During massive transfusion, a patient develops hypotension, prolonged QT, and perioral tingling. Ionized calcium is critically low. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Anticipate IV calcium replacement with repeat ionized calcium and ECG monitoring."
+        },
+        {
+          "id": "B",
+          "text": "Stop all blood products permanently."
+        },
+        {
+          "id": "C",
+          "text": "Give sodium bicarbonate as the sole treatment."
+        },
+        {
+          "id": "D",
+          "text": "Give a loop diuretic to increase calcium."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Citrate in transfused products binds calcium; significant hypocalcemia requires replacement and monitoring.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Life-saving transfusion should continue as clinically indicated while the complication is corrected."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Bicarbonate does not replace calcium and may worsen ionized hypocalcemia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A diuretic does not correct citrate-related calcium binding and may worsen instability."
+          }
+        ]
+      },
+      "clinicalPearl": "Citrate in transfused products binds calcium; significant hypocalcemia requires replacement and monitoring.",
+      "references": [
+        {
+          "title": "European guideline on management of major bleeding and coagulopathy following trauma",
+          "organization": "European Society of Anaesthesiology and Intensive Care",
+          "year": 2023,
+          "url": "https://doi.org/10.1097/EJA.0000000000001803"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "massive transfusion and hypocalcemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Massive transfusion and hypocalcemia: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0402",
+      "number": 402,
+      "title": "Massive transfusion and hypothermia",
+      "stem": "A patient with exsanguinating trauma receiving rapid blood products has a core temperature of 34.2°C. What is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue room-temperature transfusion to avoid delays."
+        },
+        {
+          "id": "B",
+          "text": "Use approved blood/fluid warming and active external warming while monitoring core temperature."
+        },
+        {
+          "id": "C",
+          "text": "Apply ice packs to reduce metabolic demand."
+        },
+        {
+          "id": "D",
+          "text": "Pause hemorrhage control until temperature normalizes."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Warming resuscitation fluids and the patient helps prevent the lethal triad while hemorrhage control continues.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Cold products can worsen hypothermia and coagulopathy."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Cooling worsens hypothermia and coagulation dysfunction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Hemorrhage control remains urgent; warming occurs concurrently."
+          }
+        ]
+      },
+      "clinicalPearl": "Warming resuscitation fluids and the patient helps prevent the lethal triad while hemorrhage control continues.",
+      "references": [
+        {
+          "title": "European guideline on management of major bleeding and coagulopathy following trauma",
+          "organization": "European Society of Anaesthesiology and Intensive Care",
+          "year": 2023,
+          "url": "https://doi.org/10.1097/EJA.0000000000001803"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "massive transfusion and hypothermia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Massive transfusion and hypothermia: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0403",
+      "number": 403,
+      "title": "Acute liver failure and hypoglycemia",
+      "stem": "A patient with acute liver failure becomes confused with asterixis. Glucose is 48 mg/dL and INR is rising. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Restrict carbohydrate intake to reduce hepatic workload."
+        },
+        {
+          "id": "B",
+          "text": "Administer a sedative and reassess later."
+        },
+        {
+          "id": "C",
+          "text": "Correct hypoglycemia promptly and escalate care for acute liver failure with encephalopathy."
+        },
+        {
+          "id": "D",
+          "text": "Wait for ammonia level before treating altered mental status."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Hypoglycemia is immediately dangerous; encephalopathy and coagulopathy require urgent specialist-level evaluation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Glucose restriction can worsen hypoglycemia; close glucose monitoring and support are essential."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Sedatives can obscure neurologic progression and complicate encephalopathy assessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treatment of hypoglycemia and clinical deterioration must not wait for ammonia testing."
+          }
+        ]
+      },
+      "clinicalPearl": "Hypoglycemia is immediately dangerous; encephalopathy and coagulopathy require urgent specialist-level evaluation.",
+      "references": [
+        {
+          "title": "Management of acute liver failure: update",
+          "organization": "AASLD",
+          "year": 2022,
+          "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute liver failure and hypoglycemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute liver failure and hypoglycemia: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0404",
+      "number": 404,
+      "title": "Pancreatitis and abdominal compartment syndrome",
+      "stem": "A patient with severe pancreatitis develops tense abdominal distention, rising ventilator pressures, oliguria, and hypotension. What complication should be suspected?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Uncomplicated ileus only."
+        },
+        {
+          "id": "B",
+          "text": "Improving intravascular volume status."
+        },
+        {
+          "id": "C",
+          "text": "Isolated acute tubular necrosis without abdominal contribution."
+        },
+        {
+          "id": "D",
+          "text": "Intra-abdominal hypertension progressing to abdominal compartment syndrome."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Increased intra-abdominal pressure can impair ventilation, renal perfusion, and venous return; urgent assessment is needed.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Ileus alone does not explain worsening respiratory mechanics, oliguria, and hemodynamic compromise."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "These findings indicate deterioration rather than improvement."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Renal injury may coexist, but abdominal pressure may be a systemic contributor."
+          }
+        ]
+      },
+      "clinicalPearl": "Increased intra-abdominal pressure can impair ventilation, renal perfusion, and venous return; urgent assessment is needed.",
+      "references": [
+        {
+          "title": "WSACS consensus definitions and clinical practice guidelines",
+          "organization": "WSACS",
+          "year": 2013,
+          "url": "https://doi.org/10.1007/s00134-013-2906-z"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "pancreatitis and abdominal compartment syndrome",
+        "difficulty": "hard",
+        "clinicalJudgment": "Pancreatitis and abdominal compartment syndrome: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0405",
+      "number": 405,
+      "title": "Acute kidney injury with hyperkalemic ECG changes",
+      "stem": "A patient with oliguric AKI has potassium 6.8 mmol/L, peaked T waves, and QRS widening. Which intervention should occur first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer IV calcium to stabilize the myocardium, then implement potassium-shifting and removal therapies."
+        },
+        {
+          "id": "B",
+          "text": "Give an oral potassium binder as the only immediate intervention."
+        },
+        {
+          "id": "C",
+          "text": "Administer IV potassium replacement."
+        },
+        {
+          "id": "D",
+          "text": "Wait for repeat potassium before responding to ECG changes."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "IV calcium stabilizes cardiac membranes immediately but does not lower potassium; follow with shifting and definitive removal.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral binders act too slowly to stabilize an electrically unstable myocardium."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Additional potassium can worsen life-threatening hyperkalemia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "ECG changes with severe hyperkalemia require immediate treatment; do not delay."
+          }
+        ]
+      },
+      "clinicalPearl": "IV calcium stabilizes cardiac membranes immediately but does not lower potassium; follow with shifting and definitive removal.",
+      "references": [
+        {
+          "title": "KDIGO Controversies Conference: Acute hyperkalemia",
+          "organization": "KDIGO",
+          "year": 2020,
+          "url": "https://doi.org/10.1093/ckj/sfaa098"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute kidney injury with hyperkalemic ecg changes",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute kidney injury with hyperkalemic ECG changes: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0406",
+      "number": 406,
+      "title": "Tumor lysis syndrome and acute kidney injury",
+      "stem": "A patient receiving induction chemotherapy develops hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia, and rising creatinine. What is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Restrict all fluids to prevent tumor lysis."
+        },
+        {
+          "id": "B",
+          "text": "Initiate urgent tumor lysis management with close electrolyte and renal monitoring and prescribed hydration; escalate for refractory abnormalities."
+        },
+        {
+          "id": "C",
+          "text": "Replace calcium routinely despite asymptomatic hypocalcemia."
+        },
+        {
+          "id": "D",
+          "text": "Administer potassium-containing maintenance fluids."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Tumor lysis requires prompt supportive care, frequent monitoring, urate-lowering therapy as indicated, and escalation for complications.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Fluid restriction can worsen uric acid and calcium-phosphate precipitation when hydration is appropriate."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Asymptomatic hypocalcemia is generally not routinely corrected because calcium may promote calcium-phosphate precipitation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Potassium-containing fluids can worsen hyperkalemia."
+          }
+        ]
+      },
+      "clinicalPearl": "Tumor lysis requires prompt supportive care, frequent monitoring, urate-lowering therapy as indicated, and escalation for complications.",
+      "references": [
+        {
+          "title": "The management of tumor lysis syndrome in adults and children",
+          "organization": "British Journal of Haematology",
+          "year": 2015,
+          "url": "https://doi.org/10.1111/bjh.13403"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "tumor lysis syndrome and acute kidney injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Tumor lysis syndrome and acute kidney injury: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0407",
+      "number": 407,
+      "title": "Adrenal crisis in critical illness",
+      "stem": "A patient with chronic glucocorticoid exposure develops refractory hypotension, vomiting, hyponatremia, hyperkalemia, and hypoglycemia during infection. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Withhold steroids until cortisol testing is complete."
+        },
+        {
+          "id": "B",
+          "text": "Give potassium and restrict sodium."
+        },
+        {
+          "id": "C",
+          "text": "Treat as isolated septic shock without considering adrenal insufficiency."
+        },
+        {
+          "id": "D",
+          "text": "Urgent IV hydrocortisone and isotonic fluids, with glucose and electrolyte management."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Adrenal crisis is life-threatening; give stress-dose glucocorticoid and fluids promptly while treating the precipitant.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "In suspected adrenal crisis, treatment should not be delayed for confirmatory testing."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Potassium is already elevated and sodium restriction worsens volume depletion."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Sepsis may trigger adrenal crisis, which requires immediate glucocorticoid and fluid treatment."
+          }
+        ]
+      },
+      "clinicalPearl": "Adrenal crisis is life-threatening; give stress-dose glucocorticoid and fluids promptly while treating the precipitant.",
+      "references": [
+        {
+          "title": "Endocrine Society guideline: primary adrenal insufficiency",
+          "organization": "Endocrine Society",
+          "year": 2016,
+          "url": "https://doi.org/10.1210/jc.2015-1710"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "adrenal crisis in critical illness",
+        "difficulty": "hard",
+        "clinicalJudgment": "Adrenal crisis in critical illness: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0408",
+      "number": 408,
+      "title": "Severe hypothermia and dysrhythmia risk",
+      "stem": "A patient found outdoors has core temperature 28°C, bradycardia, and altered mental status. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Encourage vigorous active limb movement to generate heat."
+        },
+        {
+          "id": "B",
+          "text": "Handle gently, prevent further heat loss, initiate controlled rewarming, and continuously monitor cardiac rhythm."
+        },
+        {
+          "id": "C",
+          "text": "Apply direct high-heat sources to extremities."
+        },
+        {
+          "id": "D",
+          "text": "Administer cold IV fluids to reduce shivering."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Severe hypothermia requires gentle handling, insulation, controlled rewarming, and continuous ECG monitoring.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Vigorous movement can precipitate afterdrop and dysrhythmias in severe hypothermia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Direct intense heat can cause burns and peripheral vasodilation with afterdrop."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Cold fluids worsen hypothermia; warmed fluids may be used when indicated."
+          }
+        ]
+      },
+      "clinicalPearl": "Severe hypothermia requires gentle handling, insulation, controlled rewarming, and continuous ECG monitoring.",
+      "references": [
+        {
+          "title": "Wilderness Medical Society accidental hypothermia guideline update",
+          "organization": "Wilderness Medical Society",
+          "year": 2019,
+          "url": "https://doi.org/10.1016/j.wem.2019.10.002"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "severe hypothermia and dysrhythmia risk",
+        "difficulty": "hard",
+        "clinicalJudgment": "Severe hypothermia and dysrhythmia risk: recognize instability, prioritize safe intervention, and reassess response to treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
