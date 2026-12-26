@@ -40,7 +40,7 @@ All six blueprint domains have completed item-by-item clinical/editorial review 
 
 ### Full-bank duplicate and near-duplicate review
 
-The 600-item editorial review is complete across all six domains. The CCRN validator checks exact duplicate titles and stems and flags near-duplicate stems at token-Jaccard similarity ≥0.78; the completed review found no unresolved exact-title/stem duplicates or high-similarity duplicate stems. Related concepts remain intentionally represented when the decision, context, or learning objective differs. The cardiovascular overlap clusters listed in the initial pass were resolved through the documented revisions below.
+The 600-item editorial review is complete across all six domains. The CCRN validator checks exact duplicate titles and stems and flags near-duplicate stems at token-Jaccard similarity ≥0.78; the completed review found no unresolved exact-title/stem duplicates or high-similarity duplicate stems. Related concepts remain intentionally represented when the decision, context, or learning objective differs. The two fat-embolism items were explicitly differentiated: `0379` tests recognition of the delayed clinical syndrome, while `0422` tests supportive management of progressive respiratory failure. The duplicate title and near-duplicate decision were removed. The cardiovascular overlap clusters listed in the initial pass were resolved through the documented revisions below.
 
 ## Reference-source identity audit
 

@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "bank": "CCRN Adult Direct Care",
   "branch": "feat/aacn-ccrn-adult-foundation",
-  "bankBlobSha": "8c55aca9e40844c43cd5484c09f867eed8576798",
+  "bankBlobSha": "43fb5809574c8ea3d80ca88e7eb76483a056a763",
   "asOf": "2026-12-26",
   "questionCount": 600,
   "phases": [
@@ -10191,10 +10191,10 @@
       "questionId": "CCRN-ADULT-0422",
       "domain": "multisystem",
       "clinicalEditorialReview": "complete",
-      "clinicalReviewOutcome": "not_started",
+      "clinicalReviewOutcome": "revised_and_rechecked",
       "referenceClaimReview": "complete",
       "reviewDate": "2026-12-26",
-      "evidenceNote": "Evidence-reviewed — 2026 AHA/ACC acute PE guideline supports therapeutic anticoagulation and close monitoring for hemodynamically stable patients with RV dysfunction/biomarker elevation; routine systemic thrombolysis is not indicated solely for RV strain.",
+      "evidenceNote": "Evidence-reviewed — Revised to test supportive management of established fat embolism syndrome with respiratory failure, distinct from 0379's diagnostic-recognition objective. The 2026 FES review supports supportive respiratory/hemodynamic care; no specific anticoagulant, thrombolytic, or steroid therapy is established.",
       "references": [
         {
           "url": "https://pubmed.ncbi.nlm.nih.gov/42375760/",
@@ -15265,19 +15265,20 @@
     }
   ],
   "reviewedQuestionCount": 150,
-  "referenceInstanceCount": 741,
+  "referenceInstanceCount": 735,
   "uniqueReferenceSourceCount": 78,
   "lastUpdated": "2026-12-26",
-  "uniqueReferenceUrlCount": 342,
+  "uniqueReferenceUrlCount": 338,
   "reviewSummary": {
     "questionsReviewed": 600,
     "questionsPending": 0,
-    "referenceInstances": 741,
-    "uniqueReferenceUrls": 342,
-    "olderReferenceInstancesBefore2022": 140,
-    "olderReferenceInstancesBefore2020": 83,
+    "referenceInstances": 735,
+    "uniqueReferenceUrls": 338,
+    "olderReferenceInstancesBefore2022": 138,
+    "olderReferenceInstancesBefore2020": 82,
     "directlyRecheckedQuestions": 36,
     "directlyRecheckedReferenceInstances": 48,
-    "note": "All 600 items have a question-level evidence-review outcome. Existing item-level reviews are preserved from the tracker and earlier structured ledger; the final 36 questions and all current references on those items were directly rechecked in this pass. Older sources were retained only where their guidance remains current or foundational; the 2009 IDSA catheter-infection guideline remains the official guideline while its update is in progress."
+    "note": "All 600 items have a question-level evidence-review outcome. Existing item-level reviews are preserved from the tracker and earlier structured ledger; the final 36 questions and all current references on those items were directly rechecked in this pass. Older sources were retained only where their guidance remains current or foundational; the 2009 IDSA catheter-infection guideline remains the official guideline while its update is in progress.",
+    "additionalDuplicateResolution": "CCRN-ADULT-0379 retains FES recognition; CCRN-ADULT-0422 now tests supportive management of progressive respiratory failure."
   }
 }

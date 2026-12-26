@@ -7591,12 +7591,6 @@
           "organization": "British Thoracic Society",
           "year": 2023,
           "url": "https://doi.org/10.1136/thorax-2022-219371"
-        },
-        {
-          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
-          "organization": "British Thoracic Society",
-          "year": 2023,
-          "url": "https://doi.org/10.1136/thorax-2022-219371"
         }
       ],
       "taxonomy": {
@@ -18211,7 +18205,7 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "AKI recognition and nephrotoxin stewardship",
         "difficulty": "hard",
-        "clinicalJudgment": "Reduce medication-associated kidney injury through timely medication review",
+        "clinicalJudgment": "Recognize evolving medication-associated AKI and prioritize nephrotoxin stewardship, renal dose adjustment, and individualized volume/perfusion assessment.",
         "learningObjective": "Identify evolving AKI after nephrotoxic medication exposure and reduce additional injury through prompt prescriber notification, medication reconciliation, renal dose adjustment, volume assessment, and urine-output/creatinine trending."
       },
       "examMappings": {
@@ -28975,45 +28969,45 @@
     {
       "questionId": "CCRN-ADULT-0422",
       "number": 422,
-      "title": "Fat embolism syndrome after long-bone fracture",
-      "stem": "Thirty-six hours after fixation of a femoral shaft fracture, a patient develops acute hypoxemia, confusion, fever, thrombocytopenia, and a new petechial rash over the upper chest and conjunctivae. Which complication is most likely?",
+      "title": "Supportive management of fat embolism syndrome with respiratory failure",
+      "stem": "Thirty-six hours after fixation of a femoral shaft fracture, a patient with suspected fat embolism syndrome has worsening hypoxemia despite supplemental oxygen and increasing work of breathing. The patient is confused and has a petechial rash. Which management approach should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Acute thrombotic pulmonary embolism"
+          "text": "Start full-dose anticoagulation to dissolve the embolized fat."
         },
         {
           "id": "B",
-          "text": "Fat embolism syndrome"
+          "text": "Provide supportive critical-care management, including oxygenation/ventilation and hemodynamic support; use lung-protective ventilation if intubation is required."
         },
         {
           "id": "C",
-          "text": "Aspiration pneumonia"
+          "text": "Administer systemic thrombolysis as for massive thrombotic pulmonary embolism."
         },
         {
           "id": "D",
-          "text": "Septic shock from the surgical wound"
+          "text": "Give high-dose corticosteroids as definitive therapy and defer ventilatory support."
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Fat embolism syndrome typically develops 24–72 hours after long-bone or pelvic fracture and is characterized by respiratory compromise, neurologic changes, and petechial rash. Thrombocytopenia and anemia may also occur. Management is primarily supportive, including oxygenation/ventilation and hemodynamic support, with ongoing fracture stabilization and evaluation for other causes of deterioration.",
+        "correctAnswer": "Fat embolism syndrome has no established specific reversal therapy; management is supportive. Escalate oxygenation and ventilation as needed, use lung-protective ventilation if intubated, support hemodynamics, and continue fracture stabilization and evaluation for other causes of deterioration. Routine therapeutic anticoagulation or thrombolysis is not indicated solely for fat embolism syndrome.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Thrombotic PE can cause hypoxemia and RV strain but does not classically produce the delayed triad of respiratory distress, neurologic changes, and petechial rash after long-bone fracture."
+            "whyIncorrect": "Anticoagulation does not dissolve fat microemboli and is not routine FES treatment; use anticoagulation only for a separate established indication such as concomitant thrombotic venous thromboembolism."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Aspiration pneumonia may cause hypoxemia and fever but does not explain the characteristic petechial rash and timing after long-bone fracture."
+            "whyIncorrect": "Thrombolysis treats selected thrombotic pulmonary emboli, not fat embolism syndrome, and may cause serious bleeding."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Sepsis is possible after surgery but the timing and triad strongly support fat embolism syndrome; evaluate for infection if other findings suggest it."
+            "whyIncorrect": "Corticosteroids have not been established as definitive treatment for FES and must not delay oxygenation, ventilation, or hemodynamic support."
           }
         ]
       },
-      "clinicalPearl": "After long-bone fracture, new hypoxemia, neurologic change, and petechiae within 24–72 hours should raise concern for fat embolism syndrome; treatment is supportive.",
+      "clinicalPearl": "Fat embolism syndrome is treated supportively; prioritize oxygenation/ventilation, hemodynamic support, and fracture stabilization rather than routine anticoagulation or thrombolysis.",
       "references": [
         {
           "title": "Advances and Uncertainties in Fat Embolism Syndrome: A Review",
@@ -29024,10 +29018,10 @@
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "Fat embolism syndrome after long-bone fracture",
+        "subtopic": "Supportive management of fat embolism syndrome with respiratory failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize delayed multisystem respiratory and neurologic deterioration after long-bone trauma",
-        "learningObjective": "Recognize fat embolism syndrome from delayed hypoxemia, neurologic change, and petechiae after long-bone fracture and prioritize supportive respiratory and hemodynamic care."
+        "clinicalJudgment": "Prioritize supportive respiratory and hemodynamic management for fat embolism syndrome with progressive hypoxemia rather than treating it as thrombotic pulmonary embolism.",
+        "learningObjective": "Manage respiratory deterioration from fat embolism syndrome by escalating oxygenation/ventilation, supporting hemodynamics, maintaining fracture stabilization, and avoiding unindicated anticoagulation or thrombolysis."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -31833,7 +31827,7 @@
         "subjectId": "multisystem",
         "subtopic": "CRRT circuit clotting and bleeding risk",
         "difficulty": "hard",
-        "clinicalJudgment": "Manage CRRT circuit clotting when systemic anticoagulation is unsafe",
+        "clinicalJudgment": "Troubleshoot recurrent CRRT circuit clotting while balancing access and circuit factors against active bleeding risk and the safest anticoagulation strategy.",
         "learningObjective": "Assess vascular access, circuit flow, and filtration fraction when CRRT repeatedly clots; in active bleeding and thrombocytopenia, coordinate regional citrate or anticoagulation-free strategies rather than reflexively starting systemic heparin."
       },
       "examMappings": {
