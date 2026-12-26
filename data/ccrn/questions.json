@@ -264,12 +264,6 @@
       "clinicalPearl": "Treat the patient's hemodynamic stability, not the monitor appearance alone: unstable tachycardia with a pulse generally requires synchronized cardioversion.",
       "references": [
         {
-          "title": "2023 AHA Focused Update on Adult Advanced Cardiovascular Life Support",
-          "organization": "American Heart Association",
-          "year": 2023,
-          "url": "https://doi.org/10.1161/CIR.0000000000001194"
-        },
-        {
           "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
           "organization": "American Heart Association",
           "year": 2025,
@@ -337,12 +331,6 @@
       "clinicalPearl": "For VF/pulseless VT, minimize peri-shock pauses: shock promptly, then resume compressions without waiting for an immediate post-shock rhythm check.",
       "references": [
         {
-          "title": "2023 AHA Focused Update on Adult Advanced Cardiovascular Life Support",
-          "organization": "American Heart Association",
-          "year": 2023,
-          "url": "https://doi.org/10.1161/CIR.0000000000001194"
-        },
-        {
           "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
           "organization": "American Heart Association",
           "year": 2025,
@@ -409,12 +397,6 @@
       },
       "clinicalPearl": "Treat symptomatic bradycardia with poor perfusion urgently; if atropine is ineffective, prepare pacing and escalate rather than waiting for spontaneous resolution.",
       "references": [
-        {
-          "title": "2023 AHA Focused Update on Adult Advanced Cardiovascular Life Support",
-          "organization": "American Heart Association",
-          "year": 2023,
-          "url": "https://doi.org/10.1161/CIR.0000000000001194"
-        },
         {
           "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
           "organization": "American Heart Association",
@@ -2731,49 +2713,49 @@
     {
       "questionId": "CCRN-ADULT-0040",
       "number": 40,
-      "title": "Atrial fibrillation with rapid ventricular response and shock",
-      "stem": "A patient with persistent atrial fibrillation develops a ventricular rate of 180/min, chest pressure, cool extremities, and a blood pressure of 76/42 mm Hg. The patient is awake but increasingly restless. What is the priority intervention?",
+      "title": "Elective cardioversion planning for atrial fibrillation of uncertain duration",
+      "stem": "A hemodynamically stable patient has persistent atrial fibrillation of uncertain duration, likely more than 48 hours. The cardiology team is considering elective cardioversion. The patient has not been receiving therapeutic anticoagulation. Which plan best reduces pericardioversion thromboembolic risk?",
       "options": [
         {
           "id": "A",
-          "text": "Prepare for immediate synchronized cardioversion because the tachyarrhythmia is causing hemodynamic instability"
+          "text": "Proceed with cardioversion immediately because the patient is currently stable"
         },
         {
           "id": "B",
-          "text": "Give oral rate-control medication and reassess in one hour"
+          "text": "Administer aspirin alone and proceed without further assessment"
         },
         {
           "id": "C",
-          "text": "Attempt vagal maneuvers as definitive treatment"
+          "text": "Establish therapeutic anticoagulation for at least 3 weeks or use imaging to exclude intracardiac thrombus before elective cardioversion, then continue anticoagulation for at least 4 weeks afterward"
         },
         {
           "id": "D",
-          "text": "Delay intervention until anticoagulation has been therapeutic for several weeks"
+          "text": "Defer all anticoagulation until 30 days after cardioversion"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Hypotension, ischemic symptoms, and impaired perfusion indicate unstable AF with rapid ventricular response. Immediate synchronized cardioversion is indicated when the arrhythmia is causing instability. Anticoagulation considerations remain important but must not delay emergency stabilization.",
+        "correctAnswer": "For atrial fibrillation lasting at least 48 hours or of uncertain duration, elective cardioversion should be preceded by at least 3 weeks of uninterrupted therapeutic anticoagulation or imaging to exclude intracardiac thrombus. Therapeutic anticoagulation should be established before cardioversion and continued for at least 4 weeks afterward. This applies to electrical and pharmacologic cardioversion. If the patient becomes hemodynamically unstable because of AF, emergency cardioversion should not be delayed for this elective pathway; anticoagulation is addressed concurrently as appropriate.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "Oral medication has an inadequate onset for shock and delays definitive treatment."
+            "optionId": "A",
+            "whyIncorrect": "Hemodynamic stability permits a deliberate thromboembolism-prevention strategy; immediate elective cardioversion without anticoagulation or thrombus-excluding imaging is unsafe when AF duration is at least 48 hours or uncertain."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Vagal maneuvers are not reliable definitive therapy for AF and are inappropriate as a delay in an unstable patient."
+            "optionId": "B",
+            "whyIncorrect": "Aspirin is not an adequate substitute for therapeutic anticoagulation or imaging to exclude atrial thrombus before elective cardioversion."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "The need for emergency cardioversion is driven by instability; anticoagulation and thromboembolic-risk management are addressed concurrently as clinically appropriate."
+            "whyIncorrect": "Anticoagulation must be established before cardioversion and continued afterward; waiting until after the procedure leaves the patient exposed to pericardioversion thromboembolism."
           }
         ]
       },
-      "clinicalPearl": "Treat the unstable patient, not the monitor number: AF with shock or ischemia requires urgent synchronized cardioversion.",
+      "clinicalPearl": "For AF lasting at least 48 hours or of uncertain duration, use 3 weeks of therapeutic anticoagulation or imaging to exclude intracardiac thrombus before elective cardioversion; continue anticoagulation for at least 4 weeks afterward.",
       "references": [
         {
           "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
-          "organization": "ACC/AHA/ACCP/HRS",
+          "organization": "American College of Cardiology/American Heart Association/ACCP/Heart Rhythm Society",
           "year": 2023,
           "url": "https://doi.org/10.1161/CIR.0000000000001193"
         }
@@ -2782,8 +2764,8 @@
         "subjectId": "cardiovascular",
         "subtopic": "Atrial fibrillation",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize atrial fibrillation causing hemodynamic instability and prioritize synchronized cardioversion.",
-        "learningObjective": "Identify atrial fibrillation with rapid ventricular response as the cause of shock and prepare for immediate synchronized cardioversion."
+        "clinicalJudgment": "Apply thromboembolism prevention to elective rhythm conversion",
+        "learningObjective": "Select guideline-directed anticoagulation or imaging before elective cardioversion for stable atrial fibrillation lasting at least 48 hours or of uncertain duration, and continue anticoagulation afterward."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -3364,59 +3346,59 @@
     {
       "questionId": "CCRN-ADULT-0049",
       "number": 49,
-      "title": "Acute right ventricular infarction and preload dependence",
-      "stem": "A patient with an inferior STEMI becomes hypotensive after sublingual nitroglycerin. The lungs remain clear, jugular venous pressure is elevated, and right-sided ECG leads show ST elevation. Which interpretation best guides the immediate nursing response?",
+      "title": "Posterior myocardial infarction with nondiagnostic standard leads",
+      "stem": "A patient has persistent ischemic chest discomfort. The 12-lead ECG shows horizontal ST depression in V1–V3 with relatively tall R waves and upright T waves, but no diagnostic ST elevation in the standard leads. The patient remains hemodynamically stable. Which action best addresses the possibility of posterior myocardial infarction?",
       "options": [
         {
           "id": "A",
-          "text": "Acute RV infarction with preload-sensitive output; stop further nitrate administration and urgently escalate for hemodynamic assessment"
+          "text": "Dismiss the ECG because ST elevation is absent from the standard 12 leads"
         },
         {
           "id": "B",
-          "text": "Acute LV failure requiring routine aggressive diuresis"
+          "text": "Obtain posterior leads V7–V9 promptly and escalate for possible posterior STEMI and reperfusion evaluation"
         },
         {
           "id": "C",
-          "text": "Distributive shock unrelated to the infarction"
+          "text": "Administer a thrombolytic before obtaining additional ECG information"
         },
         {
           "id": "D",
-          "text": "A benign vagal response that requires no reassessment"
+          "text": "Wait for the next scheduled troponin result before repeating the ECG"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "The combination of inferior STEMI, right-sided ST elevation, elevated JVP, clear lungs, and hypotension after preload reduction is characteristic of RV infarction. RV output and LV filling may be highly preload dependent. Avoid further preload-reducing agents such as nitrates in this setting, reassess perfusion, and escalate for individualized fluid and reperfusion management.",
+        "correctAnswer": "Posterior infarction may be electrically concealed on a standard 12-lead ECG. Horizontal ST depression in V1–V3 with relatively tall R waves and upright T waves can represent reciprocal changes from posterior injury. Obtain posterior leads V7–V9 promptly, compare serial ECGs, and activate the appropriate acute coronary/reperfusion pathway when posterior ST elevation or other evidence confirms the diagnosis.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "The presentation is not typical of isolated LV congestion; the lungs are clear and right-sided findings predominate."
+            "optionId": "A",
+            "whyIncorrect": "A standard 12-lead ECG can miss posterior injury; reciprocal anterior ST depression should prompt posterior-lead assessment when the clinical presentation is consistent."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "The right-sided ECG findings, elevated JVP, clear lungs, and hypotension after nitrate administration point to RV ischemic injury; they are not explained by an unrelated distributive process."
+            "whyIncorrect": "Thrombolytic treatment should not be initiated solely from an incomplete or equivocal tracing without the required diagnostic and contraindication assessment."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "A benign vagal response does not explain the right-sided ST elevation, elevated JVP, and nitrate-associated hypotension; the patient requires ongoing perfusion assessment and urgent management of suspected RV infarction."
+            "whyIncorrect": "Persistent ischemic symptoms and a suspicious ECG require prompt additional leads and escalation rather than waiting for a scheduled biomarker."
           }
         ]
       },
-      "clinicalPearl": "In suspected RV infarction, hypotension with elevated JVP and clear lungs should prompt caution with nitrates and diuretics.",
+      "clinicalPearl": "Posterior MI may present as reciprocal ST depression in V1–V3 with tall R waves; obtain V7–V9 when the clinical picture suggests posterior injury.",
       "references": [
         {
           "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
-          "organization": "ACC/AHA",
+          "organization": "American College of Cardiology/American Heart Association",
           "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+          "url": "https://doi.org/10.1016/j.jacc.2024.11.009"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
         "subtopic": "Acute right ventricular infarction and preload dependence",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute cardiovascular deterioration.",
-        "learningObjective": "Recognize right-ventricular infarction from inferior STEMI with right-sided ST elevation, elevated JVP, clear lungs, and hypotension after nitrate exposure; avoid further nitrates and escalate for hemodynamic assessment."
+        "clinicalJudgment": "Recognize an ECG pattern that may conceal posterior coronary occlusion",
+        "learningObjective": "Recognize possible posterior myocardial infarction from reciprocal anterior ECG changes and obtain posterior leads promptly to guide reperfusion escalation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -4058,59 +4040,59 @@
     {
       "questionId": "CCRN-ADULT-0059",
       "number": 59,
-      "title": "Pacemaker failure to capture with symptomatic bradycardia",
-      "stem": "A patient with a permanent pacemaker becomes dizzy and hypotensive. The monitor shows pacing spikes that are not consistently followed by QRS complexes. Which problem is most likely?",
+      "title": "Permanent pacemaker failure to pace",
+      "stem": "A pacemaker-dependent patient becomes dizzy and hypotensive. Telemetry shows a slow ventricular escape rhythm, but no pacing spikes are present despite the programmed lower rate being above the observed heart rate. Which device malfunction should the nurse suspect?",
       "options": [
         {
           "id": "A",
-          "text": "Failure to sense, characterized by inappropriate pacing despite intrinsic depolarization"
+          "text": "Failure to capture, because pacing spikes are not followed by QRS complexes"
         },
         {
           "id": "B",
-          "text": "Normal pacemaker behavior during sleep"
+          "text": "Failure to sense, because the device is pacing during intrinsic QRS complexes"
         },
         {
           "id": "C",
-          "text": "Atrial fibrillation with controlled ventricular response"
+          "text": "Failure to pace (failure to output), requiring immediate assessment of perfusion, device status, and backup pacing readiness"
         },
         {
           "id": "D",
-          "text": "Failure to capture, requiring immediate assessment of perfusion, device function, and reversible causes"
+          "text": "Normal demand pacing, because the patient's intrinsic rate is below the programmed lower rate"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "A pacing spike not followed by the expected depolarization indicates failure to capture. In a symptomatic hypotensive patient, immediately assess perfusion, verify leads and connections when relevant, obtain urgent clinical/device support, and prepare temporary pacing or other stabilization as directed. Electrolyte abnormalities, ischemia, lead displacement, and generator problems are among possible causes.",
+        "correctAnswer": "Failure to pace occurs when the pacemaker does not deliver an expected pacing stimulus. In a pacemaker-dependent patient with symptomatic bradycardia and hypotension, immediately assess pulse and perfusion, check accessible connections and device indicators without delaying escalation, notify the device/cardiology team, and prepare external pacing and emergency support. Causes may include generator or battery failure, lead problems, programming issues, or oversensing that inhibits output.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Failure to sense typically produces pacing spikes at inappropriate times because intrinsic activity is not detected; it does not define absent depolarization after a spike."
+            "whyIncorrect": "Failure to capture is identified by pacing spikes that are not followed by the expected depolarization; this tracing has no pacing spikes."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "This is not normal when pacing is not followed by capture and the patient is symptomatic."
+            "whyIncorrect": "Failure to sense produces inappropriate pacing despite intrinsic depolarization; the described tracing instead shows absent expected output."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Atrial fibrillation does not explain pacing spikes without subsequent QRS complexes."
+            "optionId": "D",
+            "whyIncorrect": "Demand pacing should deliver a stimulus when the intrinsic rate falls below the programmed lower rate; absent pacing spikes with symptomatic bradycardia is abnormal."
           }
         ]
       },
-      "clinicalPearl": "Differentiate pacemaker malfunction: failure to capture means a pacing stimulus does not produce depolarization.",
+      "clinicalPearl": "No expected pacing spike in a pacemaker-dependent patient with bradycardia suggests failure to pace; assess perfusion and prepare backup pacing while urgently escalating for device evaluation.",
       "references": [
         {
-          "title": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Advanced Life Support",
+          "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
           "organization": "American Heart Association",
           "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001376"
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
         "subtopic": "Pacemaker failure to capture with symptomatic bradycardia",
         "difficulty": "hard",
-        "clinicalJudgment": "Differentiate pacemaker failure to capture from other device malfunctions and prioritize perfusion restoration.",
-        "learningObjective": "Identify pacemaker failure to capture from pacing spikes without QRS complexes and hypotension; escalate for perfusion assessment and urgent device evaluation."
+        "clinicalJudgment": "Differentiate pacemaker output failure from sensing and capture problems",
+        "learningObjective": "Recognize failure to pace from absent expected pacing stimuli in a pacemaker-dependent patient and prioritize perfusion assessment, backup pacing readiness, and device evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -4411,52 +4393,46 @@
     {
       "questionId": "CCRN-ADULT-0064",
       "number": 64,
-      "title": "Acute severe mitral regurgitation from papillary muscle dysfunction",
-      "stem": "A patient with acute MI develops sudden pulmonary edema and hypotension. A new apical holosystolic murmur is present, and echocardiography shows severe mitral regurgitation with a flail leaflet. Which response is most appropriate?",
+      "title": "Acute coronary obstruction after transcatheter aortic valve replacement",
+      "stem": "Immediately after transcatheter aortic valve replacement, a patient develops abrupt hypotension, new ST-segment elevation, ventricular ectopy, and rapidly worsening left ventricular function. Which procedural complication should the nurse suspect first?",
       "options": [
         {
           "id": "A",
-          "text": "Treat as uncomplicated chronic mitral regurgitation and arrange outpatient follow-up"
+          "text": "Expected transient conduction delay without hemodynamic consequence"
         },
         {
           "id": "B",
-          "text": "Escalate immediately for acute mechanical-complication management and urgent cardiac surgical/interventional evaluation"
+          "text": "Acute coronary ostial obstruction related to valve deployment"
         },
         {
           "id": "C",
-          "text": "Administer routine fluid loading as definitive therapy"
+          "text": "Chronic prosthesis-patient mismatch presenting immediately after deployment"
         },
         {
           "id": "D",
-          "text": "Delay specialist consultation until the pulmonary edema resolves"
+          "text": "Routine post-anesthesia hypotension that requires no urgent assessment"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Acute severe mitral regurgitation after MI, particularly with a flail leaflet suggesting papillary muscle rupture or dysfunction, can rapidly cause pulmonary edema and cardiogenic shock. Immediate multidisciplinary escalation and urgent definitive evaluation are essential. Support oxygenation and perfusion while avoiding delays for routine outpatient pathways.",
+        "correctAnswer": "Acute coronary obstruction is a rare but life-threatening complication of TAVR. It can present immediately with hypotension, ischemic ECG changes, ventricular arrhythmias, and cardiac arrest. The nurse should activate the structural-heart/interventional response immediately, support perfusion, maintain continuous ECG monitoring, and prepare for urgent coronary angiography and revascularization as directed.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Acute severe MR with shock is a life-threatening mechanical complication, not a stable chronic valvular condition."
+            "whyIncorrect": "Conduction abnormalities can occur after TAVR, but they do not explain the combination of acute ischemic ST changes, ventricular ectopy, and worsening LV function."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Routine fluid loading may worsen pulmonary edema and does not correct the acute valve lesion."
+            "whyIncorrect": "Prosthesis-patient mismatch is not the best explanation for abrupt ischemia and shock immediately after deployment."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Waiting for pulmonary edema to resolve delays definitive management of the underlying mechanical catastrophe."
+            "whyIncorrect": "Hypotension with new ischemic ECG changes and ventricular arrhythmia is not routine post-anesthesia hypotension; a catastrophic procedural complication must be excluded."
           }
         ]
       },
-      "clinicalPearl": "New pulmonary edema and shock after MI with acute severe MR should trigger immediate mechanical-complication escalation.",
+      "clinicalPearl": "Abrupt hypotension, ST elevation, and ventricular arrhythmias immediately after TAVR should raise concern for acute coronary obstruction and trigger immediate interventional escalation.",
       "references": [
-        {
-          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
-          "organization": "American College of Cardiology/American Heart Association",
-          "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001309"
-        },
         {
           "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
           "organization": "European Society of Cardiology/European Association for Cardio-Thoracic Surgery",
@@ -4468,8 +4444,8 @@
         "subjectId": "cardiovascular",
         "subtopic": "Acute severe mitral regurgitation from papillary muscle dysfunction",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize acute post-MI valvular mechanical failure and coordinate definitive multidisciplinary management.",
-        "learningObjective": "Recognize acute severe mitral regurgitation from papillary muscle injury after MI and activate immediate mechanical-complication and cardiac-surgical evaluation."
+        "clinicalJudgment": "Recognize an immediately life-threatening transcatheter valve procedural complication",
+        "learningObjective": "Identify acute coronary ostial obstruction after TAVR from abrupt ischemia, hypotension, and ventricular arrhythmias and activate urgent interventional management."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -4484,52 +4460,46 @@
     {
       "questionId": "CCRN-ADULT-0065",
       "number": 65,
-      "title": "Acute coronary syndrome complicated by ventricular fibrillation",
-      "stem": "A patient being monitored for acute MI suddenly becomes unresponsive. The monitor shows a chaotic rhythm without identifiable QRS complexes, and no pulse is palpable. What is the immediate response?",
+      "title": "Asystole during cardiac arrest",
+      "stem": "A patient becomes unresponsive and pulseless. The monitor shows a near-flatline rhythm. The nurse verifies lead connections and confirms asystole in a second lead. Which action is indicated?",
       "options": [
         {
           "id": "A",
-          "text": "Begin high-quality CPR and deliver unsynchronized defibrillation as soon as available"
+          "text": "Deliver an unsynchronized shock immediately"
         },
         {
           "id": "B",
-          "text": "Synchronized cardioversion"
+          "text": "Perform synchronized cardioversion"
         },
         {
           "id": "C",
-          "text": "Administer oral antiarrhythmic medication"
+          "text": "Begin high-quality CPR, administer epinephrine per ACLS protocol, and search for reversible causes"
         },
         {
           "id": "D",
-          "text": "Obtain a 12-lead ECG before initiating resuscitation"
+          "text": "Wait for a 12-lead ECG before beginning resuscitation"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Unresponsiveness, pulselessness, and a ventricular fibrillation rhythm indicate cardiac arrest. Immediate high-quality CPR and unsynchronized defibrillation are priorities, with resumption of CPR and continued ACLS care after the shock. Do not delay resuscitation for a diagnostic ECG or medication administration.",
+        "correctAnswer": "Confirmed asystole is a nonshockable cardiac-arrest rhythm. Begin high-quality CPR immediately, administer epinephrine according to the ACLS algorithm, and systematically identify and treat reversible causes. Confirming the rhythm in another lead and checking connections helps avoid mistaking fine ventricular fibrillation or equipment artifact for asystole. Defibrillation is not indicated for true asystole.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "Synchronized cardioversion is used for selected tachyarrhythmias with a pulse; VF is a pulseless shockable arrest rhythm requiring unsynchronized defibrillation."
+            "optionId": "A",
+            "whyIncorrect": "Defibrillation is indicated for ventricular fibrillation or pulseless ventricular tachycardia, not confirmed asystole."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Oral medication is not appropriate during cardiac arrest and cannot replace CPR and defibrillation."
+            "optionId": "B",
+            "whyIncorrect": "Synchronized cardioversion is used for selected tachyarrhythmias with a pulse and is not appropriate for asystolic cardiac arrest."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "A 12-lead ECG must not delay treatment of a confirmed pulseless shockable rhythm."
+            "whyIncorrect": "A 12-lead ECG would delay CPR and is not required to confirm and treat cardiac arrest."
           }
         ]
       },
-      "clinicalPearl": "Pulseless VF is treated with CPR and immediate unsynchronized defibrillation—not synchronized cardioversion.",
+      "clinicalPearl": "Asystole is nonshockable: verify leads and rhythm, begin CPR, give epinephrine per ACLS, and treat reversible causes.",
       "references": [
-        {
-          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
-          "organization": "ACC/AHA",
-          "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001309"
-        },
         {
           "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
           "organization": "American Heart Association",
@@ -4541,8 +4511,8 @@
         "subjectId": "cardiovascular",
         "subtopic": "Acute coronary syndrome complicated by ventricular fibrillation",
         "difficulty": "hard",
-        "clinicalJudgment": "Identify pulseless VF as a shockable arrest rhythm and initiate CPR/defibrillation without delay.",
-        "learningObjective": "Recognize pulseless ventricular fibrillation and initiate high-quality CPR with immediate unsynchronized defibrillation."
+        "clinicalJudgment": "Differentiate nonshockable cardiac-arrest rhythms and avoid inappropriate defibrillation",
+        "learningObjective": "Recognize confirmed asystole and initiate CPR, epinephrine per ACLS, and reversible-cause management without defibrillation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -5117,45 +5087,45 @@
     {
       "questionId": "CCRN-ADULT-0074",
       "number": 74,
-      "title": "Infective endocarditis with new conduction delay",
-      "stem": "A patient with infective endocarditis develops a new PR-interval prolongation that progresses on serial ECGs. The patient is febrile and has a new murmur. Which complication is the priority concern?",
+      "title": "Blood-culture collection in suspected infective endocarditis",
+      "stem": "A hemodynamically stable patient has fever, a new regurgitant murmur, and clinical findings concerning for infective endocarditis. The first IV antimicrobial dose has been ordered but not yet administered. Which nursing action best supports accurate microbiologic diagnosis?",
       "options": [
         {
           "id": "A",
-          "text": "Perivalvular extension or aortic-root abscess involving the conduction system"
+          "text": "Collect the ordered blood-culture sets from separate peripheral venipunctures before the first antimicrobial dose, without creating an unsafe treatment delay"
         },
         {
           "id": "B",
-          "text": "A benign effect of fever that requires no further evaluation"
+          "text": "Administer the antimicrobial first and obtain cultures several hours later"
         },
         {
           "id": "C",
-          "text": "A pericardial friction rub from uncomplicated viral illness"
+          "text": "Obtain a single culture from the existing IV line only"
         },
         {
           "id": "D",
-          "text": "Expected variation in AV conduction during sleep"
+          "text": "Delay all cultures until echocardiography confirms a vegetation"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "New or progressive AV conduction delay in infective endocarditis raises concern for periannular extension, including an aortic-root or perivalvular abscess near the conduction system. This is a high-risk complication requiring urgent cardiology/infectious-disease and surgical evaluation, repeat imaging as directed, and continuous rhythm surveillance.",
+        "correctAnswer": "In a stable patient with suspected infective endocarditis, obtain multiple appropriately collected blood-culture sets before starting antimicrobial therapy to maximize organism recovery and guide targeted treatment. Use separate peripheral venipunctures and follow the current laboratory and institutional collection protocol. If the patient is unstable or septic, obtain cultures promptly but do not delay urgently needed antimicrobial treatment.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Fever does not adequately explain a progressive conduction abnormality in a patient with endocarditis."
+            "whyIncorrect": "Antimicrobial exposure before culture collection can reduce microbiologic yield and make organism identification more difficult."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "A friction rub is not the finding described and would not explain progressive PR prolongation."
+            "whyIncorrect": "A single line-drawn culture is inadequate as the sole diagnostic collection and may be contaminated or fail to distinguish bloodstream infection from catheter contamination."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Sleep-related variation does not account for a new progressive conduction delay in active endocarditis."
+            "whyIncorrect": "Microbiologic evaluation should begin when endocarditis is suspected; echocardiography is important but should not delay blood-culture collection."
           }
         ]
       },
-      "clinicalPearl": "New AV block in aortic-valve endocarditis is a warning sign for periannular abscess until evaluated.",
+      "clinicalPearl": "For suspected endocarditis, obtain multiple blood-culture sets before antibiotics when clinically safe; never delay urgent antimicrobial treatment in an unstable patient.",
       "references": [
         {
           "title": "2023 ESC Guidelines for the Management of Endocarditis",
@@ -5168,8 +5138,8 @@
         "subjectId": "cardiovascular",
         "subtopic": "Endocarditis with progressive AV conduction delay and suspected abscess",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize conduction-system involvement as a marker of invasive endocarditis and coordinate urgent multidisciplinary evaluation.",
-        "learningObjective": "Recognize progressive PR prolongation or AV block during infective endocarditis as possible periannular extension and escalate for urgent imaging and surgical assessment."
+        "clinicalJudgment": "Protect microbiologic diagnostic yield while avoiding delays in urgent sepsis treatment",
+        "learningObjective": "Obtain appropriate blood-culture sets before antimicrobial therapy in stable suspected infective endocarditis while avoiding delay in unstable patients."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -5397,65 +5367,65 @@
     {
       "questionId": "CCRN-ADULT-0078",
       "number": 78,
-      "title": "New bradyarrhythmia with possible acute cardiac allograft rejection",
-      "stem": "A heart-transplant recipient develops new bradyarrhythmia, hypotension, fatigue, and a decline in graft ejection fraction compared with the prior study. Which action is most important?",
+      "title": "Cardiac allograft vasculopathy with silent myocardial ischemia",
+      "stem": "A heart-transplant recipient several years after transplantation reports progressive fatigue and exertional dyspnea but denies chest pain. The patient has new ischemic ECG changes and a decline in graft systolic function. Which complication should the nurse prioritize in the differential?",
       "options": [
         {
           "id": "A",
-          "text": "Urgently notify the transplant team and anticipate evaluation for graft dysfunction/rejection, including echocardiography and endomyocardial biopsy as indicated."
+          "text": "Cardiac allograft vasculopathy causing silent or atypical myocardial ischemia"
         },
         {
           "id": "B",
-          "text": "Assume benign denervation-related bradycardia and arrange routine outpatient follow-up."
+          "text": "A normal consequence of cardiac denervation that requires no evaluation"
         },
         {
           "id": "C",
-          "text": "Give repeated atropine doses and delay transplant-team notification."
+          "text": "Acute rejection is excluded because the patient has no chest pain"
         },
         {
           "id": "D",
-          "text": "Stop all immunosuppressive therapy until the rhythm normalizes."
+          "text": "A benign change in exercise tolerance unrelated to graft function"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "New bradyarrhythmia accompanied by hypotension and declining graft function is not safely attributed to expected denervation. Acute rejection, ischemia, infection, or graft dysfunction must be urgently evaluated by the transplant team. Echocardiography and endomyocardial biopsy may be required; do not independently stop immunosuppression.",
+        "correctAnswer": "Cardiac allograft vasculopathy is a major late complication after heart transplantation. Because the transplanted heart is denervated, ischemia may be silent or present atypically with fatigue, dyspnea, arrhythmia, or graft dysfunction rather than classic angina. New ischemic ECG changes and declining systolic function require prompt transplant-team evaluation and consideration of coronary angiography or other graft assessment.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "New hemodynamic compromise and reduced graft function are warning signs, not routine benign post-transplant bradycardia."
+            "whyIncorrect": "Denervation explains the absence of typical angina but does not make new ischemic ECG changes or graft dysfunction benign."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Atropine may be less effective in a denervated transplanted heart and must not delay urgent graft evaluation and hemodynamic support."
+            "whyIncorrect": "Absence of chest pain does not exclude ischemia or rejection in a denervated transplanted heart; clinical and diagnostic evaluation is required."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Stopping immunosuppression can precipitate or worsen rejection and is not a nursing decision."
+            "whyIncorrect": "Progressive symptoms with new ischemic ECG changes and reduced graft function are objective warning signs, not routine adaptation."
           }
         ]
       },
-      "clinicalPearl": "New bradyarrhythmia with hypotension or reduced graft function after heart transplant requires urgent transplant-team evaluation for rejection or graft dysfunction; do not assume benign denervation.",
+      "clinicalPearl": "Cardiac allograft vasculopathy may progress silently because denervation blunts angina; new fatigue, dyspnea, arrhythmia, or graft dysfunction warrants prompt transplant-team assessment.",
       "references": [
         {
-          "title": "ISHLT Guidelines for the Care of Heart Transplant Recipients",
+          "title": "The International Society for Heart and Lung Transplantation Guidelines for the Care of Heart Transplant Recipients",
           "organization": "International Society for Heart and Lung Transplantation",
           "year": 2023,
           "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients"
         },
         {
-          "title": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Advanced Life Support",
-          "organization": "American Heart Association",
-          "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001376"
+          "title": "2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease",
+          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001168"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
         "subtopic": "Heart transplant recipient with symptomatic bradycardia and hypotension",
         "difficulty": "hard",
-        "clinicalJudgment": "Escalate new graft dysfunction with bradyarrhythmia after heart transplantation",
-        "learningObjective": "Recognize bradyarrhythmia plus hypotension/reduced ejection fraction as possible rejection or graft dysfunction and urgently coordinate transplant evaluation."
+        "clinicalJudgment": "Recognize silent ischemia from cardiac allograft vasculopathy in a denervated transplanted heart",
+        "learningObjective": "Identify cardiac allograft vasculopathy as a cause of silent or atypical ischemia and new graft dysfunction and promptly escalate for transplant-team evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
