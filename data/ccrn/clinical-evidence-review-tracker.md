@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **60 / 600**
-- Pending evidence review: **540 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–60 clinical metadata refined.
+- Evidence-reviewed: **70 / 600**
+- Pending evidence review: **530 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–70 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -82,16 +82,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0058 | Evidence-reviewed — 2022 ACC/AHA aortic disease guideline supports immediate evaluation of suspected acute aortic syndrome and avoidance of potentially harmful empiric competing therapies. Clinical objective and clinical-judgment metadata made question-specific where needed. |
 | CCRN-ADULT-0059 | Evidence-reviewed — 2025 AHA adult ALS guidance supports immediate assessment and escalation for symptomatic bradycardia; failure to capture is correctly distinguished from failure to sense. Clinical objective and clinical-judgment metadata made question-specific where needed. |
 | CCRN-ADULT-0060 | Evidence-reviewed — 2025 ACC/AHA ACS guidance supports urgent evaluation of new ECG conduction abnormality with recurrent ischemic symptoms and hemodynamic deterioration. Clinical objective and clinical-judgment metadata made question-specific where needed. |
-| CCRN-ADULT-0061 | Pending evidence review |
-| CCRN-ADULT-0062 | Pending evidence review |
-| CCRN-ADULT-0063 | Pending evidence review |
-| CCRN-ADULT-0064 | Pending evidence review |
-| CCRN-ADULT-0065 | Pending evidence review |
-| CCRN-ADULT-0066 | Pending evidence review |
-| CCRN-ADULT-0067 | Pending evidence review |
-| CCRN-ADULT-0068 | Pending evidence review |
-| CCRN-ADULT-0069 | Pending evidence review |
-| CCRN-ADULT-0070 | Pending evidence review |
+| CCRN-ADULT-0061 | Evidence-reviewed — 2025 ACC/AHA ACS guideline supports urgent evaluation of recurrent ischemic symptoms and new ST elevation after PCI for acute vessel closure/stent thrombosis. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0062 | Evidence-reviewed — 2026 AHA acute-care PAD statement specifically addresses radial access complications including forearm hematoma and compartment syndrome; distal perfusion assessment and protocol-directed hemostasis are appropriate. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0063 | Evidence-reviewed — 2026 AHA acute-care PAD statement describes post-femoral-access retroperitoneal hematoma with hypotension, tachycardia, back/flank pain, and falling hemoglobin; dry groin does not exclude concealed bleeding. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0064 | Evidence-reviewed — 2025 ACC/AHA ACS and 2025 ESC/EACTS valvular guidance identify acute severe MR after MI as a mechanical complication requiring urgent cardiac-surgical evaluation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0065 | Evidence-reviewed — 2025 AHA adult ALS guidance confirms immediate CPR and unsynchronized defibrillation for pulseless VF. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0066 | Evidence-reviewed — 2025 AHA adult ALS guidance confirms PEA is a nonshockable arrest rhythm managed with CPR, epinephrine, and reversible-cause evaluation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0067 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports serial assessment of mentation, urine output, skin perfusion, lactate, and hemodynamics; added current source. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0068 | Evidence-reviewed — 2025 ACC/AHA ACS guidance supports post-MI VSD as a mechanical complication; left-to-right shunting increases pulmonary flow/RV load and can reduce systemic output. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0069 | Evidence-reviewed — 2022 ACC/AHA aortic disease guideline supports pulse deficit as a malperfusion sign in acute dissection requiring emergency escalation. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0070 | Evidence-reviewed — 2025 ESC myocarditis/pericarditis guideline supports tamponade assessment using hemodynamic findings and echocardiographic chamber collapse. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0071 | Pending evidence review |
 | CCRN-ADULT-0072 | Pending evidence review |
 | CCRN-ADULT-0073 | Pending evidence review |
