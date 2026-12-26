@@ -418,10 +418,10 @@
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Bradyarrhythmias and conduction disorders",
+        "subtopic": "Unstable complete AV block requiring rescue pacing",
         "difficulty": "hard",
         "clinicalJudgment": "Recognize hemodynamic compromise and escalate pacing support",
-        "learningObjective": "Recognize cardiovascular deterioration and prioritize evidence-based nursing assessment and intervention for Bradyarrhythmias and conduction disorders."
+        "learningObjective": "Prioritize immediate transcutaneous pacing and hemodynamic support for unstable complete AV block that persists after atropine in an adult with acute inferior myocardial infarction."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -1727,10 +1727,10 @@
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Acute MI mechanical complications",
+        "subtopic": "Papillary muscle rupture and acute severe mitral regurgitation after MI",
         "difficulty": "hard",
         "clinicalJudgment": "hard",
-        "learningObjective": "Recognize cardiovascular deterioration and prioritize evidence-based nursing assessment and intervention for Acute MI mechanical complications."
+        "learningObjective": "Recognize papillary muscle rupture causing acute severe mitral regurgitation and pulmonary edema after myocardial infarction, and escalate for urgent surgical evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -2561,10 +2561,10 @@
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Acute MI mechanical complications",
+        "subtopic": "Postinfarction ventricular septal rupture and left-to-right shunt",
         "difficulty": "hard",
         "clinicalJudgment": "hard",
-        "learningObjective": "Recognize cardiovascular deterioration and prioritize evidence-based nursing assessment and intervention for Acute MI mechanical complications."
+        "learningObjective": "Recognize postinfarction ventricular septal rupture and prioritize urgent echocardiographic, hemodynamic, and surgical escalation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -2786,59 +2786,59 @@
     {
       "questionId": "CCRN-ADULT-0041",
       "number": 41,
-      "title": "Symptomatic complete heart block after inferior myocardial infarction",
-      "stem": "A patient with an inferior STEMI develops complete AV block, a ventricular escape rate of 28/min, hypotension, and altered mentation. Atropine has not improved perfusion. Which action should the nurse anticipate next?",
+      "title": "High-grade AV block after inferior MI with preserved perfusion",
+      "stem": "A patient with an inferior STEMI develops intermittent 2:1 AV block with a ventricular rate of 44/min. Blood pressure is 118/70 mm Hg, the patient is alert without presyncope, and reperfusion treatment is underway. What is the most appropriate immediate nursing plan?",
       "options": [
         {
           "id": "A",
-          "text": "Discharge planning because inferior-MI heart block is always benign"
+          "text": "Prepare for immediate transvenous pacing before reassessing the patient's perfusion."
         },
         {
           "id": "B",
-          "text": "Immediate transcutaneous pacing while arranging definitive pacing and reperfusion management"
+          "text": "Maintain continuous ECG and hemodynamic monitoring, notify the cardiology team, keep pacing capability available, and reassess promptly for deterioration."
         },
         {
           "id": "C",
-          "text": "Administer repeated doses of a beta blocker"
+          "text": "Administer atropine immediately to every patient with high-grade AV block, regardless of symptoms or perfusion."
         },
         {
           "id": "D",
-          "text": "Wait for spontaneous resolution without continuous monitoring"
+          "text": "Discontinue continuous monitoring because the blood pressure is currently stable."
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Complete heart block with a slow escape rhythm and hemodynamic compromise requires immediate support. When atropine is ineffective, transcutaneous pacing is an appropriate bridge while preparing transvenous pacing if needed and addressing the ischemic cause. Continuous monitoring and urgent cardiology involvement are essential.",
+        "correctAnswer": "With preserved perfusion, the immediate priority is close rhythm and hemodynamic surveillance, prompt cardiology communication, and readiness to pace if the patient becomes unstable. Treat the underlying ischemia and reassess frequently because high-grade AV block can progress.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Although some inferior-MI conduction disturbances resolve, this patient is unstable and requires immediate treatment."
+            "whyIncorrect": "Immediate invasive pacing is not automatically required in a currently perfusing, alert patient; prepare for escalation while monitoring and treating the cause."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Beta blockade can worsen bradycardia and AV conduction."
+            "whyIncorrect": "Atropine is not given automatically for every conduction abnormality; treatment depends on symptoms, perfusion, rhythm, and response, and it may be ineffective in infranodal block."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Waiting risks progression to profound shock or cardiac arrest."
+            "whyIncorrect": "High-grade AV block can deteriorate abruptly, so continuous ECG and hemodynamic monitoring remain essential."
           }
         ]
       },
       "clinicalPearl": "Atropine failure in unstable high-grade block should prompt pacing readiness; treat the ischemic trigger as well.",
       "references": [
         {
-          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
-          "organization": "ACC/AHA",
+          "title": "Part 9: Adult Advanced Life Support: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+          "organization": "American Heart Association",
           "year": 2025,
-          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Bradyarrhythmias and conduction disorders",
+        "subtopic": "High-grade AV block with preserved perfusion",
         "difficulty": "hard",
-        "clinicalJudgment": "hard",
-        "learningObjective": "Recognize cardiovascular deterioration and prioritize evidence-based nursing assessment and intervention for Bradyarrhythmias and conduction disorders."
+        "clinicalJudgment": "Recognize high-grade conduction disease, evaluate perfusion, and select monitoring and escalation proportional to clinical instability.",
+        "learningObjective": "Differentiate stable high-grade AV block from unstable bradycardia after inferior myocardial infarction and maintain surveillance with immediate pacing readiness if perfusion worsens."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
