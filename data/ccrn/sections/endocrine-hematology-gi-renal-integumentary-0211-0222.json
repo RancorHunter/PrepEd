@@ -11,59 +11,59 @@
     {
       "questionId": "CCRN-ADULT-0211",
       "number": 211,
-      "title": "Severe DKA with refractory hypokalemia",
-      "stem": "A patient with DKA has glucose 610 mg/dL, pH 7.08, potassium 2.8 mEq/L, and ventricular ectopy. What should occur before insulin?",
+      "title": "DKA resolution with persistent hyperchloremic acidosis",
+      "stem": "A patient treated for DKA now has glucose 168 mg/dL, beta-hydroxybutyrate 0.4 mmol/L, venous pH 7.31, bicarbonate 17 mEq/L, and chloride 116 mEq/L after large-volume normal saline. The patient is alert and hemodynamically stable. Which interpretation and plan are most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Start IV insulin immediately"
+          "text": "Continue the insulin infusion until bicarbonate reaches 24 mEq/L, regardless of ketones and pH"
         },
         {
           "id": "B",
-          "text": "Replace potassium with cardiac monitoring and defer insulin until potassium is at least 3.5 mEq/L."
+          "text": "Recognize that DKA has resolved by ketone and pH criteria; transition to subcutaneous insulin with appropriate overlap and reassess the likely hyperchloremic acidosis"
         },
         {
           "id": "C",
-          "text": "Give bicarbonate as the first intervention"
+          "text": "Restart insulin at a higher rate because chloride is elevated"
         },
         {
           "id": "D",
-          "text": "Restrict potassium because acidosis causes hyperkalemia"
+          "text": "Stop all insulin without basal coverage because glucose is below 200 mg/dL"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Insulin shifts potassium intracellularly and may precipitate life-threatening hypokalemia. The 2024 hyperglycemic-crisis consensus recommends potassium replacement and deferring insulin when potassium is below 3.5 mmol/L; monitor the ECG and reassess frequently.",
+        "correctAnswer": "The 2024 consensus defines DKA resolution by plasma ketones below 0.6 mmol/L and venous pH at least 7.3 or bicarbonate at least 18 mmol/L. A pH of 7.31 with beta-hydroxybutyrate 0.4 indicates resolution despite bicarbonate 17; high chloride after saline may cause a non-anion-gap hyperchloremic acidosis. Transition to subcutaneous insulin with basal overlap and continue appropriate glucose monitoring.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Insulin worsens intracellular potassium shift and can trigger life-threatening arrhythmia when potassium is already critically low."
+            "whyIncorrect": "Bicarbonate need not normalize to 24 before transition; persistent hyperchloremic acidosis can remain after ketoacidosis resolves."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Bicarbonate is not the first intervention and may further lower serum potassium."
+            "whyIncorrect": "Increasing insulin after ketones have cleared can cause hypoglycemia and hypokalemia; elevated chloride does not indicate ongoing ketogenesis."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "DKA causes total-body potassium depletion; restriction worsens the deficit."
+            "whyIncorrect": "Stopping IV insulin without basal subcutaneous coverage risks rebound hyperglycemia and recurrent ketosis; overlap is required."
           }
         ]
       },
       "clinicalPearl": "In DKA, withhold insulin when potassium is below 3.5 mmol/L; replace potassium first and monitor the ECG.",
       "references": [
         {
-          "url": "https://doi.org/10.2337/dci24-0032",
           "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
           "organization": "ADA and international diabetes organizations",
-          "year": 2024
+          "year": 2024,
+          "url": "https://doi.org/10.2337/dci24-0032"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Severe DKA with refractory hypokalemia",
+        "subtopic": "DKA resolution with persistent hyperchloremic acidosis",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize severe dka with refractory hypokalemia and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "clinicalJudgment": "Distinguish resolved ketoacidosis from residual hyperchloremic acidosis and prevent rebound ketosis during insulin transition.",
+        "learningObjective": "Recognize DKA resolution using ketone and pH criteria despite residual hyperchloremic non-anion-gap acidosis, and transition safely to subcutaneous insulin with basal overlap."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -73,7 +73,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Use beta-hydroxybutyrate and pH/bicarbonate criteria to determine DKA resolution; saline-related hyperchloremic acidosis may persist after ketones clear."
     },
     {
       "questionId": "CCRN-ADULT-0212",
@@ -145,65 +146,65 @@
     {
       "questionId": "CCRN-ADULT-0213",
       "number": 213,
-      "title": "Febrile neutropenia with septic shock",
-      "stem": "A patient receiving induction chemotherapy has ANC 100/mm³, fever 39.2°C, lactate 4.8, and hypotension. Cultures are obtained promptly. What is the priority?",
+      "title": "Invasive pulmonary aspergillosis during prolonged neutropenia",
+      "stem": "A patient with acute myeloid leukemia has an absolute neutrophil count below 100/mm³ for 9 days and persistent fever despite five days of broad-spectrum antipseudomonal antibiotics. The patient develops pleuritic chest pain, and chest CT shows pulmonary nodules with surrounding ground-glass halo signs. Which action should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Wait for culture identification"
+          "text": "Stop antibacterial therapy because fever is expected during neutropenia"
         },
         {
           "id": "B",
-          "text": "Use oral antibiotics and reassess tomorrow"
+          "text": "Wait for fungal culture confirmation before starting treatment"
         },
         {
           "id": "C",
-          "text": "Give an antipyretic and observe"
+          "text": "Give corticosteroids alone to suppress pulmonary inflammation"
         },
         {
           "id": "D",
-          "text": "Administer immediate empiric IV antipseudomonal antibiotics and initiate sepsis resuscitation."
+          "text": "Initiate prompt mold-active antifungal therapy as prescribed and coordinate fungal diagnostics while continuing appropriate antibacterial coverage"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Profound neutropenia with fever and shock is a time-critical emergency. Cultures should not delay broad-spectrum antipseudomonal therapy and hemodynamic support.",
+        "correctAnswer": "Prolonged profound neutropenia, persistent fever despite broad-spectrum antibiotics, pleuritic symptoms, and nodules with a halo sign strongly suggest invasive pulmonary aspergillosis. Begin mold-active antifungal therapy promptly while obtaining appropriate fungal biomarkers, cultures, and bronchoscopy when feasible; do not delay treatment for culture confirmation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Waiting for cultures permits rapid progression of bacteremia and shock."
+            "whyIncorrect": "Persistent fever in prolonged profound neutropenia is not expected benignly; it requires reassessment for invasive fungal infection."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Oral outpatient therapy is inappropriate in profound neutropenia with shock."
+            "whyIncorrect": "Fungal cultures may be slow or negative; compatible imaging and high-risk clinical context justify prompt treatment while diagnostics proceed."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Fever may be the only infection sign in neutropenia and must be treated as an emergency."
+            "whyIncorrect": "Corticosteroid monotherapy can worsen invasive fungal infection and does not treat the underlying mold infection."
           }
         ]
       },
       "clinicalPearl": "In neutropenic shock, cultures must not delay immediate broad-spectrum IV antibiotics.",
       "references": [
         {
-          "url": "https://doi.org/10.1200/JCO.2017.77.6211",
-          "title": "Outpatient Management of Fever and Neutropenia in Adults Treated for Malignancy: ASCO/IDSA Clinical Practice Guideline Update",
-          "organization": "American Society of Clinical Oncology/Infectious Diseases Society of America",
-          "year": 2018
+          "title": "Practice Guidelines for the Diagnosis and Management of Aspergillosis: 2016 Update by the Infectious Diseases Society of America",
+          "organization": "Infectious Diseases Society of America",
+          "year": 2016,
+          "url": "https://doi.org/10.1093/cid/ciw326"
         },
         {
-          "url": "https://doi.org/10.1007/s00134-021-06506-y",
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
-          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
-          "year": 2021
+          "title": "2024 update of the AGIHO guideline on diagnosis and empirical treatment of fever of unknown origin in adult neutropenic patients",
+          "organization": "AGIHO/DGHO",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11836497/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Febrile neutropenia with septic shock",
+        "subtopic": "Invasive pulmonary aspergillosis during prolonged neutropenia",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize febrile neutropenia with septic shock and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "clinicalJudgment": "Identify invasive mold infection in a high-risk neutropenic patient and prioritize antifungal therapy without waiting for culture confirmation.",
+        "learningObjective": "Recognize probable invasive pulmonary aspergillosis in prolonged neutropenia from persistent fever and CT halo signs, and initiate prompt mold-active therapy while coordinating diagnostic confirmation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -213,7 +214,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Persistent fever during prolonged profound neutropenia plus pulmonary nodules with a halo sign should trigger urgent evaluation and treatment for invasive mold infection."
     },
     {
       "questionId": "CCRN-ADULT-0214",
@@ -285,59 +287,59 @@
     {
       "questionId": "CCRN-ADULT-0215",
       "number": 215,
-      "title": "Acute mesenteric ischemia",
-      "stem": "A patient with atrial fibrillation develops abrupt severe abdominal pain out of proportion to examination, metabolic acidosis, and rising lactate. Which study is urgent?",
+      "title": "Abdominal compartment syndrome after severe pancreatitis",
+      "stem": "A patient with severe acute pancreatitis receives large-volume resuscitation and develops a tense, distended abdomen, worsening oliguria, rising peak airway pressures, and increasing vasopressor needs. Repeated bladder pressure is 26 mmHg. Which response is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "CT angiography of the abdomen and pelvis with IV contrast."
+          "text": "Recognize abdominal compartment syndrome and urgently escalate for decompressive management, including surgical consultation; continue serial intra-abdominal pressure and organ-function assessment"
         },
         {
           "id": "B",
-          "text": "Routine abdominal radiograph and defer imaging"
+          "text": "Give additional large fluid boluses to lower intra-abdominal pressure"
         },
         {
           "id": "C",
-          "text": "Give laxative and reassess"
+          "text": "Wait for abdominal radiography to confirm the diagnosis before notifying surgery"
         },
         {
           "id": "D",
-          "text": "Wait for peritoneal signs before consultation"
+          "text": "Treat the oliguria with a loop diuretic alone and defer reassessment"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Acute mesenteric ischemia may initially have a deceptively benign examination. CT angiography rapidly evaluates mesenteric perfusion; obtain early surgical and vascular consultation.",
+        "correctAnswer": "Abdominal compartment syndrome is sustained intra-abdominal pressure above 20 mmHg associated with new organ dysfunction. This patient has elevated bladder pressure, renal dysfunction, respiratory compromise, and worsening hemodynamics. Escalate urgently for measures to reduce intra-abdominal pressure and surgical assessment for decompressive intervention when indicated; imaging should not delay treatment.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Plain radiography is insensitive early and cannot assess mesenteric arterial patency."
+            "whyIncorrect": "Additional unneeded fluid can worsen visceral edema and intra-abdominal pressure; resuscitation should be individualized to perfusion."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "A laxative is inappropriate in suspected bowel ischemia and delays evaluation."
+            "whyIncorrect": "Bladder pressure is the reference method for serial IAP measurement; radiography is not required to establish ACS and must not delay escalation."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Peritoneal signs may indicate advanced infarction; do not wait for late findings."
+            "whyIncorrect": "A diuretic alone does not address abdominal compartment physiology or new organ dysfunction and can worsen perfusion if intravascularly depleted."
           }
         ]
       },
       "clinicalPearl": "Pain out of proportion with embolic risk warrants urgent CTA and early surgical involvement.",
       "references": [
         {
-          "url": "https://doi.org/10.1016/j.jvs.2022.06.100",
-          "title": "Society for Vascular Surgery Guidelines on Acute Mesenteric Ischemia",
-          "organization": "Society for Vascular Surgery",
-          "year": 2022
+          "title": "Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome",
+          "organization": "World Society of the Abdominal Compartment Syndrome",
+          "year": 2013,
+          "url": "https://doi.org/10.1007/s00134-013-2906-z"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Acute mesenteric ischemia",
+        "subtopic": "Abdominal compartment syndrome after severe pancreatitis",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize acute mesenteric ischemia and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "clinicalJudgment": "Integrate intra-abdominal pressure with new organ dysfunction to identify abdominal compartment syndrome and prioritize urgent decompression assessment.",
+        "learningObjective": "Recognize abdominal compartment syndrome from sustained bladder pressure above 20 mmHg with new renal, respiratory, or circulatory dysfunction and escalate urgently for pressure-reducing and possible decompressive treatment."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -347,46 +349,47 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Abdominal compartment syndrome is sustained IAP above 20 mmHg with new organ dysfunction; bladder pressure and clinical deterioration drive urgent escalation."
     },
     {
       "questionId": "CCRN-ADULT-0216",
       "number": 216,
-      "title": "Acute liver failure with hypoglycemia",
-      "stem": "A patient without chronic liver disease develops INR 3.2, confusion, rapidly rising aminotransferases, and recurrent glucose 48 mg/dL. What plan is most appropriate?",
+      "title": "Acute liver failure with evolving cerebral edema",
+      "stem": "A patient with acute liver failure develops grade III encephalopathy, rising ammonia, new pupillary sluggishness, and episodic hypertension with bradycardia. Which intervention should the nurse anticipate urgently?",
       "options": [
         {
           "id": "A",
-          "text": "Give prophylactic plasma to normalize INR in all cases"
+          "text": "Lower the head of the bed and stimulate the patient frequently"
         },
         {
           "id": "B",
-          "text": "Treat as uncomplicated chronic hepatic encephalopathy and defer transfer"
+          "text": "Administer prophylactic plasma solely to normalize the INR"
         },
         {
           "id": "C",
-          "text": "Provide intensive supportive care, correct hypoglycemia, monitor for cerebral edema, and urgently consult a liver-transplant center."
+          "text": "Elevate the head, minimize stimulation, urgently escalate for suspected intracranial hypertension, and anticipate hyperosmolar therapy with neurocritical/transplant-center management"
         },
         {
           "id": "D",
-          "text": "Restrict glucose administration"
+          "text": "Restrict all sodium and administer hypotonic fluid"
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Acute liver failure with encephalopathy can deteriorate rapidly. Correct hypoglycemia, monitor neurologic status and complications, and arrange early specialist/transplant-center involvement.",
+        "correctAnswer": "Acute liver failure can cause cerebral edema and intracranial hypertension. New pupillary changes and a Cushing-type response are ominous. Facilitate venous drainage with head elevation, avoid hypoxia, hypercapnia, fever, and unnecessary stimulation, and urgently escalate for hyperosmolar therapy such as hypertonic saline or mannitol under specialist direction. Early transplant-center care is essential.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Routine plasma correction without bleeding or a planned procedure may obscure prognostic trends and cause volume harm."
+            "whyIncorrect": "Head-down positioning and frequent stimulation can worsen intracranial pressure and impair cerebral venous drainage."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Acute liver failure is distinct from stable chronic cirrhosis and requires early specialist involvement."
+            "whyIncorrect": "Routine plasma correction of INR without bleeding or a procedure is not treatment for cerebral edema and can cause volume overload."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Hypoglycemia is dangerous and must be promptly corrected."
+            "whyIncorrect": "Hypotonic fluid and hyponatremia can worsen cerebral edema; sodium management is specialist-directed and often maintains high-normal sodium in high-risk patients."
           }
         ]
       },
@@ -397,14 +400,20 @@
           "organization": "American College of Gastroenterology",
           "year": 2023,
           "url": "https://doi.org/10.14309/ajg.0000000000002340"
+        },
+        {
+          "title": "Acute liver failure: A practical update",
+          "organization": "Journal of Clinical and Experimental Hepatology",
+          "year": 2024,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11337735/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Acute liver failure with hypoglycemia",
+        "subtopic": "Acute liver failure with cerebral edema and intracranial hypertension",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize acute liver failure with hypoglycemia and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "clinicalJudgment": "Identify impending intracranial hypertension in acute liver failure and prioritize cerebral perfusion protection and hyperosmolar escalation.",
+        "learningObjective": "Recognize evolving cerebral edema in acute liver failure from neurologic deterioration and pupillary changes, and initiate neuroprotective measures and urgent specialist-directed intracranial-pressure management."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -414,7 +423,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "In acute liver failure, new pupillary or brainstem changes suggest intracranial hypertension and require immediate escalation, head elevation, and specialist-directed hyperosmolar therapy."
     },
     {
       "questionId": "CCRN-ADULT-0217",
@@ -486,59 +496,65 @@
     {
       "questionId": "CCRN-ADULT-0218",
       "number": 218,
-      "title": "Postrenal AKI from urinary retention",
-      "stem": "A critically ill patient develops oliguria, rising creatinine, suprapubic fullness, and history of prostatic enlargement. Which bedside action is most useful first?",
+      "title": "AKI with refractory fluid overload requiring renal replacement therapy",
+      "stem": "A patient with oliguric acute kidney injury develops worsening pulmonary edema and severe hypoxemia despite appropriate diuretic therapy. Potassium remains 6.4 mEq/L despite temporizing treatment, and the patient is hemodynamically unstable on vasopressors. Which intervention should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Perform a bladder scan and assess for urinary retention or catheter obstruction."
+          "text": "Initiate continuous renal replacement therapy after urgent nephrology/critical-care coordination"
         },
         {
           "id": "B",
-          "text": "Give loop diuretic before assessing bladder volume"
+          "text": "Continue escalating loop diuretics indefinitely despite refractory pulmonary edema and hyperkalemia"
         },
         {
           "id": "C",
-          "text": "Restrict fluids and wait 24 hours"
+          "text": "Give potassium-containing maintenance fluids"
         },
         {
           "id": "D",
-          "text": "Begin dialysis without evaluating obstruction"
+          "text": "Delay renal replacement therapy until creatinine reaches a fixed numeric threshold"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "A bladder scan rapidly identifies lower urinary tract retention as a reversible cause of postrenal AKI. Check catheter patency and arrange prompt decompression when obstruction is confirmed.",
+        "correctAnswer": "Medically refractory fluid overload with pulmonary edema/hypoxemia and persistent hyperkalemia are urgent indications for renal replacement therapy. In a patient requiring vasopressors, CRRT is generally better tolerated than conventional intermittent hemodialysis because fluid and solute removal can be slower and more controlled.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Diuretics do not relieve mechanical obstruction and delay recognition."
+            "whyIncorrect": "The patient has already failed appropriate diuretic management and has life-threatening complications; further delay risks respiratory and cardiac deterioration."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Waiting risks ongoing obstructive injury."
+            "whyIncorrect": "Potassium-containing fluid worsens existing hyperkalemia."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Dialysis is reserved for urgent indications; identify and relieve reversible obstruction."
+            "whyIncorrect": "RRT initiation is based on refractory complications and clinical context, not a single creatinine threshold."
           }
         ]
       },
       "clinicalPearl": "With oliguria and suprapubic fullness, assess bladder volume and catheter patency first.",
       "references": [
         {
-          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "title": "Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference",
+          "organization": "French Society of Intensive Care Medicine",
+          "year": 2025,
+          "url": "https://doi.org/10.1186/s13613-025-01517-0"
+        },
+        {
           "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
           "organization": "Kidney Disease: Improving Global Outcomes",
-          "year": 2012
+          "year": 2012,
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Postrenal AKI from urinary retention",
+        "subtopic": "AKI with refractory fluid overload and hyperkalemia",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize postrenal aki from urinary retention and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "clinicalJudgment": "Identify medically refractory AKI complications and select timely renal replacement therapy based on hemodynamic status.",
+        "learningObjective": "Recognize refractory fluid overload with pulmonary edema and hyperkalemia as urgent RRT indications in AKI, and anticipate CRRT when hemodynamic instability limits intermittent dialysis."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -548,7 +564,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Initiate RRT for refractory pulmonary edema, hyperkalemia, severe acidosis, or uremic complications; use CRRT when hemodynamic instability limits intermittent dialysis."
     },
     {
       "questionId": "CCRN-ADULT-0219",
@@ -620,59 +637,65 @@
     {
       "questionId": "CCRN-ADULT-0220",
       "number": 220,
-      "title": "Severe hypercalcemia of malignancy",
-      "stem": "A patient with metastatic cancer has calcium 15.2 mg/dL, confusion, constipation, and shortened QT. Which initial treatment is anticipated?",
+      "title": "Refeeding syndrome with severe hypophosphatemia",
+      "stem": "A severely malnourished patient begins enteral nutrition after prolonged poor intake. Within 48 hours, phosphate falls from 2.6 to 0.6 mg/dL, potassium and magnesium also decline, and the patient develops generalized weakness, edema, and increasing ventilatory muscle fatigue. Which response is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Restrict fluids and administer calcium"
+          "text": "Advance calories rapidly to meet full nutritional targets"
         },
         {
           "id": "B",
-          "text": "Give thiazide diuretic to increase calcium excretion"
+          "text": "Stop all nutrition permanently and avoid electrolyte replacement"
         },
         {
           "id": "C",
-          "text": "Begin isotonic IV fluid repletion with cardiopulmonary monitoring, then administer antiresorptive therapy as prescribed."
+          "text": "Urgently replace phosphate, potassium, and magnesium as prescribed, give thiamine, reduce or pause calorie advancement, and monitor cardiac/respiratory status"
         },
         {
           "id": "D",
-          "text": "Delay treatment for several days"
+          "text": "Give calcium alone and continue the current feeding rate"
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Severe symptomatic hypercalcemia requires prompt volume restoration when tolerated; antiresorptive therapy is added, and calcitonin may provide a rapid temporary effect.",
+        "correctAnswer": "The rapid fall in phosphate with potassium/magnesium depletion and organ dysfunction shortly after calorie reintroduction is severe refeeding syndrome. Replace deficient electrolytes promptly, give thiamine, reduce calorie/dextrose delivery or pause advancement while severe abnormalities are corrected, and closely monitor cardiac rhythm, respiratory muscle function, and fluid balance.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Fluid restriction worsens volume depletion; calcium supplementation is contraindicated."
+            "whyIncorrect": "Rapid calorie advancement increases insulin-driven intracellular electrolyte shifts and can worsen respiratory failure and dysrhythmia risk."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Thiazides increase renal calcium reabsorption and can worsen hypercalcemia."
+            "whyIncorrect": "Nutrition should be adjusted, not permanently abandoned; correct deficiencies and restart/advance cautiously with monitoring."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Severe symptomatic hypercalcemia requires prompt treatment and monitoring."
+            "whyIncorrect": "Calcium alone does not correct phosphate, potassium, magnesium, or thiamine deficiency and may worsen calcium-phosphate deposition if used indiscriminately."
           }
         ]
       },
       "clinicalPearl": "For severe symptomatic hypercalcemia, restore volume when tolerated and add antiresorptive therapy.",
       "references": [
         {
-          "url": "https://doi.org/10.1210/clinem/dgac621",
-          "title": "Treatment of Hypercalcemia of Malignancy in Adults: Endocrine Society Guideline",
-          "organization": "Endocrine Society",
-          "year": 2023
+          "title": "ASPEN Consensus Recommendations for Refeeding Syndrome",
+          "organization": "American Society for Parenteral and Enteral Nutrition",
+          "year": 2020,
+          "url": "https://doi.org/10.1002/ncp.10474"
+        },
+        {
+          "title": "ESPEN practical and partially revised guideline: Clinical nutrition in the intensive care unit",
+          "organization": "European Society for Clinical Nutrition and Metabolism",
+          "year": 2023,
+          "url": "https://doi.org/10.1016/j.clnu.2023.07.011"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Severe hypercalcemia of malignancy",
+        "subtopic": "Refeeding syndrome with severe hypophosphatemia and respiratory muscle weakness",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize severe hypercalcemia of malignancy and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "clinicalJudgment": "Identify nutrition-triggered electrolyte shifts causing organ dysfunction and prioritize correction while preventing further metabolic deterioration.",
+        "learningObjective": "Recognize severe refeeding syndrome from rapid phosphate, potassium, and magnesium decline after calorie reintroduction and initiate thiamine, electrolyte replacement, calorie reduction, and cardiorespiratory monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -682,7 +705,8 @@
         }
       },
       "reviewStatus": "draft_needs_evidence_based_verification",
-      "authoringStatus": "complete_draft"
+      "authoringStatus": "complete_draft",
+      "pearl": "Refeeding syndrome can cause severe phosphate, potassium, and magnesium shifts with respiratory and cardiac dysfunction; give thiamine, replace electrolytes, and slow calorie advancement."
     },
     {
       "questionId": "CCRN-ADULT-0221",

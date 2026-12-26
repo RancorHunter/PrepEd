@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **210 / 600**
-- Pending evidence review: **390 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–210 clinical metadata refined.
+- Evidence-reviewed: **220 / 600**
+- Pending evidence review: **380 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–220 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -232,16 +232,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0208 | Pending evidence review |
 | CCRN-ADULT-0209 | Pending evidence review |
 | CCRN-ADULT-0210 | Pending evidence review |
-| CCRN-ADULT-0211 | Pending evidence review |
+| CCRN-ADULT-0211 | Evidence-reviewed — revised from a duplicate DKA hypokalemia item to test resolution criteria and transition. 2024 hyperglycemic-crisis consensus supports beta-hydroxybutyrate <0.6 mmol/L plus pH ≥7.3 or bicarbonate ≥18; saline-related hyperchloremic acidosis may persist after ketones clear. |
 | CCRN-ADULT-0212 | Pending evidence review |
-| CCRN-ADULT-0213 | Pending evidence review |
+| CCRN-ADULT-0213 | Evidence-reviewed — revised from duplicate neutropenic septic shock to invasive pulmonary aspergillosis. IDSA aspergillosis guidance and 2024 AGIHO neutropenic-fever guidance support prompt mold-active therapy in prolonged high-risk neutropenia with compatible pulmonary imaging. |
 | CCRN-ADULT-0214 | Pending evidence review |
-| CCRN-ADULT-0215 | Pending evidence review |
-| CCRN-ADULT-0216 | Pending evidence review |
+| CCRN-ADULT-0215 | Evidence-reviewed — revised from duplicate acute mesenteric ischemia to abdominal compartment syndrome. 2013 WSACS consensus defines ACS as sustained IAP >20 mmHg with new organ dysfunction and supports bladder-pressure monitoring and urgent pressure-reduction/decompression assessment. |
+| CCRN-ADULT-0216 | Evidence-reviewed — revised from duplicate acute liver failure hypoglycemia to cerebral edema/intracranial hypertension. 2023 ACG ALF guidance and 2024 ALF review support head elevation, avoidance of triggers, and specialist-directed hyperosmolar therapy. |
 | CCRN-ADULT-0217 | Pending evidence review |
-| CCRN-ADULT-0218 | Pending evidence review |
+| CCRN-ADULT-0218 | Evidence-reviewed — revised from duplicate urinary retention to refractory AKI complications requiring RRT. 2025 ICU RRT consensus supports RRT for persistent pulmonary edema/hypoxemia despite medical therapy; CRRT is appropriate with hemodynamic instability. |
 | CCRN-ADULT-0219 | Pending evidence review |
-| CCRN-ADULT-0220 | Pending evidence review |
+| CCRN-ADULT-0220 | Evidence-reviewed — revised from duplicate hypercalcemia to refeeding syndrome. ASPEN 2020 consensus and ESPEN 2023 ICU nutrition guidance support thiamine, electrolyte replacement, close monitoring, and reduced calorie advancement in severe refeeding hypophosphatemia. |
 | CCRN-ADULT-0221 | Pending evidence review |
 | CCRN-ADULT-0222 | Pending evidence review |
 | CCRN-ADULT-0223 | Pending evidence review |
