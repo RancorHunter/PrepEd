@@ -480,59 +480,65 @@
     {
       "questionId": "CCRN-ADULT-0206",
       "number": 206,
-      "title": "Acute bowel obstruction with strangulation warning signs",
-      "stem": "A patient with a history of abdominal surgery has colicky pain, vomiting, abdominal distention, and obstipation. The pain becomes continuous, temperature rises, and lactate increases. Which response is most appropriate?",
+      "title": "Postoperative colorectal anastomotic leak",
+      "stem": "On postoperative day 4 after a low anterior resection, a patient develops persistent tachycardia of 118/min, temperature 38.6°C, increasing diffuse abdominal pain, and failure of bowel function to return. Blood pressure is currently 108/64 mm Hg. Which response is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Administer a laxative and encourage oral fluids"
+          "text": "Reassure the patient that tachycardia and ileus are expected after colorectal surgery and reassess at the end of the shift."
         },
         {
           "id": "B",
-          "text": "Begin enteral feeding to stimulate peristalsis"
+          "text": "Give an oral laxative and advance the diet to stimulate bowel function."
         },
         {
           "id": "C",
-          "text": "Observe until bowel sounds become absent"
+          "text": "Remove the surgical drain and defer further assessment unless hypotension develops."
         },
         {
           "id": "D",
-          "text": "Escalate urgently for surgical evaluation of possible strangulation or bowel ischemia while maintaining NPO status and resuscitation"
+          "text": "Escalate promptly to the surgical team for suspected anastomotic leak, initiate focused sepsis assessment, and anticipate urgent abdominal-pelvic imaging if clinically appropriate."
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Small-bowel obstruction with persistent pain, peritoneal signs, fever, or hemodynamic deterioration raises concern for strangulation or ischemia. Keep the patient NPO, resuscitate, and obtain urgent surgical evaluation rather than delaying for conservative treatment.",
+        "correctAnswer": "Persistent tachycardia, fever, diffuse abdominal pain, and delayed gastrointestinal recovery after colorectal anastomosis are warning signs of an anastomotic leak. Notify the surgical team promptly, trend hemodynamics and organ perfusion, obtain ordered laboratory studies and cultures when indicated, and anticipate contrast-enhanced abdominal-pelvic CT in a sufficiently stable patient. Hemodynamic instability or diffuse peritonitis requires immediate resuscitation and urgent source-control evaluation; imaging must not delay that response.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Laxatives and oral intake are inappropriate in suspected mechanical obstruction with possible ischemia and may worsen distention or delay surgery."
+            "whyIncorrect": "Although postoperative ileus can occur, persistent tachycardia, fever, worsening pain, and failure to progress are not safely dismissed as routine recovery."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Enteral feeding is unsafe during suspected high-grade obstruction and potential bowel compromise."
+            "whyIncorrect": "A laxative or feeding does not address a possible leak and may be inappropriate while urgent surgical evaluation is underway."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Waiting for absent bowel sounds delays care; clinical deterioration already warrants urgent escalation."
+            "whyIncorrect": "Waiting for hypotension risks delayed recognition; anastomotic leaks may initially present with subtle clinical deterioration before shock develops."
           }
         ]
       },
-      "clinicalPearl": "In bowel obstruction, continuous pain, fever, tachycardia, peritoneal signs, or rising lactate suggest ischemia and require urgent escalation.",
+      "clinicalPearl": "After GI surgery, persistent tachycardia, fever, new diffuse pain, ileus, or delayed recovery should prompt evaluation for an anastomotic leak.",
       "references": [
         {
-          "url": "https://doi.org/10.1007/s00268-017-4229-0",
-          "title": "Bologna Guidelines for Diagnosis and Management of Adhesive Small Bowel Obstruction",
+          "title": "Management of Low Colorectal/Coloanal Anastomotic Leak: Results of a French National Intergroups Practice Survey",
+          "organization": "FRENCH-GRECCAR-SFCD",
+          "year": 2025,
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40397486/"
+        },
+        {
+          "title": "Procalcitonin-Informed Decision-Making in Abdominal and Emergency Surgery: A WSES Position Paper",
           "organization": "World Society of Emergency Surgery",
-          "year": 2018
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13700824/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Small-bowel obstruction with possible strangulation",
+        "subtopic": "Postoperative gastrointestinal surgery complications: anastomotic leak",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize Small-bowel obstruction with possible strangulation and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Recognize postoperative deterioration, prioritize a potentially life-threatening surgical complication, and coordinate timely source-control assessment.",
+        "learningObjective": "Recognize clinical warning signs of colorectal anastomotic leakage after gastrointestinal surgery and escalate promptly for surgical assessment, diagnostic evaluation, resuscitation, and source control."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
