@@ -38,7 +38,7 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 ## Reference-currency review
 
 Current source inventory:
-- Reference instances: **758**.
+- Reference instances: **760**.
 - Pre-2022 reference instances: **129**.
 - Distinct pre-2022 source locators: **107**.
 - Questions touched by pre-2022 references: **117**.
@@ -55,7 +55,7 @@ The complete source-locator-to-question inventory and dispositions are in [`docs
 - Febrile neutropenia: incorrect IDSA DOI corrected; 2010 IDSA guideline explicitly marked archived/foundational and the 2018 ASCO/IDSA outpatient guideline retained for triage timing.
 - Hypertriglyceridemia: 2021 ACC consensus replaced by 2026 ACC/AHA multisociety dyslipidemia guideline.
 - Polycythemia vera: 2016 WHO classification replaced by 2022 WHO fifth edition and 2022 ICC.
-- Bupropion, mirtazapine, and terbinafine: older FDA label PDFs replaced with current DailyMed labeling.
+- Bupropion, mirtazapine, and terbinafine: older FDA label PDFs replaced with current DailyMed labeling; olanzapine metabolic monitoring now pairs the 2004 foundational consensus with 2025 UW monitoring guidance and the 2026 FDA olanzapine label.
 - Hemophilia A: duplicate/misattributed National Hemophilia Foundation citation removed; WFH source retained.
 - Current publisher checks also confirmed the relevant ATA thyroid guidelines remain listed; IDSA SSTI guidance remains listed for the tested recommendations; AAP child-passenger and child-abuse policies have recent reaffirmations; current 2025 USPSTF IPV screening guidance is included; and GINA 2026 is already paired with the NHLBI 2020 focused update.
 
