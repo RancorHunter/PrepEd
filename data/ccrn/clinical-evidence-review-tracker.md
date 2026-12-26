@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **40 / 600**
-- Pending evidence review: **560 / 600**
-- Stem or answer-key changes in this pass: **0**; sixteen incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–40).
+- Evidence-reviewed: **50 / 600**
+- Pending evidence review: **550 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 learning objectives refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -62,16 +62,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0038 | Evidence-reviewed — 2022 ACC/AHA aortic disease guideline supports emergency surgical evaluation for acute ascending dissection with valve/root involvement; avoid reflex anticoagulation before diagnosis. Clinical-judgment metadata corrected in this commit. |
 | CCRN-ADULT-0039 | Evidence-reviewed — 2023 ACC/AHA AF guideline supports synchronized cardioversion for instability and avoidance of AV-nodal blockers in pre-excited AF. Clinical-judgment metadata corrected in this commit. |
 | CCRN-ADULT-0040 | Evidence-reviewed — 2023 ACC/AHA AF guideline supports immediate synchronized cardioversion when AF is causing hemodynamic instability. Clinical-judgment metadata corrected in this commit. |
-| CCRN-ADULT-0041 | Pending evidence review |
-| CCRN-ADULT-0042 | Pending evidence review |
-| CCRN-ADULT-0043 | Pending evidence review |
-| CCRN-ADULT-0044 | Pending evidence review |
-| CCRN-ADULT-0045 | Pending evidence review |
-| CCRN-ADULT-0046 | Pending evidence review |
-| CCRN-ADULT-0047 | Pending evidence review |
-| CCRN-ADULT-0048 | Pending evidence review |
-| CCRN-ADULT-0049 | Pending evidence review |
-| CCRN-ADULT-0050 | Pending evidence review |
+| CCRN-ADULT-0041 | Evidence-reviewed — 2025 AHA adult ALS guidance supports close monitoring and escalation proportional to perfusion in bradycardia/AV block; pacing capability should be immediately available if instability develops. |
+| CCRN-ADULT-0042 | Evidence-reviewed — 2024 EHRA consensus defines electrical storm as at least three sustained ventricular-arrhythmia episodes within 24 hours, separated by at least 5 minutes and requiring intervention; stem corrected to the exact interval. Content or metadata refinement made in this commit. |
+| CCRN-ADULT-0043 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports identifying shock by systemic hypoperfusion markers including cool extremities, oliguria, altered mentation, and elevated lactate; added current source. Content or metadata refinement made in this commit. |
+| CCRN-ADULT-0044 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports invasive hemodynamic phenotyping; elevated RAP with relatively normal PCWP and low CI is consistent with RV-predominant failure; added current source. Content or metadata refinement made in this commit. |
+| CCRN-ADULT-0045 | Evidence-reviewed — 2024 AHA/ACC HCM guideline confirms dynamic LVOTO is sensitive to preload, afterload, and contractility; pure vasodilators, high-dose diuretics, and positive inotropes can worsen obstruction. |
+| CCRN-ADULT-0046 | Evidence-reviewed — 2025 ESC myocarditis/pericarditis guideline supports surveillance for myocardial dysfunction and ventricular arrhythmias in suspected myocarditis. |
+| CCRN-ADULT-0047 | Evidence-reviewed — 2025 ESC myocarditis/pericarditis guideline supports the clinical and ECG features of acute pericarditis and separate evaluation for myocardial involvement and tamponade. |
+| CCRN-ADULT-0048 | Evidence-reviewed — 2022 AHA/ASA ICH and 2026 AHA/ASA ischemic-stroke guidelines support emergency neurologic assessment and imaging for new focal deficits during anticoagulation; interruption/reversal follows emergency protocol and diagnosis. |
+| CCRN-ADULT-0049 | Evidence-reviewed — 2025 ACC/AHA ACS guidance supports RV infarction recognition and caution with preload-reducing nitrates; duplicate distractor explanation corrected and objective made specific. Content or metadata refinement made in this commit. |
+| CCRN-ADULT-0050 | Evidence-reviewed — 2025 ACC/AHA ACS guideline supports risk-directed evaluation of recurrent ischemic symptoms with dynamic ST depression and rising troponin. Content or metadata refinement made in this commit. |
 | CCRN-ADULT-0051 | Pending evidence review |
 | CCRN-ADULT-0052 | Pending evidence review |
 | CCRN-ADULT-0053 | Pending evidence review |
