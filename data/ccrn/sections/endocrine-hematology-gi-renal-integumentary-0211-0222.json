@@ -16,36 +16,36 @@
       "options": [
         {
           "id": "A",
-          "text": "Replace potassium with cardiac monitoring and defer insulin until potassium is above 3.3 mEq/L."
+          "text": "Replace potassium with cardiac monitoring and defer insulin until potassium is at least 3.5 mEq/L."
         },
         {
           "id": "B",
-          "text": "D"
+          "text": "Start IV insulin immediately"
         },
         {
           "id": "C",
-          "text": "K"
+          "text": "Give bicarbonate as the first intervention"
         },
         {
           "id": "D",
-          "text": "A"
+          "text": "Restrict potassium because acidosis causes hyperkalemia"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Insulin shifts potassium intracellularly and may precipitate fatal hypokalemia. Correct the potassium deficit first, monitor the ECG, and reassess frequently before initiating insulin.",
+        "correctAnswer": "Insulin shifts potassium intracellularly and may precipitate life-threatening hypokalemia. The 2024 hyperglycemic-crisis consensus recommends potassium replacement and deferring insulin when potassium is below 3.5 mmol/L; monitor the ECG and reassess frequently.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Start IV insulin immediately"
+            "whyIncorrect": "Insulin worsens intracellular potassium shift and can trigger life-threatening arrhythmia when potassium is already critically low."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Give bicarbonate as the first intervention"
+            "whyIncorrect": "Bicarbonate is not the first intervention and may further lower serum potassium."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Restrict potassium because acidosis causes hyperkalemia"
+            "whyIncorrect": "DKA causes total-body potassium depletion; restriction worsens the deficit."
           }
         ]
       },
@@ -60,14 +60,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Insulin worsens intracellular potassium shift and can trigger life-threatening arrhythmia when potassium is already critically low.",
-          "Bicarbonate is not the first intervention and may further lower serum potassium.",
-          "DKA causes total-body potassium depletion; restriction worsens the deficit."
-        ],
+        "subtopic": "Severe DKA with refractory hypokalemia",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize severe dka with refractory hypokalemia and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -91,15 +87,15 @@
         },
         {
           "id": "B",
-          "text": "A"
+          "text": "Wait for cosyntropin testing before treatment"
         },
         {
           "id": "C",
-          "text": "d"
+          "text": "Give potassium and restrict sodium"
         },
         {
           "id": "D",
-          "text": "r"
+          "text": "Use vasopressors alone and defer glucocorticoids"
         }
       ],
       "correctOptionId": "A",
@@ -108,15 +104,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Wait for cosyntropin testing before treatment"
+            "whyIncorrect": "Testing must not delay treatment in shock with suspected adrenal crisis."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Give potassium and restrict sodium"
+            "whyIncorrect": "Potassium is elevated, and sodium restriction worsens volume depletion."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Use vasopressors alone and defer glucocorticoids"
+            "whyIncorrect": "Vasopressors do not replace deficient cortisol or volume resuscitation."
           }
         ]
       },
@@ -131,14 +127,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Testing must not delay treatment in shock with suspected adrenal crisis.",
-          "Potassium is elevated, and sodium restriction worsens volume depletion.",
-          "Vasopressors do not replace deficient cortisol or volume resuscitation."
-        ],
+        "subtopic": "Adrenal crisis with refractory hypotension",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize adrenal crisis with refractory hypotension and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -162,15 +154,15 @@
         },
         {
           "id": "B",
-          "text": "N"
+          "text": "Wait for culture identification"
         },
         {
           "id": "C",
-          "text": "e"
+          "text": "Use oral antibiotics and reassess tomorrow"
         },
         {
           "id": "D",
-          "text": "u"
+          "text": "Give an antipyretic and observe"
         }
       ],
       "correctOptionId": "A",
@@ -179,15 +171,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Wait for culture identification"
+            "whyIncorrect": "Waiting for cultures permits rapid progression of bacteremia and shock."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Use oral antibiotics and reassess tomorrow"
+            "whyIncorrect": "Oral outpatient therapy is inappropriate in profound neutropenia with shock."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Give an antipyretic and observe"
+            "whyIncorrect": "Fever may be the only infection sign in neutropenia and must be treated as an emergency."
           }
         ]
       },
@@ -202,14 +194,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Waiting for cultures permits rapid progression of bacteremia and shock.",
-          "Oral outpatient therapy is inappropriate in profound neutropenia with shock.",
-          "Fever may be the only infection sign in neutropenia and must be treated as an emergency."
-        ],
+        "subtopic": "Febrile neutropenia with septic shock",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize febrile neutropenia with septic shock and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -233,15 +221,15 @@
         },
         {
           "id": "B",
-          "text": "G"
+          "text": "Give oral proton-pump inhibitor and wait"
         },
         {
           "id": "C",
-          "text": "I"
+          "text": "Proceed to endoscopy without addressing airway failure"
         },
         {
           "id": "D",
-          "text": " "
+          "text": "Place supine and encourage oral fluids"
         }
       ],
       "correctOptionId": "A",
@@ -250,15 +238,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Give oral proton-pump inhibitor and wait"
+            "whyIncorrect": "Oral medication is unsafe in a somnolent patient with active hematemesis."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Proceed to endoscopy without addressing airway failure"
+            "whyIncorrect": "Airway and oxygenation threats must be managed concurrently before sedation and transport."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Place supine and encourage oral fluids"
+            "whyIncorrect": "Supine positioning and oral fluids increase aspiration risk."
           }
         ]
       },
@@ -273,14 +261,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Oral medication is unsafe in a somnolent patient with active hematemesis.",
-          "Airway and oxygenation threats must be managed concurrently before sedation and transport.",
-          "Supine positioning and oral fluids increase aspiration risk."
-        ],
+        "subtopic": "Upper GI hemorrhage with airway compromise",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize upper gi hemorrhage with airway compromise and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -304,15 +288,15 @@
         },
         {
           "id": "B",
-          "text": "G"
+          "text": "Routine abdominal radiograph and defer imaging"
         },
         {
           "id": "C",
-          "text": "I"
+          "text": "Give laxative and reassess"
         },
         {
           "id": "D",
-          "text": " "
+          "text": "Wait for peritoneal signs before consultation"
         }
       ],
       "correctOptionId": "A",
@@ -321,15 +305,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Routine abdominal radiograph and defer imaging"
+            "whyIncorrect": "Plain radiography is insensitive early and cannot assess mesenteric arterial patency."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Give laxative and reassess"
+            "whyIncorrect": "A laxative is inappropriate in suspected bowel ischemia and delays evaluation."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Wait for peritoneal signs before consultation"
+            "whyIncorrect": "Peritoneal signs may indicate advanced infarction; do not wait for late findings."
           }
         ]
       },
@@ -344,14 +328,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Plain radiography is insensitive early and cannot assess mesenteric arterial patency.",
-          "A laxative is inappropriate in suspected bowel ischemia and delays evaluation.",
-          "Peritoneal signs may indicate advanced infarction; do not wait for late findings."
-        ],
+        "subtopic": "Acute mesenteric ischemia",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize acute mesenteric ischemia and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -375,15 +355,15 @@
         },
         {
           "id": "B",
-          "text": "A"
+          "text": "Give prophylactic plasma to normalize INR in all cases"
         },
         {
           "id": "C",
-          "text": "c"
+          "text": "Treat as uncomplicated chronic hepatic encephalopathy and defer transfer"
         },
         {
           "id": "D",
-          "text": "u"
+          "text": "Restrict glucose administration"
         }
       ],
       "correctOptionId": "A",
@@ -392,15 +372,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Give prophylactic plasma to normalize INR in all cases"
+            "whyIncorrect": "Routine plasma correction without bleeding or a planned procedure may obscure prognostic trends and cause volume harm."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Treat as uncomplicated chronic hepatic encephalopathy and defer transfer"
+            "whyIncorrect": "Acute liver failure is distinct from stable chronic cirrhosis and requires early specialist involvement."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Restrict glucose administration"
+            "whyIncorrect": "Hypoglycemia is dangerous and must be promptly corrected."
           }
         ]
       },
@@ -415,14 +395,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Routine plasma correction without bleeding or a planned procedure may obscure prognostic trends and cause volume harm.",
-          "Acute liver failure is distinct from stable chronic cirrhosis and requires early specialist involvement.",
-          "Hypoglycemia is dangerous and must be promptly corrected."
-        ],
+        "subtopic": "Acute liver failure with hypoglycemia",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize acute liver failure with hypoglycemia and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -446,15 +422,15 @@
         },
         {
           "id": "B",
-          "text": "R"
+          "text": "Citrate-related metabolic alkalosis with falling calcium needs"
         },
         {
           "id": "C",
-          "text": "e"
+          "text": "Heparin-induced thrombocytopenia"
         },
         {
           "id": "D",
-          "text": "n"
+          "text": "Expected finding requiring no action"
         }
       ],
       "correctOptionId": "A",
@@ -463,15 +439,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Citrate-related metabolic alkalosis with falling calcium needs"
+            "whyIncorrect": "Accumulation is associated with impaired metabolism and acidosis; effective citrate metabolism can instead contribute to alkalosis."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Heparin-induced thrombocytopenia"
+            "whyIncorrect": "HIT does not explain the characteristic calcium ratio and acid-base pattern."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Expected finding requiring no action"
+            "whyIncorrect": "This trend indicates a potentially serious complication requiring reassessment."
           }
         ]
       },
@@ -486,14 +462,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Accumulation is associated with impaired metabolism and acidosis; effective citrate metabolism can instead contribute to alkalosis.",
-          "HIT does not explain the characteristic calcium ratio and acid-base pattern.",
-          "This trend indicates a potentially serious complication requiring reassessment."
-        ],
+        "subtopic": "Citrate accumulation during CRRT",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize citrate accumulation during crrt and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -517,15 +489,15 @@
         },
         {
           "id": "B",
-          "text": "P"
+          "text": "Give loop diuretic before assessing bladder volume"
         },
         {
           "id": "C",
-          "text": "o"
+          "text": "Restrict fluids and wait 24 hours"
         },
         {
           "id": "D",
-          "text": "s"
+          "text": "Begin dialysis without evaluating obstruction"
         }
       ],
       "correctOptionId": "A",
@@ -534,15 +506,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Give loop diuretic before assessing bladder volume"
+            "whyIncorrect": "Diuretics do not relieve mechanical obstruction and delay recognition."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Restrict fluids and wait 24 hours"
+            "whyIncorrect": "Waiting risks ongoing obstructive injury."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Begin dialysis without evaluating obstruction"
+            "whyIncorrect": "Dialysis is reserved for urgent indications; identify and relieve reversible obstruction."
           }
         ]
       },
@@ -557,14 +529,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "moderate",
-        "difficulty": [
-          "Diuretics do not relieve mechanical obstruction and delay recognition.",
-          "Waiting risks ongoing obstructive injury.",
-          "Dialysis is reserved for urgent indications; identify and relieve reversible obstruction."
-        ],
+        "subtopic": "Postrenal AKI from urinary retention",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for moderate in adult critical care."
+        "learningObjective": "Recognize postrenal aki from urinary retention and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -588,15 +556,15 @@
         },
         {
           "id": "B",
-          "text": "I"
+          "text": "Obtain MRI before notifying surgery regardless of stability"
         },
         {
           "id": "C",
-          "text": "n"
+          "text": "Apply topical antimicrobial cream"
         },
         {
           "id": "D",
-          "text": "t"
+          "text": "Observe erythema for several hours"
         }
       ],
       "correctOptionId": "A",
@@ -605,15 +573,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Obtain MRI before notifying surgery regardless of stability"
+            "whyIncorrect": "Imaging must not delay exploration in shock with compelling clinical suspicion."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Apply topical antimicrobial cream"
+            "whyIncorrect": "Topical therapy cannot treat deep fascial infection or shock."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Observe erythema for several hours"
+            "whyIncorrect": "Delay permits rapid progression and worsening systemic toxicity."
           }
         ]
       },
@@ -628,14 +596,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Imaging must not delay exploration in shock with compelling clinical suspicion.",
-          "Topical therapy cannot treat deep fascial infection or shock.",
-          "Delay permits rapid progression and worsening systemic toxicity."
-        ],
+        "subtopic": "Necrotizing soft-tissue infection",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize necrotizing soft-tissue infection and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -659,15 +623,15 @@
         },
         {
           "id": "B",
-          "text": "E"
+          "text": "Restrict fluids and administer calcium"
         },
         {
           "id": "C",
-          "text": "l"
+          "text": "Give thiazide diuretic to increase calcium excretion"
         },
         {
           "id": "D",
-          "text": "e"
+          "text": "Delay treatment for several days"
         }
       ],
       "correctOptionId": "A",
@@ -676,15 +640,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Restrict fluids and administer calcium"
+            "whyIncorrect": "Fluid restriction worsens volume depletion; calcium supplementation is contraindicated."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Give thiazide diuretic to increase calcium excretion"
+            "whyIncorrect": "Thiazides increase renal calcium reabsorption and can worsen hypercalcemia."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Delay treatment for several days"
+            "whyIncorrect": "Severe symptomatic hypercalcemia requires prompt treatment and monitoring."
           }
         ]
       },
@@ -699,14 +663,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Fluid restriction worsens volume depletion; calcium supplementation is contraindicated.",
-          "Thiazides increase renal calcium reabsorption and can worsen hypercalcemia.",
-          "Severe symptomatic hypercalcemia requires prompt treatment and monitoring."
-        ],
+        "subtopic": "Severe hypercalcemia of malignancy",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize severe hypercalcemia of malignancy and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -730,15 +690,15 @@
         },
         {
           "id": "B",
-          "text": "C"
+          "text": "Reassure because palpable pulses exclude the diagnosis"
         },
         {
           "id": "C",
-          "text": "o"
+          "text": "Apply tight circumferential compression"
         },
         {
           "id": "D",
-          "text": "m"
+          "text": "Elevate well above heart and reassess next shift"
         }
       ],
       "correctOptionId": "A",
@@ -747,15 +707,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Reassure because palpable pulses exclude the diagnosis"
+            "whyIncorrect": "Pulses can remain palpable despite dangerous compartment pressure."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Apply tight circumferential compression"
+            "whyIncorrect": "External compression may further increase compartment pressure."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Elevate well above heart and reassess next shift"
+            "whyIncorrect": "Marked elevation may reduce perfusion pressure; urgent surgical evaluation is required."
           }
         ]
       },
@@ -770,14 +730,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "hard",
-        "difficulty": [
-          "Pulses can remain palpable despite dangerous compartment pressure.",
-          "External compression may further increase compartment pressure.",
-          "Marked elevation may reduce perfusion pressure; urgent surgical evaluation is required."
-        ],
+        "subtopic": "Acute compartment syndrome after compression",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for hard in adult critical care."
+        "learningObjective": "Recognize acute compartment syndrome after compression and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -801,15 +757,15 @@
         },
         {
           "id": "B",
-          "text": "R"
+          "text": "Restrict fluids to prevent myoglobin entry into kidneys"
         },
         {
           "id": "C",
-          "text": "h"
+          "text": "Replace potassium because muscle injury causes depletion"
         },
         {
           "id": "D",
-          "text": "a"
+          "text": "Give loop diuretics as sole treatment"
         }
       ],
       "correctOptionId": "A",
@@ -818,15 +774,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Restrict fluids to prevent myoglobin entry into kidneys"
+            "whyIncorrect": "Fluid restriction can worsen renal hypoperfusion and pigment-associated injury."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Replace potassium because muscle injury causes depletion"
+            "whyIncorrect": "Cellular breakdown commonly releases potassium and can cause hyperkalemia."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Give loop diuretics as sole treatment"
+            "whyIncorrect": "Diuretics do not replace appropriate volume resuscitation and assessment."
           }
         ]
       },
@@ -841,14 +797,10 @@
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "moderate",
-        "difficulty": [
-          "Fluid restriction can worsen renal hypoperfusion and pigment-associated injury.",
-          "Cellular breakdown commonly releases potassium and can cause hyperkalemia.",
-          "Diuretics do not replace appropriate volume resuscitation and assessment."
-        ],
+        "subtopic": "Rhabdomyolysis with AKI risk",
+        "difficulty": "hard",
         "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize and prioritize evidence-based nursing interventions for moderate in adult critical care."
+        "learningObjective": "Recognize rhabdomyolysis with aki risk and prioritize safe, evidence-based nursing interventions in adult critical care."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
