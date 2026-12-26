@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **324 / 600**
-- Pending evidence review: **276 / 600**
+- Evidence-reviewed: **348 / 600**
+- Pending evidence review: **252 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -454,30 +454,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0430 | Evidence-reviewed — ATA postoperative hypoparathyroidism guidance supports prompt calcium evaluation and replacement for symptomatic hypocalcemia with QT prolongation, with monitoring for tetany and laryngospasm. |
 | CCRN-ADULT-0431 | Evidence-reviewed — AASLD acute-liver-failure guidance supports avoiding reflexive plasma transfusion solely to normalize INR in the absence of bleeding or a specific procedural indication; ultrasound guidance and individualized risk assessment are appropriate. |
 | CCRN-ADULT-0432 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports rapid identification and early source control of anatomic infection sources; obstructed infected urinary systems require urgent drainage in addition to antimicrobials and resuscitation. |
-| CCRN-ADULT-0433 | Pending evidence review |
-| CCRN-ADULT-0434 | Pending evidence review |
-| CCRN-ADULT-0435 | Pending evidence review |
-| CCRN-ADULT-0436 | Pending evidence review |
-| CCRN-ADULT-0437 | Pending evidence review |
-| CCRN-ADULT-0438 | Pending evidence review |
-| CCRN-ADULT-0439 | Pending evidence review |
-| CCRN-ADULT-0440 | Pending evidence review |
-| CCRN-ADULT-0441 | Pending evidence review |
-| CCRN-ADULT-0442 | Pending evidence review |
-| CCRN-ADULT-0443 | Pending evidence review |
-| CCRN-ADULT-0444 | Pending evidence review |
-| CCRN-ADULT-0445 | Pending evidence review |
-| CCRN-ADULT-0446 | Pending evidence review |
-| CCRN-ADULT-0447 | Pending evidence review |
-| CCRN-ADULT-0448 | Pending evidence review |
-| CCRN-ADULT-0449 | Pending evidence review |
-| CCRN-ADULT-0450 | Pending evidence review |
-| CCRN-ADULT-0451 | Pending evidence review |
-| CCRN-ADULT-0452 | Pending evidence review |
-| CCRN-ADULT-0453 | Pending evidence review |
-| CCRN-ADULT-0454 | Pending evidence review |
-| CCRN-ADULT-0455 | Pending evidence review |
-| CCRN-ADULT-0456 | Pending evidence review |
+| CCRN-ADULT-0433 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports perfusion reassessment and dynamic measures rather than relying on MAP alone; persistent mottling, delayed refill, and rising lactate require reassessment. |
+| CCRN-ADULT-0434 | Evidence-reviewed — 2025 Association of Anaesthetists safe-vascular-access guideline supports stopping infusion, aspiration/antidote protocol, and alternate access for suspected peripheral vasopressor extravasation; never flush the infiltrated line. |
+| CCRN-ADULT-0435 | Evidence-reviewed — 2025 ACC/AHA acute-coronary-syndrome guideline supports avoiding preload-reducing therapy in hypotensive RV infarction and prioritizing reperfusion with individualized hemodynamic support. |
+| CCRN-ADULT-0436 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports early multidisciplinary shock-team activation, invasive hemodynamic assessment, and selected temporary mechanical circulatory support rather than unstructured vasoactive escalation. |
+| CCRN-ADULT-0437 | Evidence-reviewed — 2022 ACC/AHA aortic-disease guideline supports anti-impulse therapy with IV beta blockade before or with vasodilator therapy to reduce aortic wall stress. |
+| CCRN-ADULT-0438 | Evidence-reviewed — 2025 ACC/AHA ACS guideline supports urgent reassessment and early invasive evaluation for recurrent ischemia and dynamic ECG changes in high-risk NSTE-ACS; fibrinolysis is not routine for NSTEMI. |
+| CCRN-ADULT-0439 | Evidence-reviewed — 2024 AHA/ACC perioperative cardiovascular guidance and postoperative tamponade principles support urgent evaluation of hypotension, rising venous pressure, and impaired surgical drainage after cardiac surgery. |
+| CCRN-ADULT-0440 | Evidence-reviewed — 2024 ACC myocarditis consensus supports monitored specialist care for suspected myocarditis with sustained ventricular arrhythmia and LV dysfunction; stabilize the arrhythmia first. |
+| CCRN-ADULT-0441 | Evidence-reviewed — 2026 AHA/ACC acute PE guideline supports therapeutic anticoagulation as foundational treatment when not contraindicated, with treatment intensity and setting guided by risk. |
+| CCRN-ADULT-0442 | Evidence-reviewed — 2026 AHA/ASA acute ischemic stroke guideline supports avoiding routine acute BP reduction in patients not receiving reperfusion therapy unless BP exceeds the recommended threshold or another urgent indication exists. |
+| CCRN-ADULT-0443 | Evidence-reviewed — 2023 ACC/AHA/ACCP/HRS AF guideline supports synchronized cardioversion for hemodynamically unstable AF when the rhythm is responsible for instability, alongside trigger correction. |
+| CCRN-ADULT-0444 | Evidence-reviewed — electrical storm definition and expert management principles support urgent specialist response, correction of triggers/ischemia, and antiarrhythmic and sympathetic-control strategies; item requires comparison against neighboring VT questions in the final duplicate audit. |
+| CCRN-ADULT-0445 | Evidence-reviewed — ELSO adult/pediatric ECMO circuit guidance supports right-radial oxygenation assessment for suspected differential hypoxemia during femoral VA ECMO and team-directed circuit adjustments. |
+| CCRN-ADULT-0446 | Evidence-reviewed — 2026 Surviving Sepsis Campaign guidance supports repeated global reassessment and escalation when multiple organ systems deteriorate despite initial stabilization. |
+| CCRN-ADULT-0447 | Evidence-reviewed — 2024 American Burn Association burn-shock resuscitation guideline supports reassessing fluid response and evaluating abdominal compartment syndrome when oliguria, abdominal distention, and ventilatory pressures worsen. |
+| CCRN-ADULT-0448 | Evidence-reviewed — 2025 WHO consolidated postpartum-hemorrhage guideline supports rapid cause-directed hemorrhage response; firm uterine tone requires evaluation beyond atony, including trauma, tissue, and coagulopathy. |
+| CCRN-ADULT-0449 | Evidence-reviewed — 2025 AHA post-cardiac-arrest guidance supports controlled oxygen/ventilation targets, perfusion support, temperature control for patients not following commands, seizure surveillance, and delayed multimodal prognostication. |
+| CCRN-ADULT-0450 | Evidence-reviewed — 2023 AAN/AAP/CNS/SCCM brain-death guideline supports clinical independence of death determination and contact with the OPO according to federal/state law and institutional process; the former WAO citation was unrelated and has been corrected. |
+| CCRN-ADULT-0451 | Evidence-reviewed — 2025 EAU urolithiasis guideline explicitly classifies infected obstruction as a urologic emergency requiring urgent decompression by ureteral stent or nephrostomy; the former COPD citation was unrelated and has been corrected. |
+| CCRN-ADULT-0452 | Evidence-reviewed — 2025 AAFP acid-base interpretation supports identifying combined metabolic and respiratory acidosis; elevated PaCO2 is not appropriate respiratory compensation for metabolic acidosis. |
+| CCRN-ADULT-0453 | Evidence-reviewed — CDC catheter-infection prevention guidance supports removal of unnecessary central venous catheters and discourages routine scheduled replacement; the former WAO citation was unrelated and has been corrected. |
+| CCRN-ADULT-0454 | Evidence-reviewed — World Allergy Organization 2020 guidance supports repeat IM epinephrine for persistent anaphylaxis and IV epinephrine infusion for refractory shock in a monitored setting; antihistamines/corticosteroids are not substitutes. |
+| CCRN-ADULT-0455 | Evidence-reviewed — SCCM 2025 focused PADIS update plus ICU Liberation resources support validated behavioral pain assessment (CPOT/BPS) and assessment-driven analgesia with reassessment; sedation alone does not treat pain. |
+| CCRN-ADULT-0456 | Evidence-reviewed — SCCM 2025 heat-stroke guideline supports immediate rapid active cooling and airway/circulatory support; antipyretics and passive cooling alone are inadequate. |
 | CCRN-ADULT-0457 | Pending evidence review |
 | CCRN-ADULT-0458 | Pending evidence review |
 | CCRN-ADULT-0459 | Pending evidence review |
