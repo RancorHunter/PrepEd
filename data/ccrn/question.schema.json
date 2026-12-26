@@ -132,7 +132,7 @@
           },
           "year": {
             "type": "integer",
-            "minimum": 2000
+            "minimum": 1900
           },
           "url": {
             "type": "string",
@@ -150,7 +150,8 @@
         "subjectId",
         "subtopic",
         "difficulty",
-        "clinicalJudgment"
+        "clinicalJudgment",
+        "learningObjective"
       ],
       "properties": {
         "subjectId": {
@@ -175,6 +176,10 @@
         },
         "clinicalJudgment": {
           "type": "string"
+        },
+        "learningObjective": {
+          "type": "string",
+          "minLength": 20
         }
       }
     },
@@ -188,7 +193,8 @@
           "type": "object",
           "required": [
             "eligible",
-            "domain"
+            "domain",
+            "examPlanCategory"
           ],
           "properties": {
             "eligible": {
@@ -196,6 +202,12 @@
             },
             "domain": {
               "type": "string"
+            },
+            "examPlanCategory": {
+              "enum": [
+                "Clinical Judgment",
+                "Professional Caring and Ethical Practice"
+              ]
             }
           }
         }
