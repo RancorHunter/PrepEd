@@ -240,3 +240,11 @@ test("Barkley truncated topic labels are completed and have explicit learning ob
     assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has a learning objective`);
   }
 });
+
+test("Barkley object-permanence clinical pearl matches the developmental question", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const q = all.find(item => item.questionId === "BARKLEY-0301");
+  assert.match(q.clinicalPearl, /object permanence/i);
+  assert.doesNotMatch(q.clinicalPearl, /hepatitis B|HBsAg|HBIG/i);
+});
