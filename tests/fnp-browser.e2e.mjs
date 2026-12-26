@@ -291,9 +291,12 @@ try{
   await page.locator("#next").click();
   await completeRemainingSession(page,answerIndex,{keepMissedId:originalMissedId});
   await resetSession(page);
+  assert.equal(await page.locator("#missedCount").textContent(),"1","the resumed Quick 10 leaves only the deliberately missed item for review");
 
   // Missed Questions: the deliberately missed item appears and leaves the list after a correct retry.
   await page.locator('[data-mode="missed"]').click();
+  await page.waitForFunction(()=>document.querySelector("#modePill")?.textContent.trim()==="Missed Questions");
+  await page.waitForFunction(()=>document.querySelector("#position")?.textContent.trim()==="1 / 1");
   assert.equal(await page.locator("#position").textContent(),"1 / 1");
   await completeSession(page,answerIndex);
   assert.equal(await page.locator("#missedCount").textContent(),"0","a missed question clears after its latest attempt is correct");
