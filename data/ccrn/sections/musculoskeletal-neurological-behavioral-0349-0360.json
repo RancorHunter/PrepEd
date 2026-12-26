@@ -1,0 +1,792 @@
+{
+  "sectionId": "musculoskeletal-neurological-behavioral",
+  "sectionLabel": "Musculoskeletal, Neurological, and Behavioral/Psychosocial",
+  "targetQuestions": 108,
+  "completedQuestions": 84,
+  "questionRange": {
+    "start": 349,
+    "end": 360
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0349",
+      "number": 349,
+      "title": "Myasthenic crisis with bulbar weakness",
+      "stem": "A patient with myasthenia gravis develops a weak cough, pooling secretions, nasal speech, and declining vital capacity. SpO2 remains 96% on oxygen. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue observation because saturation is acceptable"
+        },
+        {
+          "id": "D",
+          "text": "Encourage repeated coughing without airway support"
+        },
+        {
+          "id": "C",
+          "text": "Give oral pyridostigmine with water despite dysphagia"
+        },
+        {
+          "id": "B",
+          "text": "Urgently assess respiratory mechanics and airway protection, notify the critical-care team, and prepare for airway support"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Myasthenic crisis can cause rapidly progressive respiratory muscle and bulbar weakness. Pulse oximetry may remain normal until late; assess respiratory mechanics and airway protection, escalate urgently, and prepare for ventilatory support when indicated.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A normal saturation does not exclude impending ventilatory failure from neuromuscular weakness."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Repeated coughing may be ineffective with weak respiratory muscles and does not replace airway assessment or support."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Oral medication may be unsafe with dysphagia and secretion pooling; route and timing require clinician assessment."
+          }
+        ]
+      },
+      "clinicalPearl": "Follow respiratory mechanics and airway protection; oxygen saturation alone can be falsely reassuring.",
+      "references": "hard",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "myasthenic crisis with bulbar weakness",
+        "difficulty": [
+          {
+            "title": "International consensus guidance for management of myasthenia gravis",
+            "organization": "Neurology",
+            "year": 2021,
+            "url": "https://doi.org/10.1212/WNL.0000000000011124"
+          }
+        ],
+        "clinicalJudgment": "Myasthenic crisis with bulbar weakness: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0350",
+      "number": 350,
+      "title": "Guillain-Barré syndrome with autonomic instability",
+      "stem": "A patient with Guillain-Barré syndrome develops episodic severe hypertension alternating with bradycardia and hypotension. What is the most appropriate response?",
+      "options": [
+        {
+          "id": "D",
+          "text": "Encourage unassisted ambulation"
+        },
+        {
+          "id": "B",
+          "text": "Treat each hypertensive episode with an unsupervised standing antihypertensive dose"
+        },
+        {
+          "id": "C",
+          "text": "Assume fluctuations are anxiety and reduce monitoring"
+        },
+        {
+          "id": "A",
+          "text": "Recognize autonomic dysfunction, institute close cardiac and blood-pressure monitoring, and promptly report instability"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Guillain-Barré syndrome may involve autonomic nerves, causing labile blood pressure, dysrhythmias, and abrupt hemodynamic changes. Close monitoring and prompt escalation are warranted; avoid unmonitored interventions that could worsen instability.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Attributing marked hemodynamic changes to anxiety risks missing a life-threatening complication."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Autonomic dysfunction is a recognized potentially dangerous complication and requires monitoring."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Unsupervised antihypertensive dosing can produce profound hypotension when the autonomic state shifts."
+          }
+        ]
+      },
+      "clinicalPearl": "GBS can affect autonomic as well as motor nerves; anticipate labile hemodynamics and dysrhythmias.",
+      "references": "hard",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "guillain-barré syndrome with autonomic instability",
+        "difficulty": [
+          {
+            "title": "Diagnosis and management of Guillain–Barré syndrome in ten steps",
+            "organization": "Nature Reviews Neurology",
+            "year": 2019,
+            "url": "https://doi.org/10.1038/s41582-019-0250-9"
+          }
+        ],
+        "clinicalJudgment": "Guillain-Barré syndrome with autonomic instability: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0351",
+      "number": 351,
+      "title": "Acute spinal epidural abscess with neurologic decline",
+      "stem": "A patient with fever and severe back pain develops new bilateral leg weakness and urinary retention. Spinal epidural abscess is suspected. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide analgesia and reassess strength next shift"
+        },
+        {
+          "id": "B",
+          "text": "Apply heat and encourage walking"
+        },
+        {
+          "id": "C",
+          "text": "Urgently notify the treating team for emergency imaging and surgical/infectious-disease evaluation"
+        },
+        {
+          "id": "D",
+          "text": "Delay escalation until blood cultures are final"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Spinal epidural abscess with evolving motor deficits or sphincter dysfunction is a neurologic emergency. Prompt escalation for urgent MRI, antimicrobial therapy, and surgical evaluation is essential to reduce risk of permanent paralysis.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Analgesia alone and delayed reassessment can allow irreversible neurologic injury."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Heat and ambulation do not treat a compressive spinal infection and may delay definitive care."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting for cultures before imaging or escalation risks progression of cord or cauda equina compression."
+          }
+        ]
+      },
+      "clinicalPearl": "Back pain with fever plus new weakness or bladder dysfunction requires emergency evaluation.",
+      "references": "hard",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "acute spinal epidural abscess with neurologic decline",
+        "difficulty": [
+          {
+            "title": "Spinal Epidural Abscess: A Review with Special Emphasis on Earlier Diagnosis",
+            "organization": "Biomed Research International",
+            "year": 2016,
+            "url": "https://doi.org/10.1155/2016/1614328"
+          }
+        ],
+        "clinicalJudgment": "Acute spinal epidural abscess with neurologic decline: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0352",
+      "number": 352,
+      "title": "Acute compartment syndrome after limb trauma",
+      "stem": "A patient with tibial fracture has escalating pain despite opioids, a tense compartment, and severe pain with passive toe extension. Distal pulses remain palpable. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Elevate well above heart level and apply ice"
+        },
+        {
+          "id": "B",
+          "text": "Reassure because pulses are present"
+        },
+        {
+          "id": "C",
+          "text": "Loosen restrictive dressings as appropriate and urgently notify the surgical team for evaluation"
+        },
+        {
+          "id": "D",
+          "text": "Wait for pallor and pulselessness"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Disproportionate pain, pain with passive stretch, and a tense compartment are concerning for acute compartment syndrome. Pulses may remain present until late. Remove external constriction when appropriate and obtain immediate surgical assessment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Marked elevation can reduce arterial perfusion pressure; limb positioning is generally at heart level pending definitive care."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Palpable pulses do not exclude compartment syndrome because pulse loss is a late finding."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Urgent surgical evaluation is required; pressure measurement may assist when diagnosis is uncertain."
+          }
+        ]
+      },
+      "clinicalPearl": "Severe escalating pain and pain with passive stretch are early warning signs; preserved pulses do not rule out compartment syndrome.",
+      "references": "hard",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "acute compartment syndrome after limb trauma",
+        "difficulty": [
+          {
+            "title": "Management of Acute Compartment Syndrome",
+            "organization": "American Academy of Orthopaedic Surgeons",
+            "year": 2025,
+            "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/"
+          }
+        ],
+        "clinicalJudgment": "Acute compartment syndrome after limb trauma: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0353",
+      "number": 353,
+      "title": "Rhabdomyolysis with evolving acute kidney injury",
+      "stem": "A patient after prolonged immobilization has diffuse muscle pain, dark urine, CK 18,000 U/L, and rising creatinine. Which intervention should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Monitor urine output, renal function, electrolytes, and initiate prescribed isotonic fluid therapy"
+        },
+        {
+          "id": "B",
+          "text": "Restrict fluids to reduce renal workload"
+        },
+        {
+          "id": "C",
+          "text": "Administer potassium routinely"
+        },
+        {
+          "id": "D",
+          "text": "Delay electrolyte monitoring until CK normalizes"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Rhabdomyolysis releases myoglobin and intracellular electrolytes, risking acute kidney injury and hyperkalemia. Prescribed isotonic crystalloid, close urine-output assessment, and serial renal and electrolyte monitoring are central; individualize fluids to cardiac and renal status.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Fluid restriction can worsen renal hypoperfusion unless another condition requires restriction."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Rhabdomyolysis can cause hyperkalemia; routine potassium supplementation may be dangerous."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Electrolyte abnormalities, particularly hyperkalemia, can become life-threatening before CK normalizes."
+          }
+        ]
+      },
+      "clinicalPearl": "Trend potassium, creatinine, and urine output; CK alone does not guide immediate safety.",
+      "references": "hard",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "rhabdomyolysis with evolving acute kidney injury",
+        "difficulty": [
+          {
+            "title": "Rhabdomyolysis: an American Association for the Surgery of Trauma Critical Care Committee Clinical Consensus Document",
+            "organization": "Trauma Surgery & Acute Care Open",
+            "year": 2022,
+            "url": "https://doi.org/10.1136/tsaco-2021-000836"
+          }
+        ],
+        "clinicalJudgment": "Rhabdomyolysis with evolving acute kidney injury: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0354",
+      "number": 354,
+      "title": "Postoperative delirium versus emergence agitation",
+      "stem": "An older adult becomes acutely disoriented and inattentive hours after major surgery, alternating between drowsiness and pulling at monitoring leads. Which approach is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume expected aging"
+        },
+        {
+          "id": "B",
+          "text": "Assess for delirium and reversible causes including hypoxia, infection, pain, medications, and metabolic disturbance"
+        },
+        {
+          "id": "C",
+          "text": "Give benzodiazepines as first-line treatment for all agitation"
+        },
+        {
+          "id": "D",
+          "text": "Apply restraints and keep the room continuously active"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Acute fluctuating attention and cognition are consistent with delirium. Evaluate and correct precipitating factors, review medications, optimize pain control and sleep, provide orientation and sensory aids, and use least restrictive safety measures.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Acute confusion is not an expected consequence of aging and needs evaluation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Benzodiazepines can worsen delirium and are generally reserved for specific indications such as alcohol or benzodiazepine withdrawal."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Restraints and excess stimulation may intensify distress and worsen delirium."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat the cause of delirium and use multicomponent nonpharmacologic care; avoid reflexive sedation and restraints.",
+      "references": "moderate",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "postoperative delirium versus emergence agitation",
+        "difficulty": [
+          {
+            "title": "American Geriatrics Society Abstracted Clinical Practice Guideline for Postoperative Delirium in Older Adults",
+            "organization": "Journal of the American Geriatrics Society",
+            "year": 2015,
+            "url": "https://doi.org/10.1111/jgs.13281"
+          }
+        ],
+        "clinicalJudgment": "Postoperative delirium versus emergence agitation: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0355",
+      "number": 355,
+      "title": "ICU delirium prevention through sleep promotion",
+      "stem": "A ventilated patient has fragmented sleep, nighttime interruptions, and fluctuating attention. Which nursing plan best supports delirium prevention?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cluster appropriate care, reduce nighttime noise and light, support daytime wakefulness and mobility, and use orientation cues"
+        },
+        {
+          "id": "B",
+          "text": "Keep lights bright overnight"
+        },
+        {
+          "id": "C",
+          "text": "Schedule benzodiazepines to ensure sleep"
+        },
+        {
+          "id": "D",
+          "text": "Avoid family interaction and sensory aids"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Multicomponent ICU delirium prevention includes sleep promotion, orientation, hearing and vision aids, early mobility when appropriate, minimizing avoidable sedation, and addressing pain and physiologic triggers. Cluster care when clinically safe and preserve a day-night pattern.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A bright, noisy environment overnight disrupts circadian rhythm and sleep."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Routine benzodiazepines can increase delirium risk and are not a general sleep strategy in ICU patients."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Family engagement and sensory aids can support orientation and reduce distress when appropriate."
+          }
+        ]
+      },
+      "clinicalPearl": "Promote circadian rhythm with daytime activity, nighttime quiet, orientation, and minimization of avoidable sedation.",
+      "references": "moderate",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "icu delirium prevention through sleep promotion",
+        "difficulty": [
+          {
+            "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+            "organization": "SCCM",
+            "year": 2018,
+            "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          }
+        ],
+        "clinicalJudgment": "ICU delirium prevention through sleep promotion: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0356",
+      "number": 356,
+      "title": "Alcohol withdrawal seizure precautions and treatment",
+      "stem": "A patient with alcohol dependence is admitted 18 hours after last drink and develops tremor, tachycardia, diaphoresis, and visual disturbances. Which action is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Use seizure precautions and promptly administer prescribed symptom-triggered withdrawal medication with reassessment"
+        },
+        {
+          "id": "B",
+          "text": "Give a meal and allow unobserved sleep"
+        },
+        {
+          "id": "C",
+          "text": "Use restraints instead of medication"
+        },
+        {
+          "id": "D",
+          "text": "Wait for a seizure to confirm withdrawal"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Early withdrawal can progress to seizures and delirium. Assess severity with an appropriate tool when feasible, initiate prescribed benzodiazepine-based treatment and supportive care, monitor closely, and evaluate for other causes and complications.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Nutrition and sleep alone do not treat neuroexcitation, and unobserved sleep is unsafe in an escalating syndrome."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Restraints do not treat withdrawal physiology and can increase injury and agitation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treatment should not be delayed until a seizure occurs; the clinical syndrome warrants timely management."
+          }
+        ]
+      },
+      "clinicalPearl": "Do not wait for seizures: recognize evolving withdrawal and treat according to a monitored protocol.",
+      "references": "hard",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "alcohol withdrawal seizure precautions and treatment",
+        "difficulty": [
+          {
+            "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
+            "organization": "ASAM",
+            "year": 2020,
+            "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
+          }
+        ],
+        "clinicalJudgment": "Alcohol withdrawal seizure precautions and treatment: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0357",
+      "number": 357,
+      "title": "Validated ICU delirium assessment",
+      "stem": "A sedated ICU patient is intermittently arousable. The team wants to determine whether delirium is present. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Diagnose delirium from any hallucination"
+        },
+        {
+          "id": "B",
+          "text": "Apply a validated ICU delirium instrument when sufficiently arousable, after assessing sedation level"
+        },
+        {
+          "id": "C",
+          "text": "Use orientation to person alone as the definitive test"
+        },
+        {
+          "id": "D",
+          "text": "Do not assess delirium during hospitalization"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Validated tools such as CAM-ICU or the Intensive Care Delirium Screening Checklist support systematic assessment. First determine arousal; delirium assessment is not interpretable in a deeply unresponsive patient, and a positive screen requires clinical evaluation.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Hallucinations may occur for several reasons and are not sufficient alone to diagnose delirium."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Assessment should be systematic and performed when arousal permits; sedation affects interpretability."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Orientation to person alone is insufficient to assess core features of delirium."
+          }
+        ]
+      },
+      "clinicalPearl": "Assess arousal first, then use a validated delirium tool at an interpretable level of consciousness.",
+      "references": "moderate",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "validated icu delirium assessment",
+        "difficulty": [
+          {
+            "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+            "organization": "SCCM",
+            "year": 2018,
+            "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          }
+        ],
+        "clinicalJudgment": "Validated ICU delirium assessment: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0358",
+      "number": 358,
+      "title": "Myasthenia gravis and medication-related weakness",
+      "stem": "A patient with myasthenia gravis develops worsening weakness after a newly prescribed medication. Which nursing action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume disease progression and continue without review"
+        },
+        {
+          "id": "B",
+          "text": "Assess respiratory and bulbar function, identify the medication, and promptly notify the prescriber for risk review"
+        },
+        {
+          "id": "C",
+          "text": "Encourage strenuous exercise"
+        },
+        {
+          "id": "D",
+          "text": "Withhold all maintenance medications indefinitely"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Several medications can exacerbate myasthenic weakness. New deterioration requires urgent assessment of swallowing, cough, and respiratory mechanics, medication reconciliation, and prescriber review; do not independently discontinue all chronic therapy.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A temporal medication association should be investigated because drug-related exacerbation may be reversible."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Strenuous exercise during acute worsening can increase fatigue and does not address respiratory risk."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Abruptly withholding all maintenance therapy can cause harm; decisions should be individualized with the treating team."
+          }
+        ]
+      },
+      "clinicalPearl": "With new myasthenic weakness, assess airway protection and respiratory function while reviewing recent medication changes.",
+      "references": "hard",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "myasthenia gravis and medication-related weakness",
+        "difficulty": [
+          {
+            "title": "International consensus guidance for management of myasthenia gravis",
+            "organization": "Neurology",
+            "year": 2021,
+            "url": "https://doi.org/10.1212/WNL.0000000000011124"
+          }
+        ],
+        "clinicalJudgment": "Myasthenia gravis and medication-related weakness: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0359",
+      "number": 359,
+      "title": "Stroke-related aphasia and communication support",
+      "stem": "A patient with expressive aphasia becomes frustrated when unable to answer questions. Which nursing strategy is best?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Speak loudly and rapidly"
+        },
+        {
+          "id": "B",
+          "text": "Ask multiple questions and finish sentences"
+        },
+        {
+          "id": "C",
+          "text": "Use short statements, allow response time, and offer reliable yes/no or picture-based choices"
+        },
+        {
+          "id": "D",
+          "text": "Assume impaired speech means impaired decision-making capacity"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Expressive aphasia affects language production but does not by itself establish impaired cognition or decision-making capacity. Use short statements, one idea at a time, adequate response time, communication aids, and confirmation of understanding.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Loud rapid speech does not improve language processing and may increase frustration."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Multiple questions and finishing sentences can overwhelm or misrepresent the patient's intended response."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Aphasia alone does not establish incapacity; support communication before evaluating understanding and preferences."
+          }
+        ]
+      },
+      "clinicalPearl": "Adapt communication to aphasia and presume decision-making ability unless a decision-specific assessment indicates otherwise.",
+      "references": "moderate",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "stroke-related aphasia and communication support",
+        "difficulty": [
+          {
+            "title": "Guidelines for Adult Stroke Rehabilitation and Recovery",
+            "organization": "AHA/ASA",
+            "year": 2016,
+            "url": "https://doi.org/10.1161/STR.0000000000000098"
+          }
+        ],
+        "clinicalJudgment": "Stroke-related aphasia and communication support: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0360",
+      "number": 360,
+      "title": "ICU moral distress and ethical escalation",
+      "stem": "A critical-care nurse reports moral distress because the treatment plan appears inconsistent with the patient's goals. Which response best supports ethical practice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dismiss the concern because treatment decisions belong only to physicians"
+        },
+        {
+          "id": "B",
+          "text": "Encourage silence to avoid conflict"
+        },
+        {
+          "id": "C",
+          "text": "Document privately but do not communicate it"
+        },
+        {
+          "id": "D",
+          "text": "Use respectful team communication to clarify patient goals, raise the concern interprofessionally, and request ethics support when needed"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Moral distress can arise when clinicians perceive conflict between ethically appropriate action and constraints. Structured communication, clarification of patient preferences and goals, interprofessional discussion, and ethics consultation when appropriate support patient-centered care.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Ethical care is interprofessional; nurses have a responsibility to advocate and communicate concerns."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Silence can perpetuate conflict and undermine patient-centered decision-making."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Private documentation without communication does not resolve the clinical or ethical concern."
+          }
+        ]
+      },
+      "clinicalPearl": "Raise concerns through respectful interprofessional dialogue and ethics resources while keeping patient goals central.",
+      "references": "moderate",
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "icu moral distress and ethical escalation",
+        "difficulty": [
+          {
+            "title": "Code of Ethics for Nurses with Interpretive Statements",
+            "organization": "American Nurses Association",
+            "year": 2015,
+            "url": "https://www.nursingworld.org/coe-view-only"
+          }
+        ],
+        "clinicalJudgment": "ICU moral distress and ethical escalation: recognize the clinical problem and choose a safe, evidence-informed critical-care response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
