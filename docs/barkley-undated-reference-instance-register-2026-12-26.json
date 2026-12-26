@@ -3,9 +3,9 @@
   "asOf": "2026-12-26",
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
-  "totalReferenceInstances": 767,
-  "undatedReferenceInstances": 354,
-  "uniqueUndatedSourceLocators": 317,
+  "totalReferenceInstances": 768,
+  "undatedReferenceInstances": 351,
+  "uniqueUndatedSourceLocators": 314,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date.",
   "records": [
     {
@@ -29,26 +29,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     },
     {
-      "questionId": "BARKLEY-0065",
-      "topic": "Common causes of chronic cough",
-      "referenceIndex": 1,
-      "referenceText": "CHEST chronic cough guideline and expert-panel reports; medication and exposure review. https://journal.chestnet.org/article/S0012-3692(17)32918-5/fulltext",
-      "sourceLocator": "https://journal.chestnet.org/article/S0012-3692(17)32918-5/fulltext",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
-    },
-    {
-      "questionId": "BARKLEY-0067",
-      "topic": "Suspected obstructive sleep apnea",
-      "referenceIndex": 1,
-      "referenceText": "American Academy of Sleep Medicine guideline for diagnostic testing of adult obstructive sleep apnea. https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/",
-      "sourceLocator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
-    },
-    {
       "questionId": "BARKLEY-0087",
       "topic": "Initial evaluation of a thyroid nodule",
       "referenceIndex": 2,
@@ -57,16 +37,6 @@
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0095",
-      "topic": "Duodenal ulcer symptoms",
-      "referenceIndex": 1,
-      "referenceText": "American College of Gastroenterology guidance on H. pylori and peptic ulcer disease. https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes",
-      "sourceLocator": "https://www.niddk.nih.gov/health-information/digestive-diseases/peptic-ulcers-stomach-ulcers/symptoms-causes",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
     },
     {
       "questionId": "BARKLEY-0102",
@@ -3549,6 +3519,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
     }
   ],
-  "pre2022ReferenceInstances": 129,
-  "pre2022SourceLocators": 108
+  "pre2022ReferenceInstances": 131,
+  "pre2022SourceLocators": 110
 }
