@@ -164,5 +164,5 @@ All 120 questions (CCRN-ADULT-0481–0600) have question-level clinical and evid
 - The question-level tracker and structured ledger are reconciled to the current bank content and exact reference URLs.
 - Reference records are regenerated from the runtime bank so removed/orphaned ledger references are dropped and all current references are represented.
 - The structured ledger records each reference's source identity, claim-support, currency outcome, and whether the basis was the existing item-level tracker/prior source review or a direct source lookup in the final batch.
-- Current reference inventory: **736 instances across 338 unique URLs**; 138 instances predate 2022 and 82 predate 2020.
+- Current reference inventory: **735 instances across 338 unique URLs**; 138 instances predate 2022 and 82 predate 2020.
 - Full integrated CI remains pending the latest commit; no merge or deployment was performed.
