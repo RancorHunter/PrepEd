@@ -78,45 +78,45 @@
     {
       "questionId": "CCRN-ADULT-0116",
       "number": 116,
-      "title": "Ventilator-associated pneumonia with culture-directed de-escalation",
-      "stem": "A mechanically ventilated patient is treated empirically for suspected ventilator-associated pneumonia. Respiratory and blood cultures identify a susceptible pathogen, and the patient is improving. What is the best antimicrobial stewardship approach?",
+      "title": "Choose empiric antimicrobial coverage for ventilator-associated pneumonia with multidrug-resistance risk",
+      "stem": "A mechanically ventilated patient develops new fever, purulent secretions, worsening oxygenation, and a new infiltrate after several days in the ICU. The patient has recent IV antibiotic exposure and local data show substantial MRSA and resistant Pseudomonas prevalence. Cultures are pending. Which approach is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Continue all empiric broad-spectrum agents for the entire admission"
+          "text": "Withhold empiric therapy until final cultures return, regardless of clinical deterioration."
         },
         {
           "id": "B",
-          "text": "Narrow therapy to the most appropriate targeted regimen and reassess duration using clinical response and local guidance"
+          "text": "Obtain appropriate cultures promptly and initiate empiric coverage for likely resistant pathogens according to local antibiogram and patient risk, then reassess for de-escalation."
         },
         {
           "id": "C",
-          "text": "Add a second agent despite susceptibility and clinical improvement"
+          "text": "Use a single narrow-spectrum agent that does not cover likely resistant organisms."
         },
         {
           "id": "D",
-          "text": "Stop all antimicrobials immediately because the patient is improving"
+          "text": "Continue the same empiric regimen indefinitely without reviewing cultures or response."
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "When microbiology identifies a causative pathogen and susceptibility profile, therapy should generally be narrowed to an effective targeted regimen. Reassess clinical response, source control, and duration; avoid unnecessary combination or prolonged broad-spectrum treatment.",
+        "correctAnswer": "For suspected VAP with risk factors for resistant pathogens, obtain respiratory and blood cultures when feasible without delaying needed therapy, then select empiric coverage based on local antibiogram, prior IV antibiotics, severity, and MRSA/Pseudomonas risk. Reassess microbiology and clinical response promptly and narrow therapy when appropriate.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Empiric broad coverage should be reassessed when reliable culture and susceptibility results are available; unnecessary continuation increases toxicity and resistance."
+            "whyIncorrect": "Waiting for final cultures in a clinically deteriorating patient can delay treatment of serious infection."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Combination therapy is not routinely needed when a susceptible pathogen can be treated effectively with a narrower regimen."
+            "whyIncorrect": "Narrow therapy that omits likely resistant pathogens may be inadequate in a patient with defined MDR risk factors."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Clinical improvement supports response but does not by itself justify stopping all treatment before an appropriate course is completed."
+            "whyIncorrect": "Failure to reassess cultures and response promotes unnecessary broad-spectrum exposure and resistance."
           }
         ]
       },
-      "clinicalPearl": "Use culture results and clinical trajectory to de-escalate VAP therapy rather than maintaining empiric breadth by default.",
+      "clinicalPearl": "In suspected VAP with MDR risk, obtain cultures and choose empiric coverage using local resistance data and patient risk, then de-escalate when results return.",
       "references": [
         {
           "url": "https://doi.org/10.1093/cid/ciw353",
@@ -129,8 +129,8 @@
         "subjectId": "respiratory",
         "subtopic": "Ventilator-associated pneumonia with culture-directed de-escalation",
         "difficulty": "hard",
-        "clinicalJudgment": "Apply antimicrobial stewardship by integrating pathogen susceptibility, clinical response, and infection source to guide de-escalation.",
-        "learningObjective": "Use culture results and clinical response to de-escalate empiric VAP therapy to the narrowest effective regimen and an individualized appropriate duration."
+        "clinicalJudgment": "Select risk-based empiric antimicrobial coverage for suspected VAP",
+        "learningObjective": "Use recent IV antibiotic exposure, severity, and local MRSA/Pseudomonas prevalence to select empiric therapy while cultures are pending, then de-escalate."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {

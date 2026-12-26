@@ -431,45 +431,45 @@
     {
       "questionId": "CCRN-ADULT-0266",
       "number": 266,
-      "title": "Disseminated intravascular coagulation with bleeding",
-      "stem": "A patient with septic shock develops oozing from vascular access sites, thrombocytopenia, prolonged PT, low fibrinogen, and elevated D-dimer. Which management principle is most appropriate?",
+      "title": "Sepsis-associated DIC without active bleeding",
+      "stem": "A patient with septic shock has falling platelets, prolonged PT, low fibrinogen, and markedly elevated D-dimer, but no active bleeding or planned invasive procedure. Which management principle is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Correct laboratory values routinely with plasma and platelets regardless of bleeding"
+          "text": "Transfuse platelets, plasma, and cryoprecipitate immediately to normalize every abnormal laboratory value."
         },
         {
           "id": "B",
-          "text": "Treat the underlying cause and provide blood component support guided by active bleeding and procedures"
+          "text": "Treat the underlying infection and source, trend coagulation and organ function, and reserve blood components for clinically significant bleeding or an indicated procedure."
         },
         {
           "id": "C",
-          "text": "Begin therapeutic anticoagulation in every patient with DIC"
+          "text": "Begin full-dose anticoagulation in every patient with DIC regardless of bleeding risk."
         },
         {
           "id": "D",
-          "text": "Stop source-control efforts until coagulation tests normalize"
+          "text": "Delay source control until PT and fibrinogen return to normal."
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "DIC is a systemic coagulation disorder triggered by an underlying condition such as sepsis. Treat the cause urgently; use platelets, plasma, and fibrinogen replacement when clinically indicated by bleeding or procedural risk, guided by laboratory trends and clinical status.",
+        "correctAnswer": "DIC is a systemic coagulation disorder triggered by conditions such as sepsis. Treat the underlying cause and monitor clinical status and coagulation trends. In the absence of active bleeding or a planned invasive procedure, do not transfuse solely to normalize laboratory values; component therapy is guided by bleeding and procedural needs.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Routine transfusion solely to normalize laboratory values can expose patients to unnecessary risk and is not recommended."
+            "whyIncorrect": "Routine transfusion to normalize laboratory values without bleeding or a procedure exposes the patient to unnecessary transfusion risks."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Anticoagulation is individualized for selected thrombosis-predominant cases, not universally indicated in bleeding DIC."
+            "whyIncorrect": "Therapeutic anticoagulation is not universal in DIC and may worsen bleeding; it is considered selectively in thrombosis-predominant situations."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Source control and treatment of sepsis are essential and should not be delayed until coagulation tests normalize."
+            "whyIncorrect": "Source control is urgent in septic shock and must not wait for coagulation normalization."
           }
         ]
       },
-      "clinicalPearl": "In DIC, reverse the trigger and target component replacement to bleeding and procedural needs rather than laboratory normalization alone.",
+      "clinicalPearl": "In DIC without active bleeding or a planned procedure, treat the trigger and trend coagulation; do not transfuse solely to normalize laboratory values.",
       "references": [
         {
           "title": "Disseminated Intravascular Coagulation: An Update on Pathogenesis, Diagnosis, and Treatment",
@@ -482,8 +482,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "DIC in septic shock",
         "difficulty": "hard",
-        "clinicalJudgment": "Treat the precipitating cause of DIC and target component therapy to bleeding",
-        "learningObjective": "Recognize consumptive coagulopathy in septic shock, prioritize infection treatment and source control, and use blood-component support according to active bleeding, procedural risk, and serial coagulation results rather than laboratory normalization alone."
+        "clinicalJudgment": "Manage sepsis-associated DIC without active bleeding",
+        "learningObjective": "Treat infection/source and monitor coagulation; reserve blood-component support for active bleeding or procedural need rather than laboratory normalization alone."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
