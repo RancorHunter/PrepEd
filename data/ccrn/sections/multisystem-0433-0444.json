@@ -16,11 +16,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Reassess the whole perfusion picture, cardiac output, volume responsiveness, and source control rather than relying on MAP alone."
+          "text": "Stop vasopressors because MAP is above 65 mm Hg."
         },
         {
           "id": "B",
-          "text": "Stop vasopressors because MAP is above 65 mm Hg."
+          "text": "Reassess the whole perfusion picture, cardiac output, volume responsiveness, and source control rather than relying on MAP alone."
         },
         {
           "id": "C",
@@ -31,12 +31,12 @@
           "text": "Assume the mottling is benign if urine output is unchanged."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "MAP is one target; persistent signs of hypoperfusion require reassessment of flow, volume status, cardiac function, and source control.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "A target MAP does not prove adequate tissue perfusion and does not justify abruptly stopping support."
           },
           {
@@ -87,18 +87,18 @@
         },
         {
           "id": "B",
-          "text": "Stop the infusion, leave the catheter initially for aspiration/antidote per protocol, and establish alternate access."
-        },
-        {
-          "id": "C",
           "text": "Apply a tight tourniquet proximal to the site."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Remove the catheter immediately and apply ice."
+        },
+        {
+          "id": "D",
+          "text": "Stop the infusion, leave the catheter initially for aspiration/antidote per protocol, and establish alternate access."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Stop delivery, follow extravasation protocol, aspirate through the catheter if indicated, administer prescribed antidote such as phentolamine, and obtain alternate access.",
         "distractors": [
@@ -107,11 +107,11 @@
             "whyIncorrect": "Flushing may drive more vasopressor into tissue and worsen ischemia."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "A tourniquet can worsen tissue ischemia and is not routine treatment."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Immediate removal may forfeit the opportunity to aspirate residual drug; warm compresses are generally preferred over ice for vasopressor extravasation."
           }
         ]
@@ -284,35 +284,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Rapidly reduce shear stress with IV beta blockade and carefully titrated blood-pressure control while arranging definitive management."
-        },
-        {
-          "id": "B",
           "text": "Give a vasodilator before controlling heart rate in all cases."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Allow severe hypertension to preserve cerebral perfusion."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Administer thrombolytic therapy for presumed myocardial infarction."
+        },
+        {
+          "id": "D",
+          "text": "Rapidly reduce shear stress with IV beta blockade and carefully titrated blood-pressure control while arranging definitive management."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Anti-impulse therapy reduces heart rate and aortic wall stress; beta blockade is generally initiated before or with vasodilator therapy.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "A vasodilator alone can cause reflex tachycardia and increase shear stress."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Uncontrolled hypertension increases risk of extension or rupture; perfusion must be monitored during controlled reduction."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Thrombolysis is contraindicated in suspected aortic dissection because of catastrophic bleeding risk."
           }
         ]
@@ -351,11 +351,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Discharge once pain temporarily resolves."
+          "text": "Urgent cardiology reassessment and an early invasive strategy based on high-risk features."
         },
         {
           "id": "B",
-          "text": "Urgent cardiology reassessment and an early invasive strategy based on high-risk features."
+          "text": "Discharge once pain temporarily resolves."
         },
         {
           "id": "C",
@@ -366,12 +366,12 @@
           "text": "Administer fibrinolysis as routine treatment for NSTEMI."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Recurrent ischemia and dynamic ECG changes indicate high risk and warrant urgent reassessment for invasive management.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Transient symptom improvement does not remove high-risk features or the need for inpatient management."
           },
           {
@@ -418,31 +418,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Routine postoperative vasodilation."
+          "text": "Cardiac tamponade from retained blood or clot and urgent surgical evaluation."
         },
         {
           "id": "B",
-          "text": "Hypovolemia as the only possible cause."
+          "text": "Routine postoperative vasodilation."
         },
         {
           "id": "C",
-          "text": "Cardiac tamponade from retained blood or clot and urgent surgical evaluation."
+          "text": "Hypovolemia as the only possible cause."
         },
         {
           "id": "D",
           "text": "Expected effects of analgesia."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Postoperative tamponade is life-threatening and may require immediate surgical re-exploration; classic signs may be incomplete.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Vasodilation alone does not explain rising CVP and impaired filling pattern."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Hypovolemia usually lowers filling pressures; retained clot can cause regional tamponade even with low drain output."
           },
           {
@@ -623,18 +623,18 @@
         },
         {
           "id": "B",
-          "text": "Avoid routine acute BP reduction unless pressure exceeds the recommended threshold or another indication exists; monitor closely."
-        },
-        {
-          "id": "C",
           "text": "Give a vasopressor to raise BP further."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Administer thrombolytic therapy solely because the BP is elevated."
+        },
+        {
+          "id": "D",
+          "text": "Avoid routine acute BP reduction unless pressure exceeds the recommended threshold or another indication exists; monitor closely."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "In patients not receiving reperfusion therapy, permissive hypertension is generally used unless BP is markedly elevated or another urgent indication exists.",
         "distractors": [
@@ -643,11 +643,11 @@
             "whyIncorrect": "Rapid reduction can compromise perfusion to ischemic penumbra."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Further elevation is not indicated without a specific perfusion strategy."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Blood pressure alone is not an indication for thrombolysis."
           }
         ]
@@ -694,14 +694,14 @@
         },
         {
           "id": "C",
-          "text": "Assess hemodynamic instability and reversible triggers; if AF is causing instability, prepare for synchronized cardioversion."
+          "text": "Start anticoagulation without assessing bleeding risk or duration."
         },
         {
           "id": "D",
-          "text": "Start anticoagulation without assessing bleeding risk or duration."
+          "text": "Assess hemodynamic instability and reversible triggers; if AF is causing instability, prepare for synchronized cardioversion."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Hemodynamically unstable AF attributable to the rhythm warrants synchronized cardioversion while correcting triggers.",
         "distractors": [
@@ -714,7 +714,7 @@
             "whyIncorrect": "Oral medication is too slow and may worsen hypotension in an unstable patient."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Anticoagulation decisions require assessment of stroke risk, bleeding risk, and context; it does not replace urgent stabilization."
           }
         ]
@@ -753,35 +753,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Treat each episode independently and avoid investigating triggers."
+          "text": "Activate urgent expert management for electrical storm, correct reversible triggers, optimize ischemia treatment, and use antiarrhythmic/sedation strategies as prescribed."
         },
         {
           "id": "B",
-          "text": "Stop telemetry to reduce alarm burden."
+          "text": "Treat each episode independently and avoid investigating triggers."
         },
         {
           "id": "C",
-          "text": "Give a routine oral antiarrhythmic and transfer to an unmonitored bed."
+          "text": "Stop telemetry to reduce alarm burden."
         },
         {
           "id": "D",
-          "text": "Activate urgent expert management for electrical storm, correct reversible triggers, optimize ischemia treatment, and use antiarrhythmic/sedation strategies as prescribed."
+          "text": "Give a routine oral antiarrhythmic and transfer to an unmonitored bed."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Electrical storm requires urgent multidisciplinary treatment, trigger correction, ischemia evaluation, and individualized antiarrhythmic and sympathetic-control strategies.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Repeated malignant ventricular arrhythmias constitute an emergency requiring coordinated treatment and trigger evaluation."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Continuous rhythm monitoring is essential in electrical storm."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Unmonitored care is unsafe and oral therapy alone is inadequate."
           }
         ]
