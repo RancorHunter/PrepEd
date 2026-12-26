@@ -633,7 +633,7 @@
     },
     "clinicalPearl": "Smoking cessation counseling for a current smoker is also commonly categorized as primary prevention of tobacco-related disease, although it treats an existing behavior.",
     "references": [
-      "Leavell and Clark prevention framework; standard preventive medicine terminology. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+      "Public Health Scotland. The Three Levels of Prevention. Publisher page last updated 14 December 2026; defines primary prevention as preventing problems before they occur. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -692,7 +692,8 @@
     },
     "clinicalPearl": "HPV vaccination is primary prevention; cervical screening is secondary prevention.",
     "references": [
-      "Standard preventive medicine terminology; CDC cervical cancer prevention resources. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+      "Public Health Scotland. The Three Levels of Prevention. Publisher page last updated 14 December 2026; defines secondary prevention as early detection and intervention. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/",
+      "CDC. Screening for Cervical Cancer. https://www.cdc.gov/cervical-cancer/screening/index.html"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -711,8 +712,8 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0013",
     "number": 13,
-    "topic": "Tertiary prevention",
-    "stem": "A patient is recovering after a myocardial infarction and is referred to a structured cardiac rehabilitation program to improve function and reduce recurrent events. Which prevention level is this?",
+    "topic": "Secondary prevention",
+    "stem": "A patient recovering after a myocardial infarction is referred to a structured cardiac rehabilitation program that includes exercise training, risk-factor management, and counseling to reduce the risk of future cardiac events. Which level of prevention is this?",
     "options": [
       {
         "id": "A",
@@ -731,31 +732,32 @@
         "text": "Primordial prevention."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Cardiac rehabilitation limits disability and complications after established cardiovascular disease.",
+      "correctAnswer": "Cardiac rehabilitation is explicitly described by the American Heart Association as a medically supervised secondary-prevention program. It combines exercise training with cardiovascular risk-factor management to reduce future events after established cardiovascular disease.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Primary prevention. The patient already has established cardiovascular disease."
+          "optionId": "A",
+          "whyIncorrect": "Tertiary prevention. Although rehabilitation can improve function and limit disability, the AHA specifically classifies cardiac rehabilitation as a secondary-prevention program because it targets recurrent events and modifiable cardiovascular risks."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Secondary prevention. The intervention is not screening for early disease; it is rehabilitation after an event."
+          "optionId": "B",
+          "whyIncorrect": "Primary prevention aims to prevent the initial development of disease; this patient already experienced a myocardial infarction."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Primordial prevention. Primordial prevention prevents development of population-level risk factors."
+          "whyIncorrect": "Primordial prevention seeks to prevent the emergence of risk factors at a population or societal level, not manage recurrent-event risk after myocardial infarction."
         }
       ]
     },
-    "clinicalPearl": "Cardiac rehabilitation includes exercise training, risk-factor management, education, and psychosocial support.",
+    "clinicalPearl": "The AHA identifies cardiac rehabilitation as secondary prevention after myocardial infarction. Rehabilitation programs may also improve function and reduce disability, but exam classification should follow the intervention's stated purpose: reducing recurrent cardiovascular events and controlling established risk factors.",
     "references": [
-      "AHA/ACC cardiac rehabilitation guidance; standard preventive medicine terminology. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+      "American Heart Association and American Association of Cardiovascular and Pulmonary Rehabilitation. Core Components of Cardiac Rehabilitation Programs: 2024 Update. Updated 24 September 2024; identifies cardiac rehabilitation as a medically supervised secondary-prevention program. https://professional.heart.org/en/science-news/core-components-of-cardiac-rehabilitation-programs-2024-update",
+      "Public Health Scotland. The Three Levels of Prevention. Publisher page last updated 14 December 2026. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
-      "subtopic": "Tertiary prevention",
+      "subtopic": "Secondary prevention",
       "difficulty": "moderate"
     },
     "examMappings": {
@@ -810,7 +812,8 @@
     },
     "clinicalPearl": "Immunocompromised adults may receive dose 2 after 1–2 months when an accelerated schedule is beneficial; follow current CDC notes.",
     "references": [
-      "CDC Adult Immunization Schedule and Notes (current posted schedule). https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html"
+      "CDC. Adult Immunization Schedule Notes, United States, 2025. Published 2 July 2025; adult schedule addendum updated 27 April 2026. Recombinant zoster vaccine: two doses 2–6 months apart for immunocompetent adults aged 50 years and older; shortened interval for selected immunocompromised adults. https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html",
+      "CDC. Shingles Vaccine Recommendations. Reviewed 22 October 2024. https://www.cdc.gov/vaccines/vpd/shingles/hcp/"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -928,7 +931,7 @@
     },
     "clinicalPearl": "Tdap is recommended during each pregnancy, regardless of the interval since the previous Tdap dose.",
     "references": [
-      "CDC Adult Immunization Schedule and pregnancy vaccination guidance. https://www.cdc.gov/pertussis/vaccines/tdap-vaccination-during-pregnancy.html"
+      "CDC. Tdap Vaccination for Pregnant Women. Updated 2 December 2025; recommends Tdap during every pregnancy at 27–36 weeks, preferably earlier in that interval. https://www.cdc.gov/pertussis/vaccines/tdap-vaccination-during-pregnancy.html"
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy",
@@ -987,7 +990,8 @@
     },
     "clinicalPearl": "If the two doses in a two-dose schedule are given less than 5 months apart, an additional dose is needed. Immunocompromised persons need three doses even when starting at ages 9–14.",
     "references": [
-      "CDC HPV vaccination recommendations and Adult Immunization Schedule Notes. https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html"
+      "CDC. HPV Vaccine Recommendations: Vaccination Considerations. Two-dose series for most persons starting before age 15; third dose required if doses are less than 5 months apart; three doses for immunocompromised persons. https://www.cdc.gov/hpv/hcp/vaccination-considerations/",
+      "CDC. Child Immunization Schedule Notes, United States, 2025. Reviewed 2 July 2025. https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
