@@ -14,9 +14,13 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 - Evidence-reviewed: **600 / 600**
 - Pending evidence review: **0 / 600**
-- Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
-- Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
+- Stem or answer-key changes in this pass: clarified critical ITP bleeding in 0192; corrected the transfusion response in 0234; corrected a distractor explanation in 0235. Item-specific taxonomy objectives were refined for the previously pending endocrine/GI/renal questions.
+- Reference improvements in this pass: completed the final 36 pending question reviews; corrected the acute-liver-failure DOI/title, ITP reference title and added the 2026 critical-bleeding guideline, glucocorticoid-induced adrenal-insufficiency source, IDSA catheter-infection DOI, and ISTH TTP DOIs; removed mismatched AHRQ telemedicine and WSES procalcitonin citations; added 2024 SIS, 2024 PHSA escharotomy, 2026 CRRT citrate, 2025 ICU RRT, and 2026 ESGE sources.
 - All questions remain draft; this tracker is not release approval.
+
+## Final reconciliation
+
+The prior tracker header overstated completion while 36 rows still read Pending. Those 36 items have now been reviewed and their rows updated below. The item-level table now contains 600 Evidence-reviewed rows and zero Pending rows. This is editorial/evidence-review completion, not release approval; the bank remains in draft mode pending final integrated validation and owner review.
 
 ## Item-level status
 
@@ -202,66 +206,66 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0178 | Evidence-reviewed — 2024 AABB Circular of Information and 2025 CDC hemovigilance protocol support immediate cessation and investigation of suspected acute hemolytic transfusion reaction. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0179 | Evidence-reviewed — 2020 ISTH TTP guideline supports urgent plasma exchange and treatment based on clinical probability without waiting for ADAMTS13 confirmation. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0180 | Evidence-reviewed — 2024 CHEST critical-care transfusion guideline and 2023 AABB international guideline support a restrictive threshold near 7 g/dL for most stable critically ill adults, with clinical exceptions. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0181 | Pending evidence review |
+| CCRN-ADULT-0181 | Evidence-reviewed — The 2024 Surgical Infection Society guideline supports timely source control and appropriate antimicrobials for complicated intra-abdominal infection; the 2024 IDSA update supports diagnostic evaluation and cultures. Trauma/peritonitis cues warrant urgent surgical escalation. |
 | CCRN-ADULT-0182 | Evidence-reviewed — 2017 IDSA/SHEA fulminant-CDI guidance supports high-dose oral/enteral vancomycin plus IV metronidazole and rectal vancomycin when ileus is present; added 2026 AGA practice update for current multidisciplinary management. |
-| CCRN-ADULT-0183 | Pending evidence review |
-| CCRN-ADULT-0184 | Pending evidence review |
-| CCRN-ADULT-0185 | Pending evidence review |
-| CCRN-ADULT-0186 | Pending evidence review |
+| CCRN-ADULT-0183 | Evidence-reviewed — Tokyo Guidelines 2018 identify severe cholangitis with organ dysfunction as requiring immediate organ support and urgent biliary drainage after initial stabilization; waiting for bilirubin normalization would delay source control. |
+| CCRN-ADULT-0184 | Evidence-reviewed — KDIGO 2012 remains the current finalized AKI guideline; the 2026 AKI/AKD update is still a public-review draft. Post-obstructive diuresis requires close output, volume, and electrolyte monitoring with individualized replacement; no fixed replacement fraction is asserted. |
+| CCRN-ADULT-0185 | Evidence-reviewed — KDIGO AKI guidance and 2025 ICU renal-replacement guidance support urgent RRT for serious uremic complications; a 2025 ICU RRT guideline explicitly includes uremic pericarditis as an urgent indication. |
+| CCRN-ADULT-0186 | Evidence-reviewed — The 2025 AHA Adult Advanced Life Support guideline supports IV magnesium for torsades with prolonged QT, correction of electrolyte abnormalities, and avoidance of QT-prolonging agents. |
 | CCRN-ADULT-0187 | Evidence-reviewed — revised from a near-duplicate of question 0151 to test a distinct DKA phase: glucose falls before ketoacidosis resolves. 2024 adult hyperglycemic-crisis consensus supports adding dextrose while continuing insulin until DKA resolution. |
 | CCRN-ADULT-0188 | Evidence-reviewed — revised from a near-duplicate of question 0160 to test citrate-induced hypocalcemia during massive transfusion. 2023 European major-bleeding guideline supports ionized-calcium monitoring and calcium replacement. |
-| CCRN-ADULT-0189 | Pending evidence review |
+| CCRN-ADULT-0189 | Evidence-reviewed — Corrected a misattributed AASLD DOI that actually identifies a 2020 vascular-liver/procedural-bleeding guideline. Replaced it with the AASLD acute-liver-failure update and a 2022 liver-ICU review supporting avoidance of routine plasma solely to normalize INR before low-risk procedures. |
 | CCRN-ADULT-0190 | Evidence-reviewed — revised from a near-duplicate of question 0159 to test neutropenic enterocolitis. 2021 WSES acute-abdomen-in-immunocompromised guideline supports bowel rest and broad-spectrum antibiotics, with surgery reserved for perforation/ischemia. |
 | CCRN-ADULT-0191 | Evidence-reviewed — revised from a near-duplicate massive-transfusion hypocalcemia item to severe sickle-cell acute chest syndrome. 2020 ASH transfusion-support guideline supports red-cell exchange for severe ACS; oxygen, antibiotics, analgesia, and incentive spirometry are standard supportive care. |
-| CCRN-ADULT-0192 | Pending evidence review |
-| CCRN-ADULT-0193 | Pending evidence review |
-| CCRN-ADULT-0194 | Pending evidence review |
+| CCRN-ADULT-0192 | Evidence-reviewed — Corrected a mismatched HIT taxonomy and an inaccurate 2019 ITP citation title. Clarified the stem as critical bleeding with hemodynamic instability and updated the treatment/reference to the 2026 critical-bleeding guideline plus the 2019 international ITP consensus report. |
+| CCRN-ADULT-0193 | Evidence-reviewed — The 2024 ACG acute-pancreatitis guideline supports moderately aggressive, reassessed crystalloid therapy with caution for cardiopulmonary comorbidity; new hypoxemia and opacities require ARDS assessment rather than unmonitored fluid boluses. |
+| CCRN-ADULT-0194 | Evidence-reviewed — Replaced an inapplicable primary-adrenal-insufficiency citation with the 2024 ESE/Endocrine Society glucocorticoid-induced adrenal-insufficiency guideline and retained Society for Endocrinology emergency guidance; both support parenteral glucocorticoids and fluids for hemodynamic instability. |
 | CCRN-ADULT-0195 | Evidence-reviewed — revised from a near-duplicate acute hyponatremic-seizure item to dangerous overcorrection after aquaresis. 2022 Society for Endocrinology guidance and 2024 treatment standard support close monitoring and controlled use of desmopressin/electrolyte-free water to prevent or reverse overcorrection. |
 | CCRN-ADULT-0196 | Evidence-reviewed — 2023 UK Kidney Association hyperkalemia guideline added to KDIGO conference guidance for IV calcium in hyperkalemia with ECG changes. |
-| CCRN-ADULT-0197 | Pending evidence review |
-| CCRN-ADULT-0198 | Pending evidence review |
-| CCRN-ADULT-0199 | Pending evidence review |
+| CCRN-ADULT-0197 | Evidence-reviewed — The 2026 International Guideline supports individualized pressure offloading and repositioning; the ACDIS source addresses diagnostic/coding uncertainty around acute skin failure. Vasopressor exposure alone is not treated as diagnostic. |
+| CCRN-ADULT-0198 | Evidence-reviewed — AASLD 2021 ascites/SBP guidance supports prompt diagnostic paracentesis in hospitalized patients with cirrhosis and ascites and empiric antibiotics when SBP is identified; cultures should not delay treatment in unstable sepsis. |
+| CCRN-ADULT-0199 | Evidence-reviewed — The ATA hypothyroidism guideline supports IV levothyroxine with empiric IV glucocorticoid coverage preceding thyroid hormone in myxedema coma; the source remains the relevant finalized professional guideline. |
 | CCRN-ADULT-0200 | Evidence-reviewed — revised from a near-duplicate thyroid-storm item to acute symptomatic post-thyroidectomy hypocalcemia. 2022 International Workshop and 2025 best-practice hypoparathyroidism guidance support IV calcium for stridor/tetany/QT prolongation with cardiac monitoring. |
 | CCRN-ADULT-0201 | Evidence-reviewed — 2022 Society for Endocrinology emergency guidance and 2024 hyponatremia treatment standard added to replace the 2014-only reference; controlled hypertonic saline is appropriate for moderate/severe neurologic symptoms. |
 | CCRN-ADULT-0202 | Evidence-reviewed — revised from a duplicate central-DI scenario to hypovolemic hypernatremia from GI water loss. 2023 adult hypernatremia review supports isotonic resuscitation first in shock, then controlled free-water replacement. |
 | CCRN-ADULT-0203 | Evidence-reviewed — revised from a duplicate tumor-lysis scenario to symptomatic hyperviscosity in Waldenström macroglobulinemia. 2023 ASFA and 2022 BSH guidance support urgent plasma exchange without waiting for a viscosity threshold. |
-| CCRN-ADULT-0204 | Pending evidence review |
+| CCRN-ADULT-0204 | Evidence-reviewed — AABB transfusion-reaction resources and the Circular of Information support evaluation of delayed hemolysis, antibody documentation, and antigen-negative/crossmatch-compatible blood for future transfusions. |
 | CCRN-ADULT-0205 | Evidence-reviewed — revised from a duplicate TRALI scenario to septic transfusion reaction from bacterial contamination. AABB and CDC hemovigilance guidance support immediate cessation, patient/product cultures, transfusion-service notification, and sepsis treatment. |
-| CCRN-ADULT-0206 | Pending evidence review |
-| CCRN-ADULT-0207 | Pending evidence review |
-| CCRN-ADULT-0208 | Pending evidence review |
-| CCRN-ADULT-0209 | Pending evidence review |
-| CCRN-ADULT-0210 | Pending evidence review |
+| CCRN-ADULT-0206 | Evidence-reviewed — The 2025 French colorectal anastomotic-leak practice survey identifies fever, tachycardia, and diffuse abdominal pain as warning signs; the 2024 SIS guideline supports source-control planning. Removed a 2026 procalcitonin paper that did not directly support anastomotic-leak diagnosis. |
+| CCRN-ADULT-0207 | Evidence-reviewed — Added an adult escharotomy clinical practice guideline from BC Trauma Services (2024), which directly addresses circumferential burns and threatened distal circulation; ABA resources provide supplementary burn-care context. |
+| CCRN-ADULT-0208 | Evidence-reviewed — Added the 2026 CRRT citrate-anticoagulation Delphi consensus. It supports a combined pattern of rising total-to-ionized calcium ratio, falling ionized calcium, increasing calcium requirements, and metabolic acidosis; the ratio is not used as a standalone test. |
+| CCRN-ADULT-0209 | Evidence-reviewed — Corrected the IDSA catheter-related bloodstream infection DOI to 10.1086/599376. The official 2009 guideline remains listed by IDSA as current while an update is in progress; catheter removal/exchange depends on organism, severity, and response. |
+| CCRN-ADULT-0210 | Evidence-reviewed — Removed the AHRQ 2026 telemedicine guide because it addresses outpatient cellulitis assessment and mild treatment rather than severe inpatient infection. The IDSA SSTI guideline supports systemic therapy for severe cellulitis and prompt surgery for suspected necrotizing infection. |
 | CCRN-ADULT-0211 | Evidence-reviewed — revised from a duplicate DKA hypokalemia item to test resolution criteria and transition. 2024 hyperglycemic-crisis consensus supports beta-hydroxybutyrate <0.6 mmol/L plus pH ≥7.3 or bicarbonate ≥18; saline-related hyperchloremic acidosis may persist after ketones clear. |
-| CCRN-ADULT-0212 | Pending evidence review |
+| CCRN-ADULT-0212 | Evidence-reviewed — The Japan Endocrine Society pheochromocytoma/paraganglioma guideline is titled as the 2025 guideline and was published online in 2025 with final 2026 issue details; it supports alpha blockade before beta blockade. |
 | CCRN-ADULT-0213 | Evidence-reviewed — revised from duplicate neutropenic septic shock to invasive pulmonary aspergillosis. IDSA aspergillosis guidance and 2024 AGIHO neutropenic-fever guidance support prompt mold-active therapy in prolonged high-risk neutropenia with compatible pulmonary imaging. |
-| CCRN-ADULT-0214 | Pending evidence review |
+| CCRN-ADULT-0214 | Evidence-reviewed — Added the 2026 ESGE peptic-ulcer bleeding guideline. It recommends selective intubation for active hematemesis or encephalopathy with inability to control the airway, while discouraging routine prophylactic intubation in all upper-GI-bleed patients. |
 | CCRN-ADULT-0215 | Evidence-reviewed — revised from duplicate acute mesenteric ischemia to abdominal compartment syndrome. 2013 WSACS consensus defines ACS as sustained IAP >20 mmHg with new organ dysfunction and supports bladder-pressure monitoring and urgent pressure-reduction/decompression assessment. |
 | CCRN-ADULT-0216 | Evidence-reviewed — revised from duplicate acute liver failure hypoglycemia to cerebral edema/intracranial hypertension. 2023 ACG ALF guidance and 2024 ALF review support head elevation, avoidance of triggers, and specialist-directed hyperosmolar therapy. |
-| CCRN-ADULT-0217 | Pending evidence review |
+| CCRN-ADULT-0217 | Evidence-reviewed — The 2022 Kidney360 review supports extracorporeal heat loss and temperature monitoring during CRRT; approved warming and hemodynamic reassessment are appropriate without reflexively discontinuing needed CRRT. |
 | CCRN-ADULT-0218 | Evidence-reviewed — revised from duplicate urinary retention to refractory AKI complications requiring RRT. 2025 ICU RRT consensus supports RRT for persistent pulmonary edema/hypoxemia despite medical therapy; CRRT is appropriate with hemodynamic instability. |
-| CCRN-ADULT-0219 | Pending evidence review |
+| CCRN-ADULT-0219 | Evidence-reviewed — The IDSA SSTI guideline supports immediate surgical consultation and broad antimicrobial therapy for suspected necrotizing fasciitis; imaging must not delay operative source control in a patient with shock and classic findings. |
 | CCRN-ADULT-0220 | Evidence-reviewed — revised from duplicate hypercalcemia to refeeding syndrome. ASPEN 2020 consensus and ESPEN 2023 ICU nutrition guidance support thiamine, electrolyte replacement, close monitoring, and reduced calorie advancement in severe refeeding hypophosphatemia. |
-| CCRN-ADULT-0221 | Pending evidence review |
-| CCRN-ADULT-0222 | Pending evidence review |
+| CCRN-ADULT-0221 | Evidence-reviewed — The AAOS 2025 acute-compartment-syndrome guideline supports serial examination and pressure monitoring when indicated; palpable distal pulses do not exclude early compartment syndrome. |
+| CCRN-ADULT-0222 | Evidence-reviewed — Replaced the secondary StatPearls citation with the 2022 AAST Critical Care Committee consensus, which supports goal-directed isotonic crystalloid, serial CK/renal/electrolyte monitoring, and avoidance of routine diuretics or bicarbonate solely to prevent AKI. |
 | CCRN-ADULT-0223 | Evidence-reviewed — revised from a duplicate initial-HHS item to test fluid selection after perfusion restoration. 2024 adult hyperglycemic-crisis consensus supports using corrected sodium and osmolality trajectory to guide hypotonic fluid when osmolality is not falling despite adequate balance. |
-| CCRN-ADULT-0224 | Pending evidence review |
+| CCRN-ADULT-0224 | Evidence-reviewed — The 2024 adult hyperglycemic-crisis consensus supports withholding insulin when potassium is below 3.5 mmol/L, replacing potassium, and monitoring closely for dysrhythmia. |
 | CCRN-ADULT-0225 | Evidence-reviewed — revised from a generic HIT item to the biphasic post-cardiopulmonary-bypass platelet pattern. ASH HIT guidance supports recognition of a second platelet fall with thrombosis and immediate heparin cessation/alternative anticoagulation. |
 | CCRN-ADULT-0226 | Evidence-reviewed — revised from generic DIC to APL-associated consumptive coagulopathy. European LeukemiaNet guidance supports immediate ATRA on suspicion, urgent fibrinogen/platelet/plasma support, and avoidance of invasive procedures while coagulopathy is active. |
 | CCRN-ADULT-0227 | Evidence-reviewed — revised from duplicate variceal hemorrhage to HRS-AKI. 2024 ADQI-ICA consensus supports terlipressin plus carefully titrated 20%–25% albumin once diagnostic criteria are met and close volume monitoring. |
 | CCRN-ADULT-0228 | Evidence-reviewed — revised from duplicate pancreatitis respiratory deterioration to severe symptomatic hypocalcemia. 2024 ACG pancreatitis guideline and 2026 Endotext hypocalcemia review support IV calcium for tetany/QT prolongation. |
-| CCRN-ADULT-0229 | Pending evidence review |
+| CCRN-ADULT-0229 | Evidence-reviewed — The 2023 ACG lower-GI-bleeding guideline supports CTA-directed angiographic evaluation and possible embolization for ongoing hemodynamically significant bleeding with active extravasation; routine urgent colonoscopy is not required in this unstable presentation. |
 | CCRN-ADULT-0230 | Evidence-reviewed — revised from duplicate uremic pericarditis to uremic encephalopathy. 2025 ICU RRT consensus supports RRT for symptomatic uremic complications; choose CRRT or slower modality when hemodynamically unstable. |
-| CCRN-ADULT-0231 | Pending evidence review |
-| CCRN-ADULT-0232 | Pending evidence review |
-| CCRN-ADULT-0233 | Pending evidence review |
-| CCRN-ADULT-0234 | Pending evidence review |
-| CCRN-ADULT-0235 | Pending evidence review |
-| CCRN-ADULT-0236 | Pending evidence review |
-| CCRN-ADULT-0237 | Pending evidence review |
-| CCRN-ADULT-0238 | Pending evidence review |
-| CCRN-ADULT-0239 | Pending evidence review |
-| CCRN-ADULT-0240 | Pending evidence review |
+| CCRN-ADULT-0231 | Evidence-reviewed — KDIGO 2012 remains the current finalized AKI guideline; the 2025 ICU RRT guideline supports urgent treatment for refractory hyperkalemia, severe acidosis, and pulmonary edema. The KDIGO 2026 AKI/AKD document remains a public-review draft. |
+| CCRN-ADULT-0232 | Evidence-reviewed — AABB transfusion-reaction guidance supports immediate transfusion cessation, activation of the reaction protocol, transfusion-service notification, and urgent treatment of hemolysis-associated hyperkalemia. |
+| CCRN-ADULT-0233 | Evidence-reviewed — The 2026 International Pressure Injury Guideline defines deep tissue pressure injury by persistent nonblanchable deep red/maroon/purple discoloration, which can be present with intact skin; immediate offloading is appropriate. |
+| CCRN-ADULT-0234 | Evidence-reviewed — The 2019 international TACO surveillance definition remains a current reference. Corrected the action to stop the transfusion immediately rather than slow it; AABB 2026 TACO mitigation bulletin is a current supplementary source but not a replacement for the case definition. |
+| CCRN-ADULT-0235 | Evidence-reviewed — Society for Endocrinology emergency guidance supports immediate 100-mg IV/IM hydrocortisone followed by rapid isotonic saline and continued stress-dose replacement; diagnostic testing must not delay treatment. |
+| CCRN-ADULT-0236 | Evidence-reviewed — The 2023 Endocrine Society hypercalcemia-of-malignancy guideline supports isotonic IV hydration for volume-depleted severe hypercalcemia with monitoring for cardiac/renal fluid intolerance; thiazides can worsen hypercalcemia. |
+| CCRN-ADULT-0237 | Evidence-reviewed — The 2025 British Society for Haematology TLS guideline is verified and current; ECG-toxic hyperkalemia requires immediate membrane stabilization with IV calcium followed by potassium-shifting/removal measures. |
+| CCRN-ADULT-0238 | Evidence-reviewed — AABB 2024 transfusion resources support preserving the component and tubing, obtaining post-reaction specimens, checking identification, and completing the transfusion-service investigation; the implicated unit must not be restarted. |
+| CCRN-ADULT-0239 | Evidence-reviewed — Corrected a DOI that actually identified the 2019 ITP consensus report, not TTP. Added the correct 2020 ISTH TTP diagnosis and treatment guidelines (DOIs 10.1111/jth.15006 and 10.1111/jth.15010), which support urgent plasma exchange and immunosuppression. |
+| CCRN-ADULT-0240 | Evidence-reviewed — The 2020 ASH transfusion-support guideline supports transfusion evaluation in severe or progressive acute chest syndrome; oxygen as needed, incentive spirometry, analgesia, antibiotics, and careful fluid management remain appropriate. |
 | CCRN-ADULT-0241 | Evidence-reviewed — 2017 IDSA/SHEA fulminant-CDI guidance supports high-dose enteral vancomycin plus IV metronidazole and early surgery; added 2026 AGA practice update and replaced the 2021 focused-update-only citation. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0242 | Evidence-reviewed — 2022 WSES acute mesenteric ischemia guideline supports urgent surgery when peritonitis suggests bowel infarction, with resuscitation and broad-spectrum antibiotics. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0243 | Evidence-reviewed — 2022 AASLD acute-liver-failure guidance and 2025 AASLD clinical review support early transfer to a transplant-capable center and avoidance of routine plasma solely to normalize INR. Clinical objective and clinical-judgment metadata made question-specific. |
