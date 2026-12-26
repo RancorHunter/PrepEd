@@ -20,18 +20,18 @@
         },
         {
           "id": "B",
-          "text": "Ask the agent to persuade the patient until the patient agrees."
+          "text": "Advocate for the patient's current decision, clarify the agent's role with the team, and ensure the patient's objection is addressed."
         },
         {
           "id": "C",
-          "text": "Defer to the agent because critical illness automatically removes decision-making authority."
+          "text": "Ask the agent to persuade the patient until the patient agrees."
         },
         {
           "id": "D",
-          "text": "Advocate for the patient's current decision, clarify the agent's role with the team, and ensure the patient's objection is addressed."
+          "text": "Defer to the agent because critical illness automatically removes decision-making authority."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Advocate for the patient's current decision, clarify the agent's role with the team, and ensure the patient's objection is addressed.",
         "distractors": [
@@ -40,11 +40,11 @@
             "whyIncorrect": "Accept the agent's consent because the proxy is named in the record."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Ask the agent to persuade the patient until the patient agrees."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Defer to the agent because critical illness automatically removes decision-making authority."
           }
         ]
@@ -225,14 +225,14 @@
         },
         {
           "id": "C",
-          "text": "Support the patient's request and facilitate the organization's process for obtaining an appropriate second opinion."
+          "text": "Arrange an informal opinion from an unqualified staff member instead."
         },
         {
           "id": "D",
-          "text": "Arrange an informal opinion from an unqualified staff member instead."
+          "text": "Support the patient's request and facilitate the organization's process for obtaining an appropriate second opinion."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Support the patient's request and facilitate the organization's process for obtaining an appropriate second opinion.",
         "distractors": [
@@ -245,7 +245,7 @@
             "whyIncorrect": "Discourage the request to avoid conflict with the attending clinician."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Arrange an informal opinion from an unqualified staff member instead."
           }
         ]
@@ -351,11 +351,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Respect the patient's informed refusal, communicate it to the treating team, and ensure the decision and discussion are documented."
+          "text": "Ask the family to sign consent so treatment can proceed."
         },
         {
           "id": "B",
-          "text": "Ask the family to sign consent so treatment can proceed."
+          "text": "Respect the patient's informed refusal, communicate it to the treating team, and ensure the decision and discussion are documented."
         },
         {
           "id": "C",
@@ -366,12 +366,12 @@
           "text": "Continue pressuring the patient because refusal may worsen the prognosis."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Respect the patient's informed refusal, communicate it to the treating team, and ensure the decision and discussion are documented.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Ask the family to sign consent so treatment can proceed."
           },
           {
@@ -489,18 +489,18 @@
         },
         {
           "id": "B",
-          "text": "Ask the patient to sign a statement that the relative may interpret without assessing language-access needs."
+          "text": "Pause the discussion and arrange qualified interpreter services so the patient and chosen support person can participate meaningfully."
         },
         {
           "id": "C",
-          "text": "Pause the discussion and arrange qualified interpreter services so the patient and chosen support person can participate meaningfully."
+          "text": "Ask the patient to sign a statement that the relative may interpret without assessing language-access needs."
         },
         {
           "id": "D",
           "text": "Summarize the decision afterward rather than facilitating participation."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Pause the discussion and arrange qualified interpreter services so the patient and chosen support person can participate meaningfully.",
         "distractors": [
@@ -509,7 +509,7 @@
             "whyIncorrect": "Continue because the relative appears comfortable translating."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Ask the patient to sign a statement that the relative may interpret without assessing language-access needs."
           },
           {
@@ -556,18 +556,18 @@
         },
         {
           "id": "B",
-          "text": "Share the image with another group to obtain a faster response."
+          "text": "Ask that the image not be shared, protect the patient's privacy, and report the suspected breach through the organization's privacy and safety process."
         },
         {
           "id": "C",
-          "text": "Wait to see whether anyone recognizes the patient before reporting."
+          "text": "Share the image with another group to obtain a faster response."
         },
         {
           "id": "D",
-          "text": "Ask that the image not be shared, protect the patient's privacy, and report the suspected breach through the organization's privacy and safety process."
+          "text": "Wait to see whether anyone recognizes the patient before reporting."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Ask that the image not be shared, protect the patient's privacy, and report the suspected breach through the organization's privacy and safety process.",
         "distractors": [
@@ -576,11 +576,11 @@
             "whyIncorrect": "Allow the post if the patient's face and name are not visible."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Share the image with another group to obtain a faster response."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Wait to see whether anyone recognizes the patient before reporting."
           }
         ]
@@ -619,35 +619,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Convene a focused safety huddle to communicate the hazard, implement interim safeguards, and escalate the packaging concern for system review."
-        },
-        {
-          "id": "B",
           "text": "Tell nurses to be more careful and continue the current process."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Wait for pharmacy's monthly review before taking interim action."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Remove all medications with similar packaging from the unit without assessing clinical alternatives."
+        },
+        {
+          "id": "D",
+          "text": "Convene a focused safety huddle to communicate the hazard, implement interim safeguards, and escalate the packaging concern for system review."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Convene a focused safety huddle to communicate the hazard, implement interim safeguards, and escalate the packaging concern for system review.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Tell nurses to be more careful and continue the current process."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Wait for pharmacy's monthly review before taking interim action."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Remove all medications with similar packaging from the unit without assessing clinical alternatives."
           }
         ]
@@ -690,18 +690,18 @@
         },
         {
           "id": "B",
-          "text": "Respect the patient's preference, explain the visitor boundary to the relative, and follow applicable policy while preserving the patient's dignity and safety."
+          "text": "Ask the relative to decide whether the examination should proceed."
         },
         {
           "id": "C",
-          "text": "Ask the relative to decide whether the examination should proceed."
+          "text": "Respect the patient's preference, explain the visitor boundary to the relative, and follow applicable policy while preserving the patient's dignity and safety."
         },
         {
           "id": "D",
           "text": "Cancel the examination because the family disagrees."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Respect the patient's preference, explain the visitor boundary to the relative, and follow applicable policy while preserving the patient's dignity and safety.",
         "distractors": [
@@ -710,7 +710,7 @@
             "whyIncorrect": "Allow the relative to stay because family presence is generally encouraged."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Ask the relative to decide whether the examination should proceed."
           },
           {
@@ -757,18 +757,18 @@
         },
         {
           "id": "B",
-          "text": "Apply restraints only to patients who are deeply sedated."
+          "text": "Reject automatic restraint use and require individualized assessment, least-restrictive alternatives, appropriate orders, monitoring, and timely reassessment."
         },
         {
           "id": "C",
-          "text": "Reject automatic restraint use and require individualized assessment, least-restrictive alternatives, appropriate orders, monitoring, and timely reassessment."
+          "text": "Apply restraints only to patients who are deeply sedated."
         },
         {
           "id": "D",
           "text": "Use restraints routinely but remove them during daytime rounds."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Reject automatic restraint use and require individualized assessment, least-restrictive alternatives, appropriate orders, monitoring, and timely reassessment.",
         "distractors": [
@@ -777,7 +777,7 @@
             "whyIncorrect": "Approve the protocol because preventing extubation outweighs all other concerns."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Apply restraints only to patients who are deeply sedated."
           },
           {
