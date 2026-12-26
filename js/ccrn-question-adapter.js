@@ -39,7 +39,7 @@ export function normalizeCcrnQuestion(source) {
   }
   const subjectId = source.taxonomy?.subjectId;
   if (!DOMAIN_IDS.includes(subjectId)) throw new Error("Unknown CCRN Adult blueprint domain: " + subjectId);
-  if (!source.taxonomy?.subtopic?.trim() || !source.taxonomy?.clinicalJudgment?.trim() ||
+  if (!source.taxonomy?.subtopic?.trim() || !source.taxonomy?.clinicalJudgment?.trim() || !source.taxonomy?.learningObjective?.trim() ||
       !["easy","moderate","hard"].includes(source.taxonomy?.difficulty)) throw new Error("CCRN Adult question " + source.questionId + " has incomplete taxonomy");
   if (source.reviewStatus !== "evidence_based_verified" && source.reviewStatus !== "release_approved") {
     throw new Error("CCRN Adult question " + source.questionId + " is not clinically verified");
@@ -47,8 +47,14 @@ export function normalizeCcrnQuestion(source) {
   if (source.authoringStatus !== "complete_draft") throw new Error("CCRN Adult question " + source.questionId + " is incomplete");
   const mappedDomain = source.examMappings?.ccrnAdultDirectCare?.domain;
   const normalizedDomain = DOMAIN_LABEL_TO_ID[mappedDomain] || mappedDomain;
+  const expectedExamPlanCategory = subjectId === "professional-caring-ethical-practice"
+    ? "Professional Caring and Ethical Practice"
+    : "Clinical Judgment";
   if (source.examMappings?.ccrnAdultDirectCare?.eligible !== true ||
-      normalizedDomain !== subjectId) throw new Error("CCRN Adult exam mapping mismatch: " + source.questionId);
+      normalizedDomain !== subjectId ||
+      source.examMappings?.ccrnAdultDirectCare?.examPlanCategory !== expectedExamPlanCategory) {
+    throw new Error("CCRN Adult exam mapping mismatch: " + source.questionId);
+  }
   return {
     ...source,
     examMappings: { ...source.examMappings, ccrnAdultDirectCare: { eligible: true, contentDomain: subjectId } },
