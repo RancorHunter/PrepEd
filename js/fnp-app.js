@@ -37,7 +37,7 @@ async function loadBank() {
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
     await Promise.all(listCertifications().map(async config=>{
       if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);
-      if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)});
+      if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=config.id==="ccrn-adult-direct-care"?await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)}):await config.loadQuestionBank();
     }));
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
@@ -307,7 +307,7 @@ $("examSelect").addEventListener("change",async()=>{
   const config=getCertification(state.examId);
   try{
     if(config.blueprintPath&&!state.blueprints[state.examId])state.blueprints[state.examId]=await jsonFile(config.blueprintPath);
-    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)});
+    if(!state.banks[state.examId]&&config.loadQuestionBank)state.banks[state.examId]=config.id==="ccrn-adult-direct-care"?await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)}):await config.loadQuestionBank();
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
