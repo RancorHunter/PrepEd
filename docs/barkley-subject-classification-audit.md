@@ -68,7 +68,25 @@ This pass found subject-classification errors and cross-record metadata contamin
 | BARKLEY-0405 | Dermatology; unrelated hypokalemia/digoxin topic and pinworm clinical pearl | Dermatology; acute urticaria | Corrected unrelated topic/subtopic and replaced the pinworm pearl with urticaria treatment and anaphylaxis safety guidance. |
 | BARKLEY-0408 | Eyes / Ears / Nose / Throat; unrelated positive-predictive-value topic | Eyes / Ears / Nose / Throat; allergic conjunctivitis | Corrected unrelated topic/subtopic and added an explicit ocular learning objective. |
 
-For all 47 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
+| BARKLEY-0094 | Truncated “Confirming H” | Confirming Helicobacter pylori eradication | Completed topic/subtopic and learning objective. |
+| BARKLEY-0111 | Truncated “Assessing fibrosis risk in metabolic” | FIB-4 assessment of liver fibrosis risk in MASLD | Completed topic/subtopic and learning objective. |
+| BARKLEY-0135 | Truncated “Antihypertensive medications contraindicated in” | ACE inhibitors are contraindicated during pregnancy | Completed topic/subtopic and learning objective. |
+| BARKLEY-0345 | Truncated amoxicillin answer text used as topic | Infective endocarditis prophylaxis before dental procedures | Replaced answer-fragment topic with the clinical objective. |
+| BARKLEY-0414 | Truncated anogenital-wart topic | HPV types 6 and 11 cause most anogenital warts | Completed topic/subtopic and learning objective. |
+| BARKLEY-0417 | Truncated “Ritonavir strongly inhibits CYP3A and” | Nirmatrelvir-ritonavir and CYP3A drug interactions | Completed topic/subtopic and learning objective. |
+| BARKLEY-0425 | Truncated “Hypokalemia increases digoxin binding to the” | Hypokalemia increases digoxin toxicity risk | Completed topic/subtopic and learning objective. |
+| BARKLEY-0426 | Truncated incidence definition | Incidence rate: new cases per person-time | Completed topic/subtopic and learning objective. |
+| BARKLEY-0432 | Truncated teach-back definition | Teach-back communication technique | Completed topic/subtopic and learning objective. |
+| BARKLEY-0435 | Truncated SOAP assessment definition | SOAP documentation: the assessment section | Completed topic/subtopic and learning objective. |
+| BARKLEY-0443 | Truncated rear-facing safety guidance | Rear-facing car seat transition criteria | Completed topic/subtopic and learning objective. |
+| BARKLEY-0449 | Truncated septic-joint symptom list | Suspected septic arthritis in a child | Completed topic/subtopic and learning objective. |
+| BARKLEY-0471 | Truncated RSV age recommendation | RSV vaccination for adults aged 75 years and older | Completed topic/subtopic and learning objective. |
+| BARKLEY-0473 | Truncated thiazide hypokalemia statement | Thiazide-associated hypokalemia | Completed topic/subtopic and learning objective. |
+| BARKLEY-0476 | Truncated nephritic-syndrome findings | Acute glomerulonephritis: nephritic syndrome | Completed topic/subtopic and learning objective. |
+| BARKLEY-0479 | Truncated dizziness history prompt | Structured symptom history for dizziness | Completed topic/subtopic and learning objective. |
+| BARKLEY-0495 | Truncated scarlet-fever definition | Scarlet fever: group A streptococcal toxin-mediated illness | Completed topic/subtopic and learning objective. |
+
+For all 64 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
 
 ## Reconciled inventory
 
@@ -114,4 +132,4 @@ Percentages are calculated from 553 questions and rounded to two decimal places.
 
 ## Remaining limitation
 
-The 47 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
+The 64 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
