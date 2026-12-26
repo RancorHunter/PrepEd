@@ -16,11 +16,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Replace potassium with cardiac monitoring and defer insulin until potassium is at least 3.5 mEq/L."
+          "text": "Start IV insulin immediately"
         },
         {
           "id": "B",
-          "text": "Start IV insulin immediately"
+          "text": "Replace potassium with cardiac monitoring and defer insulin until potassium is at least 3.5 mEq/L."
         },
         {
           "id": "C",
@@ -31,12 +31,12 @@
           "text": "Restrict potassium because acidosis causes hyperkalemia"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Insulin shifts potassium intracellularly and may precipitate life-threatening hypokalemia. The 2024 hyperglycemic-crisis consensus recommends potassium replacement and deferring insulin when potassium is below 3.5 mmol/L; monitor the ECG and reassess frequently.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Insulin worsens intracellular potassium shift and can trigger life-threatening arrhythmia when potassium is already critically low."
           },
           {
@@ -83,31 +83,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Give IV hydrocortisone promptly with isotonic fluid resuscitation and treat the precipitating illness."
-        },
-        {
-          "id": "B",
           "text": "Wait for cosyntropin testing before treatment"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Give potassium and restrict sodium"
+        },
+        {
+          "id": "C",
+          "text": "Give IV hydrocortisone promptly with isotonic fluid resuscitation and treat the precipitating illness."
         },
         {
           "id": "D",
           "text": "Use vasopressors alone and defer glucocorticoids"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Suspected adrenal crisis is treated immediately with parenteral glucocorticoid and isotonic fluid; do not delay for confirmatory testing. Correct hypoglycemia and electrolyte abnormalities while treating the cause.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Testing must not delay treatment in shock with suspected adrenal crisis."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Potassium is elevated, and sodium restriction worsens volume depletion."
           },
           {
@@ -150,35 +150,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Administer immediate empiric IV antipseudomonal antibiotics and initiate sepsis resuscitation."
-        },
-        {
-          "id": "B",
           "text": "Wait for culture identification"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Use oral antibiotics and reassess tomorrow"
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Give an antipyretic and observe"
+        },
+        {
+          "id": "D",
+          "text": "Administer immediate empiric IV antipseudomonal antibiotics and initiate sepsis resuscitation."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Profound neutropenia with fever and shock is a time-critical emergency. Cultures should not delay broad-spectrum antipseudomonal therapy and hemodynamic support.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Waiting for cultures permits rapid progression of bacteremia and shock."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Oral outpatient therapy is inappropriate in profound neutropenia with shock."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Fever may be the only infection sign in neutropenia and must be treated as an emergency."
           }
         ]
@@ -217,11 +217,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Activate experienced airway support and prepare for controlled endotracheal intubation."
+          "text": "Give oral proton-pump inhibitor and wait"
         },
         {
           "id": "B",
-          "text": "Give oral proton-pump inhibitor and wait"
+          "text": "Activate experienced airway support and prepare for controlled endotracheal intubation."
         },
         {
           "id": "C",
@@ -232,12 +232,12 @@
           "text": "Place supine and encourage oral fluids"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Impaired consciousness with ongoing massive hematemesis creates immediate aspiration and hypoxemia risk. Secure a controlled airway while resuscitation and urgent endoscopic management proceed.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Oral medication is unsafe in a somnolent patient with active hematemesis."
           },
           {
@@ -351,31 +351,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Provide intensive supportive care, correct hypoglycemia, monitor for cerebral edema, and urgently consult a liver-transplant center."
-        },
-        {
-          "id": "B",
           "text": "Give prophylactic plasma to normalize INR in all cases"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Treat as uncomplicated chronic hepatic encephalopathy and defer transfer"
+        },
+        {
+          "id": "C",
+          "text": "Provide intensive supportive care, correct hypoglycemia, monitor for cerebral edema, and urgently consult a liver-transplant center."
         },
         {
           "id": "D",
           "text": "Restrict glucose administration"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Acute liver failure with encephalopathy can deteriorate rapidly. Correct hypoglycemia, monitor neurologic status and complications, and arrange early specialist/transplant-center involvement.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Routine plasma correction without bleeding or a planned procedure may obscure prognostic trends and cause volume harm."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Acute liver failure is distinct from stable chronic cirrhosis and requires early specialist involvement."
           },
           {
@@ -552,31 +552,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Urgent surgical exploration and debridement; do not delay source control for imaging when suspicion is high."
-        },
-        {
-          "id": "B",
           "text": "Obtain MRI before notifying surgery regardless of stability"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Apply topical antimicrobial cream"
+        },
+        {
+          "id": "C",
+          "text": "Urgent surgical exploration and debridement; do not delay source control for imaging when suspicion is high."
         },
         {
           "id": "D",
           "text": "Observe erythema for several hours"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Pain out of proportion, rapid progression, bullae, crepitus, and shock suggest necrotizing infection. Survival depends on urgent operative source control plus antibiotics and resuscitation.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Imaging must not delay exploration in shock with compelling clinical suspicion."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Topical therapy cannot treat deep fascial infection or shock."
           },
           {
@@ -619,31 +619,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Begin isotonic IV fluid repletion with cardiopulmonary monitoring, then administer antiresorptive therapy as prescribed."
-        },
-        {
-          "id": "B",
           "text": "Restrict fluids and administer calcium"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Give thiazide diuretic to increase calcium excretion"
+        },
+        {
+          "id": "C",
+          "text": "Begin isotonic IV fluid repletion with cardiopulmonary monitoring, then administer antiresorptive therapy as prescribed."
         },
         {
           "id": "D",
           "text": "Delay treatment for several days"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Severe symptomatic hypercalcemia requires prompt volume restoration when tolerated; antiresorptive therapy is added, and calcitonin may provide a rapid temporary effect.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Fluid restriction worsens volume depletion; calcium supplementation is contraindicated."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Thiazides increase renal calcium reabsorption and can worsen hypercalcemia."
           },
           {
