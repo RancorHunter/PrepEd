@@ -687,59 +687,65 @@
     {
       "questionId": "CCRN-ADULT-0197",
       "number": 197,
-      "title": "Pressure injury prevention in a hemodynamically unstable patient",
-      "stem": "A patient receiving vasopressors for shock has immobility, edema, and nonblanchable sacral erythema. Which nursing plan best reduces further tissue injury while maintaining hemodynamic safety?",
+      "title": "Skin and tissue injury risk during profound hypoperfusion",
+      "stem": "A patient with refractory shock receiving vasopressors develops new mottling over the sacrum and heels. The areas are cool, and the patient has generalized edema and prolonged capillary refill. No single pressure-related lesion has yet been staged. Which nursing response is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Massage the erythematous area vigorously at every turn"
+          "text": "Document acute skin failure as confirmed because vasopressors and mottling are present."
         },
         {
           "id": "B",
-          "text": "Implement individualized pressure redistribution, frequent skin assessment, moisture control, and repositioning as tolerated"
+          "text": "Assess skin, tissue perfusion, pressure and device exposure; implement tolerated pressure redistribution and small position changes, and escalate the evolving findings."
         },
         {
           "id": "C",
-          "text": "Use a donut-shaped ring to offload the sacrum"
+          "text": "Massage the mottled areas vigorously to restore local circulation."
         },
         {
           "id": "D",
-          "text": "Keep the patient supine without reassessment until vasopressors stop"
+          "text": "Avoid all repositioning and skin reassessment until vasopressors are discontinued."
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Nonblanchable erythema indicates a pressure injury. Use a comprehensive prevention and treatment plan: pressure-redistributing support surfaces, individualized repositioning based on perfusion and tolerance, heel offloading, moisture management, nutrition assessment, and serial skin evaluation. In unstable patients, coordinate turns with hemodynamic response rather than abandoning pressure relief.",
+        "correctAnswer": "Shock and impaired perfusion place skin and underlying tissue at risk, but mottling or vasopressor exposure alone does not establish acute skin failure, for which universally accepted diagnostic criteria are lacking. Perform a comprehensive skin and tissue assessment, evaluate pressure and device-related contributors as well as systemic perfusion, offload vulnerable areas, and adapt repositioning or micromovements to hemodynamic and oxygenation tolerance. Document progression and involve the wound/skin specialist and treating team.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Vigorous massage can further damage ischemic tissue and does not relieve pressure; protect the area and use evidence-based offloading."
+            "whyIncorrect": "There is no validated bedside checklist that makes vasopressor exposure or mottling alone diagnostic of acute skin failure; pressure injury, ischemia, edema, and other causes must be assessed."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Donut-shaped rings can concentrate pressure around the edge and worsen tissue injury rather than provide safe pressure redistribution."
+            "whyIncorrect": "Massage can further injure vulnerable or ischemic tissue and does not correct systemic hypoperfusion or pressure loading."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Leaving the patient supine without reassessment maintains pressure on vulnerable tissue; reposition and offload according to perfusion and hemodynamic tolerance."
+            "whyIncorrect": "Complete abandonment of skin assessment and pressure redistribution increases avoidable injury; use individualized, tolerated micromovements and reassess physiologic response."
           }
         ]
       },
-      "clinicalPearl": "Vasopressor use increases tissue-risk; maintain pressure redistribution and adapt repositioning to physiologic tolerance.",
+      "clinicalPearl": "Do not equate mottling or vasopressor use with a definitive diagnosis of acute skin failure; assess perfusion, pressure, devices, and the patient's response to repositioning.",
       "references": [
         {
-          "title": "Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline, Fourth Edition",
-          "organization": "National Pressure Injury Advisory Panel/European Pressure Ulcer Advisory Panel/Pan Pacific Pressure Injury Alliance",
+          "title": "Repositioning and Mobilization: Prevention and Treatment of Pressure Ulcers/Injuries, International Guideline Fourth Edition",
+          "organization": "NPIAP/EPUAP/PPPIA",
           "year": 2026,
-          "url": "https://www.internationalguideline.com/the-international-guideline"
+          "url": "https://www.internationalguideline.com/repositioning"
+        },
+        {
+          "title": "Navigating Clinical Uncertainty: Acute Skin Failure and Pressure Injuries",
+          "organization": "ACDIS",
+          "year": 2026,
+          "url": "https://acdis.org/articles/qa-navigating-clinical-uncertainty-coding-acute-skin-failure-pressure-injuries"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Pressure injury prevention during vasopressor therapy",
-        "difficulty": "moderate",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Assess Pressure injury prevention in a hemodynamically unstable patient for tissue depth, progression, perfusion compromise, infection, and device or pressure contributors; implement protective measures and escalate threatened circulation or deep tissue injury."
+        "subtopic": "Skin failure and perfusion-related tissue injury in critical illness",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize threatened tissue perfusion, distinguish pressure-related injury from systemic contributors, and adapt prevention to physiologic tolerance.",
+        "learningObjective": "Assess suspected skin and tissue failure in critical illness without inferring a diagnosis from vasopressor exposure alone; evaluate perfusion, pressure, device factors, and evolving tissue changes, and implement tolerated pressure redistribution."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
