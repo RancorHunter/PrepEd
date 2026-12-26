@@ -53,7 +53,7 @@ export const CERTIFICATIONS = Object.freeze({
     releaseStatuses: ["draft"],
     previewStatuses: ["draft"],
     loadQuestionBank: loadBarkleyQuestionBank
-  })
+  }),
   "ccrn-adult-direct-care": Object.freeze({
     id: "ccrn-adult-direct-care", productId: "aacn-ccrn-adult", name: "AACN CCRN Adult — Direct Care", shortName: "CCRN Adult", route: "./fnp.html?certification=ccrn-adult-direct-care", blueprintPath: "./data/ccrn/blueprint.json", bankPath: "./data/ccrn/questions.json", bankFormat: "ccrn-verified-json", releaseStatuses: ["evidence_based_verified", "release_approved"], previewStatuses: ["evidence_based_verified", "release_approved"], loadQuestionBank: loadCcrnQuestionBank
   })
