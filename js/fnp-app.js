@@ -37,7 +37,7 @@ async function loadBank() {
     state.banks["ancc-fnp-bc"]=state.banks["aanpcb-fnp-c"];
     await Promise.all(listCertifications().map(async config=>{
       if(config.blueprintPath)state.blueprints[config.id]=await jsonFile(config.blueprintPath);
-      if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank();
+      if(config.id===state.examId&&config.loadQuestionBank)state.banks[config.id]=await config.loadQuestionBank({reviewStatuses:statusesFor(config.id)});
     }));
     state.questions=state.banks[state.examId]||[];
     populateSubjectBrowser();updateMetrics();renderProgress();
