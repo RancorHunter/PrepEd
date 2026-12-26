@@ -21,6 +21,9 @@ test("integrated CCRN runtime bank contains 600 sequential draft questions", asy
   const pulmonaryEdema = bank.find(question => question.questionId === "CCRN-ADULT-0075");
   assert.equal(pulmonaryEdema.taxonomy.subtopic, "Hypertensive emergency with acute pulmonary edema");
   assert.match(pulmonaryEdema.taxonomy.learningObjective, /acute pulmonary edema.*hypertensive target-organ injury/i);
+  const stableAvBlock = bank.find(question => question.questionId === "CCRN-ADULT-0041");
+  assert.match(stableAvBlock.clinicalPearl, /perfusion.*continuous ECG.*pacing capability/i);
+  assert.match(stableAvBlock.taxonomy.learningObjective, /perfusing 2:1 AV block/i);
 });
 
 test("unverified CCRN runtime questions are rejected by default release loading", async () => {
