@@ -748,59 +748,65 @@
     {
       "questionId": "CCRN-ADULT-0210",
       "number": 210,
-      "title": "Necrotizing soft-tissue infection with septic shock",
-      "stem": "A patient with diabetes presents with rapidly spreading erythema, severe pain out of proportion to examination, bullae, crepitus, fever, and hypotension. Which intervention is most time critical?",
+      "title": "Severe cellulitis with systemic signs: distinguish from necrotizing infection",
+      "stem": "A patient with diabetes is admitted with rapidly expanding unilateral lower-leg erythema, warmth, edema, and tenderness. The patient is febrile and tachycardic, but has no bullae, crepitus, skin anesthesia, or pain out of proportion to examination. Blood pressure is stable. Which management approach is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Obtain MRI before contacting surgery to confirm the diagnosis"
+          "text": "Treat as a minor localized rash with topical therapy and outpatient follow-up"
         },
         {
           "id": "B",
-          "text": "Treat with oral antibiotics and reassess in 24 hours"
+          "text": "Initiate systemic antimicrobial therapy appropriate for severe nonpurulent cellulitis, assess for systemic deterioration, and repeatedly evaluate for findings suggesting deeper or necrotizing infection"
         },
         {
           "id": "C",
-          "text": "Apply topical antimicrobial cream and elevate the affected limb"
+          "text": "Delay antimicrobial treatment until a wound culture identifies the organism"
         },
         {
           "id": "D",
-          "text": "Immediate surgical consultation for exploration and debridement with broad-spectrum IV antibiotics and sepsis resuscitation"
+          "text": "Proceed directly to fasciotomy without further clinical assessment"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Necrotizing soft-tissue infection is a surgical emergency. Begin broad-spectrum antimicrobial therapy and resuscitation while arranging immediate surgical exploration and source control; imaging must not delay intervention when suspicion is high.",
+        "correctAnswer": "The presentation is consistent with cellulitis with systemic signs of infection. Systemic antibiotics are indicated; when severe nonpurulent cellulitis is associated with systemic inflammatory response, empiric therapy should cover streptococci and MRSA, with broader coverage considered for severely compromised patients. Reassess frequently for rapidly progressive pain, bullae, crepitus, skin anesthesia, toxicity, or hemodynamic instability that would raise concern for necrotizing infection and require immediate surgical consultation.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "MRI can delay definitive source control; imaging should not postpone operative evaluation in a clinically unstable patient with high suspicion."
-          },
-          {
-            "optionId": "B",
-            "whyIncorrect": "Oral therapy is inadequate for a life-threatening deep soft-tissue infection with shock."
+            "whyIncorrect": "Fever and tachycardia indicate systemic illness; topical therapy and outpatient follow-up are inadequate."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Topical treatment cannot reach the deep fascial infection and delays definitive surgical source control."
+            "whyIncorrect": "Treatment should not be delayed for cultures, which are not routinely required in typical cellulitis and are reserved for selected higher-risk situations."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Fasciotomy is not indicated for uncomplicated cellulitis; surgical exploration is considered when clinical findings suggest necrotizing infection or another surgical emergency."
           }
         ]
       },
-      "clinicalPearl": "Suspected necrotizing infection is a surgical emergency; do not delay exploration for imaging in an unstable patient.",
+      "clinicalPearl": "Treat cellulitis according to severity and systemic findings, while reassessing for disproportionate pain, bullae, crepitus, anesthesia, rapid progression, or shock that suggests necrotizing infection.",
       "references": [
         {
-          "url": "https://doi.org/10.1093/cid/ciu296",
-          "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update by IDSA",
+          "title": "Cellulitis Clinician Guide",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2026,
+          "url": "https://www.ahrq.gov/antibiotic-use/telemedicine/cellulitis-clinician-guide.pdf"
+        },
+        {
+          "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update",
           "organization": "Infectious Diseases Society of America",
-          "year": 2014
+          "year": 2014,
+          "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Necrotizing soft-tissue infection and urgent source control",
+        "subtopic": "Cellulitis with systemic signs and assessment for necrotizing progression",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize Necrotizing soft-tissue infection and urgent source control and prioritize immediate evidence-based critical-care nursing assessment and intervention."
+        "clinicalJudgment": "Differentiate severe cellulitis from necrotizing soft-tissue infection, initiate appropriate systemic treatment, and reassess for deterioration.",
+        "learningObjective": "Recognize cellulitis with systemic signs, initiate severity-appropriate systemic antimicrobial therapy, and identify clinical findings that require urgent evaluation for necrotizing infection."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
