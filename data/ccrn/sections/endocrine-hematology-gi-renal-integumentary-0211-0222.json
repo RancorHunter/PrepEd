@@ -78,59 +78,59 @@
     {
       "questionId": "CCRN-ADULT-0212",
       "number": 212,
-      "title": "Hyperosmolar hyperglycemic state with severe dehydration",
-      "stem": "An older adult with type 2 diabetes and pneumonia presents with glucose 1,120 mg/dL, measured serum osmolality 354 mOsm/kg, pH 7.36, minimal ketones, hypotension, and acute confusion. Which initial treatment priority is most appropriate?",
+      "title": "Pheochromocytoma crisis with hypertensive emergency",
+      "stem": "A patient with an adrenal mass develops severe episodic hypertension, pounding headache, diaphoresis, tachyarrhythmia, and acute pulmonary edema. Pheochromocytoma crisis is suspected. Which intervention should the team prioritize?",
       "options": [
         {
           "id": "A",
-          "text": "Begin a high-dose insulin infusion immediately before assessing volume status or serum potassium."
+          "text": "Administer IV beta blockade alone to rapidly control the tachycardia before addressing vascular tone."
         },
         {
           "id": "B",
-          "text": "Administer IV sodium bicarbonate because the glucose concentration is markedly elevated."
+          "text": "Proceed directly to emergency adrenalectomy before stabilizing the catecholamine surge."
         },
         {
           "id": "C",
-          "text": "Begin isotonic crystalloid resuscitation, assess potassium and osmolality frequently, and add insulin after initial fluid and electrolyte assessment."
+          "text": "Initiate monitored IV alpha-adrenergic blockade, such as phentolamine, and controlled blood-pressure management; add beta blockade only after adequate alpha blockade if needed."
         },
         {
           "id": "D",
-          "text": "Restrict IV fluid because hyperosmolality indicates excess total-body water."
+          "text": "Give a large crystalloid bolus and observe without targeted adrenergic treatment."
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "HHS causes profound free-water loss and circulatory depletion. Begin isotonic crystalloid resuscitation, assess potassium and corrected sodium/osmolality, and introduce insulin according to the hyperglycemic-crisis protocol after initial fluid and electrolyte evaluation; avoid rapid osmolar shifts.",
+        "correctAnswer": "Pheochromocytoma crisis is a life-threatening catecholamine emergency. Stabilize with monitored alpha-adrenergic blockade and controlled blood-pressure management; beta blockade may be added for persistent tachyarrhythmia only after adequate alpha blockade. Defer surgery until medical stabilization.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Insulin before initial volume and potassium assessment can worsen intravascular depletion and precipitate dangerous hypokalemia. Initial fluid resuscitation and electrolyte assessment are essential."
+            "whyIncorrect": "Beta blockade before alpha blockade can leave alpha-mediated vasoconstriction unopposed and precipitate worsening hypertension or cardiovascular collapse."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "The pH is not acidemic and bicarbonate is not indicated for isolated severe hyperglycemia. Treat the hyperosmolar volume-depleted state with fluids and protocolized insulin."
+            "whyIncorrect": "Immediate surgery during an uncontrolled catecholamine crisis carries major hemodynamic risk. Stabilize the crisis medically before definitive tumor surgery."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "HHS produces a major total-body water deficit despite high serum osmolality. Fluid restriction worsens hypovolemia and organ hypoperfusion."
+            "whyIncorrect": "Volume assessment and resuscitation may be needed, but fluids alone do not control the catecholamine surge or severe vasoconstriction and pulmonary edema."
           }
         ]
       },
-      "clinicalPearl": "In HHS, profound water deficit and hypoperfusion make initial fluid replacement and close electrolyte/osmolality monitoring central to safe treatment.",
+      "clinicalPearl": "In pheochromocytoma crisis, establish alpha blockade before beta blockade; stabilize hemodynamics and defer tumor surgery until the catecholamine crisis is controlled.",
       "references": [
         {
-          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
-          "organization": "American Diabetes Association and partner societies",
-          "year": 2024,
-          "url": "https://doi.org/10.2337/dci24-0032"
+          "title": "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025",
+          "organization": "Japan Endocrine Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1507/endocrj.EJ25-0165"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Hyperosmolar hyperglycemic state and severe dehydration",
+        "subtopic": "Pheochromocytoma crisis and alpha-before-beta adrenergic blockade",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize HHS and prioritize initial fluid resuscitation, electrolyte surveillance, controlled osmolality correction, and protocolized insulin."
+        "clinicalJudgment": "Identify catecholamine-mediated hypertensive emergency and sequence alpha- and beta-adrenergic treatment to avoid unopposed alpha stimulation.",
+        "learningObjective": "Recognize pheochromocytoma crisis and prioritize monitored alpha blockade before any beta blockade while stabilizing cardiovascular complications."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
