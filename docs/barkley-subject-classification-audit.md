@@ -135,3 +135,13 @@ Percentages are calculated from 553 questions and rounded to two decimal places.
 ## Remaining limitation
 
 The 65 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
+
+
+## Evidence-currency follow-up — 2026-12-26
+
+A targeted currency recheck identified two guideline families with newer material relevant to the bank:
+
+- **Community-acquired pneumonia:** Added the 2025/2026 ATS CAP guideline citation to `BARKLEY-0057` and `BARKLEY-0058`. Their questions test outpatient empiric regimen selection, which remains grounded in the 2019 ATS/IDSA regimen recommendations. The newer ATS update addresses lung ultrasound, antibiotic decisions when respiratory-virus testing is positive, and shorter treatment duration; those topics are not the decision being tested by these two stems. The 2019 ATS/IDSA source is retained, not silently replaced. The IDSA position on the 2025 ATS update should be considered when adding questions specifically about virus-positive CAP.
+- **Preeclampsia diagnosis:** Rechecked `BARKLEY-0136` against ACOG Practice Bulletin No. 222 and its 2025 interim update. The urine protein-to-creatinine threshold of 0.30 remains consistent with the item; the current interim-update citation was added.
+
+These are targeted source-currency reconciliations, not a claim that every older-dated reference in the 553-question bank has been rechecked. Older publication dates remain review flags rather than automatic evidence of invalid recommendations.
