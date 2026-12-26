@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "bank": "Barkley Prep",
-  "sourceBranch": "feat/barkley-prep-foundation",
+  "sourceBranch": "Unified-PrepEd-release",
   "inventoryCount": 553,
   "createdAt": "2026-12-23",
   "statusDefinitions": {
@@ -1353,7 +1353,7 @@
       "questionId": "BARKLEY-0054",
       "number": 54,
       "topic": "Adding inhaled corticosteroid therapy in COPD",
-      "subjectId": "endocrine-metabolic",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -1368,9 +1368,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Persistent exacerbations on LABA/LAMA with eosinophils 240 cells/µL supports consideration of escalation to triple therapy; benefit probability increases with higher eosinophils.",
+      "findings": "Persistent exacerbations on LABA/LAMA with eosinophils 240 cells/µL supports consideration of escalation to triple therapy; benefit probability increases with higher eosinophils. Subject classification re-reviewed and corrected: COPD pharmacotherapy and inhaled corticosteroid escalation are respiratory-disease management objectives; the patient's eosinophil count modifies the respiratory treatment decision.",
       "corrections": [
-        "Added direct authoritative guideline or CDC source URL."
+        "Added direct authoritative guideline or CDC source URL.",
+        "Reclassified taxonomy subjectId and audit-register subjectId to respiratory-infectious based on the primary clinical learning objective."
       ],
       "unresolved": []
     },
@@ -1453,7 +1454,7 @@
       "questionId": "BARKLEY-0058",
       "number": 58,
       "topic": "Outpatient pneumonia with comorbidities",
-      "subjectId": "endocrine-metabolic",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -1468,9 +1469,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "Amoxicillin-clavulanate plus doxycycline is an accepted outpatient regimen for CAP with comorbidities; retained the 2019 ATS/IDSA guideline and removed an unverified 2026 update claim.",
+      "findings": "Amoxicillin-clavulanate plus doxycycline is an accepted outpatient regimen for CAP with comorbidities; retained the 2019 ATS/IDSA guideline and removed an unverified 2026 update claim. Subject classification re-reviewed and corrected: Community-acquired pneumonia diagnosis and empiric outpatient antibiotic selection are respiratory/infectious-disease objectives; diabetes and COPD are comorbidities that affect regimen selection, not the primary subject.",
       "corrections": [
-        "Removed an unverified reference to a 2026 CAP update and retained the traceable current ATS/IDSA adult CAP guideline."
+        "Removed an unverified reference to a 2026 CAP update and retained the traceable current ATS/IDSA adult CAP guideline.",
+        "Reclassified taxonomy subjectId and audit-register subjectId to respiratory-infectious based on the primary clinical learning objective."
       ],
       "unresolved": []
     },
@@ -8908,7 +8910,7 @@
       "questionId": "BARKLEY-0353",
       "number": 353,
       "topic": "Acute COPD exacerbation treatment",
-      "subjectId": "gastrointestinal-hepatobiliary",
+      "subjectId": "respiratory-infectious",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -8923,9 +8925,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "COPD exacerbation management is appropriate: short-acting bronchodilators, prednisone 40 mg daily for 5 days, and selective—not automatic—antibiotics. Corrected taxonomy from GI to respiratory/infectious and corrected subtopic from asthma to COPD.",
+      "findings": "COPD exacerbation management is appropriate: short-acting bronchodilators, prednisone 40 mg daily for 5 days, and selective—not automatic—antibiotics. Corrected taxonomy from GI to respiratory/infectious and corrected subtopic from asthma to COPD. Subject classification re-reviewed and corrected: Acute COPD exacerbation treatment is a respiratory-disease management objective. The prior gastrointestinal-hepatobiliary assignment was unrelated to the question's clinical objective.",
       "corrections": [
-        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources."
+        "Corrected cross-question contamination, taxonomy, or current clinical criteria; added direct authoritative sources.",
+        "Reclassified taxonomy subjectId and audit-register subjectId to respiratory-infectious based on the primary clinical learning objective."
       ],
       "unresolved": []
     },
@@ -9135,7 +9138,7 @@
       "questionId": "BARKLEY-0362",
       "number": 362,
       "topic": "Anti-obesity medication eligibility",
-      "subjectId": "cardiovascular",
+      "subjectId": "endocrine-metabolic",
       "disposition": "corrected_and_verified",
       "reviewDate": "2026-12-23",
       "auditScope": [
@@ -9150,9 +9153,10 @@
         "clarity",
         "educational_value"
       ],
-      "findings": "BMI 29 with hypertension meets general eligibility criteria for some FDA-approved chronic weight-management medications (BMI >=27 with a weight-related comorbidity), as adjuncts to reduced-calorie nutrition/activity. Corrected cardiovascular taxonomy to endocrine-metabolic; added 2026 FDA Wegovy and current Zepbound labels.",
+      "findings": "BMI 29 with hypertension meets general eligibility criteria for some FDA-approved chronic weight-management medications (BMI >=27 with a weight-related comorbidity), as adjuncts to reduced-calorie nutrition/activity. Corrected cardiovascular taxonomy to endocrine-metabolic; added 2026 FDA Wegovy and current Zepbound labels. Subject classification re-reviewed and corrected: Eligibility for anti-obesity pharmacotherapy is a weight-management/metabolic objective. Hypertension is the qualifying comorbidity, not the primary cardiovascular learning objective.",
       "corrections": [
-        "Corrected subject mapping and/or current guideline interpretation; added direct current primary sources."
+        "Corrected subject mapping and/or current guideline interpretation; added direct current primary sources.",
+        "Reclassified taxonomy subjectId and audit-register subjectId to endocrine-metabolic based on the primary clinical learning objective."
       ],
       "unresolved": []
     },
