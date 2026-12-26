@@ -11,65 +11,59 @@
     {
       "questionId": "CCRN-ADULT-0037",
       "number": 37,
-      "title": "Ventricular septal rupture after acute myocardial infarction",
-      "stem": "A patient develops sudden hypotension, a harsh new holosystolic murmur at the lower left sternal border, and a palpable thrill several days after an acute MI. Oxygenation and perfusion rapidly deteriorate. Which complication is most likely?",
+      "title": "Free-wall rupture after myocardial infarction",
+      "stem": "Four days after a large anterior myocardial infarction, a patient suddenly becomes profoundly hypotensive and rapidly less responsive. Jugular venous pressure rises, heart sounds become distant, and bedside echocardiography shows a new pericardial collection with echogenic clot and right-ventricular diastolic collapse. Which complication should the nurse suspect?",
       "options": [
         {
           "id": "A",
-          "text": "Papillary muscle rupture causing isolated mitral regurgitation"
+          "text": "Papillary muscle rupture causing acute severe mitral regurgitation"
         },
         {
           "id": "B",
-          "text": "Uncomplicated post-MI pericarditis"
+          "text": "Ventricular septal rupture causing an acute left-to-right shunt"
         },
         {
           "id": "C",
-          "text": "Chronic left ventricular aneurysm"
+          "text": "Left ventricular free-wall rupture with hemopericardium and tamponade"
         },
         {
           "id": "D",
-          "text": "Post-infarction ventricular septal rupture"
+          "text": "Uncomplicated post-infarction pericarditis"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "A new harsh holosystolic murmur with a thrill and abrupt shock after MI suggests an acquired ventricular septal defect from septal rupture. The left-to-right shunt can cause acute RV volume overload, pulmonary overcirculation, and cardiogenic shock. Immediate escalation, echocardiographic assessment, and a multidisciplinary cardiac-surgical team are essential.",
+        "correctAnswer": "Left ventricular free-wall rupture can allow blood to enter the pericardial space, producing hemopericardium, tamponade, and rapid obstructive shock or pulseless electrical activity. This is a time-critical post-MI mechanical complication requiring immediate cardiac-surgical escalation and preparation for definitive intervention; pericardiocentesis may be a bridge in selected crashing patients but does not repair the rupture.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Papillary muscle rupture typically produces acute mitral regurgitation with an apical systolic murmur and pulmonary edema; it does not create a septal thrill at the lower sternal border."
+            "whyIncorrect": "Papillary muscle rupture causes acute mitral regurgitation and typically presents with abrupt pulmonary edema and a new apical systolic murmur rather than hemopericardium with chamber compression."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Pericarditis causes inflammatory chest pain and possibly a rub, not a new shunt murmur with shock."
+            "whyIncorrect": "A ventricular septal rupture produces a left-to-right shunt and a new harsh holosystolic murmur, not a pericardial collection with echogenic clot and right-sided chamber collapse."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "A chronic aneurysm does not explain abrupt hemodynamic collapse and a new harsh murmur."
+            "optionId": "D",
+            "whyIncorrect": "Post-infarction pericarditis may cause pain and an effusion, but it does not explain abrupt shock with clot in the pericardial space and echocardiographic tamponade physiology."
           }
         ]
       },
-      "clinicalPearl": "A new murmur plus shock after MI is a mechanical complication until proven otherwise; distinguish VSD from acute MR by examination and urgent imaging.",
+      "clinicalPearl": "Sudden collapse with tamponade physiology several days after MI suggests free-wall rupture; activate cardiac surgery immediately.",
       "references": [
         {
           "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
-          "organization": "ACC/AHA",
+          "organization": "American College of Cardiology/American Heart Association",
           "year": 2025,
           "url": "https://doi.org/10.1161/CIR.0000000000001309"
-        },
-        {
-          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
-          "organization": "ACC/AHA",
-          "year": 2020,
-          "url": "https://doi.org/10.1161/CIR.0000000000000923"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Postinfarction ventricular septal rupture and left-to-right shunt",
+        "subtopic": "Free-wall rupture after myocardial infarction",
         "difficulty": "hard",
         "clinicalJudgment": "hard",
-        "learningObjective": "Recognize postinfarction ventricular septal rupture and prioritize urgent echocardiographic, hemodynamic, and surgical escalation."
+        "learningObjective": "Recognize post-infarction free-wall rupture with hemopericardium and tamponade and escalate immediately for definitive surgical management."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -285,7 +279,7 @@
     {
       "questionId": "CCRN-ADULT-0041",
       "number": 41,
-      "title": "High-grade AV block after inferior MI with preserved perfusion",
+      "title": "2:1 AV block after inferior MI with preserved perfusion",
       "stem": "A patient with an inferior STEMI develops intermittent 2:1 AV block with a ventricular rate of 44/min. Blood pressure is 118/70 mm Hg, the patient is alert without presyncope, and reperfusion treatment is underway. What is the most appropriate immediate nursing plan?",
       "options": [
         {
@@ -294,7 +288,7 @@
         },
         {
           "id": "B",
-          "text": "Administer atropine immediately to every patient with high-grade AV block, regardless of symptoms or perfusion."
+          "text": "Administer atropine solely because the ventricular rate is below 50/min, regardless of symptoms or perfusion."
         },
         {
           "id": "C",
@@ -334,10 +328,10 @@
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "High-grade AV block with preserved perfusion",
+        "subtopic": "2:1 AV block after inferior MI with preserved perfusion",
         "difficulty": "hard",
         "clinicalJudgment": "Recognize high-grade conduction disease, evaluate perfusion, and select monitoring and escalation proportional to clinical instability.",
-        "learningObjective": "Differentiate stable high-grade AV block from unstable bradycardia after inferior myocardial infarction and maintain surveillance with immediate pacing readiness if perfusion worsens."
+        "learningObjective": "Differentiate stable 2:1 AV block from symptomatic bradycardia requiring immediate intervention and maintain pacing readiness."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -353,7 +347,7 @@
       "questionId": "CCRN-ADULT-0042",
       "number": 42,
       "title": "Electrical storm in a patient with structural heart disease",
-      "stem": "A patient with ischemic cardiomyopathy experiences repeated episodes of sustained ventricular tachycardia requiring ICD therapies over a short period. The patient is currently perfusing but is frightened and diaphoretic. Which approach is most appropriate?",
+      "stem": "A patient with ischemic cardiomyopathy experiences three or more episodes of sustained ventricular tachycardia requiring ICD therapy within 24 hours, with episodes separated by several minutes. The patient is currently perfusing but is frightened and diaphoretic. Which approach is most appropriate?",
       "options": [
         {
           "id": "A",
@@ -404,7 +398,7 @@
         "subtopic": "Ventricular dysrhythmias and device therapy",
         "difficulty": "hard",
         "clinicalJudgment": "hard",
-        "learningObjective": "Recognize cardiovascular deterioration and prioritize evidence-based nursing assessment and intervention for Ventricular dysrhythmias and device therapy."
+        "learningObjective": "Recognize electrical storm and coordinate urgent trigger correction, antiarrhythmic therapy, sedation when indicated, and device evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -486,59 +480,65 @@
     {
       "questionId": "CCRN-ADULT-0044",
       "number": 44,
-      "title": "Invasive hemodynamic pattern in left ventricular failure",
-      "stem": "A patient with acute LV failure has a pulmonary artery catheter. Measurements show elevated pulmonary artery occlusion pressure, reduced cardiac index, and elevated systemic vascular resistance. Which interpretation best fits this pattern?",
+      "title": "Pulmonary artery catheter profile in acute right ventricular failure",
+      "stem": "A patient with acute right ventricular failure has a right atrial pressure of 18 mm Hg, pulmonary artery pressure of 48/26 mm Hg, pulmonary artery occlusion pressure of 10 mm Hg, cardiac index of 1.6 L/min/m², and elevated systemic vascular resistance. Which interpretation best fits this profile?",
       "options": [
         {
           "id": "A",
-          "text": "Left-sided pump failure with reduced forward flow and compensatory systemic vasoconstriction"
+          "text": "Isolated left ventricular failure with markedly elevated left-sided filling pressure"
         },
         {
           "id": "B",
-          "text": "Distributive shock with low systemic vascular resistance and high cardiac output"
+          "text": "Right ventricular pump failure with elevated right-sided filling pressure, relatively preserved left-sided filling pressure, and reduced forward flow"
         },
         {
           "id": "C",
-          "text": "Isolated hypovolemia with low filling pressures"
+          "text": "Hypovolemia with low right- and left-sided filling pressures"
         },
         {
           "id": "D",
-          "text": "Pure obstructive shock from tension pneumothorax"
+          "text": "Distributive shock with low systemic vascular resistance and high cardiac output"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Elevated PAOP suggests increased left-sided filling pressure, while reduced cardiac index indicates impaired forward flow. Elevated SVR is a common compensatory response to low cardiac output. Interpret catheter values with the clinical examination, waveform quality, ventilation conditions, and trends rather than as isolated numbers.",
+        "correctAnswer": "Markedly elevated right atrial pressure with elevated pulmonary artery pressure, a relatively normal wedge pressure, low cardiac index, and compensatory elevated SVR supports acute RV pump failure. The RV cannot deliver adequate flow through the pulmonary circulation, while left-sided filling pressure remains relatively low; interpret the pattern with echocardiography, ventilation settings, and the clinical examination.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "Distributive shock classically produces reduced SVR and often increased cardiac output early in the course."
+            "optionId": "A",
+            "whyIncorrect": "Isolated LV failure generally raises left-sided filling pressure and wedge pressure; this patient's wedge is relatively normal while right atrial pressure is markedly elevated."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Hypovolemia generally lowers filling pressures rather than producing elevated PAOP."
+            "whyIncorrect": "Hypovolemia usually lowers right- and left-sided filling pressures rather than producing a markedly elevated right atrial pressure."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Tension pneumothorax can cause obstructive shock, but this hemodynamic pattern with elevated PAOP is more consistent with LV pump failure."
+            "whyIncorrect": "Distributive shock usually lowers SVR and may initially increase cardiac output; the measured SVR is elevated and cardiac index is low."
           }
         ]
       },
-      "clinicalPearl": "A high wedge pressure with low cardiac index and high SVR supports LV pump failure; always correlate with the full clinical picture.",
+      "clinicalPearl": "A high right atrial pressure with a relatively normal wedge pressure and low cardiac index points toward RV-predominant pump failure.",
       "references": [
         {
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "organization": "European Society of Cardiology/European Respiratory Society",
+          "year": 2022,
+          "url": "https://doi.org/10.1093/eurheartj/ehac237"
+        },
+        {
           "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
-          "organization": "AHA/ACC/HFSA",
+          "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
           "year": 2022,
           "url": "https://doi.org/10.1161/CIR.0000000000001063"
         }
       ],
       "taxonomy": {
         "subjectId": "cardiovascular",
-        "subtopic": "Hemodynamic monitoring",
+        "subtopic": "Pulmonary artery catheter profile in acute right ventricular failure",
         "difficulty": "hard",
         "clinicalJudgment": "hard",
-        "learningObjective": "Recognize cardiovascular deterioration and prioritize evidence-based nursing assessment and intervention for Hemodynamic monitoring."
+        "learningObjective": "Interpret right-sided and left-sided filling pressures with cardiac index and SVR to identify acute RV pump failure."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -594,16 +594,10 @@
       "clinicalPearl": "In obstructive HCM, hypotension after vasodilation or volume loss may reflect worsened dynamic obstruction; avoid reflexive inotropy.",
       "references": [
         {
-          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
-          "organization": "AHA/ACC/HFSA",
-          "year": 2022,
-          "url": "https://doi.org/10.1161/CIR.0000000000001063"
-        },
-        {
-          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
-          "organization": "ACC/AHA",
-          "year": 2020,
-          "url": "https://doi.org/10.1161/CIR.0000000000000923"
+          "title": "2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "year": 2024,
+          "url": "https://doi.org/10.1161/CIR.0000000000001250"
         }
       ],
       "taxonomy": {
@@ -802,15 +796,21 @@
       "references": [
         {
           "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
-          "organization": "ACC/AHA/ACCP/HRS",
+          "organization": "American College of Cardiology/American Heart Association/American College of Chest Physicians/Heart Rhythm Society",
           "year": 2023,
           "url": "https://doi.org/10.1161/CIR.0000000000001193"
         },
         {
-          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
-          "organization": "AHA/ACC/HFSA",
+          "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+          "organization": "American Heart Association/American Stroke Association",
           "year": 2022,
-          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+          "url": "https://doi.org/10.1161/STR.0000000000000407"
+        },
+        {
+          "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "organization": "American Heart Association/American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000513"
         }
       ],
       "taxonomy": {
