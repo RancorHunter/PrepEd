@@ -4,14 +4,14 @@ This directory contains PrepEd's independent CCRN Adult Direct Care educational 
 
 - Governing blueprint: [blueprint.json](./blueprint.json), based on the AACN November 2026 Direct Care handbook.
 - Question schema: [question.schema.json](./question.schema.json).
-- Authored draft bank: **600 original questions** in 51 section batch files under [sections/](./sections/).
+- Authored draft bank: **600 original questions** in 51 section batch files under [sections/](./sections/), assembled into [questions.json](./questions.json) for explicit preview testing.
 - Section allocation: cardiovascular 78; respiratory 72; endocrine/hematology/GI/renal/integumentary 126; musculoskeletal/neurological/behavioral 108; multisystem 96; professional caring and ethical practice 120.
 - Answer-key distribution is balanced across A-D (150 correct answers per position); options and distractor explanations are relabeled together so meaning is preserved.
 - Exam configuration: 150 items, 180 minutes; the official exam structure is 125 scored and 25 unscored pretest items. PrepEd's 25 simulated pretest items are randomly selected practice questions, not actual or known AACN pretest items.
 - Each draft includes a learning objective, blueprint domain, exam-plan category, correct-answer rationale, three mapped distractor explanations, clinical pearl, and at least one reference.
 - Run `npm run validate:ccrn` to check all section files, sequential IDs, section totals, option/distractor mapping, references, taxonomy, learning objectives, exam-plan mapping, and answer-position balance.
 
-**Release status:** The 600-item authored draft bank is complete, but it is **not yet clinically verified or release-approved**. The runtime file `data/ccrn/questions.json` has intentionally not been generated or loaded. Draft questions must not be represented as clinically validated.
+**Release status:** The 600-item authored draft bank is complete, but it is **not yet clinically verified or release-approved**. The integrated runtime file `questions.json` contains all 600 items, but every item remains draft. The loader rejects these items in normal release mode; they can be loaded only with the explicit `?preview=drafts` path for internal QA. Draft questions must not be represented as clinically validated.
 
 **Administration notice:** AACN reported CCRN Adult testing remains suspended as of December 25, 2026. Check AACN's [current exam-administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026) for updates. PrepEd is not affiliated with or endorsed by AACN.
 
