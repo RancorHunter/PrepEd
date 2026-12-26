@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **220 / 600**
-- Pending evidence review: **380 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–220 clinical metadata refined.
+- Evidence-reviewed: **230 / 600**
+- Pending evidence review: **370 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–230 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -244,14 +244,14 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0220 | Evidence-reviewed — revised from duplicate hypercalcemia to refeeding syndrome. ASPEN 2020 consensus and ESPEN 2023 ICU nutrition guidance support thiamine, electrolyte replacement, close monitoring, and reduced calorie advancement in severe refeeding hypophosphatemia. |
 | CCRN-ADULT-0221 | Pending evidence review |
 | CCRN-ADULT-0222 | Pending evidence review |
-| CCRN-ADULT-0223 | Pending evidence review |
+| CCRN-ADULT-0223 | Evidence-reviewed — revised from a duplicate initial-HHS item to test fluid selection after perfusion restoration. 2024 adult hyperglycemic-crisis consensus supports using corrected sodium and osmolality trajectory to guide hypotonic fluid when osmolality is not falling despite adequate balance. |
 | CCRN-ADULT-0224 | Pending evidence review |
-| CCRN-ADULT-0225 | Pending evidence review |
-| CCRN-ADULT-0226 | Pending evidence review |
-| CCRN-ADULT-0227 | Pending evidence review |
-| CCRN-ADULT-0228 | Pending evidence review |
+| CCRN-ADULT-0225 | Evidence-reviewed — revised from a generic HIT item to the biphasic post-cardiopulmonary-bypass platelet pattern. ASH HIT guidance supports recognition of a second platelet fall with thrombosis and immediate heparin cessation/alternative anticoagulation. |
+| CCRN-ADULT-0226 | Evidence-reviewed — revised from generic DIC to APL-associated consumptive coagulopathy. European LeukemiaNet guidance supports immediate ATRA on suspicion, urgent fibrinogen/platelet/plasma support, and avoidance of invasive procedures while coagulopathy is active. |
+| CCRN-ADULT-0227 | Evidence-reviewed — revised from duplicate variceal hemorrhage to HRS-AKI. 2024 ADQI-ICA consensus supports terlipressin plus carefully titrated 20%–25% albumin once diagnostic criteria are met and close volume monitoring. |
+| CCRN-ADULT-0228 | Evidence-reviewed — revised from duplicate pancreatitis respiratory deterioration to severe symptomatic hypocalcemia. 2024 ACG pancreatitis guideline and 2026 Endotext hypocalcemia review support IV calcium for tetany/QT prolongation. |
 | CCRN-ADULT-0229 | Pending evidence review |
-| CCRN-ADULT-0230 | Pending evidence review |
+| CCRN-ADULT-0230 | Evidence-reviewed — revised from duplicate uremic pericarditis to uremic encephalopathy. 2025 ICU RRT consensus supports RRT for symptomatic uremic complications; choose CRRT or slower modality when hemodynamically unstable. |
 | CCRN-ADULT-0231 | Pending evidence review |
 | CCRN-ADULT-0232 | Pending evidence review |
 | CCRN-ADULT-0233 | Pending evidence review |
