@@ -38,3 +38,16 @@ test("integrated CCRN runtime bank has a balanced answer key and mapped distract
   }, { A: 0, B: 0, C: 0, D: 0 });
   assert.deepEqual(counts, { A: 150, B: 150, C: 150, D: 150 });
 });
+
+test("runtime bank exactly matches the 51 authoritative section batches", () => {
+  const sectionDir = path.resolve("data/ccrn/sections");
+  const sourceQuestions = fs.readdirSync(sectionDir)
+    .filter(file => file.endsWith(".json"))
+    .flatMap(file => JSON.parse(fs.readFileSync(path.join(sectionDir, file), "utf8")).questions);
+  assert.equal(sourceQuestions.length, 600);
+  const runtimeById = new Map(payload.questions.map(question => [question.questionId, question]));
+  assert.equal(runtimeById.size, 600);
+  for (const sourceQuestion of sourceQuestions) {
+    assert.deepEqual(runtimeById.get(sourceQuestion.questionId), sourceQuestion, sourceQuestion.questionId + " differs from runtime bank");
+  }
+});
