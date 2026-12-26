@@ -84,59 +84,65 @@
     {
       "questionId": "CCRN-ADULT-0128",
       "number": 128,
-      "title": "Mechanical ventilation with high peak pressure and normal plateau pressure",
-      "stem": "A ventilated patient suddenly has a peak inspiratory pressure of 42 cm H2O, while plateau pressure remains 22 cm H2O. Breath sounds are wheezy and expiratory flow is prolonged. What is the most likely cause?",
+      "title": "Mechanical ventilation with elevated peak and plateau pressures",
+      "stem": "A patient with worsening ARDS has a peak inspiratory pressure of 42 cm H2O and a plateau pressure of 35 cm H2O. Breath sounds are diminished bilaterally without wheezing, and the circuit is patent. Which problem is most likely?",
       "options": [
         {
           "id": "A",
-          "text": "Increased airway resistance from bronchospasm or obstructed tubing"
+          "text": "Reduced respiratory-system compliance from worsening alveolar injury or edema"
         },
         {
           "id": "B",
-          "text": "Reduced lung compliance from worsening diffuse alveolar injury"
+          "text": "Isolated increased airway resistance from bronchospasm"
         },
         {
           "id": "C",
-          "text": "A sudden increase in chest wall stiffness as the only explanation"
+          "text": "A kinked ventilator circuit as the only explanation"
         },
         {
           "id": "D",
-          "text": "Excessive alveolar overdistension despite a normal plateau pressure"
+          "text": "Patient biting the endotracheal tube"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Peak pressure reflects both airway resistance and alveolar/chest wall compliance, whereas plateau pressure more directly reflects static respiratory-system compliance. A high peak with a relatively normal plateau suggests increased airway resistance. Assess for bronchospasm, secretions, kinked tubing, or a biting patient and treat the cause.",
+        "correctAnswer": "When both peak and plateau pressures are elevated, reduced respiratory-system compliance is likely. In ARDS, worsening alveolar edema, consolidation, or overdistension can increase plateau pressure. Assess the patient, review tidal volume and PEEP, evaluate for pneumothorax or other acute changes, and coordinate lung-protective ventilator adjustment.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Reduced compliance typically raises both peak and plateau pressures, rather than selectively increasing peak pressure."
+            "whyIncorrect": "Isolated airway resistance usually raises peak pressure while plateau pressure remains relatively normal; both pressures are elevated here."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Chest-wall restriction generally affects static compliance and plateau pressure rather than selectively increasing peak pressure."
+            "whyIncorrect": "A kink or obstruction can raise peak pressure disproportionately, but the patent circuit and elevated plateau pressure indicate reduced compliance."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "A normal plateau pressure argues against severe static alveolar overdistension as the primary explanation."
+            "whyIncorrect": "Biting can increase peak pressure through airway obstruction but does not best explain the elevated plateau pressure and bilateral compliance change."
           }
         ]
       },
-      "clinicalPearl": "High peak pressure with normal plateau pressure points toward increased airway resistance; high peak and high plateau suggest reduced compliance.",
+      "clinicalPearl": "High peak plus high plateau pressure suggests reduced respiratory-system compliance; high peak with a normal plateau suggests increased airway resistance.",
       "references": [
         {
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "organization": "American Association for Respiratory Care",
           "year": 2024,
           "url": "https://doi.org/10.4187/respcare.12007"
+        },
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Mechanical ventilation with high peak pressure and normal plateau pressure",
+        "subtopic": "Reduced respiratory-system compliance and elevated plateau pressure",
         "difficulty": "hard",
-        "clinicalJudgment": "Differentiate increased airway resistance from reduced respiratory-system compliance using peak and plateau pressure patterns.",
-        "learningObjective": "Interpret high peak inspiratory pressure with normal plateau pressure as increased airway resistance and assess for bronchospasm, secretions, tube obstruction, or circuit problems."
+        "clinicalJudgment": "Differentiate increased airway resistance from reduced respiratory-system compliance using peak and plateau pressures",
+        "learningObjective": "Interpret concurrent elevation of peak and plateau pressures as reduced respiratory-system compliance and anticipate lung-protective reassessment and correction of the cause."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -218,59 +224,65 @@
     {
       "questionId": "CCRN-ADULT-0130",
       "number": 130,
-      "title": "Acute exacerbation of COPD with controlled oxygen therapy",
-      "stem": "A patient with severe COPD and acute hypercapnic respiratory failure is receiving supplemental oxygen. The saturation is 99%, and the patient is increasingly drowsy. Which oxygenation target is generally appropriate while urgent reassessment and ventilatory support are arranged?",
+      "title": "Mechanisms of oxygen-induced hypercapnia in COPD",
+      "stem": "A patient with severe COPD receives high-concentration oxygen for acute hypoxemia. Oxygen saturation rises to 100%, but PaCO2 increases substantially and the patient becomes somnolent. Which mechanism best explains oxygen-associated hypercapnia?",
       "options": [
         {
           "id": "A",
-          "text": "Maintain saturation at 100% at all times"
+          "text": "Complete suppression of the hypoxic respiratory drive is the sole and dominant mechanism"
         },
         {
           "id": "B",
-          "text": "Stop oxygen completely until the patient is fully alert"
+          "text": "Oxygen directly increases cellular carbon dioxide production"
         },
         {
           "id": "C",
-          "text": "Increase oxygen flow whenever PaCO2 rises"
+          "text": "Supplemental oxygen causes acute paralysis of the respiratory muscles"
         },
         {
           "id": "D",
-          "text": "Titrate oxygen to a target saturation of 88%–92% pending blood-gas-guided individualization"
+          "text": "Worsened ventilation-perfusion matching and the Haldane effect contribute; reduced ventilatory drive may also play a role"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "For most patients with COPD at risk of hypercapnic respiratory failure, controlled oxygen is generally titrated to SpO2 88%–92% while blood gases guide further individualization. Excess oxygen can worsen hypercapnia in susceptible patients. Drowsiness requires urgent assessment for ventilatory failure; oxygen titration does not replace ventilatory support.",
+        "correctAnswer": "Oxygen-induced hypercapnia is multifactorial. Reversal of hypoxic pulmonary vasoconstriction can worsen ventilation-perfusion matching and increase physiologic dead space; the Haldane effect also increases dissolved CO2 as hemoglobin becomes oxygenated. Reduced ventilatory drive can contribute, but the older explanation that oxygen simply removes the hypoxic drive is incomplete. Titrate oxygen to the recommended target and assess urgently for ventilatory failure.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "A saturation target of 100% can worsen hyperoxia and hypercapnia risk in susceptible COPD patients."
+            "whyIncorrect": "The 'loss of hypoxic drive' explanation alone is oversimplified; worsening V/Q matching and the Haldane effect are important mechanisms."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Withholding oxygen entirely can cause dangerous hypoxemia; oxygen should be carefully titrated."
+            "whyIncorrect": "Supplemental oxygen does not directly increase cellular CO2 production as the primary mechanism."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Rising PaCO2 calls for assessment and support of ventilation, not reflexive escalation of oxygen flow."
+            "whyIncorrect": "Oxygen does not directly paralyze respiratory muscles; somnolence reflects hypercapnia or other clinical deterioration."
           }
         ]
       },
-      "clinicalPearl": "In COPD patients at risk of hypercapnia, titrate oxygen to 88%–92% until blood-gas results guide individualized therapy.",
+      "clinicalPearl": "Oxygen-induced hypercapnia in COPD is multifactorial; worsened V/Q matching and the Haldane effect are important, so use controlled oxygen rather than withholding oxygen.",
       "references": [
         {
           "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
           "organization": "Global Initiative for Chronic Obstructive Lung Disease",
           "year": 2026,
           "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/"
+        },
+        {
+          "title": "Oxygen-induced hypercapnia: physiological mechanisms and clinical implications",
+          "organization": "Monaldi Archives for Chest Disease",
+          "year": 2022,
+          "url": "https://doi.org/10.4081/monaldi.2022.2399"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Acute exacerbation of COPD with controlled oxygen therapy",
+        "subtopic": "Oxygen-induced hypercapnia and ventilation-perfusion mismatch",
         "difficulty": "hard",
-        "clinicalJudgment": "Balance oxygen correction against hyperoxia-related hypercapnia risk and identify when ventilatory failure is worsening.",
-        "learningObjective": "Titrate supplemental oxygen in acute COPD exacerbation with hypercapnia risk to an initial SpO2 target of 88%–92% while assessing worsening ventilation and mental status."
+        "clinicalJudgment": "Explain mechanisms of oxygen-associated CO2 retention without withholding needed oxygen",
+        "learningObjective": "Explain oxygen-induced hypercapnia in COPD through worsened ventilation-perfusion matching and the Haldane effect, with reduced ventilatory drive as a contributing rather than sole mechanism."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -285,45 +297,45 @@
     {
       "questionId": "CCRN-ADULT-0131",
       "number": 131,
-      "title": "Acute severe asthma with impending respiratory arrest",
-      "stem": "A patient with status asthmaticus becomes quieter, has minimal air movement, worsening hypercapnia, and decreasing level of consciousness. Which interpretation is most appropriate?",
+      "title": "Refractory acute severe asthma requiring adjunctive therapy",
+      "stem": "A patient with life-threatening asthma remains severely bronchospastic after repeated inhaled short-acting beta-agonist and ipratropium treatments plus systemic corticosteroids. The patient is tiring but remains able to protect the airway. Which adjunct should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Bronchodilator therapy has succeeded because wheezing is no longer audible"
+          "text": "Routine broad-spectrum antibiotics"
         },
         {
           "id": "B",
-          "text": "A silent or nearly silent chest with altered consciousness signals impending respiratory arrest and requires immediate escalation"
+          "text": "Intravenous magnesium sulfate as an adjunct for severe exacerbation not responding to initial therapy"
         },
         {
           "id": "C",
-          "text": "The patient is ready for discharge once oxygen saturation is stable"
+          "text": "Routine intravenous aminophylline as first-line escalation"
         },
         {
           "id": "D",
-          "text": "The absence of wheezing excludes severe bronchospasm"
+          "text": "Sedation to suppress respiratory effort without securing the airway"
         }
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "A quiet chest in a patient with severe asthma may reflect critically reduced airflow rather than improvement. Rising PaCO2, fatigue, and altered consciousness are ominous signs of impending ventilatory failure. Activate urgent airway and critical-care support and prepare for controlled escalation.",
+        "correctAnswer": "For a severe asthma exacerbation that responds inadequately to initial inhaled bronchodilator therapy and systemic corticosteroids, intravenous magnesium sulfate may be considered as an adjunct to improve bronchodilation. Continue close monitoring and prepare for escalation if fatigue, hypercapnia, altered consciousness, or inadequate ventilation develops.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Wheezing may disappear when airflow becomes critically low; a quiet chest in this setting is ominous, not proof of improvement."
+            "whyIncorrect": "Antibiotics are not routine treatment for asthma exacerbation unless a bacterial infection is independently suspected."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Altered consciousness and hypercapnia are incompatible with discharge readiness."
+            "whyIncorrect": "Intravenous aminophylline is not routine first-line escalation because benefit is limited and adverse effects can be substantial."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Severe bronchospasm can produce minimal audible wheezing when airflow is critically reduced."
+            "whyIncorrect": "Sedation can impair respiratory drive and airway protection and is unsafe as a substitute for treating severe bronchospasm or securing a failing airway."
           }
         ]
       },
-      "clinicalPearl": "In life-threatening asthma, a silent chest, rising PaCO2, and altered mental status indicate impending respiratory failure.",
+      "clinicalPearl": "Consider IV magnesium sulfate for severe asthma that remains poorly responsive to initial inhaled bronchodilators and systemic corticosteroids.",
       "references": [
         {
           "title": "Global Strategy for Asthma Management and Prevention: 2026 Strategy Report",
@@ -334,10 +346,10 @@
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Acute severe asthma with impending respiratory arrest",
+        "subtopic": "Adjunctive treatment for refractory acute severe asthma",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize silent-chest physiology and impending respiratory arrest and prioritize urgent airway support.",
-        "learningObjective": "Recognize impending respiratory arrest in severe asthma from minimal air movement, rising PaCO2, and declining consciousness, and activate immediate airway escalation."
+        "clinicalJudgment": "Select evidence-based escalation after inadequate response to initial asthma therapy",
+        "learningObjective": "Anticipate intravenous magnesium sulfate as an adjunct in severe asthma exacerbation that remains poorly responsive to initial inhaled bronchodilators and systemic corticosteroids."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -352,45 +364,45 @@
     {
       "questionId": "CCRN-ADULT-0132",
       "number": 132,
-      "title": "Aspiration event with acute hypoxemia and evolving lung injury",
-      "stem": "A patient with depressed consciousness vomits and aspirates gastric contents. Within minutes, oxygen saturation falls and coarse crackles develop. What is the priority initial approach?",
+      "title": "Secondary bacterial aspiration pneumonia after an initial aspiration event",
+      "stem": "A patient aspirated gastric contents during a period of depressed consciousness. Forty-eight hours later, the patient has persistent fever, purulent sputum, leukocytosis, and worsening focal infiltrates rather than improving oxygenation. Which interpretation and action are most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Start prophylactic broad-spectrum antibiotics in every aspiration event"
+          "text": "This is always chemical pneumonitis; antibiotics are never indicated"
         },
         {
           "id": "B",
-          "text": "Place the patient flat and offer oral fluids"
+          "text": "Antibiotics should have been given prophylactically at the moment of aspiration regardless of findings"
         },
         {
           "id": "C",
-          "text": "Protect the airway, suction accessible material, support oxygenation, and assess for evolving respiratory failure"
+          "text": "Suspect secondary bacterial aspiration pneumonia; reassess, obtain indicated cultures, and initiate empiric antimicrobial therapy based on severity and local guidance"
         },
         {
           "id": "D",
-          "text": "Delay assessment until fever or leukocytosis develops"
+          "text": "Give systemic corticosteroids instead of antimicrobial therapy"
         }
       ],
       "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Acute aspiration can cause airway obstruction and chemical pneumonitis. Prioritize airway protection, removal of accessible material by suction, oxygenation, and close assessment for respiratory failure. Antibiotics are not automatically indicated for chemical pneumonitis; evaluate for bacterial infection as the clinical course evolves.",
+        "correctAnswer": "Chemical pneumonitis may follow aspiration and can improve with supportive care without antibiotics. Persistent or worsening fever, purulent sputum, leukocytosis, and progressive infiltrates after the initial event raise concern for secondary bacterial aspiration pneumonia. Reassess for infection, obtain indicated cultures when feasible, and initiate antimicrobial therapy based on clinical severity and local guidance.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Routine prophylactic antibiotics are not indicated for every chemical aspiration event; assess for bacterial infection as the course evolves."
+            "whyIncorrect": "Chemical pneumonitis does not always require antibiotics, but evolving clinical evidence of bacterial infection warrants reassessment and treatment."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Oral fluids are unsafe in a patient with depressed consciousness and recent aspiration; supine positioning may worsen aspiration."
+            "whyIncorrect": "Routine prophylactic antibiotics immediately after every aspiration event are not supported and can promote unnecessary antimicrobial exposure."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Respiratory compromise requires immediate assessment and treatment rather than waiting for fever or leukocytosis."
+            "whyIncorrect": "Corticosteroids are not a substitute for antimicrobial treatment when bacterial aspiration pneumonia is suspected."
           }
         ]
       },
-      "clinicalPearl": "After aspiration, stabilize airway and oxygenation first; chemical pneumonitis alone does not mandate prophylactic antibiotics.",
+      "clinicalPearl": "Do not give routine prophylactic antibiotics for chemical aspiration; reassess and treat when the clinical course supports secondary bacterial pneumonia.",
       "references": [
         {
           "title": "Chemical Pneumonitis and Aspiration Pneumonia",
@@ -401,10 +413,10 @@
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Aspiration event with acute hypoxemia and evolving lung injury",
+        "subtopic": "Secondary bacterial aspiration pneumonia",
         "difficulty": "hard",
-        "clinicalJudgment": "Prioritize airway protection and gas exchange after aspiration and distinguish chemical pneumonitis from bacterial infection.",
-        "learningObjective": "Prioritize airway protection, suction of accessible material, and oxygenation after witnessed aspiration; assess for chemical pneumonitis and evolving respiratory failure without routine prophylactic antibiotics."
+        "clinicalJudgment": "Distinguish early chemical pneumonitis from evolving bacterial aspiration pneumonia",
+        "learningObjective": "Recognize secondary bacterial aspiration pneumonia from persistent or worsening infectious findings after aspiration and initiate indicated cultures and empiric therapy without routine prophylactic antibiotics."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -419,8 +431,8 @@
     {
       "questionId": "CCRN-ADULT-0133",
       "number": 133,
-      "title": "Pneumonia in a neutropenic patient with early respiratory deterioration",
-      "stem": "A patient receiving chemotherapy has profound neutropenia, fever, new infiltrates, and increasing oxygen needs. The patient is not hypotensive. Which action is most appropriate?",
+      "title": "Pneumonia with respiratory deterioration in profound neutropenia",
+      "stem": "A patient with acute leukemia receiving induction chemotherapy has profound neutropenia, fever, new pulmonary infiltrates, and increasing oxygen needs. The patient is not hypotensive. Which action is most appropriate?",
       "options": [
         {
           "id": "A",
@@ -460,18 +472,18 @@
       "clinicalPearl": "In febrile neutropenia, obtain cultures quickly but do not delay empiric antimicrobial therapy.",
       "references": [
         {
-          "url": "https://doi.org/10.1200/JCO.18.00374",
-          "title": "Management of Adults With Fever and Neutropenia: ASCO and IDSA Clinical Practice Guideline",
-          "organization": "ASCO/IDSA",
-          "year": 2018
+          "title": "Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia",
+          "organization": "European Conference on Infections in Leukaemia",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/S1473-3099(25)00619-X"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Pneumonia in a neutropenic patient with early respiratory deterioration",
+        "subtopic": "Pneumonia and febrile neutropenia in acute leukemia",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize infection risk in profound neutropenia and prioritize time-sensitive empiric treatment and deterioration surveillance.",
-        "learningObjective": "Recognize pneumonia in profound neutropenia as a high-risk infection and obtain appropriate cultures without delaying prompt empiric antimicrobial therapy or close respiratory/sepsis monitoring."
+        "clinicalJudgment": "Prioritize empiric antimicrobial therapy in high-risk febrile neutropenia with pulmonary infection",
+        "learningObjective": "Recognize pneumonia in profound neutropenia from acute leukemia treatment as a high-risk infection and obtain cultures promptly without delaying empiric antimicrobial therapy or respiratory/sepsis monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -553,45 +565,45 @@
     {
       "questionId": "CCRN-ADULT-0135",
       "number": 135,
-      "title": "Ventilator circuit disconnection with rapid oxygen desaturation",
-      "stem": "A ventilated patient suddenly desaturates and the ventilator alarms for low exhaled tidal volume. The circuit is found disconnected. What is the immediate priority?",
+      "title": "Endotracheal tube cuff leak with low-pressure ventilator alarm",
+      "stem": "A mechanically ventilated patient develops a low-pressure alarm and a lower-than-set exhaled tidal volume. An audible air leak is heard around the mouth, and measured endotracheal tube cuff pressure is below the prescribed range. What is the nurse's priority?",
       "options": [
         {
           "id": "A",
-          "text": "Reconnect the circuit promptly, assess ventilation and oxygenation, and manually ventilate with appropriate equipment if effective ventilation is not restored"
+          "text": "Assess tube position and cuff integrity, restore an appropriate cuff seal per protocol, and escalate if the leak persists"
         },
         {
           "id": "B",
-          "text": "Silence the alarm and document the event"
+          "text": "Increase PEEP to compensate for the leak without assessing the airway"
         },
         {
           "id": "C",
-          "text": "Increase PEEP on the ventilator while the circuit remains disconnected"
+          "text": "Increase tidal volume until the exhaled volume matches the set volume"
         },
         {
           "id": "D",
-          "text": "Wait for respiratory therapy to arrive before intervening"
+          "text": "Disconnect the ventilator and leave the patient unsupported"
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "A disconnected ventilator circuit causes loss of delivered ventilation and oxygen. Reconnect promptly, assess chest rise, oxygen saturation, and ventilator function, and provide manual ventilation with appropriate equipment if effective ventilation is not immediately restored. Call for assistance while initiating corrective action.",
+        "correctAnswer": "A low-pressure alarm with reduced exhaled volume and an audible leak suggests loss of the endotracheal tube cuff seal or tube displacement. Assess the patient and tube position, measure cuff pressure with a manometer, restore the prescribed cuff pressure without overinflation, and notify the respiratory/critical-care team if the leak persists or tube integrity is uncertain. Excessive cuff pressure can injure tracheal mucosa.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Silencing an alarm does not restore ventilation or oxygen delivery."
+            "whyIncorrect": "Increasing PEEP does not correct a cuff leak and may conceal an airway-seal problem."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Ventilator settings cannot deliver support through a disconnected circuit."
+            "whyIncorrect": "Increasing tidal volume does not correct the leak and can create excessive ventilatory pressures."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Waiting without restoring ventilation exposes the patient to preventable hypoxemia and possible arrest."
+            "whyIncorrect": "Disconnecting the ventilator without providing ventilation creates immediate risk of hypoxemia."
           }
         ]
       },
-      "clinicalPearl": "For circuit disconnection, restore the circuit and effective ventilation immediately; alarms are cues to act, not merely silence.",
+      "clinicalPearl": "A low-pressure alarm with reduced exhaled volume and audible leak requires cuff and tube assessment; maintain an appropriate cuff pressure and avoid overinflation.",
       "references": [
         {
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
@@ -602,10 +614,10 @@
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Ventilator circuit disconnection with rapid oxygen desaturation",
+        "subtopic": "Endotracheal tube cuff leak and airway seal",
         "difficulty": "hard",
-        "clinicalJudgment": "Prioritize immediate restoration of ventilation and oxygenation during circuit disconnection before secondary troubleshooting.",
-        "learningObjective": "Restore ventilation immediately after ventilator-circuit disconnection by reconnecting the circuit or providing appropriate manual ventilation, then assess the patient and troubleshoot."
+        "clinicalJudgment": "Differentiate cuff leak from circuit disconnection and restore a safe airway seal",
+        "learningObjective": "Recognize an endotracheal tube cuff leak from a low-pressure alarm and reduced exhaled volume, assess tube position and cuff integrity, and restore appropriate cuff pressure without overinflation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -620,59 +632,59 @@
     {
       "questionId": "CCRN-ADULT-0136",
       "number": 136,
-      "title": "Ventilator-associated barotrauma with suspected pneumomediastinum",
-      "stem": "A patient with ARDS develops new subcutaneous emphysema over the neck and upper chest. Peak and plateau pressures have increased, but blood pressure is stable. What is the best next step?",
+      "title": "Refractory severe ARDS and referral for venovenous ECMO",
+      "stem": "A patient with severe ARDS has a PaO2/FiO2 ratio of 55 despite optimized lung-protective ventilation, appropriate PEEP, prolonged prone positioning, and adjunctive therapy. Hemodynamics are stable, and the underlying cause is potentially reversible. Which action should the team consider next?",
       "options": [
         {
           "id": "A",
-          "text": "Increase tidal volume to overcome the pressure alarms"
+          "text": "Increase tidal volume above lung-protective targets to normalize PaCO2"
         },
         {
           "id": "B",
-          "text": "Ignore the finding because subcutaneous emphysema is expected in ARDS"
+          "text": "Use prolonged high-pressure recruitment maneuvers as the next routine step"
         },
         {
           "id": "C",
-          "text": "Remove all monitoring and reposition the patient prone without assessment"
+          "text": "Delay consultation until cardiac arrest occurs"
         },
         {
           "id": "D",
-          "text": "Urgently assess for ventilator-associated air leak/barotrauma, notify the team, and anticipate imaging and ventilator reassessment"
+          "text": "Urgently consult an experienced ECMO center to assess candidacy for venovenous extracorporeal membrane oxygenation"
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "New subcutaneous emphysema in a ventilated patient raises concern for air leak, pneumomediastinum, or pneumothorax. Assess respiratory and hemodynamic status, notify the team, and anticipate diagnostic evaluation and adjustment of ventilator pressures to minimize further injury.",
+        "correctAnswer": "For selected patients with severe ARDS and refractory hypoxemia despite optimized conventional care, early consultation with an experienced ECMO center is appropriate. VV-ECMO may provide gas-exchange support while limiting injurious ventilator settings. Candidacy depends on reversibility, duration of injurious ventilation, contraindications, comorbidities, and center expertise; it is not automatic for every patient with ARDS.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Increasing tidal volume can worsen alveolar overdistension and air leak."
+            "whyIncorrect": "Increasing tidal volume above lung-protective targets increases ventilator-induced lung injury risk."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Subcutaneous emphysema is a warning sign of possible barotrauma and should not be dismissed."
+            "whyIncorrect": "Prolonged high-pressure recruitment maneuvers are not recommended routinely and can cause barotrauma and hemodynamic compromise."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Proning without assessment does not address a suspected air leak and can complicate urgent evaluation."
+            "whyIncorrect": "Waiting for cardiac arrest delays potentially life-saving specialist assessment; referral should occur before irreversible deterioration."
           }
         ]
       },
-      "clinicalPearl": "New subcutaneous emphysema during mechanical ventilation warrants evaluation for barotrauma and pneumothorax.",
+      "clinicalPearl": "For potentially reversible severe ARDS with refractory hypoxemia despite optimized conventional support, seek early assessment by an experienced VV-ECMO center.",
       "references": [
         {
-          "title": "British Thoracic Society Guideline for Pleural Disease",
-          "organization": "British Thoracic Society",
-          "year": 2023,
-          "url": "https://doi.org/10.1136/thorax-2022-219784"
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
         }
       ],
       "taxonomy": {
         "subjectId": "respiratory",
-        "subtopic": "Ventilator-associated barotrauma with suspected pneumomediastinum",
+        "subtopic": "Refractory ARDS and VV-ECMO referral",
         "difficulty": "hard",
-        "clinicalJudgment": "Identify ventilator-associated air-leak injury and prioritize respiratory/hemodynamic assessment and lung-protective escalation.",
-        "learningObjective": "Recognize ventilator-associated barotrauma from new subcutaneous emphysema and rising airway pressures and escalate for urgent evaluation of pneumothorax or pneumomediastinum."
+        "clinicalJudgment": "Recognize failure of optimized conventional ARDS support and escalate for advanced extracorporeal support assessment",
+        "learningObjective": "Identify potentially reversible severe ARDS with refractory hypoxemia despite optimized conventional therapy and arrange early evaluation by an experienced VV-ECMO center."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
