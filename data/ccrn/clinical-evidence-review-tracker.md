@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **118 / 600**
-- Pending evidence review: **482 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–118 clinical metadata refined.
+- Evidence-reviewed: **126 / 600**
+- Pending evidence review: **474 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–126 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -140,14 +140,14 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0116 | Evidence-reviewed — 2016 ATS/IDSA HAP/VAP guideline explicitly supports de-escalation when cultures identify a susceptible pathogen and clinical response permits narrowing. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0117 | Evidence-reviewed — 2026 AHA/ACC multisociety PE guideline supports urgent reperfusion assessment and hemodynamic support for high-risk PE with shock and RV dysfunction. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0118 | Evidence-reviewed — 2017 ERS/ATS NIV guideline supports stopping NIV escalation when hemodynamics, mental status, cooperation, or airway protection deteriorate and preparing an alternate airway strategy. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0119 | Pending evidence review |
-| CCRN-ADULT-0120 | Pending evidence review |
-| CCRN-ADULT-0121 | Pending evidence review |
-| CCRN-ADULT-0122 | Pending evidence review |
-| CCRN-ADULT-0123 | Pending evidence review |
-| CCRN-ADULT-0124 | Pending evidence review |
-| CCRN-ADULT-0125 | Pending evidence review |
-| CCRN-ADULT-0126 | Pending evidence review |
+| CCRN-ADULT-0119 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports assessment of continuous bubbling as an air leak and inspection of patient/tubing/system integrity; routine clamping or stripping is avoided. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0120 | Evidence-reviewed — 2023 BTS pleural-procedure guidance supports emergency management of accidental drain removal with immediate patient assessment, site management, and urgent clinician escalation; option order normalized A–D. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0121 | Evidence-reviewed — 2022 AARC artificial-airway suctioning guideline supports stopping suction when clinically significant desaturation/bradycardia occurs, reoxygenating, and reassessing. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0122 | Evidence-reviewed — 2024 AARC spontaneous-breathing-trial guideline supports terminating an SBT when clear intolerance develops and returning to prior ventilatory support. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0123 | Evidence-reviewed — 2024 AARC SBT guidance supports structured liberation assessment; cough strength, secretion burden, and airway protection remain separate extubation considerations. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0124 | Evidence-reviewed — 2022 ESC/ERS pulmonary-hypertension guideline supports correcting hypoxemia/acidosis and preserving systemic perfusion while avoiding factors that worsen RV afterload. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0125 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports urgent evaluation for iatrogenic pneumothorax after pleural procedures when new dyspnea and unilateral findings develop. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0126 | Evidence-reviewed — 2023 AABB TACO bulletin and 2025 CDC NHSN hemovigilance protocol support recognition of hydrostatic transfusion pulmonary edema and immediate cessation/evaluation. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0127 | Pending evidence review |
 | CCRN-ADULT-0128 | Pending evidence review |
 | CCRN-ADULT-0129 | Pending evidence review |
