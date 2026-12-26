@@ -8,9 +8,9 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **761 reference instances**. A repeat date-string scan identifies **129 pre-2022 reference instances**, mapped to **107 distinct URL/source locators** and 117 questions. There are **393 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+The current branch contains **553 questions** and **761 reference instances**. A repeat date-string scan identifies **124 pre-2022 reference instances**, mapped to **104 distinct URL/source locators** and 116 questions. There are **388 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
 
-The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **129**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
+The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **124**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
 
 **Disposition key**
 - *Updated/paired in this audit*: a current replacement or complementary guideline was added, an incorrect DOI/attribution was corrected, or an obsolete label/classification was replaced.
@@ -39,6 +39,28 @@ The earlier 131-instance count has been reconciled against the current bank. The
 - **BARKLEY-0336/0337 — suspected child physical abuse:** AAP 2015 clinical report reaffirmed March 2026.
 - **BARKLEY-0339/0502 — pediatric visual-system assessment:** AAP 2016 clinical report reaffirmed February 2022.
 
+## Publisher-level checks completed in this continuation
+
+The following checks opened the source-owner or publisher page itself (not a secondary search snippet), recorded the displayed date/status, and compared the page to the specific learning objective. They are a targeted first tranche, not completion of all 334 undated locators.
+
+| Source / affected question | Publisher-page finding | Disposition |
+|---|---|---|
+| Public Health Scotland prevention framework (BARKLEY-0011–0013) | Official page reports **Last updated: 14 December 2026**. | Retain; date and publisher ownership verified. |
+| CDC adult immunization schedule notes (BARKLEY-0014) | CDC provider notes page displays **2 July 2025**. CDC's schedule index states the July 2025 schedules, amended 27 April 2026, are the currently posted adult and child schedules following the 16 March 2026 court stay of later schedule changes. | Retain against the currently posted CDC schedule; retain the legal/status context in the evidence notes and recheck before release. |
+| CDC child/adolescent immunization schedule notes (BARKLEY-0017) | CDC page displays **Reviewed 2 July 2025**; CDC's schedule index states the July 2025 schedule is the currently posted provider schedule following the court stay. | Retain against the currently posted schedule; recheck before release. |
+| CDC Tdap during pregnancy (BARKLEY-0016) | Official CDC page displays **2 December 2025** and continues to describe Tdap during pregnancy. | Retain; date and claim-fit verified. |
+| NCI stages-of-change page (BARKLEY-0018) | NIH/NCI page explicitly states that it is **no longer maintained and may now be outdated**. | Removed from the question's reference list and replaced with the 2023 peer-reviewed study by Miskimins et al. (doi:10.2147/SAR.S440691), which directly defines the preparation-stage 30-day intention used by the stem. |
+| DailyMed lisinopril label (BARKLEY-0025) | The exact DailyMed set-ID resolves to a lisinopril tablet labeling page. | Retain as product labeling for ACE-inhibitor angioedema risk; verify the exact label revision date and product-specific applicability in the next label-focused pass. |
+| NICE CG191 (BARKLEY-0059) | The supplied URL could not be opened by the available source viewer during this pass; no publication/status conclusion is made. | Keep pending a direct NICE publisher-page check; do not count as publisher-verified. |
+| CDC Mycoplasma clinical-features page (BARKLEY-0060) | Official CDC page displays **18 May 2026** and describes the clinical spectrum of *M. pneumoniae*. | Retain; date and claim-fit verified. |
+| CDC adult outpatient antibiotic-care page (BARKLEY-0061) | Official CDC page displays **16 April 2024** and identifies its adult outpatient recommendations as the most recent CDC guidance on that page. | Retain for the narrow acute-bronchitis stewardship claim; date and claim-fit verified. |
+| CDC TB clinical/laboratory diagnosis page (BARKLEY-0063/0064) | Official CDC page displays **31 January 2025** and links to the official ATS/IDSA/CDC TB diagnostic guideline. | Retain; date and claim-fit verified. |
+| IDSA uncomplicated cystitis/pyelonephritis guideline (BARKLEY-0116/0117) | IDSA's publisher page identifies the guideline as published **1 March 2011** and explicitly says **Update Status: currently in development**. | Removed the duplicated 2011 IDSA citation from these two questions. BARKLEY-0116 now cites the 2025 EAU urological-infections guideline; BARKLEY-0117 cites the 2025 EAU diagnostic section and the AAFP 2020 rapid evidence review for the diagnostic signs in its stem. |
+
+The 2025 EAU guideline publisher PDF was directly inspected: it is labeled **Limited Update March 2025** and includes separate cystitis and pyelonephritis diagnostic/treatment sections. Its recommendations support the 5-day nitrofurantoin regimen in BARKLEY-0116. The AAFP publisher page for the 2020 pyelonephritis review directly supports flank pain/tenderness with pyuria as a diagnostic pattern in BARKLEY-0117.
+
+**Reconciled current-bank counts after the source corrections:** 761 reference instances; 124 pre-2022 instances across 104 locators and 120 unique citation strings; 388 undated instances across 334 locators. The undated instance register has been regenerated from all 13 current batch files. The pre-2022 locator table above has also been regenerated from the current bank.
+
 ## Retained-source watchlist
 
 The following legacy sources remain tied to narrow definitions, classification criteria, foundational research, or the last published relevant specialty guideline. They should not be treated as current treatment pathways solely because they remain cited:
@@ -65,7 +87,6 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0483 | Retained for claim-specific use | https://ashpublications.org/bloodadvances/article/3/23/3829/429213/ |
 | 1 | BARKLEY-0484 | Retained for claim-specific use | https://ashpublications.org/bloodadvances/article/5/1/280/474888/ |
 | 1 | BARKLEY-0528 | Retained for claim-specific use | https://cancercontrol.cancer.gov/sites/default/files/2020-06/theory.pdf |
-| 1 | BARKLEY-0543 | Updated/paired in this audit | https://doi.org/10.1016/j.jtha.2025.06.002 |
 | 1 | BARKLEY-0309 | Retained for claim-specific use | https://doi.org/10.1016/j.jvs.2014.04.049 |
 | 2 | BARKLEY-0550 | Retained for claim-specific use | https://doi.org/10.1053/j.gastro.2020.06.046 |
 | 1 | BARKLEY-0546 | Updated/paired in this audit | https://doi.org/10.1093/cid/cir073 |
@@ -90,7 +111,6 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0336 | Retained for claim-specific use | https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2778155 |
 | 3 | BARKLEY-0082, BARKLEY-0083, BARKLEY-0084 | Retained for claim-specific use | https://journals.sagepub.com/doi/10.1089/thy.2014.0028 |
 | 1 | BARKLEY-0085 | Retained for claim-specific use | https://journals.sagepub.com/doi/10.1089/thy.2016.0229 |
-| 1 | BARKLEY-0029 | Retained for claim-specific use | https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf |
 | 1 | BARKLEY-0368 | Retained for claim-specific use | https://kdigo.org/wp-content/uploads/2019/01/KDIGO-2012-AKI-Guideline-English.pdf |
 | 2 | BARKLEY-0475, BARKLEY-0476 | Retained for claim-specific use | https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf |
 | 1 | BARKLEY-0386 | Retained for claim-specific use | https://onlinelibrary.wiley.com/doi/10.1016/j.pmrj.2008.11.010 |
@@ -124,6 +144,7 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0261 | Retained for claim-specific use | https://www.aafp.org/afp/2017/0415/p501 |
 | 1 | BARKLEY-0398 | Retained for claim-specific use | https://www.aafp.org/afp/2019/0615/p744 |
 | 1 | BARKLEY-0257 | Retained for claim-specific use | https://www.aafp.org/afp/2019/0715/p98 |
+| 1 | BARKLEY-0117 | Updated/paired in this audit | https://www.aafp.org/afp/2020/0801/p173 |
 | 1 | BARKLEY-0386 | Retained for claim-specific use | https://www.aafp.org/afp/2020/1215/p732 |
 | 1 | BARKLEY-0490 | Retained for claim-specific use | https://www.aafp.org/afp/2021/0115/p81 |
 | 1 | BARKLEY-0487 | Retained for claim-specific use | https://www.aaos.org/quality/quality-programs/hip-fractures-in-older-adults/ |
@@ -135,9 +156,8 @@ The following table is regenerated from the **current final batch files**, after
 | 2 | BARKLEY-0138 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/09/obstetric-hemorrhage |
 | 1 | BARKLEY-0140 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy |
 | 1 | BARKLEY-0139 | Retained for claim-specific use | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/10/placenta-previa |
-| 2 | BARKLEY-0136 | Updated/paired in this audit | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/01/gestational-hypertension-and-preeclampsia |
+| 1 | BARKLEY-0136 | Updated/paired in this audit | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/01/gestational-hypertension-and-preeclampsia |
 | 1 | BARKLEY-0042 | Retained for claim-specific use | https://www.ahajournals.org/doi/10.1161/CIR.0000000000000617 |
-| 1 | BARKLEY-0045 | Retained for claim-specific use | https://www.ahajournals.org/doi/10.1161/CIR.0000000000001423 |
 | 3 | BARKLEY-0034, BARKLEY-0035, BARKLEY-0037 | Retained for claim-specific use | https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923 |
 | 1 | BARKLEY-0218 | Retained for claim-specific use | https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf |
 | 1 | BARKLEY-0369 | Retained for claim-specific use | https://www.auajournals.org/doi/full/10.1016/j.juro.2018.05.004 |
@@ -160,7 +180,6 @@ The following table is regenerated from the **current final batch files**, after
 | 1 | BARKLEY-0002 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening |
 | 1 | BARKLEY-0010 | Retained for claim-specific use | https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes |
 | 1 | BARKLEY-0269 | Retained for claim-specific use | https://www.worldallergyorganizationjournal.org/article/S1939-4551%2820%2930375-6/fulltext |
-| 2 | BARKLEY-0057, BARKLEY-0058 | Updated/paired in this audit | Jones BE, Ramirez JA, Oren E, et al. Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline. Am J Respir Crit Care Med. 2026;212(1):24–44. doi:10.1164/rccm.202507-1692ST. The update addresses lung ultrasound, antibiotic decisions with positive respiratory-virus testing, and treatment duration; the 2019 ATS/IDSA empiric regimen recommendations remain the source for the regimen choices tested here. |
 
 ## Audit limitations and release gate
 
