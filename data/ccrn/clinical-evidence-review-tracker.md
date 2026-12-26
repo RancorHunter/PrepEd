@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **108 / 600**
-- Pending evidence review: **492 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–108 clinical metadata refined.
+- Evidence-reviewed: **118 / 600**
+- Pending evidence review: **482 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–118 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -130,16 +130,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0106 | Evidence-reviewed — 2026 AHA/ACC PE guideline supports cautious individualized volume management in PE-related RV failure and warns against excessive fluid loading. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0107 | Evidence-reviewed — 2022 AARC artificial-airway suctioning guideline supports airway assessment and suctioning for retained secretions; bronchoscopy is considered when significant obstruction persists. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0108 | Evidence-reviewed — 2021 NSW Health adult tracheostomy clinical practice guide supports emergency response, inner-cannula assessment/removal, and rapid restoration of airway patency. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0109 | Pending evidence review |
-| CCRN-ADULT-0110 | Pending evidence review |
-| CCRN-ADULT-0111 | Pending evidence review |
-| CCRN-ADULT-0112 | Pending evidence review |
-| CCRN-ADULT-0113 | Pending evidence review |
-| CCRN-ADULT-0114 | Pending evidence review |
-| CCRN-ADULT-0115 | Pending evidence review |
-| CCRN-ADULT-0116 | Pending evidence review |
-| CCRN-ADULT-0117 | Pending evidence review |
-| CCRN-ADULT-0118 | Pending evidence review |
+| CCRN-ADULT-0109 | Evidence-reviewed — 2024 Society of Thoracic Surgeons pleural-drain consensus and 2023 BTS pleural-procedure statement support assessment of postoperative air leak and system integrity; option order normalized A–D. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0110 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports post-thoracentesis monitoring for pneumothorax, bleeding, and re-expansion pulmonary edema. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0111 | Evidence-reviewed — 2026 MSD Manual professional guidance supports the classic DAH pattern of hypoxemia, diffuse infiltrates, falling hemoglobin, and bloody airway secretions, especially with vasculitis. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0112 | Evidence-reviewed — 2021 Surviving Sepsis Campaign supports timely cultures when feasible without delaying antimicrobials in septic shock; ARDS classification must not delay treatment. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0113 | Evidence-reviewed — 2024 ATS ARDS guideline supports prone positioning in severe ARDS; hemodynamic or respiratory deterioration requires immediate safety reassessment and possible return to supine. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0114 | Evidence-reviewed — 2025 AHA special-circumstances resuscitation and 2021 EHA methemoglobinemia recommendations support co-oximetry for a saturation gap and severity-based treatment. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0115 | Evidence-reviewed — 2022 AARC acute-care oxygen guideline supports escalation for persistent hypoxemia and respiratory fatigue despite high-flow support; controlled airway management is appropriate when support is failing. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0116 | Evidence-reviewed — 2016 ATS/IDSA HAP/VAP guideline explicitly supports de-escalation when cultures identify a susceptible pathogen and clinical response permits narrowing. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0117 | Evidence-reviewed — 2026 AHA/ACC multisociety PE guideline supports urgent reperfusion assessment and hemodynamic support for high-risk PE with shock and RV dysfunction. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0118 | Evidence-reviewed — 2017 ERS/ATS NIV guideline supports stopping NIV escalation when hemodynamics, mental status, cooperation, or airway protection deteriorate and preparing an alternate airway strategy. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0119 | Pending evidence review |
 | CCRN-ADULT-0120 | Pending evidence review |
 | CCRN-ADULT-0121 | Pending evidence review |
