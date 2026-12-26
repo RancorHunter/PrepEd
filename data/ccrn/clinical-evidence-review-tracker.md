@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **396 / 600**
-- Pending evidence review: **204 / 600**
+- Evidence-reviewed: **420 / 600**
+- Pending evidence review: **180 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -322,30 +322,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0298 | Evidence-reviewed — 2022 ACS Spine Injury Best Practices supports spinal motion restriction, coordinated transfers, and neutral alignment; 2018 joint position statement replaced with current trauma guidance. |
 | CCRN-ADULT-0299 | Evidence-reviewed — 2025 SCCM focused PADIS update supports assessment of reversible delirium contributors and individualized nonpharmacologic, least-restrictive interventions. |
 | CCRN-ADULT-0300 | Evidence-reviewed — 2020 ASAM alcohol-withdrawal guideline supports benzodiazepines, thiamine, seizure precautions, and cardiorespiratory monitoring for severe withdrawal. |
-| CCRN-ADULT-0301 | Pending evidence review |
-| CCRN-ADULT-0302 | Pending evidence review |
-| CCRN-ADULT-0303 | Pending evidence review |
-| CCRN-ADULT-0304 | Pending evidence review |
-| CCRN-ADULT-0305 | Pending evidence review |
-| CCRN-ADULT-0306 | Pending evidence review |
-| CCRN-ADULT-0307 | Pending evidence review |
-| CCRN-ADULT-0308 | Pending evidence review |
-| CCRN-ADULT-0309 | Pending evidence review |
-| CCRN-ADULT-0310 | Pending evidence review |
-| CCRN-ADULT-0311 | Pending evidence review |
-| CCRN-ADULT-0312 | Pending evidence review |
-| CCRN-ADULT-0313 | Pending evidence review |
-| CCRN-ADULT-0314 | Pending evidence review |
-| CCRN-ADULT-0315 | Pending evidence review |
-| CCRN-ADULT-0316 | Pending evidence review |
-| CCRN-ADULT-0317 | Pending evidence review |
-| CCRN-ADULT-0318 | Pending evidence review |
-| CCRN-ADULT-0319 | Pending evidence review |
-| CCRN-ADULT-0320 | Pending evidence review |
-| CCRN-ADULT-0321 | Pending evidence review |
-| CCRN-ADULT-0322 | Pending evidence review |
-| CCRN-ADULT-0323 | Pending evidence review |
-| CCRN-ADULT-0324 | Pending evidence review |
+| CCRN-ADULT-0301 | Evidence-reviewed — WHO 2025 meningitis guideline supports urgent evaluation and antimicrobial treatment; suspected mass effect/raised ICP is a reason to defer LP while stabilizing and treating without avoidable delay. |
+| CCRN-ADULT-0302 | Evidence-reviewed — 2026 AHA/ASA acute ischemic stroke guideline supports rapid last-known-well, glucose, emergent imaging, and stroke-team activation for reperfusion assessment; the 2019 guideline was superseded. |
+| CCRN-ADULT-0303 | Evidence-reviewed — Epilepsy Foundation 2024 seizure first-aid guidance supports injury prevention, airway positioning when feasible, oxygen/suction support, and avoiding oral objects or forced restraint. |
+| CCRN-ADULT-0304 | Evidence-reviewed — Brain Trauma Foundation fourth-edition severe-TBI guideline remains the current finalized guideline cited; hypotension must be corrected promptly to prevent secondary cerebral ischemia. |
+| CCRN-ADULT-0305 | Evidence-reviewed — SCCM 2025 focused PADIS update supersedes the 2018 guideline for updated ICU pain/agitation/delirium recommendations; acute agitation requires medication and physiologic cause assessment. |
+| CCRN-ADULT-0306 | Evidence-reviewed — 2022 ACS Spine Injury Best Practices supports assessment of autonomic and associated complications after SCI; new abdominal distention/absent bowel sounds require evaluation for ileus, retention, obstruction, and other causes. |
+| CCRN-ADULT-0307 | Evidence-reviewed — 2023 EAN/PNS Guillain-Barré guideline supports early recognition of bulbar weakness and respiratory failure risk; hypoxemia is late. |
+| CCRN-ADULT-0308 | Evidence-reviewed — 2025 AAOS acute compartment syndrome guideline supports immediate surgical assessment for disproportionate pain, tense swelling, and passive-stretch pain after reperfusion. |
+| CCRN-ADULT-0309 | Evidence-reviewed — 2024 ISCCM ventilator-weaning position statement identifies ICU-acquired weakness/critical illness neuromyopathy as a contributor to difficult weaning and supports targeted assessment. |
+| CCRN-ADULT-0310 | Evidence-reviewed — 2022 CDC opioid guideline warns against abrupt opioid discontinuation and describes withdrawal manifestations; management should be individualized and monitored, with recognition that CDC guidance is outpatient-focused. |
+| CCRN-ADULT-0311 | Evidence-reviewed — 2022 ACS Spine Injury Best Practices supports respiratory and neurologic monitoring after cervical SCI; declining cough and FVC require early airway planning. |
+| CCRN-ADULT-0312 | Evidence-reviewed — SCCM 2025 focused PADIS update supports multicomponent ICU delirium prevention with orientation, sleep, mobility, family engagement, and minimizing avoidable sedation. |
+| CCRN-ADULT-0313 | Evidence-reviewed — SCCM 2025 focused PADIS update supports evaluating physiologic causes of agitation; documented hypoxemia requires immediate ABC and oxygenation response before sedating medication. |
+| CCRN-ADULT-0314 | Evidence-reviewed — 2025 Joint Commission National Performance Goal #8 and updated 2026 FAQ support validated suicide-risk assessment, risk-level documentation, mitigation planning, and follow-up; explicit suicidal statements require urgent safety escalation. |
+| CCRN-ADULT-0315 | Evidence-reviewed — 2026 AAST PICS consensus guideline supports recognition of psychological sequelae and structured follow-up; the older 2012 framework was replaced with current multidisciplinary consensus. |
+| CCRN-ADULT-0316 | Evidence-reviewed — 2020 ASAM alcohol-withdrawal guideline supports protocol-based benzodiazepines, thiamine, seizure prevention, and monitoring for severe withdrawal. |
+| CCRN-ADULT-0317 | Evidence-reviewed — SAMHSA trauma-informed approach remains foundational for safety, trust, choice, collaboration, and empowerment; item-specific communication and permission-seeking are appropriate. |
+| CCRN-ADULT-0318 | Evidence-reviewed — SCCM 2025 focused PADIS update supports assessment of acute delirium and reversible precipitants in ICU patients, including those with baseline dementia. |
+| CCRN-ADULT-0319 | Evidence-reviewed — SCCM 2025 focused PADIS update supports individualized nonpharmacologic and least-restrictive approaches to agitation/device-removal risk before restraints or sedation when safe. |
+| CCRN-ADULT-0320 | Evidence-reviewed — AHRQ Health Literacy Universal Precautions Toolkit remains current foundational guidance for teach-back and verification of patient/family understanding. |
+| CCRN-ADULT-0321 | Evidence-reviewed — NICE NG222 supports assessment and management of depressive symptoms; a positive screening result requires clinical evaluation and direct safety assessment rather than questionnaire-only diagnosis. |
+| CCRN-ADULT-0322 | Evidence-reviewed — SCCM 2025 focused PADIS update supports validated pain/agitation assessment; supported communication and symptom assessment should precede sedation when feasible. |
+| CCRN-ADULT-0323 | Evidence-reviewed — ANA 2025 Code of Ethics for Nurses updates the 2015 code and supports advocacy, accountability, patient dignity, and interprofessional ethical escalation. |
+| CCRN-ADULT-0324 | Evidence-reviewed — AARC 2022 oxygen guideline supports prompt assessment and treatment of documented hypoxemia; psychiatric history must not overshadow objective respiratory compromise. |
 | CCRN-ADULT-0325 | Pending evidence review |
 | CCRN-ADULT-0326 | Pending evidence review |
 | CCRN-ADULT-0327 | Pending evidence review |
