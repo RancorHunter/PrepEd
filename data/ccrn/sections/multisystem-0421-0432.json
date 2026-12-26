@@ -78,59 +78,59 @@
     {
       "questionId": "CCRN-ADULT-0422",
       "number": 422,
-      "title": "Massive pulmonary embolism and obstructive shock",
-      "stem": "A postoperative patient suddenly develops severe dyspnea, hypotension, tachycardia, and bedside echocardiography shows acute right ventricular dilation. What is the priority?",
+      "title": "Intermediate-high-risk pulmonary embolism with right ventricular strain",
+      "stem": "A patient with acute pulmonary embolism has right ventricular dilation on echocardiography and an elevated troponin, but blood pressure remains 118/72 mm Hg, lactate is normal, and there is no shock. Which management approach is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Administer a large fluid bolus repeatedly without reassessing right ventricular function."
+          "text": "Administer systemic thrombolysis immediately because any right ventricular strain requires reperfusion."
         },
         {
           "id": "B",
-          "text": "Place the patient in Trendelenburg and observe."
+          "text": "Initiate therapeutic anticoagulation in a monitored setting, reassess frequently for hemodynamic deterioration, and reserve rescue reperfusion for clinical worsening."
         },
         {
           "id": "C",
-          "text": "Activate an emergency PE response and anticipate urgent reperfusion assessment while supporting oxygenation and circulation."
+          "text": "Withhold anticoagulation and place an inferior vena cava filter as the sole initial treatment."
         },
         {
           "id": "D",
-          "text": "Delay treatment until a stable patient can undergo CT pulmonary angiography."
+          "text": "Discharge the patient from monitored care because preserved blood pressure excludes clinically important PE."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "High-risk PE with obstructive shock requires immediate multidisciplinary evaluation for reperfusion; imaging should not delay treatment when instability precludes transport.",
+        "correctAnswer": "Right ventricular dysfunction and myocardial injury identify an intermediate-high-risk PE phenotype, but in the absence of hemodynamic instability, therapeutic anticoagulation and close monitored observation are generally appropriate. Routine systemic thrombolysis increases major bleeding risk; consider rescue reperfusion if the patient deteriorates.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Excessive fluid loading can worsen right ventricular dilation and output."
+            "whyIncorrect": "Right ventricular strain alone in a hemodynamically stable patient does not justify routine systemic thrombolysis because bleeding risk may outweigh benefit."
           },
           {
-            "optionId": "B",
-            "whyIncorrect": "Trendelenburg does not treat obstruction and can impair respiratory mechanics."
+            "optionId": "C",
+            "whyIncorrect": "An IVC filter is not a substitute for anticoagulation when anticoagulation is feasible and does not treat the existing pulmonary embolism."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "An unstable patient requires bedside assessment and urgent treatment decisions; CT is not a prerequisite if unsafe."
+            "whyIncorrect": "Normotension does not eliminate risk; RV dysfunction and elevated troponin warrant close monitoring for decompensation."
           }
         ]
       },
-      "clinicalPearl": "High-risk PE with obstructive shock requires immediate multidisciplinary evaluation for reperfusion; imaging should not delay treatment when instability precludes transport.",
+      "clinicalPearl": "For intermediate-high-risk PE without shock, anticoagulate and monitor closely; reserve systemic reperfusion for hemodynamic deterioration or another compelling indication.",
       "references": [
         {
-          "title": "2019 ESC Guidelines for acute pulmonary embolism",
-          "organization": "European Society of Cardiology",
-          "year": 2019,
-          "url": "https://doi.org/10.1093/eurheartj/ehz405"
+          "title": "2026 AHA/ACC/ACCP/ACEP/CHEST/SCAI/SHM/SIR/SVM/SVN Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jacc.2025.11.005"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "massive pulmonary embolism and obstructive shock",
+        "subtopic": "Intermediate-high-risk pulmonary embolism with right ventricular dysfunction",
         "difficulty": "hard",
-        "clinicalJudgment": "Massive pulmonary embolism and obstructive shock: recognize multisystem instability, prioritize evidence-informed intervention, and reassess response.",
-        "learningObjective": "Recognize deterioration and prioritize evidence-based nursing interventions for massive pulmonary embolism and obstructive shock in adult critical care."
+        "clinicalJudgment": "Integrate blood pressure, right ventricular function, and biomarkers to select anticoagulation, monitoring, and rescue escalation.",
+        "learningObjective": "Differentiate hemodynamically stable intermediate-high-risk pulmonary embolism from high-risk PE and prioritize anticoagulation with monitored surveillance rather than routine thrombolysis."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
