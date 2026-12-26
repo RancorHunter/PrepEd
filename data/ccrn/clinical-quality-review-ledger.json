@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "bank": "CCRN Adult Direct Care",
   "branch": "feat/aacn-ccrn-adult-foundation",
-  "bankBlobSha": "ebae893db2e9683ab40ca7ec36da98f2e3a55382",
+  "bankBlobSha": "0efd8d5d5e75326bcc5bca09973396fba41826d9",
   "asOf": "2026-12-26",
   "questionCount": 600,
   "phases": [
@@ -12,15 +12,15 @@
       "questionCount": 78,
       "clinicalEditorialReview": "complete",
       "referenceClaimReview": "complete",
-      "validation": "awaiting_latest_CI_confirmation"
+      "validation": "passed_domain_checks_pending_latest_full_CI"
     },
     {
       "domain": "respiratory",
       "range": "CCRN-ADULT-0079–CCRN-ADULT-0150",
       "questionCount": 72,
-      "clinicalEditorialReview": "not_started",
-      "referenceClaimReview": "not_started",
-      "validation": "not_started"
+      "clinicalEditorialReview": "complete",
+      "referenceClaimReview": "complete",
+      "validation": "awaiting_latest_CI_confirmation"
     },
     {
       "domain": "multisystem",
@@ -195,8 +195,7 @@
           "year": 2021,
           "sourceIdentityStatus": "verified",
           "claimSupportStatus": "verified_supports_question_objective",
-          "currencyStatus": "retained_after_currency_review",
-          "currencyNote": "Retained as complementary acute-HF guidance alongside the 2022 AHA/ACC/HFSA heart-failure guideline."
+          "currencyStatus": "retained_after_currency_review"
         }
       ]
     },
@@ -776,8 +775,7 @@
           "year": 2020,
           "sourceIdentityStatus": "verified",
           "claimSupportStatus": "verified_supports_question_objective",
-          "currencyStatus": "retained_after_currency_review",
-          "currencyNote": "Retained after currency review; this remains the verified KDIGO conference review for emergency hyperkalemia management."
+          "currencyStatus": "retained_after_currency_review"
         },
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001376",
@@ -1172,8 +1170,7 @@
           "year": 2012,
           "sourceIdentityStatus": "verified",
           "claimSupportStatus": "verified_supports_question_objective",
-          "currencyStatus": "retained_after_currency_review",
-          "currencyNote": "Retained as a foundational BCI screening guideline and supplemented by the 2024 BCI review and 2025 WSES-AAST thoracic-trauma guideline."
+          "currencyStatus": "retained_after_currency_review"
         },
         {
           "url": "https://doi.org/10.1097/TA.0000000000004216",
@@ -1341,8 +1338,7 @@
           "year": 2020,
           "sourceIdentityStatus": "verified",
           "claimSupportStatus": "verified_supports_question_objective",
-          "currencyStatus": "retained_after_currency_review",
-          "currencyNote": "Retained as the specific SCAI transradial access consensus; no superseding specific professional-society consensus was identified in this review."
+          "currencyStatus": "retained_after_currency_review"
         },
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001479",
@@ -1677,1352 +1673,1477 @@
     {
       "questionId": "CCRN-ADULT-0079",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0080",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0081",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://ginasthma.org/2026-gina-strategy-report/",
           "title": "Global Strategy for Asthma Management and Prevention: 2026 Strategy Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0082",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
           "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0083",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
           "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1093/ajrccm/aamag302",
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0084",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001415",
           "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0085",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1007/s00270-022-03127-w",
           "title": "CIRSE Standards of Practice on Bronchial Artery Embolisation",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0086",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1093/cid/ciw353",
           "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
           "year": 2016,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the current official ATS/IDSA adult HAP/VAP treatment guideline as of 2026; IDSA lists the next HAP/VAP guideline update in development for 2027 Q4. The 2022 SHEA/IDSA/APIC document supplements prevention, not treatment."
         },
         {
           "url": "https://doi.org/10.1017/ice.2022.88",
           "title": "Strategies to Prevent Ventilator-Associated Pneumonia, Ventilator-Associated Events, and Nonventilator Hospital-Acquired Pneumonia in Acute-Care Hospitals: 2022 Update",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0087",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.12007",
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0088",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.12007",
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0089",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0090",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/chemical-pneumonitis-and-aspiration-pneumonia",
           "title": "Chemical Pneumonitis and Aspiration Pneumonia",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0091",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://www.aacn.org/clinical-resources/practice-alerts/manual-prone-positioning-in-adults",
+          "title": "Manual Prone Positioning in Adults: Reducing the Risk of Harm Through Evidence-Based Practices",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0092",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
-          "url": "https://doi.org/10.1007/s00134-021-06506-y",
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2021",
-          "year": 2021,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa062200",
+          "title": "Comparison of Two Fluid-Management Strategies in Acute Lung Injury",
+          "year": 2006,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the foundational FACTT randomized trial supporting conservative fluid management after initial stabilization in acute lung injury/ARDS; it is not treated as a current guideline."
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0093",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0094",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1093/cid/ciw353",
           "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
           "year": 2016,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the current official ATS/IDSA adult HAP/VAP treatment guideline as of 2026; IDSA lists the next HAP/VAP guideline update in development for 2027 Q4. The 2022 SHEA/IDSA/APIC document supplements prevention, not treatment."
         },
         {
           "url": "https://doi.org/10.1017/ice.2022.88",
           "title": "Strategies to Prevent Ventilator-Associated Pneumonia, Ventilator-Associated Events, and Nonventilator Hospital-Acquired Pneumonia in Acute-Care Hospitals: 2022 Update",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0095",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.201908-1581ST",
-          "title": "ATS/IDSA Clinical Practice Guideline for the Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
+          "title": "Diagnosis and Management of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America",
           "year": 2019,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the baseline 2019 ATS/IDSA CAP guideline for topics not superseded by the focused 2026 ATS update; the 2026 guideline is cited alongside it."
         },
         {
           "url": "https://doi.org/10.1164/rccm.202507-1692ST",
           "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
-          "year": 2025,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
           "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
           "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0096",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0097",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.11735",
           "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0098",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.11735",
           "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
           "url": "https://doi.org/10.4187/respcare.09548",
           "title": "AARC Clinical Practice Guidelines: Artificial Airway Suctioning",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0099",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001415",
           "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0100",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://publications.ersnet.org/lookup/pmid/28860265",
+          "url": "https://doi.org/10.1164/rccm.201703-0548ST",
           "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
           "year": 2017,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained for its specific recommendation supporting CPAP or bilevel NIV in acute cardiogenic pulmonary edema; the 2026 ATS noninvasive respiratory support guideline supplements broader acute respiratory failure recommendations."
+        },
+        {
+          "url": "https://doi.org/10.1161/CIR.0000000000001063",
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "year": 2022,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0101",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.12007",
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0102",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1111/trf.15311",
           "title": "A Consensus Redefinition of Transfusion-Related Acute Lung Injury",
           "year": 2019,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the current consensus redefinition used for TRALI Type I/II classification; no superseding international consensus definition was identified."
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0103",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
           "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0104",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
           "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
           "url": "https://publications.ersnet.org/lookup/doi/10.1183/20734735.0122-2024",
           "title": "Prolonged Weaning From Mechanical Ventilation: Who, What, When and How?",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0105",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://ginasthma.org/2026-gina-strategy-report/",
           "title": "Global Strategy for Asthma Management and Prevention: 2026 Strategy Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0106",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001415",
           "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0107",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.09548",
           "title": "AARC Clinical Practice Guidelines: Artificial Airway Suctioning",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0108",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/685300/ACI-CPG-Care-adult-patients-acute-tracheostomy.pdf",
           "title": "Care of Adult Patients in Acute Care Facilities With a Tracheostomy: Clinical Practice Guide",
           "year": 2021,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as an official adult acute-care tracheostomy practice guide and supplemented with a 2026 emergency-management reference."
+        },
+        {
+          "url": "https://www.openanesthesia.org/keywords/tracheostomy-emergency-management/",
+          "title": "Tracheostomy Emergency Management",
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0109",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://www.annalsthoracicsurgery.org/article/S0003-4975(24)00342-4/fulltext",
           "title": "The Society of Thoracic Surgeons Expert Consensus Document on the Management of Pleural Drains After Pulmonary Lobectomy",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
-          "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
           "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0110",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0111",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/diffuse-alveolar-hemorrhage-and-pulmonary-renal-syndrome/diffuse-alveolar-hemorrhage",
           "title": "Diffuse Alveolar Hemorrhage",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0112",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
           "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0113",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0114",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
-        {
-          "url": "https://doi.org/10.1161/CIR.0000000000001380",
-          "title": "Part 10: Adult and Pediatric Special Circumstances of Resuscitation: 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
-          "year": 2025,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
-        },
         {
           "url": "https://doi.org/10.1002/ajh.26340",
           "title": "Recommendations for Diagnosis and Treatment of Methemoglobinemia",
           "year": 2021,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the EHA/EuroBloodNet methemoglobinemia diagnostic and treatment recommendations; the EHA page was updated in 2025 while the original publication remains 2021."
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0115",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.09294",
           "title": "AARC Clinical Practice Guideline: Management of Adult Patients With Oxygen in the Acute Care Setting",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1093/ajrccm/aamag302",
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0116",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1093/cid/ciw353",
           "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
           "year": 2016,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the current official ATS/IDSA adult HAP/VAP treatment guideline as of 2026; IDSA lists the next HAP/VAP guideline update in development for 2027 Q4. The 2022 SHEA/IDSA/APIC document supplements prevention, not treatment."
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0117",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001415",
           "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0118",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.201703-0548ST",
           "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
           "year": 2017,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained for its specific recommendation supporting CPAP or bilevel NIV in acute cardiogenic pulmonary edema; the 2026 ATS noninvasive respiratory support guideline supplements broader acute respiratory failure recommendations."
+        },
+        {
+          "url": "https://doi.org/10.1093/ajrccm/aamag302",
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0119",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://doi.org/10.1183/13993003.00345-2023",
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0120",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://thorax.bmj.com/content/78/Suppl_3/s43",
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
           "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
-        },
-        {
-          "url": "https://www.east.org/education-resources/practice-management-guidelines",
-          "title": "Blunt Chest Trauma: Clinical Practice Guidelines",
-          "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0121",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.09548",
           "title": "AARC Clinical Practice Guidelines: Artificial Airway Suctioning",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0122",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.11735",
           "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0123",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://doi.org/10.4187/respcare.11735",
-          "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
-          "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "url": "https://doi.org/10.1007/s00134-017-4911-5",
+          "title": "ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults",
+          "year": 2017,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained for its specific selective cuff-leak testing and corticosteroid recommendation in high-risk patients; the 2024 AARC guideline provides newer SBT guidance but does not replace this cuff-leak recommendation."
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0124",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1183/13993003.00879-2022",
           "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0125",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0126",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.aabb.org/programs/publications/bulletins/Docs/ab15-02.pdf",
-          "title": "Association Bulletin #15-02: Transfusion-Associated Circulatory Overload (Updated February 2023)",
-          "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02-revised.pdf",
+          "title": "Association Bulletin #15-02: Transfusion-Associated Circulatory Overload (Updated March 2026)",
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
           "url": "https://www.cdc.gov/nhsn/pdfs/biovigilance/BV-HV-protocol-current.pdf",
           "title": "NHSN Biovigilance Component: Hemovigilance Module Protocol v3.0",
           "year": 2025,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0127",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.12007",
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0128",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.12007",
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "year": 2024,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0129",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0130",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
           "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.4081/monaldi.2022.2399",
+          "title": "Oxygen-induced hypercapnia: physiological mechanisms and clinical implications",
+          "year": 2022,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0131",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://ginasthma.org/2026-gina-strategy-report/",
           "title": "Global Strategy for Asthma Management and Prevention: 2026 Strategy Report",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0132",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/chemical-pneumonitis-and-aspiration-pneumonia",
           "title": "Chemical Pneumonitis and Aspiration Pneumonia",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0133",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://doi.org/10.1200/JCO.18.00374",
-          "title": "Management of Adults With Fever and Neutropenia: ASCO and IDSA Clinical Practice Guideline",
-          "year": 2018,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "url": "https://doi.org/10.1016/S1473-3099(25)00619-X",
+          "title": "Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia",
+          "year": 2026,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0134",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219371",
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0135",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.4187/respcare.12007",
           "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0136",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://doi.org/10.1136/thorax-2022-219784",
-          "title": "British Thoracic Society Guideline for Pleural Disease",
-          "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "year": 2024,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0137",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001415",
           "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0138",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0139",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
-        },
-        {
-          "url": "https://doi.org/10.1056/NEJMoa062200",
-          "title": "Comparison of Two Fluid-Management Strategies in Acute Lung Injury",
-          "year": 2006,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
-        },
-        {
-          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
-          "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0140",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1017/ice.2022.88",
           "title": "Strategies to Prevent Ventilator-Associated Pneumonia, Ventilator-Associated Events, and Nonventilator Hospital-Acquired Pneumonia in Acute-Care Hospitals: 2022 Update",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         },
         {
           "url": "https://doi.org/10.1093/cid/ciw353",
           "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
           "year": 2016,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained as the current official ATS/IDSA adult HAP/VAP treatment guideline as of 2026; IDSA lists the next HAP/VAP guideline update in development for 2027 Q4. The 2022 SHEA/IDSA/APIC document supplements prevention, not treatment."
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0141",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/",
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
           "title": "British Thoracic Society Guideline for Pleural Disease",
           "year": 2023,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0142",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.aarc.org/resources/clinical-resources/",
-          "title": "Clinical Resources: Patient-Ventilator Assessment and Management",
+          "url": "https://doi.org/10.4187/respcare.12007",
+          "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0143",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://doi.org/10.1164/rccm.201703-0548ST",
-          "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
-          "year": 2017,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
-        },
-        {
-          "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
-          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
+          "url": "https://doi.org/10.1093/ajrccm/aamag302",
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0144",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001063",
           "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
           "year": 2022,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.1161/HYP.0000000000000238",
+          "title": "The Management of Elevated Blood Pressure in the Acute Care Setting: A Scientific Statement From the American Heart Association",
+          "year": 2024,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0145",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1161/CIR.0000000000001415",
           "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0146",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://www.aacn.org/clinical-resources/practice-alerts/manual-prone-positioning-in-adults",
+          "title": "Manual Prone Positioning in Adults: Reducing the Risk of Harm Through Evidence-Based Practices",
+          "year": 2023,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0147",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "retained_after_editorial_review",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1007/s00134-017-4911-5",
           "title": "ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults",
           "year": 2017,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "retained_after_currency_review",
+          "currencyNote": "Retained for its specific selective cuff-leak testing and corticosteroid recommendation in high-risk patients; the 2024 AARC guideline provides newer SBT guidance but does not replace this cuff-leak recommendation."
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0148",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
-          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
-          "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "year": 2024,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.4187/respcare.12007",
+          "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
+          "year": 2024,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0149",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
-          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+          "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2026,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
     {
       "questionId": "CCRN-ADULT-0150",
       "domain": "respiratory",
-      "clinicalEditorialReview": "not_started",
-      "clinicalReviewOutcome": "not_started",
-      "referenceClaimReview": "not_started",
+      "clinicalEditorialReview": "complete",
+      "clinicalReviewOutcome": "revised_and_rechecked",
+      "referenceClaimReview": "complete",
       "references": [
         {
           "url": "https://doi.org/10.1164/rccm.202311-2011ST",
           "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
           "year": 2024,
-          "sourceIdentityStatus": "not_started",
-          "claimSupportStatus": "not_started",
-          "currencyStatus": "not_started"
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
+        },
+        {
+          "url": "https://doi.org/10.4187/respcare.12007",
+          "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
+          "year": 2024,
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent"
         }
       ]
     },
@@ -11228,8 +11349,7 @@
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
-      "currencyStatus": "retained_after_currency_review",
-      "currencyNote": "Retained as complementary acute-HF guidance alongside the 2022 AHA/ACC/HFSA heart-failure guideline."
+      "currencyStatus": "retained_after_currency_review"
     },
     {
       "title": "Heart Emergencies: Cardiac Tamponade",
@@ -11280,7 +11400,8 @@
       "year": 2024,
       "url": "https://doi.org/10.1161/HYP.0000000000000238",
       "questionIds": [
-        "CCRN-ADULT-0011"
+        "CCRN-ADULT-0011",
+        "CCRN-ADULT-0144"
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
@@ -11292,7 +11413,11 @@
       "year": 2026,
       "url": "https://doi.org/10.1093/ajrccm/aamag302",
       "questionIds": [
-        "CCRN-ADULT-0013"
+        "CCRN-ADULT-0013",
+        "CCRN-ADULT-0083",
+        "CCRN-ADULT-0115",
+        "CCRN-ADULT-0118",
+        "CCRN-ADULT-0143"
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
@@ -11515,7 +11640,9 @@
         "CCRN-ADULT-0043",
         "CCRN-ADULT-0044",
         "CCRN-ADULT-0052",
-        "CCRN-ADULT-0076"
+        "CCRN-ADULT-0076",
+        "CCRN-ADULT-0100",
+        "CCRN-ADULT-0144"
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
@@ -11582,8 +11709,7 @@
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
-      "currencyStatus": "retained_after_currency_review",
-      "currencyNote": "Retained after currency review; this remains the verified KDIGO conference review for emergency hyperkalemia management."
+      "currencyStatus": "retained_after_currency_review"
     },
     {
       "title": "Management of Patients With an Electrical Storm or Clustered Ventricular Arrhythmias: EHRA Clinical Consensus Statement",
@@ -11658,8 +11784,7 @@
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
-      "currencyStatus": "retained_after_currency_review",
-      "currencyNote": "Retained as a foundational BCI screening guideline and supplemented by the 2024 BCI review and 2025 WSES-AAST thoracic-trauma guideline."
+      "currencyStatus": "retained_after_currency_review"
     },
     {
       "title": "Diagnosis and management of blunt cardiac injury: What you need to know",
@@ -11720,8 +11845,7 @@
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
-      "currencyStatus": "retained_after_currency_review",
-      "currencyNote": "Retained as the specific SCAI transradial access consensus; no superseding specific professional-society consensus was identified in this review."
+      "currencyStatus": "retained_after_currency_review"
     },
     {
       "title": "ACR Manual on Contrast Media",
@@ -11742,6 +11866,471 @@
       "url": "https://doi.org/10.1093/eurheartj/ehae178",
       "questionIds": [
         "CCRN-ADULT-0075"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+      "organization": "American Thoracic Society",
+      "year": 2024,
+      "url": "https://doi.org/10.1164/rccm.202311-2011ST",
+      "questionIds": [
+        "CCRN-ADULT-0079",
+        "CCRN-ADULT-0080",
+        "CCRN-ADULT-0091",
+        "CCRN-ADULT-0092",
+        "CCRN-ADULT-0096",
+        "CCRN-ADULT-0113",
+        "CCRN-ADULT-0127",
+        "CCRN-ADULT-0128",
+        "CCRN-ADULT-0136",
+        "CCRN-ADULT-0139",
+        "CCRN-ADULT-0146",
+        "CCRN-ADULT-0148",
+        "CCRN-ADULT-0150"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Global Strategy for Asthma Management and Prevention: 2026 Strategy Report",
+      "organization": "Global Initiative for Asthma",
+      "year": 2026,
+      "url": "https://ginasthma.org/2026-gina-strategy-report/",
+      "questionIds": [
+        "CCRN-ADULT-0081",
+        "CCRN-ADULT-0105",
+        "CCRN-ADULT-0131"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
+      "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+      "year": 2026,
+      "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/",
+      "questionIds": [
+        "CCRN-ADULT-0082",
+        "CCRN-ADULT-0083",
+        "CCRN-ADULT-0103",
+        "CCRN-ADULT-0104",
+        "CCRN-ADULT-0130"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+      "organization": "American Heart Association/American College of Cardiology and partner societies",
+      "year": 2026,
+      "url": "https://doi.org/10.1161/CIR.0000000000001415",
+      "questionIds": [
+        "CCRN-ADULT-0084",
+        "CCRN-ADULT-0099",
+        "CCRN-ADULT-0106",
+        "CCRN-ADULT-0117",
+        "CCRN-ADULT-0137",
+        "CCRN-ADULT-0145"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "CIRSE Standards of Practice on Bronchial Artery Embolisation",
+      "organization": "Cardiovascular and Interventional Radiological Society of Europe",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s00270-022-03127-w",
+      "questionIds": [
+        "CCRN-ADULT-0085"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
+      "organization": "Infectious Diseases Society of America/American Thoracic Society",
+      "year": 2016,
+      "url": "https://doi.org/10.1093/cid/ciw353",
+      "questionIds": [
+        "CCRN-ADULT-0086",
+        "CCRN-ADULT-0094",
+        "CCRN-ADULT-0116",
+        "CCRN-ADULT-0140"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained as the current official ATS/IDSA adult HAP/VAP treatment guideline as of 2026; IDSA lists the next HAP/VAP guideline update in development for 2027 Q4. The 2022 SHEA/IDSA/APIC document supplements prevention, not treatment."
+    },
+    {
+      "title": "Strategies to Prevent Ventilator-Associated Pneumonia, Ventilator-Associated Events, and Nonventilator Hospital-Acquired Pneumonia in Acute-Care Hospitals: 2022 Update",
+      "organization": "SHEA/IDSA/APIC/AHA/The Joint Commission",
+      "year": 2022,
+      "url": "https://doi.org/10.1017/ice.2022.88",
+      "questionIds": [
+        "CCRN-ADULT-0086",
+        "CCRN-ADULT-0094",
+        "CCRN-ADULT-0140"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
+      "organization": "American Association for Respiratory Care",
+      "year": 2024,
+      "url": "https://doi.org/10.4187/respcare.12007",
+      "questionIds": [
+        "CCRN-ADULT-0087",
+        "CCRN-ADULT-0088",
+        "CCRN-ADULT-0101",
+        "CCRN-ADULT-0127",
+        "CCRN-ADULT-0128",
+        "CCRN-ADULT-0135",
+        "CCRN-ADULT-0142",
+        "CCRN-ADULT-0148",
+        "CCRN-ADULT-0150"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "British Thoracic Society Guideline for Pleural Disease",
+      "organization": "British Thoracic Society",
+      "year": 2023,
+      "url": "https://doi.org/10.1136/thorax-2022-219784",
+      "questionIds": [
+        "CCRN-ADULT-0089",
+        "CCRN-ADULT-0093",
+        "CCRN-ADULT-0110",
+        "CCRN-ADULT-0119",
+        "CCRN-ADULT-0125",
+        "CCRN-ADULT-0129",
+        "CCRN-ADULT-0134",
+        "CCRN-ADULT-0138",
+        "CCRN-ADULT-0141"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Chemical Pneumonitis and Aspiration Pneumonia",
+      "organization": "MSD Manual Professional Edition",
+      "year": 2026,
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/chemical-pneumonitis-and-aspiration-pneumonia",
+      "questionIds": [
+        "CCRN-ADULT-0090",
+        "CCRN-ADULT-0132"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Manual Prone Positioning in Adults: Reducing the Risk of Harm Through Evidence-Based Practices",
+      "organization": "American Association of Critical-Care Nurses",
+      "year": 2023,
+      "url": "https://www.aacn.org/clinical-resources/practice-alerts/manual-prone-positioning-in-adults",
+      "questionIds": [
+        "CCRN-ADULT-0091",
+        "CCRN-ADULT-0146"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+      "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+      "year": 2026,
+      "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
+      "questionIds": [
+        "CCRN-ADULT-0092",
+        "CCRN-ADULT-0095",
+        "CCRN-ADULT-0112"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Comparison of Two Fluid-Management Strategies in Acute Lung Injury",
+      "organization": "New England Journal of Medicine",
+      "year": 2006,
+      "url": "https://doi.org/10.1056/NEJMoa062200",
+      "questionIds": [
+        "CCRN-ADULT-0092"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained as the foundational FACTT randomized trial supporting conservative fluid management after initial stabilization in acute lung injury/ARDS; it is not treated as a current guideline."
+    },
+    {
+      "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+      "organization": "British Thoracic Society",
+      "year": 2023,
+      "url": "https://doi.org/10.1136/thorax-2022-219371",
+      "questionIds": [
+        "CCRN-ADULT-0093",
+        "CCRN-ADULT-0109",
+        "CCRN-ADULT-0119",
+        "CCRN-ADULT-0120",
+        "CCRN-ADULT-0125",
+        "CCRN-ADULT-0129",
+        "CCRN-ADULT-0134"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Diagnosis and Management of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America",
+      "organization": "American Thoracic Society / Infectious Diseases Society of America",
+      "year": 2019,
+      "url": "https://doi.org/10.1164/rccm.201908-1581ST",
+      "questionIds": [
+        "CCRN-ADULT-0095"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained as the baseline 2019 ATS/IDSA CAP guideline for topics not superseded by the focused 2026 ATS update; the 2026 guideline is cited alongside it."
+    },
+    {
+      "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+      "organization": "American Thoracic Society",
+      "year": 2026,
+      "url": "https://doi.org/10.1164/rccm.202507-1692ST",
+      "questionIds": [
+        "CCRN-ADULT-0095",
+        "CCRN-ADULT-0149"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
+      "organization": "American Association for Respiratory Care",
+      "year": 2024,
+      "url": "https://doi.org/10.4187/respcare.11735",
+      "questionIds": [
+        "CCRN-ADULT-0097",
+        "CCRN-ADULT-0098",
+        "CCRN-ADULT-0122"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "AARC Clinical Practice Guidelines: Artificial Airway Suctioning",
+      "organization": "American Association for Respiratory Care",
+      "year": 2022,
+      "url": "https://doi.org/10.4187/respcare.09548",
+      "questionIds": [
+        "CCRN-ADULT-0098",
+        "CCRN-ADULT-0107",
+        "CCRN-ADULT-0121"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
+      "organization": "European Respiratory Society/American Thoracic Society",
+      "year": 2017,
+      "url": "https://doi.org/10.1164/rccm.201703-0548ST",
+      "questionIds": [
+        "CCRN-ADULT-0100",
+        "CCRN-ADULT-0118"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained for its specific recommendation supporting CPAP or bilevel NIV in acute cardiogenic pulmonary edema; the 2026 ATS noninvasive respiratory support guideline supplements broader acute respiratory failure recommendations."
+    },
+    {
+      "title": "A Consensus Redefinition of Transfusion-Related Acute Lung Injury",
+      "organization": "International TRALI Consensus Panel",
+      "year": 2019,
+      "url": "https://doi.org/10.1111/trf.15311",
+      "questionIds": [
+        "CCRN-ADULT-0102"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained as the current consensus redefinition used for TRALI Type I/II classification; no superseding international consensus definition was identified."
+    },
+    {
+      "title": "Prolonged Weaning From Mechanical Ventilation: Who, What, When and How?",
+      "organization": "European Respiratory Society",
+      "year": 2024,
+      "url": "https://publications.ersnet.org/lookup/doi/10.1183/20734735.0122-2024",
+      "questionIds": [
+        "CCRN-ADULT-0104"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Care of Adult Patients in Acute Care Facilities With a Tracheostomy: Clinical Practice Guide",
+      "organization": "Agency for Clinical Innovation, NSW Health",
+      "year": 2021,
+      "url": "https://aci.health.nsw.gov.au/__data/assets/pdf_file/0004/685300/ACI-CPG-Care-adult-patients-acute-tracheostomy.pdf",
+      "questionIds": [
+        "CCRN-ADULT-0108"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained as an official adult acute-care tracheostomy practice guide and supplemented with a 2026 emergency-management reference."
+    },
+    {
+      "title": "Tracheostomy Emergency Management",
+      "organization": "OpenAnesthesia",
+      "year": 2026,
+      "url": "https://www.openanesthesia.org/keywords/tracheostomy-emergency-management/",
+      "questionIds": [
+        "CCRN-ADULT-0108"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "The Society of Thoracic Surgeons Expert Consensus Document on the Management of Pleural Drains After Pulmonary Lobectomy",
+      "organization": "The Society of Thoracic Surgeons",
+      "year": 2024,
+      "url": "https://www.annalsthoracicsurgery.org/article/S0003-4975(24)00342-4/fulltext",
+      "questionIds": [
+        "CCRN-ADULT-0109"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Diffuse Alveolar Hemorrhage",
+      "organization": "MSD Manual Professional Edition",
+      "year": 2026,
+      "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/diffuse-alveolar-hemorrhage-and-pulmonary-renal-syndrome/diffuse-alveolar-hemorrhage",
+      "questionIds": [
+        "CCRN-ADULT-0111"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Recommendations for Diagnosis and Treatment of Methemoglobinemia",
+      "organization": "European Hematology Association",
+      "year": 2021,
+      "url": "https://doi.org/10.1002/ajh.26340",
+      "questionIds": [
+        "CCRN-ADULT-0114"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained as the EHA/EuroBloodNet methemoglobinemia diagnostic and treatment recommendations; the EHA page was updated in 2025 while the original publication remains 2021."
+    },
+    {
+      "title": "AARC Clinical Practice Guideline: Management of Adult Patients With Oxygen in the Acute Care Setting",
+      "organization": "American Association for Respiratory Care",
+      "year": 2022,
+      "url": "https://doi.org/10.4187/respcare.09294",
+      "questionIds": [
+        "CCRN-ADULT-0115"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "url": "https://doi.org/10.1007/s00134-017-4911-5",
+      "title": "ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults",
+      "organization": "American Thoracic Society / American College of Chest Physicians",
+      "year": 2017,
+      "questionIds": [
+        "CCRN-ADULT-0123",
+        "CCRN-ADULT-0147"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "retained_after_currency_review",
+      "currencyNote": "Retained for its specific selective cuff-leak testing and corticosteroid recommendation in high-risk patients; the 2024 AARC guideline provides newer SBT guidance but does not replace this cuff-leak recommendation."
+    },
+    {
+      "url": "https://doi.org/10.1183/13993003.00879-2022",
+      "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+      "organization": "European Society of Cardiology and European Respiratory Society",
+      "year": 2022,
+      "questionIds": [
+        "CCRN-ADULT-0124"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Association Bulletin #15-02: Transfusion-Associated Circulatory Overload (Updated March 2026)",
+      "organization": "AABB",
+      "year": 2026,
+      "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02-revised.pdf",
+      "questionIds": [
+        "CCRN-ADULT-0126"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "url": "https://www.cdc.gov/nhsn/pdfs/biovigilance/BV-HV-protocol-current.pdf",
+      "title": "NHSN Biovigilance Component: Hemovigilance Module Protocol v3.0",
+      "organization": "Centers for Disease Control and Prevention",
+      "year": 2025,
+      "questionIds": [
+        "CCRN-ADULT-0126"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Oxygen-induced hypercapnia: physiological mechanisms and clinical implications",
+      "organization": "Monaldi Archives for Chest Disease",
+      "year": 2022,
+      "url": "https://doi.org/10.4081/monaldi.2022.2399",
+      "questionIds": [
+        "CCRN-ADULT-0130"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia",
+      "organization": "European Conference on Infections in Leukaemia",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/S1473-3099(25)00619-X",
+      "questionIds": [
+        "CCRN-ADULT-0133"
       ],
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
@@ -11792,6 +12381,78 @@
     {
       "questionId": "CCRN-ADULT-0078",
       "note": "Removed a generic chronic coronary disease reference that did not add transplant-specific support; retained the ISHLT heart-transplant guideline."
+    },
+    {
+      "questionId": "CCRN-ADULT-0091",
+      "note": "Added the AACN prone-positioning practice alert for nursing harm prevention and pressure-injury/airway safety."
+    },
+    {
+      "questionId": "CCRN-ADULT-0092",
+      "note": "Replaced the superseded 2021 Surviving Sepsis Campaign citation with the 2026 guideline and added the foundational FACTT trial for conservative fluid management after stabilization."
+    },
+    {
+      "questionId": "CCRN-ADULT-0095",
+      "note": "Corrected the 2026 ATS CAP guideline publication year/title while retaining the 2019 ATS/IDSA guideline as the baseline for recommendations not covered by the focused update."
+    },
+    {
+      "questionId": "CCRN-ADULT-0100",
+      "note": "Added the 2022 AHA/ACC/HFSA heart-failure guideline to the specific 2017 ERS/ATS cardiogenic-pulmonary-edema NIV recommendation."
+    },
+    {
+      "questionId": "CCRN-ADULT-0108",
+      "note": "Added a 2026 tracheostomy emergency-management reference to supplement the 2021 NSW Health acute-care guide."
+    },
+    {
+      "questionId": "CCRN-ADULT-0114",
+      "note": "Removed a less-direct AHA special-circumstances citation and retained the EHA methemoglobinemia-specific recommendations."
+    },
+    {
+      "questionId": "CCRN-ADULT-0115",
+      "note": "Added the 2026 ATS noninvasive respiratory support guideline for high-flow oxygen escalation."
+    },
+    {
+      "questionId": "CCRN-ADULT-0118",
+      "note": "Added the 2026 ATS noninvasive respiratory support guideline to supplement the 2017 ERS/ATS NIV guideline."
+    },
+    {
+      "questionId": "CCRN-ADULT-0120",
+      "note": "Removed an unrelated generic EAST blunt-trauma citation and replaced it with the directly relevant 2023 BTS Clinical Statement on Pleural Procedures."
+    },
+    {
+      "questionId": "CCRN-ADULT-0126",
+      "note": "Updated the AABB TACO bulletin citation to its March 2026 revision."
+    },
+    {
+      "questionId": "CCRN-ADULT-0130",
+      "note": "Added a 2022 review on the physiologic mechanisms of oxygen-induced hypercapnia in COPD."
+    },
+    {
+      "questionId": "CCRN-ADULT-0133",
+      "note": "Replaced an outpatient ASCO/IDSA febrile-neutropenia citation with the 2026 ECIL-10 recommendations directly applicable to acute leukemia/hematologic malignancy."
+    },
+    {
+      "questionId": "CCRN-ADULT-0142",
+      "note": "Replaced a generic AARC resource page with the formal 2024 AARC Patient-Ventilator Assessment guideline."
+    },
+    {
+      "questionId": "CCRN-ADULT-0143",
+      "note": "Added the 2026 ATS guideline for prophylactic postextubation NIV in high-risk patients."
+    },
+    {
+      "questionId": "CCRN-ADULT-0144",
+      "note": "Added the 2024 AHA acute-care blood-pressure scientific statement for hypertensive pulmonary edema management."
+    },
+    {
+      "questionId": "CCRN-ADULT-0146",
+      "note": "Added the AACN prone-positioning practice alert for nursing safety during proning."
+    },
+    {
+      "questionId": "CCRN-ADULT-0149",
+      "note": "Added the 2026 ATS CAP guideline for systemic corticosteroid consideration in severe inpatient CAP excluding influenza pneumonia."
     }
-  ]
+  ],
+  "reviewedQuestionCount": 150,
+  "referenceInstanceCount": 216,
+  "uniqueReferenceSourceCount": 78,
+  "lastUpdated": "2026-12-26"
 }
