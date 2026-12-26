@@ -12,10 +12,10 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **10 / 600**
-- Pending evidence review: **590 / 600**
+- Evidence-reviewed: **20 / 600**
+- Pending evidence review: **580 / 600**
 - Stem or answer-key changes in this pass: **0**
-- Reference claim-fit improvements in this pass: **5 additions** (questions 4–7 and 10)
+- Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17)
 - All questions remain draft; this tracker is not release approval.
 
 ## Item-level status
@@ -32,16 +32,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0008 | Evidence-reviewed — AATS primer supports concern for postoperative tamponade when chest-tube output suddenly ceases from clot obstruction. |
 | CCRN-ADULT-0009 | Evidence-reviewed — 2022 ACC/AHA aortic disease guideline supports prompt anti-impulse therapy and IV beta blockade. |
 | CCRN-ADULT-0010 | Evidence-reviewed — 2025 AHA ALS and 2023 ACC/AHA AF guidelines support immediate electrical cardioversion for unstable AF. |
-| CCRN-ADULT-0011 | Pending evidence review |
-| CCRN-ADULT-0012 | Pending evidence review |
-| CCRN-ADULT-0013 | Pending evidence review |
-| CCRN-ADULT-0014 | Pending evidence review |
-| CCRN-ADULT-0015 | Pending evidence review |
-| CCRN-ADULT-0016 | Pending evidence review |
-| CCRN-ADULT-0017 | Pending evidence review |
-| CCRN-ADULT-0018 | Pending evidence review |
-| CCRN-ADULT-0019 | Pending evidence review |
-| CCRN-ADULT-0020 | Pending evidence review |
+| CCRN-ADULT-0011 | Evidence-reviewed — AHA 2024 acute-care BP statement supports identifying acute target-organ injury, monitored parenteral/titratable therapy for hypertensive emergency, and avoiding uncontrolled normalization; exact BP target must follow the neurologic diagnosis. |
+| CCRN-ADULT-0012 | Evidence-reviewed — 2025 ACC cardiogenic-shock consensus supports PAC-based hemodynamic phenotyping; low CI with elevated PCWP indicates LV-dominant congestion. Elevated SVR is a compensatory pattern, not a standalone diagnostic criterion. |
+| CCRN-ADULT-0013 | Evidence-reviewed — 2026 ATS acute respiratory failure guideline verified; impaired airway protection, worsening mentation, secretion burden, and progressive acidemia support prompt escalation rather than prolonged NIV. |
+| CCRN-ADULT-0014 | Evidence-reviewed — 2023 JAHA LVAD primer and 2023 ISHLT/HFSA acute MCS guidance support patient-first low-flow evaluation, assessment for low preload/RV failure/tamponade/rhythm, and no casual controller disconnection. |
+| CCRN-ADULT-0015 | Evidence-reviewed — IABP counterpulsation physiology verified: diastolic inflation and pre-systolic deflation; mistiming can increase LV afterload and impair augmentation. |
+| CCRN-ADULT-0016 | Evidence-reviewed — 2025 AHA adult ALS guidance supports urgent response to symptomatic bradycardia; loss of capture with falling BP requires immediate perfusion assessment, troubleshooting, and backup pacing. |
+| CCRN-ADULT-0017 | Evidence-reviewed — 2025 expert consensus on digoxin toxicity added; clinical syndrome and renal impairment support holding digoxin and urgent evaluation for digoxin immune Fab when life-threatening features are present. |
+| CCRN-ADULT-0018 | Evidence-reviewed — 2023 ESC endocarditis and 2026 AHA/ASA ischemic-stroke guidelines support urgent stroke evaluation; do not empirically anticoagulate before imaging/etiologic assessment in suspected septic embolism. |
+| CCRN-ADULT-0019 | Evidence-reviewed — 2025 ESC myocarditis/pericarditis guidance supports urgent recognition and management of tamponade physiology with hemodynamic compromise. |
+| CCRN-ADULT-0020 | Evidence-reviewed — 2024 ACC/AHA PAD guideline identifies acute limb ischemia as a vascular emergency requiring urgent evaluation for revascularization and anticoagulation unless contraindicated. |
 | CCRN-ADULT-0021 | Pending evidence review |
 | CCRN-ADULT-0022 | Pending evidence review |
 | CCRN-ADULT-0023 | Pending evidence review |
