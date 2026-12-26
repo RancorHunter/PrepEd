@@ -41,7 +41,23 @@ This pass found subject-classification errors and cross-record metadata contamin
 | BARKLEY-0517 | Professional Role / Evidence; generic “ICD-10-CM” label | Professional Role / Evidence; ICD-10-CM diagnosis coding | Expanded topic/subtopic and stated the distinction between diagnosis and service coding. |
 | BARKLEY-0518 | Professional Role / Evidence; generic “CPT” label | Professional Role / Evidence; CPT evaluation-and-management coding | Expanded topic/subtopic and stated the professional service coding objective. |
 
-For all 24 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
+| BARKLEY-0084 | Eyes / Ears / Nose / Throat | Endocrine / Metabolic; levothyroxine administration | Reclassified the thyroid medication administration objective to Endocrine / Metabolic. |
+| BARKLEY-0088 | Eyes / Ears / Nose / Throat | Endocrine / Metabolic; Cushing syndrome | Reclassified the endocrine disorder evaluation objective to Endocrine / Metabolic. |
+| BARKLEY-0128 | Eyes / Ears / Nose / Throat | Cardiovascular; sildenafil/nitrate safety | Reclassified the acute chest-pain and nitrate-interaction objective to Cardiovascular. |
+| BARKLEY-0352 | Renal / Genitourinary; MVP stem paired with seizure-workup answer/rationale/pearl | Cardiovascular; coherent mitral valve prolapse item | Replaced the unrelated seizure-workup option, answer rationale, and pearl with MVP-specific content; aligned taxonomy and mapping. |
+| BARKLEY-0356 | GI / Hepatobiliary; neuropathy subtopic | Respiratory / Infectious; sarcoidosis/Löfgren syndrome | Reclassified the pulmonary/systemic sarcoidosis objective and corrected topic/subtopic metadata. |
+| BARKLEY-0363 | Eyes / Ears / Nose / Throat | GI / Hepatobiliary; constipation management | Reclassified the chronic constipation management objective to GI / Hepatobiliary. |
+| BARKLEY-0372 | Dermatology | Renal / Genitourinary; paraphimosis | Reclassified paraphimosis as a urologic emergency. |
+| BARKLEY-0385 | Eyes / Ears / Nose / Throat | Neurology / Psychiatry; concussion return-to-sport | Reclassified concussion management and graduated return-to-sport guidance to Neurology / Psychiatry. |
+| BARKLEY-0404 | Renal / Genitourinary; seat-belt topic/rationale/pearl and amiodarone option conflicted with burn stem | General Primary Care; adult Rule of Nines | Rebuilt options, key, rationale, distractor explanations, and pearl for adult arm TBSA = 9%; aligned topic and subject. |
+| BARKLEY-0411 | Eyes / Ears / Nose / Throat | Respiratory / Infectious; ART initiation in HIV | Reclassified HIV treatment initiation to Respiratory / Infectious. |
+| BARKLEY-0416 | Neurology / Psychiatry; generic doxycycline topic | Respiratory / Infectious; Rocky Mountain spotted fever | Reclassified tick-borne infectious disease treatment and completed the topic label. |
+| BARKLEY-0422 | Preventive Health | General Primary Care; fluoroquinolone safety | Reclassified medication-safety counseling for uncomplicated sinus symptoms to General Primary Care. |
+| BARKLEY-0431 | Pediatrics / Development | Professional Role / Evidence; qualified medical interpreter | Reclassified language-access and interpreter-use responsibilities to Professional Role / Evidence. |
+| BARKLEY-0441 | Eyes / Ears / Nose / Throat | Endocrine / Metabolic; pediatric BMI category | Reclassified pediatric overweight classification to Endocrine / Metabolic. |
+| BARKLEY-0461 | Respiratory / Infectious | General Primary Care; montelukast boxed warning | Reclassified medication boxed-warning counseling to General Primary Care. |
+
+For all 39 corrected records, question IDs and source records were preserved. Taxonomy and Barkley exam mappings were synchronized. Corresponding clinical-review register entries were reconciled. Unrelated clinical pearls on BARKLEY-0454 and BARKLEY-0457 were replaced.
 
 ## Reconciled inventory
 
@@ -57,20 +73,20 @@ For all 24 corrected records, question IDs and source records were preserved. Ta
 
 | Subject | Questions | Share |
 |---|---:|---:|
-| Cardiovascular | 52 | 9.40% |
-| Dermatology | 24 | 4.34% |
-| Endocrine / Metabolic | 26 | 4.70% |
-| Eyes / Ears / Nose / Throat | 32 | 5.79% |
+| Cardiovascular | 54 | 9.76% |
+| Dermatology | 23 | 4.16% |
+| Endocrine / Metabolic | 29 | 5.24% |
+| Eyes / Ears / Nose / Throat | 25 | 4.52% |
 | Gastrointestinal / Hepatobiliary | 29 | 5.24% |
-| General Primary Care | 22 | 3.98% |
+| General Primary Care | 25 | 4.52% |
 | Hematology / Immunology | 26 | 4.70% |
 | Musculoskeletal / Rheumatology | 32 | 5.79% |
 | Neurology / Psychiatry | 48 | 8.68% |
-| Pediatrics / Development | 63 | 11.39% |
-| Preventive Health | 48 | 8.68% |
-| Professional Role / Evidence | 38 | 6.87% |
-| Renal / Genitourinary | 30 | 5.42% |
-| Respiratory / Infectious | 43 | 7.78% |
+| Pediatrics / Development | 62 | 11.21% |
+| Preventive Health | 47 | 8.50% |
+| Professional Role / Evidence | 39 | 7.05% |
+| Renal / Genitourinary | 29 | 5.24% |
+| Respiratory / Infectious | 45 | 8.14% |
 | Women's Health / Pregnancy | 40 | 7.23% |
 | **Total** | **553** | **100.00%** |
 
@@ -87,4 +103,4 @@ Percentages are calculated from 553 questions and rounded to two decimal places.
 
 ## Remaining limitation
 
-The 24 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
+The 39 documented item and metadata corrections do not establish complete semantic validation of all 553 questions. The existing audit register's evidence-review status must not be interpreted as a new independent specialist sign-off. Full CI and browser regression must pass after the latest corrections before PR #22 is considered ready.
