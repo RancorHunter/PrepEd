@@ -212,45 +212,45 @@
     {
       "questionId": "CCRN-ADULT-0238",
       "number": 238,
-      "title": "Suspected acute hemolytic transfusion reaction",
-      "stem": "During a packed red blood cell transfusion, a patient develops sudden fever, chills, flank pain, hypotension, and dark urine. What is the nurse's immediate action?",
+      "title": "Complete the workup after a suspected acute hemolytic transfusion reaction",
+      "stem": "A patient develops fever, flank pain, hypotension, and dark urine during a red-cell transfusion. The transfusion has been stopped and normal saline is running through new tubing. What should the nurse do next?",
       "options": [
         {
           "id": "A",
-          "text": "Slow the transfusion and administer acetaminophen"
+          "text": "Discard the blood bag and tubing because the transfusion has already stopped."
         },
         {
           "id": "B",
-          "text": "Flush the existing blood tubing into the patient"
+          "text": "Send the blood bag and tubing to the blood bank, obtain the required post-reaction patient samples/urine, and complete clerical verification per protocol."
         },
         {
           "id": "C",
-          "text": "Discard the blood bag and tubing before notifying the blood bank"
+          "text": "Restart the same unit slowly after symptoms improve."
         },
         {
           "id": "D",
-          "text": "Stop the transfusion and maintain IV access with normal saline using new tubing"
+          "text": "Document a mild febrile reaction and continue the transfusion."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "The presentation is concerning for an acute hemolytic transfusion reaction. Stop the transfusion immediately, keep venous access open with normal saline through new tubing, assess and support the patient, and promptly notify the provider and transfusion service. Preserve the blood product and tubing for investigation according to policy.",
+        "correctAnswer": "After stopping a suspected acute hemolytic reaction and maintaining IV access with new tubing, preserve and return the blood component and tubing to the blood bank, obtain post-reaction specimens and urine as required, verify patient/unit identification, and notify the transfusion service. The workup may include DAT, hemolysis markers, renal function, and coagulation assessment.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Slowing the transfusion continues exposure to potentially incompatible blood."
-          },
-          {
-            "optionId": "B",
-            "whyIncorrect": "Flushing the blood tubing may deliver additional incompatible blood."
+            "whyIncorrect": "Discarding the component and tubing removes important evidence needed for transfusion-service investigation."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "The blood bag and tubing are important specimens for the transfusion service investigation and should be retained per protocol."
+            "whyIncorrect": "A suspected acute hemolytic reaction is a contraindication to restarting the implicated unit."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "The systemic symptoms and hemoglobinuria suggest a potentially life-threatening hemolytic reaction, not a mild febrile reaction."
           }
         ]
       },
-      "clinicalPearl": "Fever, flank pain, hypotension, and hemoglobinuria during transfusion require immediate cessation and a formal transfusion-reaction workup.",
+      "clinicalPearl": "After stopping a suspected acute hemolytic reaction, preserve the blood bag/tubing, obtain post-reaction specimens, verify identification, and notify the transfusion service.",
       "references": [
         {
           "title": "Circular of Information for the Use of Human Blood and Blood Components",
@@ -263,8 +263,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "acute hemolytic transfusion reaction",
         "difficulty": "moderate",
-        "clinicalJudgment": "Recognize a life-threatening transfusion reaction and initiate the correct safety sequence.",
-        "learningObjective": "Respond to Suspected acute hemolytic transfusion reaction by stopping the transfusion when a reaction is suspected, maintaining appropriate IV access, notifying the transfusion service and prescriber, and monitoring hemolysis, potassium, renal function, and hemodynamic status."
+        "clinicalJudgment": "Complete the transfusion-service investigation after suspected acute hemolysis",
+        "learningObjective": "After immediate reaction management, preserve the component/tubing, obtain required patient samples, verify identification, and complete the transfusion-service workup."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -626,45 +626,45 @@
     {
       "questionId": "CCRN-ADULT-0244",
       "number": 244,
-      "title": "Citrate accumulation during continuous renal replacement therapy",
-      "stem": "A patient receiving regional citrate anticoagulation for CRRT develops worsening metabolic acidosis, increasing calcium infusion requirements, and a rising total-calcium to ionized-calcium ratio. Which complication is most likely?",
+      "title": "Citrate-associated hypocalcemia during regional-citrate CRRT",
+      "stem": "A patient receiving regional-citrate CRRT develops perioral tingling, a prolonged QT interval, and a falling systemic ionized calcium level. The total-calcium-to-ionized-calcium ratio is not elevated and acid-base status is stable. What is the most appropriate response?",
       "options": [
         {
           "id": "A",
-          "text": "Citrate accumulation with impaired citrate metabolism"
+          "text": "Recognize citrate-associated systemic hypocalcemia, promptly verify the ionized calcium, and adjust the calcium replacement infusion according to the CRRT protocol."
         },
         {
           "id": "B",
-          "text": "Insufficient citrate delivery causing systemic alkalosis"
+          "text": "Increase the citrate infusion because low ionized calcium proves inadequate anticoagulation."
         },
         {
           "id": "C",
-          "text": "Isolated magnesium depletion"
+          "text": "Stop all calcium replacement and administer a loop diuretic."
         },
         {
           "id": "D",
-          "text": "Excessive dialysate potassium clearance"
+          "text": "Ignore the findings because citrate-related calcium changes are expected and do not affect cardiac conduction."
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "A rising total-to-ionized calcium ratio (commonly above approximately 2.5), worsening metabolic acidosis, and escalating calcium needs suggest citrate accumulation, especially with impaired metabolism. Notify the CRRT team, reassess perfusion and hepatic function, and adjust or stop citrate according to protocol while maintaining safe calcium replacement.",
+        "correctAnswer": "Regional citrate chelates calcium in the extracorporeal circuit. Systemic hypocalcemia can occur if calcium replacement is inadequate or citrate load is excessive. Confirm systemic ionized calcium, assess ECG and acid-base status, and adjust calcium replacement/citrate delivery per protocol while evaluating for citrate accumulation if the calcium ratio rises or metabolic acidosis develops.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Insufficient citrate delivery does not explain a rising calcium ratio and escalating calcium requirements."
+            "whyIncorrect": "Increasing citrate may worsen systemic calcium chelation; anticoagulation adequacy is not assessed by systemic ionized calcium alone."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Magnesium depletion may occur during CRRT but does not account for this characteristic pattern."
+            "whyIncorrect": "Stopping calcium replacement and giving a loop diuretic can worsen symptomatic hypocalcemia and increase arrhythmia risk."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Potassium clearance does not explain the calcium ratio or progressive metabolic acidosis."
+            "whyIncorrect": "Symptomatic hypocalcemia and QT prolongation can precipitate dysrhythmias and require prompt correction."
           }
         ]
       },
-      "clinicalPearl": "During citrate-anticoagulated CRRT, rising total/ionized calcium ratio plus acidosis and increasing calcium needs should trigger evaluation for citrate accumulation.",
+      "clinicalPearl": "During citrate CRRT, monitor systemic ionized calcium and ECG. Treat symptomatic hypocalcemia by protocol-directed calcium replacement and assess for citrate accumulation when calcium ratios or acid-base status change.",
       "references": [
         {
           "title": "Regional Citrate Anticoagulation for CRRT: Current Evidence and Practical Considerations",
@@ -677,8 +677,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "CRRT regional citrate anticoagulation complication",
         "difficulty": "hard",
-        "clinicalJudgment": "Interpret calcium and acid-base trends during citrate anticoagulation to identify accumulation and prevent worsening metabolic complications.",
-        "learningObjective": "Recognize citrate accumulation during CRRT from a rising total-to-ionized calcium ratio, worsening metabolic acidosis, and increasing calcium infusion needs, and adjust anticoagulation urgently."
+        "clinicalJudgment": "Recognize and correct systemic hypocalcemia during citrate-anticoagulated CRRT",
+        "learningObjective": "Distinguish isolated citrate-associated systemic hypocalcemia from citrate accumulation and correct ionized calcium while assessing ECG, calcium ratio, and acid-base status."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {

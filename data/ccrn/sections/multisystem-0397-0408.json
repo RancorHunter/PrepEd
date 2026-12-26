@@ -145,45 +145,45 @@
     {
       "questionId": "CCRN-ADULT-0399",
       "number": 399,
-      "title": "Dynamic hyperinflation and auto-PEEP",
-      "stem": "A patient with obstructive lung disease becomes hypotensive after ventilator adjustments. Expiratory flow does not return to baseline before the next breath. What should the nurse suspect?",
+      "title": "Measure intrinsic PEEP during suspected dynamic hyperinflation",
+      "stem": "A mechanically ventilated patient with severe obstructive lung disease has incomplete expiratory flow return to baseline before the next breath. The team suspects intrinsic PEEP. Which bedside maneuver best quantifies total PEEP when the patient is passive and there is no significant circuit leak?",
       "options": [
         {
           "id": "A",
-          "text": "Circuit disconnection causing loss of PEEP."
+          "text": "Perform an end-expiratory hold maneuver and compare measured total PEEP with set external PEEP."
         },
         {
           "id": "B",
-          "text": "Improved lung compliance."
+          "text": "Perform an inspiratory hold and use plateau pressure as the intrinsic PEEP value."
         },
         {
           "id": "C",
-          "text": "Acute decrease in airway resistance."
+          "text": "Increase respiratory rate to 30 breaths/min before measuring."
         },
         {
           "id": "D",
-          "text": "Dynamic hyperinflation with intrinsic PEEP impairing venous return."
+          "text": "Disconnect the ventilator and estimate PEEP from pulse oximetry."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Incomplete exhalation causes air trapping, elevated intrathoracic pressure, and reduced venous return.",
+        "correctAnswer": "An end-expiratory occlusion/hold in a passive patient allows airway pressure to equilibrate with alveolar pressure and estimates total PEEP. Intrinsic PEEP is the difference between measured total PEEP and set external PEEP. Incomplete expiratory flow suggests air trapping and should prompt evaluation of expiratory time, minute ventilation, and airway obstruction.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "Circuit disconnection does not explain persistent expiratory flow and this hypotension pattern."
-          },
-          {
             "optionId": "B",
-            "whyIncorrect": "Improved compliance would not cause incomplete exhalation and dynamic trapping."
+            "whyIncorrect": "An inspiratory hold measures plateau pressure, not total PEEP or intrinsic PEEP."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Reduced airway resistance generally facilitates expiration rather than causing gas trapping."
+            "whyIncorrect": "Increasing respiratory rate shortens expiratory time and can worsen air trapping before measurement."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Pulse oximetry cannot quantify PEEP, and ventilator disconnection is not a measurement method."
           }
         ]
       },
-      "clinicalPearl": "Incomplete exhalation causes air trapping, elevated intrathoracic pressure, and reduced venous return.",
+      "clinicalPearl": "Measure total PEEP with an end-expiratory hold in a passive patient; intrinsic PEEP equals measured total PEEP minus set external PEEP.",
       "references": [
         {
           "title": "Mechanical ventilation in obstructive lung disease",
@@ -196,8 +196,8 @@
         "subjectId": "multisystem",
         "subtopic": "dynamic hyperinflation and auto-peep",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize dynamic hyperinflation and intrinsic PEEP",
-        "learningObjective": "Identify incomplete expiratory flow and hypotension as signs of dynamic hyperinflation with intrinsic PEEP, and escalate ventilator reassessment to improve expiratory time and venous return."
+        "clinicalJudgment": "Quantify intrinsic PEEP with an end-expiratory hold",
+        "learningObjective": "Use an end-expiratory occlusion in a passive patient to measure total PEEP and subtract set external PEEP to estimate intrinsic PEEP."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -553,45 +553,45 @@
     {
       "questionId": "CCRN-ADULT-0405",
       "number": 405,
-      "title": "Acute kidney injury with hyperkalemic ECG changes",
-      "stem": "A patient with oliguric AKI has potassium 6.8 mmol/L, peaked T waves, and QRS widening. Which intervention should occur first?",
+      "title": "Refractory hyperkalemia after temporizing therapy in oliguric AKI",
+      "stem": "A patient with oliguric acute kidney injury has potassium 7.0 mEq/L and peaked T waves. IV calcium, insulin with dextrose, and nebulized albuterol have been given. Repeat potassium remains 6.8 mEq/L with minimal urine output. What definitive intervention should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Give an oral potassium binder as the only immediate intervention."
+          "text": "Urgent renal replacement therapy to remove potassium, while continuing ECG and potassium monitoring."
         },
         {
           "id": "B",
-          "text": "Administer IV potassium replacement."
+          "text": "Repeat sodium polystyrene sulfonate alone and wait until the next routine laboratory draw."
         },
         {
           "id": "C",
-          "text": "Administer IV calcium to stabilize the myocardium, then implement potassium-shifting and removal therapies."
+          "text": "Stop cardiac monitoring because the ECG has improved."
         },
         {
           "id": "D",
-          "text": "Wait for repeat potassium before responding to ECG changes."
+          "text": "Administer potassium-containing IV fluid to improve renal perfusion."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "IV calcium stabilizes cardiac membranes immediately but does not lower potassium; follow with shifting and definitive removal.",
+        "correctAnswer": "Calcium and intracellular-shift therapies temporarily stabilize the myocardium and lower serum potassium but do not remove total-body potassium. Persistent severe hyperkalemia with oliguria after temporizing therapy requires urgent nephrology consultation and renal replacement therapy when indicated, with ongoing ECG and laboratory monitoring.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "Oral binders act too slowly to stabilize an electrically unstable myocardium."
+            "optionId": "B",
+            "whyIncorrect": "A potassium binder alone is too slow and unreliable for persistent life-threatening hyperkalemia with oliguria."
           },
           {
-            "optionId": "B",
-            "whyIncorrect": "Additional potassium can worsen life-threatening hyperkalemia."
+            "optionId": "C",
+            "whyIncorrect": "Improvement in ECG does not eliminate the risk of rebound hyperkalemia; continue monitoring until potassium is definitively controlled."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "ECG changes with severe hyperkalemia require immediate treatment; do not delay."
+            "whyIncorrect": "Potassium-containing fluid worsens hyperkalemia and is unsafe."
           }
         ]
       },
-      "clinicalPearl": "IV calcium stabilizes cardiac membranes immediately but does not lower potassium; follow with shifting and definitive removal.",
+      "clinicalPearl": "Temporizing therapies shift potassium but do not remove it. Persistent severe hyperkalemia with oliguric AKI requires urgent definitive potassium removal, often dialysis.",
       "references": [
         {
           "title": "KDIGO Controversies Conference: Acute hyperkalemia",
@@ -604,8 +604,8 @@
         "subjectId": "multisystem",
         "subtopic": "acute kidney injury with hyperkalemic ecg changes",
         "difficulty": "hard",
-        "clinicalJudgment": "Stabilize cardiac membranes in AKI-associated hyperkalemia",
-        "learningObjective": "Recognize ECG-toxic hyperkalemia in oliguric AKI and administer IV calcium immediately before potassium-shifting measures and definitive potassium removal."
+        "clinicalJudgment": "Escalate refractory hyperkalemia to definitive potassium removal",
+        "learningObjective": "After myocardial stabilization and intracellular shifting, recognize persistent severe hyperkalemia with oliguria as requiring urgent definitive removal by renal replacement therapy."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {

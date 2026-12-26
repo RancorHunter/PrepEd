@@ -11,45 +11,45 @@
     {
       "questionId": "CCRN-ADULT-0421",
       "number": 421,
-      "title": "Disseminated intravascular coagulation with life-threatening bleeding",
-      "stem": "A patient with septic shock develops diffuse oozing from vascular access sites, hematuria, platelets of 24,000/µL, prolonged PT, low fibrinogen, and markedly elevated D-dimer. Which management priority is most appropriate?",
+      "title": "Suspected acute promyelocytic leukemia with life-threatening coagulopathy",
+      "stem": "A patient presents with mucosal bleeding, severe thrombocytopenia, low fibrinogen, prolonged PT, and abnormal promyelocytes on the peripheral blood smear. Acute promyelocytic leukemia (APL) is suspected, but molecular confirmation is pending. Which intervention should the nurse anticipate urgently?",
       "options": [
         {
           "id": "A",
-          "text": "Administer full-dose anticoagulation to every patient with DIC regardless of bleeding severity."
+          "text": "Wait for PML-RARA confirmation before initiating disease-specific therapy."
         },
         {
           "id": "B",
-          "text": "Transfuse plasma and platelets solely to normalize laboratory values even if bleeding has stopped."
+          "text": "Start heparin routinely to prevent all thrombotic complications."
         },
         {
           "id": "C",
-          "text": "Delay infection source control until the coagulation profile has normalized."
+          "text": "Urgently initiate all-trans retinoic acid (ATRA) with hematology direction and aggressive protocol-guided correction of coagulopathy."
         },
         {
           "id": "D",
-          "text": "Treat the underlying cause and provide targeted blood-component support for clinically significant bleeding and procedures, guided by serial assessment."
+          "text": "Avoid platelet and fibrinogen replacement because transfusion worsens DIC."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "This patient has overt DIC with active bleeding. Treat the precipitating sepsis urgently and use targeted component therapy based on bleeding, fibrinogen, platelet count, and procedural needs; avoid treating laboratory values in isolation or delaying source control.",
+        "correctAnswer": "Suspected APL is a hematologic emergency because early death is often caused by catastrophic hemorrhage from DIC-like coagulopathy. ATRA should be started immediately when APL is suspected, without waiting for molecular confirmation, while providing protocol-directed cryoprecipitate/fibrinogen, platelets, and plasma to maintain hemostatic targets with hematology involvement.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Therapeutic anticoagulation is not routine in bleeding-predominant DIC and can worsen hemorrhage; decisions depend on whether thrombosis or bleeding predominates."
+            "whyIncorrect": "Waiting for molecular confirmation can delay lifesaving ATRA and increase early hemorrhagic mortality."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Transfusion should be guided by active bleeding, procedures, and clinically meaningful thresholds, not a goal of normalizing every laboratory value."
+            "whyIncorrect": "Routine heparin is not recommended for APL-associated coagulopathy and may worsen bleeding."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Source control and treatment of the underlying infection are central; waiting for coagulation tests to normalize allows the precipitating cause to continue."
+            "optionId": "D",
+            "whyIncorrect": "Targeted blood-product support is essential to correct severe hypofibrinogenemia, thrombocytopenia, and coagulopathy."
           }
         ]
       },
-      "clinicalPearl": "In bleeding-predominant DIC, treat the underlying cause and use targeted component therapy for clinically significant bleeding or procedures rather than correcting laboratory values in isolation.",
+      "clinicalPearl": "Suspected APL is a medical emergency: start ATRA immediately with hematology direction and aggressively support fibrinogen, platelets, and coagulation while confirmation is pending.",
       "references": [
         {
           "title": "Disseminated Intravascular Coagulation: An Update on Pathogenesis, Diagnosis, and Treatment",
@@ -62,8 +62,8 @@
         "subjectId": "multisystem",
         "subtopic": "DIC with active hemorrhage and targeted component support",
         "difficulty": "hard",
-        "clinicalJudgment": "Treat bleeding-predominant DIC with source control and targeted components",
-        "learningObjective": "Recognize overt DIC with life-threatening bleeding, prioritize treatment of the septic trigger and source control, and provide targeted component support guided by active bleeding, fibrinogen, platelet count, and procedural needs."
+        "clinicalJudgment": "Recognize APL-associated coagulopathy and initiate time-critical disease-directed therapy",
+        "learningObjective": "Identify suspected APL from promyelocytes and DIC-pattern bleeding, initiate ATRA without waiting for molecular confirmation, and coordinate aggressive hemostatic support."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
