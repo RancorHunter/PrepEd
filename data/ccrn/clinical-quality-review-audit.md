@@ -15,12 +15,12 @@ The first 78 cardiovascular questions (`CCRN-ADULT-0001`–`CCRN-ADULT-0078`) ha
 | Domain / phase | Questions | Clinical editorial review | Reference claim review |
 |---|---:|---|---|
 | Cardiovascular | 78 | Complete | Complete |
-| Respiratory | 72 | Not started | Not started |
+| Respiratory | 72 | Complete | Complete |
 | Multisystem | 96 | Not started | Not started |
 | Endocrine / hematology / immunology / GI / renal-GU / integumentary | 126 | Not started | Not started |
 | Musculoskeletal / neurological / behavioral-psychosocial | 108 | Not started | Not started |
 | Professional caring / ethical practice | 120 | Not started | Not started |
-| **Total** | **600** | **78 / 600 reviewed** | **In progress** |
+| **Total** | **600** | **150 / 600 reviewed** | **In progress** |
 
 ## Cardiovascular editorial findings
 
@@ -97,3 +97,40 @@ Four pre-2022 source records remain in this 78-question phase. They are not trea
 - 2020 SCAI transradial access consensus: retained as the specific professional-society source for radial-access complications; no superseding specific consensus was identified in this review.
 
 All four retained older sources have a question-level currency note in the ledger. Their presence is intentional and does not indicate an unresolved citation.
+
+
+## Respiratory phase review — complete
+
+The respiratory domain (`CCRN-ADULT-0079`–`CCRN-ADULT-0150`) has completed item-by-item editorial review of stems, options, keyed answers, rationales, distractor explanations, clinical pearls, and learning objectives. All 72 questions were reviewed. Materially revised items include 117, 119, 123, 125, 128, 129, 130, 131, 132, 133, 135, 136, 139, 143, 144, 145, 148, 149, and 150.
+
+The respiratory phase contains **102 reference instances across 36 unique source records**. Source identity, publication metadata, and question-objective relevance were checked for all 36. No respiratory reference remains unresolved. Eight older unique source records account for 13 reference instances; each is retained with a documented currency rationale in the ledger rather than automatically discarded.
+
+### Respiratory content and overlap corrections
+
+- Replaced duplicated secretion-readiness material with a selective cuff-leak test and pre-extubation corticosteroid decision (`0123`).
+- Differentiated chest-tube obstruction (`0119`), expected cessation of air leak after re-expansion (`0129`), persistent postoperative air leak (`0109`), and complete tube dislodgement (`0120`).
+- Replaced a duplicate post-thoracentesis pneumothorax item with re-expansion pulmonary edema (`0125`).
+- Differentiated elevated peak pressure from increased resistance (`0087`) and elevated peak plus plateau pressure from reduced compliance (`0128`).
+- Replaced duplicate COPD oxygen-target recall with the mechanisms of oxygen-induced hypercapnia (`0130`).
+- Replaced a duplicate severe-asthma deterioration item with IV magnesium escalation (`0131`).
+- Differentiated initial aspiration airway protection (`0090`) from later secondary bacterial aspiration pneumonia (`0132`).
+- Replaced duplicate ventilator disconnection material with endotracheal cuff-leak troubleshooting (`0135`).
+- Replaced a duplicate air-leak complication with early VV-ECMO center assessment for refractory severe ARDS (`0136`).
+- Replaced duplicate conservative-fluid content with higher PEEP without prolonged recruitment maneuvers (`0139`).
+- Differentiated COPD NIV initiation (`0083`) from prophylactic postextubation NIV in high-risk patients (`0143`).
+- Differentiated NIV for cardiogenic pulmonary edema (`0100`) from IV nitrate treatment of hypertensive pulmonary edema (`0144`).
+- Differentiated high-risk PE recognition (`0084`), intermediate-high-risk PE without shock (`0117`), and post-thrombolysis monitoring (`0145`).
+- Replaced duplicate ARDS shunt physiology with physiologic dead-space ventilation (`0150`).
+- Added a separate severe-CAP corticosteroid question aligned to the 2026 ATS update (`0149`).
+
+### Respiratory reference currency notes
+
+- The 2016 ATS/IDSA HAP/VAP treatment guideline remains the official adult treatment guideline as of December 2026; IDSA lists its next update in development for 2027 Q4. The 2022 SHEA/IDSA/APIC document is the separate prevention update.
+- The 2006 FACTT trial is retained as foundational evidence for conservative fluid management after initial ARDS stabilization, alongside the 2026 Surviving Sepsis Campaign guideline.
+- The 2019 ATS/IDSA CAP guideline remains the baseline for recommendations not superseded by the 2026 ATS focused update; both are cited.
+- The 2017 ERS/ATS NIV guideline remains the specific source for NIV in acute cardiogenic pulmonary edema; the 2026 ATS noninvasive respiratory support guideline supplements broader acute respiratory failure recommendations.
+- The 2019 TRALI consensus definition remains the current referenced consensus; the 2023 AABB TACO bulletin was updated to the March 2026 version.
+- The 2021 NSW Health tracheostomy guide is supplemented by a 2026 emergency-management reference. The 2021 EHA methemoglobinemia recommendations remain current and the EHA page was updated in 2025.
+- The 2017 ATS/CHEST liberation guideline is retained for selective cuff-leak testing; the 2024 AARC guideline provides newer SBT and patient-ventilator assessment recommendations.
+
+The respiratory domain is complete at the content and evidence-review level. Full-bank cross-domain duplicate analysis and final integrated validation remain open until the other four domains are reviewed.
