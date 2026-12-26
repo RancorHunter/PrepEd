@@ -335,3 +335,13 @@ A fresh scan of all 13 current batch files confirms **553 questions**, **779 ref
 |---|---|---|
 | BARKLEY-0380 — threatened pregnancy loss | ACOG Practice Bulletin No. 200 is the relevant guideline for early pregnancy loss (2018; DOI 10.1097/AOG.0000000000002899). The Society for Maternal-Fetal Medicine's reproductive health guidance listing reports PB 200 as reaffirmed in 2025. This is secondary institutional corroboration; no direct ACOG status-page capture was obtained. ACOG's 2024 Rh D immune-globulin update modifies the separate prophylaxis topic, not the diagnostic classification tested by this question. | Expanded the citation metadata and documented the 2025 reaffirmation with source provenance. No change to the answer or clinical rationale. |
 
+
+
+### Additional publisher verification — gestational diabetes, GBS, and aspirin prophylaxis (December 26, 2026)
+
+| Question | Publisher-level finding | Action / disposition |
+|---|---|---|
+| BARKLEY-0131 — gestational diabetes screening | The ADA 2026 Standards of Care, recommendation 2.32, directly recommends GDM screening at 24–28 weeks when diabetes or high-risk abnormal glucose metabolism has not already been identified. ACOG's 2024 Clinical Practice Update on screening for gestational and pregestational diabetes updates Practice Bulletin 190 (DOI 10.1097/AOG.0000000000005612). The previous ACOG-labeled reference pointed to the ADA article, not an ACOG source. | Corrected the mislabeled citation; added the direct ADA 2026 recommendation and the ACOG 2024 update with full metadata. |
+| BARKLEY-0132 — GBS screening | The primary ACOG Committee Opinion No. 797 is PMID 31977795 (2020; DOI 10.1097/AOG.0000000000003668). The previously linked PMID 31977793 is the Committee Opinion summary, not the full opinion. SMFM's endorsed-partner page confirms screening at 36 0/7–37 6/7 weeks. Harvard CRICO's 2026 obstetric guideline lists CO 797 as reaffirmed in 2025; that is secondary status corroboration. | Replaced the summary PMID with the full ACOG Committee Opinion and added the SMFM page; documented reaffirmation provenance. |
+| BARKLEY-0137 — aspirin for preeclampsia prevention | The previous ACOG-labeled reference duplicated the USPSTF URL and was not an ACOG source. ACOG Committee Opinion No. 743 (2018; DOI 10.1097/AOG.0000000000002708) and the ACOG/SMFM 2021 practice advisory support 81 mg daily after 12 weeks, ideally before 16 weeks, for high-risk patients. | Removed the mislabeled duplicate; added the correct ACOG PubMed record and ACOG/SMFM advisory. No change to question, answer, or clinical pearl. |
+
