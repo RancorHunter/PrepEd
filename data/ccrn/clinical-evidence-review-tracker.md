@@ -12,10 +12,10 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **260 / 600**
-- Pending evidence review: **340 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–260 clinical metadata refined.
-- Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
+- Evidence-reviewed: **276 / 600**
+- Pending evidence review: **324 / 600**
+- Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276; option ordering normalized for question 269 without changing its answer key.
+- Reference improvements in this pass: updated question 267 to the 2026 ASH critical-bleeding ITP guideline; updated question 269 to the 2025 Association of Anaesthetists vascular-access guideline; updated question 270 to the AABB TACO bulletin revised March 2026; updated question 276 to ADA Standards of Care—2026; added the clearly labeled KDIGO 2026 AKI/AKD public-review draft to question 263; corrected the AABB reference title and added KDIGO hyperkalemia evidence for question 268.
 - All questions remain draft; this tracker is not release approval.
 
 ## Item-level status
@@ -282,22 +282,22 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0258 | Evidence-reviewed — 2020 international acquired-hemophilia recommendations support diagnosis using isolated prolonged aPTT with inhibitor-pattern mixing and urgent specialist-directed hemostatic treatment. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0259 | Evidence-reviewed — 2025 ACR Manual on Contrast Media supports individualized renal-risk assessment and not delaying life-saving diagnostic imaging; use appropriate diagnostic contrast dose and avoid unnecessary nephrotoxins. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0260 | Evidence-reviewed — 2024 ACG acute-pancreatitis guideline and 2026 Endotext hypocalcemia review support IV calcium for severe symptomatic hypocalcemia with ECG changes. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0261 | Pending evidence review |
-| CCRN-ADULT-0262 | Pending evidence review |
-| CCRN-ADULT-0263 | Pending evidence review |
-| CCRN-ADULT-0264 | Pending evidence review |
-| CCRN-ADULT-0265 | Pending evidence review |
-| CCRN-ADULT-0266 | Pending evidence review |
-| CCRN-ADULT-0267 | Pending evidence review |
-| CCRN-ADULT-0268 | Pending evidence review |
-| CCRN-ADULT-0269 | Pending evidence review |
-| CCRN-ADULT-0270 | Pending evidence review |
-| CCRN-ADULT-0271 | Pending evidence review |
-| CCRN-ADULT-0272 | Pending evidence review |
-| CCRN-ADULT-0273 | Pending evidence review |
-| CCRN-ADULT-0274 | Pending evidence review |
-| CCRN-ADULT-0275 | Pending evidence review |
-| CCRN-ADULT-0276 | Pending evidence review |
+| CCRN-ADULT-0261 | Evidence-reviewed — 2021 ACG upper-GI bleeding guideline supports individualized airway protection; this presentation includes somnolence, repeated large-volume hematemesis, and inability to protect the airway. Prioritize airway and concurrent resuscitation, not routine prophylactic intubation. |
+| CCRN-ADULT-0262 | Evidence-reviewed — 2024 ACG acute-pancreatitis guideline supports goal-directed isotonic crystalloid resuscitation with frequent reassessment; avoids both delayed replacement and unmonitored aggressive boluses. |
+| CCRN-ADULT-0263 | Evidence-reviewed — nephrotoxin review, renal dose adjustment, volume assessment, and urine-output/creatinine trends are supported by KDIGO AKI guidance. The 2012 guideline remains the latest finalized KDIGO AKI guideline; 2026 AKI/AKD update is still a public-review draft and is identified as such, not treated as final. |
+| CCRN-ADULT-0264 | Evidence-reviewed — 2024 KDIGO CKD guideline and 2019 KDOQI vascular-access guidance support urgent assessment of symptomatic volume overload and preservation of the functioning AV access; dialysis coordination is appropriate for pulmonary edema after missed maintenance treatments. |
+| CCRN-ADULT-0265 | Evidence-reviewed — 2023 ESPEN chronic intestinal failure guideline and 2025 European malabsorption consensus support measured replacement of sodium/water/electrolyte losses and individualized oral/enteral/parenteral support according to residual bowel function. |
+| CCRN-ADULT-0266 | Evidence-reviewed — 2021 Blood review supports treatment of the underlying trigger and component support guided by bleeding/procedure risk; avoid routine transfusion to normalize laboratory values and avoid universal therapeutic anticoagulation. |
+| CCRN-ADULT-0267 | Evidence-reviewed — 2026 ASH critical-bleeding ITP guideline strengthens the prior 2019 source: combine high-dose corticosteroids, IVIG, platelet transfusion, tranexamic acid (or alternative antifibrinolytic), and a TPO-receptor agonist as rapidly as feasible, with ongoing reassessment and specialist coordination. |
+| CCRN-ADULT-0268 | Evidence-reviewed — KDIGO hyperkalemia consensus supports immediate IV calcium for ECG toxicity, potassium-shifting therapy, and definitive potassium removal. AABB resource citation relabeled to match its linked transfusion-reaction resource page rather than claiming it is the Circular of Information. |
+| CCRN-ADULT-0269 | Evidence-reviewed — 2025 Association of Anaesthetists safe-vascular-access guideline supports immediate transfer to alternate access and local extravasation management, including phentolamine or topical glyceryl trinitrate options. Stop the infusion, do not flush, aspirate when feasible, and follow drug-/institution-specific protocol. |
+| CCRN-ADULT-0270 | Evidence-reviewed — AABB Association Bulletin #15-02, revised March 2026, supports TACO recognition, treatment, and prevention; the clinical response (stop transfusion, oxygen/positioning, notification, individualized diuresis) is appropriate. |
+| CCRN-ADULT-0271 | Evidence-reviewed — KDIGO acute-hyperkalemia consensus supports immediate IV calcium for ECG-toxic hyperkalemia, rapid intracellular shifting, and definitive potassium removal; do not delay for repeat ECG when life-threatening toxicity is present. |
+| CCRN-ADULT-0272 | Evidence-reviewed — 2025 AHA adult ALS guidance supports IV magnesium for torsades/polymorphic VT associated with prolonged QT; concurrent hypokalemia correction and ECG monitoring are appropriate. |
+| CCRN-ADULT-0273 | Evidence-reviewed — AASLD acute-liver-failure guidance supports prompt correction and frequent surveillance of hypoglycemia; the immediate IV dextrose action is appropriate. |
+| CCRN-ADULT-0274 | Evidence-reviewed — 2018 ASH HIT guideline supports avoiding heparin in acute HIT and specialist-directed non-heparin anticoagulation for urgent cardiac surgery; bivalirudin is a reasonable example, with procedure-specific planning. |
+| CCRN-ADULT-0275 | Evidence-reviewed — 2025 EAU Urological Infections guideline supports urgent drainage/source control for sepsis with an obstructed collecting system in addition to antimicrobials and resuscitation. |
+| CCRN-ADULT-0276 | Evidence-reviewed — ADA Standards of Care in Diabetes—2026 explicitly recommends IV dextrose when enteral nutrition is interrupted during active insulin effect; immediate hypoglycemia treatment and insulin/monitoring adjustment are appropriate. |
 | CCRN-ADULT-0277 | Pending evidence review |
 | CCRN-ADULT-0278 | Pending evidence review |
 | CCRN-ADULT-0279 | Pending evidence review |
