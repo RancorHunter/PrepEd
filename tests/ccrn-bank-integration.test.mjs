@@ -80,3 +80,18 @@ test("renal AKI distractor explanation and RRT clinical pearl remain aligned", (
   assert.doesNotMatch(rrt.clinicalPearl, /suprapubic fullness|bladder volume/i);
   assert.equal(Object.hasOwn(rrt, "pearl"), false);
 });
+
+test("CCRN clinical-review ledger has a completed outcome for all 600 questions", () => {
+  const ledger = JSON.parse(fs.readFileSync(path.resolve("data/ccrn/clinical-quality-review-ledger.json"), "utf8"));
+  assert.equal(ledger.questions.length, 600);
+  const outcomes = ledger.questions.reduce((counts, question) => {
+    counts[question.clinicalReviewOutcome] = (counts[question.clinicalReviewOutcome] || 0) + 1;
+    return counts;
+  }, {});
+  assert.deepEqual(outcomes, {
+    retained_after_editorial_review: 472,
+    revised_and_rechecked: 128
+  });
+  assert.ok(ledger.questions.every(question => question.clinicalEditorialReview === "complete"));
+  assert.ok(ledger.questions.every(question => question.referenceClaimReview === "complete"));
+});
