@@ -11,59 +11,65 @@
     {
       "questionId": "CCRN-ADULT-0385",
       "number": 385,
-      "title": "Septic shock with persistent hypoperfusion",
-      "stem": "After initial crystalloid resuscitation, a patient with septic shock remains hypotensive with elevated lactate and prolonged capillary refill. What should the nurse anticipate?",
+      "title": "Noninfectious systemic inflammatory response in acute pancreatitis",
+      "stem": "A patient admitted with acute pancreatitis has a heart rate of 116/min, respiratory rate of 24/min, temperature of 38.2°C, and leukocytosis. Blood pressure, oxygenation, creatinine, and mental status remain stable; imaging shows no infected necrosis or other infection source. Which interpretation and monitoring plan is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Start norepinephrine while reassessing fluid responsiveness and perfusion."
+          "text": "The patient meets SIRS criteria, which can occur from sterile pancreatic inflammation; trend the response and monitor closely for evolving organ failure rather than assuming infection."
         },
         {
           "id": "B",
-          "text": "Give a diuretic to lower lactate."
+          "text": "The patient has septic shock and requires immediate vasopressors despite preserved blood pressure and perfusion."
         },
         {
           "id": "C",
-          "text": "Delay vasopressors until central access is placed, regardless of severity."
+          "text": "SIRS confirms infected pancreatic necrosis, so prophylactic broad-spectrum antibiotics are mandatory."
         },
         {
           "id": "D",
-          "text": "Use dopamine routinely as the preferred first-line vasopressor."
+          "text": "The findings are expected and do not require reassessment unless hypotension develops."
         }
       ],
       "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Norepinephrine is first-line vasopressor therapy when hypotension persists despite appropriate initial fluid resuscitation.",
+        "correctAnswer": "The patient meets at least two SIRS criteria, and acute pancreatitis can produce a substantial sterile systemic inflammatory response. SIRS is not synonymous with infection or sepsis. Trend vital signs, oxygenation, urine output, renal function, BUN/hematocrit and other indicators of perfusion and organ dysfunction. Persistent SIRS, particularly beyond 48 hours, is associated with increased risk of severe pancreatitis and warrants close reassessment and escalation as indicated. Antibiotics are not given solely for sterile inflammation or prophylaxis in the absence of suspected or confirmed infection.",
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Diuresis can worsen intravascular depletion and does not treat distributive shock."
+            "whyIncorrect": "Vasopressors are not indicated solely because SIRS criteria are present; the patient has no hypotension or evidence of shock."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Vasopressors should not be delayed for central access when clinically necessary; peripheral administration may be used temporarily under protocol."
+            "whyIncorrect": "SIRS can be sterile in acute pancreatitis and does not diagnose infected necrosis. Antibiotics are reserved for suspected or confirmed infection rather than routine prophylaxis."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Norepinephrine is generally preferred because dopamine carries greater arrhythmia risk."
+            "whyIncorrect": "Persistent SIRS can precede organ failure; serial assessment is essential even while current blood pressure and organ function remain preserved."
           }
         ]
       },
-      "clinicalPearl": "Norepinephrine is first-line vasopressor therapy when hypotension persists despite appropriate initial fluid resuscitation.",
+      "clinicalPearl": "SIRS is a systemic inflammatory pattern, not proof of infection; in acute pancreatitis, persistence beyond 48 hours signals increased risk and requires close organ-function monitoring.",
       "references": [
         {
-          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock",
-          "organization": "SCCM/ESICM",
-          "year": 2021,
-          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+          "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
+          "organization": "International Association of Pancreatology and partner societies",
+          "year": 2025,
+          "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857"
+        },
+        {
+          "title": "The Third International Consensus Definitions for Sepsis and Septic Shock (Sepsis-3)",
+          "organization": "Society of Critical Care Medicine/European Society of Intensive Care Medicine",
+          "year": 2016,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4968574/"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "septic shock with persistent hypoperfusion",
+        "subtopic": "Systemic inflammatory response syndrome (SIRS) in acute pancreatitis",
         "difficulty": "hard",
-        "clinicalJudgment": "Septic shock with persistent hypoperfusion: recognize instability, prioritize safe intervention, and reassess response to critical-care treatment.",
-        "learningObjective": "Prioritize focused assessment and evidence-based nursing interventions for Septic shock with persistent hypoperfusion, identifying the findings that require immediate action, escalation, and reassessment."
+        "clinicalJudgment": "Differentiate sterile systemic inflammation from infection-related organ dysfunction and monitor for progression to critical illness.",
+        "learningObjective": "Recognize SIRS in acute pancreatitis as a potentially sterile inflammatory response, distinguish it from sepsis, and use persistent SIRS and serial organ-function assessment to identify risk of severe disease."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
