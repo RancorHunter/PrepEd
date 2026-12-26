@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **250 / 600**
-- Pending evidence review: **350 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–250 clinical metadata refined.
+- Evidence-reviewed: **260 / 600**
+- Pending evidence review: **340 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–260 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -272,16 +272,16 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0248 | Evidence-reviewed — 2013 WSACS consensus supports ACS diagnosis at sustained IAP >20 mmHg with new organ dysfunction and urgent pressure-reduction/decompression assessment. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0249 | Evidence-reviewed — 2022 Baveno VII consensus supports early vasoactive therapy, antibiotic prophylaxis, careful resuscitation, and urgent endoscopic control for acute variceal hemorrhage. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0250 | Evidence-reviewed — 2024 ADQI-ICA consensus supports terlipressin plus carefully titrated 20%–25% albumin after HRS-AKI is established, with close respiratory/volume monitoring and transplant assessment. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0251 | Pending evidence review |
-| CCRN-ADULT-0252 | Pending evidence review |
-| CCRN-ADULT-0253 | Pending evidence review |
-| CCRN-ADULT-0254 | Pending evidence review |
-| CCRN-ADULT-0255 | Pending evidence review |
-| CCRN-ADULT-0256 | Pending evidence review |
-| CCRN-ADULT-0257 | Pending evidence review |
-| CCRN-ADULT-0258 | Pending evidence review |
-| CCRN-ADULT-0259 | Pending evidence review |
-| CCRN-ADULT-0260 | Pending evidence review |
+| CCRN-ADULT-0251 | Evidence-reviewed — 2021 AASLD ascites/SBP/HRS practice guidance supports diagnosis at ascitic PMN ≥250 cells/mm³, prompt empiric antibiotics, and albumin in selected high-risk patients. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0252 | Evidence-reviewed — 2022 Society for Endocrinology emergency guidance and 2024 hyponatremia treatment standard added to replace the 2014-only source; high-risk patients require conservative correction limits and prompt response to overcorrection. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0253 | Evidence-reviewed — 2018 Society for Endocrinology inpatient cranial-DI guidance supports desmopressin and careful fluid/sodium management after neurosurgery. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0254 | Evidence-reviewed — 2016 Japan Thyroid Association/Japan Endocrine Society thyroid-storm guidance supports cautious beta blockade with hemodynamic assessment in patients at risk of low-output failure. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0255 | Evidence-reviewed — 2014 ATA hypothyroidism guideline remains the cited formal US guideline for myxedema coma; IV thyroid hormone, empiric glucocorticoids, and ICU support are appropriate. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0256 | Evidence-reviewed — 2022 European LeukemiaNet AML recommendations support urgent cytoreduction and tumor-lysis prevention in symptomatic leukostasis; avoid unnecessary red-cell transfusion before cytoreduction. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0257 | Evidence-reviewed — 2022 SWAB febrile-neutropenia guideline supports prompt broad-spectrum antibiotics and bowel rest for neutropenic enterocolitis; 2021 WSES immunocompromised acute-abdomen guidance supports surgical escalation for complications. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0258 | Evidence-reviewed — 2020 international acquired-hemophilia recommendations support diagnosis using isolated prolonged aPTT with inhibitor-pattern mixing and urgent specialist-directed hemostatic treatment. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0259 | Evidence-reviewed — 2025 ACR Manual on Contrast Media supports individualized renal-risk assessment and not delaying life-saving diagnostic imaging; use appropriate diagnostic contrast dose and avoid unnecessary nephrotoxins. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0260 | Evidence-reviewed — 2024 ACG acute-pancreatitis guideline and 2026 Endotext hypocalcemia review support IV calcium for severe symptomatic hypocalcemia with ECG changes. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0261 | Pending evidence review |
 | CCRN-ADULT-0262 | Pending evidence review |
 | CCRN-ADULT-0263 | Pending evidence review |
