@@ -138,7 +138,7 @@ After the prior exact-head CI pass, source references were checked directly agai
 
 The source-currency register and undated-instance register have been regenerated from all 13 current question batches. Reconciled counts are **760 reference instances; 124 pre-2022 instances across 104 source locators and 120 unique citation strings; 377 undated instances across 329 locators**. The complete publisher-level check record is in `docs/barkley-reference-currency-review-2026-12-26.md`.
 
-These are source/question-content changes after run 51960247310. The latest-head CI must pass before this amended Barkley content can be treated as integrated-test verified. Release remains **HOLD**; no merge or deployment is authorized.
+These source/question-content changes were subsequently validated on exact PR head `c1b365b0db9ab1922524894d88dc3d4d53356150` by integrated CI run [51964526651](https://github.com/RancorHunter/PrepEd/actions/runs/51964526651): 188 tests passed, 0 failed; 22 workflow steps succeeded, 0 failed, 2 skipped. The two skipped steps were live-production wait and production-hosted browser smoke. Release remains **HOLD**; no merge or deployment is authorized.
 
 
 Additional publisher verification identified a superseding edition for BARKLEY-0102: the Rome Foundation now publishes Rome V criteria and lists Rome IV separately as the prior edition. The IBS item was updated to Rome V and its question-level audit entry was synchronized. Publisher dates were added to the CDC 2023 hepatitis B MMWR citations (BARKLEY-0107–0109) and the CDC folic-acid page (BARKLEY-0130, 0507). The AUA Acute Scrotum curriculum's publisher search result identifies a December 2021 amendment; the direct PDF and several AUA/ACOG/NCBI pages could not be opened in the source viewer and remain unverified rather than being treated as current.
@@ -152,3 +152,8 @@ The publisher-verification tranche updated question references and audit-registe
 
 
 The latest publisher tranche also corrected BARKLEY-0059 from NICE CG191 (explicitly superseded) to current NG250, and refreshed BARKLEY-0120–0122 to AUA 2026 stone/BPH guidance, the AUA/SUFU 2025 hematuria amendment, and current EAU urolithiasis guidance. The question-level audit register was synchronized. Reconciled totals after these changes: **760 references; 124 pre-2022 instances across 104 locators; 377 undated instances across 329 locators**.
+
+
+## Integrated CI confirmation after publisher-source tranche
+
+The exact Barkley PR head `c1b365b0db9ab1922524894d88dc3d4d53356150` passed [newest-head CI run 51964526651](https://github.com/RancorHunter/PrepEd/actions/runs/51964526651). Results: **188 tests passed, 0 failed, 0 skipped**; **22 workflow steps succeeded, 0 failed, 2 skipped**. Question-bank/reference/review-inventory/Barkley audits, static build, live Supabase auth check, both accessibility audits, real-browser regression, cross-certification/storage-failure tests, and production-hosted acceptance smoke all passed. The two skipped steps were the live-production wait and production-hosted browser smoke; no live-production browser pass is claimed. The updated source inventory and publisher findings are in the reference-currency review and undated-reference register. The remaining 377 undated instances across 329 locators remain a source-verification backlog; release remains on HOLD.
