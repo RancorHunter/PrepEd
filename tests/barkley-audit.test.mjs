@@ -136,6 +136,7 @@ test("Barkley source taxonomy follows the remaining audit-register reclassificat
     "BARKLEY-0084": ["levothyroxine", "endocrine-metabolic"],
     "BARKLEY-0088": ["Cushing", "endocrine-metabolic"],
     "BARKLEY-0128": ["Sildenafil", "cardiovascular"],
+    "BARKLEY-0351": ["Aortic regurgitation", "cardiovascular"],
     "BARKLEY-0352": ["Mitral valve prolapse", "cardiovascular"],
     "BARKLEY-0356": ["Sarcoidosis", "respiratory-infectious"],
     "BARKLEY-0363": ["Constipation", "gastrointestinal-hepatobiliary"],
