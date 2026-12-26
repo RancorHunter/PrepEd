@@ -128,3 +128,48 @@ test("Barkley descriptive topics and subject assignments match additional learni
     assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
   }
 });
+
+test("Barkley source taxonomy follows the remaining audit-register reclassification findings", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0084": ["levothyroxine", "endocrine-metabolic"],
+    "BARKLEY-0088": ["Cushing", "endocrine-metabolic"],
+    "BARKLEY-0128": ["Sildenafil", "cardiovascular"],
+    "BARKLEY-0352": ["Mitral valve prolapse", "cardiovascular"],
+    "BARKLEY-0356": ["Sarcoidosis", "respiratory-infectious"],
+    "BARKLEY-0363": ["Constipation", "gastrointestinal-hepatobiliary"],
+    "BARKLEY-0372": ["Paraphimosis", "renal-genitourinary"],
+    "BARKLEY-0385": ["concussion", "neurology-psychiatry"],
+    "BARKLEY-0404": ["Rule of Nines", "general-primary-care"],
+    "BARKLEY-0411": ["Antiretroviral therapy", "respiratory-infectious"],
+    "BARKLEY-0416": ["Rocky Mountain spotted fever", "respiratory-infectious"],
+    "BARKLEY-0422": ["Fluoroquinolone", "general-primary-care"],
+    "BARKLEY-0431": ["interpreter", "professional-role-evidence"],
+    "BARKLEY-0441": ["BMI", "endocrine-metabolic"],
+    "BARKLEY-0461": ["Montelukast", "general-primary-care"]
+  };
+  for (const [id, [term, subjectId]] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.match(q.topic, new RegExp(term, "i"));
+    assert.match(q.taxonomy.subtopic, new RegExp(term, "i"));
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has an explicit learning objective`);
+    assert.equal(q.taxonomy.subjectId, subjectId);
+    assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
+  }
+});
+
+test("Barkley severe cross-record answer contamination is repaired", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const mvp = all.find(q => q.questionId === "BARKLEY-0352");
+  assert.equal(mvp.options.find(o => o.id === mvp.correctOptionId).text, "Mitral valve prolapse");
+  assert.match(mvp.rationale.correctAnswer, /midsystolic click/i);
+  assert.match(mvp.clinicalPearl, /Mitral valve prolapse/i);
+  const burn = all.find(q => q.questionId === "BARKLEY-0404");
+  assert.equal(burn.options.find(o => o.id === burn.correctOptionId).text, "9%");
+  assert.match(burn.rationale.correctAnswer, /entire arm.*9%/i);
+  assert.match(burn.clinicalPearl, /Rule of Nines/i);
+  assert.doesNotMatch(burn.rationale.correctAnswer, /booster|seat belt|amiodarone/i);
+});
