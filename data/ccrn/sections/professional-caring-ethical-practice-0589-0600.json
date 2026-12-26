@@ -217,11 +217,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Prioritize immediate clinical safety, follow the protocol's adverse-event and stopping rules, notify the responsible clinical and research oversight contacts, and document objectively."
+          "text": "Continue the intervention until the investigator can be reached because the protocol takes precedence."
         },
         {
           "id": "B",
-          "text": "Continue the intervention until the investigator can be reached because the protocol takes precedence."
+          "text": "Prioritize immediate clinical safety, follow the protocol's adverse-event and stopping rules, notify the responsible clinical and research oversight contacts, and document objectively."
         },
         {
           "id": "C",
@@ -232,12 +232,12 @@
           "text": "Alter the study record to indicate that the event began after the intervention ended."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Prioritize immediate clinical safety, follow the protocol's adverse-event and stopping rules, notify the responsible clinical and research oversight contacts, and document objectively.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Continue the intervention until the investigator can be reached because the protocol takes precedence."
           },
           {
@@ -355,18 +355,18 @@
         },
         {
           "id": "B",
-          "text": "Ask the family member to sign the consent form as next of kin."
+          "text": "Do not treat the family request as consent; clarify the patient's documented refusal and current clinical status with the responsible clinician before any nonemergency transfusion."
         },
         {
           "id": "C",
-          "text": "Do not treat the family request as consent; clarify the patient's documented refusal and current clinical status with the responsible clinician before any nonemergency transfusion."
+          "text": "Ask the family member to sign the consent form as next of kin."
         },
         {
           "id": "D",
           "text": "Wait until the patient is more deeply sedated so the transfusion can proceed without distress."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Do not treat the family request as consent; clarify the patient's documented refusal and current clinical status with the responsible clinician before any nonemergency transfusion.",
         "distractors": [
@@ -375,7 +375,7 @@
             "whyIncorrect": "Administer blood because the family knows the patient's values."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Ask the family member to sign the consent form as next of kin."
           },
           {
@@ -426,14 +426,14 @@
         },
         {
           "id": "C",
-          "text": "Share the information if the caller correctly identifies the patient's department."
+          "text": "Decline to disclose protected information and explain that information can be shared only with appropriate authorization or another valid legal basis."
         },
         {
           "id": "D",
-          "text": "Decline to disclose protected information and explain that information can be shared only with appropriate authorization or another valid legal basis."
+          "text": "Share the information if the caller correctly identifies the patient's department."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Decline to disclose protected information and explain that information can be shared only with appropriate authorization or another valid legal basis.",
         "distractors": [
@@ -446,7 +446,7 @@
             "whyIncorrect": "Provide an estimated return date because it is not clinical information."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Share the information if the caller correctly identifies the patient's department."
           }
         ]
@@ -552,11 +552,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Delay all emergency treatment until the interpreter arrives."
+          "text": "Begin necessary emergency stabilization using available safe communication methods while promptly arranging qualified interpreter support as soon as feasible."
         },
         {
           "id": "B",
-          "text": "Begin necessary emergency stabilization using available safe communication methods while promptly arranging qualified interpreter support as soon as feasible."
+          "text": "Delay all emergency treatment until the interpreter arrives."
         },
         {
           "id": "C",
@@ -567,12 +567,12 @@
           "text": "Proceed without attempting to communicate and do not arrange interpretation later."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Begin necessary emergency stabilization using available safe communication methods while promptly arranging qualified interpreter support as soon as feasible.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Delay all emergency treatment until the interpreter arrives."
           },
           {
@@ -686,35 +686,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Promise confidentiality because the patient disclosed the information privately."
+          "text": "Take the threat seriously, protect immediate safety, and promptly notify the appropriate clinical leadership and follow applicable legal and organizational duty-to-protect procedures."
         },
         {
           "id": "B",
-          "text": "Wait until discharge to determine whether the threat was genuine."
+          "text": "Promise confidentiality because the patient disclosed the information privately."
         },
         {
           "id": "C",
-          "text": "Tell the threatened person directly without involving the clinical team or following policy."
+          "text": "Wait until discharge to determine whether the threat was genuine."
         },
         {
           "id": "D",
-          "text": "Take the threat seriously, protect immediate safety, and promptly notify the appropriate clinical leadership and follow applicable legal and organizational duty-to-protect procedures."
+          "text": "Tell the threatened person directly without involving the clinical team or following policy."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Take the threat seriously, protect immediate safety, and promptly notify the appropriate clinical leadership and follow applicable legal and organizational duty-to-protect procedures.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Promise confidentiality because the patient disclosed the information privately."
           },
           {
-            "optionId": "B",
+            "optionId": "C",
             "whyIncorrect": "Wait until discharge to determine whether the threat was genuine."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Tell the threatened person directly without involving the clinical team or following policy."
           }
         ]
@@ -753,35 +753,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Conduct a systems-focused review that examines contributing factors and safeguards, involves frontline staff, and develops measurable corrective actions in addition to addressing individual learning needs."
-        },
-        {
-          "id": "B",
           "text": "Accept retraining as sufficient because individual education is the fastest intervention."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Focus only on identifying who made the final error."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Avoid reviewing the event to protect the unit's reputation."
+        },
+        {
+          "id": "D",
+          "text": "Conduct a systems-focused review that examines contributing factors and safeguards, involves frontline staff, and develops measurable corrective actions in addition to addressing individual learning needs."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Conduct a systems-focused review that examines contributing factors and safeguards, involves frontline staff, and develops measurable corrective actions in addition to addressing individual learning needs.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Accept retraining as sufficient because individual education is the fastest intervention."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Focus only on identifying who made the final error."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Avoid reviewing the event to protect the unit's reputation."
           }
         ]
