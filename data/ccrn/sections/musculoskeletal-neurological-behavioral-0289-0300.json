@@ -1,0 +1,792 @@
+{
+  "sectionId": "musculoskeletal-neurological-behavioral",
+  "sectionLabel": "Musculoskeletal, Neurological, and Behavioral/Psychosocial",
+  "targetQuestions": 108,
+  "completedQuestions": 24,
+  "questionRange": {
+    "start": 289,
+    "end": 300
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0289",
+      "number": 289,
+      "title": "Acute ischemic stroke with worsening cerebral edema",
+      "stem": "A patient with a large middle cerebral artery infarction becomes increasingly somnolent, develops a new pupillary asymmetry, and has declining motor response. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obtain an urgent neurologic reassessment and activate the stroke/neurosurgical escalation pathway"
+        },
+        {
+          "id": "B",
+          "text": "Lower the head of bed flat and administer hypotonic maintenance fluid"
+        },
+        {
+          "id": "C",
+          "text": "Delay escalation until a repeat routine CT is available"
+        },
+        {
+          "id": "D",
+          "text": "Give an additional sedative to prevent agitation"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Declining consciousness and new pupillary asymmetry after a large infarct suggest evolving cerebral edema and possible herniation. Immediate escalation, airway and oxygenation assessment, urgent imaging, and coordinated neurocritical care/neurosurgical evaluation are required; treatment for intracranial hypertension is guided by the clinical team.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A flat position and hypotonic fluid can worsen cerebral edema and do not address neurologic deterioration."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Waiting for routine imaging delays treatment of a potentially life-threatening neurologic emergency."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Sedation may obscure serial neurologic assessment and does not treat the cause of deterioration."
+          }
+        ]
+      },
+      "clinicalPearl": "A falling level of consciousness or new pupillary change after a large infarct is an emergency; escalate immediately.",
+      "references": [
+        {
+          "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke",
+          "organization": "American Heart Association/American Stroke Association",
+          "year": 2019,
+          "url": "https://doi.org/10.1161/STR.0000000000000211"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "malignant cerebral edema after ischemic stroke",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize neurologic deterioration and initiate urgent escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0290",
+      "number": 290,
+      "title": "Intracranial pressure elevation during suctioning",
+      "stem": "A patient with severe traumatic brain injury has an intracranial pressure (ICP) of 16 mm Hg at baseline. During endotracheal suctioning, ICP rises to 29 mm Hg and remains elevated. What is the best immediate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue repeated suction passes until all secretions are cleared"
+        },
+        {
+          "id": "B",
+          "text": "Stop the provoking stimulus, restore oxygenation, and reassess ICP and cerebral perfusion"
+        },
+        {
+          "id": "C",
+          "text": "Place the patient in Trendelenburg position"
+        },
+        {
+          "id": "D",
+          "text": "Increase ventilator rate substantially without assessing blood gases"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Airway suctioning can transiently increase ICP through coughing, hypoxemia, and sympathetic stimulation. Stop the procedure when ICP elevation is sustained, ensure oxygenation and ventilator synchrony, allow recovery, and reassess neurologic and hemodynamic status. Further suctioning should be limited to clinical need and performed with appropriate preoxygenation and technique.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Repeated stimulation can prolong intracranial hypertension and worsen cerebral perfusion."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Trendelenburg positioning impairs venous drainage from the head and can increase ICP."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Aggressive hyperventilation can cause cerebral vasoconstriction and ischemia; it is not a routine response."
+          }
+        ]
+      },
+      "clinicalPearl": "Minimize avoidable stimulation and prevent hypoxemia, coughing, and impaired venous drainage in patients with elevated ICP.",
+      "references": [
+        {
+          "title": "Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition",
+          "organization": "Brain Trauma Foundation",
+          "year": 2016,
+          "url": "https://braintrauma.org/coma/guidelines"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "ICP management and airway suctioning",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret a procedure-related ICP rise and prevent secondary brain injury."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0291",
+      "number": 291,
+      "title": "Convulsive status epilepticus after initial benzodiazepine",
+      "stem": "An adult continues generalized convulsions despite an appropriately dosed IV lorazepam dose. Airway support and oxygenation are being maintained. Which medication strategy is indicated next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait 30 minutes to determine whether the seizure stops spontaneously"
+        },
+        {
+          "id": "B",
+          "text": "Administer an evidence-supported second-line antiseizure medication such as levetiracetam, fosphenytoin, or valproate"
+        },
+        {
+          "id": "C",
+          "text": "Give oral carbamazepine while the patient is convulsing"
+        },
+        {
+          "id": "D",
+          "text": "Withhold further treatment until an EEG confirms status epilepticus"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Ongoing convulsive status epilepticus after adequate benzodiazepine treatment requires prompt second-line IV antiseizure therapy. Levetiracetam, fosphenytoin, and valproate are accepted options; selection depends on contraindications, hemodynamics, interactions, and local protocol. Persistent seizures require escalation to critical care, continuous EEG, and anesthetic therapy when indicated.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Prolonged untreated convulsive status increases risk of neuronal injury and systemic complications."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral medication is unsafe and too slow in an actively convulsing patient."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treatment should not be delayed for EEG when the clinical presentation is ongoing convulsive status."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat convulsive status rapidly: benzodiazepine first, then a prompt IV second-line antiseizure agent if seizures continue.",
+      "references": [
+        {
+          "title": "Evidence-Based Guideline: Treatment of Convulsive Status Epilepticus in Children and Adults",
+          "organization": "American Epilepsy Society",
+          "year": 2016,
+          "url": "https://doi.org/10.5698/ skj.2016.20.1.48"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "refractory convulsive status after benzodiazepine",
+        "difficulty": "hard",
+        "clinicalJudgment": "Select timely second-line treatment for persistent status epilepticus."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0292",
+      "number": 292,
+      "title": "Myasthenic crisis with declining respiratory mechanics",
+      "stem": "A patient with myasthenia gravis develops a weak cough, pooling secretions, and rapidly declining vital capacity. Oxygen saturation remains 95% on supplemental oxygen. Which interpretation should guide care?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A normal oxygen saturation excludes impending ventilatory failure"
+        },
+        {
+          "id": "B",
+          "text": "The patient is at risk for neuromuscular ventilatory failure and needs urgent airway evaluation"
+        },
+        {
+          "id": "C",
+          "text": "The findings indicate isolated anxiety and require reassurance only"
+        },
+        {
+          "id": "D",
+          "text": "Supplemental oxygen alone is sufficient until hypercapnia develops"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Myasthenic crisis can cause progressive respiratory muscle weakness and ineffective airway clearance before oxygen saturation falls. Serial vital capacity and inspiratory force, work of breathing, cough strength, secretion handling, and trajectory guide urgent airway planning. Do not wait for hypoxemia or late hypercapnia before escalating.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Pulse oximetry may remain reassuring early and does not measure respiratory muscle strength."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "The clinical pattern is consistent with impending ventilatory failure and warrants urgent critical-care assessment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Weak cough and secretion pooling are objective signs of bulbar and respiratory muscle dysfunction, not simply anxiety."
+          }
+        ]
+      },
+      "clinicalPearl": "In neuromuscular weakness, assess ventilation and airway protection—not oxygen saturation alone.",
+      "references": [
+        {
+          "title": "International Consensus Guidance for Management of Myasthenia Gravis",
+          "organization": "Neurology",
+          "year": 2021,
+          "url": "https://doi.org/10.1212/WNL.0000000000011124"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "myasthenic crisis and respiratory failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize impending ventilatory failure despite preserved oxygen saturation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0293",
+      "number": 293,
+      "title": "Guillain-Barré syndrome with autonomic instability",
+      "stem": "A patient with Guillain-Barré syndrome has rapidly ascending weakness and episodic severe hypertension alternating with hypotension and bradycardia. Which nursing priority is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continuous cardiac and hemodynamic monitoring with readiness to manage dysrhythmia and blood pressure instability"
+        },
+        {
+          "id": "B",
+          "text": "Routine ambulation to prevent deconditioning before respiratory assessment"
+        },
+        {
+          "id": "C",
+          "text": "Fluid restriction to prevent autonomic episodes"
+        },
+        {
+          "id": "D",
+          "text": "Discontinue respiratory monitoring because weakness is currently limited to the legs"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Guillain-Barré syndrome can cause autonomic dysfunction with marked blood pressure variability, bradycardia, tachyarrhythmias, and potentially life-threatening cardiac events. Continuous ECG and close hemodynamic monitoring are appropriate, alongside serial respiratory mechanics because weakness can ascend rapidly.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Ambulation does not address autonomic instability and may be unsafe before respiratory and motor status are assessed."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Fluid restriction is not a treatment for autonomic dysregulation and may worsen hypotension or volume depletion."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Respiratory muscle weakness can progress even when early limb findings appear limited; serial assessment remains essential."
+          }
+        ]
+      },
+      "clinicalPearl": "GBS can threaten both ventilation and autonomic cardiovascular stability; monitor both continuously in severe disease.",
+      "references": [
+        {
+          "title": "Diagnosis and management of Guillain–Barré syndrome in ten steps",
+          "organization": "Nature Reviews Neurology",
+          "year": 2019,
+          "url": "https://doi.org/10.1038/s41582-019-0250-9"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "GBS autonomic dysfunction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize monitoring for cardiovascular instability and ascending respiratory weakness."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0294",
+      "number": 294,
+      "title": "Subarachnoid hemorrhage with delayed cerebral ischemia risk",
+      "stem": "A patient recovering from aneurysmal subarachnoid hemorrhage develops a new focal weakness several days after the bleed. The patient is receiving prescribed nimodipine. What is the priority response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Document the finding as an expected effect of nimodipine"
+        },
+        {
+          "id": "B",
+          "text": "Hold all neurologic assessments to reduce stimulation"
+        },
+        {
+          "id": "C",
+          "text": "Promptly notify the neurocritical care team and evaluate for delayed cerebral ischemia"
+        },
+        {
+          "id": "D",
+          "text": "Administer an additional nimodipine dose without an order"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "A new focal neurologic deficit after aneurysmal subarachnoid hemorrhage may indicate delayed cerebral ischemia from vasospasm or other complications. Prompt focused neurologic assessment and escalation are essential for urgent evaluation and treatment. Nimodipine reduces poor outcomes but does not eliminate the risk of delayed ischemia.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A new focal deficit is not an expected benign medication effect and must be investigated."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Serial neurologic assessment is essential to detect evolving ischemia; stopping assessments is unsafe."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Extra nimodipine may cause hypotension and should never be given outside the prescribed regimen."
+          }
+        ]
+      },
+      "clinicalPearl": "New neurologic deficits after aneurysmal SAH require immediate evaluation for delayed cerebral ischemia.",
+      "references": [
+        {
+          "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
+          "organization": "American Heart Association/American Stroke Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/STR.0000000000000436"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "delayed cerebral ischemia after aneurysmal SAH",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize a new focal deficit as possible delayed cerebral ischemia."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0295",
+      "number": 295,
+      "title": "Spinal epidural abscess with acute neurologic change",
+      "stem": "A hospitalized patient with suspected spinal epidural abscess reports rapidly worsening back pain and new bilateral leg weakness with urinary retention. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgent imaging and immediate spine/neurosurgical evaluation for possible cord or cauda equina compression"
+        },
+        {
+          "id": "B",
+          "text": "Routine outpatient physical therapy assessment"
+        },
+        {
+          "id": "C",
+          "text": "A trial of ambulation to determine whether weakness improves"
+        },
+        {
+          "id": "D",
+          "text": "Deferring notification until fever or leukocytosis develops"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Progressive motor deficit and bladder dysfunction in suspected spinal epidural abscess suggest neural compression and threaten permanent neurologic injury. Urgent MRI and immediate spine/neurosurgical consultation are indicated; antimicrobial therapy and decompression decisions must not be delayed while waiting for systemic infection signs.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The correct response is urgent escalation, imaging, and surgical evaluation rather than routine conservative care."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Ambulation may increase fall risk and delays evaluation of a neurologic emergency."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Neurologic compromise can progress without fever or leukocytosis; waiting is unsafe."
+          }
+        ]
+      },
+      "clinicalPearl": "Back pain plus progressive weakness or sphincter dysfunction is a spinal compression emergency.",
+      "references": [
+        {
+          "title": "Spinal Epidural Abscess: A Review with Special Emphasis on Earlier Diagnosis",
+          "organization": "Biomed Research International",
+          "year": 2014,
+          "url": "https://doi.org/10.1155/2014/161432"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "spinal epidural abscess with cord compression",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify red-flag neurologic deficits requiring emergency imaging and consultation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0296",
+      "number": 296,
+      "title": "Acute compartment syndrome after limb trauma",
+      "stem": "A patient with a tibial fracture reports escalating pain despite opioid analgesia. The affected compartment is tense, and passive toe movement markedly worsens pain; distal pulses remain palpable. What is the best action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassure the patient because palpable pulses rule out compartment syndrome"
+        },
+        {
+          "id": "B",
+          "text": "Elevate the limb well above heart level and apply ice directly"
+        },
+        {
+          "id": "C",
+          "text": "Loosen constrictive dressings, keep the limb at heart level, and urgently notify the surgical team"
+        },
+        {
+          "id": "D",
+          "text": "Wait for pulselessness before requesting evaluation"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Pain out of proportion and pain with passive stretch are early warning findings of acute compartment syndrome. Palpable pulses do not exclude it because pulselessness is late. Remove external constriction, maintain the limb approximately at heart level, and obtain immediate surgical assessment for pressure measurement and fasciotomy when indicated.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Pulses may remain present until late; their presence does not rule out compartment syndrome."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Marked elevation can reduce perfusion pressure; direct ice does not treat the rising compartment pressure."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The limb should be maintained at heart level and urgently assessed; waiting for pulselessness risks irreversible injury."
+          }
+        ]
+      },
+      "clinicalPearl": "Do not wait for loss of pulses: disproportionate pain and passive-stretch pain demand urgent action.",
+      "references": [
+        {
+          "title": "AAOS Management of Acute Compartment Syndrome Clinical Practice Guideline",
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "year": 2025,
+          "url": "https://www.aaos.org/acs-cpg"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "early recognition of acute compartment syndrome",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize early compartment syndrome and initiate urgent escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0297",
+      "number": 297,
+      "title": "Rhabdomyolysis with evolving acute kidney injury",
+      "stem": "A patient with prolonged immobilization has dark urine, markedly elevated creatine kinase, rising creatinine, and potassium of 6.2 mmol/L with peaked T waves. Which problem requires immediate treatment priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hyperkalemia with ECG changes because of its immediate risk for lethal dysrhythmia"
+        },
+        {
+          "id": "B",
+          "text": "The elevated creatine kinase value in isolation"
+        },
+        {
+          "id": "C",
+          "text": "Dark urine before any electrolyte assessment"
+        },
+        {
+          "id": "D",
+          "text": "Mild muscle soreness"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Severe hyperkalemia with ECG changes is immediately life-threatening and requires emergency hyperkalemia management with cardiac monitoring, myocardial membrane stabilization, and measures to shift and remove potassium as ordered. Rhabdomyolysis-associated AKI requires concurrent management, but the electrical instability takes priority.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Creatine kinase confirms muscle injury but is not as immediately lethal as hyperkalemia with ECG changes."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Urine color is a clue to myoglobinuria, but it does not take priority over unstable potassium-related ECG findings."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Mild soreness is not the acute threat in this presentation."
+          }
+        ]
+      },
+      "clinicalPearl": "In rhabdomyolysis, treat dangerous potassium-related ECG changes immediately while managing the underlying muscle injury and AKI.",
+      "references": [
+        {
+          "title": "Management of rhabdomyolysis: a practice management guideline from the Eastern Association for the Surgery of Trauma",
+          "organization": "Journal of Trauma and Acute Care Surgery",
+          "year": 2022,
+          "url": "https://doi.org/10.1097/TA.0000000000003571"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "rhabdomyolysis-associated hyperkalemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize an immediately lethal electrolyte complication over diagnostic markers."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0298",
+      "number": 298,
+      "title": "Acute spinal cord injury and prevention of secondary injury",
+      "stem": "A patient with a suspected unstable cervical spine injury is being transferred from the emergency department to the ICU. Which action best reduces risk of secondary spinal cord injury during transfer?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Allow the head and neck to rotate freely to improve comfort"
+        },
+        {
+          "id": "B",
+          "text": "Maintain spinal alignment with coordinated movement and appropriate immobilization during transfer"
+        },
+        {
+          "id": "C",
+          "text": "Remove all immobilization before the receiving team is ready"
+        },
+        {
+          "id": "D",
+          "text": "Perform repeated neck range-of-motion testing"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "With suspected unstable cervical injury, coordinated spinal motion restriction and neutral alignment during transfers reduce avoidable movement that may worsen neurologic injury. Use a team approach, communicate the plan, and follow current trauma protocols; airway management must still be performed when clinically necessary with spinal precautions.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Uncontrolled rotation or flexion can worsen instability and risk additional cord injury."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Removing precautions before a coordinated plan and definitive assessment increases avoidable movement."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Repeated neck motion is inappropriate when instability has not been excluded."
+          }
+        ]
+      },
+      "clinicalPearl": "Protect spinal alignment during every transfer and procedure until the cervical spine is appropriately cleared.",
+      "references": [
+        {
+          "title": "Spinal Motion Restriction in the Trauma Patient – A Joint Position Statement",
+          "organization": "American College of Surgeons Committee on Trauma and partner organizations",
+          "year": 2018,
+          "url": "https://www.facs.org/quality-programs/trauma/education/spinal-motion-restriction/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "spinal motion restriction during ICU transfer",
+        "difficulty": "hard",
+        "clinicalJudgment": "Apply spinal precautions to prevent secondary injury during care transitions."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0299",
+      "number": 299,
+      "title": "Delirium with acute agitation in critical illness",
+      "stem": "An older ICU patient with new fluctuating inattention and disorganized thinking repeatedly attempts to remove oxygen and vascular access. Which approach is most appropriate initially?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the behavior is chronic dementia and avoid further assessment"
+        },
+        {
+          "id": "B",
+          "text": "Use physical restraints as the sole intervention"
+        },
+        {
+          "id": "C",
+          "text": "Assess for reversible causes, provide reorientation and sensory aids, and use the least restrictive safety measures"
+        },
+        {
+          "id": "D",
+          "text": "Administer a benzodiazepine routinely to resolve all forms of delirium"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Acute fluctuating inattention and disorganized thinking suggest delirium, which requires assessment for reversible contributors such as hypoxemia, infection, medication effects, pain, withdrawal, metabolic disturbance, and sleep disruption. Use reorientation, family engagement when appropriate, mobility, sleep support, sensory aids, and individualized safety measures; medications are reserved for selected situations and indications.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "An acute change from baseline must be assessed; delirium and dementia can coexist."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Restraints can worsen distress and injury risk and do not treat underlying causes; use only when necessary under policy."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Benzodiazepines can worsen delirium and are not routine treatment except for specific indications such as alcohol or benzodiazepine withdrawal."
+          }
+        ]
+      },
+      "clinicalPearl": "Treat delirium by finding reversible causes and using multicomponent nonpharmacologic strategies first.",
+      "references": [
+        {
+          "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2018,
+          "url": "https://doi.org/10.1097/CCM.0000000000003299"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "ICU delirium assessment and nonpharmacologic management",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate acute delirium and select cause-focused, least-restrictive interventions."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0300",
+      "number": 300,
+      "title": "Alcohol withdrawal with escalating autonomic symptoms",
+      "stem": "A patient admitted to the ICU after heavy daily alcohol use develops tremor, diaphoresis, agitation, tachycardia, hypertension, and visual hallucinations. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Provide reassurance only because symptoms are expected to resolve without treatment"
+        },
+        {
+          "id": "B",
+          "text": "Initiate protocol-based assessment and treatment for severe alcohol withdrawal, including benzodiazepines and close monitoring"
+        },
+        {
+          "id": "C",
+          "text": "Administer an opioid to suppress autonomic symptoms"
+        },
+        {
+          "id": "D",
+          "text": "Withhold thiamine until oral intake is restored"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "The combination of autonomic hyperactivity, agitation, and hallucinations indicates severe alcohol withdrawal and risk for seizures or delirium tremens. Prompt protocol-based treatment with benzodiazepines, close cardiorespiratory and neurologic monitoring, correction of fluid/electrolyte abnormalities, and thiamine supplementation are appropriate. Assess for concurrent illness and alternative causes of delirium.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Severe withdrawal can progress to seizures and delirium tremens and requires active treatment."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "This is the appropriate approach: use a validated protocol, benzodiazepines as indicated, and close monitoring."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Opioids do not treat the GABAergic hyperexcitability of alcohol withdrawal and introduce respiratory-depression risk."
+          }
+        ]
+      },
+      "clinicalPearl": "Severe alcohol withdrawal is a potentially life-threatening syndrome; treat promptly and give thiamine to patients at risk of deficiency.",
+      "references": [
+        {
+          "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
+          "organization": "American Society of Addiction Medicine",
+          "year": 2020,
+          "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "severe alcohol withdrawal and delirium tremens prevention",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize severe withdrawal and initiate evidence-based treatment and monitoring."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Musculoskeletal, Neurological, and Behavioral/Psychosocial"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
