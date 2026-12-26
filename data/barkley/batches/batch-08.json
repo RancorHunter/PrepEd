@@ -67,7 +67,7 @@
     "options": [
       {
         "id": "A",
-        "text": "EEG and brain imaging (MRI preferred; urgent CT when indicated), with glucose/electrolyte and toxicology testing guided by the clinical context"
+        "text": "Mitral valve prolapse"
       },
       {
         "id": "B",
@@ -84,35 +84,36 @@
     ],
     "correctOptionId": "A",
     "rationale": {
-      "correctAnswer": "Evaluation of a first unprovoked seizure in an adult generally includes EEG and brain imaging (MRI is preferred for structural evaluation; urgent CT may be needed in the acute setting). Glucose, electrolytes, pregnancy testing when applicable, toxicology, medication review and other labs are guided by the presentation.",
+      "correctAnswer": "A midsystolic click followed by a late systolic murmur at the apex is characteristic of mitral valve prolapse, caused by systolic displacement of one or both mitral valve leaflets into the left atrium.",
       "distractors": [
         {
           "optionId": "B",
-          "whyIncorrect": "A first seizure requires evaluation; EEG and neuroimaging help identify structural causes and estimate recurrence risk. Laboratory testing is tailored to possible acute symptomatic causes."
+          "whyIncorrect": "Aortic regurgitation typically produces an early diastolic decrescendo murmur along the left sternal border, not a midsystolic click with a late systolic apical murmur."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Produces a diastolic rumble, often with an opening snap."
+          "whyIncorrect": "Mitral stenosis classically produces a diastolic rumble, often with an opening snap, rather than a midsystolic click."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Typically produces a holosystolic murmur at the left lower sternal border."
+          "whyIncorrect": "A ventricular septal defect usually produces a holosystolic murmur at the left lower sternal border."
         }
       ]
     },
-    "clinicalPearl": "For a first unprovoked adult seizure, arrange EEG and brain imaging (MRI preferred; CT urgently when indicated). Assess reversible causes such as hypoglycemia, electrolyte disturbance, intoxication/withdrawal, medication effects, pregnancy and infection. Antiseizure medication is individualized based on recurrence risk, EEG/imaging findings and patient preferences—not automatic for every first seizure.",
+    "clinicalPearl": "The midsystolic click of mitral valve prolapse may occur earlier and become louder with maneuvers that reduce left ventricular volume, such as standing or Valsalva; squatting generally delays the click. Echocardiography assesses valve anatomy and regurgitation when clinically indicated.",
     "references": [
       "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: mitral valve prolapse and mitral regurgitation assessment. https://doi.org/10.1161/CIR.0000000000000923"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
-      "subtopic": "Mitral valve prolapse",
-      "difficulty": "moderate"
+      "subjectId": "cardiovascular",
+      "subtopic": "Mitral valve prolapse: midsystolic click and late systolic murmur",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize the characteristic auscultatory findings of mitral valve prolapse and distinguish them from other systolic and diastolic murmurs."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "cardiovascular"
       }
     },
     "reviewStatus": "draft"
@@ -298,7 +299,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0356",
     "number": 356,
-    "topic": "Initial laboratory evaluation of distal symmetric polyneuropathy",
+    "topic": "Sarcoidosis (Löfgren syndrome)",
     "stem": "A 39-year-old presents with persistent cough, fatigue, tender erythematous nodules on the shins, and bilateral hilar lymphadenopathy on chest imaging. Which diagnosis is most likely?",
     "options": [
       {
@@ -341,14 +342,15 @@
       "American Thoracic Society. Diagnosis and Detection of Sarcoidosis: An Official ATS Clinical Practice Guideline. Am J Respir Crit Care Med. 2020;201:e26–e51. https://doi.org/10.1164/rccm.202002-0251ST"
     ],
     "taxonomy": {
-      "subjectId": "gastrointestinal-hepatobiliary",
-      "subtopic": "Initial laboratory evaluation of distal symmetric polyneuropathy",
-      "difficulty": "moderate"
+      "subjectId": "respiratory-infectious",
+      "subtopic": "Sarcoidosis: Löfgren syndrome with bilateral hilar lymphadenopathy and erythema nodosum",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize the characteristic presentation of acute sarcoidosis (Löfgren syndrome) and distinguish it from pulmonary infection."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "gastrointestinal-hepatobiliary"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft"
@@ -754,14 +756,15 @@
     },
     "clinicalPearl": "For chronic idiopathic constipation without alarm features, consider gradual fiber supplementation when appropriate, adequate fluid intake, activity, and polyethylene glycol. Review constipating medications and secondary causes; investigate bleeding, anemia, weight loss, obstructive symptoms, or other alarm features rather than treating empirically alone.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "gastrointestinal-hepatobiliary",
       "subtopic": "Constipation management",
-      "difficulty": "moderate"
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for constipation management."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "gastrointestinal-hepatobiliary"
       }
     },
     "reviewStatus": "draft",
@@ -1289,14 +1292,15 @@
     },
     "clinicalPearl": "Paraphimosis is a urologic emergency. Prompt reduction is necessary; urgent specialist intervention may be needed if reduction is unsuccessful.",
     "taxonomy": {
-      "subjectId": "dermatology",
+      "subjectId": "renal-genitourinary",
       "subtopic": "Paraphimosis",
-      "difficulty": "moderate"
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for paraphimosis."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "dermatology"
+        "contentDomain": "renal-genitourinary"
       }
     },
     "reviewStatus": "draft",
@@ -2062,14 +2066,15 @@
     },
     "clinicalPearl": "If symptoms recur during progression, stop the activity, allow recovery, and reassess before advancing. Adolescents should follow age-appropriate concussion guidance.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
+      "subjectId": "neurology-psychiatry",
       "subtopic": "Return to sport after concussion",
-      "difficulty": "moderate"
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for return to sport after concussion."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "neurology-psychiatry"
       }
     },
     "reviewStatus": "draft",
