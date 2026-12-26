@@ -191,3 +191,20 @@ test("Barkley developmental and infant-thrush rationales are not contaminated by
   assert.doesNotMatch(thrush.rationale.correctAnswer, /POLST|Medicare/i);
   assert.match(thrush.clinicalPearl, /thrush/i);
 });
+
+test("Barkley repaired preoperational, urticaria, and conjunctivitis records have aligned teaching fields", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const preop = all.find(q => q.questionId === "BARKLEY-0302");
+  assert.equal(preop.options.find(o => o.id === preop.correctOptionId).text, "Preoperational");
+  assert.match(preop.rationale.correctAnswer, /preoperational stage/i);
+  assert.doesNotMatch(preop.rationale.correctAnswer, /nitroglycerin/i);
+  assert.match(preop.clinicalPearl, /animism/i);
+  const urticaria = all.find(q => q.questionId === "BARKLEY-0405");
+  assert.match(urticaria.topic, /urticaria/i);
+  assert.match(urticaria.clinicalPearl, /second-generation H1 antihistamine/i);
+  assert.doesNotMatch(urticaria.clinicalPearl, /tape sample|pinworm/i);
+  const conjunctivitis = all.find(q => q.questionId === "BARKLEY-0408");
+  assert.match(conjunctivitis.topic, /allergic conjunctivitis/i);
+  assert.match(conjunctivitis.taxonomy.subtopic, /allergic conjunctivitis/i);
+});
