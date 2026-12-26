@@ -188,24 +188,18 @@
       "clinicalPearl": "In acute liver failure, do not reflexively transfuse plasma just to normalize INR when there is no active bleeding; assess the whole hemostatic picture.",
       "references": [
         {
-          "title": "Management of Acute Liver Failure: Update 2011",
-          "organization": "American Association for the Study of Liver Diseases",
-          "year": 2011,
-          "url": "https://www.aasld.org/sites/default/files/2023-03/Acute%20Liver%20Failure%20Update2011.pdf"
-        },
-        {
-          "title": "Liver intensive care for the general intensivist",
-          "organization": "Association of Anaesthetists",
-          "year": 2022,
-          "url": "https://doi.org/10.1111/anae.15956"
+          "url": "https://doi.org/10.1002/hep.31646",
+          "title": "AASLD Position Paper: The Management of Acute Liver Failure",
+          "organization": "AASLD",
+          "year": 2023
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "Acute liver failure coagulopathy and procedural bleeding risk",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize acute liver failure coagulopathy and distinguish elevated INR from a direct measure of procedural bleeding risk.",
-        "learningObjective": "Assess procedural bleeding risk in acute liver failure without using INR normalization as a stand-alone transfusion target; integrate active bleeding, procedure risk, platelet count, fibrinogen, and the overall hemostatic picture."
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Assess bleeding risk in acute liver failure and avoid prophylactic plasma solely to normalize INR when there is no active bleeding or high-risk procedure."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -356,8 +350,8 @@
     {
       "questionId": "CCRN-ADULT-0192",
       "number": 192,
-      "title": "Immune thrombocytopenia with critical mucosal bleeding",
-      "stem": "A critically ill adult with newly diagnosed immune thrombocytopenia has a platelet count of 4,000/µL and persistent brisk oral mucosal bleeding with tachycardia and hypotension. There is no evidence of heparin exposure or thrombosis. Which treatment should the team anticipate urgently?",
+      "title": "Immune thrombocytopenia with life-threatening mucosal hemorrhage",
+      "stem": "A critically ill adult with newly diagnosed immune thrombocytopenia has a platelet count of 4,000/µL and persistent oral mucosal bleeding. There is no evidence of heparin exposure or thrombosis. Which treatment should the nurse anticipate?",
       "options": [
         {
           "id": "A",
@@ -365,7 +359,7 @@
         },
         {
           "id": "B",
-          "text": "Urgent combination therapy with high-dose IV corticosteroids, IVIG, and platelet transfusion for critical bleeding; add antifibrinolytic therapy as directed by the hematology team."
+          "text": "Urgent hematology-directed therapy with IVIG and corticosteroids; platelet transfusion may be added for life-threatening bleeding"
         },
         {
           "id": "C",
@@ -378,43 +372,37 @@
       ],
       "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Profound thrombocytopenia with ongoing mucosal hemorrhage and hemodynamic instability meets the clinical definition of critical bleeding. The 2026 emergency guideline recommends rapid combination treatment with high-dose corticosteroids, IVIG, and platelet transfusion; antifibrinolytic therapy and a thrombopoietin-receptor agonist may be added under specialist direction. Platelet transfusion is not routine for uncomplicated ITP, but it is appropriate in critical bleeding and should not be withheld solely because immune destruction may shorten the platelet response.",
+        "correctAnswer": "Severe immune thrombocytopenia with significant mucosal bleeding requires urgent treatment to raise the platelet count. IVIG and corticosteroids are commonly used for rapid immune modulation; platelet transfusion may be used as an adjunct for life-threatening or critical-site bleeding because transfused platelets may be rapidly destroyed. Obtain urgent hematology input and monitor bleeding.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Observation is unsafe in critical bleeding with hemodynamic compromise and a platelet count of 4,000/µL; immediate combination treatment is required."
+            "whyIncorrect": "Observation is not appropriate for active significant bleeding with profound thrombocytopenia; platelet transfusion is not routine but may be indicated for life-threatening hemorrhage."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Anticoagulation increases hemorrhagic risk and does not treat immune-mediated platelet destruction."
+            "whyIncorrect": "Anticoagulation increases bleeding risk and does not treat immune-mediated platelet destruction."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Warfarin does not treat ITP and would further impair hemostasis in a patient with life-threatening bleeding."
+            "whyIncorrect": "Warfarin does not treat ITP and would increase hemorrhagic risk in a patient with severe thrombocytopenia."
           }
         ]
       },
-      "clinicalPearl": "For critical ITP bleeding, rapidly combine high-dose corticosteroids, IVIG, and platelet transfusion; add specialist-directed hemostatic adjuncts as indicated.",
+      "clinicalPearl": "For ITP with life-threatening bleeding, combine rapid immune-directed therapy with platelet support when clinically indicated.",
       "references": [
         {
-          "title": "Updated international consensus report on the investigation and management of primary immune thrombocytopenia",
-          "organization": "International ITP Consensus Report Working Group",
-          "year": 2019,
-          "url": "https://doi.org/10.1182/bloodadvances.2019000812"
-        },
-        {
-          "title": "Guideline on the emergency management of critical bleeding in patients with immune thrombocytopenia",
-          "organization": "McMaster ITP Emergency Management Guideline Group",
-          "year": 2026,
-          "url": "https://doi.org/10.1182/bloodadvances.2025018818"
+          "url": "https://doi.org/10.1182/bloodadvances.2019000812",
+          "title": "American Society of Hematology 2019 Guidelines for Immune Thrombocytopenia",
+          "organization": "ASH",
+          "year": 2019
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Immune thrombocytopenia with critical mucosal bleeding",
+        "subtopic": "HIT with thrombosis",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize critical immune thrombocytopenia bleeding with hemodynamic compromise and coordinate rapid combination therapy with high-dose corticosteroids, IVIG, and platelet transfusion.",
-        "learningObjective": "Recognize critical bleeding in severe immune thrombocytopenia and prioritize rapid combination hemostatic therapy with high-dose IV corticosteroids, IVIG, and platelet transfusion, with specialist-directed adjuncts as indicated."
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Prioritize Immune thrombocytopenia with life-threatening mucosal hemorrhage by assessing airway, perfusion, bleeding severity, and evolving abdominal findings; initiate time-critical resuscitation and escalation, and prepare for definitive source control."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -480,8 +468,8 @@
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "Acute pancreatitis complicated by respiratory failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize evolving acute lung injury or ARDS in severe pancreatitis and balance respiratory support with repeated assessment of perfusion and fluid tolerance.",
-        "learningObjective": "Recognize respiratory deterioration in severe acute pancreatitis and prioritize assessment for acute lung injury or ARDS, escalation of oxygenation support, and repeated evaluation of fluid responsiveness and volume tolerance."
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Assess Severe acute pancreatitis with respiratory deterioration for sepsis, evolving organ dysfunction, and need for source control; trend perfusion and abdominal findings, initiate indicated time-critical therapy, and reassess response."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -537,24 +525,18 @@
       "clinicalPearl": "In suspected adrenal crisis, give parenteral hydrocortisone and fluids immediately; testing must not delay therapy.",
       "references": [
         {
-          "title": "European Society of Endocrinology and Endocrine Society Joint Clinical Guideline: Diagnosis and Therapy of Glucocorticoid-Induced Adrenal Insufficiency",
-          "organization": "European Society of Endocrinology and Endocrine Society",
-          "year": 2024,
-          "url": "https://doi.org/10.1210/clinem/dgae250"
-        },
-        {
-          "title": "Emergency Management of Acute Adrenal Insufficiency (Adrenal Crisis) in Adult Patients",
-          "organization": "Society for Endocrinology",
-          "year": 2016,
-          "url": "https://doi.org/10.1530/EC-16-0054"
+          "url": "https://doi.org/10.1210/jc.2015-1710",
+          "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+          "organization": "Endocrine Society",
+          "year": 2016
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
         "subtopic": "Adrenal crisis after glucocorticoid withdrawal",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize glucocorticoid-induced adrenal crisis after abrupt cessation and prioritize immediate parenteral hydrocortisone, isotonic fluid, and dextrose as indicated without delaying for testing.",
-        "learningObjective": "Recognize adrenal crisis after chronic glucocorticoid exposure or abrupt withdrawal and initiate immediate parenteral glucocorticoid replacement and fluid resuscitation, correcting hypoglycemia while avoiding delays for confirmatory testing."
+        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
+        "learningObjective": "Recognize endocrine decompensation in Acute adrenal crisis after chronic glucocorticoid exposure, trend hemodynamics, glucose, electrolytes, temperature, and neurologic status, and prioritize prescribed hormone replacement and supportive stabilization."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
