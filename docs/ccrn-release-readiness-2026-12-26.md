@@ -58,17 +58,22 @@ No merge, deployment, or protected-branch modification was performed. PR #21 rem
 - The final 36 questions and their current references were directly rechecked in the final pass.
 - Answer distribution: **150 each for A, B, C, and D**.
 - The bank preserves the 600-question target.
+- All 600 question records remain in draft review status and the runtime release loader rejects unverified CCRN items by default; this is an intentional release guard, not a test failure. Do not treat the bank as production learner content until the release verification status is explicitly cleared.
+- AACN's blueprint status note states that CCRN Adult exam administration remains suspended until further notice, with resumption anticipated toward the end of Q1 2027 subject to change. Do not advertise exam scheduling as currently available.
 
 ## Integrated validation
 
-Latest completed integrated CI: [run 51955578669](https://github.com/RancorHunter/PrepEd/actions/runs/51955578669)
+Latest completed integrated CI: [run 51958665097](https://github.com/RancorHunter/PrepEd/actions/runs/51958665097)
 
-- Run head: `4dde5301aee0b4f2cfb016e1d026a02260d2fe58`.
+- Run head: `81221ef9df6248aa94b67fe3d767f92720744f6d` (the exact branch head at report creation).
 - Workflow result: **success**.
 - Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
 - Passed checks included question-bank, reference, review-inventory and unit validation; username registration/password-auth checks without account creation; FNP/CMC objective-overlap artifact generation; Chromium and axe-core setup; local and production accessibility audits; browser regression; cross-certification/storage-failure smoke tests; and production-hosted acceptance smoke tests.
 - Skipped steps: **Wait for the live production application** and **Run production-hosted browser smoke tests**. The separate production-hosted acceptance smoke test step did pass; the two skipped steps are not counted as passes.
-- Test suite reported in the run: **195 passed, 0 failed**.
+- Test suite reported in the run: **197 passed, 0 failed**.
+- CCRN blueprint topic audit: **120 blueprint topics, 120 coverage rows, 120 adequately covered**.
+- Accessibility: six audited views (unauthenticated gate, learner home, active question, mobile active question, results, subject detail) reported **0 violations** in both local and production-targeted axe audits.
+- Browser and hosted-preview smoke steps passed, including CCRN mock assembly and cross-certification isolation.
 
 ### Current-head CI limitation
 
@@ -76,7 +81,7 @@ The latest branch head at report creation is `d6f6435754a060b9020dfb35c3d477a7e4
 
 ## Release blockers
 
-1. Run and inspect integrated CI against the exact current branch head.
+1. Verify the documentation-only follow-up CI run after this report update; the latest code/question-bank head already passed integrated CI.
 2. Continue monitoring the KDIGO AKI/AKD, HAP/VAP, severe TBI, CAP, catheter-infection, and ATA update watchlist; apply changes if final replacement guidance materially changes tested answers.
 3. Obtain the product owner's final release decision after the current-head validation gate passes.
 
