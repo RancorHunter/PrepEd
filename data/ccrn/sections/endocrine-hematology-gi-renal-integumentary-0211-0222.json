@@ -413,59 +413,59 @@
     {
       "questionId": "CCRN-ADULT-0217",
       "number": 217,
-      "title": "Citrate accumulation during CRRT",
-      "stem": "During regional citrate anticoagulation, a CRRT patient develops a rising total-to-ionized calcium ratio, metabolic acidosis, and increasing calcium infusion needs. What complication is likely?",
+      "title": "CRRT-associated hypothermia and thermal management",
+      "stem": "A patient receiving continuous renal replacement therapy for septic acute kidney injury develops a core temperature of 34.7°C, shivering, and a new increase in vasopressor requirement. The circuit is functioning and ultrafiltration is unchanged. Which action is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Citrate accumulation with impaired citrate metabolism."
+          "text": "Increase ultrafiltration to remove cold replacement fluid and restore temperature."
         },
         {
           "id": "B",
-          "text": "Citrate-related metabolic alkalosis with falling calcium needs"
+          "text": "Assess the temperature trend and circuit warming, initiate approved external warming, and notify the CRRT team while reassessing hemodynamics."
         },
         {
           "id": "C",
-          "text": "Heparin-induced thrombocytopenia"
+          "text": "Administer an antipyretic to suppress shivering and reduce metabolic demand."
         },
         {
           "id": "D",
-          "text": "Expected finding requiring no action"
+          "text": "Permanently discontinue CRRT because hypothermia proves that the circuit has failed."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "A rising total/ionized calcium ratio, escalating calcium requirements, and acidosis during citrate anticoagulation suggest accumulation, especially with impaired hepatic metabolism or poor perfusion. Reassess citrate delivery and follow protocol.",
+        "correctAnswer": "Extracorporeal circulation and unwarmed fluids can cause clinically significant heat loss during CRRT. Confirm the core temperature, assess the device's warming system, use approved external warming, notify the CRRT team, and reassess hemodynamic status and other contributors to hypothermia.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "Accumulation is associated with impaired metabolism and acidosis; effective citrate metabolism can instead contribute to alkalosis."
+            "optionId": "A",
+            "whyIncorrect": "Increasing ultrafiltration does not correct heat loss and may worsen intravascular volume depletion and hypotension."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "HIT does not explain the characteristic calcium ratio and acid-base pattern."
+            "whyIncorrect": "An antipyretic does not treat extracorporeal heat loss and may obscure assessment; manage the temperature and evaluate the cause."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "This trend indicates a potentially serious complication requiring reassessment."
+            "whyIncorrect": "Hypothermia is a recognized CRRT complication, not proof of circuit failure; treatment and device assessment should be coordinated rather than reflexively abandoning needed renal support."
           }
         ]
       },
-      "clinicalPearl": "Rising calcium ratio plus acidosis and escalating calcium replacement during citrate CRRT suggests accumulation.",
+      "clinicalPearl": "CRRT can cause substantial heat loss; monitor core temperature and use approved warming strategies when hypothermia develops.",
       "references": [
         {
-          "url": "https://doi.org/10.1186/s13054-023-04408-5",
-          "title": "Regional Citrate Anticoagulation for CRRT: Current Evidence and Practical Considerations",
-          "organization": "Critical Care",
-          "year": 2023
+          "title": "Complications Associated with Continuous RRT",
+          "organization": "Kidney360",
+          "year": 2022,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9717642/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "Citrate accumulation during CRRT",
+        "subtopic": "CRRT-associated hypothermia and thermal management",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize cues, analyze clinical data, prioritize hypotheses, and respond to acute clinical deterioration.",
-        "learningObjective": "Recognize citrate accumulation during crrt and prioritize safe, evidence-based nursing interventions in adult critical care."
+        "clinicalJudgment": "Identify temperature deterioration during extracorporeal therapy and select appropriate warming and escalation.",
+        "learningObjective": "Recognize extracorporeal heat loss during CRRT and prioritize safe temperature management and hemodynamic reassessment."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
