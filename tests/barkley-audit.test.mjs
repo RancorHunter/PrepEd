@@ -32,7 +32,7 @@ test("Barkley questions 1–541 preserve source answer keys except explicitly ev
     "BARKLEY-0013": {
       sourceAnswer: "A",
       correctedAnswer: "C",
-      basis: "The AHA 2024 cardiac-rehabilitation update explicitly classifies cardiac rehabilitation as a medically supervised secondary-prevention program; the previous key classified it as tertiary prevention."
+      basis: "The AHA's 2024 cardiac-rehabilitation update explicitly classifies cardiac rehabilitation as a medically supervised secondary-prevention program."
     }
   };
   const all=[];
