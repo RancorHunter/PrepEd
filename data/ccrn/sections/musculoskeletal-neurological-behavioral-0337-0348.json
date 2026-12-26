@@ -62,8 +62,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Spinal surgery and acute postoperative neurologic deterioration",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize new postoperative spinal cord dysfunction, prevent secondary injury, and coordinate urgent surgical reassessment.",
-        "learningObjective": "Recognize neurologic deterioration after spinal surgery, maintain prescribed spinal alignment and precautions, and promptly escalate possible cord compression or postoperative complication."
+        "clinicalJudgment": "Prevent secondary cord injury after new deficits during cervical-spine transfer",
+        "learningObjective": "Maintain prescribed neutral alignment, stop unnecessary movement, perform a focused neurologic assessment, and urgently notify the spine surgery team for new postoperative deficits."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -119,18 +119,18 @@
       "clinicalPearl": "Withhold oral food, fluids, and medications until swallowing safety is screened.",
       "references": [
         {
-          "title": "Guidelines for the Early Management of Patients With Acute Ischemic Stroke: 2019 Update",
-          "organization": "AHA/ASA",
-          "year": 2019,
-          "url": "https://doi.org/10.1161/STR.0000000000000211"
+          "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "organization": "American Heart Association and American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000513"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "dysphagia screening after acute stroke",
         "difficulty": "moderate",
-        "clinicalJudgment": "Dysphagia screening after acute stroke: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Evaluate Dysphagia screening after acute stroke by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Prevent aspiration by screening swallowing before oral intake after stroke",
+        "learningObjective": "Keep the patient NPO until a trained clinician completes a validated bedside swallow screen; failed or incomplete screening requires further assessment before food, liquids, or oral medications."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -196,8 +196,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "icp rise during repositioning",
         "difficulty": "hard",
-        "clinicalJudgment": "ICP rise during repositioning: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Evaluate ICP rise during repositioning by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Respond to repositioning-associated ICP elevation",
+        "learningObjective": "Pause the provoking maneuver, restore neutral head alignment and venous drainage, reassess oxygenation and hemodynamics, and follow the neurocritical-care plan for sustained ICP elevation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -212,45 +212,45 @@
     {
       "questionId": "CCRN-ADULT-0340",
       "number": 340,
-      "title": "Possible nonconvulsive status after convulsions stop",
-      "stem": "After treatment for generalized convulsive status, a patient has no visible convulsions but remains unresponsive with subtle facial twitching. What should the nurse anticipate?",
+      "title": "Treat electrographic status epilepticus after motor activity stops",
+      "stem": "A patient treated for convulsive status is now motionless, but continuous EEG demonstrates ongoing electrographic seizures despite the absence of visible convulsions. What should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Stop neurologic monitoring because the seizure ended"
+          "text": "Stop antiseizure therapy because the motor activity has ended."
         },
         {
           "id": "B",
-          "text": "Give oral fluids to stimulate awakening"
+          "text": "Continue to treat the electrographic seizures and escalate specialist-directed antiseizure or anesthetic therapy according to EEG response."
         },
         {
           "id": "C",
-          "text": "Wait until the patient is fully awake"
+          "text": "Remove EEG leads and wait for spontaneous awakening."
         },
         {
           "id": "D",
-          "text": "Urgent EEG assessment for ongoing nonconvulsive seizure activity"
+          "text": "Give oral fluids to stimulate a return to baseline."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Persistent impaired consciousness may reflect postictal suppression, medication effect, or ongoing nonconvulsive seizures. Urgent or continuous EEG can identify electrographic activity while airway, ventilation, and hemodynamic support continue.",
+        "correctAnswer": "Electrographic seizures can continue after visible convulsions stop. Treatment should be guided by EEG and specialist-directed status-epilepticus protocols, with continued airway, ventilation, and hemodynamic support. The goal is seizure control, not simply disappearance of motor activity.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Absence of visible convulsions does not exclude electrographic seizures."
-          },
-          {
-            "optionId": "B",
-            "whyIncorrect": "Oral intake is unsafe in an unresponsive patient and does not establish the cause."
+            "whyIncorrect": "Absence of motor activity does not mean seizure activity has stopped when EEG confirms ongoing electrographic seizures."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Waiting may delay recognition and treatment of nonconvulsive status."
+            "whyIncorrect": "Removing EEG monitoring eliminates the means of assessing ongoing seizure activity and delays treatment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Oral intake is unsafe in an unresponsive patient and does not treat electrographic seizures."
           }
         ]
       },
-      "clinicalPearl": "Failure to regain consciousness after convulsive status warrants evaluation for nonconvulsive seizures, often with EEG.",
+      "clinicalPearl": "When continuous EEG confirms ongoing seizures after convulsions stop, continue EEG-guided treatment; visible motor activity is not a reliable endpoint.",
       "references": [
         {
           "title": "Emergency Neurological Life Support (ENLS): Status Epilepticus Protocol, Version 6.0",
@@ -263,8 +263,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "possible nonconvulsive status after convulsions stop",
         "difficulty": "hard",
-        "clinicalJudgment": "Possible nonconvulsive status after convulsions stop: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Manage Possible nonconvulsive status after convulsions stop by protecting ventilation and circulation, escalating time-sensitive antiseizure treatment, and reassessing seizure cessation and neurologic recovery."
+        "clinicalJudgment": "Treat electrographic seizures confirmed after convulsions stop",
+        "learningObjective": "When EEG confirms ongoing electrographic seizures despite cessation of motor activity, continue and escalate specialist-directed antiseizure treatment according to EEG response rather than assuming the seizure has resolved."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -320,18 +320,18 @@
       "clinicalPearl": "New acute inattention warrants evaluation for delirium and its precipitating cause.",
       "references": [
         {
-          "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
-          "organization": "SCCM",
-          "year": 2018,
-          "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          "title": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "delirium with reversible physiologic precipitants",
         "difficulty": "moderate",
-        "clinicalJudgment": "Delirium with reversible physiologic precipitants: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Differentiate Delirium with reversible physiologic precipitants from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Treat delirium by correcting reversible physiologic precipitants",
+        "learningObjective": "Assess acute inattention for hypoxemia, urinary retention, infection, pain, medication effects, and metabolic disturbance; address causes and use nonpharmacologic safety measures."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -397,8 +397,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "alcohol withdrawal with autonomic instability",
         "difficulty": "hard",
-        "clinicalJudgment": "Alcohol withdrawal with autonomic instability: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Recognize progression of Alcohol withdrawal with autonomic instability, use a validated symptom assessment when appropriate, institute seizure and injury precautions, and escalate protocol-directed treatment while monitoring response."
+        "clinicalJudgment": "Treat alcohol withdrawal with escalating autonomic instability",
+        "learningObjective": "Recognize progressive alcohol withdrawal and initiate prescribed benzodiazepine-based treatment with frequent severity assessment, seizure precautions, thiamine, and cardiorespiratory monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -454,18 +454,18 @@
       "clinicalPearl": "Take expressions of wanting to die seriously: ask directly, maintain safety, and escalate.",
       "references": [
         {
-          "title": "Suicide Prevention",
-          "organization": "National Institute of Mental Health",
-          "year": 2024,
-          "url": "https://www.nimh.nih.gov/health/topics/suicide-prevention"
+          "title": "National Performance Goal #8: Reducing the Risk for Suicide",
+          "organization": "The Joint Commission",
+          "year": 2025,
+          "url": "https://www.jointcommission.org/en-us/standards/national-performance-goals/reducing-the-risk-for-suicide"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "suicidal ideation during critical illness recovery",
         "difficulty": "hard",
-        "clinicalJudgment": "Suicidal ideation during critical illness recovery: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Respond to Suicidal ideation during critical illness recovery with immediate safety assessment, therapeutic communication, respect for patient autonomy, and timely interdisciplinary or ethics escalation as indicated."
+        "clinicalJudgment": "Assess passive suicidal ideation during critical illness recovery",
+        "learningObjective": "Treat a wish to die or passive death statement as requiring direct compassionate assessment of ideation, plan, intent, and access to means, appropriate observation, and urgent evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -480,45 +480,45 @@
     {
       "questionId": "CCRN-ADULT-0344",
       "number": 344,
-      "title": "Decision-making capacity during acute confusion",
-      "stem": "A septic patient with fluctuating attention refuses time-sensitive treatment but cannot explain the treatment or consequences. What should the nurse do?",
+      "title": "Respect informed refusal when capacity is retained during delirium",
+      "stem": "A septic patient has fluctuating attention but, during a lucid interval, consistently refuses a proposed invasive procedure. The patient accurately explains the procedure, its likely benefits and risks, the consequences of refusal, and the available alternatives. What is the most appropriate nursing response?",
       "options": [
         {
           "id": "A",
-          "text": "Assume capacity because a preference was stated"
+          "text": "Assume delirium automatically removes capacity and ask the family to consent."
         },
         {
           "id": "B",
-          "text": "Ask family to sign without verifying authority"
+          "text": "Respect the patient's informed refusal, promptly notify the treating clinician, explore concerns, and document the discussion and reassessment."
         },
         {
           "id": "C",
-          "text": "Proceed without notifying the clinician"
+          "text": "Proceed because the procedure is medically recommended."
         },
         {
           "id": "D",
-          "text": "Communicate observed deficits and promptly involve the treating team for decision-specific capacity assessment and appropriate consent process"
+          "text": "Ask another family member to override the patient's decision."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Capacity is decision-specific and may fluctuate with delirium. Communicate observed deficits and urgency to the treating team for timely assessment, following applicable emergency, consent, and surrogate-decision policies.",
+        "correctAnswer": "Capacity is decision-specific and may fluctuate. A patient who can understand, appreciate, reason about the decision, and communicate a consistent choice may retain capacity for that decision despite delirium. Respect informed refusal, communicate promptly with the treating clinician, reassess if cognition changes, and follow applicable emergency and institutional processes.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "A stated preference alone does not establish understanding, appreciation, or reasoning."
-          },
-          {
-            "optionId": "B",
-            "whyIncorrect": "Family members do not automatically have authority; legal surrogate status must be established."
+            "whyIncorrect": "Delirium does not automatically eliminate capacity, and family cannot automatically replace a capable patient's decision."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Treatment over objection requires appropriate clinical and legal processes except in narrowly defined emergencies."
+            "whyIncorrect": "A recommended intervention does not authorize treatment over a capable patient's informed refusal outside recognized emergency exceptions."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A family member cannot override the decision of a patient who retains decision-specific capacity."
           }
         ]
       },
-      "clinicalPearl": "Capacity is specific to the decision and time; disagreement alone does not establish incapacity.",
+      "clinicalPearl": "Capacity is decision-specific and time-specific. Delirium alone does not equal incapacity; a capable patient's informed refusal must be respected.",
       "references": [
         {
           "title": "AMA Code of Medical Ethics: Decisions for Adult Patients Who Lack Capacity",
@@ -531,8 +531,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "decision-making capacity during acute confusion",
         "difficulty": "hard",
-        "clinicalJudgment": "Decision-making capacity during acute confusion: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Differentiate Decision-making capacity during acute confusion from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Respect informed refusal when decision-making capacity is retained",
+        "learningObjective": "Recognize that delirium does not automatically remove capacity; when the patient demonstrates understanding, appreciation, reasoning, and a consistent choice, respect the refusal, notify the treating clinician, explore concerns, and document the discussion."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -588,18 +588,18 @@
       "clinicalPearl": "Sudden behavior change may be a physiologic alarm; assess airway and oxygenation before labeling it behavioral.",
       "references": [
         {
-          "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
-          "organization": "SCCM",
-          "year": 2018,
-          "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          "title": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "acute agitation as a sign of hypoxemia",
         "difficulty": "moderate",
-        "clinicalJudgment": "Acute agitation as a sign of hypoxemia: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Differentiate Acute agitation as a sign of hypoxemia from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Treat abrupt agitation in a ventilated patient as possible respiratory failure",
+        "learningObjective": "Assess airway, ventilator connection/function, oxygenation, and other physiologic causes immediately when agitation coincides with falling saturation and increased work of breathing; do not sedate before correcting the cause."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -655,18 +655,18 @@
       "clinicalPearl": "Neglect requires scanning strategies, limb protection, and supervised mobility.",
       "references": [
         {
-          "title": "Guidelines for Adult Stroke Rehabilitation and Recovery",
-          "organization": "AHA/ASA",
-          "year": 2016,
-          "url": "https://doi.org/10.1161/STR.0000000000000098"
+          "title": "2026 Guideline for Adult Stroke Rehabilitation and Recovery",
+          "organization": "American Heart Association and American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000536"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "poststroke unilateral neglect and injury prevention",
         "difficulty": "moderate",
-        "clinicalJudgment": "Poststroke unilateral neglect and injury prevention: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Evaluate Poststroke unilateral neglect and injury prevention by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Prevent injury from poststroke unilateral neglect",
+        "learningObjective": "Use structured visual scanning and cueing, protect the affected extremity, and supervise mobility and transfers while distinguishing neglect from visual-field loss."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -732,8 +732,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "hypotension after acute spinal cord injury",
         "difficulty": "hard",
-        "clinicalJudgment": "Hypotension after acute spinal cord injury: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Assess Hypotension after acute spinal cord injury for evolving motor, bulbar, respiratory, and autonomic compromise; prioritize airway and hemodynamic support and urgent escalation of new deficits."
+        "clinicalJudgment": "Restore spinal-cord perfusion during hypotension after acute SCI",
+        "learningObjective": "Escalate new neurologic decline and MAP below the prescribed spinal-cord perfusion target, assess for hemorrhage and other causes, and implement individualized protocol-directed hemodynamic support."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -790,7 +790,7 @@
       "references": [
         {
           "title": "Appendix A: Type and Duration of Precautions Recommended for Selected Infections and Conditions",
-          "organization": "CDC",
+          "organization": "Centers for Disease Control and Prevention",
           "year": 2024,
           "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/appendix-a-type-duration.html"
         },
@@ -805,8 +805,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "droplet precautions for suspected meningococcal disease",
         "difficulty": "moderate",
-        "clinicalJudgment": "Droplet precautions for suspected meningococcal disease: recognize deterioration and select a safe, evidence-informed nursing response.",
-        "learningObjective": "Recognize Droplet precautions for suspected meningococcal disease, initiate indicated transmission-based precautions promptly, obtain time-critical evaluation and treatment, and monitor neurologic and hemodynamic status."
+        "clinicalJudgment": "Initiate droplet precautions immediately for suspected meningococcal disease",
+        "learningObjective": "Start droplet plus standard precautions at suspicion, without waiting for culture confirmation, while urgent antimicrobial treatment and sepsis stabilization proceed."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {

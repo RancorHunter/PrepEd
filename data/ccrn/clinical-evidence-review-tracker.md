@@ -12,8 +12,8 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **420 / 600**
-- Pending evidence review: **180 / 600**
+- Evidence-reviewed: **444 / 600**
+- Pending evidence review: **156 / 600**
 - Stem or answer-key changes in this pass: **0**; question-specific clinical-judgment and learning-objective metadata refined for questions 261–276 and 386–395, 397–408; question 388 terminology modernized to current high-risk PE classification.
 - Reference improvements in this pass: updated questions 409, 419, 424, and 432 to 2026 Surviving Sepsis Campaign guidance; updated 413 to the 2019 consensus TRALI definition; refreshed 420 to SCCM 2025 heat-stroke guidance; added KDIGO 2026 AKI/AKD public-review draft context to 418; corrected methanol/salicylate reference destinations for 427 and 428. Question 429 rationale was refined to avoid overstating a universal adult hypernatremia correction rate.
 - All questions remain draft; this tracker is not release approval.
@@ -346,30 +346,30 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0322 | Evidence-reviewed — SCCM 2025 focused PADIS update supports validated pain/agitation assessment; supported communication and symptom assessment should precede sedation when feasible. |
 | CCRN-ADULT-0323 | Evidence-reviewed — ANA 2025 Code of Ethics for Nurses updates the 2015 code and supports advocacy, accountability, patient dignity, and interprofessional ethical escalation. |
 | CCRN-ADULT-0324 | Evidence-reviewed — AARC 2022 oxygen guideline supports prompt assessment and treatment of documented hypoxemia; psychiatric history must not overshadow objective respiratory compromise. |
-| CCRN-ADULT-0325 | Pending evidence review |
-| CCRN-ADULT-0326 | Pending evidence review |
-| CCRN-ADULT-0327 | Pending evidence review |
-| CCRN-ADULT-0328 | Pending evidence review |
-| CCRN-ADULT-0329 | Pending evidence review |
-| CCRN-ADULT-0330 | Pending evidence review |
-| CCRN-ADULT-0331 | Pending evidence review |
-| CCRN-ADULT-0332 | Pending evidence review |
-| CCRN-ADULT-0333 | Pending evidence review |
-| CCRN-ADULT-0334 | Pending evidence review |
-| CCRN-ADULT-0335 | Pending evidence review |
-| CCRN-ADULT-0336 | Pending evidence review |
-| CCRN-ADULT-0337 | Pending evidence review |
-| CCRN-ADULT-0338 | Pending evidence review |
-| CCRN-ADULT-0339 | Pending evidence review |
-| CCRN-ADULT-0340 | Pending evidence review |
-| CCRN-ADULT-0341 | Pending evidence review |
-| CCRN-ADULT-0342 | Pending evidence review |
-| CCRN-ADULT-0343 | Pending evidence review |
-| CCRN-ADULT-0344 | Pending evidence review |
-| CCRN-ADULT-0345 | Pending evidence review |
-| CCRN-ADULT-0346 | Pending evidence review |
-| CCRN-ADULT-0347 | Pending evidence review |
-| CCRN-ADULT-0348 | Pending evidence review |
+| CCRN-ADULT-0325 | Evidence-reviewed — 2026 AAST PICS consensus supports recognition and follow-up for psychological symptoms after critical illness; older 2012 framework replaced. |
+| CCRN-ADULT-0326 | Evidence-reviewed — 2022 AHA/ASA ICH guideline remains the latest finalized guideline cited; acute neurologic deterioration with pupillary asymmetry requires emergency stabilization and evaluation. |
+| CCRN-ADULT-0327 | Evidence-reviewed — 2021 autonomic-dysreflexia guideline supports continued upright positioning, prompt catheter obstruction relief, BP monitoring, and protocol-directed short-acting antihypertensive if hypertension persists; item revised to test trigger removal after initial positioning. |
+| CCRN-ADULT-0328 | Evidence-reviewed — ENLS 2024 and ESETT evidence support second-line IV antiseizure therapy after benzodiazepine failure; item revised to assess agent selection in hypotension, hepatic dysfunction, and thrombocytopenia. |
+| CCRN-ADULT-0329 | Evidence-reviewed — 2021 myasthenia consensus supports differentiating disease exacerbation from medication toxicity; item revised to test the cholinergic excess pattern after pyridostigmine escalation. |
+| CCRN-ADULT-0330 | Evidence-reviewed — ACNS continuous EEG consensus supports urgent EEG for persistent impaired consciousness and subtle movements after convulsive status; current cEEG consensus remains cited. |
+| CCRN-ADULT-0331 | Evidence-reviewed — 2022 ACC/AHA aortic-disease guideline supports spinal-cord perfusion rescue after thoracoabdominal repair; urgent BP optimization and CSF drainage assessment are protocol-directed. |
+| CCRN-ADULT-0332 | Evidence-reviewed — 2025 ASAM benzodiazepine tapering guideline supports avoiding abrupt discontinuation after chronic high-dose exposure and using an individualized supervised taper/withdrawal plan. |
+| CCRN-ADULT-0333 | Evidence-reviewed — 2016 Society for Endocrinology emergency guidance remains the cited specialist guidance for pituitary apoplexy; suspected acute adrenal insufficiency warrants prompt glucocorticoid treatment. |
+| CCRN-ADULT-0334 | Evidence-reviewed — SCCM 2025 focused PADIS update supports circadian/sleep promotion, reduced nighttime disruption, and multicomponent delirium prevention. |
+| CCRN-ADULT-0335 | Evidence-reviewed — AMA informed-consent ethics guidance supports decision-specific capacity assessment; delirium does not automatically eliminate capacity and surrogate authority must be verified. |
+| CCRN-ADULT-0336 | Evidence-reviewed — 2026 AHA/ASA stroke rehabilitation guideline supports individualized communication assessment and rehabilitation; expressive aphasia does not imply absent comprehension or capacity. |
+| CCRN-ADULT-0337 | Evidence-reviewed — 2024 AO Spine/Praxis acute SCI guideline supports maintaining prescribed alignment and urgent escalation of new postoperative neurologic deficits. |
+| CCRN-ADULT-0338 | Evidence-reviewed — 2026 AHA/ASA acute ischemic stroke guideline recommends bedside swallow screening before any liquid or food intake; the 2019 reference was superseded. |
+| CCRN-ADULT-0339 | Evidence-reviewed — Brain Trauma Foundation severe-TBI guideline supports pausing maneuvers that elevate ICP, optimizing alignment/venous drainage, and reassessing oxygenation and perfusion. |
+| CCRN-ADULT-0340 | Evidence-reviewed — ENLS 2024 and ACNS cEEG guidance support EEG-guided treatment of electrographic seizures after motor activity stops; item revised to distinguish treatment of confirmed seizures from diagnostic EEG ordering. |
+| CCRN-ADULT-0341 | Evidence-reviewed — SCCM 2025 focused PADIS update supports identifying and treating reversible physiologic delirium precipitants rather than reflexive restraint or sedation. |
+| CCRN-ADULT-0342 | Evidence-reviewed — 2020 ASAM alcohol-withdrawal guideline supports benzodiazepine-based treatment, repeated severity assessment, and seizure/safety precautions. |
+| CCRN-ADULT-0343 | Evidence-reviewed — 2025 Joint Commission suicide-risk standards support direct assessment, risk documentation, observation/mitigation, and urgent evaluation for passive death wishes as well as active intent. |
+| CCRN-ADULT-0344 | Evidence-reviewed — AMA capacity/consent ethics guidance supports respecting informed refusal when decision-specific capacity is retained; item revised to distinguish retained capacity from assessment referral in 0335. |
+| CCRN-ADULT-0345 | Evidence-reviewed — SCCM 2025 focused PADIS update supports assessing hypoxemia and other physiologic causes before sedation for abrupt agitation in ventilated patients. |
+| CCRN-ADULT-0346 | Evidence-reviewed — 2026 AHA/ASA stroke rehabilitation guideline supports assessment and treatment of spatial neglect, including visual scanning/cueing and individualized safety strategies. |
+| CCRN-ADULT-0347 | Evidence-reviewed — 2024 AO Spine/Praxis acute SCI guideline supports urgent correction of hypotension and protocol-directed hemodynamic management to reduce secondary cord injury. |
+| CCRN-ADULT-0348 | Evidence-reviewed — CDC 2024 isolation-precaution guidance supports immediate droplet plus standard precautions for suspected meningococcal disease without waiting for culture confirmation. |
 | CCRN-ADULT-0349 | Pending evidence review |
 | CCRN-ADULT-0350 | Pending evidence review |
 | CCRN-ADULT-0351 | Pending evidence review |

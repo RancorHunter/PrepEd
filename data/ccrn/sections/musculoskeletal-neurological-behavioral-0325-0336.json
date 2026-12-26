@@ -52,18 +52,18 @@
       "clinicalPearl": "Trauma-related symptoms can persist after ICU discharge; validate, assess, and connect patients with recovery resources.",
       "references": [
         {
-          "title": "A framework for the development and implementation of the post-intensive care syndrome",
-          "organization": "Critical Care Medicine",
-          "year": 2012,
-          "url": "https://doi.org/10.1097/CCM.0b013e318232da77"
+          "title": "Post-intensive Care Syndrome (PICS): an AAST Critical Care Committee Consensus Guideline",
+          "organization": "American Association for the Surgery of Trauma",
+          "year": 2026,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13052813/"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "post-intensive care trauma symptoms",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize trauma-related symptoms after critical illness and provide supportive care and follow-up.",
-        "learningObjective": "Respond to Post-traumatic stress symptoms after critical illness with immediate safety assessment, therapeutic communication, respect for patient autonomy, and timely interdisciplinary or ethics escalation as indicated."
+        "clinicalJudgment": "Recognize post-traumatic stress symptoms after critical illness",
+        "learningObjective": "Recognize intrusive memories, hyperarousal, avoidance, and sleep disturbance after ICU care; validate symptoms, assess safety and function, and coordinate psychological support and post-ICU follow-up."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -129,8 +129,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "intracerebral hemorrhage neurologic deterioration",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize worsening intracranial pathology and initiate urgent escalation and stabilization.",
-        "learningObjective": "Evaluate Intracerebral hemorrhage with acute neurologic worsening by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Recognize acute neurologic deterioration after intracerebral hemorrhage",
+        "learningObjective": "Treat declining consciousness, vomiting, and pupillary asymmetry after ICH as possible expansion, edema, hydrocephalus, or herniation and urgently escalate airway, neurologic, and hemodynamic stabilization."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -145,45 +145,45 @@
     {
       "questionId": "CCRN-ADULT-0327",
       "number": 327,
-      "title": "Autonomic dysreflexia triggered by bladder distention",
-      "stem": "A patient with a chronic spinal cord injury at T4 develops a sudden severe headache, flushing and sweating above the injury, bradycardia, and blood pressure of 218/106 mm Hg. What should the nurse do first?",
+      "title": "Autonomic dysreflexia: relieve persistent bladder trigger",
+      "stem": "A patient with a T4 spinal cord injury develops autonomic dysreflexia. The nurse has already sat the patient upright and loosened restrictive clothing. Blood pressure remains 204/108 mm Hg, and the urinary catheter tubing is kinked with a distended bladder. What should the nurse do next?",
       "options": [
         {
           "id": "A",
-          "text": "Sit the patient upright, loosen restrictive clothing, and rapidly assess for bladder distention or another noxious trigger"
+          "text": "Lay the patient flat and wait for the blood pressure to fall."
         },
         {
           "id": "B",
-          "text": "Lay the patient flat and elevate the legs"
+          "text": "Restore unobstructed catheter drainage according to protocol while keeping the patient upright and monitoring blood pressure."
         },
         {
           "id": "C",
-          "text": "Administer a scheduled antihypertensive without assessing for triggers"
+          "text": "Encourage repeated Valsalva maneuvers to lower the blood pressure."
         },
         {
           "id": "D",
-          "text": "Encourage the patient to bear down to lower blood pressure"
+          "text": "Give a long-acting oral antihypertensive before correcting the bladder trigger."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "This is classic autonomic dysreflexia in a patient with a lesion above T6. Sit the patient upright to reduce blood pressure, loosen constrictive items, monitor vital signs frequently, and promptly identify and remove the trigger, commonly a blocked catheter or bladder distention. Follow emergency protocol for persistent severe hypertension.",
+        "correctAnswer": "Bladder distention is a common trigger of autonomic dysreflexia. After positioning upright and loosening constriction, promptly inspect the catheter system, remove kinks, and restore drainage according to protocol while monitoring blood pressure. If severe hypertension persists after trigger management, follow the prescribed short-acting antihypertensive protocol.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Supine positioning can worsen hypertension and increase risk of complications."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Medication may be required if hypertension persists, but positioning and trigger removal are immediate priorities."
+            "whyIncorrect": "Valsalva increases autonomic stimulation and does not relieve the distended bladder."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Straining can increase autonomic stimulation and does not relieve the likely trigger."
+            "whyIncorrect": "A long-acting oral drug is not the immediate response; relieve the trigger and use protocol-directed short-acting treatment if hypertension persists."
           }
         ]
       },
-      "clinicalPearl": "In spinal cord injury at or above T6, sudden hypertension with headache and flushing should prompt immediate autonomic dysreflexia management.",
+      "clinicalPearl": "For autonomic dysreflexia, sit upright, loosen constriction, check the bladder/catheter first, remove the trigger, and monitor BP frequently. Persistent severe hypertension may require a short-acting agent per protocol.",
       "references": [
         {
           "title": "Consortium for Spinal Cord Medicine Clinical Practice Guideline: Management of Autonomic Dysreflexia",
@@ -196,8 +196,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "autonomic dysreflexia acute response",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize autonomic dysreflexia and prioritize positioning, trigger identification, and blood-pressure monitoring.",
-        "learningObjective": "Assess Autonomic dysreflexia triggered by bladder distention for evolving motor, bulbar, respiratory, and autonomic compromise; prioritize airway and hemodynamic support and urgent escalation of new deficits."
+        "clinicalJudgment": "Relieve the precipitating bladder obstruction during autonomic dysreflexia",
+        "learningObjective": "After initial upright positioning and loosening constriction, identify a kinked or obstructed urinary catheter as a trigger and restore drainage per protocol while continuously monitoring severe hypertension."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -212,45 +212,45 @@
     {
       "questionId": "CCRN-ADULT-0328",
       "number": 328,
-      "title": "Refractory status epilepticus after initial benzodiazepine",
-      "stem": "A patient continues to have generalized convulsive activity despite an appropriately dosed initial benzodiazepine. What intervention should the nurse anticipate next?",
+      "title": "Second-line antiseizure selection in hemodynamically unstable status epilepticus",
+      "stem": "A patient continues to convulse despite an adequate IV lorazepam dose. The patient is hypotensive on vasopressor support, has marked hepatic dysfunction, and has thrombocytopenia. Which second-line IV antiseizure medication is a reasonable choice to anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Withhold further treatment until an EEG can be obtained"
+          "text": "Fosphenytoin, because it has no hemodynamic effects."
         },
         {
           "id": "B",
-          "text": "Administer oral antiseizure medication while the patient is convulsing"
+          "text": "Valproate, because it is preferred in severe hepatic dysfunction and thrombocytopenia."
         },
         {
           "id": "C",
-          "text": "Restrain the extremities to prevent injury and observe"
+          "text": "Levetiracetam, because it has relatively few acute hemodynamic effects and avoids the hepatic and platelet concerns of valproate."
         },
         {
           "id": "D",
-          "text": "Prompt administration of an appropriate second-line antiseizure medication while supporting airway and cardiorespiratory function"
+          "text": "Oral carbamazepine, because oral administration is preferred during active convulsions."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Ongoing convulsive activity after adequate benzodiazepine treatment requires rapid escalation to a second-line antiseizure medication, such as levetiracetam, fosphenytoin, or valproate according to patient factors and protocol. Support oxygenation, ventilation, circulation, glucose assessment, and prepare for further escalation if seizures persist.",
+        "correctAnswer": "Levetiracetam is an evidence-supported second-line option after benzodiazepines and is often useful when hypotension, arrhythmia risk, hepatic dysfunction, or thrombocytopenia make fosphenytoin or valproate less suitable. Dose adjustment may be needed in renal dysfunction. Continue airway and cardiorespiratory support.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "EEG should be obtained as soon as practical, but treatment of persistent convulsive status must not be delayed."
+            "whyIncorrect": "Fosphenytoin can cause hypotension and dysrhythmias, particularly with rapid IV administration, so it is less attractive in a patient already requiring vasopressors."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Oral medication is unsafe during active convulsions because of aspiration risk and unreliable administration."
+            "whyIncorrect": "Valproate is generally avoided in significant hepatic dysfunction and may worsen thrombocytopenia."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Physical restraint does not stop seizure activity and can cause injury; protect from hazards and support airway and circulation."
+            "optionId": "D",
+            "whyIncorrect": "Oral medication is unsafe and unreliable during active convulsions and does not provide rapid second-line treatment."
           }
         ]
       },
-      "clinicalPearl": "Treat convulsive status promptly; after benzodiazepine failure, give protocol-directed second-line antiseizure therapy.",
+      "clinicalPearl": "Second-line status agents have similar overall efficacy, so patient factors matter: levetiracetam is often favored when hypotension, arrhythmia risk, hepatic dysfunction, or thrombocytopenia limit alternatives.",
       "references": [
         {
           "title": "Emergency Neurological Life Support (ENLS): Status Epilepticus Protocol, Version 6.0",
@@ -263,8 +263,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "refractory convulsive status epilepticus",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize persistent status and initiate second-line therapy with airway and circulatory support.",
-        "learningObjective": "Manage Refractory status epilepticus after initial benzodiazepine by protecting ventilation and circulation, escalating time-sensitive antiseizure treatment, and reassessing seizure cessation and neurologic recovery."
+        "clinicalJudgment": "Select second-line antiseizure therapy based on hemodynamic and hepatic risks",
+        "learningObjective": "After benzodiazepine failure in convulsive status, select an IV second-line agent based on comorbidities; levetiracetam is a reasonable option when hypotension, arrhythmia risk, hepatic dysfunction, or thrombocytopenia make alternatives less suitable."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -279,45 +279,45 @@
     {
       "questionId": "CCRN-ADULT-0329",
       "number": 329,
-      "title": "Myasthenic crisis with worsening bulbar weakness",
-      "stem": "A patient with myasthenia gravis develops increasing dysphagia, a weak cough, difficulty counting on one breath, and declining respiratory measurements. Which action is most appropriate?",
+      "title": "Cholinergic toxicity in a patient with myasthenia gravis",
+      "stem": "A patient with myasthenia gravis recently had the pyridostigmine dose increased. The patient now has worsening weakness, copious secretions, diarrhea, diaphoresis, miosis, bradycardia, and muscle fasciculations. Which complication should the nurse suspect?",
       "options": [
         {
           "id": "A",
-          "text": "Escalate promptly for airway evaluation and close monitoring of respiratory mechanics"
+          "text": "Isolated myasthenic fatigue without medication effect."
         },
         {
           "id": "B",
-          "text": "Offer food and fluids to assess swallowing endurance"
+          "text": "Cholinergic excess from acetylcholinesterase-inhibitor therapy."
         },
         {
           "id": "C",
-          "text": "Wait for oxygen saturation to fall before contacting the provider"
+          "text": "A primary anxiety disorder."
         },
         {
           "id": "D",
-          "text": "Give an additional sedative to reduce anxiety and respiratory demand"
+          "text": "An uncomplicated medication-withdrawal syndrome."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Bulbar weakness and declining respiratory mechanics can precede ventilatory failure in myasthenic crisis. Prompt critical-care escalation, serial respiratory assessment, aspiration precautions, and early airway planning are essential. Pulse oximetry may remain normal until late, and sedatives can worsen respiratory compromise.",
+        "correctAnswer": "The combination of weakness with muscarinic findings (secretions, diarrhea, diaphoresis, miosis, bradycardia) and fasciculations after a pyridostigmine increase suggests cholinergic excess. This is an urgent airway and medication-safety problem. Hold further doses pending immediate prescriber/specialist direction, support ventilation and secretion management, and distinguish toxicity from progression of myasthenia.",
         "distractors": [
           {
-            "optionId": "B",
-            "whyIncorrect": "Oral intake increases aspiration risk when swallowing and airway protection are impaired."
+            "optionId": "A",
+            "whyIncorrect": "Myasthenic crisis can cause weakness and bulbar/respiratory failure but does not explain the prominent muscarinic excess findings and fasciculations after dose escalation."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Hypoxemia is a late sign; waiting for desaturation delays intervention."
+            "whyIncorrect": "Anxiety does not explain bradycardia, miosis, diarrhea, copious secretions, and fasciculations."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Sedatives may worsen respiratory muscle weakness and obscure deterioration."
+            "whyIncorrect": "Withdrawal would not produce this cholinergic pattern, and the symptoms followed a dose increase rather than interruption."
           }
         ]
       },
-      "clinicalPearl": "In myasthenic crisis, trend respiratory mechanics and airway protection; do not wait for hypoxemia.",
+      "clinicalPearl": "In a patient taking pyridostigmine, weakness plus excess secretions, diarrhea, miosis, bradycardia, and fasciculations suggests cholinergic toxicity; support the airway and urgently review the medication.",
       "references": [
         {
           "title": "International Consensus Guidance for Management of Myasthenia Gravis",
@@ -330,8 +330,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "myasthenic crisis airway risk",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize threatened ventilation and airway protection and escalate before hypoxemia.",
-        "learningObjective": "Assess Myasthenic crisis with worsening bulbar weakness for evolving motor, bulbar, respiratory, and autonomic compromise; prioritize airway and hemodynamic support and urgent escalation of new deficits."
+        "clinicalJudgment": "Differentiate cholinergic excess from myasthenic crisis",
+        "learningObjective": "Recognize increased secretions, diarrhea, miosis, bradycardia, fasciculations, and weakness after pyridostigmine escalation as possible cholinergic toxicity and urgently coordinate medication withholding, airway support, and specialist evaluation."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -397,8 +397,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "nonconvulsive status epilepticus",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize possible electrographic seizures and obtain urgent EEG while maintaining monitoring.",
-        "learningObjective": "Recognize subtle motor activity and persistent unresponsiveness after convulsive status and obtain urgent EEG to identify ongoing electrographic seizure activity."
+        "clinicalJudgment": "Identify nonconvulsive status epilepticus after convulsions stop",
+        "learningObjective": "Recognize persistent impaired consciousness with subtle repetitive movements after convulsive status as possible nonconvulsive seizure activity and obtain urgent EEG while maintaining airway and hemodynamic monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -464,8 +464,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "Spinal cord ischemia after thoracoabdominal aortic repair",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize new postoperative neurologic deficits and escalate interventions that optimize spinal-cord perfusion and reduce intrathecal pressure.",
-        "learningObjective": "Recognize delayed spinal cord dysfunction after thoracoabdominal aortic repair and prioritize urgent spinal-cord perfusion rescue."
+        "clinicalJudgment": "Rescue spinal-cord perfusion after thoracoabdominal aortic repair",
+        "learningObjective": "Recognize new bilateral weakness after thoracoabdominal aortic repair with MAP below target as possible spinal cord ischemia and urgently activate the surgeon-directed perfusion rescue protocol."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -531,8 +531,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "benzodiazepine withdrawal",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize potentially life-threatening sedative withdrawal and coordinate supervised monitored treatment.",
-        "learningObjective": "Differentiate Acute agitation after abrupt benzodiazepine interruption from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Treat benzodiazepine withdrawal after abrupt interruption",
+        "learningObjective": "Recognize potentially life-threatening benzodiazepine withdrawal after chronic high-dose use and coordinate a supervised individualized taper or equivalent regimen with seizure, delirium, and respiratory monitoring."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -598,8 +598,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "pituitary apoplexy",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize pituitary apoplexy and possible acute adrenal insufficiency as an emergency.",
-        "learningObjective": "Prioritize assessment and safe nursing management of Acute visual loss with pituitary apoplexy, identify the key clinical change that alters immediate care, and evaluate the patient's response to intervention."
+        "clinicalJudgment": "Recognize pituitary apoplexy with acute adrenal insufficiency",
+        "learningObjective": "Recognize sudden severe headache, visual loss, vomiting, and hypotension in a patient with pituitary macroadenoma as pituitary apoplexy with possible ACTH deficiency and adrenal crisis."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -655,18 +655,18 @@
       "clinicalPearl": "Protect the day-night cycle: daytime activity and light, nighttime quiet and darkness, while preserving essential monitoring.",
       "references": [
         {
-          "title": "Clinical Practice Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "title": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
           "organization": "Society of Critical Care Medicine",
-          "year": 2018,
-          "url": "https://doi.org/10.1097/CCM.0000000000003299"
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "sleep-wake normalization in the ICU",
         "difficulty": "hard",
-        "clinicalJudgment": "Select environmental and care-scheduling strategies that support sleep and reduce delirium risk.",
-        "learningObjective": "Differentiate Delirium prevention through sleep and circadian support from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Normalize sleep-wake cycles to prevent ICU delirium",
+        "learningObjective": "Promote daytime light and activity, minimize avoidable nighttime noise and interruptions, and coordinate care to protect sleep while preserving necessary monitoring and treatment."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -732,8 +732,8 @@
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "decision-making capacity and delirium",
         "difficulty": "hard",
-        "clinicalJudgment": "Protect informed consent by ensuring decision-specific capacity assessment and lawful surrogate processes.",
-        "learningObjective": "Differentiate Capacity assessment during acute delirium from baseline cognition and reversible physiologic causes; assess oxygenation, medication exposure, and safety, then address precipitants and reassess mental status."
+        "clinicalJudgment": "Protect decision-specific informed consent during acute delirium",
+        "learningObjective": "Recognize that delirium may impair but does not automatically remove capacity; communicate the need for a decision-specific clinician assessment and follow lawful surrogate processes if capacity is lacking."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -789,18 +789,18 @@
       "clinicalPearl": "Aphasia affects communication, not necessarily comprehension; adapt the method and keep the patient involved.",
       "references": [
         {
-          "title": "Guidelines for Adult Stroke Rehabilitation and Recovery",
-          "organization": "American Heart Association/American Stroke Association",
-          "year": 2016,
-          "url": "https://doi.org/10.1161/STR.0000000000000098"
+          "title": "2026 Guideline for Adult Stroke Rehabilitation and Recovery",
+          "organization": "American Heart Association and American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000536"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
         "subtopic": "communication support for expressive aphasia",
         "difficulty": "hard",
-        "clinicalJudgment": "Adapt communication to preserve patient participation and accurately assess comprehension.",
-        "learningObjective": "Evaluate Communication during acute aphasia after stroke by trending focused neurologic findings and time-critical treatment risks; escalate new deficits or signs of rising intracranial pressure and protect airway and cerebral perfusion."
+        "clinicalJudgment": "Communicate effectively with a patient who has expressive aphasia",
+        "learningObjective": "Use short phrases, one question at a time, adequate response time, and communication aids while addressing the patient directly and verifying intended meaning."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
