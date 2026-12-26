@@ -626,3 +626,10 @@ The prior tracker header overstated completion while 36 rows still read Pending.
 | CCRN-ADULT-0598 | Evidence-reviewed — ANA scope/delegation principles retain RN responsibility for assessment and clinical judgment; assistive personnel may report observations but not make independent clinical decisions. |
 | CCRN-ADULT-0599 | Evidence-reviewed — ANA 2025 ethics and HIPAA safety-disclosure guidance support immediate duty-to-protect escalation through authorized channels and minimum-necessary disclosure. |
 | CCRN-ADULT-0600 | Evidence-reviewed — AHRQ 2024 patient-safety guidance supports systems-focused review of equipment, workload, workflow, human factors, and measurable corrective actions rather than retraining alone. |
+
+
+## Follow-up audit corrections — 2026-12-26
+
+- **CCRN-ADULT-0166:** corrected distractor D. Its prior explanation incorrectly described central diabetes insipidus, duplicating distractor C; it now accurately explains why ureteral-stone obstruction does not account for muddy-brown casts after shock. Runtime bank, source section, and review ledger synchronized.
+- **CCRN-ADULT-0218:** corrected the clinical pearl. It previously described urinary retention despite a stem about refractory pulmonary edema, hyperkalemia, and RRT in a hemodynamically unstable patient. Runtime bank, source section, and review ledger synchronized.
+- These targeted repairs do not change the 600-question total or any domain allocation.
