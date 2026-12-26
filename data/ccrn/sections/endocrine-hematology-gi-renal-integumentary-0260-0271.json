@@ -346,59 +346,65 @@
     {
       "questionId": "CCRN-ADULT-0265",
       "number": 265,
-      "title": "Severe hypophosphatemia during refeeding",
-      "stem": "A severely malnourished patient begins nutritional support and develops profound hypophosphatemia, weakness, shallow respirations, and ventricular ectopy. Which action is most appropriate?",
+      "title": "Short-bowel syndrome with high-output ileostomy and malabsorption",
+      "stem": "A patient with extensive small-bowel resection has a high-output ileostomy, progressive weight loss, low urine output, orthostatic hypotension, and falling magnesium and potassium levels. Which plan best addresses the immediate risk while supporting nutrition?",
       "options": [
         {
           "id": "A",
-          "text": "Continue advancing calories rapidly without electrolyte monitoring"
+          "text": "Restrict sodium and fluid intake and replace losses with plain water alone."
         },
         {
           "id": "B",
-          "text": "Restrict phosphate-containing foods indefinitely"
+          "text": "Stop all enteral intake permanently and begin parenteral nutrition without assessing residual intestinal function."
         },
         {
           "id": "C",
-          "text": "Administer calcium as the only electrolyte intervention"
+          "text": "Treat the stoma output as expected and monitor weight only at weekly intervals."
         },
         {
           "id": "D",
-          "text": "Replace phosphate promptly and monitor potassium, magnesium, glucose, and cardiac/respiratory status"
+          "text": "Assess and replace fluid and electrolyte losses with an individualized sodium-containing regimen, quantify stoma output and urine, and involve an intestinal-failure nutrition team."
         }
       ],
       "correctOptionId": "D",
       "rationale": {
-        "correctAnswer": "Refeeding can cause intracellular shifts of phosphate, potassium, and magnesium. Severe hypophosphatemia can impair myocardial and diaphragmatic function and requires prompt replacement with close monitoring; nutritional advancement should be cautious and guided by electrolyte stability.",
+        "correctAnswer": "Short-bowel syndrome can cause malabsorption, high-output stoma losses, dehydration, sodium and magnesium depletion, renal injury, and malnutrition. Stabilize circulating volume and replace measured losses using an individualized sodium-containing oral or IV strategy, monitor output, urine, weight, renal function, and electrolytes, and obtain specialist dietetic/intestinal-failure input. Parenteral support is appropriate when intestinal function is insufficient to maintain hydration or nutrition, not automatically for every patient after resection.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Rapid calorie escalation can worsen intracellular electrolyte shifts and precipitate life-threatening complications."
+            "whyIncorrect": "Sodium and fluid restriction can worsen extracellular-volume depletion. Plain water alone may not replace the sodium-rich losses and can aggravate electrolyte imbalance."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Indefinite dietary restriction does not correct acute severe hypophosphatemia and may perpetuate malnutrition."
+            "whyIncorrect": "Parenteral nutrition or fluids may be necessary in intestinal failure, but they should be individualized; some patients retain sufficient absorptive function for oral or enteral strategies."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Calcium alone does not correct phosphate depletion and can worsen calcium-phosphate balance."
+            "whyIncorrect": "Weight alone misses rapidly evolving dehydration and electrolyte depletion; output, urine, hemodynamics, renal function, and serial electrolytes require close monitoring."
           }
         ]
       },
-      "clinicalPearl": "In refeeding syndrome, falling phosphate can compromise respiratory and cardiac function; replace electrolytes and advance nutrition cautiously.",
+      "clinicalPearl": "In short-bowel syndrome, high stoma output can rapidly cause sodium, water, and magnesium depletion; quantify losses and tailor oral, enteral, and parenteral support to residual bowel function.",
       "references": [
         {
-          "title": "ASPEN Consensus Recommendations for Refeeding Syndrome",
-          "organization": "American Society for Parenteral and Enteral Nutrition",
-          "year": 2020,
-          "url": "https://doi.org/10.1002/ncp.10474"
+          "title": "ESPEN Guideline on Chronic Intestinal Failure in Adults – Update 2023",
+          "organization": "European Society for Clinical Nutrition and Metabolism",
+          "year": 2023,
+          "url": "https://espen.org/files/ESPEN-Guidelines/ESPEN_guideline_on_chronic_intestinal_failure_in_adults.pdf"
+        },
+        {
+          "title": "European Consensus on Malabsorption",
+          "organization": "UEG and partner societies",
+          "year": 2025,
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12188380/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "refeeding syndrome and severe hypophosphatemia",
+        "subtopic": "Malnutrition and malabsorption: short-bowel syndrome and intestinal failure",
         "difficulty": "hard",
-        "clinicalJudgment": "Recognize electrolyte shifts during nutritional rehabilitation and prevent cardiopulmonary complications.",
-        "learningObjective": "Evaluate Severe hypophosphatemia during refeeding using serial electrolyte values, ECG, neurologic status, and renal function; prioritize immediate stabilization and controlled correction while preventing treatment-related shifts."
+        "clinicalJudgment": "Recognize malabsorption-related volume and nutritional compromise, prioritize stabilization, and coordinate individualized nutrition support.",
+        "learningObjective": "Manage short-bowel syndrome with malabsorption by quantifying gastrointestinal losses, correcting volume and electrolyte deficits, monitoring nutritional status, and distinguishing intestinal insufficiency from intestinal failure requiring parenteral support."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
