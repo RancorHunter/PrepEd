@@ -55,7 +55,7 @@ for (const filename of files) {
     } else {
       const optionIds = q.options.map(option => option.id);
       if (new Set(optionIds).size !== 4 || !["A", "B", "C", "D"].every(id => optionIds.includes(id))) fail(q, "option IDs must be unique A-D");
-      if (q.options.some(option => !nonempty(option.text))) fail(q, "every option must contain text");
+      if (q.options.some(option => !nonempty(option.text) || option.text.trim().length < 10)) fail(q, "every option must contain meaningful text (at least 10 characters)");
     }
     if (!["A", "B", "C", "D"].includes(q.correctOptionId)) fail(q, "invalid correctOptionId");
     else answerCounts[q.correctOptionId] += 1;
