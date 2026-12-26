@@ -43,3 +43,9 @@ test("mock-exam answers remain concealed until final review",()=>{
  assert.equal(shouldRevealAnswer({isMockExam:false,reviewMode:false,submitted:true}),true);
  assert.equal(shouldRevealAnswer({isMockExam:true,reviewMode:true,submitted:false}),false);
 });
+
+test("CCRN blueprint records the current official raw cut score and unscored pretest policy",()=>{
+ assert.equal(blueprint.exam.officialPassingCutScore,83);
+ assert.equal(blueprint.exam.cutScoreEffectiveDate,"2025-11-12");
+ assert.equal(blueprint.exam.simulatedPretestItemsAreScored,false);
+});
