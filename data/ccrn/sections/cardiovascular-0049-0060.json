@@ -235,19 +235,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Administer a large empiric fluid bolus"
+          "text": "Prioritize airway and oxygenation, position the patient upright if tolerated, and rapidly escalate for acute pulmonary edema management."
         },
         {
           "id": "B",
-          "text": "Place the patient flat and encourage oral fluids"
+          "text": "Administer a large empiric fluid bolus to increase cardiac output despite pulmonary congestion."
         },
         {
           "id": "C",
-          "text": "Delay oxygen support until a chest radiograph confirms edema"
+          "text": "Place the patient flat and encourage oral fluids while waiting for the next assessment."
         },
         {
           "id": "D",
-          "text": "Prioritize airway and oxygenation, position upright if tolerated, and rapidly escalate for acute pulmonary edema management"
+          "text": "Delay oxygen and ventilatory support until a chest radiograph confirms pulmonary edema."
         }
       ],
       "correctOptionId": "A",
@@ -256,15 +256,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "Supine positioning can worsen respiratory distress, and oral fluids are inappropriate during severe pulmonary edema."
+            "whyIncorrect": "A large empiric fluid bolus can worsen pulmonary congestion and gas exchange in acute cardiogenic pulmonary edema; assess hemodynamics and use cause-directed therapy."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Hypoxemia and respiratory distress require immediate support; treatment must not wait for radiographic confirmation."
+            "whyIncorrect": "A flat position can worsen respiratory distress, and oral fluids are inappropriate during severe dyspnea and hypoxemia."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "A large fluid bolus can worsen hydrostatic pulmonary edema when acute LV failure is likely."
+            "whyIncorrect": "Severe hypoxemia and clinical pulmonary edema require immediate respiratory support; imaging must not delay stabilization."
           }
         ]
       },
@@ -308,19 +308,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Postoperative low-cardiac-output state with end-organ hypoperfusion requiring immediate hemodynamic reassessment and escalation"
+          "text": "Attribute the findings to expected postoperative recovery and defer reassessment."
         },
         {
           "id": "B",
-          "text": "Isolated anxiety causing elevated lactate"
+          "text": "Treat the lactate elevation as anxiety-related without reassessing perfusion."
         },
         {
           "id": "C",
-          "text": "Expected postoperative findings that require no intervention"
+          "text": "Recognize postoperative low-cardiac-output syndrome with end-organ hypoperfusion and urgently escalate for hemodynamic reassessment and support."
         },
         {
           "id": "D",
-          "text": "A reliable indication that the patient is ready for extubation"
+          "text": "Proceed with extubation because the patient is several hours out from surgery."
         }
       ],
       "correctOptionId": "C",
@@ -329,15 +329,15 @@
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "These are not reassuring routine findings; the combination demonstrates worsening perfusion and requires urgent evaluation."
+            "whyIncorrect": "These are not expected benign postoperative findings; falling cardiac output with oliguria and rising lactate signals end-organ hypoperfusion requiring immediate reassessment."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Anxiety does not explain a low measured cardiac index with oliguria and peripheral hypoperfusion."
+            "whyIncorrect": "Anxiety does not explain the combination of low cardiac index, oliguria, cool extremities, and rising lactate; assess for shock and its causes."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "These findings indicate instability and do not support readiness for ventilator liberation."
+            "whyIncorrect": "Extubation readiness cannot be inferred from elapsed time after surgery; impaired perfusion and low cardiac output require stabilization first."
           }
         ]
       },
@@ -454,19 +454,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Assume supraventricular tachycardia and give an AV-nodal blocker without further assessment"
+          "text": "Assume supraventricular tachycardia and administer an AV-nodal blocker without further rhythm assessment."
         },
         {
           "id": "B",
-          "text": "Perform unsynchronized defibrillation immediately in every case"
+          "text": "Perform unsynchronized defibrillation immediately in every patient with a wide-complex tachycardia and a pulse."
         },
         {
           "id": "C",
-          "text": "Ignore the rhythm because the patient is currently normotensive"
+          "text": "Obtain expert assistance, assess reversible causes, and prepare rhythm-specific therapy with close monitoring; use synchronized cardioversion if instability develops."
         },
         {
           "id": "D",
-          "text": "Obtain expert assistance, assess for reversible causes, and prepare rhythm-specific therapy with close monitoring; synchronize cardioversion if instability develops"
+          "text": "Ignore the rhythm because the patient is currently normotensive."
         }
       ],
       "correctOptionId": "C",
@@ -475,15 +475,15 @@
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Wide-complex tachycardia should not be casually assumed to be SVT; AV-nodal blockers can be harmful in some wide-complex rhythms."
+            "whyIncorrect": "A wide-complex tachycardia should be treated as VT until a safer diagnosis is established; empiric AV-nodal blockade can be dangerous in some wide-complex rhythms."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Unsynchronized defibrillation is used for pulseless VT/VF or selected polymorphic rhythms, not routinely for stable monomorphic VT with a pulse."
+            "whyIncorrect": "A patient with a pulse and stable perfusion does not receive unsynchronized defibrillation. Synchronized cardioversion is used if the rhythm causes instability; defibrillation is for pulseless VT/VF."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "A normal blood pressure at one time does not make sustained VT benign; deterioration can be abrupt."
+            "whyIncorrect": "A stable presentation still requires prompt assessment and treatment planning because sustained VT can deteriorate rapidly."
           }
         ]
       },
@@ -527,19 +527,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Assume ventricular tachycardia and defibrillate"
+          "text": "Obtain a diagnostic-quality 12-lead ECG and review the rhythm carefully; consider monitored vagal maneuvers or adenosine only when appropriate to reveal atrial activity."
         },
         {
           "id": "B",
-          "text": "Document sinus tachycardia based only on the ventricular rate"
+          "text": "Assume ventricular tachycardia and deliver an unsynchronized shock."
         },
         {
           "id": "C",
-          "text": "Give a beta blocker before obtaining any rhythm assessment"
+          "text": "Document sinus tachycardia based only on the ventricular rate."
         },
         {
           "id": "D",
-          "text": "Use a diagnostic-quality 12-lead ECG and careful rhythm review; consider monitored vagal maneuvers or adenosine only when clinically appropriate to reveal atrial activity"
+          "text": "Administer a beta blocker before confirming the rhythm or assessing for pre-excitation."
         }
       ],
       "correctOptionId": "A",
@@ -548,15 +548,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "A rate near 150/min should prompt consideration of flutter with 2:1 conduction rather than automatic labeling as sinus tachycardia."
+            "whyIncorrect": "The patient is stable with a regular narrow-complex rhythm; unsynchronized defibrillation is not indicated and would be unsafe."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Rate-control therapy may be appropriate after rhythm assessment, but it should not replace obtaining diagnostic information when the patient is stable."
+            "whyIncorrect": "A ventricular rate near 150/min does not establish sinus tachycardia; atrial flutter with 2:1 conduction must be considered and the ECG reviewed."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "The described rhythm is narrow-complex and the patient is stable; immediate defibrillation is not indicated."
+            "whyIncorrect": "Treatment should not precede rhythm identification; AV-nodal blockers can be harmful in pre-excited atrial fibrillation and require an appropriate rhythm diagnosis."
           }
         ]
       },
@@ -600,19 +600,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Systemic arterial embolization, potentially from an LV mural thrombus, requiring emergency vascular evaluation"
+          "text": "Expected post-MI musculoskeletal discomfort that can be reassessed during routine rounds."
         },
         {
           "id": "B",
-          "text": "Expected post-MI musculoskeletal discomfort"
+          "text": "Peripheral neuropathy related to diabetes as the cause of sudden abdominal and limb pain."
         },
         {
           "id": "C",
-          "text": "Peripheral neuropathy related to diabetes"
+          "text": "Systemic arterial embolization, potentially from an LV mural thrombus, requiring emergency vascular evaluation."
         },
         {
           "id": "D",
-          "text": "Chronic venous insufficiency"
+          "text": "Chronic venous insufficiency causing an acute loss of distal arterial pulses."
         }
       ],
       "correctOptionId": "C",
@@ -621,15 +621,15 @@
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Neuropathy does not cause abrupt pulselessness or acute ischemic abdominal pain."
+            "whyIncorrect": "Sudden severe abdominal pain with a cold pulseless limb is not routine post-MI discomfort; it suggests acute arterial malperfusion and requires emergency evaluation."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Post-MI musculoskeletal discomfort does not explain absent distal arterial pulses and a cold limb."
+            "whyIncorrect": "Peripheral neuropathy does not cause abrupt abdominal pain, pallor, coolness, and absent arterial pulses."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Venous insufficiency causes chronic venous symptoms and does not produce sudden arterial pulse loss."
+            "whyIncorrect": "Chronic venous insufficiency does not explain an acutely pulseless, cold limb or sudden abdominal pain; acute arterial embolization is a major concern."
           }
         ]
       },
@@ -673,19 +673,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Administer thrombolytic therapy before excluding aortic dissection"
+          "text": "Activate emergency evaluation for suspected acute aortic syndrome and avoid reflexive therapies that may worsen dissection-related risk until the diagnosis and plan are clarified."
         },
         {
           "id": "B",
-          "text": "Treat the blood pressure as uncomplicated chronic hypertension and arrange routine follow-up"
+          "text": "Administer thrombolytic therapy before excluding aortic dissection."
         },
         {
           "id": "C",
-          "text": "Encourage ambulation to reduce anxiety"
+          "text": "Treat the blood pressure as uncomplicated chronic hypertension and arrange routine follow-up."
         },
         {
           "id": "D",
-          "text": "Activate emergency evaluation for suspected acute aortic syndrome and avoid reflexive therapies that may worsen dissection-related risk until the diagnosis and plan are clarified"
+          "text": "Encourage ambulation and reassess after the patient becomes less anxious."
         }
       ],
       "correctOptionId": "A",
@@ -694,15 +694,15 @@
         "distractors": [
           {
             "optionId": "B",
-            "whyIncorrect": "The presentation is acute and potentially catastrophic, not routine chronic hypertension."
+            "whyIncorrect": "Thrombolysis can cause catastrophic bleeding or rupture in acute aortic dissection and must not be given before dissection is excluded."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Thrombolysis can cause catastrophic bleeding in aortic dissection and should not be given reflexively before the diagnosis is clarified."
+            "whyIncorrect": "The presentation is a time-critical suspected acute aortic syndrome, not uncomplicated chronic hypertension; routine follow-up is unsafe."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Ambulation is unsafe in a patient with suspected acute aortic syndrome and neurologic compromise."
+            "whyIncorrect": "Ambulation and delay are inappropriate in a suspected acute aortic syndrome with hypotension and neurologic deficit; activate emergency evaluation."
           }
         ]
       },
@@ -819,19 +819,19 @@
       "options": [
         {
           "id": "A",
-          "text": "The conduction change is always chronic and unrelated to ischemia"
+          "text": "Assume the new right bundle branch block is always chronic and unrelated to ischemia."
         },
         {
           "id": "B",
-          "text": "The patient can be transferred to an unmonitored setting if oxygen saturation is normal"
+          "text": "Recognize that a new conduction abnormality with recurrent ischemic symptoms and hypotension may signal significant ongoing myocardial ischemia or an infarct-related complication and requires immediate escalation."
         },
         {
           "id": "C",
-          "text": "A new conduction abnormality with recurrent ischemic symptoms and hypotension may signal significant ongoing myocardial ischemia or infarct-related complication and requires immediate escalation"
+          "text": "Transfer the patient to an unmonitored setting because oxygen saturation remains normal."
         },
         {
           "id": "D",
-          "text": "Right bundle branch block confirms pulmonary embolism"
+          "text": "Diagnose pulmonary embolism solely from the presence of right bundle branch block."
         }
       ],
       "correctOptionId": "B",
@@ -840,15 +840,15 @@
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "A new change during acute symptoms should not be presumed chronic; compare with prior ECGs while treating the clinical deterioration seriously."
+            "whyIncorrect": "A new conduction abnormality in an unstable patient with recurrent ischemic symptoms must not be assumed chronic; compare prior ECGs but escalate immediately."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Right bundle branch block is not diagnostic of pulmonary embolism and must be interpreted in the full clinical context."
+            "whyIncorrect": "Normal oxygen saturation does not exclude myocardial ischemia or hemodynamic instability; continuous monitoring and urgent assessment are required."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Normal oxygen saturation does not exclude myocardial ischemia or shock; an unmonitored transfer is unsafe."
+            "whyIncorrect": "Right bundle branch block is nonspecific and does not diagnose pulmonary embolism; the clinical context requires urgent evaluation for ischemia and other complications."
           }
         ]
       },
