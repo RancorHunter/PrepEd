@@ -12,9 +12,9 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 
 ## Progress
 
-- Evidence-reviewed: **126 / 600**
-- Pending evidence review: **474 / 600**
-- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–126 clinical metadata refined.
+- Evidence-reviewed: **138 / 600**
+- Pending evidence review: **462 / 600**
+- Stem or answer-key changes in this pass: **0**; twenty-three incorrect `clinicalJudgment: "hard"` metadata values corrected (questions 25–48); question 49/50 and 51–138 clinical metadata refined.
 - Reference claim-fit improvements in this pass: **6 additions** (questions 4–7, 10, and 17); 2026 PE and stroke guideline citations verified.
 - All questions remain draft; this tracker is not release approval.
 
@@ -148,18 +148,18 @@ Review the clinical stem, decision being tested, keyed answer, every distractor,
 | CCRN-ADULT-0124 | Evidence-reviewed — 2022 ESC/ERS pulmonary-hypertension guideline supports correcting hypoxemia/acidosis and preserving systemic perfusion while avoiding factors that worsen RV afterload. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0125 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports urgent evaluation for iatrogenic pneumothorax after pleural procedures when new dyspnea and unilateral findings develop. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0126 | Evidence-reviewed — 2023 AABB TACO bulletin and 2025 CDC NHSN hemovigilance protocol support recognition of hydrostatic transfusion pulmonary edema and immediate cessation/evaluation. Clinical objective and clinical-judgment metadata made question-specific. |
-| CCRN-ADULT-0127 | Pending evidence review |
-| CCRN-ADULT-0128 | Pending evidence review |
-| CCRN-ADULT-0129 | Pending evidence review |
-| CCRN-ADULT-0130 | Pending evidence review |
-| CCRN-ADULT-0131 | Pending evidence review |
-| CCRN-ADULT-0132 | Pending evidence review |
-| CCRN-ADULT-0133 | Pending evidence review |
-| CCRN-ADULT-0134 | Pending evidence review |
-| CCRN-ADULT-0135 | Pending evidence review |
-| CCRN-ADULT-0136 | Pending evidence review |
-| CCRN-ADULT-0137 | Pending evidence review |
-| CCRN-ADULT-0138 | Pending evidence review |
+| CCRN-ADULT-0127 | Evidence-reviewed — 2024 AARC patient-ventilator assessment guideline and 2024 ATS ARDS guideline support tidal volume 4–8 mL/kg predicted body weight and plateau-pressure limitation below 30 cm H2O; ATS reference added. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0128 | Evidence-reviewed — 2024 AARC patient-ventilator assessment guideline supports high peak with normal plateau as increased airway resistance and evaluation of airway/circuit causes. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0129 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports immediate clinical escalation for suspected tension pneumothorax in an unstable ventilated patient. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0130 | Evidence-reviewed — 2026 GOLD report supports controlled oxygen, commonly targeting SpO2 88%–92% in COPD patients at risk of hypercapnic respiratory failure. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0131 | Evidence-reviewed — 2026 GINA strategy report supports recognition of silent-chest physiology, rising PaCO2, and altered consciousness as life-threatening asthma signs. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0132 | Evidence-reviewed — 2026 MSD Manual professional guidance supports airway stabilization after aspiration and distinguishes chemical pneumonitis from bacterial pneumonia; routine prophylactic antibiotics are not recommended for every aspiration event. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0133 | Evidence-reviewed — 2018 ASCO/IDSA adult febrile-neutropenia guideline remains the cited joint US guidance; prompt empiric therapy and cultures without harmful delay are appropriate. Confirm local antimicrobial pathway/antibiogram. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0134 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports therapeutic drainage for symptomatic large effusion and monitoring for pneumothorax/re-expansion pulmonary edema. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0135 | Evidence-reviewed — 2024 AARC patient-ventilator assessment guideline supports immediate restoration of ventilation after circuit disconnection and subsequent troubleshooting. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0136 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports evaluation of suspected pneumothorax/air leak in ventilated patients with new subcutaneous emphysema. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0137 | Evidence-reviewed — 2026 AHA/ACC multisociety PE guideline supports catheter-based or surgical reperfusion assessment when systemic thrombolysis is contraindicated in high-risk PE. Clinical objective and clinical-judgment metadata made question-specific. |
+| CCRN-ADULT-0138 | Evidence-reviewed — 2023 BTS pleural-disease guideline supports urgent assessment for iatrogenic pneumothorax after subclavian central venous access. Clinical objective and clinical-judgment metadata made question-specific. |
 | CCRN-ADULT-0139 | Pending evidence review |
 | CCRN-ADULT-0140 | Pending evidence review |
 | CCRN-ADULT-0141 | Pending evidence review |
