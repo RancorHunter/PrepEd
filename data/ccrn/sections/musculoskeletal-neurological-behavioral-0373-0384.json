@@ -78,59 +78,65 @@
     {
       "questionId": "CCRN-ADULT-0374",
       "number": 374,
-      "title": "Warfarin-associated intracerebral hemorrhage",
-      "stem": "A patient taking warfarin presents with intracerebral hemorrhage and INR 4.8. Which treatment should the nurse anticipate?",
+      "title": "Apixaban-associated intracerebral hemorrhage and anticoagulant reversal",
+      "stem": "A patient taking apixaban for atrial fibrillation presents with acute spontaneous intracerebral hemorrhage. The last dose was taken two hours ago, and the patient is neurologically deteriorating. Andexanet alfa is no longer available in the United States. Which reversal strategy should the nurse anticipate?",
       "options": [
         {
           "id": "A",
-          "text": "Wait for the INR to normalize spontaneously."
+          "text": "Hold apixaban and urgently administer four-factor prothrombin complex concentrate under the institutional factor-Xa-inhibitor reversal protocol."
         },
         {
           "id": "B",
-          "text": "Administer another warfarin dose to prevent thrombosis."
+          "text": "Wait for a drug-specific anti-Xa level before initiating any reversal despite the ongoing neurologic deterioration."
         },
         {
           "id": "C",
-          "text": "Prompt reversal with four-factor prothrombin complex concentrate and IV vitamin K per protocol."
+          "text": "Administer andexanet alfa because it remains the routinely available FDA-approved U.S. reversal product."
         },
         {
           "id": "D",
-          "text": "Give aspirin as the sole reversal agent."
+          "text": "Give vitamin K and fresh-frozen plasma as the specific reversal treatment for apixaban."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "A",
       "rationale": {
-        "correctAnswer": "Rapid reversal of warfarin-associated coagulopathy is recommended; vitamin K sustains reversal after factor replacement.",
+        "correctAnswer": "Stop apixaban and initiate urgent reversal for anticoagulant-associated intracerebral hemorrhage. In the United States, andexanet alfa is no longer marketed or licensed; current practice should follow the institutional protocol using four-factor PCC or activated PCC when appropriate, with neurocritical-care and pharmacy coordination.",
         "distractors": [
           {
-            "optionId": "A",
-            "whyIncorrect": "Ongoing anticoagulation increases hematoma expansion risk; urgent reversal is indicated."
+            "optionId": "B",
+            "whyIncorrect": "Do not delay urgent reversal in a deteriorating patient while awaiting a drug-specific level when recent apixaban exposure is known or strongly suspected."
           },
           {
-            "optionId": "B",
-            "whyIncorrect": "Additional warfarin would worsen coagulopathy and bleeding."
+            "optionId": "C",
+            "whyIncorrect": "Andexanet alfa was withdrawn from the U.S. market and its biologics license was revoked; it should not be presented as an available U.S. treatment."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Aspirin does not reverse vitamin K antagonist anticoagulation."
+            "whyIncorrect": "Vitamin K reverses vitamin K antagonists, not factor Xa inhibitors; plasma is not a specific apixaban reversal agent."
           }
         ]
       },
-      "clinicalPearl": "Rapid reversal of warfarin-associated coagulopathy is recommended; vitamin K sustains reversal after factor replacement.",
+      "clinicalPearl": "For factor Xa inhibitor-associated ICH, stop the drug and initiate urgent reversal; in the United States, use current institutional PCC-based protocols because andexanet alfa is no longer marketed.",
       "references": [
         {
           "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
-          "organization": "AHA/ASA",
+          "organization": "American Heart Association/American Stroke Association",
           "year": 2022,
           "url": "https://doi.org/10.1161/STR.0000000000000407"
+        },
+        {
+          "title": "Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+          "organization": "U.S. Food and Drug Administration",
+          "year": 2025,
+          "url": "https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
-        "subtopic": "warfarin-associated intracerebral hemorrhage",
+        "subtopic": "Factor Xa inhibitor-associated intracerebral hemorrhage",
         "difficulty": "hard",
-        "clinicalJudgment": "Warfarin-associated intracerebral hemorrhage: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Recognize neurologic, musculoskeletal, or behavioral deterioration and prioritize safe critical-care nursing actions for warfarin-associated intracerebral hemorrhage."
+        "clinicalJudgment": "Recognize anticoagulant-associated neurologic deterioration and select urgent, locally available reversal therapy.",
+        "learningObjective": "Recognize factor Xa inhibitor-associated intracerebral hemorrhage and prioritize urgent anticoagulant cessation and currently available U.S. reversal strategies."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -413,59 +419,59 @@
     {
       "questionId": "CCRN-ADULT-0379",
       "number": 379,
-      "title": "Spinal epidural hematoma after neuraxial procedure",
-      "stem": "Several hours after an epidural procedure, a patient develops severe back pain, progressive bilateral leg weakness, and urinary retention. What is the priority?",
+      "title": "Fat embolism syndrome after long-bone fracture",
+      "stem": "A young adult with a femoral shaft fracture develops progressive hypoxemia, confusion, tachycardia, and a petechial rash over the upper chest about 36 hours after injury. Chest imaging shows new bilateral patchy opacities. Which complication should the nurse suspect?",
       "options": [
         {
           "id": "A",
-          "text": "Treat pain and reassess during the next shift."
+          "text": "Isolated pulmonary contusion from the original impact"
         },
         {
           "id": "B",
-          "text": "Encourage walking to assess gait."
+          "text": "Fat embolism syndrome associated with the long-bone fracture"
         },
         {
           "id": "C",
-          "text": "Urgently notify the treating team for emergency spinal imaging and surgical evaluation."
+          "text": "Acute transfusion-associated circulatory overload"
         },
         {
           "id": "D",
-          "text": "Apply heat and massage the lumbar area."
+          "text": "Uncomplicated postoperative atelectasis"
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "A spinal epidural hematoma can cause irreversible cord or cauda equina injury; urgent diagnosis and decompression may be time critical.",
+        "correctAnswer": "The delayed combination of hypoxemia, neurologic change, and petechiae after a long-bone fracture is characteristic of fat embolism syndrome. Management is primarily supportive, including oxygenation and ventilation as needed, hemodynamic support, and close neurologic and respiratory monitoring.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Progressive neurologic deficits and sphincter dysfunction suggest compressive spinal pathology requiring emergency action."
+            "whyIncorrect": "Pulmonary contusion generally follows the initial chest trauma and does not explain the characteristic delayed combination of petechiae and neurologic dysfunction after a long-bone fracture."
           },
           {
-            "optionId": "B",
-            "whyIncorrect": "Ambulation may be unsafe and delays definitive evaluation."
+            "optionId": "C",
+            "whyIncorrect": "TACO is temporally related to transfusion and usually presents with evidence of hydrostatic volume overload; no transfusion or volume-overload pattern is described."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Local comfort measures do not address a possible compressive hematoma."
+            "whyIncorrect": "Atelectasis may cause hypoxemia but does not account for the petechial rash and acute neurologic changes after a major long-bone fracture."
           }
         ]
       },
-      "clinicalPearl": "A spinal epidural hematoma can cause irreversible cord or cauda equina injury; urgent diagnosis and decompression may be time critical.",
+      "clinicalPearl": "After long-bone trauma, new hypoxemia plus neurologic changes and petechiae should raise concern for fat embolism syndrome; treatment is supportive.",
       "references": [
         {
-          "title": "Regional Anesthesia in the Patient Receiving Antithrombotic or Thrombolytic Therapy: ASRA Evidence-Based Guidelines",
-          "organization": "ASRA",
-          "year": 2025,
-          "url": "https://rapm.bmj.com/content/early/2025/01/21/rapm-2024-105766"
+          "title": "Fat embolism syndrome after trauma: What you need to know",
+          "organization": "Journal of Trauma and Acute Care Surgery",
+          "year": 2024,
+          "url": "https://doi.org/10.1097/TA.0000000000004434"
         }
       ],
       "taxonomy": {
         "subjectId": "musculoskeletal-neurological-behavioral",
-        "subtopic": "spinal epidural hematoma after neuraxial procedure",
+        "subtopic": "Fat embolism syndrome after long-bone fracture",
         "difficulty": "hard",
-        "clinicalJudgment": "Spinal epidural hematoma after neuraxial procedure: recognize deterioration, prioritize safe assessment, and select an evidence-informed critical-care response.",
-        "learningObjective": "Recognize neurologic, musculoskeletal, or behavioral deterioration and prioritize safe critical-care nursing actions for spinal epidural hematoma after neuraxial procedure."
+        "clinicalJudgment": "Identify the delayed multisystem pattern after long-bone trauma and prioritize supportive critical care.",
+        "learningObjective": "Recognize fat embolism syndrome after long-bone fracture and prioritize supportive respiratory, neurologic, and hemodynamic management."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
