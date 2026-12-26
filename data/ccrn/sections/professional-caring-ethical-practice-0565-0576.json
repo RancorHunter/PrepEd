@@ -24,14 +24,14 @@
         },
         {
           "id": "C",
-          "text": "Clarify the order immediately, communicate the patient's documented goals and current wishes, and escalate through the chain of command if the conflict is not resolved."
+          "text": "Ignore the order and provide no further escalation because the patient has already documented preferences."
         },
         {
           "id": "D",
-          "text": "Ignore the order and provide no further escalation because the patient has already documented preferences."
+          "text": "Clarify the order immediately, communicate the patient's documented goals and current wishes, and escalate through the chain of command if the conflict is not resolved."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Clarify the order immediately, communicate the patient's documented goals and current wishes, and escalate through the chain of command if the conflict is not resolved.",
         "distractors": [
@@ -44,7 +44,7 @@
             "whyIncorrect": "Ask the family to decide whether the order should be followed despite the patient's capacity."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Ignore the order and provide no further escalation because the patient has already documented preferences."
           }
         ]
@@ -150,35 +150,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Prevent the colleague from providing unsafe care, ensure the patient is protected, and promptly notify the appropriate supervisor or designated reporting pathway."
-        },
-        {
-          "id": "B",
           "text": "Allow the colleague to finish the medication pass and discuss the concern privately afterward."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Ask the colleague whether they are impaired and accept reassurance without further action."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Document observations but take no action unless a medication error occurs."
+        },
+        {
+          "id": "D",
+          "text": "Prevent the colleague from providing unsafe care, ensure the patient is protected, and promptly notify the appropriate supervisor or designated reporting pathway."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Prevent the colleague from providing unsafe care, ensure the patient is protected, and promptly notify the appropriate supervisor or designated reporting pathway.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Allow the colleague to finish the medication pass and discuss the concern privately afterward."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Ask the colleague whether they are impaired and accept reassurance without further action."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Document observations but take no action unless a medication error occurs."
           }
         ]
@@ -217,11 +217,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Physically prevent the patient from leaving because the nurse believes the decision is unsafe."
+          "text": "Assess understanding and decision-making capacity, explain the specific risks and alternatives without coercion, notify the responsible clinician, and document the discussion and patient's decision."
         },
         {
           "id": "B",
-          "text": "Assess understanding and decision-making capacity, explain the specific risks and alternatives without coercion, notify the responsible clinician, and document the discussion and patient's decision."
+          "text": "Physically prevent the patient from leaving because the nurse believes the decision is unsafe."
         },
         {
           "id": "C",
@@ -232,12 +232,12 @@
           "text": "Ask the family to sign a form overriding the patient's decision."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "A",
       "rationale": {
         "correctAnswer": "Assess understanding and decision-making capacity, explain the specific risks and alternatives without coercion, notify the responsible clinician, and document the discussion and patient's decision.",
         "distractors": [
           {
-            "optionId": "A",
+            "optionId": "B",
             "whyIncorrect": "Physically prevent the patient from leaving because the nurse believes the decision is unsafe."
           },
           {
@@ -359,14 +359,14 @@
         },
         {
           "id": "C",
-          "text": "Ignore the discrepancy because the patient received the prescribed dose."
+          "text": "Secure the discrepancy information, follow the controlled-substance variance reporting process, and avoid altering records or making unsupported accusations."
         },
         {
           "id": "D",
-          "text": "Secure the discrepancy information, follow the controlled-substance variance reporting process, and avoid altering records or making unsupported accusations."
+          "text": "Ignore the discrepancy because the patient received the prescribed dose."
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Secure the discrepancy information, follow the controlled-substance variance reporting process, and avoid altering records or making unsupported accusations.",
         "distractors": [
@@ -379,7 +379,7 @@
             "whyIncorrect": "Correct the count to match the expected balance and discuss it informally later."
           },
           {
-            "optionId": "C",
+            "optionId": "D",
             "whyIncorrect": "Ignore the discrepancy because the patient received the prescribed dose."
           }
         ]
@@ -418,35 +418,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Ensure the goals, measurable indicators, responsible decision-makers, and reassessment time are clearly documented and communicated to the team and family."
-        },
-        {
-          "id": "B",
           "text": "Allow each clinician to interpret the trial independently without a shared review plan."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Extend the trial indefinitely if the family is not ready to discuss outcomes."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Stop treatment at the review date regardless of the patient's response or agreed criteria."
+        },
+        {
+          "id": "D",
+          "text": "Ensure the goals, measurable indicators, responsible decision-makers, and reassessment time are clearly documented and communicated to the team and family."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Ensure the goals, measurable indicators, responsible decision-makers, and reassessment time are clearly documented and communicated to the team and family.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Allow each clinician to interpret the trial independently without a shared review plan."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Extend the trial indefinitely if the family is not ready to discuss outcomes."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Stop treatment at the review date regardless of the patient's response or agreed criteria."
           }
         ]
@@ -489,18 +489,18 @@
         },
         {
           "id": "B",
-          "text": "Assess the patient, ensure the infusion is corrected, notify the responsible clinician, and report the event through the organization's safety process."
-        },
-        {
-          "id": "C",
           "text": "Document the correct rate now and delete the earlier programming record."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Wait for the next scheduled safety meeting before addressing the event."
+        },
+        {
+          "id": "D",
+          "text": "Assess the patient, ensure the infusion is corrected, notify the responsible clinician, and report the event through the organization's safety process."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Assess the patient, ensure the infusion is corrected, notify the responsible clinician, and report the event through the organization's safety process.",
         "distractors": [
@@ -509,11 +509,11 @@
             "whyIncorrect": "Agree not to report because the patient has no apparent injury."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Document the correct rate now and delete the earlier programming record."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Wait for the next scheduled safety meeting before addressing the event."
           }
         ]
@@ -560,14 +560,14 @@
         },
         {
           "id": "C",
-          "text": "Activate the established incident command and triage processes, communicate resource constraints, and follow the authorized allocation framework rather than making unilateral bedside rationing decisions."
+          "text": "Independently deny admission to patients whose prognosis seems poor without using the established triage process."
         },
         {
           "id": "D",
-          "text": "Independently deny admission to patients whose prognosis seems poor without using the established triage process."
+          "text": "Activate the established incident command and triage processes, communicate resource constraints, and follow the authorized allocation framework rather than making unilateral bedside rationing decisions."
         }
       ],
-      "correctOptionId": "C",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Activate the established incident command and triage processes, communicate resource constraints, and follow the authorized allocation framework rather than making unilateral bedside rationing decisions.",
         "distractors": [
@@ -580,7 +580,7 @@
             "whyIncorrect": "Accept every transfer and provide care without communicating that staffing capacity has been exceeded."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Independently deny admission to patients whose prognosis seems poor without using the established triage process."
           }
         ]
@@ -686,35 +686,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Request a qualified medical interpreter and use approved interim communication for urgent needs; do not rely on the family member for the complex consent discussion unless an applicable emergency exception exists."
-        },
-        {
-          "id": "B",
           "text": "Accept the family member as interpreter because they are fluent in both languages."
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Proceed with consent using translated forms alone without confirming comprehension."
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Cancel all care until an interpreter is available, including emergency stabilization."
+        },
+        {
+          "id": "D",
+          "text": "Request a qualified medical interpreter and use approved interim communication for urgent needs; do not rely on the family member for the complex consent discussion unless an applicable emergency exception exists."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Request a qualified medical interpreter and use approved interim communication for urgent needs; do not rely on the family member for the complex consent discussion unless an applicable emergency exception exists.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Accept the family member as interpreter because they are fluent in both languages."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Proceed with consent using translated forms alone without confirming comprehension."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Cancel all care until an interpreter is available, including emergency stabilization."
           }
         ]
@@ -757,18 +757,18 @@
         },
         {
           "id": "B",
-          "text": "Use evidence-based daily indication review and prompt removal when no longer needed, while allowing continued use when a valid indication remains and monitoring balancing outcomes."
+          "text": "Keep catheters in place until discharge to avoid reinsertion workload."
         },
         {
           "id": "C",
-          "text": "Keep catheters in place until discharge to avoid reinsertion workload."
+          "text": "Use evidence-based daily indication review and prompt removal when no longer needed, while allowing continued use when a valid indication remains and monitoring balancing outcomes."
         },
         {
           "id": "D",
           "text": "Stop documenting catheter indications so the unit's rate improves."
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Use evidence-based daily indication review and prompt removal when no longer needed, while allowing continued use when a valid indication remains and monitoring balancing outcomes.",
         "distractors": [
@@ -777,7 +777,7 @@
             "whyIncorrect": "Support automatic removal at the fixed time because a single metric should drive all decisions."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Keep catheters in place until discharge to avoid reinsertion workload."
           },
           {
