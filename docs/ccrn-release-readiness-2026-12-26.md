@@ -69,11 +69,11 @@ Latest completed integrated CI: [run 51959437517](https://github.com/RancorHunte
 - Workflow result: **success**.
 - Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
 - Passed checks included question-bank, reference, review-inventory and unit validation; username registration/password-auth checks without account creation; FNP/CMC objective-overlap artifact generation; Chromium and axe-core setup; local and production accessibility audits; browser regression; cross-certification/storage-failure smoke tests; and production-hosted acceptance smoke tests.
-- Skipped steps: **Wait for the live production application** and **Run production-hosted browser smoke tests**. The separate production-hosted acceptance smoke test step did pass; the two skipped steps are not counted as passes.
+- Skipped steps: **Wait for the live production application** and **Run production-hosted browser smoke tests**. The production-targeted accessibility audit passed; the two live-production wait/browser steps were skipped and are not counted as passes.
 - Test suite reported in the run: **197 passed, 0 failed**.
 - CCRN blueprint topic audit: **120 blueprint topics, 120 coverage rows, 120 adequately covered**.
 - Accessibility: six audited views (unauthenticated gate, learner home, active question, mobile active question, results, subject detail) reported **0 violations** in both local and production-targeted axe audits.
-- Browser and hosted-preview smoke steps passed, including CCRN mock assembly and cross-certification isolation.
+- Real-browser regression and cross-certification/storage-failure smoke tests passed. Local hosted-preview smoke checks passed for FNP, CMC, Barkley, and mobile layout. The production-targeted axe audit passed with zero violations. The live-production wait and production-hosted browser smoke steps were skipped; no live-production browser pass is claimed.
 
 ### Current-head CI limitation
 
@@ -90,3 +90,6 @@ The final checkpoint commit was validated by run 51959437517 with 197 passing te
 - PR #21 remains **open, draft, and unmerged**.
 - No deployment was performed.
 - Protected branches and FNP/CMC data were not modified.
+
+
+**Verification note:** This documentation-only update records run 51959437517 on checkpoint commit `9c63c49e12292ea4c55afa887b2eb9baa7f38622`. No application code, question bank, or blueprint changes followed that passing run.
