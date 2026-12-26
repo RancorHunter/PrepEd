@@ -32,3 +32,233 @@ test("Barkley questions 1–541 preserve the original source answer key", () => 
   for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   for(const q of all.filter(q=>q.number<=541)) assert.equal(q.correctOptionId,sourceAnswerKey[q.number-1],q.questionId+" source answer key");
 });
+
+test("Barkley subject classifications follow the primary clinical learning objective", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0054": "respiratory-infectious",
+    "BARKLEY-0058": "respiratory-infectious",
+    "BARKLEY-0353": "respiratory-infectious",
+    "BARKLEY-0362": "endocrine-metabolic"
+  };
+  for (const [id, subjectId] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.equal(q.taxonomy.subjectId, subjectId, id);
+  }
+});
+
+test("Barkley normalizer rejects question IDs belonging to other certification banks", async () => {
+  const { normalizeBarkleyQuestion } = await import("../js/barkley-question-adapter.js");
+  assert.throws(() => normalizeBarkleyQuestion({ questionId: "CCRN-ADULT-0001", number: 1 }), /Invalid Barkley Prep question ID/);
+  assert.throws(() => normalizeBarkleyQuestion({ questionId: "CMC-0001", number: 1 }), /Invalid Barkley Prep question ID/);
+});
+
+test("Barkley corrected items have coherent topic, learning objective, taxonomy, and exam mapping", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0401": ["Atopic dermatitis", "dermatology"],
+    "BARKLEY-0403": ["thermal burn", "general-primary-care"],
+    "BARKLEY-0455": ["Wilms tumor", "renal-genitourinary"],
+    "BARKLEY-0456": ["Neuroblastoma", "hematology-immunology"]
+  };
+  for (const [id, [topic, subjectId]] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.match(q.topic, new RegExp(topic, "i"));
+    assert.match(q.taxonomy.subtopic, new RegExp(topic, "i"));
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has an explicit learning objective`);
+    assert.equal(q.taxonomy.subjectId, subjectId);
+    assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
+  }
+});
+
+test("Barkley metadata repairs align topics and subtopics with the clinical objective", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0306": ["Erikson", "pediatrics-development"],
+    "BARKLEY-0409": ["sickle cell", "hematology-immunology"],
+    "BARKLEY-0410": ["leukemia", "hematology-immunology"],
+    "BARKLEY-0451": ["Hirschsprung", "gastrointestinal-hepatobiliary"],
+    "BARKLEY-0452": ["gastroesophageal reflux", "gastrointestinal-hepatobiliary"],
+    "BARKLEY-0453": ["candidal diaper dermatitis", "dermatology"],
+    "BARKLEY-0454": ["Reye syndrome", "pediatrics-development"],
+    "BARKLEY-0457": ["urinary tract infection", "renal-genitourinary"],
+    "BARKLEY-0458": ["asthma", "respiratory-infectious"],
+    "BARKLEY-0459": ["asthma", "respiratory-infectious"]
+  };
+  for (const [id, [topic, subjectId]] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.match(q.topic, new RegExp(topic, "i"));
+    assert.match(q.taxonomy.subtopic, new RegExp(topic, "i"));
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has an explicit learning objective`);
+    assert.equal(q.taxonomy.subjectId, subjectId);
+    assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
+  }
+  const reye = all.find(q => q.questionId === "BARKLEY-0454");
+  assert.match(reye.clinicalPearl, /Reye syndrome/i);
+  assert.doesNotMatch(reye.clinicalPearl, /hyponatremia/i);
+  const uti = all.find(q => q.questionId === "BARKLEY-0457");
+  assert.match(uti.clinicalPearl, /ultrasonography/i);
+  assert.doesNotMatch(uti.clinicalPearl, /rubella/i);
+});
+
+test("Barkley descriptive topics and subject assignments match additional learning objectives", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0326": ["MenACWY", "preventive-health"],
+    "BARKLEY-0412": ["prophylaxis", "respiratory-infectious"],
+    "BARKLEY-0418": ["St. John's wort", "womens-health-pregnancy"],
+    "BARKLEY-0420": ["warfarin", "hematology-immunology"],
+    "BARKLEY-0517": ["ICD-10-CM", "professional-role-evidence"],
+    "BARKLEY-0518": ["CPT", "professional-role-evidence"]
+  };
+  for (const [id, [term, subjectId]] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.match(q.topic, new RegExp(term, "i"));
+    assert.match(q.taxonomy.subtopic, new RegExp(term, "i"));
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has an explicit learning objective`);
+    assert.equal(q.taxonomy.subjectId, subjectId);
+    assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
+  }
+});
+
+test("Barkley source taxonomy follows the remaining audit-register reclassification findings", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0084": ["levothyroxine", "endocrine-metabolic"],
+    "BARKLEY-0088": ["Cushing", "endocrine-metabolic"],
+    "BARKLEY-0128": ["Sildenafil", "cardiovascular"],
+    "BARKLEY-0351": ["Aortic regurgitation", "cardiovascular"],
+    "BARKLEY-0352": ["Mitral valve prolapse", "cardiovascular"],
+    "BARKLEY-0356": ["Sarcoidosis", "respiratory-infectious"],
+    "BARKLEY-0363": ["Constipation", "gastrointestinal-hepatobiliary"],
+    "BARKLEY-0372": ["Paraphimosis", "renal-genitourinary"],
+    "BARKLEY-0385": ["concussion", "neurology-psychiatry"],
+    "BARKLEY-0404": ["Rule of Nines", "general-primary-care"],
+    "BARKLEY-0411": ["Antiretroviral therapy", "respiratory-infectious"],
+    "BARKLEY-0416": ["Rocky Mountain spotted fever", "respiratory-infectious"],
+    "BARKLEY-0422": ["Fluoroquinolone", "general-primary-care"],
+    "BARKLEY-0431": ["interpreter", "professional-role-evidence"],
+    "BARKLEY-0441": ["BMI", "endocrine-metabolic"],
+    "BARKLEY-0461": ["Montelukast", "general-primary-care"],
+    "BARKLEY-0501": ["Orbital cellulitis", "eyes-ears-nose-throat"]
+  };
+  for (const [id, [term, subjectId]] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.match(q.topic, new RegExp(term, "i"));
+    assert.match(q.taxonomy.subtopic, new RegExp(term, "i"));
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has an explicit learning objective`);
+    assert.equal(q.taxonomy.subjectId, subjectId);
+    assert.equal(q.examMappings.barkleyPrep.contentDomain, subjectId);
+  }
+});
+
+test("Barkley severe cross-record answer contamination is repaired", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const mvp = all.find(q => q.questionId === "BARKLEY-0352");
+  assert.equal(mvp.options.find(o => o.id === mvp.correctOptionId).text, "Mitral valve prolapse");
+  assert.match(mvp.rationale.correctAnswer, /midsystolic click/i);
+  assert.match(mvp.clinicalPearl, /Mitral valve prolapse/i);
+  const burn = all.find(q => q.questionId === "BARKLEY-0404");
+  assert.equal(burn.options.find(o => o.id === burn.correctOptionId).text, "9%");
+  assert.match(burn.rationale.correctAnswer, /entire arm.*9%/i);
+  assert.match(burn.clinicalPearl, /Rule of Nines/i);
+  assert.doesNotMatch(burn.rationale.correctAnswer, /booster|seat belt|amiodarone/i);
+});
+
+test("Barkley developmental and infant-thrush rationales are not contaminated by unrelated records", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const formal = all.find(q => q.questionId === "BARKLEY-0304");
+  assert.match(formal.rationale.correctAnswer, /formal operational/i);
+  assert.doesNotMatch(formal.rationale.correctAnswer, /precocious puberty/i);
+  assert.match(formal.clinicalPearl, /abstract and hypothetical reasoning/i);
+  const initiative = all.find(q => q.questionId === "BARKLEY-0307");
+  assert.match(initiative.rationale.correctAnswer, /initiative versus guilt/i);
+  assert.doesNotMatch(initiative.rationale.correctAnswer, /endocarditis/i);
+  assert.match(initiative.clinicalPearl, /imaginative play/i);
+  const thrush = all.find(q => q.questionId === "BARKLEY-0504");
+  assert.match(thrush.rationale.correctAnswer, /oral candidiasis/i);
+  assert.doesNotMatch(thrush.rationale.correctAnswer, /POLST|Medicare/i);
+  assert.match(thrush.clinicalPearl, /thrush/i);
+});
+
+test("Barkley repaired preoperational, urticaria, and conjunctivitis records have aligned teaching fields", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const preop = all.find(q => q.questionId === "BARKLEY-0302");
+  assert.equal(preop.options.find(o => o.id === preop.correctOptionId).text, "Preoperational");
+  assert.match(preop.rationale.correctAnswer, /preoperational stage/i);
+  assert.doesNotMatch(preop.rationale.correctAnswer, /nitroglycerin/i);
+  assert.match(preop.clinicalPearl, /animism/i);
+  const urticaria = all.find(q => q.questionId === "BARKLEY-0405");
+  assert.match(urticaria.topic, /urticaria/i);
+  assert.match(urticaria.clinicalPearl, /second-generation H1 antihistamine/i);
+  assert.doesNotMatch(urticaria.clinicalPearl, /tape sample|pinworm/i);
+  const conjunctivitis = all.find(q => q.questionId === "BARKLEY-0408");
+  assert.match(conjunctivitis.topic, /allergic conjunctivitis/i);
+  assert.match(conjunctivitis.taxonomy.subtopic, /allergic conjunctivitis/i);
+});
+
+test("Barkley truncated topic labels are completed and have explicit learning objectives", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0094": "Confirming Helicobacter pylori eradication",
+    "BARKLEY-0111": "FIB-4 assessment of liver fibrosis risk in MASLD",
+    "BARKLEY-0135": "ACE inhibitors are contraindicated during pregnancy",
+    "BARKLEY-0345": "Infective endocarditis prophylaxis before dental procedures",
+    "BARKLEY-0414": "HPV types 6 and 11 cause most anogenital warts",
+    "BARKLEY-0417": "Nirmatrelvir-ritonavir and CYP3A drug interactions",
+    "BARKLEY-0425": "Hypokalemia increases digoxin toxicity risk",
+    "BARKLEY-0426": "Incidence rate: new cases per person-time",
+    "BARKLEY-0432": "Teach-back communication technique",
+    "BARKLEY-0435": "SOAP documentation: the assessment section",
+    "BARKLEY-0443": "Rear-facing car seat transition criteria",
+    "BARKLEY-0449": "Suspected septic arthritis in a child",
+    "BARKLEY-0471": "RSV vaccination for adults aged 75 years and older",
+    "BARKLEY-0473": "Thiazide-associated hypokalemia",
+    "BARKLEY-0476": "Acute glomerulonephritis: nephritic syndrome",
+    "BARKLEY-0479": "Structured symptom history for dizziness",
+    "BARKLEY-0495": "Scarlet fever: group A streptococcal toxin-mediated illness"
+  };
+  for (const [id, topic] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    assert.equal(q.topic, topic);
+    assert.ok(q.taxonomy.subtopic?.trim(), `${id} has a subtopic`);
+    assert.ok(q.taxonomy.learningObjective?.trim(), `${id} has a learning objective`);
+  }
+});
+
+test("Barkley object-permanence clinical pearl matches the developmental question", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const q = all.find(item => item.questionId === "BARKLEY-0301");
+  assert.match(q.clinicalPearl, /object permanence/i);
+  assert.doesNotMatch(q.clinicalPearl, /hepatitis B|HBsAg|HBIG/i);
+});
+
+test("Barkley bank loader rejects CCRN Adult and CMC payloads", async () => {
+  const { loadBarkleyQuestionBank } = await import("../js/barkley-question-adapter.js");
+  for (const questionId of ["CCRN-ADULT-0001", "CMC-0001"]) {
+    const fetchImpl = async url => ({
+      ok: true,
+      json: async () => url.endsWith("batch-01.json") ? [{ questionId, number: 1 }] : []
+    });
+    await assert.rejects(
+      loadBarkleyQuestionBank({ fetchImpl }),
+      /Invalid Barkley Prep question ID/
+    );
+  }
+});
