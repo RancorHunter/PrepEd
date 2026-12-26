@@ -1,0 +1,792 @@
+{
+  "sectionId": "multisystem",
+  "sectionLabel": "Multisystem",
+  "targetQuestions": 96,
+  "completedQuestions": 60,
+  "questionRange": {
+    "start": 433,
+    "end": 444
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0433",
+      "number": 433,
+      "title": "Septic shock with peripheral hypoperfusion",
+      "stem": "A patient receiving norepinephrine for septic shock has a MAP of 68 mm Hg but worsening mottling, delayed capillary refill, and rising lactate. What is the best next step?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassess the whole perfusion picture, cardiac output, volume responsiveness, and source control rather than relying on MAP alone."
+        },
+        {
+          "id": "B",
+          "text": "Stop vasopressors because MAP is above 65 mm Hg."
+        },
+        {
+          "id": "C",
+          "text": "Treat the lactate number with bicarbonate without reassessing perfusion."
+        },
+        {
+          "id": "D",
+          "text": "Assume the mottling is benign if urine output is unchanged."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "MAP is one target; persistent signs of hypoperfusion require reassessment of flow, volume status, cardiac function, and source control.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A target MAP does not prove adequate tissue perfusion and does not justify abruptly stopping support."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Bicarbonate does not correct the cause of tissue hypoperfusion."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Mottling and delayed refill can signal ongoing circulatory compromise even before urine output changes."
+          }
+        ]
+      },
+      "clinicalPearl": "MAP is one target; persistent signs of hypoperfusion require reassessment of flow, volume status, cardiac function, and source control.",
+      "references": [
+        {
+          "title": "Surviving Sepsis Campaign international guidelines",
+          "organization": "SCCM/ESICM",
+          "year": 2021,
+          "url": "https://doi.org/10.1007/s00134-021-06506-y"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "septic shock with peripheral hypoperfusion",
+        "difficulty": "hard",
+        "clinicalJudgment": "Septic shock with peripheral hypoperfusion: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0434",
+      "number": 434,
+      "title": "Vasopressor extravasation",
+      "stem": "Norepinephrine infusing through a peripheral IV infiltrates and the site becomes pale, cool, and painful. What should the nurse do first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Flush the IV rapidly to clear the medication."
+        },
+        {
+          "id": "B",
+          "text": "Stop the infusion, leave the catheter initially for aspiration/antidote per protocol, and establish alternate access."
+        },
+        {
+          "id": "C",
+          "text": "Apply a tight tourniquet proximal to the site."
+        },
+        {
+          "id": "D",
+          "text": "Remove the catheter immediately and apply ice."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Stop delivery, follow extravasation protocol, aspirate through the catheter if indicated, administer prescribed antidote such as phentolamine, and obtain alternate access.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Flushing may drive more vasopressor into tissue and worsen ischemia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A tourniquet can worsen tissue ischemia and is not routine treatment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Immediate removal may forfeit the opportunity to aspirate residual drug; warm compresses are generally preferred over ice for vasopressor extravasation."
+          }
+        ]
+      },
+      "clinicalPearl": "Stop delivery, follow extravasation protocol, aspirate through the catheter if indicated, administer prescribed antidote such as phentolamine, and obtain alternate access.",
+      "references": [
+        {
+          "title": "ISMP guidelines for safe use of vasopressors",
+          "organization": "Institute for Safe Medication Practices",
+          "year": 2021,
+          "url": "https://www.ismp.org/resources/guidelines-optimizing-safe-implementation-smart-pumps"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "vasopressor extravasation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Vasopressor extravasation: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0435",
+      "number": 435,
+      "title": "Acute right ventricular failure",
+      "stem": "A patient with acute RV infarction is hypotensive with elevated jugular venous pressure, clear lungs, and low cardiac output. Which intervention should be anticipated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Give high-dose nitrates to reduce preload."
+        },
+        {
+          "id": "B",
+          "text": "Aggressively diurese despite low filling and output."
+        },
+        {
+          "id": "C",
+          "text": "Preserve RV preload carefully, avoid unnecessary preload reduction, and urgently coordinate reperfusion and hemodynamic support."
+        },
+        {
+          "id": "D",
+          "text": "Apply high levels of PEEP without assessing hemodynamic effects."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "RV infarction may be preload dependent; cautious volume management and prompt reperfusion are central, avoiding indiscriminate fluid loading.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Nitrates reduce preload and may precipitate severe hypotension in preload-dependent RV infarction."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Aggressive diuresis can worsen RV underfilling and output."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Positive intrathoracic pressure can reduce venous return and worsen RV output."
+          }
+        ]
+      },
+      "clinicalPearl": "RV infarction may be preload dependent; cautious volume management and prompt reperfusion are central, avoiding indiscriminate fluid loading.",
+      "references": [
+        {
+          "title": "Fourth universal definition of myocardial infarction",
+          "organization": "ESC/ACC/AHA/WHF",
+          "year": 2018,
+          "url": "https://doi.org/10.1093/eurheartj/ehy462"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute right ventricular failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute right ventricular failure: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0436",
+      "number": 436,
+      "title": "Cardiogenic shock and mechanical circulatory support",
+      "stem": "A patient with acute MI-related cardiogenic shock remains hypoperfused despite initial vasoactive therapy and revascularization. What is the most appropriate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue escalating multiple vasopressors indefinitely without reassessment."
+        },
+        {
+          "id": "B",
+          "text": "Delay specialist consultation until multiorgan failure develops."
+        },
+        {
+          "id": "C",
+          "text": "Administer repeated empiric fluid boluses despite pulmonary edema."
+        },
+        {
+          "id": "D",
+          "text": "Escalate early to a multidisciplinary shock team to evaluate hemodynamics and suitability for temporary mechanical circulatory support."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Selected patients may benefit from temporary mechanical support; decisions require individualized multidisciplinary assessment.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Indefinite vasoactive escalation without defining shock physiology can worsen injury and delay definitive support."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Early specialist involvement is important before irreversible organ injury."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Repeated fluid boluses can worsen pulmonary edema in cardiogenic shock."
+          }
+        ]
+      },
+      "clinicalPearl": "Selected patients may benefit from temporary mechanical support; decisions require individualized multidisciplinary assessment.",
+      "references": [
+        {
+          "title": "SCAI SHOCK stage classification expert consensus update",
+          "organization": "SCAI",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jscai.2022.100008"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "cardiogenic shock and mechanical circulatory support",
+        "difficulty": "hard",
+        "clinicalJudgment": "Cardiogenic shock and mechanical circulatory support: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0437",
+      "number": 437,
+      "title": "Acute aortic syndrome and blood pressure control",
+      "stem": "A patient has abrupt tearing chest and back pain, pulse asymmetry, and imaging concerning for acute aortic dissection. Which initial hemodynamic goal is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapidly reduce shear stress with IV beta blockade and carefully titrated blood-pressure control while arranging definitive management."
+        },
+        {
+          "id": "B",
+          "text": "Give a vasodilator before controlling heart rate in all cases."
+        },
+        {
+          "id": "C",
+          "text": "Allow severe hypertension to preserve cerebral perfusion."
+        },
+        {
+          "id": "D",
+          "text": "Administer thrombolytic therapy for presumed myocardial infarction."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Anti-impulse therapy reduces heart rate and aortic wall stress; beta blockade is generally initiated before or with vasodilator therapy.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A vasodilator alone can cause reflex tachycardia and increase shear stress."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Uncontrolled hypertension increases risk of extension or rupture; perfusion must be monitored during controlled reduction."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Thrombolysis is contraindicated in suspected aortic dissection because of catastrophic bleeding risk."
+          }
+        ]
+      },
+      "clinicalPearl": "Anti-impulse therapy reduces heart rate and aortic wall stress; beta blockade is generally initiated before or with vasodilator therapy.",
+      "references": [
+        {
+          "title": "2022 ACC/AHA guideline for the diagnosis and management of aortic disease",
+          "organization": "ACC/AHA",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001106"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute aortic syndrome and blood pressure control",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute aortic syndrome and blood pressure control: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0438",
+      "number": 438,
+      "title": "Acute coronary syndrome with ongoing ischemia",
+      "stem": "A patient with NSTEMI has recurrent chest pain, dynamic ST depression, and rising troponin despite initial medical therapy. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Discharge once pain temporarily resolves."
+        },
+        {
+          "id": "B",
+          "text": "Urgent cardiology reassessment and an early invasive strategy based on high-risk features."
+        },
+        {
+          "id": "C",
+          "text": "Delay further evaluation until a routine outpatient stress test."
+        },
+        {
+          "id": "D",
+          "text": "Administer fibrinolysis as routine treatment for NSTEMI."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Recurrent ischemia and dynamic ECG changes indicate high risk and warrant urgent reassessment for invasive management.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Transient symptom improvement does not remove high-risk features or the need for inpatient management."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Outpatient testing is inappropriate with ongoing high-risk acute coronary syndrome features."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Fibrinolysis is not routine treatment for NSTEMI and can cause harm."
+          }
+        ]
+      },
+      "clinicalPearl": "Recurrent ischemia and dynamic ECG changes indicate high risk and warrant urgent reassessment for invasive management.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA guideline for acute coronary syndromes",
+          "organization": "ACC/AHA",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute coronary syndrome with ongoing ischemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute coronary syndrome with ongoing ischemia: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0439",
+      "number": 439,
+      "title": "Acute pericardial tamponade",
+      "stem": "A patient after cardiac surgery develops hypotension, rising CVP, narrow pulse pressure, and diminished chest tube output. What should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Routine postoperative vasodilation."
+        },
+        {
+          "id": "B",
+          "text": "Hypovolemia as the only possible cause."
+        },
+        {
+          "id": "C",
+          "text": "Cardiac tamponade from retained blood or clot and urgent surgical evaluation."
+        },
+        {
+          "id": "D",
+          "text": "Expected effects of analgesia."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Postoperative tamponade is life-threatening and may require immediate surgical re-exploration; classic signs may be incomplete.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Vasodilation alone does not explain rising CVP and impaired filling pattern."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Hypovolemia usually lowers filling pressures; retained clot can cause regional tamponade even with low drain output."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Analgesia does not explain this hemodynamic pattern."
+          }
+        ]
+      },
+      "clinicalPearl": "Postoperative tamponade is life-threatening and may require immediate surgical re-exploration; classic signs may be incomplete.",
+      "references": [
+        {
+          "title": "2024 AHA/ACC guideline for perioperative cardiovascular management",
+          "organization": "AHA/ACC",
+          "year": 2024,
+          "url": "https://doi.org/10.1161/CIR.0000000000001285"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute pericardial tamponade",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute pericardial tamponade: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0440",
+      "number": 440,
+      "title": "Acute myocarditis with ventricular arrhythmia",
+      "stem": "A young adult with recent viral illness develops chest pain, elevated troponin, new LV dysfunction, and sustained ventricular tachycardia. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat as uncomplicated viral syndrome and discharge."
+        },
+        {
+          "id": "B",
+          "text": "Encourage strenuous exercise to improve cardiac conditioning."
+        },
+        {
+          "id": "C",
+          "text": "Assume troponin elevation is noncardiac because of age."
+        },
+        {
+          "id": "D",
+          "text": "Stabilize the ventricular arrhythmia, admit for monitored cardiac care, and evaluate suspected myocarditis."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Sustained VT is immediately life-threatening; suspected myocarditis with electrical/hemodynamic instability requires monitored specialist care.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Myocarditis with ventricular arrhythmia and LV dysfunction is not an uncomplicated outpatient viral illness."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Strenuous exercise is contraindicated during active myocarditis."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Young age does not exclude serious myocardial inflammation or injury."
+          }
+        ]
+      },
+      "clinicalPearl": "Sustained VT is immediately life-threatening; suspected myocarditis with electrical/hemodynamic instability requires monitored specialist care.",
+      "references": [
+        {
+          "title": "2024 ACC Expert Consensus Decision Pathway on myocarditis",
+          "organization": "ACC",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jacc.2024.10.080"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute myocarditis with ventricular arrhythmia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute myocarditis with ventricular arrhythmia: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0441",
+      "number": 441,
+      "title": "Acute pulmonary embolism and anticoagulation",
+      "stem": "A hemodynamically stable patient has imaging-confirmed acute pulmonary embolism and no contraindication to anticoagulation. What is the usual immediate treatment approach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Initiate therapeutic anticoagulation promptly and assess risk for deterioration."
+        },
+        {
+          "id": "B",
+          "text": "Withhold anticoagulation until repeat imaging in 48 hours."
+        },
+        {
+          "id": "C",
+          "text": "Give systemic thrombolysis to every patient with PE."
+        },
+        {
+          "id": "D",
+          "text": "Use an inferior vena cava filter instead of anticoagulation as first-line therapy."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Therapeutic anticoagulation is foundational treatment for acute PE when not contraindicated; intensity and setting depend on risk.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Delaying anticoagulation exposes the patient to clot progression and recurrence."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Systemic thrombolysis is reserved for selected high-risk situations because of bleeding risk."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "IVC filters are generally reserved for selected patients unable to receive anticoagulation or with recurrence despite appropriate therapy."
+          }
+        ]
+      },
+      "clinicalPearl": "Therapeutic anticoagulation is foundational treatment for acute PE when not contraindicated; intensity and setting depend on risk.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC multisociety guideline for acute pulmonary embolism",
+          "organization": "AHA/ACC",
+          "year": 2026,
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001415"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute pulmonary embolism and anticoagulation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute pulmonary embolism and anticoagulation: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0442",
+      "number": 442,
+      "title": "Acute ischemic stroke and blood pressure",
+      "stem": "A patient with acute ischemic stroke is not receiving thrombolysis or thrombectomy and has BP 196/108 mm Hg. Which approach is generally appropriate absent another hypertensive emergency?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rapidly lower systolic pressure below 120 mm Hg."
+        },
+        {
+          "id": "B",
+          "text": "Avoid routine acute BP reduction unless pressure exceeds the recommended threshold or another indication exists; monitor closely."
+        },
+        {
+          "id": "C",
+          "text": "Give a vasopressor to raise BP further."
+        },
+        {
+          "id": "D",
+          "text": "Administer thrombolytic therapy solely because the BP is elevated."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "In patients not receiving reperfusion therapy, permissive hypertension is generally used unless BP is markedly elevated or another urgent indication exists.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Rapid reduction can compromise perfusion to ischemic penumbra."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Further elevation is not indicated without a specific perfusion strategy."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Blood pressure alone is not an indication for thrombolysis."
+          }
+        ]
+      },
+      "clinicalPearl": "In patients not receiving reperfusion therapy, permissive hypertension is generally used unless BP is markedly elevated or another urgent indication exists.",
+      "references": [
+        {
+          "title": "2026 AHA/ASA guideline for early management of acute ischemic stroke",
+          "organization": "AHA/ASA",
+          "year": 2026,
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "acute ischemic stroke and blood pressure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Acute ischemic stroke and blood pressure: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0443",
+      "number": 443,
+      "title": "Sepsis-associated atrial fibrillation",
+      "stem": "A patient with septic shock develops new atrial fibrillation with rapid ventricular response and worsening hypotension. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat the monitor rhythm only and ignore perfusion."
+        },
+        {
+          "id": "B",
+          "text": "Administer an oral rate-control drug and reassess next shift."
+        },
+        {
+          "id": "C",
+          "text": "Assess hemodynamic instability and reversible triggers; if AF is causing instability, prepare for synchronized cardioversion."
+        },
+        {
+          "id": "D",
+          "text": "Start anticoagulation without assessing bleeding risk or duration."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Hemodynamically unstable AF attributable to the rhythm warrants synchronized cardioversion while correcting triggers.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Treatment must account for the patient's perfusion and hemodynamic status, not just the rhythm strip."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral medication is too slow and may worsen hypotension in an unstable patient."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Anticoagulation decisions require assessment of stroke risk, bleeding risk, and context; it does not replace urgent stabilization."
+          }
+        ]
+      },
+      "clinicalPearl": "Hemodynamically unstable AF attributable to the rhythm warrants synchronized cardioversion while correcting triggers.",
+      "references": [
+        {
+          "title": "2023 ACC/AHA/ACCP/HRS guideline for atrial fibrillation",
+          "organization": "ACC/AHA/ACCP/HRS",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001193"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "sepsis-associated atrial fibrillation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Sepsis-associated atrial fibrillation: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0444",
+      "number": 444,
+      "title": "Electrical storm after myocardial infarction",
+      "stem": "A patient with recent MI has three episodes of sustained ventricular tachycardia requiring defibrillation within 24 hours. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat each episode independently and avoid investigating triggers."
+        },
+        {
+          "id": "B",
+          "text": "Stop telemetry to reduce alarm burden."
+        },
+        {
+          "id": "C",
+          "text": "Give a routine oral antiarrhythmic and transfer to an unmonitored bed."
+        },
+        {
+          "id": "D",
+          "text": "Activate urgent expert management for electrical storm, correct reversible triggers, optimize ischemia treatment, and use antiarrhythmic/sedation strategies as prescribed."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Electrical storm requires urgent multidisciplinary treatment, trigger correction, ischemia evaluation, and individualized antiarrhythmic and sympathetic-control strategies.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Repeated malignant ventricular arrhythmias constitute an emergency requiring coordinated treatment and trigger evaluation."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Continuous rhythm monitoring is essential in electrical storm."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Unmonitored care is unsafe and oral therapy alone is inadequate."
+          }
+        ]
+      },
+      "clinicalPearl": "Electrical storm requires urgent multidisciplinary treatment, trigger correction, ischemia evaluation, and individualized antiarrhythmic and sympathetic-control strategies.",
+      "references": [
+        {
+          "title": "2022 ESC guidelines for ventricular arrhythmias and prevention of sudden cardiac death",
+          "organization": "ESC",
+          "year": 2022,
+          "url": "https://doi.org/10.1093/eurheartj/ehac262"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "multisystem",
+        "subtopic": "electrical storm after myocardial infarction",
+        "difficulty": "hard",
+        "clinicalJudgment": "Electrical storm after myocardial infarction: identify high-risk deterioration, prioritize stabilization, and reassess response."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "Multisystem"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
