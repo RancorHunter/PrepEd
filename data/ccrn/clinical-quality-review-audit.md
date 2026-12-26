@@ -1,0 +1,82 @@
+# CCRN Adult Clinical Quality Review — Progress Ledger
+
+**As of:** 2026-12-26  
+**Branch:** `feat/aacn-ccrn-adult-foundation`  
+**Question bank:** `data/ccrn/questions.json`  
+**Bank size:** 600 (unchanged)  
+**Blueprint domains:** 6
+
+## Current phase
+
+The first 78 cardiovascular questions (`CCRN-ADULT-0001`–`CCRN-ADULT-0078`) have received an editorial clinical-content review covering the stem, options, keyed answer, rationale, distractor explanations, clinical pearl, and learning objective.
+
+This is a content review, not a claim that every linked reference has already been shown to support every individual sentence. The reference-source identity audit for this phase is still in progress, and claim-to-source matching remains open where it has not yet been documented.
+
+## Progress
+
+| Domain / phase | Questions | Clinical editorial review | Reference claim review |
+|---|---:|---|---|
+| Cardiovascular | 78 | Complete | In progress |
+| Respiratory | 72 | Not started | Not started |
+| Multisystem | 96 | Not started | Not started |
+| Endocrine / hematology / immunology / GI / renal-GU / integumentary | 126 | Not started | Not started |
+| Musculoskeletal / neurological / behavioral-psychosocial | 108 | Not started | Not started |
+| Professional caring / ethical practice | 120 | Not started | Not started |
+| **Total** | **600** | **78 / 600 reviewed** | **In progress** |
+
+## Cardiovascular editorial findings
+
+### Rewritten or materially differentiated items
+
+- `CCRN-ADULT-0040`: replaced a near-duplicate unstable-AF cardioversion vignette with elective cardioversion anticoagulation planning for AF of uncertain duration.
+- `CCRN-ADULT-0049`: replaced a near-duplicate right-ventricular infarction vignette with recognition of posterior MI and the need for posterior leads.
+- `CCRN-ADULT-0059`: replaced a duplicate pacemaker failure-to-capture vignette with failure to pace/output.
+- `CCRN-ADULT-0064`: replaced a near-duplicate acute MR vignette with acute coronary ostial obstruction after TAVR.
+- `CCRN-ADULT-0065`: replaced a duplicate VF vignette with confirmed asystole and nonshockable-arrest management.
+- `CCRN-ADULT-0074`: replaced a duplicate endocarditis conduction-delay vignette with blood-culture collection before antibiotics when clinically safe.
+- `CCRN-ADULT-0078`: replaced a near-duplicate graft-rejection vignette with cardiac allograft vasculopathy and silent/atypical ischemia.
+
+### Reference refresh
+
+- `CCRN-ADULT-0004`, `0005`, and `0006`: removed the superseded 2023 AHA focused-update citation and retained the current 2025 AHA Adult Advanced Life Support guideline.
+
+### Remaining overlap flags for the full-bank duplicate audit
+
+These pairs or clusters were reviewed as related concepts but need to be compared against the other 522 questions before the full-bank duplicate audit can be closed:
+
+- RV infarction / preload dependence: `0002`, `0049` (the latter was rewritten to posterior MI).
+- Acute pulmonary edema / respiratory support: `0007`, `0013`, `0052`.
+- Tamponade / pericardial constraint across postoperative, inflammatory, traumatic, and post-MI contexts: `0008`, `0019`, `0031`, `0037`, `0054`, `0070`.
+- Cardiogenic shock and perfusion response: `0003`, `0043`, `0067`, `0076`.
+- Aortic dissection and branch-vessel complications: `0009`, `0038`, `0058`, `0069`.
+- Acute post-MI mechanical complications: `0024`, `0025`, `0037`, `0068`.
+- AF and postoperative AF: `0010`, `0022`, `0040` (rewritten), `0072`.
+- Pacing malfunction: `0016`, `0059` (rewritten), `0077`.
+- Limb ischemia after arterial or large-bore access: `0020`, `0051`.
+
+The overlap flags are not all confirmed duplicates; they are retained for the complete cross-bank semantic review.
+
+## Reference-source identity audit
+
+The cardiovascular phase currently contains **112 reference instances across 43 unique source records**. Source identity, publication metadata, and accessible source pages have been independently checked for 41 unique records. Two remain unresolved for independent confirmation/accessibility:
+
+- `Intra-Aortic Balloon Pump: Principles and Clinical Applications` — NCBI Bookshelf page returned an access challenge during this audit.
+- `KDIGO Controversies Conference: Acute Hyperkalemia in the Emergency Department` — the supplied DOI did not resolve through the available source-check route in this pass.
+
+A source's existence or metadata check does not automatically establish that it supports every claim in every mapped question. The ledger therefore keeps claim-to-source support status separate and open until each question-reference pairing has been checked. Older sources are not automatically rejected; the 2012 EAST blunt cardiac injury guideline, for example, remains an identifiable professional-society guideline, with a 2024 review also cited for current context.
+
+## Current structural constraints
+
+The bank remains at 600 questions. The six domain counts remain:
+- Cardiovascular: 78
+- Respiratory: 72
+- Endocrine / hematology / immunology / GI / renal-GU / integumentary: 126
+- Musculoskeletal / neurological / behavioral-psychosocial: 108
+- Multisystem: 96
+- Professional caring / ethical practice: 120
+
+The bank release status remains `draft_needs_evidence_based_verification`. No question has been marked as fully evidence-verified or release-approved by this progress document.
+
+## Durable item-level ledger
+
+See `data/ccrn/clinical-quality-review-ledger.json` for the 600 question-level statuses and reference-source records. The ledger deliberately distinguishes editorial clinical review from source identity verification and claim-level evidence matching.
