@@ -83,11 +83,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Increase potassium replacement according to protocol and monitor potassium frequently while continuing insulin if the level remains above the protocol's hold threshold."
+          "text": "Stop all potassium because the initial value was normal"
         },
         {
           "id": "B",
-          "text": "Stop all potassium because the initial value was normal"
+          "text": "Increase potassium replacement according to protocol and monitor potassium frequently while continuing insulin if the level remains above the protocol's hold threshold."
         },
         {
           "id": "C",
@@ -98,12 +98,12 @@
           "text": "Administer sodium polystyrene sulfonate for the falling potassium"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Insulin and correction of acidosis shift potassium intracellularly. A falling concentration requires prompt replacement and frequent reassessment; insulin is withheld if potassium falls below the protocol threshold, commonly 3.5 mEq/L in current consensus guidance.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "The current low and falling potassium requires replacement; the initial value does not reflect total-body stores."
           },
           {
@@ -150,11 +150,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Stop all heparin exposures and initiate a non-heparin anticoagulant after urgent evaluation of the clinical probability of HIT."
+          "text": "Continue heparin and transfuse platelets to normalize the count"
         },
         {
           "id": "B",
-          "text": "Continue heparin and transfuse platelets to normalize the count"
+          "text": "Stop all heparin exposures and initiate a non-heparin anticoagulant after urgent evaluation of the clinical probability of HIT."
         },
         {
           "id": "C",
@@ -165,12 +165,12 @@
           "text": "Start warfarin monotherapy immediately while platelets remain low"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "A greater than 50% platelet fall with new thrombosis in the typical time window is concerning for HIT. All heparin sources, including flushes, should be stopped; use a non-heparin anticoagulant when clinical probability is sufficient while confirmatory testing proceeds.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Continued heparin can amplify antibody-mediated platelet activation and thrombosis; platelet transfusion is not routine absent bleeding or a specific indication."
           },
           {
@@ -217,31 +217,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Treat the underlying cause urgently and provide targeted blood-component support for clinically significant bleeding or procedures, guided by serial coagulation results."
-        },
-        {
-          "id": "B",
           "text": "Transfuse platelets and plasma to normalize all laboratory values regardless of bleeding"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Administer therapeutic anticoagulation to every patient with DIC"
+        },
+        {
+          "id": "C",
+          "text": "Treat the underlying cause urgently and provide targeted blood-component support for clinically significant bleeding or procedures, guided by serial coagulation results."
         },
         {
           "id": "D",
           "text": "Withhold source control until coagulation tests normalize"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "DIC is a systemic process driven by the underlying trigger. Source control and treatment of sepsis are central; blood components are used according to bleeding, procedural needs, and laboratory trends rather than to normalize every value in a nonbleeding patient.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Laboratory abnormalities alone do not mandate indiscriminate transfusion; component therapy is guided by bleeding and procedures."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Anticoagulation may be appropriate in selected thrombosis-predominant cases but is not universal and can worsen active bleeding."
           },
           {
@@ -284,11 +284,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Resuscitate carefully, begin vasoactive therapy such as octreotide, administer antibiotic prophylaxis, and arrange urgent endoscopic therapy."
+          "text": "Use a proton-pump inhibitor alone and defer vasoactive therapy until endoscopy"
         },
         {
           "id": "B",
-          "text": "Use a proton-pump inhibitor alone and defer vasoactive therapy until endoscopy"
+          "text": "Resuscitate carefully, begin vasoactive therapy such as octreotide, administer antibiotic prophylaxis, and arrange urgent endoscopic therapy."
         },
         {
           "id": "C",
@@ -299,12 +299,12 @@
           "text": "Administer prophylactic anticoagulation during active hemorrhage"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Suspected acute variceal hemorrhage requires coordinated resuscitation, early vasoactive medication to reduce portal pressure, antibiotic prophylaxis to reduce infection and rebleeding risk, and prompt endoscopic treatment. Avoid excessive volume loading that may increase portal pressure.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "A PPI alone does not address portal-pressure-driven variceal bleeding; vasoactive treatment and antibiotics are indicated early."
           },
           {
@@ -485,31 +485,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Urgent nephrology evaluation and initiation or intensification of dialysis for uremic pericarditis, with close monitoring for tamponade."
-        },
-        {
-          "id": "B",
           "text": "Treat with NSAID monotherapy and defer nephrology consultation"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Administer a large fluid bolus to reduce pericardial inflammation"
+        },
+        {
+          "id": "C",
+          "text": "Urgent nephrology evaluation and initiation or intensification of dialysis for uremic pericarditis, with close monitoring for tamponade."
         },
         {
           "id": "D",
           "text": "Discharge because the patient has no current tamponade"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Uremic pericarditis is an indication for prompt dialysis initiation or intensification when attributable to inadequate clearance. Monitor hemodynamics and echocardiographic findings because effusion may progress to tamponade; avoid assuming routine anti-inflammatory therapy alone is sufficient.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "NSAIDs may be inappropriate in advanced kidney failure and do not address the uremic cause; dialysis is central."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "A fluid bolus does not treat uremic pericarditis and may worsen volume overload."
           },
           {
@@ -552,11 +552,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Urgent renal replacement therapy while continuing immediate stabilization of hyperkalemia and cardiopulmonary status."
+          "text": "Continue observation because creatinine may improve spontaneously"
         },
         {
           "id": "B",
-          "text": "Continue observation because creatinine may improve spontaneously"
+          "text": "Urgent renal replacement therapy while continuing immediate stabilization of hyperkalemia and cardiopulmonary status."
         },
         {
           "id": "C",
@@ -567,12 +567,12 @@
           "text": "Use a loop diuretic as the only response despite refractory pulmonary edema and hyperkalemia"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Refractory hyperkalemia with ECG changes, severe metabolic acidosis, and fluid overload are urgent indications for renal replacement therapy. Temporizing therapies protect the patient while dialysis is arranged but do not remove total-body potassium.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Waiting is unsafe with refractory ECG changes, acidosis, and pulmonary edema."
           },
           {
@@ -619,11 +619,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Stop the transfusion, initiate the acute reaction protocol, and treat the life-threatening hyperkalemia with continuous ECG monitoring."
+          "text": "Slow the transfusion and recheck potassium in one hour"
         },
         {
           "id": "B",
-          "text": "Slow the transfusion and recheck potassium in one hour"
+          "text": "Stop the transfusion, initiate the acute reaction protocol, and treat the life-threatening hyperkalemia with continuous ECG monitoring."
         },
         {
           "id": "C",
@@ -634,12 +634,12 @@
           "text": "Treat fever only and continue the transfusion"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Suspected acute hemolytic transfusion reaction requires immediate cessation of the product and transfusion-service notification. Hemolysis can release potassium and precipitate lethal dysrhythmias; manage hyperkalemia urgently while supporting perfusion and renal function.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Even a slower rate continues exposure to incompatible blood and delays hyperkalemia treatment."
           },
           {
@@ -686,11 +686,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Offload pressure immediately, document and stage the finding according to current pressure-injury definitions, and implement an individualized prevention and skin-surveillance plan."
+          "text": "Massage the area vigorously to restore circulation"
         },
         {
           "id": "B",
-          "text": "Massage the area vigorously to restore circulation"
+          "text": "Offload pressure immediately, document and stage the finding according to current pressure-injury definitions, and implement an individualized prevention and skin-surveillance plan."
         },
         {
           "id": "C",
@@ -701,12 +701,12 @@
           "text": "Wait for skin breakdown before initiating pressure redistribution"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Persistent deep red, maroon, or purple discoloration with intact skin may indicate deep tissue pressure injury. Immediate pressure redistribution and careful assessment are essential; avoid massage and reassess surrounding skin and perfusion.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Massage can worsen tissue damage and is not recommended over pressure-injured tissue."
           },
           {
@@ -753,35 +753,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Suspect transfusion-associated circulatory overload, stop or slow the transfusion as clinically indicated, support oxygenation, and treat hydrostatic volume overload."
-        },
-        {
-          "id": "B",
           "text": "Diagnose TRALI and give repeated fluid boluses"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Continue transfusion because dyspnea is expected"
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Give hypotonic fluid to lower serum osmolality"
+        },
+        {
+          "id": "D",
+          "text": "Suspect transfusion-associated circulatory overload, stop or slow the transfusion as clinically indicated, support oxygenation, and treat hydrostatic volume overload."
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "TACO is hydrostatic pulmonary edema related to transfusion-associated circulatory overload. Hypertension, JVD, crackles, and elevated filling-pressure evidence support this diagnosis; provide respiratory support and diuresis when appropriate while notifying the transfusion service.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "The signs of hydrostatic overload favor TACO; fluid boluses worsen pulmonary edema."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "New dyspnea during transfusion is not expected and requires immediate evaluation and response."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Hypotonic fluid does not treat hydrostatic pulmonary edema and may worsen volume excess."
           }
         ]
