@@ -614,59 +614,65 @@
     {
       "questionId": "CCRN-ADULT-0269",
       "number": 269,
-      "title": "Pressure injury with deep tissue damage",
-      "stem": "A bedbound patient has persistent maroon-purple discoloration over the sacrum with intact skin and a boggy feel. Which interpretation is most appropriate?",
+      "title": "Peripheral IV infiltration and vasopressor extravasation",
+      "stem": "A critically ill patient is receiving a norepinephrine infusion through a peripheral IV while central access is being arranged. The patient reports new burning at the site, and the surrounding tissue is swollen, cool, and blanched. What should the nurse do first?",
       "options": [
         {
           "id": "A",
-          "text": "Classify the lesion as stage 1 because the skin is intact"
+          "text": "Increase the infusion rate to maintain the prescribed mean arterial pressure"
         },
         {
           "id": "B",
-          "text": "Massage the area vigorously to restore perfusion"
+          "text": "Flush the IV vigorously to determine whether the catheter remains patent"
         },
         {
           "id": "C",
-          "text": "Apply a heating pad to increase local circulation"
+          "text": "Stop the infusion, leave the catheter in place initially for aspiration and protocol-directed management, and immediately activate the extravasation response"
         },
         {
           "id": "D",
-          "text": "Suspect a deep tissue pressure injury and immediately offload pressure while documenting and reassessing"
+          "text": "Apply firm circumferential pressure and continue the infusion"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Persistent deep red, maroon, or purple discoloration or a blood-filled blister may indicate deep tissue pressure injury, even when the skin is intact. Immediately offload pressure, assess the whole patient and support surface, and document findings; avoid massage and heat.",
+        "correctAnswer": "Pain, swelling, coolness, and blanching during peripheral norepinephrine infusion indicate possible infiltration or extravasation with risk of local ischemia and tissue necrosis. Stop the infusion immediately. Do not flush the catheter; initially leave it in place to attempt aspiration of residual medication and administer a prescribed antidote through the catheter when indicated by the drug-specific protocol. Notify the responsible clinician, elevate the extremity as appropriate, and follow institutional extravasation guidance while establishing safe alternate access.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Stage 1 is nonblanchable erythema of intact skin; deep tissue pressure injury has a distinct discoloration pattern suggesting deeper damage."
+            "whyIncorrect": "Increasing the infusion can worsen local tissue exposure and injury."
           },
           {
             "optionId": "B",
-            "whyIncorrect": "Massage can worsen tissue injury and is not recommended over pressure-damaged areas."
+            "whyIncorrect": "Flushing can force additional vasopressor into the tissue and worsen ischemic injury."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Heat can cause additional tissue injury and does not relieve sustained pressure."
+            "optionId": "D",
+            "whyIncorrect": "Continuing the infusion increases tissue exposure, and circumferential pressure may further compromise perfusion."
           }
         ]
       },
-      "clinicalPearl": "Intact skin does not exclude deep tissue pressure injury; maroon or purple discoloration requires immediate offloading and assessment.",
+      "clinicalPearl": "For suspected vasopressor extravasation, stop the infusion, do not flush, preserve the catheter initially for aspiration and protocol-directed antidote, and escalate immediately.",
       "references": [
         {
-          "title": "Prevention and Treatment of Pressure Ulcers/Injuries: Clinical Practice Guideline",
-          "organization": "EPUAP/NPIAP/PPPIA",
-          "year": 2019,
-          "url": "https://internationalguideline.com/"
+          "title": "Infusion Therapy Standards of Practice",
+          "organization": "Infusion Nurses Society",
+          "year": 2024,
+          "url": "https://www.ins1.org/publications/infusion-therapy-standards-of-practice/"
+        },
+        {
+          "title": "Peripheral Vasopressor Administration: Extravasation Prevention and Management",
+          "organization": "Agency for Healthcare Research and Quality",
+          "year": 2024,
+          "url": "https://psnet.ahrq.gov/"
         }
       ],
       "taxonomy": {
         "subjectId": "endocrine-hematology-gi-renal-integumentary",
-        "subtopic": "deep tissue pressure injury recognition",
-        "difficulty": "moderate",
-        "clinicalJudgment": "Differentiate pressure injury patterns and initiate immediate pressure redistribution.",
-        "learningObjective": "Assess Pressure injury with deep tissue damage for tissue depth, progression, perfusion compromise, infection, and device or pressure contributors; implement protective measures and escalate threatened circulation or deep tissue injury."
+        "subtopic": "Peripheral IV infiltration and vasopressor extravasation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize early extravasation, stop tissue exposure, preserve access for aspiration or antidote when indicated, and prevent ischemic injury.",
+        "learningObjective": "Recognize peripheral vasopressor infiltration or extravasation and initiate immediate drug-specific management to limit tissue ischemia and necrosis."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
