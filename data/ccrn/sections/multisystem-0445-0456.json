@@ -279,59 +279,65 @@
     {
       "questionId": "CCRN-ADULT-0449",
       "number": 449,
-      "title": "Submersion injury: respiratory deterioration",
-      "stem": "A patient rescued from submersion is initially awake but develops increasing work of breathing, hypoxemia, and bilateral crackles several hours later. Which explanation best guides care?",
+      "title": "Submersion injury with hypoxic-ischemic brain injury",
+      "stem": "An adult is rescued after prolonged submersion and receives CPR with return of spontaneous circulation. The patient remains comatose and has bilateral pulmonary opacities. Which post-resuscitation nursing priority best reduces secondary injury while neurologic evaluation proceeds?",
       "options": [
         {
           "id": "A",
-          "text": "Consider delayed respiratory symptoms evidence against aspiration-related lung injury."
+          "text": "Maintain oxygen saturation at 100% indefinitely and allow marked hypocapnia to prevent cerebral edema"
         },
         {
           "id": "B",
-          "text": "Give prophylactic antibiotics to every submersion patient regardless of clinical evidence of infection."
+          "text": "Titrate oxygen and ventilation to post-cardiac-arrest targets, support perfusion, initiate protocol-directed temperature control when indicated, and monitor for seizures"
         },
         {
           "id": "C",
-          "text": "Treat crackles with diuretics alone without reassessing oxygenation or ventilatory status."
+          "text": "Begin neurologic prognostication immediately based on the initial examination"
         },
         {
           "id": "D",
-          "text": "Suspect evolving aspiration-related pulmonary edema, support oxygenation and ventilation according to severity, and monitor for respiratory failure."
+          "text": "Withhold continuous monitoring because the initial hypoxic insult cannot be modified"
         }
       ],
-      "correctOptionId": "D",
+      "correctOptionId": "B",
       "rationale": {
-        "correctAnswer": "Aspiration-related lung injury can evolve after rescue and cause pulmonary edema and acute respiratory distress. Provide oxygenation and ventilatory support according to severity, monitor closely, and reassess for evolving respiratory failure.",
+        "correctAnswer": "Submersion can cause hypoxemia, cardiac arrest, and hypoxic-ischemic brain injury. After return of spontaneous circulation, care should prevent additional hypoxemia, hyperoxemia, abnormal carbon dioxide levels, hypotension, fever, and unrecognized seizures. Titrate oxygen once reliable measurements are available, target normocapnia and adequate perfusion, use deliberate temperature control for patients who do not follow commands, and defer prognostication until the recommended time and multimodal assessment are completed.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Pulmonary injury can evolve over hours after aspiration; an initially reassuring examination does not exclude later hypoxemia or respiratory failure."
-          },
-          {
-            "optionId": "B",
-            "whyIncorrect": "Routine prophylactic antibiotics are not indicated for every submersion event; assess for infection and use antimicrobials when clinically indicated."
+            "whyIncorrect": "Prolonged hyperoxia and marked hypocapnia can cause harm; post-ROSC oxygen and ventilation should be titrated to guideline targets."
           },
           {
             "optionId": "C",
-            "whyIncorrect": "Crackles and hypoxemia after submersion may reflect lung injury rather than hydrostatic volume overload. Respiratory assessment and support take priority over empiric diuresis."
+            "whyIncorrect": "Early examination is confounded by sedation, temperature management, and evolving injury; prognostication requires delayed multimodal assessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Ongoing critical-care interventions can reduce secondary injury and detect treatable complications after the initial insult."
           }
         ]
       },
-      "clinicalPearl": "Prevent catheter-associated infection through aseptic insertion and maintenance, daily necessity review, and prompt removal when central access is no longer indicated.",
+      "clinicalPearl": "After submersion-related cardiac arrest, prevent secondary hypoxic-ischemic injury with controlled oxygenation, normocapnia, hemodynamic support, temperature control when indicated, seizure evaluation, and delayed multimodal prognostication.",
       "references": [
         {
-          "title": "Guidelines for the Prevention of Intravascular Catheter-Related Infections",
-          "organization": "Centers for Disease Control and Prevention",
-          "year": 2011,
-          "url": "https://www.cdc.gov/infection-control/hcp/intravascular-catheter-related-infection/index.html"
+          "title": "Part 11: Post-Cardiac Arrest Care",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care/"
+        },
+        {
+          "title": "Adult Post–Cardiac Arrest Care Algorithm",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://www.heart.org/en/-/media/CPR-Files/CPR-Guidelines-Files/2025-Algorithms/Algorithm-ACLS-PCAC-250527.pdf"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "Delayed respiratory failure after submersion injury",
+        "subtopic": "Submersion injury with hypoxic-ischemic brain injury and post-cardiac-arrest care",
         "difficulty": "hard",
-        "clinicalJudgment": "Interpret delayed hypoxemia and crackles after rescue as possible evolving pulmonary injury rather than assuming early stability excludes deterioration.",
-        "learningObjective": "Recognize evolving aspiration-related lung injury after submersion and provide severity-guided respiratory support and monitoring."
+        "clinicalJudgment": "Recognize hypoxic-ischemic injury after submersion and prevent secondary brain injury during post-ROSC critical care.",
+        "learningObjective": "Prioritize post-cardiac-arrest care after submersion injury by preventing secondary hypoxic-ischemic injury, maintaining oxygenation, ventilation and perfusion targets, and coordinating temperature and seizure management."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
@@ -681,59 +687,65 @@
     {
       "questionId": "CCRN-ADULT-0455",
       "number": 455,
-      "title": "Palliative dyspnea in advanced critical illness",
-      "stem": "A patient with advanced illness has chosen comfort-focused treatment and reports severe air hunger despite positioning, a fan, and oxygen for documented hypoxemia. Which intervention is appropriate?",
+      "title": "Pain assessment and multimodal analgesia in a nonverbal ICU patient",
+      "stem": "A mechanically ventilated adult recovering from major abdominal surgery cannot self-report pain. During turning, the patient grimaces, guards the abdomen, and develops tachycardia and ventilator dyssynchrony. The Critical-Care Pain Observation Tool (CPOT) score increases from 1 to 6. Which action is most appropriate?",
       "options": [
         {
           "id": "A",
-          "text": "Escalate oxygen to maximal flow regardless of saturation, tolerance, or observed comfort response."
+          "text": "Assume the patient has no pain because the patient cannot provide a numeric rating"
         },
         {
           "id": "B",
-          "text": "Use an appropriately titrated systemic opioid for refractory dyspnea, continue nonpharmacologic measures, and reassess comfort and adverse effects."
+          "text": "Administer a sedative as the first response without assessing pain"
         },
         {
           "id": "C",
-          "text": "Avoid opioids because they are never appropriate for breathlessness."
+          "text": "Treat the findings as probable pain, use the unit's assessment-driven analgesia protocol, consider multimodal measures, and reassess response"
         },
         {
           "id": "D",
-          "text": "Use a benzodiazepine as the sole first-line treatment for air hunger without assessing pain or dyspnea response."
+          "text": "Avoid analgesia because opioids always prevent ventilator liberation"
         }
       ],
-      "correctOptionId": "B",
+      "correctOptionId": "C",
       "rationale": {
-        "correctAnswer": "Use an appropriately titrated systemic opioid for refractory dyspnea while continuing nonpharmacologic measures and monitoring comfort and adverse effects. Oxygen should be guided by hypoxemia and patient benefit rather than used as the sole treatment for air hunger.",
+        "correctAnswer": "When a critically ill patient cannot self-report, validated behavioral tools such as CPOT or the Behavioral Pain Scale can support pain assessment. A rising CPOT score with guarding, grimacing, and physiologic changes during movement is consistent with pain. Use an assessment-driven, stepwise analgesia plan, address the provoking cause, consider nonopioid adjuncts when appropriate, and reassess after intervention. Treating pain before adding sedation helps avoid masking an untreated symptom.",
         "distractors": [
           {
             "optionId": "A",
-            "whyIncorrect": "Oxygen should be guided by hypoxemia and patient benefit; maximal flow does not reliably relieve air hunger and may add burden without improving comfort."
+            "whyIncorrect": "Inability to communicate does not exclude pain; behavioral assessment is appropriate when self-report is unavailable."
           },
           {
-            "optionId": "C",
-            "whyIncorrect": "Systemic opioids can be appropriate for refractory dyspnea when carefully titrated to the patient's goals and response. A categorical prohibition would leave severe suffering untreated."
+            "optionId": "B",
+            "whyIncorrect": "Sedation does not treat pain and can obscure assessment; assess and treat pain before adding sedative medication when clinically appropriate."
           },
           {
             "optionId": "D",
-            "whyIncorrect": "Benzodiazepines are not a substitute for treating refractory dyspnea with appropriate symptom-directed measures and may cause sedation or respiratory adverse effects."
+            "whyIncorrect": "Analgesia should be individualized and titrated; untreated pain can worsen distress and interfere with recovery and ventilator liberation."
           }
         ]
       },
-      "clinicalPearl": "Heat stroke is a time-critical hyperthermic emergency; initiate rapid whole-body cooling while supporting airway, circulation, and organ function.",
+      "clinicalPearl": "For nonverbal ICU patients, use CPOT or BPS, treat pain with an assessment-driven multimodal plan, and reassess rather than substituting sedation for analgesia.",
       "references": [
         {
-          "title": "Wilderness Medical Society Clinical Practice Guidelines for the Prevention and Treatment of Heat Illness: 2024 Update",
-          "organization": "Wilderness Medical Society",
-          "year": 2024,
-          "url": "https://doi.org/10.1177/10806032241227924"
+          "title": "Guidelines for the Prevention and Management of Pain, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2018,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/guidelines-for-the-prevention-and-management-of-pa"
+        },
+        {
+          "title": "ICU Liberation Bundle: Assess, Prevent, and Manage Pain",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/iculiberation-home/abcdef-bundles"
         }
       ],
       "taxonomy": {
         "subjectId": "multisystem",
-        "subtopic": "Refractory dyspnea during comfort-focused critical care",
+        "subtopic": "Pain assessment and multimodal analgesia in critically ill adults",
         "difficulty": "hard",
-        "clinicalJudgment": "Prioritize symptom relief and reassessment of comfort rather than escalating oxygen indiscriminately or withholding opioids categorically.",
-        "learningObjective": "Relieve refractory air hunger with individualized opioid titration and nonpharmacologic support aligned with the patient's comfort goals."
+        "clinicalJudgment": "Recognize pain in a nonverbal critically ill patient, select validated assessment methods, and prioritize analgesia with reassessment.",
+        "learningObjective": "Assess pain in a critically ill adult who cannot self-report using validated behavioral tools and implement an individualized, assessment-driven multimodal analgesia plan."
       },
       "examMappings": {
         "ccrnAdultDirectCare": {
