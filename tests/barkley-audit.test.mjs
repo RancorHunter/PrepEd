@@ -112,7 +112,7 @@ test("Barkley descriptive topics and subject assignments match additional learni
   for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   const expected = {
     "BARKLEY-0326": ["MenACWY", "preventive-health"],
-    "BARKLEY-0412": ["Pneumocystis", "respiratory-infectious"],
+    "BARKLEY-0412": ["prophylaxis", "respiratory-infectious"],
     "BARKLEY-0418": ["St. John's wort", "womens-health-pregnancy"],
     "BARKLEY-0420": ["warfarin", "hematology-immunology"],
     "BARKLEY-0517": ["ICD-10-CM", "professional-role-evidence"],
