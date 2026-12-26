@@ -16,31 +16,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Administer IV hydrocortisone without waiting for confirmatory testing"
-        },
-        {
-          "id": "B",
           "text": "Restrict fluids and administer a loop diuretic"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Give IV levothyroxine as the primary treatment"
+        },
+        {
+          "id": "C",
+          "text": "Administer IV hydrocortisone without waiting for confirmatory testing"
         },
         {
           "id": "D",
           "text": "Delay glucocorticoids until a cosyntropin test is completed"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "Adrenal crisis is a time-critical deficiency of cortisol, often accompanied by mineralocorticoid deficiency in primary disease. Give stress-dose IV hydrocortisone promptly with isotonic fluid and dextrose as indicated; testing must not delay treatment.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "A diuretic can worsen volume depletion and does not correct cortisol deficiency."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Fluid restriction does not treat shock or adrenal hormone deficiency."
           },
           {
@@ -83,11 +83,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Begin isotonic IV crystalloid rehydration, assessing cardiac and renal tolerance"
+          "text": "Administer a thiazide diuretic to increase urinary calcium excretion"
         },
         {
           "id": "B",
-          "text": "Administer a thiazide diuretic to increase urinary calcium excretion"
+          "text": "Begin isotonic IV crystalloid rehydration, assessing cardiac and renal tolerance"
         },
         {
           "id": "C",
@@ -98,12 +98,12 @@
           "text": "Give an IV calcium supplement to stabilize the myocardium"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Severe symptomatic hypercalcemia commonly causes volume depletion and reduced glomerular filtration. Isotonic IV fluids restore intravascular volume and promote renal calcium excretion; monitor carefully for overload, especially with cardiac or renal dysfunction. Antiresorptive therapy is then selected based on cause and clinical context.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Thiazides reduce urinary calcium excretion and can aggravate hypercalcemia."
           },
           {
@@ -217,35 +217,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Stop the transfusion and maintain IV access with normal saline using new tubing"
-        },
-        {
-          "id": "B",
           "text": "Slow the transfusion and administer acetaminophen"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Flush the existing blood tubing into the patient"
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Discard the blood bag and tubing before notifying the blood bank"
+        },
+        {
+          "id": "D",
+          "text": "Stop the transfusion and maintain IV access with normal saline using new tubing"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "The presentation is concerning for an acute hemolytic transfusion reaction. Stop the transfusion immediately, keep venous access open with normal saline through new tubing, assess and support the patient, and promptly notify the provider and transfusion service. Preserve the blood product and tubing for investigation according to policy.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Slowing the transfusion continues exposure to potentially incompatible blood."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Flushing the blood tubing may deliver additional incompatible blood."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "The blood bag and tubing are important specimens for the transfusion service investigation and should be retained per protocol."
           }
         ]
@@ -284,35 +284,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Initiate urgent therapeutic plasma exchange and corticosteroid-based immunosuppression"
-        },
-        {
-          "id": "B",
           "text": "Transfuse platelets prophylactically to normalize the count"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Begin heparin infusion as the sole treatment"
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Wait for spontaneous recovery while monitoring the platelet count"
+        },
+        {
+          "id": "D",
+          "text": "Initiate urgent therapeutic plasma exchange and corticosteroid-based immunosuppression"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Immune-mediated TTP is a hematologic emergency caused by severe ADAMTS13 deficiency. Urgent plasma exchange is lifesaving and should begin when suspicion is high; immunosuppression and caplacizumab may be incorporated according to specialist guidance. Do not delay treatment while awaiting ADAMTS13 results.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Platelet transfusion is generally avoided in TTP unless there is life-threatening bleeding or an essential invasive procedure because it may worsen microvascular thrombosis."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Anticoagulation alone does not address the ADAMTS13 autoantibody-mediated process."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Untreated TTP can progress rapidly and has high mortality; observation is unsafe."
           }
         ]
@@ -351,11 +351,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Provide oxygen as needed, incentive spirometry, analgesia, antibiotics, and prompt evaluation for transfusion"
+          "text": "Encourage fluid restriction and avoid analgesics"
         },
         {
           "id": "B",
-          "text": "Encourage fluid restriction and avoid analgesics"
+          "text": "Provide oxygen as needed, incentive spirometry, analgesia, antibiotics, and prompt evaluation for transfusion"
         },
         {
           "id": "C",
@@ -366,12 +366,12 @@
           "text": "Delay antibiotics until blood cultures identify an organism"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "The combination of a new infiltrate and respiratory symptoms in sickle cell disease is acute chest syndrome. Management is multimodal: oxygen for hypoxemia, incentive spirometry, adequate analgesia, empiric antibiotics, careful hydration, and transfusion when severity or progression warrants it.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Fluid restriction may worsen sickling risk, and undertreated pain can impair ventilation; analgesia should be adequate and monitored."
           },
           {
@@ -418,11 +418,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Initiate prompt guideline-directed therapy for fulminant C. difficile, resuscitate, and obtain urgent surgical consultation"
+          "text": "Give antimotility medication and observe for 24 hours"
         },
         {
           "id": "B",
-          "text": "Give antimotility medication and observe for 24 hours"
+          "text": "Initiate prompt guideline-directed therapy for fulminant C. difficile, resuscitate, and obtain urgent surgical consultation"
         },
         {
           "id": "C",
@@ -433,12 +433,12 @@
           "text": "Delay treatment until stool culture and sensitivity results return"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Hypotension, ileus or megacolon, and systemic toxicity indicate fulminant C. difficile infection. Start recommended high-dose enteral vancomycin with IV metronidazole (and rectal vancomycin when ileus limits delivery), provide resuscitation, institute infection precautions, and involve surgery early for deterioration or toxic megacolon.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Antimotility agents can worsen ileus and toxic megacolon and are inappropriate in this presentation."
           },
           {
@@ -485,35 +485,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Activate urgent surgical and vascular evaluation while supporting perfusion and initiating broad-spectrum antibiotics"
-        },
-        {
-          "id": "B",
           "text": "Administer laxatives and reassess abdominal pain"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Begin enteral feeding to preserve gut integrity"
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Treat the lactate value alone and defer imaging or consultation"
+        },
+        {
+          "id": "D",
+          "text": "Activate urgent surgical and vascular evaluation while supporting perfusion and initiating broad-spectrum antibiotics"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Peritonitis in suspected acute mesenteric ischemia suggests advanced bowel injury or infarction and requires immediate surgical evaluation. Resuscitation, broad-spectrum antibiotics, and urgent definitive assessment are essential; do not delay escalation for serial lactate measurements or routine feeding.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Laxatives are contraindicated in a possible surgical abdomen and do not address ischemic bowel."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Enteral feeding is unsafe with suspected bowel ischemia and peritonitis."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Lactate is a severity marker but treating the number alone does not restore mesenteric perfusion or address necrotic bowel."
           }
         ]
@@ -552,35 +552,35 @@
       "options": [
         {
           "id": "A",
-          "text": "Arrange immediate transfer to a liver-transplant center while providing intensive supportive care"
-        },
-        {
-          "id": "B",
           "text": "Manage on a general ward until the INR exceeds 5"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Administer fresh frozen plasma routinely to normalize the INR in the absence of bleeding or a procedure"
         },
         {
-          "id": "D",
+          "id": "C",
           "text": "Assume the confusion is medication-related and defer liver evaluation"
+        },
+        {
+          "id": "D",
+          "text": "Arrange immediate transfer to a liver-transplant center while providing intensive supportive care"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "D",
       "rationale": {
         "correctAnswer": "Acute liver failure is characterized by acute hepatic injury with coagulopathy and encephalopathy in a patient without preexisting cirrhosis. It can deteriorate rapidly; early transfer to a transplant-capable center is recommended while etiology-specific therapy and intensive monitoring proceed. INR is also a prognostic marker, and routine plasma correction can obscure trends without improving outcomes absent bleeding or a procedure.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Waiting for a higher INR risks losing the window for specialist assessment and transplant evaluation."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Routine plasma administration solely to normalize INR is generally avoided because it may obscure prognostic trends and is not indicated without bleeding or an invasive procedure."
           },
           {
-            "optionId": "D",
+            "optionId": "C",
             "whyIncorrect": "Encephalopathy with coagulopathy in acute hepatic injury is a defining emergency, not a reason to defer evaluation."
           }
         ]
@@ -686,11 +686,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Closely monitor urine output, hemodynamics, electrolytes, and volume status while replacing fluid losses as prescribed"
+          "text": "Clamp the catheter intermittently to prevent further urine production"
         },
         {
           "id": "B",
-          "text": "Clamp the catheter intermittently to prevent further urine production"
+          "text": "Closely monitor urine output, hemodynamics, electrolytes, and volume status while replacing fluid losses as prescribed"
         },
         {
           "id": "C",
@@ -701,12 +701,12 @@
           "text": "Administer a potassium-wasting diuretic to maintain urine flow"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Marked diuresis after relief of obstruction can cause hypovolemia and electrolyte disturbances. Monitor hourly output, vital signs, weight, renal function, and electrolytes; replace a portion of ongoing losses based on clinical status and prescribed protocol rather than attempting to stop physiologic drainage.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Clamping the catheter can recreate obstruction and does not prevent renal post-obstructive diuresis."
           },
           {
@@ -753,11 +753,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Urgent surgical exploration and debridement with broad-spectrum IV antibiotics"
+          "text": "Wait for crepitus or confirmatory imaging before consulting surgery"
         },
         {
           "id": "B",
-          "text": "Wait for crepitus or confirmatory imaging before consulting surgery"
+          "text": "Urgent surgical exploration and debridement with broad-spectrum IV antibiotics"
         },
         {
           "id": "C",
@@ -768,12 +768,12 @@
           "text": "Delay antibiotics until operative cultures are finalized"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "B",
       "rationale": {
         "correctAnswer": "Necrotizing soft-tissue infection is a time-critical surgical emergency. Pain out of proportion, rapid progression, and systemic toxicity warrant immediate surgical consultation and operative source control, with broad-spectrum IV antibiotics started promptly. Absence of crepitus does not exclude the diagnosis.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Waiting for late signs or imaging can delay life-saving source control."
           },
           {
@@ -820,31 +820,31 @@
       "options": [
         {
           "id": "A",
-          "text": "Escharotomy to relieve constriction and restore distal perfusion"
-        },
-        {
-          "id": "B",
           "text": "Tight circumferential compression dressing to limit edema"
         },
         {
-          "id": "C",
+          "id": "B",
           "text": "Elevation alone with reassessment the next day"
+        },
+        {
+          "id": "C",
+          "text": "Escharotomy to relieve constriction and restore distal perfusion"
         },
         {
           "id": "D",
           "text": "Immediate wound closure before reassessing circulation"
         }
       ],
-      "correctOptionId": "A",
+      "correctOptionId": "C",
       "rationale": {
         "correctAnswer": "A circumferential full-thickness burn can form a rigid eschar that constricts the extremity as edema develops. Progressive neurovascular compromise requires urgent burn-surgeon evaluation for escharotomy; monitor distal perfusion and compartment pressures as clinically indicated.",
         "distractors": [
           {
-            "optionId": "B",
+            "optionId": "A",
             "whyIncorrect": "Compression increases external constriction and can worsen ischemia."
           },
           {
-            "optionId": "C",
+            "optionId": "B",
             "whyIncorrect": "Elevation may be supportive but is inadequate when perfusion is progressively compromised."
           },
           {
