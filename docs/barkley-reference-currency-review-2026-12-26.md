@@ -1,6 +1,6 @@
 # Barkley Prep — Reference-Currency Review and Disposition Register
 
-**Assessment date:** 2026-12-26  
+**Assessment date:** 2026-12-27  
 **Repository:** `RancorHunter/PrepEd`  
 **Branch:** `audit/barkley-subject-classification`  
 **Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 780 reference instances; 164 pre-2022 reference instances; 266 undated reference instances across 244 unique source locators. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
+**Current inventory (2026-12-27):** 553 questions; 779 reference instances; 171 pre-2022 reference instances; 254 undated reference instances across 240 unique source locators. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
