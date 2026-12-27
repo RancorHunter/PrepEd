@@ -67,7 +67,8 @@ final class PrepQuestionDecodingTests: XCTestCase {
           "options": {"A":"One", "B":"Two", "C":"Three", "D":"Four"},
           "correctAnswer": "A",
           "rationale": "This is the best answer.",
-          "reviewStatus": "draft"
+          "reviewStatus": "draft",
+          "examMappings": {"barkleyPrep": {"eligible": true}}
         }
         """
         let question = try JSONDecoder().decode(PrepQuestion.self, from: Data(json.utf8))
