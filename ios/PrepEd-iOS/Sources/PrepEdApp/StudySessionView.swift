@@ -57,6 +57,9 @@ struct StudySessionView: View {
     @State private var selectedAnswer: String?
     @State private var submitted = false
     @State private var mockReviewMode = false
+    @State private var activeDurationMinutes: Int?
+    @State private var scoredQuestionIDs: Set<String> = []
+    @State private var sessionScoredAnsweredCount = 0
     @State private var loading = false
     @State private var errorMessage: String?
     @State private var startedAt: Date?
@@ -97,7 +100,7 @@ struct StudySessionView: View {
         }
         .task(id: startedAt) {
             guard let startedAt, let mode = selectedMode,
-                  let minutes = mode.durationMinutes else { return }
+                  let minutes = activeDurationMinutes ?? mode.durationMinutes else { return }
             let deadline = startedAt.addingTimeInterval(TimeInterval(minutes * 60))
             let delay = max(0, deadline.timeIntervalSinceNow)
             do {
@@ -221,7 +224,7 @@ struct StudySessionView: View {
                 }
                 ProgressView(value: Double(currentIndex + 1), total: Double(questions.count))
                     .tint(.cyan)
-                if let duration = mode.durationMinutes, let startedAt {
+                if let duration = activeDurationMinutes ?? mode.durationMinutes, let startedAt {
                     TimelineView(.periodic(from: .now, by: 1)) { context in
                         let elapsed = max(0, Int(context.date.timeIntervalSince(startedAt)))
                         let remaining = max(0, duration * 60 - elapsed)
@@ -288,7 +291,8 @@ struct StudySessionView: View {
         }
     }
 
-    private func optionFill(_ optionID: String, question: PrepQuestion) -> Color {
+    private func optionFill(_ optionID: String, question: PrepQuestion, mode: StudyMode) -> Color {
+        if mode == .mockExam { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
         guard submitted else { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
         if optionID == question.correctOptionID { return .green }
         if optionID == selectedAnswer { return .red }
@@ -346,6 +350,8 @@ struct StudySessionView: View {
                                 Text("Question \(index + 1): \(question.title)")
                                     .font(.headline).foregroundStyle(.cyan)
                                 Text(question.stem).foregroundStyle(.white)
+                                Text("\(scoredQuestionIDs.contains(question.id) ? "Scored item" : "Simulated pretest item")")
+                                    .font(.caption.bold()).foregroundStyle(.cyan)
                                 Text("Your answer: \(answers[question.id] ?? "Unanswered")")
                                     .font(.subheadline).foregroundStyle(.secondary)
                                 Text("Correct answer: \(question.correctOptionID)")
@@ -369,8 +375,15 @@ struct StudySessionView: View {
                 VStack(spacing: 14) {
                     Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
                     Text("Session complete").font(.title.bold()).foregroundStyle(.white)
-                    Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect")
-                        .foregroundStyle(.secondary)
+                    if selectedMode == .mockExam {
+                        Text("\(sessionScoredAnsweredCount - sessionIncorrectCount) / \(scoredQuestionIDs.count) scored correct · \(answers.count) / \(questions.count) answered")
+                            .foregroundStyle(.secondary)
+                        Text("Simulated pretest items are excluded from the score.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                    } else {
+                        Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect")
+                            .foregroundStyle(.secondary)
+                    }
                     if selectedMode == .mockExam {
                         Button("Review answers and rationales") { mockReviewMode = true }
                             .buttonStyle(.borderedProminent).tint(.cyan)
@@ -396,6 +409,9 @@ struct StudySessionView: View {
                 throw ContentRepositoryError.invalidResponse("No questions are available for this certification")
             }
             let available: [PrepQuestion]
+            activeDurationMinutes = mode.durationMinutes
+            scoredQuestionIDs = []
+            mockReviewMode = false
             switch mode {
             case .missedQuestions:
                 available = allQuestions.filter { incorrectIDs.contains($0.id) }
@@ -438,7 +454,19 @@ struct StudySessionView: View {
                     allQuestions.filter { ($0.difficulty ?? "").lowercased() == target }
                 } ?? []
                 available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
-            case .quick10, .timedQuiz, .mockExam:
+            case .mockExam:
+                let selection: MockExamSelection
+                if certification == .barkley {
+                    selection = try MockExamBuilder.buildBarkleyProportional(questions: allQuestions)
+                } else if let blueprint = ExamBlueprint.forCertification(certification) {
+                    selection = try MockExamBuilder.build(questions: allQuestions, blueprint: blueprint)
+                } else {
+                    throw ContentRepositoryError.invalidResponse("No mock-exam blueprint is configured for this certification")
+                }
+                available = selection.orderedQuestions
+                scoredQuestionIDs = selection.scoredQuestionIDs
+                activeDurationMinutes = selection.durationMinutes
+            case .quick10, .timedQuiz:
                 available = Array(allQuestions.shuffled().prefix(mode.itemLimit))
             }
             guard !available.isEmpty else {
@@ -451,6 +479,7 @@ struct StudySessionView: View {
             submitted = false
             answers = [:]
             sessionIncorrectCount = 0
+            sessionScoredAnsweredCount = 0
             startedAt = Date()
         } catch {
             errorMessage = error.localizedDescription
@@ -464,10 +493,15 @@ struct StudySessionView: View {
         answers[question.id] = selectedAnswer
         completedIDs.insert(question.id)
         if selectedAnswer != question.correctOptionID {
-            sessionIncorrectCount += 1
+            if selectedMode != .mockExam || scoredQuestionIDs.contains(question.id) {
+                sessionIncorrectCount += 1
+            }
             incorrectIDs.insert(question.id)
         } else {
             incorrectIDs.remove(question.id)
+        }
+        if selectedMode == .mockExam && scoredQuestionIDs.contains(question.id) {
+            sessionScoredAnsweredCount += 1
         }
         let subject = question.subjectID ?? "uncategorized"
         let mappingKey: String
@@ -480,6 +514,7 @@ struct StudySessionView: View {
         }
         let mappedDomain = question.examMappings[mappingKey]?.practiceDomain
             ?? question.examMappings[mappingKey]?.contentDomain
+            ?? question.examMappings[mappingKey]?.domain
             ?? question.subjectID
         attempts.append(StudyAttempt(
             questionId: question.id,
@@ -509,6 +544,9 @@ struct StudySessionView: View {
     private func resetSession() {
         selectedMode = nil
         mockReviewMode = false
+        activeDurationMinutes = nil
+        scoredQuestionIDs = []
+        sessionScoredAnsweredCount = 0
         questions = []
         currentIndex = 0
         selectedAnswer = nil
