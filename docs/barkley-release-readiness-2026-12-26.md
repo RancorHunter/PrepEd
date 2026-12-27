@@ -38,10 +38,10 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 ## Reference-currency review
 
 Current source inventory (recomputed from the current 13 batch files on 2026-12-27):
-- Reference instances: **775**.
+- Reference instances: **773**.
 - Pre-2022 reference instances: **221**.
-- Undated reference instances: **45** across **42** source locators.
-- The undated register contains 45 exact question/reference instances; it is not a proxy for unreviewed content. Access-limited URLs remain explicitly pending direct publisher confirmation.
+- Undated reference instances: **42** across **39** source locators.
+- The undated register contains 42 exact question/reference instances; it is not a proxy for unreviewed content. Access-limited URLs remain explicitly pending direct publisher confirmation.
 
 The complete source-locator-to-question inventory and dispositions are in [`docs/barkley-reference-currency-review-2026-12-26.md`](docs/barkley-reference-currency-review-2026-12-26.md).
 
@@ -62,7 +62,7 @@ The complete source-locator-to-question inventory and dispositions are in [`docs
 
 Some older citations remain the last located specialty guidance or foundational material rather than a newly issued guideline. Examples requiring continued source-page monitoring before production release include the AAP 2011 simple febrile-seizure guideline (no explicit reaffirmation located in this pass), AAN 2011 essential-tremor treatment guideline, older ACOG obstetric bulletins, and the 2004 antipsychotic metabolic-monitoring consensus. These are documented as retained for narrow claims or watchlist items, not presented as newly issued guidance.
 
-The 45 remaining undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
+The 42 remaining undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
 
 ## Integrated CI and validation
 
@@ -583,7 +583,7 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - **BARKLEY-0391:** removed an APA link that resolves to a 404 page; added NLM MedlinePlus (reviewed May 15, 2026) and retained MSD Manual Professional (fully reviewed/updated April 2026).
 - **BARKLEY-0428:** removed an unrelated CDC archived citation about attributable proportion and replaced it with the Merck Manual Professional diagnostic-test characteristics page (full review/last update April 2026), directly supporting PPV and prevalence dependence.
 - **BARKLEY-0407:** added the CDC publisher-displayed May 15, 2024 date to the Epidemiology Glossary citation.
-- Current inventory: **553 questions; 775 references; 220 pre-2022; 45 undated instances across 42 locators**. Independent batch/register reconciliation reports zero missing and zero stale undated entries.
+- Current inventory: **553 questions; 773 references; 220 pre-2022; 42 undated instances across 39 locators**. Independent batch/register reconciliation reports zero missing and zero stale undated entries.
 - Current exact-head CI required: these corrections and new regression tests were committed after the last successful integrated run 52082498044. No later run is claimed here.
 - **Release remains HOLD.** The current undated register includes pages with no displayed dates and sources whose publishers could not be accessed by the source reader. The older-source watchlist and full semantic claim-fit closure remain open. Production-live wait and separate production-browser smoke are not counted as passes.
 - PR #22 remains draft/open/unmerged. No deployment, main/protected-branch change, or unrelated bank modification.
@@ -602,3 +602,11 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Replaced several broken/deep URLs with current publisher pages: IDEA §§300.8/300.320, MSD Manual myasthenia gravis and Reye syndrome, IOCDF ERP, Medicare Parts of Medicare, Medicaid overview, DEA registration, and Cochrane systematic-review explainer.
 - Removed redundant early-pregnancy FAQ and NHS interaction references where stronger dated/current primary sources remain.
 - Current exact inventory: **775 reference instances; 220 pre-2022; 45 undated across 42 locators**. Medicaid overview remains undated; the date on its linked enrollment report is not treated as the page's publication date.
+
+
+### Final access-limited source disposition — December 27, 2026
+
+- The inaccessible ACOG Rh-factor FAQ was replaced with the 2026 SMFM statement endorsed by ACOG in June 2026; ACOG PB 181 (2017, reaffirmed 2024) remains cited.
+- The inaccessible ACOG PCOS FAQ was removed because the 2023 international evidence-based PCOS guideline directly supports the item.
+- The inaccessible AAD tinea capitis page was removed; the 2024–2027 AAP Red Book chapter remains.
+- No access-limited citation remains in the 42-instance undated register. Current source inventory: **773 references; 220 pre-2022; 42 undated across 39 locators**.
