@@ -13,6 +13,7 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
     public let subjectID: String?
     public let subtopic: String?
     public let difficulty: String?
+    public let ageGroups: [String]
     public let reviewStatus: String?
     public let examMappings: [String: QuestionMapping]
 
@@ -105,6 +106,7 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
         subjectID = taxonomy?.subjectID ?? decodedSubjectID ?? decodedDomain
         subtopic = taxonomy?.subtopic ?? decodedSubtopic ?? decodedSubcategory
         difficulty = taxonomy?.difficulty ?? decodedDifficulty
+        ageGroups = taxonomy?.ageGroups ?? []
         reviewStatus = try container.decodeIfPresent(String.self, forKey: .reviewStatus)
             ?? container.decodeIfPresent(String.self, forKey: .clinicalReviewStatus)
         examMappings = try container.decodeIfPresent([String: QuestionMapping].self, forKey: .examMappings) ?? [:]
@@ -221,11 +223,13 @@ public struct QuestionTaxonomy: Decodable, Sendable {
     public let subjectID: String?
     public let subtopic: String?
     public let difficulty: String?
+    public let ageGroups: [String]?
 
     private enum CodingKeys: String, CodingKey {
         case subjectID = "subjectId"
         case subtopic
         case difficulty
+        case ageGroups
     }
 }
 
