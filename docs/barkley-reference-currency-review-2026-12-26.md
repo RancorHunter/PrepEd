@@ -769,3 +769,16 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 ### Register reconciliation correction — BARKLEY-0525 (December 27, 2026)
 
 An independent batch-to-register comparison found one stale undated-register entry for the former BARKLEY-0525 Medicare Benefit Policy Manual Chapter 15 URL. That citation had been replaced by the CMS Incident To Services & Supplies page; the stale entry is now removed. Rechecked all 553 questions in the batch-to-register comparison: 128 undated reference instances across 127 unique locators, with zero missing and zero stale entries.
+
+
+### Older-source supersession review — cardiology, pediatrics, otology, nephrology, and IPV (December 27, 2026)
+
+- **BARKLEY-0036 — hypertrophic cardiomyopathy:** corrected the source attribution. DOI 10.1016/j.jacc.2024.02.014 is the 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR HCM guideline (online May 8, 2024), not a 2020 valvular guideline. This is a bibliographic correction, not a clinical-content change.
+- **BARKLEY-0167–0168 — acute otitis media:** AAP policy states clinical practice guidelines are reviewed every five years and may be reaffirmed, revised, or retired. No reaffirmation was found for the 2013 AOM guideline, so it is no longer represented as current active authority. Replaced the active citation with the 2025 AAP Pediatrics in Review article (accepted September 16, 2024), which directly supports amoxicillin first-line and amoxicillin-clavulanate after recent amoxicillin exposure.
+- **BARKLEY-0194–0195 — Bell's palsy:** AAO-HNS still lists the 2013 CPG as the published guideline. Its December 2026 update/research-needs activity is not a completed replacement CPG; no superseding recommendations were located.
+- **BARKLEY-0339 — red reflex/visual screening:** AAP publisher confirms the 2016 visual-system clinical report was reaffirmed February 2022. It remains within the AAP five-year review cycle as of December 2026.
+- **BARKLEY-0475–0476 — nephrotic/nephritic syndromes:** KDIGO's official page says the 2021 glomerular guideline is being updated chapter by chapter. The 2024/2025 replacements cover ANCA, lupus, IgAN/IgAV, and pediatric nephrotic syndrome; they do not replace the adult nephrotic syndrome or general acute GN content tested here.
+- **BARKLEY-0511–0512 — IPV:** ACOG Committee Opinion 518 was reaffirmed in 2022. The 2025 USPSTF final recommendation is the current primary screening authority; ACOG remains supplementary for private/confidential screening and response.
+- **BARKLEY-0042 — inferior MI:** 2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS guideline is current for acute management. The question tests inferior-lead localization, so the 2018 Fourth Universal Definition of MI remains the appropriate source and is not superseded by a management guideline.
+- **BARKLEY-0034–0037 — valvular vs HCM:** kept distinct: 2020 ACC/AHA valvular guideline for valve evaluation; corrected q0036 to the 2024 HCM guideline.
+- Active references: **787 total; 200 pre-2022 instances across 163 locators; 128 undated instances across 127 locators**.
