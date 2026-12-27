@@ -321,3 +321,13 @@ Both prior undated BARKLEY-0422 references were replaced by dated FDA communicat
 ## iPLEDGE publisher verification — 2026-12-27
 
 - **BARKLEY-0247:** FDA Q&A page directly checked. It confirms embryo-fetal toxicity, iPLEDGE REMS requirements, and modifications approved February 9, 2026 and fully implemented November 15, 2026. The Q&A page itself has no displayed publication/update date and remains in the undated register; content currency and claim fit are verified.
+
+
+## Publisher verification continuation — AAD dermatology pages (2026-12-27)
+
+- **BARKLEY-0237:** AAD AK diagnosis/treatment page last updated February 23, 2022; separate AAD focused guideline update remains the guideline-level source.
+- **BARKLEY-0401:** AAD guideline index directly checked; 2025 focused update and 2023 pediatric guideline set remain listed. Index itself has no page date; AAP 2025 pediatric clinical report remains primary for the child's treatment.
+- **BARKLEY-0402:** AAD rosacea resource directly checked; no page date shown; content matches diagnostic pattern.
+- **BARKLEY-0491:** AAD molluscum page last updated March 10, 2025.
+- **BARKLEY-0493:** AAD onychomycosis page last updated June 26, 2025; current terbinafine label remains primary for drug safety.
+- Current inventory: **553 questions; 782 references; 198 pre-2022 instances; 168 undated instances across 167 locators**. Release remains **HOLD**.
