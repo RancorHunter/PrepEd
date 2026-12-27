@@ -264,6 +264,46 @@ def validate_blueprint_feasibility(
     return f"eligible={len(eligible)}; {distribution}; pretest pool={remaining}/{pretest} required"
 
 
+
+
+def validate_cmc_2026_topic_coverage(questions: list[dict], blueprint: dict) -> str:
+    source = blueprint.get("source", {})
+    if source.get("effectiveDate") != "2026-11-19":
+        raise AssertionError("CMC blueprint must use the AACN test plan effective 2026-11-19")
+    percentages = [int(item.get("publishedPercent", -1)) for item in blueprint.get("domains", [])]
+    if percentages != [21, 21, 44, 14]:
+        raise AssertionError(f"CMC 2026 published domain weights changed unexpectedly: {percentages}")
+
+    required_topics = {
+        "SCAD": ("scad", "spontaneous coronary artery dissection"),
+        "Cardiac arrest and post-ROSC care": ("cardiac arrest", "post-rosc", "post-arrest", "post cardiac arrest"),
+        "Dyslipidemia": ("dyslipidemia", "lipid lowering", "pcsk9", "ldl"),
+        "Delirium": ("delirium",),
+        "Fluid, electrolyte, and acid-base disorders": ("fluid, electrolyte", "acid-base", "electrolyte"),
+        "Cardiac MRI and CT": ("cardiac mri", "cardiac ct", "coronary ct", "ccta"),
+        "Chest tubes and drains": ("chest tube", "chest drain"),
+        "Oxygen therapy delivery": ("oxygen therapy", "oxygen delivery", "high-flow nasal", "high flow nasal"),
+        "Cardiac rehabilitation": ("cardiac rehabilitation", "cardiac rehab"),
+        "Digoxin concentration interpretation": ("serum digoxin", "digoxin concentration", "digoxin level", "digoxin toxicity"),
+        "Transcatheter structural heart interventions": ("tavr", "tmvr", "transcatheter aortic", "transcatheter mitral"),
+        "Ventricular assist and mechanical support": ("ventricular assist", "lvad", "impella", "mechanical circulatory support"),
+    }
+    coverage = {}
+    for label, aliases in required_topics.items():
+        matches = [
+            question for question in questions
+            if any(alias in " ".join([
+                str(question.get("subcategory") or ""),
+                str(question.get("stem") or ""),
+                str(question.get("title") or ""),
+            ]).lower() for alias in aliases)
+        ]
+        if not matches:
+            raise AssertionError(f"CMC 2026 blueprint topic has no bank matches: {label}")
+        coverage[label] = len(matches)
+    return f"effective={source['effectiveDate']}; weights={percentages}; required topic matches={coverage}"
+
+
 def validate_barkley_mock_feasibility(questions: list[dict]) -> str:
     subjects = [
         "cardiovascular", "dermatology", "endocrine-metabolic", "eyes-ears-nose-throat",
@@ -356,6 +396,8 @@ def main():
         "CMC", cmc, "data/cmc/blueprint.json",
         {"evidence_based_verified", "release_approved"}, cmc_domains=True
     )))
+    report.append(("CMC 2026 test-plan topics", 1, cmc_eligible,
+                   validate_cmc_2026_topic_coverage(cmc, read_json(ROOT / "data/cmc/blueprint.json"))))
 
     ccrn_paths = sorted(ROOT.glob("data/ccrn/questions.json"))
     if ccrn_paths:
