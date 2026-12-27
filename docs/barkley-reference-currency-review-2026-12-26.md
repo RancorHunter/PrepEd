@@ -430,3 +430,8 @@ The current Barkley bank contains 553 questions and 782 reference instances. The
 - Updated the batch, question-level audit entries, and undated-reference register. No question wording, answer keys, or rationales changed.
 - Reconciled current register: **553 questions; 780 reference instances; 164 pre-2022 references; 266 undated instances across 244 unique source locators**. Two publisher-dated reference instances were removed from the undated queue; pre-2022 totals remain unchanged.
 - Newest-head CI is pending for these changes; no validation pass is claimed yet. PR remains draft/unmerged and release remains on HOLD.
+
+
+### NCI publisher locator correction — pancreatic cancer diagnosis (BARKLEY-0112), December 27, 2026
+
+The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging` locator. Replaced it with the current NCI publisher page, **Pancreatic Cancer: Testing & Diagnosis** (`/types/pancreatic/diagnosis`). The current page supports the diagnostic imaging and staging context relevant to the question, including CT, MRI/MRCP, and endoscopic ultrasound. No publication/update date is displayed on the accessed publisher page, so this citation correctly remains in the undated queue. No question or answer content changed.
