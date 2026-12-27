@@ -223,11 +223,14 @@ struct StudySessionView: View {
                 }
                 ProgressView(value: Double(currentIndex + 1), total: Double(questions.count))
                     .tint(.cyan)
+                    .accessibilityLabel("Question progress")
+                    .accessibilityValue("\(currentIndex + 1) of \(questions.count)")
                 if let duration = activeDurationMinutes ?? mode.durationMinutes, let startedAt {
                     TimelineView(.periodic(from: .now, by: 1)) { context in
                         let elapsed = max(0, Int(context.date.timeIntervalSince(startedAt)))
                         let remaining = max(0, duration * 60 - elapsed)
                         Text(String(format: "Time remaining %02d:%02d", remaining / 60, remaining % 60))
+                            .accessibilityLabel("Time remaining \(remaining / 60) minutes and \(remaining % 60) seconds")
                             .font(.headline.monospacedDigit())
                             .foregroundStyle(remaining < 60 ? .red : .cyan)
                     }
