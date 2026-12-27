@@ -278,7 +278,7 @@ public enum MockExamBuilder {
         for (index, domain) in domains.enumerated() {
             addEdge(source, domainStart + index, blueprint.domains[index].scoredItems)
         }
-        for (d, _) in domains.enumerated() {
+        for (d, domain) in domains.enumerated() {
             for (a, age) in ages.enumerated() {
                 let key = "\(domain)::\(age)"
                 let node = domainStart + d
