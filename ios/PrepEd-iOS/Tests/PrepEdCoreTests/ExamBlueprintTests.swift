@@ -47,7 +47,7 @@ final class ExamBlueprintTests: XCTestCase {
           "options":{"A":"One","B":"Two","C":"Three","D":"Four"},
           "correctOptionId":"A","rationale":"Because",
           "examMappings":{"anccFnpBc":{"eligible":false,"contentDomain":"assessment"}},
-          "reviewStatus":"\(reviewStatus)"
+          "reviewStatus":"clinically_reviewed"
         }
         """
         let ineligible = try JSONDecoder().decode(PrepQuestion.self, from: Data(ineligibleJSON.utf8))
