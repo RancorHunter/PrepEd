@@ -297,7 +297,7 @@ struct StudySessionView: View {
     }
 
     private var progressSummaryCard: some View {
-        let correct = attempts.filter(\.correct).count
+        let correct = attempts.filter { $0.correct }.count
         let accuracy = attempts.isEmpty ? 0 : Int((Double(correct) / Double(attempts.count) * 100).rounded())
         let weakest = subjectPerformance
             .filter { $0.value.attempts > 0 }
