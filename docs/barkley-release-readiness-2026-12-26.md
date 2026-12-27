@@ -653,3 +653,14 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 
 - The added Oxford CEBM source reuses a locator already present elsewhere in the bank. Final pre-2022 counts are **220 reference instances across 181 source locators, 201 citation strings, and 197 questions**. The unique-locator count therefore remains 181; the earlier intermediate 182 locator value was a counting error and is corrected in the register and regression expectations.
 - Final source inventory remains **774 reference instances; 42 undated instances across 39 locators**. The undated register records 42 completed date checks, 42 claim-fit dispositions, and zero unresolved records.
+
+
+## Exact-head validation result — December 27, 2026
+
+- **Verified code/content commit:** `8bde78a75c24588b71b3541f0e76d620523f7bab`.
+- **GitHub Actions run:** [52090848068](https://github.com/RancorHunter/PrepEd/actions/runs/52090848068) — `pull_request` event, exact commit match, conclusion **success**.
+- **Automated tests:** 223 passed, 0 failed, 0 skipped.
+- **Workflow steps:** 24 total; 22 successful, 2 skipped. The skipped steps were the live-production wait and production-hosted browser smoke. The separate production-hosted acceptance smoke step passed.
+- **Accessibility:** WCAG 2.1 AA axe checks completed for six local views and six production-targeted views; zero violations in all 12 views.
+- **Browser/regression:** real-browser regression passed; cross-certification browser and storage-failure smoke passed; live Supabase username registration/password-auth checks passed without creating accounts; production-hosted acceptance smoke passed for FNP, CMC, Barkley, and mobile layout.
+- The final documentation-only update is being committed after this run; a fresh exact-newest-head CI run is required to verify that report commit as well. No merge or deployment.
