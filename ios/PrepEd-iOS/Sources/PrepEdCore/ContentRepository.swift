@@ -52,14 +52,12 @@ public struct ContentRepository: Sendable {
         case .cmc:
             isPreview = false
             questions = try await fetchBatches(
-                paths: (1...23).map { String(format: "content/cmc/batches/batch-%03d.json", $0) },
-                wrapped: true
+                paths: (1...23).map { String(format: "content/cmc/batches/batch-%03d.json", $0) }
             )
         case .barkley:
             isPreview = false
             questions = try await fetchBatches(
-                paths: (1...13).map { String(format: "data/barkley/batches/batch-%02d.json", $0) },
-                wrapped: false
+                paths: (1...13).map { String(format: "data/barkley/batches/batch-%02d.json", $0) }
             )
         case .ccrnAdult:
             guard let internalPreviewBaseURL else {
@@ -94,16 +92,23 @@ public struct ContentRepository: Sendable {
         }
     }
 
-    private func fetchBatches(paths: [String], wrapped: Bool) async throws -> [PrepQuestion] {
+    private func fetchBatches(paths: [String]) async throws -> [PrepQuestion] {
         try await withThrowingTaskGroup(of: [PrepQuestion].self) { group in
             for path in paths {
                 group.addTask {
                     let data = try await self.fetchData(path: path)
                     do {
-                        if wrapped {
-                            return try JSONDecoder().decode(QuestionBatch.self, from: data).questions
+                        if let questions = try? JSONDecoder().decode([PrepQuestion].self, from: data) {
+                            guard !questions.isEmpty else {
+                                throw ContentRepositoryError.invalidResponse(path)
+                            }
+                            return questions
                         }
-                        return try JSONDecoder().decode([PrepQuestion].self, from: data)
+                        let questions = try JSONDecoder().decode(QuestionBatch.self, from: data).questions
+                        guard !questions.isEmpty else {
+                            throw ContentRepositoryError.invalidResponse(path)
+                        }
+                        return questions
                     } catch {
                         throw ContentRepositoryError.invalidResponse(path)
                     }
