@@ -32,9 +32,9 @@ public enum Certification: String, CaseIterable, Identifiable, Hashable, Sendabl
     public var administrationStatusNotice: String? {
         switch self {
         case .ccrnAdult:
-            return "As of December 26, 2026, AACN states CCRN Adult exam administration remains suspended until further notice. AACN anticipates resumption toward the end of Q1 2027, but the timeline is subject to change. Do not treat the exam as currently schedulable."
+            return "AACN's December 10, 2026 FAQ states CCRN Adult exam administration remains suspended until further notice. AACN anticipates resumption toward the end of Q1 2027, but the timeline is subject to change. Do not treat the exam as currently schedulable."
         case .cmc:
-            return "As of December 10, 2026, AACN states CMC exam administration remains suspended until further notice. AACN anticipates resumption toward the end of Q2 2027, but the timeline is subject to change. Do not treat the exam as currently schedulable."
+            return "AACN's December 10, 2026 FAQ states CMC exam administration remains suspended until further notice. AACN anticipates resumption toward the end of Q2 2027, but the timeline is subject to change. Do not treat the exam as currently schedulable."
         default:
             return nil
         }
