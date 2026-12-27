@@ -922,3 +922,13 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0537 — veracity and fidelity:** replaced the superseded 2015 ANA Code of Ethics with the official revised 2025 Code of Ethics for Nurses. The new edition edits the nine prior provisions and adds a tenth global provision; the scenario's truthfulness, integrity, trustworthiness, and commitment concepts remain aligned.
 - Updated the question-level audit, register, and regression tests. Removed the duplicate ACS citation and one superseded NHLBI citation; no answer keys or question wording changed.
 - Reconciled inventory: **553 questions; 781 reference instances; 217 pre-2022 instances across 179 locators (200 citation strings, 194 questions); 68 undated instances across 67 unique locators**.
+
+
+## Publisher verification continuation — teach-back, Hirschsprung, pediatric GERD, and inhaler devices (2026-12-27)
+
+- **BARKLEY-0432 — teach-back:** AHRQ TeamSTEPPS Tool: Teach-Back page displays last reviewed May 2023 and originally created May 2023; it directly supports teach-back as a comprehension check. The separate 2024 third-edition Health Literacy Universal Precautions Toolkit remains the newer companion source.
+- **BARKLEY-0451 — Hirschsprung disease:** NIDDK page displays Last Reviewed November 2021 and directly supports delayed meconium, abdominal distention, feeding difficulty, and constipation. It is retained as supplementary patient education, not represented as a current clinical practice guideline; its age remains a monitoring item.
+- **BARKLEY-0452 — infant GERD:** NASPGHAN's current guideline index continues to list the joint NASPGHAN/ESPGHAN pediatric GERD guideline published March 2018 and no newer pediatric GERD guideline. The 2018 guideline remains the current specialty guideline for this topic.
+- **BARKLEY-0462 — pediatric inhaler devices:** American Lung Association page displays Last Updated November 5, 2026 and directly covers metered-dose inhaler use with a valved holding chamber and mask.
+- Updated citations, audit notes, undated register, and regression tests. No question or answer content changed.
+- Reconciled inventory: **553 questions; 781 reference instances; 219 pre-2022 instances across 181 locators (202 citation strings, 196 questions); 64 undated instances across 63 unique locators**.
