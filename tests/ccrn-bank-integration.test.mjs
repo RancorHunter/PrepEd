@@ -1,5 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { loadCcrnQuestionBank } from "../js/ccrn-question-adapter.js";
@@ -83,6 +84,12 @@ test("renal AKI distractor explanation and RRT clinical pearl remain aligned", (
 
 test("CCRN clinical-review ledger has a completed outcome for all 600 questions", () => {
   const ledger = JSON.parse(fs.readFileSync(path.resolve("data/ccrn/clinical-quality-review-ledger.json"), "utf8"));
+  const runtimeRaw = fs.readFileSync(bankPath, "utf8");
+  const runtimeGitBlobSha = createHash("sha1")
+    .update(`blob ${Buffer.byteLength(runtimeRaw)}\0`)
+    .update(runtimeRaw)
+    .digest("hex");
+  assert.equal(ledger.bankBlobSha, runtimeGitBlobSha, "clinical-review ledger must identify the exact current runtime bank blob");
   assert.equal(ledger.questions.length, 600);
   const outcomes = ledger.questions.reduce((counts, question) => {
     counts[question.clinicalReviewOutcome] = (counts[question.clinicalReviewOutcome] || 0) + 1;
