@@ -165,9 +165,26 @@ private struct CertificationOverview: View {
             .font(.subheadline)
             .foregroundStyle(PrepEdPalette.ice)
 
-            Text("Practice with the certification's existing PrepEd content. Your local study history remains isolated by certification.")
+            Text("Practice with the certification's existing PrepEd content. Study history is isolated by certification and account; signed-in attempts sync through PrepEd, while bookmarks remain on this device.")
                 .font(.body)
                 .foregroundStyle(PrepEdPalette.muted)
+
+            if let notice = certification.administrationStatusNotice {
+                VStack(alignment: .leading, spacing: 8) {
+                    Label("Exam administration suspended", systemImage: "exclamationmark.triangle.fill")
+                        .font(.headline)
+                        .foregroundStyle(.orange)
+                    Text(notice)
+                        .font(.footnote)
+                        .foregroundStyle(PrepEdPalette.muted)
+                    if let url = certification.administrationStatusURL {
+                        Link("AACN administration FAQ", destination: url)
+                            .font(.footnote.weight(.semibold))
+                    }
+                }
+                .padding(14)
+                .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
+            }
 
             NavigationLink {
                 StudySessionView(certification: certification)
