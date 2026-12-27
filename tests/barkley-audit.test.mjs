@@ -935,3 +935,16 @@ test("Barkley RhIg, PCOS, and tinea capitis references use accessible current pr
   assert.equal(tinea.references.length,1);
   assert.ok(tinea.references[0].includes("2024–2027 Report of the Committee on Infectious Diseases"));
 });
+
+
+test("Barkley bronchiolitis and rotavirus references use current guidance rather than expired/obsolete guidelines", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const bronchiolitis=all.find(q=>q.questionId==="BARKLEY-0171");
+  assert.ok(bronchiolitis.references.some(r=>r.includes("nice.org.uk/guidance/ng9") && /last updated August 9, 2021/i.test(r)));
+  assert.ok(!bronchiolitis.references.some(r=>r.includes("peds.2014-2742")));
+  assert.match(bronchiolitis.clinicalPearl,/NICE NG9.*90%/);
+  const rota=all.find(q=>q.questionId==="BARKLEY-0323");
+  assert.ok(rota.references.some(r=>r.includes("child-adolescent-catch-up.html") && /2025/.test(r)));
+  assert.ok(!rota.references.some(r=>r.includes("mmwrhtml/rr5802a1")));
+});
