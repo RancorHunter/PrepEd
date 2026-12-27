@@ -552,3 +552,6 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0201, 0204, 0207, 0210:** NIMH/FDA official pages were checked; no publication/update date is displayed, so they remain undated rather than receiving inferred years.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated seven dated question citations, four current-page verification statuses, their audit-register entries, and the undated-reference register.
 - Reconciled inventory: **553 questions; 778 reference instances; 187 pre-2022 instances; 202 undated instances across 201 undated source locators**.
+
+
+**BARKLEY-0184 source date verification:** the AAP article on routine one-on-one time with teen patients was published March 12, 2020. Added the publisher date and removed the citation from the undated inventory; no question content changed.
