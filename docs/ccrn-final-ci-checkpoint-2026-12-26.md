@@ -36,3 +36,11 @@ This checkpoint file is documentation-only. [Run 51959437517](https://github.com
 No merge, deployment, or protected-branch modification was performed.
 
 **Verification note:** This documentation-only update records run 51959437517 on checkpoint commit `9c63c49e12292ea4c55afa887b2eb9baa7f38622`. No application code, question bank, or blueprint changes followed that passing run.
+
+
+## December 27 ledger-integrity correction
+
+- Corrected the clinical-quality ledger's `bankBlobSha` to the current runtime bank blob: `b401cca268e08bac6143753a9cdc24c0c0296b1e`.
+- Added an automated Git-object SHA-1 assertion so future edits to `data/ccrn/questions.json` cannot silently leave the evidence ledger pointing to an earlier bank revision.
+- Exact-head CI run [52060756797](https://github.com/RancorHunter/PrepEd/actions/runs/52060756797) passed on `5255e8134f4223c5cb2afbf573ffb69765220ffc`; 197 unit tests passed, 0 failed; validation job completed 22 steps successfully, 0 failed, 2 skipped. The two skipped steps were the live-production wait and production-hosted browser smoke, so no production-hosted browser pass is claimed.
+- The report and ledger reconciliation that follows is metadata-only and will be revalidated on the updated branch head. Release remains HOLD because the 600 questions are still in draft status and AACN exam administration remains suspended.
