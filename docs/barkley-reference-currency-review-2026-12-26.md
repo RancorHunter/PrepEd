@@ -526,3 +526,12 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0152:** the ACOG PCOS patient FAQ remains current-accessed but undated; the 2023 International Evidence-based PCOS Guideline is already included as the primary dated diagnostic source.
 - No question stem, answer key, rationale, distractor explanation, or clinical pearl changed.
 - Reconciled inventory: **553 questions; 778 reference instances; 185 pre-2022 instances; 212 undated instances across 211 undated source locators**.
+
+
+### Publisher verification — AHA, ACOG, and AAP patient resources (December 27, 2026)
+
+- **BARKLEY-0128 — sildenafil/nitrates:** AHA's Sexual Activity and Heart Disease page was last reviewed January 11, 2024; it reiterates the nitrate/PDE5-inhibitor safety restriction. The 2023 Chronic Coronary Disease guideline and July 2026 DailyMed label remain the primary dated sources.
+- **BARKLEY-0147 — menopause:** ACOG FAQ047 was published December 2018 and last reviewed November 2023; it confirms the clinical definition of menopause after 12 months without menstruation. The Menopause Society's 2024 terminology document remains a separate current source.
+- **BARKLEY-0453 — diaper dermatitis:** HealthyChildren/AAP's Common Diaper Rashes & Treatments page was last updated December 18, 2024 and directly distinguishes irritant from candidal dermatitis and lists escalation signs.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed.
+- Reconciled inventory: **553 questions; 778 reference instances; 185 pre-2022 instances; 209 undated instances across 208 undated source locators**.
