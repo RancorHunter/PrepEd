@@ -242,6 +242,15 @@ def validate_blueprint_feasibility(
         if normalized in domain_ids:
             available[normalized] += 1
 
+    if cmc_domains:
+        for item in domains:
+            expected_bank_count = int(item.get("bankQuestions", -1))
+            if expected_bank_count >= 0 and available[item["id"]] != expected_bank_count:
+                raise AssertionError(
+                    f"CMC source count mismatch for {item['id']}: "
+                    f"blueprint={expected_bank_count}, actual={available[item['id']]}"
+                )
+
     if aanpcb_age_marginals:
         age_quotas = largest_remainder(blueprint["ageDistribution"], scored)
         flow = maximum_age_domain_flow(eligible, blueprint, quotas, age_quotas, mapping_key)
