@@ -9,6 +9,7 @@ private enum PrepEdPalette {
 }
 
 struct ContentView: View {
+    @ObservedObject private var account = AccountService.shared
     @State private var selectedCertification: Certification?
     @State private var showingAccount = false
 
@@ -56,7 +57,7 @@ struct ContentView: View {
                 Button {
                     showingAccount = true
                 } label: {
-                    Image(systemName: AccountService.shared.account == nil ? "person.crop.circle" : "person.crop.circle.fill")
+                    Image(systemName: account.account == nil ? "person.crop.circle" : "person.crop.circle.fill")
                         .font(.title2)
                         .foregroundStyle(PrepEdPalette.ice)
                 }
@@ -107,8 +108,6 @@ private struct CertificationCard: View {
                     Text(stageLabel)
                         .font(.caption2)
                         .foregroundStyle(PrepEdPalette.muted)
-                    .font(.caption2)
-                    .foregroundStyle(PrepEdPalette.muted)
                 }
 
                 Spacer(minLength: 4)
