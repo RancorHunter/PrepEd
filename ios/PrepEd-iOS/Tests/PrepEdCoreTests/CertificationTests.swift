@@ -21,6 +21,13 @@ final class CertificationTests: XCTestCase {
         XCTAssertEqual(Certification.allCases.count, 5)
     }
 
+    func testCCRNAdministrationNoticeIsExplicitAndDated() {
+        XCTAssertTrue(Certification.ccrnAdult.administrationStatusNotice?.contains("December 26, 2026") == true)
+        XCTAssertTrue(Certification.ccrnAdult.administrationStatusNotice?.contains("not currently schedulable") == true)
+        XCTAssertNotNil(Certification.ccrnAdult.administrationStatusURL)
+        XCTAssertNil(Certification.fnpC.administrationStatusNotice)
+    }
+
     func testOnlyCCRNRequiresHostGatedPreview() {
         XCTAssertEqual(Certification.ccrnAdult.contentStage, .internalPreview)
         XCTAssertEqual(Certification.barkley.contentStage, .standardSession)
