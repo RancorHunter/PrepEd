@@ -24,6 +24,16 @@ test("Barkley undated-reference register maps exactly to all current bank citati
   assert.equal(references.length, 774);
   assert.equal(undated.length, 42);
   assert.equal(register.records.length, 42);
+  assert.equal(register.summary.totalUndatedInstances, 42);
+  assert.equal(register.summary.dateChecksCompleted, 42);
+  assert.equal(register.summary.claimFitDispositionsCompleted, 42);
+  assert.equal(register.summary.unresolved, 0);
+  for (const record of register.records) {
+    assert.ok(record.dateVerificationStatus, `${record.questionId} missing publisher-date disposition`);
+    assert.ok(record.claimFitStatus, `${record.questionId} missing claim-fit disposition`);
+    assert.ok(record.disposition, `${record.questionId} missing source disposition`);
+    assert.ok(record.verificationStatus, `${record.questionId} missing verification status`);
+  }
 
   const missingRegisterEntries = undated.filter(reference =>
     !register.records.some(record =>
