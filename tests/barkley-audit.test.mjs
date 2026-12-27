@@ -345,3 +345,17 @@ test("Barkley publisher dates and current CDC STI guideline status are reconcile
     assert.ok(q.references.some(r=>r.includes("published July 31, 2024; updated July 17, 2025")));
   }
 });
+
+
+test("Barkley sickle-cell and iron-deficiency references are correctly attributed and current", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const acs=all.find(q=>q.questionId==="BARKLEY-0549");
+  assert.ok(acs.references.some(r=>r.includes("scd-guidelines-transfusion-support")));
+  assert.ok(acs.references.some(r=>r.includes("nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease")));
+  assert.ok(!acs.references.some(r=>r.includes("NHLBI") && r.includes("hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/sickle-cell-disease-guidelines\"")));
+  const ida=all.find(q=>q.questionId==="BARKLEY-0550");
+  assert.ok(ida.references.some(r=>r.includes("bloodadvances/article/10/21/7353")));
+  assert.ok(ida.references.some(r=>r.includes("gutjnl-2021-325210")));
+  assert.ok(!ida.references.some(r=>r.startsWith("British Society of Gastroenterology") && r.includes("10.1053/j.gastro.2020.06.046")));
+});
