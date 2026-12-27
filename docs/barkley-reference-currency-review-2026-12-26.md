@@ -607,3 +607,12 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0270–0273 — gonorrhea, chlamydia, primary syphilis, and outpatient PID:** CDC's provider Clinical Guidance page was directly checked. It was published July 31, 2024, updated July 17, 2025, and explicitly identifies the 2021 STI Treatment Guidelines as CDC's most current comprehensive evidence-based recommendations. Added this dated currency cross-check to each question; the disease-specific CDC pages remain the direct regimen sources. CDC's umbrella STI page itself was last reviewed June 13, 2023.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Only references and audit notes were updated.
 - Reconciled inventory: **553 questions; 781 reference instances; 194 pre-2022 instances across 155 locators; 180 undated instances across 179 locators**.
+
+
+### Publisher verification — HZO, acne, and erythema multiforme (December 27, 2026)
+
+- **BARKLEY-0246 — herpes zoster ophthalmicus:** AAO EyeNet's clinical article is dated January 1, 2020; AAO EyeWiki marks its HZO article “Up to Date” following assigned-editor review on September 28, 2026. EyeWiki supports the V1 dermatomal eruption, Hutchinson sign, ocular assessment, and potential ocular inflammation. The older EyeNet article remains supplementary and is now flagged in the pre-2022 watchlist.
+- **BARKLEY-0248 — doxycycline and acne:** the AAD publisher news release is dated January 31, 2024 and describes the updated acne guideline. It directly supports antibiotic stewardship, combining oral/topical antibiotics with benzoyl peroxide, and appropriate acne treatment. The DailyMed label remains the source for doxycycline pregnancy and age-related warnings.
+- **BARKLEY-0249 — erythema multiforme:** DermNet's publisher page is authored by Dr Claudia King and dated February 2022; it supports symmetric acral target lesions, HSV association, and distinction from SJS/TEN. The MSD Manual Professional source is separately reviewed September 2026.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Only source dates, audit findings, and inventory dispositions were updated.
+- Reconciled inventory: **553 questions; 781 reference instances; 195 pre-2022 instances across 156 locators; 177 undated instances across 176 locators**.
