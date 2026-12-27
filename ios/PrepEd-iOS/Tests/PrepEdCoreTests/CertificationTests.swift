@@ -30,9 +30,12 @@ final class CertificationTests: XCTestCase {
         XCTAssertNil(Certification.fnpC.administrationStatusNotice)
     }
 
-    func testOnlyCCRNRequiresHostGatedPreview() {
+    func testContentStagesMatchEachBankReviewState() {
+        XCTAssertEqual(Certification.fnpC.contentStage, .standardSession)
+        XCTAssertEqual(Certification.fnpBC.contentStage, .standardSession)
+        XCTAssertEqual(Certification.cmc.contentStage, .standardSession)
+        XCTAssertEqual(Certification.barkley.contentStage, .draftPractice)
         XCTAssertEqual(Certification.ccrnAdult.contentStage, .internalPreview)
-        XCTAssertEqual(Certification.barkley.contentStage, .standardSession)
     }
 
 

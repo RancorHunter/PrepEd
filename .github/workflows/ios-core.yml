@@ -42,6 +42,12 @@ jobs:
       - name: Build and launch the native app with xtool on iOS Simulator
         run: |
           git clone --depth 1 https://github.com/RancorHunter/xtool.git "$RUNNER_TEMP/xtool"
+          XTOOL_COMMIT="d802c719e43fb2d66a7c7879f7dff75bfdd96a27"
+          ACTUAL_XTOOL_COMMIT="$(git -C "$RUNNER_TEMP/xtool" rev-parse HEAD)"
+          if [ "$ACTUAL_XTOOL_COMMIT" != "$XTOOL_COMMIT" ]; then
+            echo "Expected xtool $XTOOL_COMMIT, found $ACTUAL_XTOOL_COMMIT"
+            exit 1
+          fi
           (cd "$RUNNER_TEMP/xtool" && swift build -c release)
           git -C "$RUNNER_TEMP/xtool" rev-parse HEAD
           echo "$RUNNER_TEMP/xtool/.build/release" >> "$GITHUB_PATH"

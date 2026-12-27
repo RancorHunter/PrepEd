@@ -17,13 +17,17 @@ A native SwiftUI iOS application maintained independently from the browser app. 
 |---|---|---:|
 | AANPCB FNP-C | Shared FNP bank; AANPCB mapping and clinical review status | 1,093 |
 | ANCC FNP-BC | Same source bank; independent ANCC mapping and progress namespace | 1,093 |
-| Barkley Prep | Separate batch bank; Barkley mapping and browser-compatible draft eligibility | 553 |
+| Barkley Prep | Separate batch bank; draft-practice stage and browser-compatible draft eligibility | 553 |
 | AACN CMC | Separate batch bank; evidence-based review status | 1,030 |
 | AACN CCRN Adult | Dedicated feature-branch bank; internal preview only | 600 |
 
 FNP-C and FNP-BC share source questions but retain separate certification IDs, mappings, blueprint selection, and progress namespaces. Barkley and CMC remain separate products.
 
 FNP-C, FNP-BC, Barkley, and CMC content is fetched from the current PrepEd Render static-content host. The native app reads CCRN from the dedicated feat/aacn-ccrn-adult-foundation branch on GitHub because CCRN preview content is not published to the production static site. CCRN is visibly marked as internal preview and is not a learner-release bank.
+
+The native library distinguishes standard-session sources, Barkley draft-practice content, and CCRN internal-preview content. Barkley remains available for practice but is labeled as draft content rather than as a production-reviewed source.
+
+The CI workflow pins the separate xtool build-tool checkout to commit d802c719e43fb2d66a7c7879f7dff75bfdd96a27; the xtool repository itself remains unchanged.
 
 The current FNP source count is 1,093. A prior project inventory recorded 1,104; the historical 11-question discrepancy remains a content-reconciliation item and is not silently filled or discarded by the iOS app.
 

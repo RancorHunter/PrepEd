@@ -63,7 +63,9 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 
 The source inventory and domain/age blueprint-feasibility step passed in CI run #134. That run was superseded before Swift tests and app compilation completed. The stricter CMC 2026 topic-match and bank-count checks, progress merge tests, and the full current app changes were added afterward and are awaiting the current-head CI run (#158 at the time of this report). Earlier CI run #74 passed 13 Swift tests and the macOS app-target compile, but it predates the newer mock-exam, content-loader, progress, and bookmark changes.
 
-The latest branch head must pass the full current workflow before those gates are marked complete. The workflow now:
+The latest branch head must pass the full current workflow before those gates are marked complete. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
+
+The workflow now:
 1. Reports the Swift toolchain and validates the Swift package manifest.
 2. Runs the source inventory and real-bank blueprint feasibility audit.
 3. Runs the complete PrepEdCore test suite.

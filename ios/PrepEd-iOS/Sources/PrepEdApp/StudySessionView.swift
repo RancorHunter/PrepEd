@@ -305,6 +305,20 @@ struct StudySessionView: View {
                     .buttonStyle(.borderedProminent)
                     .tint(.cyan)
                 }
+                if mode == .mockExam && currentIndex > 0 {
+                    Button("Previous question") { previousMockQuestion() }
+                        .buttonStyle(.bordered)
+                        .tint(.cyan)
+                }
+                if mode == .mockExam, answers[question.id] != nil {
+                    Button("Clear response") {
+                        answers[question.id] = nil
+                        selectedAnswer = nil
+                        submitted = false
+                    }
+                    .buttonStyle(.bordered)
+                    .tint(.secondary)
+                }
                 if mode == .mockExam && !submitted {
                     Button("Skip question") { advance() }
                         .buttonStyle(.bordered)
@@ -632,9 +646,20 @@ struct StudySessionView: View {
         saveProgress()
     }
 
+    private func previousMockQuestion() {
+        guard selectedMode == .mockExam, currentIndex > 0 else { return }
+        currentIndex -= 1
+        selectedAnswer = answers[questions[currentIndex].id]
+        submitted = false
+    }
+
     private func advance() {
         currentIndex += 1
-        selectedAnswer = nil
+        if currentIndex < questions.count && selectedMode == .mockExam {
+            selectedAnswer = answers[questions[currentIndex].id]
+        } else {
+            selectedAnswer = nil
+        }
         submitted = false
         if currentIndex >= questions.count && selectedMode == .mockExam {
             recordMockExamAttempts()

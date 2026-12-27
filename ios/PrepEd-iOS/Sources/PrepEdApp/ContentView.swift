@@ -132,7 +132,11 @@ private struct CertificationCard: View {
     }
 
     private var stageLabel: String {
-        certification.contentStage == .standardSession ? "Standard-session source" : "Internal preview"
+        switch certification.contentStage {
+        case .standardSession: "Standard-session source"
+        case .draftPractice: "Draft practice content"
+        case .internalPreview: "Internal preview"
+        }
     }
 
     private var iconName: String {
@@ -156,12 +160,7 @@ private struct CertificationOverview: View {
                 .font(.headline)
                 .foregroundStyle(PrepEdPalette.muted)
 
-            Label(
-                certification.contentStage == .standardSession
-                    ? "Production content source identified"
-                    : "Internal preview content — not approved for learner release",
-                systemImage: certification.contentStage == .standardSession ? "checkmark.circle" : "lock.shield"
-            )
+            Label(contentStageLabel, systemImage: contentStageIcon)
             .font(.subheadline)
             .foregroundStyle(PrepEdPalette.ice)
 
@@ -205,5 +204,21 @@ private struct CertificationOverview: View {
         #if os(iOS)
         .toolbarColorScheme(.dark, for: .navigationBar)
         #endif
+    }
+
+    private var contentStageLabel: String {
+        switch certification.contentStage {
+        case .standardSession: "Production content source identified"
+        case .draftPractice: "Draft practice content — currently marked draft"
+        case .internalPreview: "Internal preview content — not approved for learner release"
+        }
+    }
+
+    private var contentStageIcon: String {
+        switch certification.contentStage {
+        case .standardSession: "checkmark.circle"
+        case .draftPractice: "doc.text"
+        case .internalPreview: "lock.shield"
+        }
     }
 }
