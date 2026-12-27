@@ -119,7 +119,7 @@ public final class AccountService: ObservableObject {
         guard let expectedID = expectedAccountID ?? account?.id else {
             throw AccountError.notSignedIn
         }
-        let encodedProgress = try JSONSerialization.data(withJSONObject: progress)
+        let encodedProgress = incomingProgress
         let previous = progressSyncTail
         let operation = Task { @MainActor in
             await previous?.value
@@ -132,7 +132,7 @@ public final class AccountService: ObservableObject {
     }
 
     private func performProgressSync(
-        _ progress: [String: Any],
+        _ incomingProgress: Data,
         expectedAccountID: String
     ) async throws {
         let auth = try await validAuth()
