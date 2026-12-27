@@ -4,13 +4,13 @@
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `feat/aacn-ccrn-adult-foundation`  
 **Pull request:** [#21](https://github.com/RancorHunter/PrepEd/pull/21)  
-**Verified content head:** `00c89e3463733fc3cb300bf8566243bca3ad2b27`  
+**Latest validated PR head:** `7edf3071a7fb6c920d2f76f0ffe036185049a6f5` (release-readiness/checkpoint report-only commits; question-bank content head remains unchanged)  
 **Question bank:** `data/ccrn/questions.json`  
 **Blueprint:** `data/ccrn/blueprint.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The question bank and blueprint audit are complete. Integrated CI run [52060756797](https://github.com/RancorHunter/PrepEd/actions/runs/52060756797) passed on verified content head `5255e8134f4223c5cb2afbf573ffb69765220ffc`. The run includes a new regression assertion that the clinical-review ledger's Git blob SHA exactly matches the runtime question-bank file. This report/ledger reconciliation is metadata-only; the updated head will receive a fresh integrated run. The release gate remains closed pending independent clinical release authorization and acknowledgement of the guideline watchlist.
+**Release status: HOLD — not release-approved.** The 600-question bank, clinical/evidence audit, and 120/120 topic-coverage review are complete. Latest integrated CI [52084882356](https://github.com/RancorHunter/PrepEd/actions/runs/52084882356) passed on PR #21 head `7edf3071a7fb6c920d2f76f0ffe036185049a6f5`: **197 tests passed, 0 failed, 0 skipped**; all 24 workflow steps succeeded. Local and production-targeted WCAG audits across six views each reported zero violations. Real-browser regression, cross-certification/storage-failure smoke, production-hosted acceptance, live-production wait, and production-hosted browser smoke all passed. The question-bank blob SHA matches the clinical-review ledger. The release gate remains closed because AACN currently suspends CCRN (Adult) exam administration until further notice after the December 2026 exam-content exposure notice.
 
 No merge, deployment, or protected-branch modification was performed. PR #21 remains draft and unmerged.
 
@@ -134,3 +134,13 @@ Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration rema
 - Local and production-targeted WCAG audits: six views each, 0 violations.
 - Real-browser regression, cross-certification/storage-failure smoke, production-hosted acceptance smoke, live-production availability wait, and production-hosted browser smoke all passed.
 - PR #21 remains draft/open/unmerged. Release remains HOLD because the CCRN question bank remains in draft review status and AACN exam administration is suspended until further notice.
+
+
+## Latest exact-head gate reassessment — December 27, 2026
+
+- PR #21 validated head: `7edf3071a7fb6c920d2f76f0ffe036185049a6f5`.
+- Integrated CI [52084882356](https://github.com/RancorHunter/PrepEd/actions/runs/52084882356): 197 passed, 0 failed, 0 skipped; all 24 workflow steps succeeded.
+- Accessibility: six views locally and six production-targeted; zero violations in each view.
+- Real-browser regression, cross-certification/storage-failure smoke, production-hosted acceptance smoke, live-production availability wait, and production-hosted browser smoke all passed.
+- Current AACN notice dated December 10, 2026 states CCRN (Adult) exam content was compromised and exam administration remains suspended until further notice; AACN anticipates resumption toward the end of Q1 2027, subject to change. The current Adult CCRN test plan applies to exams taken on/after November 12, 2025 and is reflected in the branch blueprint.
+- PR #21 remains draft/open/unmerged. No merge, deployment, or protected-branch modification. FNP and CMC bank data were not changed by the CCRN work; cross-certification smoke checks passed.
