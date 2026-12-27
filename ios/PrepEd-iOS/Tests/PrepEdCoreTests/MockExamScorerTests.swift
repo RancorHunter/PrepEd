@@ -17,7 +17,7 @@ final class MockExamScorerTests: XCTestCase {
         XCTAssertEqual(score.correct, 1)
         XCTAssertEqual(score.incorrect, 1)
         XCTAssertEqual(score.unanswered, 0)
-        XCTAssertEqual(score.percent, 50)
+        XCTAssertEqual(score.percent, 50.0, accuracy: 0.001)
     }
 
     func testUnansweredScoredItemsCountAsUnansweredNotCorrect() throws {
@@ -32,7 +32,7 @@ final class MockExamScorerTests: XCTestCase {
         XCTAssertEqual(score.correct, 1)
         XCTAssertEqual(score.incorrect, 1)
         XCTAssertEqual(score.unanswered, 1)
-        XCTAssertEqual(score.percent, 33)
+        XCTAssertEqual(score.percent, 33.3, accuracy: 0.001)
     }
 
     private func question(id: String, answer: String) throws -> PrepQuestion {
