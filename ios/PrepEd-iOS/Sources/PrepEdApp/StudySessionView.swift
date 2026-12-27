@@ -50,6 +50,9 @@ struct StudySessionView: View {
     private var bookmarkChangesKey: String {
         ProgressStorageKey.localBookmarkChanges(accountID: account.account?.id, certification: certification)
     }
+    private var activeSessionKey: String {
+        ProgressStorageKey.localActiveSession(accountID: account.account?.id, certification: certification)
+    }
     private var hasSimulatedPretest: Bool {
         selectedMode == .mockExam && scoredQuestionIDs.count < questions.count
     }
@@ -83,12 +86,14 @@ struct StudySessionView: View {
             if selectedMode != nil { resetSession() }
             await restoreProgress()
             await preloadQuestions()
+            restoreActiveSession()
         }
         .onChange(of: scenePhase) { _, phase in
             if phase == .active {
                 saveProgress()
                 saveBookmarks()
             }
+            persistActiveSession()
         }
         .task(id: startedAt) {
             guard let startedAt, let mode = selectedMode,
@@ -108,6 +113,7 @@ struct StudySessionView: View {
             } else {
                 recordUnansweredQuestions()
             }
+            persistActiveSession()
         }
         
     }
@@ -142,7 +148,7 @@ struct StudySessionView: View {
                 Text("Choose a study mode")
                     .font(.title2.bold())
                     .foregroundStyle(.white)
-                Text("Progress is isolated by certification and account. Signed-in attempts sync through PrepEd; bookmarks stay on this device.")
+                Text("Progress and bookmarks are isolated by certification and account. Signed-in attempts and bookmarks sync through PrepEd; local copies remain available offline.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                 if let notice = certification.administrationStatusNotice {
@@ -328,6 +334,7 @@ struct StudySessionView: View {
                         answers[question.id] = nil
                         selectedAnswer = nil
                         submitted = false
+                        persistActiveSession()
                     }
                     .buttonStyle(.bordered)
                     .tint(.secondary)
@@ -606,6 +613,7 @@ struct StudySessionView: View {
             sessionIncorrectCount = 0
             mockAttemptsRecorded = false
             startedAt = Date()
+            persistActiveSession()
         } catch {
             errorMessage = error.localizedDescription
         }
@@ -617,11 +625,13 @@ struct StudySessionView: View {
         submitted = true
         answers[question.id] = selectedAnswer
         if selectedMode == .mockExam {
+            persistActiveSession()
             return
         }
         if selectedAnswer != question.correctOptionID { sessionIncorrectCount += 1 }
         recordStudyAttempt(question, selectedAnswer: selectedAnswer, unanswered: false)
         saveProgress()
+        persistActiveSession()
     }
 
     private func recordStudyAttempt(
@@ -673,6 +683,7 @@ struct StudySessionView: View {
             recordStudyAttempt(question, selectedAnswer: answer, unanswered: answer == nil)
         }
         saveProgress()
+        persistActiveSession()
     }
 
     private func recordUnansweredQuestions() {
@@ -685,6 +696,7 @@ struct StudySessionView: View {
             recordStudyAttempt(question, selectedAnswer: nil, unanswered: true)
         }
         saveProgress()
+        persistActiveSession()
     }
 
     private func previousMockQuestion() {
@@ -692,6 +704,7 @@ struct StudySessionView: View {
         currentIndex -= 1
         selectedAnswer = answers[questions[currentIndex].id]
         submitted = false
+        persistActiveSession()
     }
 
     private func advance() {
@@ -707,6 +720,7 @@ struct StudySessionView: View {
         } else {
             saveProgress()
         }
+        persistActiveSession()
     }
 
     private func resetSession() {
@@ -721,6 +735,64 @@ struct StudySessionView: View {
         selectedAnswer = nil
         submitted = false
         startedAt = nil
+        UserDefaults.standard.removeObject(forKey: activeSessionKey)
+    }
+
+    private func persistActiveSession() {
+        guard let mode = selectedMode, let startedAt, !questions.isEmpty else { return }
+        let snapshot = StudySessionSnapshot(
+            accountID: account.account?.id,
+            certificationID: certification.rawValue,
+            mode: mode.rawValue,
+            questionIDs: questions.map(\\.id),
+            optionOrderByQuestion: optionOrderByQuestion,
+            currentIndex: currentIndex,
+            selectedAnswer: selectedAnswer,
+            submitted: submitted,
+            mockReviewMode: mockReviewMode,
+            activeDurationMinutes: activeDurationMinutes,
+            scoredQuestionIDs: scoredQuestionIDs.sorted(),
+            mockAttemptsRecorded: mockAttemptsRecorded,
+            answers: answers,
+            sessionIncorrectCount: sessionIncorrectCount,
+            startedAt: startedAt,
+            savedAt: Date()
+        )
+        guard let data = try? JSONEncoder().encode(snapshot) else { return }
+        UserDefaults.standard.set(data, forKey: activeSessionKey)
+    }
+
+    private func restoreActiveSession() {
+        guard let data = UserDefaults.standard.data(forKey: activeSessionKey),
+              let snapshot = try? JSONDecoder().decode(StudySessionSnapshot.self, from: data),
+              snapshot.isValid(
+                certificationID: certification.rawValue,
+                accountID: account.account?.id,
+                availableQuestionIDs: Set(sourceQuestions.map(\\.id))
+              ),
+              let mode = StudyMode(rawValue: snapshot.mode) else {
+            UserDefaults.standard.removeObject(forKey: activeSessionKey)
+            return
+        }
+        let byID = Dictionary(uniqueKeysWithValues: sourceQuestions.map { ($0.id, $0) })
+        let restored = snapshot.questionIDs.compactMap { byID[$0] }
+        guard restored.count == snapshot.questionIDs.count else {
+            UserDefaults.standard.removeObject(forKey: activeSessionKey)
+            return
+        }
+        questions = restored
+        selectedMode = mode
+        optionOrderByQuestion = snapshot.optionOrderByQuestion
+        currentIndex = snapshot.currentIndex
+        selectedAnswer = snapshot.selectedAnswer
+        submitted = snapshot.submitted
+        mockReviewMode = snapshot.mockReviewMode
+        activeDurationMinutes = snapshot.activeDurationMinutes
+        scoredQuestionIDs = Set(snapshot.scoredQuestionIDs)
+        mockAttemptsRecorded = snapshot.mockAttemptsRecorded
+        answers = snapshot.answers
+        sessionIncorrectCount = snapshot.sessionIncorrectCount
+        startedAt = snapshot.startedAt
     }
 
     @MainActor

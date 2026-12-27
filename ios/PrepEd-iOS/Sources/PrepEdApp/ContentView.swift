@@ -164,7 +164,7 @@ private struct CertificationOverview: View {
             .font(.subheadline)
             .foregroundStyle(PrepEdPalette.ice)
 
-            Text("Practice with the certification's existing PrepEd content. Study history is isolated by certification and account; signed-in attempts sync through PrepEd, while bookmarks remain on this device.")
+            Text("Practice with the certification's existing PrepEd content. Study history is isolated by certification and account; signed-in attempts sync through PrepEd, and bookmarks sync through PrepEd when signed in.")
                 .font(.body)
                 .foregroundStyle(PrepEdPalette.muted)
 

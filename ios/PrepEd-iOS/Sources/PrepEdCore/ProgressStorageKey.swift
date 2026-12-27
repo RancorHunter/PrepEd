@@ -30,4 +30,8 @@ public enum ProgressStorageKey {
     public static func localBookmarkChanges(accountID: String?, certification: Certification) -> String {
         "preped.bookmarkChanges.\(accountID ?? "guest").\(certification.rawValue)"
     }
+
+    public static func localActiveSession(accountID: String?, certification: Certification) -> String {
+        "preped.activeSession.\(accountID ?? "guest").\(certification.rawValue)"
+    }
 }
