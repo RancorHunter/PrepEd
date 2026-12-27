@@ -232,7 +232,7 @@ public enum MockExamBuilder {
         case .cmc:
             let raw = (mapping?.contentDomain ?? question.subjectID ?? "")
                 .lowercased()
-                .replacingOccurrences(of: #"^[ivx]+\.\\s*"#, with: "", options: .regularExpression)
+                .replacingOccurrences(of: #"^[ivx]+\.\s*"#, with: "", options: .regularExpression)
             return raw.replacingOccurrences(of: #"[^a-z0-9]+"#, with: "-", options: .regularExpression)
                 .trimmingCharacters(in: CharacterSet(charactersIn: "-"))
         }
