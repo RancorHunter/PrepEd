@@ -154,9 +154,20 @@ private struct CertificationOverview: View {
             .font(.subheadline)
             .foregroundStyle(PrepEdPalette.ice)
 
-            Text("The native question, exam, and progress workflows are being connected to PrepEd's existing content and services. This screen is an initial navigation foundation, not a completed study experience.")
+            Text("Practice with the certification's existing PrepEd content. Your local study history remains isolated by certification.")
                 .font(.body)
                 .foregroundStyle(PrepEdPalette.muted)
+
+            NavigationLink {
+                StudySessionView(certification: certification)
+            } label: {
+                Label("Start studying", systemImage: "play.fill")
+                    .font(.headline)
+                    .frame(maxWidth: .infinity)
+                    .padding(.vertical, 14)
+            }
+            .buttonStyle(.borderedProminent)
+            .tint(PrepEdPalette.ice)
 
             Spacer()
         }
