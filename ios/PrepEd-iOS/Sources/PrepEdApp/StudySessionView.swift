@@ -350,6 +350,9 @@ struct StudySessionView: View {
             let allQuestions = sourceQuestions.isEmpty
                 ? try await ContentRepository().loadQuestions(for: certification)
                 : sourceQuestions
+            guard !allQuestions.isEmpty else {
+                throw ContentRepositoryError.invalidResponse("No questions are available for this certification")
+            }
             let available: [PrepQuestion]
             switch mode {
             case .missedQuestions:
