@@ -81,7 +81,7 @@ struct StudySessionView: View {
         .navigationTitle(certification.shortName)
         .navigationBarTitleDisplayMode(.inline)
         .toolbarColorScheme(.dark, for: .navigationBar)
-        .task { restoreProgress() }
+        .task(id: account.account?.id) { await restoreProgress() }
         .task(id: startedAt) {
             guard let startedAt, let mode = selectedMode,
                   let minutes = mode.durationMinutes else { return }
@@ -97,7 +97,7 @@ struct StudySessionView: View {
             currentIndex = questions.count
             saveProgress()
         }
-        .onChange(of: account.account?.id) { _, _ in restoreProgress() }
+        
     }
 
     private var modePicker: some View {
@@ -365,20 +365,42 @@ struct StudySessionView: View {
         startedAt = nil
     }
 
-    private func restoreProgress() {
+    @MainActor
+    private func restoreProgress() async {
         // Never carry a previous account's in-memory progress into another account
         // (including signing out to the guest profile).
         incorrectIDs = []
         completedIDs = []
         subjectPerformance = [:]
-        guard let data = UserDefaults.standard.data(forKey: progressKey),
-              let saved = try? JSONDecoder().decode(LocalProgress.self, from: data) else { return }
-        incorrectIDs = Set(saved.incorrectQuestionIDs)
-        completedIDs = Set(saved.completedQuestionIDs)
-        subjectPerformance = saved.subjectPerformance
+        if let data = UserDefaults.standard.data(forKey: progressKey),
+           let saved = try? JSONDecoder().decode(LocalProgress.self, from: data) {
+            incorrectIDs = Set(saved.incorrectQuestionIDs)
+            completedIDs = Set(saved.completedQuestionIDs)
+            subjectPerformance = saved.subjectPerformance
+        }
+
+        guard account.account != nil else { return }
+        do {
+            guard let cloud = try await account.fetchCertificationProgress(certificationID: certification.rawValue) else { return }
+            incorrectIDs.formUnion(cloud["incorrectQuestionIDs"] as? [String] ?? [])
+            completedIDs.formUnion(cloud["completedQuestionIDs"] as? [String] ?? [])
+            let cloudStats = cloud["subjectPerformance"] as? [String: [String: Int]] ?? [:]
+            for (subject, values) in cloudStats {
+                guard let attempts = values["attempts"], let incorrect = values["incorrect"] else { continue }
+                let remote = SubjectPerformance(attempts: attempts, incorrect: incorrect)
+                if let local = subjectPerformance[subject] {
+                    if remote.attempts > local.attempts { subjectPerformance[subject] = remote }
+                } else {
+                    subjectPerformance[subject] = remote
+                }
+            }
+            persistLocalProgress()
+        } catch {
+            errorMessage = "Cloud progress could not be refreshed; your on-device history is available. \\(error.localizedDescription)"
+        }
     }
 
-    private func saveProgress() {
+    private func persistLocalProgress() {
         let saved = LocalProgress(
             incorrectQuestionIDs: incorrectIDs.sorted(),
             completedQuestionIDs: completedIDs.sorted(),
@@ -386,10 +408,17 @@ struct StudySessionView: View {
         )
         guard let data = try? JSONEncoder().encode(saved) else { return }
         UserDefaults.standard.set(data, forKey: progressKey)
+    }
+
+    private func saveProgress() {
+        persistLocalProgress()
         guard account.account != nil else { return }
         let snapshot: [String: Any] = [
             "completedQuestionIDs": completedIDs.sorted(),
             "incorrectQuestionIDs": incorrectIDs.sorted(),
+            "subjectPerformance": subjectPerformance.mapValues {
+                ["attempts": $0.attempts, "incorrect": $0.incorrect]
+            },
             "updatedAt": ISO8601DateFormatter().string(from: Date())
         ]
         Task {
