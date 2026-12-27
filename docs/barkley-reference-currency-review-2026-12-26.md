@@ -435,3 +435,11 @@ The current Barkley bank contains 553 questions and 782 reference instances. The
 ### NCI publisher locator correction — pancreatic cancer diagnosis (BARKLEY-0112), December 27, 2026
 
 The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging` locator. Replaced it with the current NCI publisher page, **Pancreatic Cancer: Testing & Diagnosis** (`/types/pancreatic/diagnosis`). The current page supports the diagnostic imaging and staging context relevant to the question, including CT, MRI/MRCP, and endoscopic ultrasound. No publication/update date is displayed on the accessed publisher page, so this citation correctly remains in the undated queue. No question or answer content changed.
+
+
+### Publisher date verification — developmental theory references (December 27, 2026)
+
+- **BARKLEY-0301, 0302, 0304, 0306, 0307 — OpenStax Psychology 2e, Section 9.2:** the OpenStax publisher citation-information page confirms the book publication date as **April 22, 2020**. Section 9.2 directly covers Piaget's cognitive-development stages and Erikson's psychosocial stages. The citations now include author, publisher, publication date, and section.
+- **BARKLEY-0301, 0302, 0304 — StatPearls “Piaget”:** the NCBI Bookshelf record displays the StatPearls 2026 January edition and the entry update date **January 9, 2023**. The page directly describes the sensorimotor, preoperational, concrete-operational, and formal-operational periods. The citations now include the edition and update date.
+- No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated the five affected question records, their audit-register entries, and the undated-reference instance register.
+- Reconciled inventory: **553 questions; 780 total reference instances; 169 pre-2022 instances; 258 undated instances across 242 undated source locators**. The five OpenStax instances are now counted as pre-2022; three StatPearls instances are dated 2023/2026 and removed from the undated queue. No citations were removed from the question bank.
