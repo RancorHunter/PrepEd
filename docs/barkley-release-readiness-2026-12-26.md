@@ -10,7 +10,7 @@
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete, and all identified pre-2022 reference instances have a documented disposition. The latest integrated CI run passed on the previous source-data head; this continuation corrects two stale CMS manual citations, updates the undated register, and adds regression coverage, so a new full CI run is required before this report can be treated as final. Remaining undated sources and older-guideline lifecycle items also remain on the watchlist.
+**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete. The latest exact-head integrated CI pass is run 52082498044 on 8caff88fdba222423e685f452d69a6e4367ecce8 (217 passed, 0 failed); the source and regression changes documented below postdate that run, so another exact-head integrated CI pass is required. Remaining source-page access limitations, older-guideline lifecycle checks, and production-live browser acceptance remain release gates.
 
 No merge, deployment, or protected-branch modification was performed. PR #22 remains draft and unmerged.
 
@@ -576,3 +576,14 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Release remains HOLD. No merge, deployment, or protected-branch changes.
 
 - **BARKLEY-0407:** CDC's publisher page identifies the Epidemiology Glossary as published May 15, 2024; the citation and undated register were updated accordingly.
+
+
+## Latest continuation — exact source and test status (December 27, 2026)
+
+- **BARKLEY-0391:** removed an APA link that resolves to a 404 page; added NLM MedlinePlus (reviewed May 15, 2026) and retained MSD Manual Professional (fully reviewed/updated April 2026).
+- **BARKLEY-0428:** removed an unrelated CDC archived citation about attributable proportion and replaced it with the Merck Manual Professional diagnostic-test characteristics page (full review/last update April 2026), directly supporting PPV and prevalence dependence.
+- **BARKLEY-0407:** added the CDC publisher-displayed May 15, 2024 date to the Epidemiology Glossary citation.
+- Current inventory: **553 questions; 777 references; 221 pre-2022; 50 undated instances across 49 locators**. Independent batch/register reconciliation reports zero missing and zero stale undated entries.
+- Current exact-head CI required: these corrections and new regression tests were committed after the last successful integrated run 52082498044. No later run is claimed here.
+- **Release remains HOLD.** The current undated register includes pages with no displayed dates and sources whose publishers could not be accessed by the source reader. The older-source watchlist and full semantic claim-fit closure remain open. Production-live wait and separate production-browser smoke are not counted as passes.
+- PR #22 remains draft/open/unmerged. No deployment, main/protected-branch change, or unrelated bank modification.
