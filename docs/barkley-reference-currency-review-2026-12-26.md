@@ -817,3 +817,11 @@ A later independent batch-to-register comparison found that BARKLEY-0295's eCFR 
 ## Authoritative current inventory — 2026-12-27
 
 The current all-bank recount supersedes the intermediate counts in earlier append-only tranche notes: **553 questions; 785 reference instances; 201 pre-2022 instances; 124 undated instances across 123 unique source locators**. The 124-entry undated register matches the current batch citations exactly. The CMS Incident To child page remains undated; its parent hub's 2026 date is not used to date the child page.
+
+
+### Publisher verification — credentialing and intellectual-disability definitions (December 27, 2026)
+
+- **BARKLEY-0293 — credentialing purpose:** replaced the undated NCQA landing page with NCQA's publisher article dated November 19, 2024. It directly defines credentialing as detailed verification of practitioner qualifications and experience, including licensure, education, sanctions, and malpractice history; it also states a three-year recredentialing cycle.
+- **BARKLEY-0312 — intellectual disability definition:** replaced two undated general pages with the AAIDD 12th-edition manual (2021), the current definition/classification edition linked by AAIDD's official criteria page, and the APA Dictionary entry updated November 15, 2023. Both support intellectual-functioning and adaptive-behavior limitations with onset before age 22.
+- Three undated instances removed; one 2021 source added to the pre-2022 watchlist.
+- Reconciled inventory: **553 questions; 785 references; 202 pre-2022 instances across 165 locators; 121 undated instances across 120 unique locators**.
