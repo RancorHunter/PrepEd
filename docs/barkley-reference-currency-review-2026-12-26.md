@@ -506,3 +506,15 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0128 — sildenafil/nitrates:** DailyMed's current sildenafil label was revised July 2026 and explicitly contraindicates nitrates. The separate AHA patient page was checked but has no displayed publication/update date and remains undated.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated four question citations, two undated-source verification statuses, their audit-register entries, and the undated-reference instance register.
 - Reconciled inventory: **553 questions; 778 reference instances; 181 pre-2022 instances; 219 undated instances across 218 undated source locators**.
+
+
+### Publisher verification — AAP, PES, Merck, and MSD clinical references (December 27, 2026)
+
+- **BARKLEY-0159 — autism screening:** replaced the undated AAP patient page with the primary AAP clinical report (January 1, 2020), reaffirmed October 2025. It continues to recommend ASD-specific screening at 18 and 24 months with developmental surveillance.
+- **BARKLEY-0173 — roseola:** replaced the legacy Merck URL with the current Merck Manual Professional page, fully reviewed and last updated October 2026; it directly supports HHV-6B/HHV-7 etiology, fever followed by rash during/after defervescence, clinical diagnosis, and supportive care.
+- **BARKLEY-0183 — puberty onset:** dated the PES delayed-puberty referral guideline (revised September 14, 2020); the HealthyChildren early-puberty page remains live but undated and is explicitly retained as such.
+- **BARKLEY-0268 — B12 vs folate:** MSD Manual Professional's B12 deficiency page was fully reviewed and last updated June 2026; it confirms the MMA distinction and renal-function caveat.
+- **BARKLEY-0334 — precocious puberty:** dated the PES/AAP family resource (June 17, 2020); retained the 2026 Endocrine Society guideline as the primary current clinical-practice source, including its watchful-waiting nuance for selected girls aged 7–8.
+- **BARKLEY-0391 — panic disorder:** MSD Manual Professional's page was fully reviewed and last updated April 2026; it directly reflects DSM-5-TR recurrent unexpected attacks and the one-month concern/behavior-change criterion.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated six question citations, their audit-register entries, and the undated-reference register.
+- Reconciled inventory: **553 questions; 778 reference instances; 184 pre-2022 instances; 213 undated instances across 212 undated source locators**.
