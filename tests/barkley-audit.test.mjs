@@ -612,3 +612,39 @@ test("Barkley HHS HIPAA, Common Rule, and Belmont source dates reconcile with th
     "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
   ]) assert.ok(!register.records.some(r=>r.sourceLocator===url));
 });
+
+
+test("Barkley AAP, NCCIH, AASLD, SAMHSA, and eCFR sources are dated and claim-aligned", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches","batch-"+String(i).padStart(2,"0")+".json"),"utf8")));
+  const get=id=>all.find(q=>q.questionId===id);
+  assert.match(get("BARKLEY-0320").references[0],/February 7, 2025/i);
+  assert.match(get("BARKLEY-0419").references[1],/February 2025/i);
+  assert.match(get("BARKLEY-0419").references[2],/February 2025/i);
+  assert.match(get("BARKLEY-0423").references[0],/February 1, 2022/i);
+  assert.match(get("BARKLEY-0423").references[1],/July 26, 2018.*10\.1002\/cld\.711/i);
+  assert.doesNotMatch(get("BARKLEY-0423").references[1],/10\.1002\/hep\.32198/i);
+  assert.match(get("BARKLEY-0430").references[0],/October 2019.*March 10, 2026/i);
+  assert.match(get("BARKLEY-0431").references[1],/December 22, 2026/i);
+  assert.match(get("BARKLEY-0501").references[1],/2024–2027.*April 2024/i);
+  assert.doesNotMatch(get("BARKLEY-0501").references[1],/132\/1\/e262/i);
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  assert.equal(register.totalReferenceInstances,785);
+  assert.equal(register.pre2022ReferenceInstances,210);
+  assert.equal(register.pre2022SourceLocators,172);
+  assert.equal(register.pre2022UniqueCitationStrings,193);
+  assert.equal(register.pre2022Questions,189);
+  assert.equal(register.undatedReferenceInstances,93);
+  assert.equal(register.uniqueUndatedSourceLocators,92);
+  const removed=[
+    "https://www.aap.org/en/practice-management/bright-futures/",
+    "https://www.nccih.nih.gov/health/garlic",
+    "https://www.nccih.nih.gov/health/ginkgo/index.html",
+    "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32378",
+    "https://aasldpubs.onlinelibrary.wiley.com/doi/full/10.1002/hep.32198",
+    "https://library.samhsa.gov/sites/default/files/tip-35-pep19-02-01-003.pdf",
+    "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/section-92.201",
+    "https://publications.aap.org/pediatrics/article/132/1/e262/31443/Clinical-Practice-Guideline-for-the-Diagnosis-and"
+  ];
+  for(const url of removed) assert.ok(!register.records.some(r=>r.sourceLocator===url));
+});
