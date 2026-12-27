@@ -720,3 +720,19 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0326 — MenACWY:** CDC recommendation page dated March 30, 2026; supports routine 11–12-year vaccination and age-16 booster.
 - Eight undated instances removed; three older sources moved to pre-2022 watchlist.
 - Reconciled inventory: **553 questions; 785 references; 203 pre-2022 instances across 165 locators; 153 undated instances across 152 unique locators**.
+
+
+### Publisher verification — CDC clinical and public-health source tranche (December 27, 2026)
+
+- **BARKLEY-0367 — hepatitis A:** CDC Clinical Overview page: published May 15, 2024; updated August 29, 2025; reviewed October 27, 2026. The separate CDC Yellow Book 2026 chapter was published April 23, 2025. Both directly support fecal-oral transmission; Yellow Book is travel-specific supplementary context.
+- **BARKLEY-0415 — varicella:** CDC clinical guidance page published April 24, 2024; directly supports severe-disease risk groups and antiviral management.
+- **BARKLEY-0439 — blood lead:** current CDC Recommended Actions page published November 27, 2026. CDC's BLRV update page is dated August 25, 2026 and explicitly records adoption of 3.5 µg/dL on October 28, 2021; the citation distinguishes page date from original policy date.
+- **BARKLEY-0441 — pediatric BMI:** CDC BMI categories page published/updated June 28, 2024; growth-chart interpretation page updated June 18, 2024. Both directly support the 85th-to-less-than-95th percentile overweight classification.
+- **BARKLEY-0445 — pinworm:** CDC diagnosis and clinical-overview pages dated February 20, 2024; prevention page updated April 29, 2026. They directly support morning tape testing, treatment options, and household hygiene.
+- **BARKLEY-0470 — influenza vaccination:** CDC page published September 18, 2025; confirms annual vaccination for everyone aged 6 months and older, with rare exceptions.
+- **BARKLEY-0492 — head lice:** old URL redirects to the canonical CDC About Head Lice page, published June 4, 2024. Updated the question citation to the canonical URL.
+- **BARKLEY-0495 — scarlet fever:** CDC clinical guidance published February 20, 2026; directly supports testing for group A Streptococcus and antibiotic treatment.
+- **BARKLEY-0496 — mumps:** CDC clinical diagnosis fact sheet updated August 19, 2025; directly supports parotitis, disease course, and diagnostic steps.
+- **BARKLEY-0497 — rubella:** CDC Clinical Overview published July 15, 2024; directly supports unreliable clinical diagnosis, isolation, and reporting.
+- Updated all 15 citation instances and question-level audit notes; removed the 15 publisher-dated instances from the undated register. No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed.
+- Reconciled inventory: **553 questions; 785 reference instances; 203 pre-2022 instances; 138 undated instances across 137 unique source locators**.
