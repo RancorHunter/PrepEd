@@ -518,3 +518,12 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 
 
 **Register reconciliation:** retained the directly relevant ACAAI Eye Allergy citation for BARKLEY-0408 at reference index 0 after removing the unrelated AAO PPP. Corrected the undated-register index and pre-2022 question count. Independent inventory: **783 references; 216 pre-2022 instances across 178 locators; 73 undated instances across 72 locators**.
+
+
+## Publisher verification and guideline lifecycle — 2026-12-27
+
+- Dated BARKLEY-0435 StatPearls SOAP Notes to August 28, 2023 and BARKLEY-0410 ACS childhood-leukemia symptoms to July 22, 2025; removed the duplicate ACS citation.
+- Replaced the superseded 2012 NHLBI pediatric lipid source for BARKLEY-0464 with the 2026 ACC/AHA multisociety guideline, which directly recommends screening at ages 9–11.
+- Dated the ASA p-value statement to March 7, 2016 and replaced the 2015 ANA Code of Ethics with the revised 2025 edition.
+- Updated audit, register, and regression coverage. Inventory: **781 references; 217 pre-2022 instances across 179 locators; 68 undated instances across 67 locators**.
+- **Release remains HOLD.** The last completed integrated CI checkpoint passed, but these latest source/register/test edits require a new exact-head run before release-gate reconsideration.
