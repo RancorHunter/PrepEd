@@ -173,10 +173,13 @@ public enum StudyModeSelector {
             duration = result.durationMinutes
 
         case .conceptQuiz:
-            let pool = selectedConcept.map { concept in
-                questions.filter { ($0.subtopic ?? $0.title) == concept }
-            } ?? []
-            selected = Array((pool.isEmpty ? questions : pool).shuffled().prefix(20))
+            let pool: [PrepQuestion]
+            if let selectedConcept, !selectedConcept.isEmpty {
+                pool = questions.filter { ($0.subtopic ?? $0.title) == selectedConcept }
+            } else {
+                pool = questions
+            }
+            selected = Array(pool.shuffled().prefix(20))
         }
 
         return StudyModeSelectionResult(
