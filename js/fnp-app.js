@@ -10,7 +10,6 @@ import { isDraftPreviewAllowed } from "./draft-preview-guard.js";
 const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
 const params = new URLSearchParams(window.location.search);
-const previewDrafts = params.get("preview") === "drafts" && isDraftPreviewAllowed(window.location.hostname);
 const requestedCertification = params.get("certification");
 const validCertifications=listCertifications().map(item=>item.id);
 if(requestedCertification&&validCertifications.includes(requestedCertification))examSelect.value=requestedCertification;
@@ -18,6 +17,10 @@ else{
   const savedCertification=readStored("selectedCertification",null);
   if(validCertifications.includes(savedCertification))examSelect.value=savedCertification;
 }
+// Preserve existing FNP/CMC/Barkley preview behavior. Only CCRN's draft-only
+// bank needs the host gate because its releaseStatuses intentionally exclude drafts.
+const previewDrafts = params.get("preview") === "drafts" &&
+  (examSelect.value !== "ccrn-adult-direct-care" || isDraftPreviewAllowed(window.location.hostname));
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
 const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null, reviewMode:false };
 const letters = ["A","B","C","D"];
