@@ -261,3 +261,12 @@ The latest content-and-audit head before this report-only update was `bebd2b82d7
 An earlier run (52019294611) failed only because the newly added answer-key exception test expected a wording variant that did not exactly match the audit-register finding. The assertion was corrected to verify the exact documented AHA basis; the final newest-head run above then passed all 188 tests. The original source key A, corrected key C, and the clinical-review audit evidence are all asserted by the test. This is the only documented source-answer-key exception among questions 1–541.
 
 The latest source inventory remains **553 questions; 778 reference instances; 158 pre-2022 instances across 128 locators (149 unique citation strings); 290 undated instances across 259 locators**. Release remains **HOLD** because the 290 undated instances still need source-by-source publisher/currentness review and the full-bank clinical semantic audit is not complete. No merge or deployment has been performed.
+
+
+## Publisher verification continuation — dermatology, AMD, and STI guidance (2026-12-27)
+
+- **BARKLEY-0238:** AAD symptoms and diagnosis/treatment pages both show publisher last-updated date January 26, 2023; added dates to citations and removed two instances from undated register.
+- **BARKLEY-0253:** NEI AMD page shows last updated June 22, 2021. Retained only as supplementary patient education; current AAO AMD Preferred Practice Pattern remains primary clinical support.
+- **BARKLEY-0270–0273:** CDC provider Clinical Guidance page published July 31, 2024 and updated July 17, 2025 explicitly states the 2021 STI Treatment Guidelines are CDC's most current comprehensive recommendations. Added this currentness cross-check while retaining disease-specific CDC pages for dosing/regimen claims.
+- Current reconciled inventory: **553 questions; 781 references; 194 pre-2022 instances across 155 locators; 180 undated instances across 179 locators**.
+- This tranche did not change stems, answer keys, rationales, distractors, or clinical pearls. Remaining undated sources and broader semantic/evidence checks remain open; release remains **HOLD**.
