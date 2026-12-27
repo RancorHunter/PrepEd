@@ -65,7 +65,7 @@ The source inventory and domain/age blueprint-feasibility step passed in CI run 
 
 The latest branch head must pass the full current workflow before those gates are marked complete. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
 
-The workflow separates portable Swift core tests and source inventory on Ubuntu from Apple-platform app compilation and simulator smoke testing on macOS. This lets core-test results complete even if macOS simulator runners are queued.
+The workflow separates portable Swift core tests and source inventory on Ubuntu from Apple-platform app compilation and simulator smoke testing on macOS. The package manifest excludes the SwiftUI app target only on Linux; the app product remains present on macOS for native builds and xtool. This lets core-test results complete even if macOS simulator runners are queued.
 
 The workflow now:
 1. Reports the Swift toolchain and validates the Swift package manifest.
