@@ -420,7 +420,7 @@ struct StudySessionView: View {
                 try await account.syncProgressState(data, expectedAccountID: expectedAccountID)
             } catch {
                 guard account.account?.id == expectedAccountID else { return }
-                errorMessage = "Bookmarks saved on this device; cloud sync pending: \\(error.localizedDescription)"
+                errorMessage = "Bookmarks saved on this device; cloud sync pending: \(error.localizedDescription)"
             }
         }
     }
