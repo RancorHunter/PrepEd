@@ -5,12 +5,12 @@ let package = Package(
     name: "PrepEdApp",
     platforms: [.iOS(.v17), .macOS(.v14)],
     products: [
-        .library(name: "PrepEdCore", targets: ["PrepEdCore"]),
-        .executable(name: "PrepEdApp", targets: ["PrepEdApp"])
+        .library(name: "PrepEdApp", targets: ["PrepEdApp"]),
+        .library(name: "PrepEdCore", targets: ["PrepEdCore"])
     ],
     targets: [
         .target(name: "PrepEdCore", path: "Sources/PrepEdCore"),
-        .executableTarget(
+        .target(
             name: "PrepEdApp",
             dependencies: ["PrepEdCore"],
             path: "Sources/PrepEdApp"
