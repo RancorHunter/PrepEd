@@ -17,7 +17,7 @@ test("Barkley undated-reference register maps exactly to all current bank citati
       referenceText
     }))
   );
-  const undated = references.filter(reference => !/\\b(?:19|20)\\d{2}\\b/.test(reference.referenceText));
+  const undated = references.filter(reference => !/\b(?:19|20)\d{2}\b/.test(reference.referenceText));
   const register = read("../docs/barkley-undated-reference-instance-register-2026-12-26.json");
 
   assert.equal(questions.length, 553);
