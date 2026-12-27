@@ -33,6 +33,8 @@ jobs:
         run: swift --version
       - name: Validate package manifest
         run: swift package dump-package
+      - name: Audit complete source-bank inventory and mappings
+        run: python3 scripts/content_inventory.py
       - name: Run core unit tests
         run: swift test
       - name: Build native app target for macOS compile validation
