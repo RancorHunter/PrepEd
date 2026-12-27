@@ -481,3 +481,14 @@ The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging`
 - **BARKLEY-0510 — pathologic nipple discharge:** ACR's official narrative is marked New 2022 and supports diagnostic evaluation by age and discharge characteristics.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated seven question records, their audit-register entries, and the undated-reference register.
 - Reconciled inventory: **553 questions; 778 reference instances; 177 pre-2022 instances; 236 undated instances across 230 undated source locators**.
+
+
+### Publisher verification — CDC epidemiology, STI guidance, puberty, and ophthalmology (December 27, 2026)
+
+- **BARKLEY-0149 and BARKLEY-0150 — bacterial vaginosis/trichomoniasis:** dated both CDC citations to the 2021 STI Treatment Guidelines (published July 23, 2021); CDC's current pages were last reviewed June 13, 2023.
+- **BARKLEY-0303 and BARKLEY-0333 — puberty/Tanner staging:** the Pediatric Endocrine Society's official Puberty in Girls resource was published December 9, 2020; it directly describes breast budding and Tanner stage 2. The separate 2026 Endocrine Society central precocious puberty guideline remains in place.
+- **BARKLEY-0406, 0407, 0426, and 0427 — incidence/prevalence:** replaced archived CDC Self-Study Course SS1978 citations with the CDC Field Epidemiology Manual, Chapter 6, published August 8, 2024. It directly covers incidence, incidence rate, prevalence, and point-in-time existing cases. Retained the current CDC NCHS and reproductive-health glossary references where already present.
+- **BARKLEY-0498 and BARKLEY-0499 — hordeolum/chalazion:** replaced the 2020 AAO page with the current AAO patient page published December 16, 2026. BARKLEY-0498's separate Blepharitis Preferred Practice Pattern is dated 2024.
+- **BARKLEY-0532 and BARKLEY-0533 — case-control/cohort design:** replaced archived CDC 1978 material with the CDC Field Epidemiology Manual, Chapter 7, published August 8, 2024; the chapter directly distinguishes the direction and use of cohort versus case-control studies.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated twelve question records, their audit-register entries, and the undated-reference register.
+- Reconciled inventory: **553 questions; 778 reference instances; 181 pre-2022 instances; 223 undated instances across 222 undated source locators**.
