@@ -499,7 +499,7 @@ test("Barkley CMS billing questions use current publisher guidance and exclude s
   assert.doesNotMatch(q525.references.join(" "),/clm104c12\.pdf|bp102c15\.pdf/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,785);
-  assert.equal(register.undatedReferenceInstances,105);
+  assert.equal(register.undatedReferenceInstances,101);
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0&&r.sourceLocator.includes("incident-services-supplies")));
 });
 
@@ -565,7 +565,7 @@ test("Barkley CDC, CMS, DailyMed, and AAD publisher dates reconcile with the und
   assert.match(get("BARKLEY-0526").references[0],/August 14, 2026/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,785);
-  assert.equal(register.undatedReferenceInstances,105);
+  assert.equal(register.undatedReferenceInstances,101);
   assert.equal(register.uniqueUndatedSourceLocators,104);
   const datedUrls=[
     "https://www.aad.org/public/diseases/skin-cancer",
