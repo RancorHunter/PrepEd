@@ -279,3 +279,15 @@ The latest source inventory remains **553 questions; 778 reference instances; 15
 - **BARKLEY-0249:** DermNet erythema multiforme article author/date confirmed February 2022; citation dated and removed from undated register. It directly supports target lesions, HSV association, and SJS/TEN distinction.
 - Current inventory: **553 questions; 781 references; 195 pre-2022 instances across 156 locators; 177 undated instances across 176 locators**.
 - No question content changed. Remaining undated sources and broader semantic/evidence checks remain open; release remains **HOLD**.
+
+
+## Publisher verification and older-source disposition — 2026-12-27
+
+- **2020 ACC/AHA valvular guideline:** remains the listed ACC/AHA guideline; next valvular guideline is scheduled for 2027 Q2.
+- **2019 ATS/IDSA adult CAP guideline:** IDSA still lists as Current. The 2026 ATS update is supplementary; IDSA did not endorse the new update due disagreement on selected virus-positive CAP antibiotic decisions. Current questions test different empiric regimen scenarios and retain the 2019 regimen source.
+- **2014 ATA hypothyroidism guideline:** remains on ATA's current professional guideline index; no later replacement for hypothyroidism identified.
+- **2014 IDSA SSTI guideline:** official IDSA index explicitly labels it Current; retained for the bite prophylaxis question, not considered superseded by age alone.
+- **BARKLEY-0549:** fixed misattributed/duplicated sources: actual ASH 2020 transfusion-support guideline and official NHLBI 2014 Expert Panel Report now directly support ACS/transfusion claims.
+- **BARKLEY-0550:** corrected the BSG DOI (10.1136/gutjnl-2021-325210), added the 2026 ASH iron-deficiency diagnostic guideline, and verified BSG publisher review in 2026 with update due 2031. AGA 2020 retained for GI evaluation only.
+- Updated inventory: **553 questions; 783 references; 195 pre-2022 instances; 177 undated instances**.
+- Release remains **HOLD** pending full remaining undated-source review, complete semantic claim-fit review, and newest-head integrated CI.
