@@ -376,3 +376,8 @@ Fifteen CDC source instances across BARKLEY-0367, 0415, 0439, 0441, 0445, 0470, 
 ## CMS Medicare billing source and claim-fit tranche — 2026-12-27
 
 Updated BARKLEY-0517, 0519, 0524, and 0525 against current CMS publisher sources. The NP 85% PFS question now explicitly specifies non-facility services and distinguishes the fee-schedule allowance from Medicare's usual 80% payment share. The incident-to item now reflects CMS's current direct-supervision and initiating-service requirements and no longer makes a broad unsupported virtual-presence claim. Current inventory: **787 references; 203 pre-2022; 136 undated instances**. Full claim-fit review and browser/accessibility acceptance remain open; release remains **HOLD**.
+
+
+## NCI pediatric oncology source verification — 2026-12-27
+
+Verified the current NCI PDQ publisher update dates for childhood ALL (April 21, 2025), Wilms tumor (April 15, 2025), and neuroblastoma (April 28, 2025). Confirmed claim fit against the three question objectives; no question content changed. Current inventory: **787 references; 203 pre-2022; 133 undated instances across 132 locators**. Remaining undated source and claim-alignment review remains open; release remains **HOLD**.
