@@ -328,3 +328,20 @@ test("NIMH publisher review dates are recorded for Barkley mental-health referen
     assert.ok(!register.records.some(record => record.questionId === id && record.sourceLocator === locator), `${id} is not counted as undated`);
   }
 });
+
+
+test("Barkley publisher dates and current CDC STI guideline status are reconciled", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register = JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const sk = all.find(q=>q.questionId==="BARKLEY-0238");
+  assert.equal(sk.references.filter(r=>/last updated January 26, 2023/i.test(r)).length,2);
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0238"));
+  const amd = all.find(q=>q.questionId==="BARKLEY-0253");
+  assert.ok(amd.references.some(r=>/last updated June 22, 2021/i.test(r)));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0253" && r.sourceLocator?.includes("nei.nih.gov")));
+  for (const id of ["BARKLEY-0270","BARKLEY-0271","BARKLEY-0272","BARKLEY-0273"]) {
+    const q=all.find(item=>item.questionId===id);
+    assert.ok(q.references.some(r=>r.includes("published July 31, 2024; updated July 17, 2025")));
+  }
+});
