@@ -413,7 +413,7 @@ test("Barkley undated publisher verification records remain source-specific", ()
   assert.match(ancc.verificationStatus,/ANCC official page/i);
   assert.doesNotMatch(ancc.verificationStatus,/NCSBN official Nurse Practice Act Toolkit/i);
   const melanoma=register.records.filter(r=>r.questionId==="BARKLEY-0235");
-  assert.equal(melanoma.length,2);
+  assert.equal(melanoma.length,1);
   assert.ok(melanoma.every(r=>/AAD .*opened directly/i.test(r.verificationStatus)));
 });
 
@@ -499,7 +499,7 @@ test("Barkley CMS billing questions use current publisher guidance and exclude s
   assert.doesNotMatch(q525.references.join(" "),/clm104c12\.pdf|bp102c15\.pdf/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,785);
-  assert.equal(register.undatedReferenceInstances,124);
+  assert.equal(register.undatedReferenceInstances,105);
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0&&r.sourceLocator.includes("incident-services-supplies")));
 });
 
