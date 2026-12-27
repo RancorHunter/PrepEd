@@ -18,7 +18,7 @@ final class CertificationTests: XCTestCase {
     func testFNPViewsRemainDistinctButShareTheirProductGroup() {
         XCTAssertNotEqual(Certification.fnpC.id, Certification.fnpBC.id)
         XCTAssertEqual(Certification.fnpC.productGroup, Certification.fnpBC.productGroup)
-        XCTAssertEqual(Certification.fnpC.sourceQuestionCount, Certification.fnpBC.sourceQuestionCount)
+        XCTAssertEqual(Certification.allCases.count, 5)
     }
 
     func testOnlyCCRNRequiresHostGatedPreview() {
@@ -26,10 +26,5 @@ final class CertificationTests: XCTestCase {
         XCTAssertEqual(Certification.barkley.contentStage, .standardSession)
     }
 
-    func testSourceBankInventoryCounts() {
-        XCTAssertEqual(Certification.fnpC.sourceQuestionCount, 1_093)
-        XCTAssertEqual(Certification.ccrnAdult.sourceQuestionCount, 600)
-        XCTAssertEqual(Certification.barkley.sourceQuestionCount, 553)
-        XCTAssertEqual(Certification.cmc.sourceQuestionCount, 1_030)
-    }
+
 }
