@@ -50,6 +50,7 @@ final class PrepQuestionDecodingTests: XCTestCase {
           "options": {"A":"One", "B":"Two", "C":"Three", "D":"Four"},
           "correctAnswer": "A",
           "rationale": "The first action is appropriate.",
+          "examMappings": {"ccrnAdultDirectCare": {"eligible": true, "domain": "cardiovascular"}},
           "reviewStatus": "draft_needs_evidence_based_verification"
         }
         """
@@ -92,6 +93,7 @@ final class PrepQuestionDecodingTests: XCTestCase {
             "options": {"A":"One", "B":"Two", "C":"Three", "D":"Four"},
             "correctOptionId": "A",
             "rationale": "The first action is appropriate.",
+            "examMappings": {"ccrnAdultDirectCare": {"eligible": true, "domain": "cardiovascular"}},
             "reviewStatus": "draft_needs_evidence_based_verification"
           }]
         }
@@ -103,7 +105,7 @@ final class PrepQuestionDecodingTests: XCTestCase {
         XCTAssertFalse(bank.questions[0].isEligible(for: .ccrnAdult))
     }
 
-    func testBarkleyDraftStatusIsPreservedAsStandardSession() throws {
+    func testBarkleyDraftStatusIsPreservedAsDraftPractice() throws {
         let json = """
         {
           "questionId": "BARKLEY-0001",
