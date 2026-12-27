@@ -331,3 +331,12 @@ Both prior undated BARKLEY-0422 references were replaced by dated FDA communicat
 - **BARKLEY-0491:** AAD molluscum page last updated March 10, 2025.
 - **BARKLEY-0493:** AAD onychomycosis page last updated June 26, 2025; current terbinafine label remains primary for drug safety.
 - Current inventory: **553 questions; 782 references; 198 pre-2022 instances; 168 undated instances across 167 locators**. Release remains **HOLD**.
+
+
+## Claim-fit and older-guideline disposition — 2026-12-27
+
+- Added current Merck Manual Professional sources (all last updated September 2026) to directly support aortic stenosis murmur pattern, mitral regurgitation murmur pattern, and the abnormal status of diastolic murmurs; ACC/AHA remains for echo/evaluation.
+- IDSA directly lists the 2019 adult CAP guideline as Current. 2026 ATS update is supplementary; IDSA's non-endorsement concerns selected virus-positive CAP antibiotic decisions, not the scenarios tested.
+- ATA professional index still lists the 2014 hypothyroidism guideline; no newer ATA replacement identified.
+- IDSA explicitly labels its 2014 SSTI guideline Current, including relevant bite/SSTI guidance.
+- Inventory: **553 questions; 785 references; 198 pre-2022; 168 undated instances across 167 locators**. Release remains **HOLD** pending remaining undated-source and semantic audit closure.
