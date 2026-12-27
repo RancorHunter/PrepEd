@@ -391,3 +391,15 @@ test("Barkley AAD dermatology publisher dates and claim alignment are reconciled
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0491"&&r.referenceIndex===1));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0493"&&r.referenceIndex===0));
 });
+
+
+test("Barkley cardiac murmur claims cite current direct Merck examination sources", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const as=all.find(q=>q.questionId==="BARKLEY-0034");
+  assert.ok(as.references.some(r=>r.includes("Aortic Stenosis")&&r.includes("last updated September 2026")));
+  const mr=all.find(q=>q.questionId==="BARKLEY-0035");
+  assert.ok(mr.references.some(r=>r.includes("Mitral Regurgitation")&&r.includes("left axilla")&&r.includes("last updated September 2026")));
+  const dia=all.find(q=>q.questionId==="BARKLEY-0037");
+  assert.ok(dia.references.some(r=>r.includes("Cardiac Auscultation")&&r.includes("diastolic murmurs are always abnormal")));
+});
