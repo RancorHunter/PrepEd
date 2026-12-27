@@ -736,9 +736,10 @@ struct StudySessionView: View {
         let snapshot: [String: Any] = [
             cloudProgressKey: ["attempts": attemptObjects]
         ]
+        guard let snapshotData = try? JSONSerialization.data(withJSONObject: snapshot) else { return }
         Task {
             do {
-                try await account.syncProgressState(snapshot, expectedAccountID: expectedAccountID)
+                try await account.syncProgressState(snapshotData, expectedAccountID: expectedAccountID)
             } catch {
                 guard account.account?.id == expectedAccountID else { return }
                 errorMessage = "Progress saved on this device; cloud sync pending: \(error.localizedDescription)"
