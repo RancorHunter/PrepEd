@@ -35,6 +35,34 @@ final class ProgressPayloadMergerTests: XCTestCase {
         XCTAssertNotNil(merged["preped:fnp:v1:progress:cmc"])
     }
 
+    func testIncomingSubsetPreservesExistingDistinctAttemptsAndWinsConflicts() throws {
+        let existing: [String: Any] = [
+            "preped:fnp:v1:progress:aanpcb-fnp-c": [
+                "attempts": [
+                    ["questionId": "Q1", "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "correct": true],
+                    ["questionId": "Q2", "attemptedAt": "2026-12-02T10:00:00Z", "selectedOptionId": "B", "correct": true]
+                ]
+            ]
+        ]
+        let incoming: [String: Any] = [
+            "preped:fnp:v1:progress:aanpcb-fnp-c": [
+                "attempts": [
+                    ["questionId": "Q2", "attemptedAt": "2026-12-02T10:00:00Z", "selectedOptionId": "B", "correct": false]
+                ]
+            ]
+        ]
+        let mergedData = try ProgressPayloadMerger.merge(
+            existing: JSONSerialization.data(withJSONObject: existing),
+            incoming: JSONSerialization.data(withJSONObject: incoming)
+        )
+        let merged = try XCTUnwrap(JSONSerialization.jsonObject(with: mergedData) as? [String: Any])
+        let record = try XCTUnwrap(merged["preped:fnp:v1:progress:aanpcb-fnp-c"] as? [String: Any])
+        let attempts = try XCTUnwrap(record["attempts"] as? [[String: Any]])
+        XCTAssertEqual(attempts.count, 2)
+        XCTAssertEqual(attempts.first { $0["questionId"] as? String == "Q1" }?["correct"] as? Bool, true)
+        XCTAssertEqual(attempts.first { $0["questionId"] as? String == "Q2" }?["correct"] as? Bool, false)
+    }
+
     func testIncomingNewCertificationKeyDoesNotReplaceExistingKeys() throws {
         let existing = ["existing": ["attempts": []]] as [String: Any]
         let incoming = ["new": ["attempts": []]] as [String: Any]
