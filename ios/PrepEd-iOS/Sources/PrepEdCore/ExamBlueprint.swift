@@ -152,6 +152,68 @@ public enum MockExamBuilder {
         )
     }
 
+
+    public static func buildBarkleyProportional(
+        questions: [PrepQuestion],
+        totalItems: Int = 100,
+        durationMinutes: Int = 100
+    ) throws -> MockExamSelection {
+        let subjects = [
+            "cardiovascular", "dermatology", "endocrine-metabolic", "eyes-ears-nose-throat",
+            "gastrointestinal-hepatobiliary", "general-primary-care", "hematology-immunology",
+            "musculoskeletal-rheumatology", "neurology-psychiatry", "pediatrics-development",
+            "preventive-health", "professional-role-evidence", "renal-genitourinary",
+            "respiratory-infectious", "womens-health-pregnancy"
+        ]
+        guard totalItems >= subjects.count, durationMinutes > 0, questions.count >= totalItems else {
+            throw MockExamSelectionError.invalidBlueprint
+        }
+        var pools = Dictionary(uniqueKeysWithValues: subjects.map { ($0, [PrepQuestion]()) })
+        var seen = Set<String>()
+        for question in questions {
+            guard seen.insert(question.id).inserted,
+                  let subject = question.subjectID,
+                  subjects.contains(subject),
+                  question.examMappings["barkleyPrep"]?.eligible == true,
+                  question.examMappings["barkleyPrep"]?.contentDomain == subject else {
+                throw MockExamSelectionError.invalidBlueprint
+            }
+            pools[subject, default: []].append(question)
+        }
+        guard subjects.allSatisfy({ !(pools[$0] ?? []).isEmpty }) else {
+            throw MockExamSelectionError.invalidBlueprint
+        }
+
+        let bankTotal = questions.count
+        var allocations = subjects.enumerated().map { index, subject -> (id: String, count: Int, remainder: Double, index: Int) in
+            let exact = Double(totalItems) * Double(pools[subject]?.count ?? 0) / Double(bankTotal)
+            let count = Int(exact.rounded(.down))
+            return (subject, count, exact - Double(count), index)
+        }
+        var remaining = totalItems - allocations.reduce(0) { $0 + $1.count }
+        for item in allocations.sorted(by: {
+            $0.remainder == $1.remainder ? $0.index < $1.index : $0.remainder > $1.remainder
+        }).prefix(remaining) {
+            if let index = allocations.firstIndex(where: { $0.id == item.id }) {
+                allocations[index].count += 1
+            }
+        }
+        guard allocations.allSatisfy({ $0.count > 0 }) else {
+            throw MockExamSelectionError.invalidBlueprint
+        }
+
+        var selected: [PrepQuestion] = []
+        for allocation in allocations {
+            selected.append(contentsOf: (pools[allocation.id] ?? []).shuffled().prefix(allocation.count))
+        }
+        let ordered = selected.shuffled()
+        return MockExamSelection(
+            orderedQuestions: ordered,
+            scoredQuestionIDs: Set(ordered.map(\.id)),
+            durationMinutes: durationMinutes
+        )
+    }
+
     private static func domainID(for question: PrepQuestion, certification: Certification) -> String? {
         let mappingKey: String
         switch certification {
