@@ -69,6 +69,7 @@ struct StudySessionView: View {
         .toolbarColorScheme(.dark, for: .navigationBar)
         #endif
         .task(id: account.account?.id) {
+            if selectedMode != nil { resetSession() }
             await restoreProgress()
             await preloadQuestions()
         }
@@ -632,6 +633,10 @@ struct StudySessionView: View {
     @MainActor
     private func restoreProgress() async {
         bookmarkedQuestionIDs = Set(UserDefaults.standard.stringArray(forKey: bookmarkKey) ?? [])
+        if !sourceQuestions.isEmpty {
+            bookmarkedQuestionIDs.formIntersection(Set(sourceQuestions.map(\.id)))
+            persistBookmarks()
+        }
         incorrectIDs = []
         completedIDs = []
         subjectPerformance = [:]
@@ -698,7 +703,7 @@ struct StudySessionView: View {
 
     private func saveProgress() {
         persistLocalProgress()
-        guard account.account != nil else { return }
+        guard let expectedAccountID = account.account?.id else { return }
         guard let encoded = try? JSONEncoder().encode(attempts),
               let attemptObjects = try? JSONSerialization.jsonObject(with: encoded) else { return }
         let snapshot: [String: Any] = [
@@ -706,8 +711,9 @@ struct StudySessionView: View {
         ]
         Task {
             do {
-                try await account.syncProgressState(snapshot)
+                try await account.syncProgressState(snapshot, expectedAccountID: expectedAccountID)
             } catch {
+                guard account.account?.id == expectedAccountID else { return }
                 errorMessage = "Progress saved on this device; cloud sync pending: \(error.localizedDescription)"
             }
         }
