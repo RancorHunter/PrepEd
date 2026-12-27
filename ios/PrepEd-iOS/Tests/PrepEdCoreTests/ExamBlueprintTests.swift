@@ -47,13 +47,13 @@ final class ExamBlueprintTests: XCTestCase {
           "options":{"A":"One","B":"Two","C":"Three","D":"Four"},
           "correctOptionId":"A","rationale":"Because",
           "examMappings":{"anccFnpBc":{"eligible":false,"contentDomain":"assessment"}},
-          "reviewStatus":"clinically_reviewed"
+          "reviewStatus":"\(reviewStatus)"
         }
         """
         let ineligible = try JSONDecoder().decode(PrepQuestion.self, from: Data(ineligibleJSON.utf8))
         XCTAssertThrowsError(try MockExamBuilder.build(questions: [eligible, ineligible], blueprint: blueprint)) {
             XCTAssertEqual($0 as? MockExamSelectionError,
-                           .domainShortage(domain: "assessment", needed: 1, available: 0))
+                           .domainShortage(domain: "simulated pretest pool", needed: 1, available: 0))
         }
     }
 
@@ -183,6 +183,31 @@ final class ExamBlueprintTests: XCTestCase {
         XCTAssertEqual(scored.filter { $0.examMappings["anccFnpBc"]?.contentDomain == "planning" }.count, 1)
     }
 
+    func testCMCBuilderDoesNotUseExplicitlyIneligibleQuestionsForPretest() throws {
+        let blueprint = ExamBlueprint(
+            certification: .cmc, totalItems: 2, scoredItems: 1, pretestItems: 1,
+            durationMinutes: 2, domains: [.init(id: "cardiovascular-conditions", scoredItems: 1)]
+        )
+        let first = try question(id: "CMC-ELIGIBLE-1", domain: "cardiovascular-conditions", age: nil,
+                                 mapping: "cmc", subjectID: "cardiovascular-conditions")
+        let second = try question(id: "CMC-ELIGIBLE-2", domain: "cardiovascular-conditions", age: nil,
+                                  mapping: "cmc", subjectID: "cardiovascular-conditions")
+        let ineligibleJSON = """
+        {
+          "questionId":"CMC-INELIGIBLE","title":"Fixture","stem":"Fixture stem",
+          "options":{"A":"One","B":"Two","C":"Three","D":"Four"},
+          "correctOptionId":"A","rationale":"Because",
+          "domain":"I. Cardiovascular Conditions",
+          "examMappings":{"cmc":{"eligible":false,"contentDomain":"cardiovascular-conditions"}},
+          "reviewStatus":"evidence_based_verified"
+        }
+        """
+        let ineligible = try JSONDecoder().decode(PrepQuestion.self, from: Data(ineligibleJSON.utf8))
+        let result = try MockExamBuilder.build(questions: [first, second, ineligible], blueprint: blueprint)
+        XCTAssertEqual(result.totalItems, 2)
+        XCTAssertFalse(result.orderedQuestions.contains { $0.id == "CMC-INELIGIBLE" })
+    }
+
     private func question(
         id: String,
         domain: String,
@@ -196,6 +221,13 @@ final class ExamBlueprintTests: XCTestCase {
         case "aanpcbFnpC": domainKey = "practiceDomain"
         case "ccrnAdultDirectCare": domainKey = "domain"
         default: domainKey = "contentDomain"
+        }
+        let reviewStatus: String
+        switch mapping {
+        case "ccrnAdultDirectCare": reviewStatus = "draft_needs_evidence_based_verification"
+        case "cmc": reviewStatus = "evidence_based_verified"
+        case "barkleyPrep": reviewStatus = "draft"
+        default: reviewStatus = "clinically_reviewed"
         }
         let json = """
         {

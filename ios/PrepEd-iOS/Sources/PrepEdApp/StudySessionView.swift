@@ -309,7 +309,7 @@ struct StudySessionView: View {
                     Button("Skip question") { advance() }
                         .buttonStyle(.bordered)
                         .tint(.cyan)
-                    Text("You can leave an item unanswered and continue. Unanswered scored items count as incorrect; simulated pretest items are excluded from scoring.")
+                    Text("You can leave an item unanswered and continue. Unanswered scored items receive no credit and are reported separately; simulated pretest items are excluded from scoring.")
                         .font(.caption).foregroundStyle(.secondary)
                 }
             }

@@ -33,12 +33,14 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
             let allowed = preview
                 ? ["draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"]
                 : ["evidence_based_verified", "release_approved"]
-            return allowed.contains(reviewStatus ?? "")
+            return examMappings["ccrnAdultDirectCare"]?.eligible == true &&
+                allowed.contains(reviewStatus ?? "")
         case .barkley:
             // Keep Barkley eligibility tied to its own mapping and existing draft status.
             return examMappings["barkleyPrep"]?.eligible == true && reviewStatus == "draft"
         case .cmc:
-            return ["evidence_based_verified", "release_approved"].contains(reviewStatus ?? "")
+            return ["evidence_based_verified", "release_approved"].contains(reviewStatus ?? "") &&
+                (examMappings["cmc"]?.eligible ?? true)
         }
     }
 

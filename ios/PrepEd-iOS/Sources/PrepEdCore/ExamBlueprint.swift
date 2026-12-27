@@ -102,7 +102,7 @@ public enum MockExamSelectionError: Error, Equatable, LocalizedError {
         case .ageDistributionInfeasible:
             "The eligible questions cannot satisfy the AANPCB age-group and domain distribution simultaneously."
         case .duplicateQuestionID(let id):
-            "The question pool contains a duplicate ID: \\(id)."
+            "The question pool contains a duplicate ID: \(id)."
         }
     }
 }
@@ -112,6 +112,9 @@ public enum MockExamBuilder {
         var seenIDs = Set<String>()
         for question in questions where !seenIDs.insert(question.id).inserted {
             throw MockExamSelectionError.duplicateQuestionID(question.id)
+        }
+        let eligibleQuestions = questions.filter {
+            $0.isEligible(for: blueprint.certification, preview: blueprint.certification == .ccrnAdult)
         }
         guard blueprint.totalItems == blueprint.scoredItems + blueprint.pretestItems,
               blueprint.domains.reduce(0, { $0 + $1.scoredItems }) == blueprint.scoredItems else {
@@ -123,11 +126,11 @@ public enum MockExamBuilder {
             guard blueprint.ageGroups.reduce(0, { $0 + $1.scoredItems }) == blueprint.scoredItems else {
                 throw MockExamSelectionError.invalidBlueprint
             }
-            scored = try allocateAANPCBMarginals(questions, blueprint: blueprint)
+            scored = try allocateAANPCBMarginals(eligibleQuestions, blueprint: blueprint)
         } else {
             var selected: [PrepQuestion] = []
             for quota in blueprint.domains {
-                let pool = questions.filter {
+                let pool = eligibleQuestions.filter {
                     domainID(for: $0, certification: blueprint.certification) == quota.id
                 }
                 guard pool.count >= quota.scoredItems else {
@@ -141,7 +144,7 @@ public enum MockExamBuilder {
         }
 
         let scoredIDs = Set(scored.map(\.id))
-        let remaining = questions.filter { !scoredIDs.contains($0.id) }
+        let remaining = eligibleQuestions.filter { !scoredIDs.contains($0.id) }
         guard remaining.count >= blueprint.pretestItems else {
             throw MockExamSelectionError.domainShortage(
                 domain: "simulated pretest pool", needed: blueprint.pretestItems, available: remaining.count
@@ -181,7 +184,7 @@ public enum MockExamBuilder {
             guard seen.insert(question.id).inserted,
                   let subject = question.subjectID,
                   subjects.contains(subject),
-                  question.examMappings["barkleyPrep"]?.eligible == true,
+                  question.isEligible(for: .barkley),
                   question.examMappings["barkleyPrep"]?.contentDomain == subject else {
                 throw MockExamSelectionError.invalidBlueprint
             }
@@ -231,7 +234,11 @@ public enum MockExamBuilder {
         case .cmc: mappingKey = "cmc"
         }
         let mapping = question.examMappings[mappingKey]
-        if certification != .cmc && mapping?.eligible != true { return nil }
+        if let mapping {
+            guard mapping.eligible else { return nil }
+        } else if certification != .cmc {
+            return nil
+        }
         switch certification {
         case .fnpC: return mapping?.practiceDomain
         case .fnpBC: return mapping?.contentDomain
