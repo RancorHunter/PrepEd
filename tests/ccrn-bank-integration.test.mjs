@@ -151,3 +151,15 @@ test("clinical-quality ledger accounts for every runtime reference instance", ()
   const bankBlobSha = createHash("sha1").update(Buffer.concat([blobHeader, bankBytes])).digest("hex");
   assert.equal(ledger.bankBlobSha, bankBlobSha);
 });
+
+test("every CCRN reference has complete identity, claim-fit, currency, and verification evidence", () => {
+  const ledger = JSON.parse(fs.readFileSync(path.resolve("data/ccrn/clinical-quality-review-ledger.json"), "utf8"));
+  const references = ledger.questions.flatMap(question => question.references || []);
+  assert.equal(references.length, 740);
+  for (const reference of references) {
+    for (const field of ["sourceIdentityStatus", "claimSupportStatus", "currencyStatus", "verificationBasis", "verificationNote"]) {
+      assert.equal(typeof reference[field], "string", `${reference.url} missing ${field}`);
+      assert.ok(reference[field].trim(), `${reference.url} has empty ${field}`);
+    }
+  }
+});
