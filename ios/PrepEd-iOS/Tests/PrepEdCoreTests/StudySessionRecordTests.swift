@@ -30,4 +30,19 @@ final class StudySessionRecordTests: XCTestCase {
         XCTAssertEqual(records[0].answered, 0)
         XCTAssertEqual(records[0].id, "2026-12-27T10:00:00.000Z|Quick 10|10")
     }
+
+    func testBrowserExamHistoryFieldsMapToNativeHistorySummary() throws {
+        let data = Data(#"[{"certificationId":"aanpcb-fnp-c","mode":"Mock Exam","total":135,"correct":110,"incorrect":20,"percent":85,"isMockExam":true,"examTotalItems":150,"scoredItems":135,"simulatedPretestItems":15,"durationMinutes":180,"timeExpired":false,"startedAt":"2026-12-27T08:00:00.000Z","completedAt":"2026-12-27T11:00:00.000Z"}]"#.utf8)
+        let record = try XCTUnwrap(JSONDecoder().decode([StudySessionRecord].self, from: data).first)
+        XCTAssertEqual(record.certificationID, Certification.fnpC.rawValue)
+        XCTAssertEqual(record.scorePercent, 85)
+        XCTAssertEqual(record.answered, 130)
+        XCTAssertEqual(record.unanswered, 5)
+        XCTAssertEqual(record.durationSeconds, 10_800)
+        XCTAssertEqual(record.examTotalItems, 150)
+        XCTAssertEqual(record.scoredItems, 135)
+        XCTAssertEqual(record.simulatedPretestItems, 15)
+        XCTAssertEqual(record.isMockExam, true)
+        XCTAssertEqual(record.timeExpired, false)
+    }
 }

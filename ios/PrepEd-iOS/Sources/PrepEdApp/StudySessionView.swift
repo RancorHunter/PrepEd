@@ -817,7 +817,13 @@ struct StudySessionView: View {
             incorrect: incorrect,
             unanswered: unanswered,
             scorePercent: score,
-            durationSeconds: max(0, Int(Date().timeIntervalSince(startedAt)))
+            durationSeconds: max(0, Int(Date().timeIntervalSince(startedAt))),
+            isMockExam: mode == .mockExam,
+            examTotalItems: mode == .mockExam ? questions.count : nil,
+            scoredItems: mode == .mockExam ? scoredQuestionIDs.count : nil,
+            simulatedPretestItems: mode == .mockExam ? max(0, questions.count - scoredQuestionIDs.count) : nil,
+            durationMinutes: activeDurationMinutes,
+            timeExpired: nil
         )
         sessionHistory.insert(record, at: 0)
         saveSessionHistory()

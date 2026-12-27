@@ -15,10 +15,17 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
     public let unanswered: Int
     public let scorePercent: Int
     public let durationSeconds: Int
+    public let isMockExam: Bool?
+    public let examTotalItems: Int?
+    public let scoredItems: Int?
+    public let simulatedPretestItems: Int?
+    public let durationMinutes: Int?
+    public let timeExpired: Bool?
 
     private enum CodingKeys: String, CodingKey {
-        case id, certificationID, mode, startedAt, completedAt, total
-        case answered, correct, incorrect, unanswered, scorePercent, durationSeconds
+        case id, certificationID, certificationId, mode, startedAt, completedAt, total
+        case answered, correct, incorrect, unanswered, scorePercent, percent, durationSeconds
+        case isMockExam, examTotalItems, scoredItems, simulatedPretestItems, durationMinutes, timeExpired
     }
 
     public init(
@@ -33,7 +40,13 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
         incorrect: Int,
         unanswered: Int,
         scorePercent: Int,
-        durationSeconds: Int
+        durationSeconds: Int,
+        isMockExam: Bool? = nil,
+        examTotalItems: Int? = nil,
+        scoredItems: Int? = nil,
+        simulatedPretestItems: Int? = nil,
+        durationMinutes: Int? = nil,
+        timeExpired: Bool? = nil
     ) {
         self.id = id
         self.certificationID = certificationID
@@ -47,6 +60,12 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
         self.unanswered = unanswered
         self.scorePercent = scorePercent
         self.durationSeconds = durationSeconds
+        self.isMockExam = isMockExam
+        self.examTotalItems = examTotalItems
+        self.scoredItems = scoredItems
+        self.simulatedPretestItems = simulatedPretestItems
+        self.durationMinutes = durationMinutes
+        self.timeExpired = timeExpired
     }
 
     public init(from decoder: Decoder) throws {
@@ -57,12 +76,22 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
         id = try container.decodeIfPresent(String.self, forKey: .id)
             ?? [completedAt, mode, String(total)].joined(separator: "|")
         certificationID = try container.decodeIfPresent(String.self, forKey: .certificationID)
+            ?? container.decodeIfPresent(String.self, forKey: .certificationId)
         startedAt = try container.decodeIfPresent(String.self, forKey: .startedAt) ?? completedAt
-        answered = try container.decodeIfPresent(Int.self, forKey: .answered) ?? 0
         correct = try container.decodeIfPresent(Int.self, forKey: .correct) ?? 0
         incorrect = try container.decodeIfPresent(Int.self, forKey: .incorrect) ?? 0
-        unanswered = try container.decodeIfPresent(Int.self, forKey: .unanswered) ?? 0
-        scorePercent = try container.decodeIfPresent(Int.self, forKey: .scorePercent) ?? 0
-        durationSeconds = try container.decodeIfPresent(Int.self, forKey: .durationSeconds) ?? 0
+        answered = try container.decodeIfPresent(Int.self, forKey: .answered) ?? (correct + incorrect)
+        unanswered = try container.decodeIfPresent(Int.self, forKey: .unanswered) ?? max(0, total - answered)
+        scorePercent = try container.decodeIfPresent(Int.self, forKey: .scorePercent)
+            ?? container.decodeIfPresent(Int.self, forKey: .percent)
+            ?? (answered == 0 ? 0 : Int((Double(correct) / Double(answered) * 100).rounded()))
+        durationMinutes = try container.decodeIfPresent(Int.self, forKey: .durationMinutes)
+        durationSeconds = try container.decodeIfPresent(Int.self, forKey: .durationSeconds)
+            ?? ((durationMinutes ?? 0) * 60)
+        isMockExam = try container.decodeIfPresent(Bool.self, forKey: .isMockExam)
+        examTotalItems = try container.decodeIfPresent(Int.self, forKey: .examTotalItems)
+        scoredItems = try container.decodeIfPresent(Int.self, forKey: .scoredItems)
+        simulatedPretestItems = try container.decodeIfPresent(Int.self, forKey: .simulatedPretestItems)
+        timeExpired = try container.decodeIfPresent(Bool.self, forKey: .timeExpired)
     }
 }
