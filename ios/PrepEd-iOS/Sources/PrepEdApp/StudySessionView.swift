@@ -7,6 +7,7 @@ struct StudySessionView: View {
     @ObservedObject private var account = AccountService.shared
     @State private var selectedMode: StudyMode?
     @State private var questions: [PrepQuestion] = []
+    @State private var optionOrderByQuestion: [String: [String]] = [:]
     @State private var currentIndex = 0
     @State private var selectedAnswer: String?
     @State private var submitted = false
@@ -212,16 +213,18 @@ struct StudySessionView: View {
                     .font(.title3.weight(.medium)).foregroundStyle(.white)
                     .fixedSize(horizontal: false, vertical: true)
 
-                ForEach(question.options) { option in
+                ForEach(Array(displayedOptions(for: question).enumerated()), id: \.element.id) { item in
+                    let option = item.element
+                    let displayID = ["A", "B", "C", "D"][item.offset]
                     Button {
                         guard !submitted else { return }
                         selectedAnswer = option.id
                     } label: {
                         HStack(alignment: .top, spacing: 12) {
-                            Text(option.id)
+                            Text(displayID)
                                 .font(.headline)
                                 .frame(width: 28, height: 28)
-                                .background(optionFill(option.id, question: question), in: Circle())
+                                .background(optionFill(option.id, question: question, mode: mode), in: Circle())
                             Text(option.text)
                                 .multilineTextAlignment(.leading)
                             Spacer(minLength: 0)
@@ -236,10 +239,11 @@ struct StudySessionView: View {
                         .background(Color.white.opacity(selectedAnswer == option.id ? 0.14 : 0.06), in: RoundedRectangle(cornerRadius: 12))
                         .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.id ? Color.cyan : Color.clear, lineWidth: 1))
                     }
+                    .accessibilityLabel("Option \(displayID): \(option.text)")
+                    .accessibilityAddTraits(selectedAnswer == option.id ? .isSelected : [])
                     .buttonStyle(.plain)
                     .disabled(submitted)
                 }
-
                 if submitted && mode != .mockExam {
                     rationaleView(question)
                 } else if submitted && mode == .mockExam {
@@ -264,6 +268,17 @@ struct StudySessionView: View {
         }
     }
 
+    private func displayedOptions(for question: PrepQuestion) -> [AnswerOption] {
+        let order = optionOrderByQuestion[question.id] ?? question.options.map(\.id)
+        return order.compactMap { optionID in question.options.first { $0.id == optionID } }
+    }
+
+    private func displayLabel(for optionID: String, question: PrepQuestion) -> String {
+        let order = optionOrderByQuestion[question.id] ?? question.options.map(\.id)
+        guard let index = order.firstIndex(of: optionID), index < 4 else { return optionID }
+        return ["A", "B", "C", "D"][index]
+    }
+
     private func optionFill(_ optionID: String, question: PrepQuestion, mode: StudyMode) -> Color {
         if mode == .mockExam { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
         guard submitted else { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
@@ -282,7 +297,7 @@ struct StudySessionView: View {
                 .foregroundStyle(.white)
             ForEach(question.rationale.distractors, id: \.optionID) { item in
                 VStack(alignment: .leading, spacing: 3) {
-                    Text("Option \(item.optionID)").font(.caption.bold()).foregroundStyle(.cyan)
+                    Text("Option \(displayLabel(for: item.optionID, question: question))").font(.caption.bold()).foregroundStyle(.cyan)
                     Text(item.explanation).font(.subheadline).foregroundStyle(.secondary)
                 }
             }
@@ -327,9 +342,9 @@ struct StudySessionView: View {
                                 Text(question.stem).foregroundStyle(.white)
                                 Text("\(scoredQuestionIDs.contains(question.id) ? "Scored item" : "Simulated pretest item")")
                                     .font(.caption.bold()).foregroundStyle(.cyan)
-                                Text("Your answer: \(answers[question.id] ?? "Unanswered")")
+                                Text("Your answer: \(answers[question.id].map { displayLabel(for: $0, question: question) } ?? "Unanswered")")
                                     .font(.subheadline).foregroundStyle(.secondary)
-                                Text("Correct answer: \(question.correctOptionID)")
+                                Text("Correct answer: \(displayLabel(for: question.correctOptionID, question: question))")
                                     .font(.subheadline.bold()).foregroundStyle(.green)
                                 Text(question.rationale.correctAnswer).foregroundStyle(.white)
                                 ForEach(question.rationale.distractors, id: \.optionID) { item in
@@ -419,6 +434,7 @@ struct StudySessionView: View {
                 throw ContentRepositoryError.invalidResponse("No eligible questions for \(mode.rawValue)")
             }
             questions = available
+            optionOrderByQuestion = Dictionary(uniqueKeysWithValues: available.map { ($0.id, $0.options.map(\.id).shuffled()) })
             selectedMode = mode
             currentIndex = 0
             selectedAnswer = nil
@@ -531,6 +547,7 @@ struct StudySessionView: View {
         sessionScoredAnsweredCount = 0
         mockAttemptsRecorded = false
         questions = []
+        optionOrderByQuestion = [:]
         currentIndex = 0
         selectedAnswer = nil
         submitted = false
