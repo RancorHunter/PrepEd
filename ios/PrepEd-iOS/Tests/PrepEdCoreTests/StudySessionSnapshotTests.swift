@@ -69,6 +69,32 @@ final class StudySessionSnapshotTests: XCTestCase {
         ))
     }
 
+    func testSnapshotRejectsIncompleteOrDuplicateOptionOrders() {
+        let incomplete = StudySessionSnapshot(
+            accountID: "user-1",
+            certificationID: Certification.fnpC.rawValue,
+            mode: StudyMode.timedQuiz.rawValue,
+            questionIDs: ["Q1", "Q2"],
+            optionOrderByQuestion: ["Q1": ["A", "B"]],
+            currentIndex: 1,
+            selectedAnswer: nil,
+            submitted: false,
+            mockReviewMode: false,
+            activeDurationMinutes: 20,
+            scoredQuestionIDs: [],
+            mockAttemptsRecorded: false,
+            answers: [:],
+            sessionIncorrectCount: 0,
+            startedAt: startedAt,
+            savedAt: startedAt.addingTimeInterval(30)
+        )
+        XCTAssertFalse(incomplete.isValid(
+            certificationID: Certification.fnpC.rawValue,
+            accountID: "user-1",
+            availableQuestionIDs: ["Q1", "Q2"]
+        ))
+    }
+
     func testSnapshotRejectsOutOfRangeIndex() {
         XCTAssertFalse(snapshot(currentIndex: 3).isValid(
             certificationID: Certification.fnpC.rawValue,

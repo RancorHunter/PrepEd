@@ -18,7 +18,7 @@
 | AACN CMC | 1,030 | evidence_based_verified |
 | AACN CCRN Adult | 600 | internal preview; evidence verification still required |
 
-FNP-C and FNP-BC intentionally share the same 1,093-question source file, but use distinct mappings, blueprints, and progress IDs. The prior project inventory of 1,104 FNP questions differs from the current deployed 1,093; the historical 11-question discrepancy remains open.
+FNP-C and FNP-BC intentionally share the same 1,093-question source file, but use distinct mappings, blueprints, and progress IDs. The historical 1,104-question pre-dedup master reconciles to the current 1,093-question bank: 20 confirmed duplicate records were archived, two later WHP records brought the bank to 1,086, and seven subsequent original additions brought it to 1,093. The inventory script independently confirms 1,093 unique FNP source IDs and 1,093 eligible mappings for each certification. See CONTENT-INVENTORY-RECONCILIATION.md.
 
 FNP-C, FNP-BC, Barkley, and CMC are fetched from the current PrepEd Render static-content host, whose deployed source branch is Unified-PrepEd-release. CCRN is fetched from the dedicated feat/aacn-ccrn-adult-foundation branch on GitHub and is not served by the production static site.
 
@@ -89,7 +89,7 @@ A macOS package build is not iOS Simulator acceptance. A simulator install/launc
 - Full VoiceOver, Dynamic Type, contrast, and iPad layout audit.
 - User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.
 - App icon, launch assets, privacy policy, legal disclosures, and App Store metadata.
-- Reconciliation of the historical FNP 1,104 versus current 1,093 question count.
+- FNP count reconciliation is documented and confirmed by the complete source inventory: 1,093 unique IDs.
 - CCRN publisher/evidence review and administration-status refresh before any learner release.
 
 The inventory script is a structural, mapping, and selection-feasibility check. It does not establish clinical correctness, publisher-level source verification, or independent certification release readiness.

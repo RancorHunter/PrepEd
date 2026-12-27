@@ -780,7 +780,28 @@ struct StudySessionView: View {
         }
         let byID = Dictionary(uniqueKeysWithValues: sourceQuestions.map { ($0.id, $0) })
         let restored = snapshot.questionIDs.compactMap { byID[$0] }
-        guard restored.count == snapshot.questionIDs.count else {
+        let optionOrdersMatchSource = snapshot.questionIDs.allSatisfy { questionID in
+            guard let question = byID[questionID],
+                  let order = snapshot.optionOrderByQuestion[questionID] else { return false }
+            return order.count == question.options.count &&
+                Set(order) == Set(question.options.map(\\.id))
+        }
+        let savedAnswersMatchSource = snapshot.answers.allSatisfy { questionID, optionID in
+            byID[questionID]?.options.contains(where: { $0.id == optionID }) == true
+        }
+        let selectedAnswerMatchesCurrentQuestion: Bool
+        if let selectedAnswer = snapshot.selectedAnswer,
+           restored.indices.contains(snapshot.currentIndex) {
+            selectedAnswerMatchesCurrentQuestion = restored[snapshot.currentIndex].options.contains {
+                $0.id == selectedAnswer
+            }
+        } else {
+            selectedAnswerMatchesCurrentQuestion = snapshot.selectedAnswer == nil
+        }
+        guard restored.count == snapshot.questionIDs.count,
+              optionOrdersMatchSource,
+              savedAnswersMatchSource,
+              selectedAnswerMatchesCurrentQuestion else {
             UserDefaults.standard.removeObject(forKey: activeSessionKey)
             return
         }

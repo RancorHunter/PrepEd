@@ -74,7 +74,8 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
               (0...questionIDs.count).contains(currentIndex),
               Set(scoredQuestionIDs).isSubset(of: questionSet),
               Set(answers.keys).isSubset(of: questionSet),
-              Set(optionOrderByQuestion.keys).isSubset(of: questionSet),
+              Set(optionOrderByQuestion.keys) == questionSet,
+              optionOrderByQuestion.values.allSatisfy({ !$0.isEmpty && Set($0).count == $0.count }),
               sessionIncorrectCount >= 0 else {
             return false
         }

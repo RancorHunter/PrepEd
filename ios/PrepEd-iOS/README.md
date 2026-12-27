@@ -29,7 +29,7 @@ The native library distinguishes standard-session sources, Barkley draft-practic
 
 The CI workflow pins the separate xtool build-tool checkout to commit d802c719e43fb2d66a7c7879f7dff75bfdd96a27; the xtool repository itself remains unchanged.
 
-The current FNP source count is 1,093. A prior project inventory recorded 1,104; the historical 11-question discrepancy remains a content-reconciliation item and is not silently filled or discarded by the iOS app.
+The current FNP source count is 1,093. The historical 1,104-record master was reduced by archiving 20 confirmed duplicate records (1,084), then two later active WHP records brought the reconciled bank to 1,086. Seven subsequent original additions brought the canonical source to 1,093. The 11-record difference from the historical pre-dedup count is therefore explained by the duplicate-removal and later-addition history, not an unresolved inventory gap. See CONTENT-INVENTORY-RECONCILIATION.md for the record-level provenance.
 
 AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC exam administration remain suspended until further notice. AACN anticipates CCRN Adult resumption toward the end of Q1 2027 and CMC toward the end of Q2 2027; both timelines are subject to change. The app displays the applicable warning for each product and must not represent either exam as currently schedulable.
 
