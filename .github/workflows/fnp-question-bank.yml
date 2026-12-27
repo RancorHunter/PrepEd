@@ -33,6 +33,8 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
       - name: Run question-bank, reference, review-inventory, and unit checks
+        env:
+          PREPED_INCLUDE_CCRN_DRAFTS: ${{ github.head_ref == 'feat/aacn-ccrn-adult-foundation' || github.ref == 'refs/heads/feat/aacn-ccrn-adult-foundation' }}
         run: npm run check
 
       - name: Verify live Supabase username registration and password auth without creating accounts
