@@ -675,3 +675,27 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - **Accessibility:** six local views and six production-targeted views, WCAG 2.1 AA axe checks; zero violations in all 12 views.
 - **Browser and integration:** real-browser regression passed; cross-certification and storage-failure smoke passed; live Supabase registration/password-auth checks passed without creating accounts; hosted acceptance smoke passed for FNP, CMC, Barkley, and mobile layout.
 - The 42-reference disposition queue is closed. Remaining release gate is formal independent release authorization; no merge or deployment was performed.
+
+
+### Final subject inventory — 553 questions
+
+| Subject | Questions |
+|---|---:|
+| Cardiovascular | 87 |
+| Clinical care coordination | 8 |
+| Endocrine | 42 |
+| Gastrointestinal | 44 |
+| Gerontology | 22 |
+| Hematology | 16 |
+| Integumentary | 29 |
+| Musculoskeletal | 43 |
+| Neurological | 53 |
+| Obstetric/women's health | 50 |
+| Ophthalmology | 18 |
+| Otolaryngology | 16 |
+| Pediatrics | 79 |
+| Professional practice | 28 |
+| Respiratory | 18 |
+| **Total** | **553** |
+
+All 15 subject categories are populated; the counts sum to the 553-question inventory and are consistent with the audited subject assignments.
