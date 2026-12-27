@@ -555,3 +555,15 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 
 
 **BARKLEY-0184 source date verification:** the AAP article on routine one-on-one time with teen patients was published March 12, 2020. Added the publisher date and removed the citation from the undated inventory; no question content changed.
+
+
+### Publisher verification — NICE, USPSTF, EULAR, BSSH, and osteoporosis sources (December 27, 2026)
+
+- **BARKLEY-0212 — lithium monitoring:** NICE CG185 was published September 24, 2014 and last updated September 2, 2025; current recommendations specify lithium, renal/eGFR, thyroid, calcium, and weight/BMI monitoring.
+- **BARKLEY-0217 — alcohol screening:** USPSTF's final statement is dated November 13, 2018 and explicitly notes an update is in progress; the current statement is Grade B for adults and I for ages 12–17.
+- **BARKLEY-0222 — hand OA:** dated the EULAR diagnostic recommendations to 2009; retained the separate EULAR 2018 management update as a distinct source.
+- **BARKLEY-0223 and BARKLEY-0224 — rheumatoid arthritis:** added NICE NG100 publisher dates (published July 11, 2018; updated October 12, 2020; reviewed November 19, 2024; no update planned). Replaced the NCBI mirror for anti-CCP testing with the official NICE page.
+- **BARKLEY-0232 — scaphoid fracture:** replaced the legacy BSSH PDF (marked for revision in 2027) with the current BSSH/GIRFT Scaphoid Fracture Management pathway published April 2024.
+- **BARKLEY-0234 — osteoporosis:** added BHOF Clinician's Guide publication date (online April 28, 2022; issue October 2022) and DOI; retained the ISCD 2023 positions.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated seven question citations, their audit-register entries, and the undated-reference register.
+- Reconciled inventory: **553 questions; 778 reference instances; 193 pre-2022 instances; 194 undated instances across 193 undated source locators**.
