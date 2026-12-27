@@ -64,6 +64,10 @@ struct StudySessionView: View {
     @State private var completedIDs: Set<String> = []
     @State private var subjectPerformance: [String: SubjectPerformance] = [:]
     @State private var attempts: [StudyAttempt] = []
+    @State private var sourceQuestions: [PrepQuestion] = []
+    @State private var selectedBuildSubject = "All subjects"
+    @State private var selectedConcept = "All concepts"
+    @State private var customQuestionCount = 20
 
     private var progressKey: String { "preped.progress.\(account.account?.id ?? "guest").\(certification.rawValue)" }
     private var cloudProgressKey: String { "progress:\(certification.rawValue)" }
@@ -85,7 +89,10 @@ struct StudySessionView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbarColorScheme(.dark, for: .navigationBar)
         #endif
-        .task(id: account.account?.id) { await restoreProgress() }
+        .task(id: account.account?.id) {
+            await restoreProgress()
+            await preloadQuestions()
+        }
         .task(id: startedAt) {
             guard let startedAt, let mode = selectedMode,
                   let minutes = mode.durationMinutes else { return }
@@ -104,6 +111,28 @@ struct StudySessionView: View {
         
     }
 
+    private var availableSubjects: [String] {
+        Array(Set(sourceQuestions.compactMap(\.subjectID))).sorted()
+    }
+
+    private var availableConcepts: [String] {
+        Array(Set(sourceQuestions.map { $0.subtopic ?? $0.title })).sorted()
+    }
+
+    private func subjectLabel(_ subject: String) -> String {
+        subject.replacingOccurrences(of: "-", with: " ").capitalized
+    }
+
+    @MainActor
+    private func preloadQuestions() async {
+        guard sourceQuestions.isEmpty else { return }
+        do {
+            sourceQuestions = try await ContentRepository().loadQuestions(for: certification)
+        } catch {
+            // Session launch retries the source fetch and presents a user-visible error.
+        }
+    }
+
     private var modePicker: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
@@ -113,6 +142,26 @@ struct StudySessionView: View {
                 Text("Your activity is stored separately for \(certification.shortName) on this device.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
+
+                VStack(alignment: .leading, spacing: 10) {
+                    Text("CUSTOM SESSION SETTINGS").font(.caption.bold()).tracking(1).foregroundStyle(.cyan)
+                    Picker("Subject", selection: $selectedBuildSubject) {
+                        Text("All subjects").tag("All subjects")
+                        ForEach(availableSubjects, id: \.self) { subject in
+                            Text(subjectLabel(subject)).tag(subject)
+                        }
+                    }
+                    Picker("Concept", selection: $selectedConcept) {
+                        Text("All concepts").tag("All concepts")
+                        ForEach(availableConcepts, id: \.self) { concept in
+                            Text(concept).tag(concept)
+                        }
+                    }
+                    Stepper("Question count: \(customQuestionCount)", value: $customQuestionCount, in: 5...100, step: 5)
+                        .foregroundStyle(.white)
+                }
+                .padding(14)
+                .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
 
                 ForEach(StudyMode.allCases) { mode in
                     Button {
@@ -297,7 +346,9 @@ struct StudySessionView: View {
         loading = true
         errorMessage = nil
         do {
-            let allQuestions = try await ContentRepository().loadQuestions(for: certification)
+            let allQuestions = sourceQuestions.isEmpty
+                ? try await ContentRepository().loadQuestions(for: certification)
+                : sourceQuestions
             let available: [PrepQuestion]
             switch mode {
             case .missedQuestions:
@@ -316,7 +367,24 @@ struct StudySessionView: View {
                     allQuestions.filter { ($0.subjectID ?? "uncategorized") == subject }
                 } ?? []
                 available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
-            case .levelUp, .conceptQuiz, .buildYourOwn, .quick10, .timedQuiz, .mockExam:
+            case .buildYourOwn:
+                let focused = selectedBuildSubject == "All subjects"
+                    ? allQuestions
+                    : allQuestions.filter { $0.subjectID == selectedBuildSubject }
+                available = Array(focused.shuffled().prefix(customQuestionCount))
+            case .conceptQuiz:
+                let focused = selectedConcept == "All concepts"
+                    ? allQuestions
+                    : allQuestions.filter { ($0.subtopic ?? $0.title) == selectedConcept }
+                available = Array(focused.shuffled().prefix(mode.itemLimit))
+            case .levelUp:
+                let totalAttempts = subjectPerformance.values.reduce(0) { $0 + $1.attempts }
+                let totalIncorrect = subjectPerformance.values.reduce(0) { $0 + $1.incorrect }
+                let accuracy = totalAttempts == 0 ? 0 : Double(totalAttempts - totalIncorrect) / Double(totalAttempts)
+                let targetDifficulty = accuracy >= 0.85 ? "hard" : (accuracy >= 0.65 ? "moderate" : "easy")
+                let focused = allQuestions.filter { ($0.difficulty ?? "").lowercased() == targetDifficulty }
+                available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
+            case .quick10, .timedQuiz, .mockExam:
                 available = Array(allQuestions.shuffled().prefix(mode.itemLimit))
             }
             guard !available.isEmpty else {
