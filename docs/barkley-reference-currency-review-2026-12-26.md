@@ -470,3 +470,14 @@ The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging`
 - **BARKLEY-0548 — hereditary spherocytosis:** corrected the Onkopedia URL, which previously pointed to BSH, and removed the duplicate citation. The actual DGHO Onkopedia guideline document is dated July 2022; its current publisher PDF version is dated March 31, 2026 and directly supports the diagnostic findings in the question.
 - No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated six question records, their audit-register entries, and the undated-reference register.
 - Reconciled inventory: **553 questions; 777 reference instances; 174 pre-2022 instances; 242 undated instances across 234 undated source locators**.
+
+
+### Publisher verification — ACR imaging criteria (December 27, 2026)
+
+- **BARKLEY-0219 and BARKLEY-0220 — low back pain:** ACR's official narrative is marked New 2021. Variant 4 supports MRI for suspected cauda equina syndrome; Variant 1 rates routine initial imaging as usually not appropriate in uncomplicated acute low back pain without red flags.
+- **BARKLEY-0231 — ankle trauma:** the current ACR practice guideline is the November 2020 update (JACR 17[11 Suppl]:S355-S366; DOI 10.1016/j.jacr.2020.09.014). The separate Ottawa rule source is the NSW Agency for Clinical Innovation page updated December 2023.
+- **BARKLEY-0487 — hip fracture:** repaired a malformed ACR URL. The current ACR Acute Hip Pain narrative supports initial radiography and MRI/CT after negative or indeterminate radiographs when fracture remains suspected. The live page does not display a publication year, so it remains explicitly undated.
+- **BARKLEY-0508 and BARKLEY-0509 — palpable breast mass:** ACR's official narrative is marked New 2022; the existing 2023 PubMed citation remains as a separate bibliographic source.
+- **BARKLEY-0510 — pathologic nipple discharge:** ACR's official narrative is marked New 2022 and supports diagnostic evaluation by age and discharge characteristics.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated seven question records, their audit-register entries, and the undated-reference register.
+- Reconciled inventory: **553 questions; 778 reference instances; 177 pre-2022 instances; 236 undated instances across 230 undated source locators**.
