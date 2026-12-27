@@ -887,3 +887,21 @@ test("Barkley elder-abuse, office E/M, and Orem theory references have current o
   assert.equal(register.pre2022Questions,198);
   for(const [id,index] of [["BARKLEY-0516",1],["BARKLEY-0519",0],["BARKLEY-0530",0]]) assert.ok(!register.records.some(r=>r.questionId===id&&r.referenceIndex===index));
 });
+
+
+test("Barkley panic and predictive-value citations resolve to current claim-aligned sources", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const panic=all.find(q=>q.questionId==="BARKLEY-0391");
+  assert.ok(panic.references.some(r=>r.includes("medlineplus.gov/encycl/article/000924.htm") && /May 15, 2026/.test(r)));
+  assert.ok(panic.references.some(r=>r.includes("msdmanuals.com/professional/") && /April 2026/.test(r)));
+  assert.ok(!panic.references.some(r=>r.includes("psychiatry.org/patients-families/anxiety-disorders/panic-disorder")));
+  const ppv=all.find(q=>q.questionId==="BARKLEY-0428");
+  assert.ok(ppv.references.some(r=>r.includes("merckmanuals.com/professional/") && /April 2026/.test(r)));
+  assert.ok(!ppv.references.some(r=>r.includes("archive.cdc.gov")));
+  const glossary=all.find(q=>q.questionId==="BARKLEY-0407");
+  assert.ok(glossary.references.some(r=>r.includes("cdc.gov/reproductive-health/glossary") && /May 15, 2024/.test(r)));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0407"));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0391" || r.questionId==="BARKLEY-0428"));
+});
