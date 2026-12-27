@@ -3,9 +3,9 @@
   "asOf": "2026-12-27",
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
-  "totalReferenceInstances": 778,
-  "undatedReferenceInstances": 50,
-  "uniqueUndatedSourceLocators": 49,
+  "totalReferenceInstances": 775,
+  "undatedReferenceInstances": 44,
+  "uniqueUndatedSourceLocators": 42,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -199,16 +199,6 @@
       "verificationStatus": "Opened Scoliosis Research Society page directly 2026-12-27. It supports Adams forward-bend test, scoliometer, standing radiographs, Cobb angle and >10° threshold; no publication/update date displayed. Retain as undated patient/clinical education."
     },
     {
-      "questionId": "BARKLEY-0387",
-      "topic": "Myasthenia gravis",
-      "referenceIndex": 1,
-      "referenceText": "National Institute of Neurological Disorders and Stroke. Myasthenia Gravis. https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis",
-      "sourceLocator": "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "Direct NINDS URL could not be retrieved by the reader on 2026-12-27. Date and page content not independently confirmed; retain as access-limited pending source recheck."
-    },
-    {
       "questionId": "BARKLEY-0390",
       "topic": "Obsessive-compulsive disorder management",
       "referenceIndex": 1,
@@ -329,16 +319,6 @@
       "verificationStatus": "Opened POSNA study guide directly 2026-12-27. Supports Legg-Calvé-Perthes disease features; no publication/update date displayed. Retain as undated specialty educational support."
     },
     {
-      "questionId": "BARKLEY-0454",
-      "topic": "Aspirin and Reye syndrome in a child with influenza",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Reye Syndrome. https://www.cdc.gov/reye-syndrome/about/index.html",
-      "sourceLocator": "https://www.cdc.gov/reye-syndrome/about/index.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "Direct CDC URL was inaccessible to the reader on 2026-12-27. Date and current page content not independently confirmed; retain as access-limited pending direct source verification."
-    },
-    {
       "questionId": "BARKLEY-0513",
       "topic": "Advance directives",
       "referenceIndex": 0,
@@ -442,11 +422,11 @@
       "questionId": "BARKLEY-0527",
       "topic": "Controlled-substance prescribing",
       "referenceIndex": 0,
-      "referenceText": "U.S. Drug Enforcement Administration. Registration and Applications. https://www.deadiversion.usdoj.gov/drugreg/index.html",
-      "sourceLocator": "https://www.deadiversion.usdoj.gov/drugreg/index.html",
+      "referenceText": "U.S. Drug Enforcement Administration, Diversion Control Division. Registration. Current registration applications, renewal rules, practitioner forms, and state-license requirements. https://www.deadiversion.usdoj.gov/drugreg/registration.html",
+      "sourceLocator": "https://www.deadiversion.usdoj.gov/drugreg/registration.html",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "Direct DEA Diversion Control URL was inaccessible to the reader on 2026-12-27. Verify the current registration page and applicable controlled-substance rules before release."
+      "verificationStatus": "Opened DEA Diversion Control Division Registration page directly 2026-12-27. Current practitioner registration applications, forms, renewal rules and state-license requirements are linked; no page publication/update date displayed."
     },
     {
       "questionId": "BARKLEY-0531",
@@ -467,6 +447,17 @@
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
       "verificationStatus": "Opened CMS Incident To Services & Supplies page directly 2026-12-27. Child page supports integral-part/initial-service/active-involvement, office/clinic, expense and direct-supervision requirements; no child-page publication/update date displayed. Parent APN hub last modified May 13, 2026. Retain child citation as undated; current parent-hub linkage verified."
+    },
+    {
+      "questionId": "BARKLEY-0319",
+      "number": 319,
+      "topic": "Individualized Education Program (IEP)",
+      "referenceIndex": 0,
+      "referenceText": "U.S. Department of Education. Individuals with Disabilities Education Act regulations, 34 CFR §300.320, Definition of individualized education program. Current codified regulation listing required IEP components. https://sites.ed.gov/idea/regs/b/d/300.320",
+      "sourceLocator": "https://sites.ed.gov/idea/regs/b/d/300.320",
+      "publicationYear": null,
+      "disposition": "retained_as_current_codified_law_publisher_date_not_displayed",
+      "verificationStatus": "Opened current official U.S. Department of Education IDEA regulation page via publisher search on 2026-12-27. The codified §300.320 text lists the required IEP components; no current publication/update date displayed."
     }
   ],
   "pre2022ReferenceInstances": 220,
