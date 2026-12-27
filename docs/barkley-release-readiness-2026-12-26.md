@@ -647,3 +647,9 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Structural status remains: 553 unique sequential IDs, four options per item, valid answer keys, no missing references, and separate Barkley question-bank/audit artifacts. No question IDs, answers, or question wording changed in this continuation; one dated evidence-hierarchy source was added.
 - Regression tests were added to require all 42 undated records to have completed date and claim-fit dispositions and to require Oxford CEBM support for BARKLEY-0531.
 - The earlier release-gate statement that the 42-instance queue remained open is superseded. **The undated-source disposition gate is closed.** Remaining release gates are exact-newest-head CI/browser/accessibility/isolation validation and formal independent release authorization. No merge or deployment.
+
+
+### Inventory reconciliation after Oxford CEBM addition — December 27, 2026
+
+- The added Oxford CEBM source reuses a locator already present elsewhere in the bank. Final pre-2022 counts are **220 reference instances across 181 source locators, 201 citation strings, and 197 questions**. The unique-locator count therefore remains 181; the earlier intermediate 182 locator value was a counting error and is corrected in the register and regression expectations.
+- Final source inventory remains **774 reference instances; 42 undated instances across 39 locators**. The undated register records 42 completed date checks, 42 claim-fit dispositions, and zero unresolved records.
