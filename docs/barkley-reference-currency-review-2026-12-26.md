@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 785 reference instances; 201 pre-2022 reference instances; 124 undated reference instances across 123 unique source locators. These counts are reconciled against all 13 current batch files and the exact undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 785 reference instances; 204 pre-2022 reference instances across 166 source locators; 105 undated reference instances across 104 unique source locators. These counts are reconciled against all 13 current batch files and the exact undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -392,7 +392,7 @@ The current Barkley bank contains 553 questions and 782 reference instances. The
 - **BARKLEY-0110 — hepatitis C diagnosis:** added CDC's publisher-confirmed update date, November 2, 2026, to its Clinical Screening and Diagnosis for Hepatitis C reference.
 - **BARKLEY-0118 — asymptomatic bacteriuria in pregnancy:** added the IDSA publisher-confirmed publication date, March 21, 2019, and DOI 10.1093/cid/ciy1121. The official IDSA page identifies this as its 2019 guideline and explicitly addresses pregnancy.
 - No question stems, answer keys, rationales, or clinical pearls changed. The clinical-review audit register and undated-source register were synchronized.
-- Reconciled Current inventory: **553 questions; 785 reference instances; 201 pre-2022 instances; 124 undated instances across 123 unique source locators**.
+- Reconciled Current inventory: **553 questions; 785 reference instances; 204 pre-2022 instances across 166 source locators; 105 undated instances across 104 unique source locators**.
 
 
 ### Publisher verification and inventory reconciliation — BARKLEY-0114 (December 27, 2026)
@@ -838,4 +838,4 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0515 — hospice:** CMS hospice page last modified September 8, 2026.
 - **BARKLEY-0526 — NPI:** CMS National Provider Identifier Standard page last modified August 14, 2026.
 - Removed 16 directly dated instances from the undated register; the two CDC STI guideline citations remain counted as pre-2022 publications despite the 2023 review date.
-- Reconciled inventory after this tranche: **553 questions; 785 reference instances; 203 pre-2022 instances; 105 undated instances across 104 unique source locators**.
+- Reconciled inventory after this tranche: **553 questions; 785 reference instances; 204 pre-2022 instances across 166 source locators; 105 undated instances across 104 unique source locators**.
