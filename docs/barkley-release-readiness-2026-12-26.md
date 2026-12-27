@@ -459,3 +459,7 @@ The latest all-bank recount supersedes earlier intermediate inventory snapshots 
 - NCQA credentialing article dated November 19, 2024 replaces an undated landing page; it directly supports qualification verification and recredentialing.
 - AAIDD 12th-edition definition manual (2021) and APA Dictionary entry updated November 15, 2023 replace two undated references for intellectual disability criteria.
 - Current inventory: **785 references; 202 pre-2022 instances across 165 locators; 121 undated instances across 120 locators**. Release remains **HOLD**.
+
+## Additional publisher verification — CDC, CMS, DailyMed, and AAD — 2026-12-27
+
+Verified and updated 16 reference instances across AAD, CDC, CMS, and DailyMed. Replaced obsolete DailyMed setids for simvastatin and amiodarone, normalized the CDC HPV URL, and aligned pediatric AD with AAD's first pediatric-specific guideline. Current inventory: **785 references; 203 pre-2022; 105 undated instances across 104 locators**. No answer keys changed. The new source/data changes require another newest-head CI run before release.
