@@ -12,7 +12,8 @@ final class ContentDiskCacheTests: XCTestCase {
         let url = URL(string: "https://preped.onrender.com/data/fnp/questions.json")!
         let source = Data(#"[{"questionId":"FNP-CACHE-001","stem":"Cached question"}]"#.utf8)
 
-        XCTAssertNil(await cache.load(for: url))
+        let initiallyCached = await cache.load(for: url)
+        XCTAssertNil(initiallyCached)
         await cache.store(source, for: url)
         let restored = await cache.load(for: url)
 
@@ -29,7 +30,9 @@ final class ContentDiskCacheTests: XCTestCase {
         let secondURL = URL(string: "https://preped.onrender.com/data/ccrn/questions.json")!
         await cache.store(Data("fnp".utf8), for: firstURL)
 
-        XCTAssertEqual(await cache.load(for: firstURL), Data("fnp".utf8))
-        XCTAssertNil(await cache.load(for: secondURL))
+        let firstCached = await cache.load(for: firstURL)
+        let secondCached = await cache.load(for: secondURL)
+        XCTAssertEqual(firstCached, Data("fnp".utf8))
+        XCTAssertNil(secondCached)
     }
 }
