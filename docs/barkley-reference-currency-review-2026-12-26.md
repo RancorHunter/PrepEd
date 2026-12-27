@@ -876,3 +876,13 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0337 — mandatory child-abuse reporting:** Child Welfare Information Gateway report is a 2023 U.S. HHS/ACF/Children's Bureau publication; it provides state-specific statutory reporting requirements.
 - Updated question citations, question-level audit findings, the undated instance register, and regression assertions. No question content or answer keys changed.
 - Reconciled inventory: **553 questions; 785 reference instances; 213 pre-2022 instances across 175 source locators (196 citation strings, 191 questions); 86 undated instances across 85 unique source locators**.
+
+
+## Publisher verification continuation — four StatPearls clinical references (2026-12-27)
+
+- **BARKLEY-0379 — initial prenatal laboratory testing:** StatPearls Initial Antepartum Care, last updated August 12, 2024; directly supports initial prenatal assessment and screening context.
+- **BARKLEY-0446 — nursemaid's elbow:** StatPearls Nursemaid Elbow, last updated August 14, 2023; supports radial-head subluxation and reduction techniques. The 2024 AAFP review remains the newer companion source.
+- **BARKLEY-0485 — G6PD deficiency:** StatPearls G6PD Deficiency, last updated November 30, 2025; retained as general disease support. The 2023 CPIC guideline remains the primary source for drug-risk recommendations.
+- **BARKLEY-0504 — oral candidiasis:** StatPearls Oral Candidiasis, last updated July 4, 2023; supports clinical presentation and management. AAP Red Book 2024–2027 remains the pediatric specialty source.
+- Updated citations, audit findings, undated register, and regression tests. No answer keys or question teaching fields changed.
+- Reconciled inventory: **553 questions; 785 references; 213 pre-2022 instances; 82 undated instances across 81 unique locators**. BARKLEY-0530's Orem theory reference remains undated pending a verifiable chapter-level publisher date.
