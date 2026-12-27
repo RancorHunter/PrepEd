@@ -22,9 +22,11 @@ final class CertificationTests: XCTestCase {
     }
 
     func testCCRNAdministrationNoticeIsExplicitAndDated() {
-        XCTAssertTrue(Certification.ccrnAdult.administrationStatusNotice?.contains("December 26, 2026") == true)
+        XCTAssertTrue(Certification.ccrnAdult.administrationStatusNotice?.contains("December 10, 2026") == true)
         XCTAssertTrue(Certification.ccrnAdult.administrationStatusNotice?.contains("not currently schedulable") == true)
         XCTAssertNotNil(Certification.ccrnAdult.administrationStatusURL)
+        XCTAssertTrue(Certification.cmc.administrationStatusNotice?.contains("Q2 2027") == true)
+        XCTAssertNotNil(Certification.cmc.administrationStatusURL)
         XCTAssertNil(Certification.fnpC.administrationStatusNotice)
     }
 
