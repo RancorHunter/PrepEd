@@ -60,6 +60,7 @@ struct StudySessionView: View {
     @State private var errorMessage: String?
     @State private var startedAt: Date?
     @State private var answers: [String: String] = [:]
+    @State private var sessionIncorrectCount = 0
     @State private var incorrectIDs: Set<String> = []
     @State private var completedIDs: Set<String> = []
     @State private var subjectPerformance: [String: SubjectPerformance] = [:]
@@ -332,7 +333,7 @@ struct StudySessionView: View {
         VStack(spacing: 14) {
             Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
             Text("Session complete").font(.title.bold()).foregroundStyle(.white)
-            Text("\(answers.count) answered · \(incorrectIDs.count) incorrect")
+            Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect")
                 .foregroundStyle(.secondary)
             Button("Return to study modes") { resetSession() }
                 .buttonStyle(.borderedProminent).tint(.cyan)
@@ -396,6 +397,7 @@ struct StudySessionView: View {
             selectedAnswer = nil
             submitted = false
             answers = [:]
+            sessionIncorrectCount = 0
             startedAt = Date()
         } catch {
             errorMessage = error.localizedDescription
@@ -409,6 +411,7 @@ struct StudySessionView: View {
         answers[question.id] = selectedAnswer
         completedIDs.insert(question.id)
         if selectedAnswer != question.correctOptionID {
+            sessionIncorrectCount += 1
             incorrectIDs.insert(question.id)
         } else {
             incorrectIDs.remove(question.id)
