@@ -3,9 +3,9 @@
   "asOf": "2026-12-27",
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
-  "totalReferenceInstances": 784,
-  "undatedReferenceInstances": 78,
-  "uniqueUndatedSourceLocators": 77,
+  "totalReferenceInstances": 783,
+  "undatedReferenceInstances": 73,
+  "uniqueUndatedSourceLocators": 72,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -519,16 +519,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     },
     {
-      "questionId": "BARKLEY-0479",
-      "topic": "Structured symptom history for dizziness",
-      "referenceIndex": 1,
-      "referenceText": "American Academy of Otolaryngology–Head and Neck Surgery. Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update). https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599816689667",
-      "sourceLocator": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599816689667",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
       "questionId": "BARKLEY-0481",
       "topic": "Elevated ferritin and transferrin saturation raise",
       "referenceIndex": 1,
@@ -549,51 +539,11 @@
       "verificationStatus": "Corrected malformed source URL to the current ACR Acute Hip Pain narrative (Variant 1/2) and verified the publisher page 2026-12-27; no publication year is displayed on the live page, so the record remains undated."
     },
     {
-      "questionId": "BARKLEY-0488",
-      "topic": "Ankylosing spondylitis",
-      "referenceIndex": 1,
-      "referenceText": "Modified New York Criteria for Ankylosing Spondylitis: bilateral grade 2–4 or unilateral grade 3–4 sacroiliitis plus clinical criteria. https://pubmed.ncbi.nlm.nih.gov/286194",
-      "sourceLocator": "https://pubmed.ncbi.nlm.nih.gov/286194",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0489",
-      "topic": "Lumbar spinal stenosis",
-      "referenceIndex": 1,
-      "referenceText": "North American Spine Society. Evidence-Based Clinical Guidelines for Diagnosis and Treatment of Degenerative Lumbar Spinal Stenosis. https://www.spine.org/Portals/0/assets/downloads/ResearchClinicalCare/Guidelines/LumbarStenosis.pdf",
-      "sourceLocator": "https://www.spine.org/Portals/0/assets/downloads/ResearchClinicalCare/Guidelines/LumbarStenosis.pdf",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
       "questionId": "BARKLEY-0501",
       "topic": "Orbital cellulitis",
       "referenceIndex": 0,
       "referenceText": "American Academy of Ophthalmology. Orbital Cellulitis: clinical guidance—proptosis, painful/restricted extraocular movements and visual changes are emergency signs requiring urgent imaging/IV antibiotics and specialty care. https://www.aao.org/education/clinical-statement/orbital-cellulitis",
       "sourceLocator": "https://www.aao.org/education/clinical-statement/orbital-cellulitis",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0505",
-      "topic": "Oral leukoplakia",
-      "referenceIndex": 1,
-      "referenceText": "American Cancer Society. Oral Cavity and Oropharyngeal Cancer: signs, risk factors and diagnosis. https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer.html",
-      "sourceLocator": "https://www.cancer.org/cancer/types/oral-cavity-and-oropharyngeal-cancer.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0506",
-      "topic": "Temporomandibular disorder",
-      "referenceIndex": 0,
-      "referenceText": "National Institute of Dental and Craniofacial Research. Temporomandibular Disorders: conservative treatments and avoiding irreversible procedures. https://www.nidcr.nih.gov/health-info/tmd",
-      "sourceLocator": "https://www.nidcr.nih.gov/health-info/tmd",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
@@ -789,8 +739,8 @@
       "verificationStatus": "CMS Incident To Services & Supplies child page opened directly 2026-12-27. It directly states the integral-part/initial-service/active-involvement, office/clinic, expense, and direct-supervision requirements. The child page displays no publication/update date. Its parent Advanced Practice Non-Physician Practitioners hub, which links to the child page, was last modified May 13, 2026. Retain the child citation as undated; parent-hub currentness is recorded separately."
     }
   ],
-  "pre2022ReferenceInstances": 214,
-  "pre2022SourceLocators": 176,
-  "pre2022UniqueCitationStrings": 197,
-  "pre2022Questions": 192
+  "pre2022ReferenceInstances": 216,
+  "pre2022SourceLocators": 178,
+  "pre2022UniqueCitationStrings": 199,
+  "pre2022Questions": 194
 }
