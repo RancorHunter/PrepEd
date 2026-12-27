@@ -22,7 +22,7 @@ concurrency:
 jobs:
   swift-package:
     name: Swift package tests and app target build
-    runs-on: macos-15
+    runs-on: macos-26
     defaults:
       run:
         working-directory: ios/PrepEd-iOS
@@ -41,7 +41,10 @@ jobs:
         run: swift build --target PrepEdApp
       - name: Build and launch the native app with xtool on iOS Simulator
         run: |
-          brew install xtool-org/tap/xtool
+          git clone --depth 1 https://github.com/RancorHunter/xtool.git "$RUNNER_TEMP/xtool"
+          (cd "$RUNNER_TEMP/xtool" && swift build -c release)
+          git -C "$RUNNER_TEMP/xtool" rev-parse HEAD
+          echo "$RUNNER_TEMP/xtool/.build/release" >> "$GITHUB_PATH"
           DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')"
           if [ -z "$DEVICE_UDID" ]; then
             echo "No available iPhone simulator was found."
