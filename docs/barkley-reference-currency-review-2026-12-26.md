@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 778 reference instances; 220 pre-2022 reference instances across 182 source locators (201 citation strings, 197 questions); 50 undated reference instances across 49 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 775 reference instances; 220 pre-2022 reference instances across 182 source locators (201 citation strings, 197 questions); 45 undated reference instances across 42 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -996,3 +996,11 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0213 — second-generation antipsychotic monitoring:** removed the 2004 ADA/APA/AACE/NAASO consensus as a primary supporting citation and replaced it with ADA Standards of Care in Diabetes—2026 recommendation 2.16b (baseline screening, repeat at 12–16 weeks, then annually for patients prescribed second-generation antipsychotics). The UW Psychiatry Consultation Line May 2025 schedule continues to support weight/BMI, waist, blood pressure, glucose/A1c and lipids; current FDA labeling remains included.
 - **BARKLEY-0438 — simple febrile seizure:** the AAP 2011 clinical practice guideline is explicitly expired as an active guideline under the AAP five-year expiration policy unless reaffirmed/revised/retired. It remains only as historical background and is paired with the 2024 systematic review of seven guidelines; it is not represented as current AAP guidance.
 - Current inventory after these changes: **553 questions; 778 references; 220 pre-2022 instances across 182 locators (201 citation strings, 197 questions); 50 undated instances across 49 locators**.
+
+
+### Canonical-link cleanup — December 27, 2026
+
+- Replaced inaccessible/deep links with current publisher locations for IDEA regulations, myasthenia gravis, OCD ERP, CDC CHANGE Tool, Medicare Parts C/D, Medicaid, DEA registration, and Cochrane systematic-review education.
+- Removed redundant/inaccessible ACOG early-pregnancy FAQ and NHS SPS St. John's wort interaction references; retained the dated ACOG Practice Bulletin and CDC U.S. MEC 2024 as the direct clinical sources.
+- Replaced the inaccessible CDC Reye syndrome URL with MSD Manual Professional (full review April 2025; last updated December 2025), directly supporting the aspirin/salicylate association.
+- Reconciled inventory: **553 questions; 775 references; 220 pre-2022; 45 undated instances across 42 locators**. A linked August 2026 Medicaid enrollment report is not misrepresented as the publication date of the Medicaid overview page.
