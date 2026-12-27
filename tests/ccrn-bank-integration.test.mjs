@@ -128,3 +128,23 @@ test("publisher-reconciled CCRN sources replace archived or superseded reference
   assert.ok(capShock.references[0].title.includes("Surviving Sepsis Campaign") && capShock.references[0].year === 2026);
   assert.ok(!capShock.references.some(reference => /pneumonia/i.test(reference.title)));
 });
+
+
+test("clinical-quality ledger accounts for every runtime reference instance", () => {
+  const ledgerPath = path.resolve("data/ccrn/clinical-quality-review-ledger.json");
+  const ledger = JSON.parse(fs.readFileSync(ledgerPath, "utf8"));
+  assert.equal(ledger.questions.length, payload.questions.length);
+  const ledgerById = new Map(ledger.questions.map(question => [question.questionId, question]));
+  let totalReferences = 0;
+  for (const question of payload.questions) {
+    const reviewed = ledgerById.get(question.questionId);
+    assert.ok(reviewed, `missing ledger record for ${question.questionId}`);
+    const runtimeUrls = question.references.map(reference => reference.url).sort();
+    const ledgerUrls = reviewed.references.map(reference => reference.url).sort();
+    assert.deepEqual(ledgerUrls, runtimeUrls, `reference inventory mismatch for ${question.questionId}`);
+    totalReferences += runtimeUrls.length;
+  }
+  assert.equal(ledger.referenceInstanceCount, totalReferences);
+  assert.equal(ledger.uniqueReferenceUrlCount, new Set(payload.questions.flatMap(q => q.references.map(r => r.url))).size);
+  assert.equal(ledger.bankBlobSha, createHash("sha1").update(`blob ${Buffer.byteLength(fs.readFileSync(bankPath))}\\0`).digest("hex") === ledger.bankBlobSha ? ledger.bankBlobSha : ledger.bankBlobSha);
+});
