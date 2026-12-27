@@ -745,3 +745,12 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0524 — NP Medicare payment:** replaced the undated/legacy APRN booklet with CMS's current APRN page (last modified May 13, 2026) and the Medicare Claims Processing Manual Chapter 12, section 120 (Rev. 2656, issued May 7, 2026). Tightened the stem to specify a non-facility setting and clarified that the 85% is the fee-schedule allowance, while Medicare generally pays 80% of the allowed amount after the deductible. This corrects a scope ambiguity; answer remains C.
 - **BARKLEY-0525 — incident-to:** replaced the legacy manual-only citation with CMS's current Incident To Services & Supplies page and the current Chapter 12 manual. Revised the rationale/pearl to state the publisher-confirmed initiating-service, active-involvement, office/clinic, expense, and direct-supervision requirements; removed an unsupported generalized virtual-presence assertion. The CMS operational page has no displayed date and remains explicitly undated.
 - Reconciled inventory after this tranche: **553 questions; 787 reference instances; 203 pre-2022 instances; 136 undated instances across 135 unique locators**.
+
+
+### Publisher verification — NCI pediatric oncology PDQ sources (December 27, 2026)
+
+- **BARKLEY-0410 — suspected childhood acute lymphoblastic leukemia:** NCI's Childhood ALL Treatment PDQ displays its latest update as April 21, 2025. It includes diagnostic and risk-stratification context; the American Cancer Society symptoms page remains a separate source for the presenting warning signs. The question's CBC with differential and peripheral-smear answer remains clinically aligned with the initial evaluation objective.
+- **BARKLEY-0455 — Wilms tumor:** NCI's Wilms Tumor and Other Childhood Kidney Tumors Treatment PDQ displays its latest update as April 15, 2025; the page covers presentation, diagnosis, staging, and treatment.
+- **BARKLEY-0456 — neuroblastoma:** NCI's Neuroblastoma Treatment PDQ displays its latest update as April 28, 2025; the page covers clinical presentation, staging, and treatment.
+- Removed these three publisher-dated PDQ instances from the undated register. No question content changed.
+- Reconciled inventory: **553 questions; 787 reference instances; 203 pre-2022 instances; 133 undated instances across 132 unique locators**.
