@@ -79,8 +79,12 @@ def main():
 
     cmc_paths = sorted(
         path for path in (ROOT / "content/cmc/batches").glob("batch-*.json")
-        if path.name.startswith("batch-") and len(path.name) == 14
-        and path.name[6:9].isdigit() and path.name.endswith(".json")
+        if (
+            path.name.startswith("batch-")
+            and len(path.name) == 14
+            and path.name[6:9].isdigit()
+            and path.name.endswith(".json")
+        )
     )
     if not cmc_paths:
         raise AssertionError("No numbered CMC source batches found")
