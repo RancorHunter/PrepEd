@@ -955,3 +955,12 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0309:** removed an unrelated venous-leg-ulcer guideline from the Erikson identity-versus-role-confusion item.
 - No answer keys or clinical teaching fields changed in this tranche.
 - Corrected inventory: **553 questions; 777 reference instances; 219 pre-2022 instances across 181 locators (200 unique citation strings, 196 questions); 59 undated instances across 58 unique locators**. The undated register has zero missing or stale instances when dates are parsed from citation text only.
+
+
+## Publisher verification continuation — hemochromatosis, hip imaging, and orbital cellulitis (2026-12-27)
+
+- **BARKLEY-0481 — hereditary hemochromatosis:** AASLD's specific Diagnosis and Management guideline is marked updated July 2011. It supports ferritin/transferrin saturation and HFE testing; the 2022 EASL guideline remains the newer primary clinical-practice source.
+- **BARKLEY-0487 — acute hip pain after a fall:** ACR Appropriateness Criteria Acute Hip Pain 2024 Update was revised in 2024 and published May 2025 (JACR 22[5S]:S3–S13; DOI 10.1016/j.jacr.2025.02.039). It supports initial radiographs and CT/MRI escalation when fracture remains suspected.
+- **BARKLEY-0501 — orbital cellulitis:** AAO EyeWiki Orbital Cellulitis entry is marked Up to Date August 12, 2026 and directly covers proptosis, chemosis, painful/restricted extraocular movements, visual changes, urgent assessment, and CT.
+- Updated the audit, undated register, and regression tests.
+- Reconciled inventory: **553 questions; 777 references; 220 pre-2022 instances across 182 locators (201 citation strings, 197 questions); 56 undated instances across 55 unique locators**.
