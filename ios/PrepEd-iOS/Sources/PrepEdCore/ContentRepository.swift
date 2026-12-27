@@ -34,13 +34,12 @@ public struct ContentRepository: Sendable {
     public init(
         baseURL: URL = URL(string: "https://preped.onrender.com")!,
         internalPreviewBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/aacn-ccrn-adult-foundation"),
-        session: URLSession = .shared,
-        cache: ContentDiskCache = .shared
+        session: URLSession = .shared
     ) {
         self.baseURL = baseURL
         self.internalPreviewBaseURL = internalPreviewBaseURL
         self.session = session
-        self.cache = cache
+        self.cache = .shared
     }
 
     public func loadQuestions(for certification: Certification) async throws -> [PrepQuestion] {
@@ -70,7 +69,7 @@ public struct ContentRepository: Sendable {
             // explicitly configured to point at a local/internal preview host.
             isPreview = true
             questions = try await ContentRepository(
-                baseURL: internalPreviewBaseURL, session: session, cache: cache
+                baseURL: internalPreviewBaseURL, session: session
             ).fetchArray(path: "data/ccrn/questions.json")
         }
 
