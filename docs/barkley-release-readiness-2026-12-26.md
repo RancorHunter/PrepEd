@@ -4,13 +4,13 @@
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `audit/barkley-subject-classification`  
 **Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
-**Validated content head:** `fc26f7a091364835001d5790ee940823a6ee5e4f` (question-bank, audit-register, and test content; subsequent changes through branch head `ac4f7d9944aa96ac2e788013b761c5e5d7778a9b` were report-only).  
+**Validated branch head before this report update:** `c6d7224f6248456f916342dce2208ee2c98ae302` (includes the exact 42-row bank/register reconciliation test and final source-currency report; no question-bank content changed in this continuation).  
 **Question bank:** `data/barkley/batches/batch-01.json` through `batch-13.json`  
 **Audit register:** `data/barkley/clinical-review/audit-register.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The 553-question bank has 553/553 audit records, 553 unique sequential IDs, zero unresolved audit findings, and 15 populated taxonomy subjects. The 42-instance undated-reference register is closed: 42/42 publisher-date checks, 42/42 claim-fit dispositions, zero unresolved records, and no access-limited source remains. The exact content head `fc26f7a091364835001d5790ee940823a6ee5e4f` passed integrated CI run [52091212143](https://github.com/RancorHunter/PrepEd/actions/runs/52091212143): 223 tests passed, 0 failed, 0 skipped; 22 of 24 workflow steps passed and the two production-live steps were conditionally skipped. Six local and six production-targeted views had zero WCAG 2.1 AA violations; browser regression, cross-certification/storage-failure, live auth, and hosted acceptance smoke passed. The current branch head before this report correction was `ac4f7d9944aa96ac2e788013b761c5e5d7778a9b`, with report-only changes after the validated content head; a fresh exact-newest-head CI run is required after this report update. The remaining release gate is formal independent release authorization. No merge or deployment was performed.
+**Release status: HOLD — not release-approved.** The current branch head `c6d7224f6248456f916342dce2208ee2c98ae302` passed exact-head integrated CI run [52093434308](https://github.com/RancorHunter/PrepEd/actions/runs/52093434308): **224 tests passed, 0 failed, 0 skipped**; 22 of 24 workflow steps passed and the two production-live steps were conditionally skipped for this pull-request event. Six local and six production-targeted views had zero WCAG 2.1 AA violations. Real-browser regression, cross-certification/storage-failure, live authentication (without creating accounts), and production-hosted acceptance smoke passed. The new regression test confirms all 42 undated citations map one-to-one to current bank references and each has date, claim-fit, and source dispositions. The 553-question audit remains complete with zero unresolved findings. The 42 undated-source dispositions and older-source dispositions are closed. The remaining release gate is formal independent product-owner authorization. No merge or deployment was performed.
 
 No merge, deployment, or protected-branch modification was performed. PR #22 remains draft and unmerged.
 
@@ -98,7 +98,7 @@ This is a direct data validation, **not a substitute for GitHub integrated CI**.
 
 ## Remaining release gates
 
-1. Complete the fresh integrated CI run on the newest branch head after this report correction; the latest validated content head remains `fc26f7a091364835001d5790ee940823a6ee5e4f` and subsequent commits are documentation-only.
+1. Run and inspect CI on the report-only commit created by this update; the immediately preceding exact-head validation passed on `c6d7224f6248456f916342dce2208ee2c98ae302`.
 2. Obtain formal independent product-owner/release authorization.
 3. Keep PR #22 draft and unmerged until that authorization is recorded. No merge or deployment is authorized.
 
@@ -729,3 +729,13 @@ All 15 subject categories are populated; the counts sum to the 553-question inve
 - The previously unresolved older-source examples have final dispositions: AAP 2011 febrile-seizure guideline is historical and paired with 2024 evidence; AAN 2011 essential-tremor guidance is qualified by the 2026 MDS evidence review; the 2004 antipsychotic consensus is no longer primary authority and has been replaced by ADA 2026/UW 2025/current FDA sources; relevant ACOG items have been checked against current reaffirmations and focused updates.
 - Latest verified content CI remains run 52091212143 on `fc26f7a091364835001d5790ee940823a6ee5e4f` (223 passed, 0 failed, 0 skipped; 22/24 steps succeeded; two event-gated production-live steps skipped). A new run is required for the updated report commit and will be checked against its exact SHA.
 - Remaining release gate: formal independent product-owner authorization. No merge or deployment.
+
+
+### Final newest-head validation record — December 27, 2026
+
+- Exact validated branch head before this report-only amendment: `c6d7224f6248456f916342dce2208ee2c98ae302`.
+- CI run [52093434308](https://github.com/RancorHunter/PrepEd/actions/runs/52093434308): **224 passed, 0 failed, 0 skipped**; workflow 22 successful steps, 0 failed, 2 event-gated production-live steps skipped.
+- Accessibility: six local views and six production-targeted views, zero WCAG 2.1 AA violations.
+- Browser regression, cross-certification isolation, storage-failure handling, authentication checks, and hosted acceptance smoke passed. The live authentication check created no accounts.
+- Source register test: all 42 undated citations map to current question/reference indices and source locators; 42/42 have completed publisher-date and claim-fit dispositions; zero unresolved.
+- This report amendment is documentation-only; a new CI run is required and will be inspected against the resulting exact branch head.
