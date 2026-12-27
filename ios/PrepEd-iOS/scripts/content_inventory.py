@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Audit complete PrepEd source banks used by the native iOS content adapters.
+
+Counts are derived from checked-in source assets; no expected bank totals are
+hardcoded. This is a structural/mapping audit, not a clinical-content review.
+"""
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from collections import Counter
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def read_json(path: Path):
+    with path.open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def unwrap_questions(value, path: Path):
+    if isinstance(value, list):
+        return value
+    if isinstance(value, dict) and isinstance(value.get("questions"), list):
+        return value["questions"]
+    raise AssertionError(f"{path}: expected question array or object with questions array")
+
+
+def collect(pattern: str, wrapped: bool = False):
+    paths = sorted(ROOT.glob(pattern))
+    if not paths:
+        raise AssertionError(f"No source files matched {pattern}")
+    questions = []
+    for path in paths:
+        parsed = read_json(path)
+        batch = unwrap_questions(parsed, path) if wrapped else parsed
+        if not isinstance(batch, list):
+            raise AssertionError(f"{path}: expected list")
+        questions.extend(batch)
+    return paths, questions
+
+
+def validate_ids(name: str, questions: list[dict]):
+    ids = [q.get("questionId") or q.get("id") for q in questions]
+    missing = sum(not item for item in ids)
+    duplicates = [key for key, count in Counter(item for item in ids if item).items() if count > 1]
+    if missing or duplicates:
+        raise AssertionError(f"{name}: missing IDs={missing}, duplicate IDs={duplicates[:10]}")
+    return len(set(ids))
+
+
+def eligible_count(questions, predicate):
+    return sum(1 for question in questions if predicate(question))
+
+
+def main():
+    report = []
+
+    fnp_paths, fnp = collect("data/fnp/questions.json")
+    fnp_count = validate_ids("FNP shared bank", fnp)
+    fnpc = eligible_count(fnp, lambda q:
+        q.get("examMappings", {}).get("aanpcbFnpC", {}).get("eligible") is True
+        and q.get("reviewStatus") in {"clinically_reviewed", "approved_for_release"})
+    fnpbc = eligible_count(fnp, lambda q:
+        q.get("examMappings", {}).get("anccFnpBc", {}).get("eligible") is True
+        and q.get("reviewStatus") in {"clinically_reviewed", "approved_for_release"})
+    report.append(("FNP shared", len(fnp_paths), fnp_count, f"FNP-C eligible={fnpc}; FNP-BC eligible={fnpbc}"))
+    if fnpc == 0 or fnpbc == 0:
+        raise AssertionError("FNP certification mapping yielded an empty eligible bank")
+
+    barkley_paths, barkley = collect("data/barkley/batches/batch-*.json")
+    barkley_count = validate_ids("Barkley", barkley)
+    barkley_eligible = eligible_count(barkley, lambda q:
+        q.get("examMappings", {}).get("barkleyPrep", {}).get("eligible") is True
+        and q.get("reviewStatus") == "draft")
+    report.append(("Barkley", len(barkley_paths), barkley_count, f"eligible={barkley_eligible}"))
+    if barkley_eligible == 0:
+        raise AssertionError("Barkley mapping yielded an empty eligible bank")
+
+    cmc_paths, cmc = collect("content/cmc/batches/batch-*.json", wrapped=True)
+    cmc_count = validate_ids("CMC", cmc)
+    cmc_eligible = eligible_count(cmc, lambda q:
+        q.get("clinicalReviewStatus") in {"evidence_based_verified", "release_approved"})
+    report.append(("CMC", len(cmc_paths), cmc_count, f"verified eligible={cmc_eligible}"))
+    if cmc_eligible == 0:
+        raise AssertionError("CMC verified source bank yielded no eligible questions")
+
+    ccrn_paths = sorted(ROOT.glob("data/ccrn/questions.json"))
+    if ccrn_paths:
+        ccrn = unwrap_questions(read_json(ccrn_paths[0]), ccrn_paths[0])
+        ccrn_count = validate_ids("CCRN internal preview", ccrn)
+        ccrn_eligible = eligible_count(ccrn, lambda q:
+            q.get("reviewStatus") in {"draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"})
+        report.append(("CCRN internal preview", len(ccrn_paths), ccrn_count,
+                       f"preview-eligible={ccrn_eligible}; production publishing intentionally excluded"))
+    else:
+        report.append(("CCRN internal preview", 0, 0,
+                       "SKIPPED: source bank is not present on this branch; production publishing remains excluded"))
+
+    print("PrepEd native content inventory")
+    for name, files, total, details in report:
+        print(f"{name}: files={files}, source_questions={total}, {details}")
+    print("PASS: IDs are present and unique within each available complete source bank.")
+    print("NOTE: Eligibility totals are derived from the current mappings and review statuses.")
+    print("NOTE: This audit does not establish clinical accuracy or release approval.")
+
+
+if __name__ == "__main__":
+    main()
