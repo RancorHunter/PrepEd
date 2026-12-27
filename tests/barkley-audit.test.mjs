@@ -416,3 +416,23 @@ test("Barkley undated publisher verification records remain source-specific", ()
   assert.equal(melanoma.length,2);
   assert.ok(melanoma.every(r=>/AAD .*opened directly/i.test(r.verificationStatus)));
 });
+
+
+test("Barkley DailyMed, MSD, and CDC publisher dates are reconciled", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const doxy=all.find(q=>q.questionId==="BARKLEY-0248");
+  assert.ok(doxy.references.some(r=>r.includes("updated November 4, 2025")));
+  const sjs=all.find(q=>q.questionId==="BARKLEY-0250");
+  assert.ok(sjs.references.some(r=>r.includes("last updated September 2026")));
+  for(const [id,date] of Object.entries({"BARKLEY-0270":"September 21, 2022","BARKLEY-0271":"July 22, 2021","BARKLEY-0272":"July 22, 2021","BARKLEY-0273":"September 21, 2022"})){
+    const q=all.find(x=>x.questionId===id);
+    assert.ok(q.references.some(r=>r.includes("Last reviewed "+date)));
+  }
+  const hiv=all.find(q=>q.questionId==="BARKLEY-0275");
+  assert.ok(hiv.references.some(r=>r.includes("published November 19, 2024; updated and reviewed August 17, 2026")));
+  for(const id of ["BARKLEY-0248","BARKLEY-0250","BARKLEY-0270","BARKLEY-0271","BARKLEY-0272","BARKLEY-0273","BARKLEY-0275"]){
+    assert.ok(!register.records.some(r=>r.questionId===id && [1].includes(r.referenceIndex)));
+  }
+});
