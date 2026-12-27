@@ -370,7 +370,7 @@ test("Barkley FDA medication-safety sources use dated, claim-matched publisher r
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0204"));
   const q422=all.find(q=>q.questionId==="BARKLEY-0422");
   assert.ok(q422.references.some(r=>r.includes("July 26, 2016")));
-  assert.ok(q422.references.some(r=>r.includes("July 10, 2018")));
+  assert.ok(q422.references.some(r=>r.includes("July 10, 2018")&&r.includes("ucm611032.htm")));
   const q461=all.find(q=>q.questionId==="BARKLEY-0461");
   assert.ok(q461.references.some(r=>r.includes("March 4, 2020")));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0461"));
