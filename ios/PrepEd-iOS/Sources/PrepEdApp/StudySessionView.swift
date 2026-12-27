@@ -401,7 +401,7 @@ struct StudySessionView: View {
                                             }
                                             Spacer()
                                             Text(attempt.unanswered ? "Unanswered" : (attempt.correct ? "Correct" : "Incorrect"))
-                                                .font(.caption).foregroundStyle(attempt.unanswered ? Color.secondary : (attempt.correct ? Color.green : Color.orange))
+                                                .font(.caption).foregroundStyle(attempt.unanswered ? Color.gray : (attempt.correct ? Color.green : Color.orange))
                                         }
                                     }
                                 }
@@ -1005,9 +1005,9 @@ struct StudySessionView: View {
                 attempts = merged.values.sorted { $0.attemptedAt < $1.attemptedAt }
             }
             let cloudHistory = cloudState[cloudSessionHistoryKey] as? [[String: Any]] ?? []
-            if !cloudHistory.isEmpty {
-                let historyData = try JSONSerialization.data(withJSONObject: cloudHistory)
-                let remoteHistory = try JSONDecoder().decode([StudySessionRecord].self, from: historyData)
+            if !cloudHistory.isEmpty,
+               let historyData = try? JSONSerialization.data(withJSONObject: cloudHistory),
+               let remoteHistory = try? JSONDecoder().decode([StudySessionRecord].self, from: historyData) {
                 func historyIdentity(_ record: StudySessionRecord) -> String {
                     [record.completedAt, record.mode, String(record.total)].joined(separator: "|")
                 }
