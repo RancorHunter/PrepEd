@@ -388,8 +388,13 @@ struct StudySessionView: View {
                 let totalAttempts = subjectPerformance.values.reduce(0) { $0 + $1.attempts }
                 let totalIncorrect = subjectPerformance.values.reduce(0) { $0 + $1.incorrect }
                 let accuracy = totalAttempts == 0 ? 0 : Double(totalAttempts - totalIncorrect) / Double(totalAttempts)
-                let targetDifficulty = accuracy >= 0.85 ? "hard" : (accuracy >= 0.65 ? "moderate" : "easy")
-                let focused = allQuestions.filter { ($0.difficulty ?? "").lowercased() == targetDifficulty }
+                let actualLevels = Set(allQuestions.compactMap { $0.difficulty?.lowercased() })
+                let targetDifficulty = DifficultyProgression.availableDifficulty(
+                    accuracy: accuracy, availableLevels: actualLevels
+                )
+                let focused = targetDifficulty.map { target in
+                    allQuestions.filter { ($0.difficulty ?? "").lowercased() == target }
+                } ?? []
                 available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
             case .quick10, .timedQuiz, .mockExam:
                 available = Array(allQuestions.shuffled().prefix(mode.itemLimit))
