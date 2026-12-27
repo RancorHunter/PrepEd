@@ -81,6 +81,21 @@ struct StudySessionView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbarColorScheme(.dark, for: .navigationBar)
         .task { restoreProgress() }
+        .task(id: startedAt) {
+            guard let startedAt, let mode = selectedMode,
+                  let minutes = mode.durationMinutes else { return }
+            let deadline = startedAt.addingTimeInterval(TimeInterval(minutes * 60))
+            let delay = max(0, deadline.timeIntervalSinceNow)
+            do {
+                try await Task.sleep(for: .seconds(delay))
+            } catch {
+                return
+            }
+            guard !Task.isCancelled, selectedMode == mode, currentIndex < questions.count else { return }
+            // End the timed session automatically when its clock expires.
+            currentIndex = questions.count
+            saveProgress()
+        }
         .onChange(of: account.account?.id) { _, _ in restoreProgress() }
     }
 
