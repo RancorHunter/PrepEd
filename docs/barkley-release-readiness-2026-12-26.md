@@ -296,3 +296,10 @@ The latest source inventory remains **553 questions; 778 reference instances; 15
 ### Final inventory correction — 2026-12-27
 
 Removed the stale undated-register row for BARKLEY-0246's AAO EyeNet article after confirming its January 1, 2020 publication date. Recomputed current inventory: **553 questions; 782 reference instances; 195 pre-2022 instances across 157 source locators; 176 undated instances across 175 source locators**. This supersedes the immediately preceding interim count of 783 references / 177 undated instances.
+
+
+## Publisher verification continuation — puberty source currency (2026-12-27)
+
+- **BARKLEY-0183:** removed the HealthyChildren/AAP puberty page last updated November 21, 2014. Retained current Merck Manual Professional (reviewed June 2026; updated October 2026) for first pubertal milestones and added the 2026 Endocrine Society Central Precocious Puberty guideline co-sponsored by AAP/PES for current evaluation thresholds.
+- The older 2016 AAP early-puberty clinical report has a five-year automatic-expiration policy unless reaffirmed/revised/retired; it is not treated as current guideline authority.
+- Current inventory: **553 questions; 782 references; 195 pre-2022 instances; 175 undated instances across 174 locators**. Release remains **HOLD**.
