@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 785 reference instances; 204 pre-2022 reference instances across 166 source locators; 105 undated reference instances across 104 unique source locators. These counts are reconciled against all 13 current batch files and the exact undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 776 reference instances; 221 pre-2022 reference instances; 51 undated reference instances across 50 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 51-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -973,3 +973,12 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0530 — Orem self-care deficit theory:** replaced the inaccessible/undated StatPearls entry with Yip's peer-reviewed SAGE Open Nursing practice update, published online April 20, 2021 (DOI 10.1177/23779608211011993), which directly explains Orem's theory and advanced-practice application.
 - Updated audit, undated register, and regression tests.
 - Reconciled inventory: **553 questions; 777 references; 221 pre-2022 instances across 183 locators (202 citation strings, 198 questions); 53 undated instances across 52 unique locators**.
+
+
+### Publisher verification continuation — clinical education, legal/ethics, and public-health sources (December 27, 2026)
+
+- Direct publisher-page review was performed for the current 51-instance undated register, including ATA, NCI, ACOG, AAD, FDA, AMA, NCSBN, ANCC, SRS, NLM, IOCDF, Red Cross, CDC, ACAAI, IHI, NHTSA, AAOS, POSNA, National POLST Collaborative, CAPC, Medicare.gov, CMS, and other source owners. Where a page displayed no publication/update date, it remains undated; a direct access date is not misrepresented as a publication date.
+- Some publishers blocked or redirected the source reader (including ACOG, AAD tinea capitis, NINDS, IDEA, SPS, NIA, DEA, and Cochrane). These are recorded as access-limited rather than falsely described as verified. The APA panic-disorder URL was confirmed to redirect to an APA 404 page and was removed.
+- **BARKLEY-0391:** removed the dead APA URL. Added the NLM MedlinePlus Panic Disorder page, publisher review date May 15, 2026; retained the current MSD Manual Professional reference (full review/last update April 2026). Both support the described panic pattern and medical-mimic assessment.
+- **BARKLEY-0428:** the previous CDC archive URL pointed to a different epidemiology topic (measures of public-health impact/attributable proportion), not positive predictive value. Replaced it with the current Merck Manual Professional page, full review and last update April 2026, which explicitly defines PPV and its prevalence dependence.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Two reference instances were removed/replaced; the bank now contains 776 reference instances, 221 pre-2022 instances, and 51 undated instances across 50 locators.
