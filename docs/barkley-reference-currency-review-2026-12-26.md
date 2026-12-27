@@ -707,3 +707,16 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0275 — HIV testing:** CDC page displays Published November 19, 2024; Updated and Reviewed August 17, 2026. It directly supports routine one-time screening ages 13–64 and annual screening for ongoing risk.
 - Seven undated instances removed; two 2021 citations moved into the pre-2022 watchlist.
 - Reconciled inventory: **553 questions; 785 reference instances; 200 pre-2022 instances across 162 locators; 161 undated instances across 160 unique locators**.
+
+
+### Publisher verification — CDC fall-risk, vaccine, and OpenStax developmental sources (December 27, 2026)
+
+- **BARKLEY-0282 — Timed Up & Go:** CDC TUG PDF footer identifies 2017; it directly states ≥12 seconds indicates increased fall risk and describes gait/balance observations. Moved from undated to pre-2022 watchlist; the CDC tool remains available in the current STEADI resource set.
+- **BARKLEY-0305 and 0308 — Erikson stages:** OpenStax publisher citation metadata confirms Psychology 2e was published April 22, 2020. Both chapter sections directly support the named developmental stages; dated as foundational educational references rather than clinical guidelines.
+- **BARKLEY-0321 — perinatal hepatitis B:** CDC Clinical Overview page displays November 9, 2026; directly supports timely birth-dose HepB and HBIG after maternal HBsAg positivity.
+- **BARKLEY-0323 — rotavirus:** CDC recommendation page dated July 15, 2024; directly supports first dose before 15 weeks and all doses before 8 months. The 2009 ACIP MMWR remains as the underlying historical recommendation.
+- **BARKLEY-0324 — MMR/varicella schedule:** CDC schedule notes reviewed July 2, 2025. CDC explicitly confirms the July 2, 2025 child/adolescent schedule remains current pursuant to the March 16, 2026 preliminary-order notice staying later ACIP/CDC schedule changes. Citation now accurately distinguishes the 2025 schedule from its current status.
+- **BARKLEY-0325 — HPV:** CDC recommendation page dated July 9, 2024; supports routine vaccination at 11–12 and starting at age 9.
+- **BARKLEY-0326 — MenACWY:** CDC recommendation page dated March 30, 2026; supports routine 11–12-year vaccination and age-16 booster.
+- Eight undated instances removed; three older sources moved to pre-2022 watchlist.
+- Reconciled inventory: **553 questions; 785 references; 203 pre-2022 instances across 165 locators; 153 undated instances across 152 unique locators**.
