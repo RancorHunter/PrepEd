@@ -110,3 +110,17 @@ The remaining gate is **formal independent product-owner/release authorization**
 ## Report amendment
 
 This consolidated report replaces earlier duplicate progress snapshots in this file. The report-only commit is being validated separately by CI; the exact newest-head run will be recorded in the completion message.
+
+
+
+## CI runtime-remediation checkpoint — December 27, 2026
+
+The validation, preview, and Pages workflows now use Node 24-compatible action releases: checkout v7, setup-node v7, upload-artifact v7, configure-pages v6, upload-pages-artifact v5, and deploy-pages v5. The exact warning-source analysis and commit list are recorded in `docs/ci-action-runtime-remediation-2026-12-27.md`.
+
+The workflow-configuration head `939d3860720dac45bdd3f459ccf5c4c24ad2ed50` passed pull-request run [52100891463](https://github.com/RancorHunter/PrepEd/actions/runs/52100891463):
+- **226 tests passed, 0 failed**.
+- **22 workflow steps succeeded; 2 event-gated production wait/browser steps skipped**. The separate production-hosted acceptance smoke passed.
+- Both local and production-targeted accessibility audits covered **10 views each**, with **0 WCAG 2.1 AA axe violations**.
+- The completed log contained **zero** Node.js 20, `punycode`, or `url.parse()` deprecation warnings.
+
+The report-only remediation record is committed after that exact workflow-configuration checkpoint; CI was automatically triggered again for the updated report head. No question-bank or application code changed in this report amendment. Release remains **HOLD** pending attributable independent product-owner/release authorization. No merge or deployment.
