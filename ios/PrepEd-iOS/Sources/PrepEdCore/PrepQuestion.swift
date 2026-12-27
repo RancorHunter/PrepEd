@@ -85,11 +85,13 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
 
         let decodedRationale = try Self.decodeRationale(from: container, decoder: decoder)
         let distractorText = try container.decodeIfPresent(String.self, forKey: .distractorRationales)
+        let normalizedCorrectOptionID = answer.trimmingCharacters(in: .whitespacesAndNewlines).uppercased()
+        let decodedDistractors = decodedRationale.distractors.isEmpty
+            ? Self.parseDistractors(distractorText ?? "")
+            : decodedRationale.distractors
         rationale = QuestionRationale(
             correctAnswer: decodedRationale.correctAnswer,
-            distractors: (decodedRationale.distractors.isEmpty
-                ? Self.parseDistractors(distractorText ?? "")
-                : decodedRationale.distractors).filter { $0.optionID != correctOptionID }
+            distractors: decodedDistractors.filter { $0.optionID != normalizedCorrectOptionID }
         )
         clinicalPearl = try container.decodeIfPresent(String.self, forKey: .clinicalPearl) ?? ""
         references = try Self.decodeReferences(from: container, decoder: decoder)
