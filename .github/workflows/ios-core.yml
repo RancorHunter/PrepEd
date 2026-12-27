@@ -67,7 +67,12 @@ jobs:
           fi
           (cd "$RUNNER_TEMP/xtool" && swift build -c release)
           git -C "$RUNNER_TEMP/xtool" rev-parse HEAD
-          echo "$RUNNER_TEMP/xtool/.build/release" >> "$GITHUB_PATH"
+          XTOOL_BIN="$RUNNER_TEMP/xtool/.build/release/xtool"
+          if [ ! -x "$XTOOL_BIN" ]; then
+            echo "xtool executable was not produced at $XTOOL_BIN"
+            find "$RUNNER_TEMP/xtool/.build" -maxdepth 4 -type f -name xtool -print
+            exit 1
+          fi
           DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')"
           if [ -z "$DEVICE_UDID" ]; then
             echo "No available iPhone simulator was found."
@@ -77,7 +82,7 @@ jobs:
             xcrun simctl boot "$DEVICE_UDID"
           fi
           xcrun simctl bootstatus "$DEVICE_UDID" -b
-          xtool dev run --simulator
+          "$XTOOL_BIN" dev run --simulator
           xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
           sleep 5
           xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-simulator.png"
