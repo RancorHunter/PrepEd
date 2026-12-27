@@ -111,87 +111,82 @@ public final class AccountService: ObservableObject {
 
     /// Syncs one certification slice while preserving other certifications in the
     /// same user_progress payload. RLS remains the server-side ownership boundary.
-    public func syncProgressState(_ progress: [String: Any]) async throws {
+    public func syncProgressState(
+        _ progress: [String: Any],
+        expectedAccountID: String? = nil
+    ) async throws {
+        guard let expectedID = expectedAccountID ?? account?.id else {
+            throw AccountError.notSignedIn
+        }
+        let encodedProgress = try JSONSerialization.data(withJSONObject: progress)
+        let previous = progressSyncTail
+        let operation = Task { @MainActor in
+            await previous?.value
+            let payload = try JSONSerialization.jsonObject(with: encodedProgress) as? [String: Any] ?? [:]
+            try await self.performProgressSync(payload, expectedAccountID: expectedID)
+        }
+        progressSyncTail = Task { @MainActor in
+            _ = try? await operation.value
+        }
+        try await operation.value
+    }
+
+    private func performProgressSync(
+        _ progress: [String: Any],
+        expectedAccountID: String
+    ) async throws {
         let auth = try await validAuth()
-        let userID = auth.account.id
-        var read = URLComponents(url: projectURL.appending(path: "rest/v1/user_progress"), resolvingAgainstBaseURL: false)!
-        read.queryItems = [
+        guard auth.account.id == expectedAccountID else {
+            throw AccountError.notSignedIn
+        }
+        let url = projectURL.appending(path: "rest/v1/user_progress")
+        var get = URLRequest(url: url.appending(queryItems: [
             URLQueryItem(name: "select", value: "payload"),
-            URLQueryItem(name: "user_id", value: "eq.\(userID)")
-        ]
-        var get = URLRequest(url: read.url!)
-        get.httpMethod = "GET"
+            URLQueryItem(name: "user_id", value: "eq.\(auth.account.id)")
+        ]))
         get.setValue(publishableKey, forHTTPHeaderField: "apikey")
         get.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
-        let (existingData, existingResponse) = try await URLSession.shared.data(for: get)
-        guard let existingHTTP = existingResponse as? HTTPURLResponse,
-              (200..<300).contains(existingHTTP.statusCode) else {
-            throw Self.serverError(existingData, fallback: "Could not load cloud progress.")
-        }
-        let rows = (try? JSONSerialization.jsonObject(with: existingData)) as? [[String: Any]]
-        var payload = rows?.first?["payload"] as? [String: Any] ?? [:]
+        let (data, _) = try await URLSession.shared.data(for: get)
+        let rows = try JSONSerialization.jsonObject(with: data) as? [[String: Any]] ?? []
+        var payload = rows.first?["payload"] as? [String: Any] ?? [:]
         for (key, value) in progress {
-            if key.contains(":progress:"),
-               let incoming = value as? [String: Any],
-               let incomingAttempts = incoming["attempts"] as? [[String: Any]],
-               let existing = payload[key] as? [String: Any],
-               let existingAttempts = existing["attempts"] as? [[String: Any]] {
-                var merged = [String: [String: Any]]()
-                for attempt in existingAttempts + incomingAttempts {
-                    let identity = [
-                        attempt["questionId"] as? String ?? "",
-                        attempt["attemptedAt"] as? String ?? "",
-                        attempt["selectedOptionId"] as? String ?? ""
-                    ].joined(separator: "|")
-                    merged[identity] = attempt
+            if let incoming = value as? [String: Any],
+               let existing = payload[key] as? [String: Any] {
+                var merged = existing
+                if let oldAttempts = existing["attempts"] as? [[String: Any]],
+                   let newAttempts = incoming["attempts"] as? [[String: Any]] {
+                    var byIdentity: [String: [String: Any]] = [:]
+                    for attempt in oldAttempts + newAttempts {
+                        let identity = [
+                            attempt["questionId"] as? String ?? "",
+                            attempt["attemptedAt"] as? String ?? "",
+                            attempt["selectedOptionId"] as? String ?? ""
+                        ].joined(separator: "|")
+                        byIdentity[identity] = attempt
+                    }
+                    merged["attempts"] = Array(byIdentity.values)
                 }
-                let ordered = merged.values.sorted {
-                    ($0["attemptedAt"] as? String ?? "") < ($1["attemptedAt"] as? String ?? "")
-                }
-                payload[key] = ["attempts": ordered]
+                payload[key] = merged.merging(incoming) { _, new in new }
             } else {
                 payload[key] = value
             }
         }
-
-        var write = URLRequest(url: projectURL.appending(path: "rest/v1/user_progress?on_conflict=user_id"))
-        write.httpMethod = "POST"
-        write.setValue(publishableKey, forHTTPHeaderField: "apikey")
-        write.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
-        write.setValue("application/json", forHTTPHeaderField: "Content-Type")
-        write.setValue("resolution=merge-duplicates,return=minimal", forHTTPHeaderField: "Prefer")
-        write.httpBody = try JSONSerialization.data(withJSONObject: ["user_id": userID, "payload": payload])
-        let (writeData, writeResponse) = try await URLSession.shared.data(for: write)
-        guard let writeHTTP = writeResponse as? HTTPURLResponse,
-              (200..<300).contains(writeHTTP.statusCode) else {
-            throw Self.serverError(writeData, fallback: "Could not save cloud progress.")
-        }
-    }
-
-    private func authenticate(email: String, password: String) async throws {
-        isBusy = true
-        defer { isBusy = false }
-        var request = URLRequest(url: projectURL.appending(path: "auth/v1/token").appending(queryItems: [URLQueryItem(name: "grant_type", value: "password")]))
-        request.httpMethod = "POST"
-        request.setValue(publishableKey, forHTTPHeaderField: "apikey")
-        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
-        request.httpBody = try JSONSerialization.data(withJSONObject: ["email": email, "password": password])
-        let (data, response) = try await URLSession.shared.data(for: request)
+        var post = URLRequest(url: url.appending(queryItems: [
+            URLQueryItem(name: "on_conflict", value: "user_id")
+        ]))
+        post.httpMethod = "POST"
+        post.setValue(publishableKey, forHTTPHeaderField: "apikey")
+        post.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
+        post.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        post.setValue("resolution=merge-duplicates,return=minimal", forHTTPHeaderField: "Prefer")
+        post.httpBody = try JSONSerialization.data(withJSONObject: [
+            "user_id": auth.account.id,
+            "payload": payload
+        ])
+        let (_, response) = try await URLSession.shared.data(for: post)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-            throw Self.serverError(data, fallback: "Sign-in failed. Check your username and password.")
+            throw AccountError.serverRejected
         }
-        let decoded = try JSONDecoder().decode(AuthResponse.self, from: data)
-        let username = decoded.user.app_metadata?.username ?? decoded.user.user_metadata?.username ?? String(email.split(separator: "@").first ?? "Learner")
-        let account = PrepEdAccount(id: decoded.user.id, username: username)
-        let auth = StoredAuth(
-            accessToken: decoded.access_token,
-            refreshToken: decoded.refresh_token,
-            expiresAt: Date().addingTimeInterval(TimeInterval(decoded.expires_in - 60)),
-            account: account
-        )
-        storedAuth = auth
-        self.account = account
-        try Self.writeKeychain(auth, service: keychainService)
     }
 
     private func validAuth() async throws -> StoredAuth {
