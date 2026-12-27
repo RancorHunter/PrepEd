@@ -31,7 +31,7 @@ The source inventory script now checks real-bank exam feasibility as well as str
 - FNP-C: the 135 scored-item domain and age-group marginals can be filled from the current eligible bank; the 958-question residual pool is sufficient for 15 simulated pretest items.
 - FNP-BC: every published domain quota can be filled; the residual eligible pool is sufficient for 25 simulated pretest items.
 - CCRN Adult: every 125-item scored domain quota can be filled from the 600-question internal preview; the residual pool is sufficient for 25 simulated pretest items.
-- CMC: 75 scored items use the published domain weights (16 cardiovascular, 16 non-cardiovascular, 33 therapeutic interventions, 10 monitoring/diagnostics); the residual pool is sufficient for 15 simulated pretest items.
+- CMC: the blueprint is the AACN test plan effective November 19, 2026. Its published weights are 21% / 21% / 44% / 14%; 75 scored items allocate 16 cardiovascular, 16 non-cardiovascular, 33 therapeutic interventions, and 10 monitoring/diagnostics. The residual pool is sufficient for 15 simulated pretest items. The inventory script also checks presence of key revised topics including SCAD, cardiac arrest/post-ROSC, dyslipidemia, delirium, cardiac MRI/CT, oxygen delivery, cardiac rehabilitation, digoxin levels, and transcatheter interventions.
 - Barkley: all 15 subject pools are represented; a 100-question proportional mock exam is feasible.
 
 CMC's 23 source batches use mixed top-level JSON shapes (arrays and wrapped question objects). The native repository adapter and its tests handle both. Three CMC items use grouped distractor explanations; the native decoder expands those groups to the applicable option IDs.
