@@ -32,6 +32,27 @@ final class ContentRepositoryTests: XCTestCase {
         XCTAssertEqual(restored.map(\.id), ["FNP-TEST-001"])
     }
 
+    func testCMCLoaderAcceptsMixedArrayAndWrappedBatchFiles() async throws {
+        let baseURL = URL(string: "https://cmc-\(UUID().uuidString).test")!
+        StubURLProtocol.handler = { request in
+            let batch = Int((request.url?.lastPathComponent ?? "batch-000.json")
+                .replacingOccurrences(of: "batch-", with: "")
+                .replacingOccurrences(of: ".json", with: "")) ?? 0
+            let id = String(format: "CMC-%04d", batch)
+            let question = self.cmcQuestion(id: id)
+            let body = batch.isMultiple(of: 2)
+                ? "[\(question)]"
+                : #"{"questions":[\#(question)]}"#
+            return (self.response(for: request), Data(body.utf8))
+        }
+        let repository = ContentRepository(
+            baseURL: baseURL, internalPreviewBaseURL: nil, session: Self.session()
+        )
+        let questions = try await repository.loadQuestions(for: .cmc)
+        XCTAssertEqual(questions.count, 23)
+        XCTAssertEqual(Set(questions.map(\.id)).count, 23)
+    }
+
     func testCCRNLoadsOnlyFromTheConfiguredInternalPreviewHost() async throws {
         let productionURL = URL(string: "https://production-\(UUID().uuidString).test")!
         let previewURL = URL(string: "https://preview-\(UUID().uuidString).test")!
@@ -110,6 +131,29 @@ final class ContentRepositoryTests: XCTestCase {
           "rationale":"Because",
           "examMappings":{"aanpcbFnpC":{"eligible":true,"practiceDomain":"assess"}},
           "reviewStatus":"clinically_reviewed"
+        }
+        """
+    }
+
+    private func cmcQuestion(id: String) -> String {
+        let domains = [
+            "I. Cardiovascular Conditions",
+            "II. Non-Cardiovascular Conditions",
+            "III. Therapeutic Interventions",
+            "IV. Monitoring and Diagnostics"
+        ]
+        let domain = domains[(Int(id.suffix(4)) ?? 1) % domains.count]
+        return """
+        {
+          "id":"\(id)",
+          "domain":"\(domain)",
+          "stem":"CMC fixture stem",
+          "options":{"A":"One","B":"Two","C":"Three","D":"Four"},
+          "correctAnswer":"A",
+          "rationale":"Because",
+          "distractorRationales":"B: Incorrect. C: Incorrect. D: Incorrect.",
+          "clinicalReviewStatus":"evidence_based_verified",
+          "references":[{"title":"Guideline"}]
         }
         """
     }
