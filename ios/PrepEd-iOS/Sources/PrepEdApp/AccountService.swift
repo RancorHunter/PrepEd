@@ -43,6 +43,7 @@ public final class AccountService: ObservableObject {
     private let publishableKey = "sb_publishable_j3MOq-JBIIYbl0z3ma_2Lw__bVXG6bh"
     private let keychainService = "com.preped.ios.account"
     private var storedAuth: StoredAuth?
+    private var progressSyncTail: Task<Void, Never>?
 
     private init() {
         storedAuth = Self.readKeychain(service: keychainService)
@@ -52,6 +53,51 @@ public final class AccountService: ObservableObject {
     public func signIn(username: String, password: String) async throws {
         let normalized = try Self.normalize(username)
         try await authenticate(email: normalized + "@users.preped.invalid", password: password)
+    }
+
+    private func authenticate(email: String, password: String) async throws {
+        isBusy = true
+        lastError = nil
+        defer { isBusy = false }
+
+        var request = URLRequest(
+            url: projectURL.appending(path: "auth/v1/token").appending(queryItems: [
+                URLQueryItem(name: "grant_type", value: "password")
+            ])
+        )
+        request.httpMethod = "POST"
+        request.setValue(publishableKey, forHTTPHeaderField: "apikey")
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONSerialization.data(withJSONObject: [
+            "email": email,
+            "password": password
+        ])
+
+        do {
+            let (data, response) = try await URLSession.shared.data(for: request)
+            guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+                throw Self.serverError(data, fallback: "Sign-in failed. Check your username and password.")
+            }
+            let decoded = try JSONDecoder().decode(AuthResponse.self, from: data)
+            let username = decoded.user.app_metadata?.username
+                ?? decoded.user.user_metadata?.username
+                ?? email.components(separatedBy: "@").first
+                ?? "Learner"
+            let newAccount = PrepEdAccount(id: decoded.user.id, username: username)
+            let newAuth = StoredAuth(
+                accessToken: decoded.access_token,
+                refreshToken: decoded.refresh_token,
+                expiresAt: Date().addingTimeInterval(TimeInterval(max(0, decoded.expires_in - 60))),
+                account: newAccount
+            )
+            try Self.writeKeychain(newAuth, service: keychainService)
+            storedAuth = newAuth
+            account = newAccount
+            lastError = nil
+        } catch {
+            lastError = error.localizedDescription
+            throw error
+        }
     }
 
     public func register(username: String, password: String) async throws {
@@ -146,7 +192,10 @@ public final class AccountService: ObservableObject {
         ]))
         get.setValue(publishableKey, forHTTPHeaderField: "apikey")
         get.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
-        let (data, _) = try await URLSession.shared.data(for: get)
+        let (data, getResponse) = try await URLSession.shared.data(for: get)
+        guard let getHTTP = getResponse as? HTTPURLResponse, (200..<300).contains(getHTTP.statusCode) else {
+            throw Self.serverError(data, fallback: "Could not load cloud progress before syncing.")
+        }
         let rows = try JSONSerialization.jsonObject(with: data) as? [[String: Any]] ?? []
         let existingPayload = rows.first?["payload"] as? [String: Any] ?? [:]
         let existingData = try JSONSerialization.data(withJSONObject: existingPayload)
@@ -164,9 +213,9 @@ public final class AccountService: ObservableObject {
             "user_id": auth.account.id,
             "payload": payload
         ])
-        let (_, response) = try await URLSession.shared.data(for: post)
+        let (responseData, response) = try await URLSession.shared.data(for: post)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-            throw AccountError.serverRejected
+            throw Self.serverError(responseData, fallback: "Could not save cloud progress.")
         }
     }
 
