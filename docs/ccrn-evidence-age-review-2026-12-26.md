@@ -176,3 +176,36 @@ The ledger was reconciled against the 600-question runtime bank at the reference
 - **ATA thyroid guidance:** The official ATA index continues to list the 2014 hypothyroidism and 2016 hyperthyroidism guidelines; retain for the specific adult thyroid claims while checking the ATA index periodically.
 
 The ledger remains synchronized to the 600-item bank. This inventory closes the accounting gap for older CCRN references, but it does not turn draft question status into learner-release approval. The bank remains draft pending final integrated validation and owner release decision.
+
+
+## Final publisher-status reconciliation — 2026-12-27
+
+This section supersedes the earlier source-watchlist dispositions where noted.
+
+### KDIGO AKI/AKD
+
+The official KDIGO page still presents the AKI/AKD update as a public-review draft and continues to list the published 2012 AKI guideline. The draft is titled the KDIGO 2027 AKI/AKD Guideline and remains non-final. Retain the published 2012 guideline only for foundational claims; do not apply draft-only recommendations as finalized standards. Recheck the 15 AKI-related question references when KDIGO publishes the final guideline. Official status: https://kdigo.org/guidelines/acute-kidney-injury/.
+
+### HAP/VAP
+
+IDSA's publisher page explicitly marks the ATS/IDSA 2016 adult HAP/VAP diagnosis-and-treatment guideline CURRENT. IDSA's guideline-development list now schedules a replacement for Diagnosis and Management of HAP/VAP in 2027 Q4; no final replacement is published as of this review. The 2022 SHEA/IDSA/APIC prevention compendium remains a distinct prevention source and does not replace the 2016 treatment guideline. Continue monitoring the 2027 development milestone. Official pages: https://www.idsociety.org/practice-guideline/hap_vap/ and https://www.idsociety.org/guideline-highlights.
+
+### Severe TBI
+
+The Brain Trauma Foundation page marks the fourth-edition adult severe-TBI guideline CURRENT. The BTF current-guideline index also lists the 2020 update to decompressive-craniectomy recommendations. No fifth-edition adult severe-TBI guideline is listed as published. Retain the fourth edition plus the 2020 focused update, and monitor BTF's guideline-development announcements. Official page: https://braintrauma.org/coma/guidelines/severe-tbi.
+
+### Community-acquired pneumonia
+
+The 2026 ATS adult CAP guideline is now published and is the current ATS guideline update for the topics it addresses. IDSA published a statement explaining it did not endorse specific 2026 ATS recommendations involving empiric antibiotics for viral-positive CAP. CCRN-ADULT-0095 tests sepsis recognition and perfusion-guided shock management rather than that disputed outpatient/non-severe viral-positive antibiotic decision; its 2026 ATS CAP citation is retained for pneumonia context and the 2026 Surviving Sepsis Campaign guideline is the primary source for sepsis treatment. The older 2019 ATS/IDSA citation was removed from this item as redundant. ATS source: https://doi.org/10.1164/rccm.202507-1692ST; IDSA statement: https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults.
+
+### Catheter-related bloodstream infection
+
+IDSA's publisher page now explicitly labels the 2009 intravascular catheter-related infection guideline ARCHIVED and states that it is being updated. It was removed from CCRN-ADULT-0209. The item now cites the KDOQI 2019 vascular-access update (published in 2020), which directly addresses hemodialysis CVC infection, cultures before empiric therapy, and individualized catheter management, plus current CDC dialysis bloodstream-infection prevention guidance. The question stem now specifies cultures from the catheter hub and dialysis circuit. Sources: https://www.idsociety.org/practice-guideline/iv-catheter/; https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf; https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html.
+
+### Thyroid emergencies
+
+The 2026 joint consensus statements specifically address thyroid storm (DOI 10.1530/ETJ-26-0043) and myxedema coma (DOI 10.1530/ETJ-26-0044). The 2016 thyroid-storm source in CCRN-ADULT-0254 and the 2014 general ATA hypothyroidism sources in CCRN-ADULT-0199 and 0255 were replaced with these more directly applicable 2026 consensus statements. The 2014 general hypothyroidism guideline is not represented as the current myxedema-coma emergency guideline.
+
+### Reconciled inventory
+
+The runtime bank was independently recounted after the source corrections: **741 reference instances; 336 distinct URLs; 134 pre-2022 instances; 77 pre-2020 instances**. The previous ledger values (733 instances and 338 URLs) were undercounts and are superseded by the direct runtime-bank recount. The 15 KDIGO AKI references remain on the conditional recheck list pending the final KDIGO publication; this is an external publication dependency, not an unverified current-source claim. The four HAP/VAP items retain the currently designated IDSA treatment guideline pending the 2027 Q4 replacement milestone; the five severe-TBI items retain BTF's currently designated guideline plus the focused 2020 update.
