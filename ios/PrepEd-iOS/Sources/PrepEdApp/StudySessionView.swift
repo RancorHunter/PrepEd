@@ -81,8 +81,10 @@ struct StudySessionView: View {
         }
         .background(Color(red: 0.055, green: 0.075, blue: 0.095).ignoresSafeArea())
         .navigationTitle(certification.shortName)
+        #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
         .toolbarColorScheme(.dark, for: .navigationBar)
+        #endif
         .task(id: account.account?.id) { await restoreProgress() }
         .task(id: startedAt) {
             guard let startedAt, let mode = selectedMode,
