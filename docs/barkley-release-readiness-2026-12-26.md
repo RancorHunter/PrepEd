@@ -311,3 +311,8 @@ Removed the stale undated-register row for BARKLEY-0246's AAO EyeNet article aft
 - **BARKLEY-0422:** FDA systemic fluoroquinolone safety communication dated July 26, 2016; added July 10, 2018 FDA class warning communication and removed undated generic class index.
 - **BARKLEY-0461:** FDA montelukast boxed-warning page displays Drug Safety Communication date March 4, 2020; citation dated.
 - Current inventory: **553 questions; 782 references; 197 pre-2022 instances across 159 locators; 172 undated instances across 171 locators**. Release remains **HOLD**.
+
+
+### FDA inventory correction — 2026-12-27
+
+Both prior undated BARKLEY-0422 references were replaced by dated FDA communications (July 26, 2016 and July 10, 2018); the latter now uses FDA's archived URL ucm611032.htm. Corrected inventory: **553 questions; 782 references; 198 pre-2022 instances across 160 locators; 171 undated instances across 170 locators**.
