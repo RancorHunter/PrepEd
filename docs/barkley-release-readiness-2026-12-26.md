@@ -558,3 +558,11 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Dated AASLD hemochromatosis guideline to July 2011 (with 2022 EASL as newer primary source), ACR Acute Hip Pain 2024 Update to May 2025 publication, and AAO EyeWiki Orbital Cellulitis to its August 12, 2026 update.
 - Updated audit, register, and regression tests. Inventory: **777 references; 220 pre-2022 instances across 182 locators; 56 undated instances across 55 locators**.
 - **Release remains HOLD** pending the remaining source checks and newest-head CI.
+
+
+## Publisher verification continuation — elder abuse, E/M coding, and nursing theory — 2026-12-27
+
+- Dated NCEA elder-abuse page to March 25, 2025 and AMA 2023 office/outpatient E/M guidance to its January 1, 2023 effective date.
+- Replaced inaccessible undated StatPearls Orem entry with a peer-reviewed 2021 SAGE Open Nursing theory update.
+- Updated audit, register, and regression tests. Inventory: **777 references; 221 pre-2022 instances; 53 undated instances across 52 locators**.
+- **Release remains HOLD** pending the remaining source queue and exact-head CI.
