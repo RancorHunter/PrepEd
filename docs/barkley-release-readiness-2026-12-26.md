@@ -1,16 +1,16 @@
 # Barkley Prep — Release Readiness Report
 
-**Assessment date:** 2026-12-26  
+**Assessment date:** 2026-12-27  
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `audit/barkley-subject-classification`  
 **Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
-**Current branch head at report creation:** `1b63457c20da04187eb4d69f83cb6d0a7d9afec2`  
+**Current branch head:** see the live SHA on [PR #22](https://github.com/RancorHunter/PrepEd/pull/22); this report is updated on the same development branch.  
 **Question bank:** `data/barkley/batches/batch-01.json` through `batch-13.json`  
 **Audit register:** `data/barkley/clinical-review/audit-register.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete, and all identified pre-2022 reference instances have a documented disposition. The latest completed integrated CI run passed on an earlier commit, but the current branch head contains later evidence/reference and documentation changes and has not received a new full CI run. Several older references are explicitly retained as foundational/last-published sources and remain on the source-currentness watchlist. Do not release until the newest-head CI and remaining source-currentness checks are closed.
+**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete, and all identified pre-2022 reference instances have a documented disposition. The latest integrated CI run passed on the previous source-data head; this continuation corrects two stale CMS manual citations, updates the undated register, and adds regression coverage, so a new full CI run is required before this report can be treated as final. Remaining undated sources and older-guideline lifecycle items also remain on the watchlist.
 
 No merge, deployment, or protected-branch modification was performed. PR #22 remains draft and unmerged.
 
@@ -412,3 +412,23 @@ Independent comparison of all 553 batch references against the undated-reference
 - Endotext diabetes-insipidus diagnostic testing PDF updated November 21, 2025.
 - DailyMed Zepbound label updated December 17, 2026.
 - Current inventory: **787 references; 201 pre-2022 instances across 164 locators; 125 undated instances across 124 locators**. Release remains **HOLD**.
+
+
+## Continuation status — 2026-12-27
+
+### Reconciled inventory and source dispositions
+
+- **553 questions; 785 reference instances; 201 pre-2022 instances; 124 undated instances across 123 unique source locators.** The exact undated register has 124 entries and matches the current question references; no missing or stale entries remain.
+- AAP 2011 simple febrile-seizure CPG is treated as expired under AAP's five-year policy; the 2024 systematic review remains the current synthesis supporting the definition and routine-testing principle.
+- AAN essential-tremor guideline: CMS LCD L39591 says reaffirmed 2022; direct AAN status confirmation remains pending.
+- ACOG PB183 received a focused 2025 update for nonsurgical hemorrhage-control devices, not a wholesale replacement; PB183 is no longer cited by BARKLEY-0138.
+- BARKLEY-0524 now relies only on the current CMS APRN page (last modified May 13, 2026). CMS Claims Processing Manual section 120 was reviewed and removed because its section-level revision date is February 7, 2013.
+- BARKLEY-0525 now relies only on the direct CMS Incident To Services & Supplies page. Its child page has no displayed date; the parent hub was last modified May 13, 2026. The older manual section 30.6.4 (Rev. 1, October 1, 2003) was removed as stale.
+
+### Latest completed integrated CI before this source-correction commit
+
+- Barkley run **52075488207**, head `308791fa4d11a3b574dcefeae8312fec196525e6`: **199 tests passed, 0 failed, 0 skipped**.
+- Question-bank/reference/unit checks, live Supabase auth smoke (no accounts created), real-browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke all passed.
+- WCAG 2.1 AA automated audit: six views tested locally and six views tested against production; **0 violations in all 12 view/environment checks**.
+- Production-hosted acceptance smoke passed for AANPCB FNP-C, ANCC FNP-BC, CMC, Barkley, and mobile layout. The separate wait-for-live-production and production-browser-smoke steps were skipped; the production-hosted acceptance step itself passed.
+- The source correction and new regression tests in this continuation require a new newest-head run; the prior run is not represented as validating those later changes.
