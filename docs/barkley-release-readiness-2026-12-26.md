@@ -489,3 +489,11 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Inventory: **785 references; 213 pre-2022 instances across 175 locators; 86 undated instances across 85 locators**.
 - Added a regression test for the three source dates and exact inventory reconciliation. A full newest-head CI run remains required after these edits.
 - **Release remains HOLD.** Remaining publisher checks and question-to-reference claim alignment are still in progress; full newest-head browser/accessibility/cross-certification results are not yet established.
+
+
+## Publisher verification continuation — four StatPearls references — 2026-12-27
+
+- Verified publisher update dates and updated BARKLEY-0379 (August 12, 2024), BARKLEY-0446 (August 14, 2023), BARKLEY-0485 (November 30, 2025), and BARKLEY-0504 (July 4, 2023).
+- Four undated instances removed; no clinical content or answer keys changed. Added regression coverage.
+- Inventory: **785 references; 213 pre-2022 instances; 82 undated instances across 81 locators**. The BARKLEY-0530 Orem theory source remains in the undated queue.
+- Newest-head integrated CI is required after these changes. **Release remains HOLD** pending full remaining source review, claim alignment, and exact-head integrated testing.
