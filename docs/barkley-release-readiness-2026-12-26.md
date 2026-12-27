@@ -391,3 +391,15 @@ Directly checked four AHA publisher pages for PDA, ASD, coarctation, and angina.
 ## Undated-reference register reconciliation — 2026-12-27
 
 Independent comparison of all 553 batch references against the undated-reference instance register found one stale record for the replaced BARKLEY-0525 Chapter 15 manual URL. Removed it. Reconciled source inventory: **787 reference instances; 203 pre-2022; 128 undated instances across 127 locators**. No missing undated citations remain in the current batch/register comparison. Release remains **HOLD** pending remaining publisher checks, full-bank semantic/evidence closure, and complete newest-head browser/accessibility validation.
+
+
+## Supersession and lifecycle review — 2026-12-27
+
+- Corrected BARKLEY-0036's DOI/title to the 2024 multisociety HCM guideline.
+- Replaced the unreaffirmed 2013 AAP AOM CPG in BARKLEY-0167/0168 with the 2025 AAP Pediatrics in Review clinical article; the old CPG is not represented as current.
+- Bell's palsy 2013 AAO-HNS CPG remains the last published guideline; the 2026 update/research-needs page is not a replacement.
+- AAP visual-system report 2016 reaffirmed February 2022, still within its review cycle.
+- KDIGO 2021 glomerular guideline is being updated chapter by chapter; 2024/2025 disease-specific replacements do not cover these adult/general GN question objectives.
+- ACOG IPV Committee Opinion 518 reaffirmed 2022; 2025 USPSTF is primary for screening.
+- 2025 ACS guideline is current for management; q0042's 2018 Universal Definition remains appropriate for ECG territory localization.
+- Current inventory: **787 references; 200 pre-2022 instances across 163 locators; 128 undated instances across 127 locators**. Release remains **HOLD**.
