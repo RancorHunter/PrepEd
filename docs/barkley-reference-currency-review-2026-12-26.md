@@ -847,3 +847,14 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0536 — research ethics:** dated the Belmont Report to its HHS publisher date, April 18, 1979. Retained as a foundational ethics document, not represented as a modern clinical guideline.
 - Removed four dated HHS source instances from the undated register. These remain counted as pre-2022 references because the underlying regulations/report were published before 2022.
 - Reconciled inventory: **553 questions; 785 reference instances; 208 pre-2022 instances across 170 source locators; 101 undated instances across 100 unique source locators**.
+
+### Publisher verification — AAP, NCCIH, AASLD, SAMHSA, and eCFR (December 27, 2026)
+
+- **BARKLEY-0320 — anticipatory guidance:** replaced the undated Bright Futures program page with the AAP 2025 Periodicity Schedule, last updated February 7, 2025.
+- **BARKLEY-0419 — garlic/ginkgo with warfarin:** NCCIH Garlic and Ginkgo pages both show last updated February 2025.
+- **BARKLEY-0423 — acetaminophen in cirrhosis:** dated the AASLD Palliative Care guidance to first publication February 1, 2022 (within AASLD's five-year active window). Corrected a DOI mismatch: 10.1002/hep.32198 resolved to an unrelated menopausal hormone therapy/biliary cancer article; replaced it with the correct AASLD-associated Pain Management in Patients With Cirrhosis review, DOI 10.1002/cld.711, first published July 26, 2018.
+- **BARKLEY-0430 — motivational interviewing/OARS:** SAMHSA TIP 35 published October 2019; SAMHSA resource page last updated March 10, 2026.
+- **BARKLEY-0431 — qualified interpreters:** eCFR 45 CFR §92.201 page checked directly; current through December 22, 2026.
+- **BARKLEY-0501 — orbital cellulitis:** removed the AAP 2013 sinusitis CPG as active support under AAP's five-year automatic-expiration policy (no reaffirmation located); replaced it with the AAP Red Book 2024–2027 Systems-Based Treatment Table, published April 2024, which directly includes orbital cellulitis.
+- Removed eight verified dated/obsolete instances from the undated register. The 2018 and 2019 sources remain included in the pre-2022 count; the AASLD 2022 guidance is not pre-2022.
+- Reconciled inventory: **553 questions; 785 reference instances; 210 pre-2022 instances across 172 source locators; 93 undated instances across 92 unique source locators**.
