@@ -372,9 +372,12 @@ struct StudySessionView: View {
                 } ?? []
                 available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
             case .buildYourOwn:
-                let focused = selectedBuildSubject == "All subjects"
+                let subjectFiltered = selectedBuildSubject == "All subjects"
                     ? allQuestions
                     : allQuestions.filter { $0.subjectID == selectedBuildSubject }
+                let focused = selectedConcept == "All concepts"
+                    ? subjectFiltered
+                    : subjectFiltered.filter { ($0.subtopic ?? $0.title) == selectedConcept }
                 available = Array(focused.shuffled().prefix(customQuestionCount))
             case .conceptQuiz:
                 let focused = selectedConcept == "All concepts"
