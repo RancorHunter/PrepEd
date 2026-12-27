@@ -171,13 +171,13 @@ try {
     console.log("ccrn-adult-direct-care: preview, navigation, feedback, switching, persistence, and default release guard passed");
   } else {
     await page.evaluate(() => localStorage.clear());
-    await page.goto(baseUrl + "/fnp.html?certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
+    await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
     await page.waitForFunction(() => {
       const count = document.querySelector("#bankCount")?.textContent?.trim();
-      return Boolean(count);
+      return Boolean(count && count !== "—");
     }, null, { timeout: 30000 });
     assert.notEqual(await page.locator("#bankCount").textContent().then(value => value.trim()), "600",
-      "unreleased CCRN draft questions are not exposed through the normal production route");
+      "the preview=drafts query cannot expose unreleased CCRN questions on the production host");
     console.log("ccrn-adult-direct-care: normal production route does not expose the 600-question draft bank");
   }
 
