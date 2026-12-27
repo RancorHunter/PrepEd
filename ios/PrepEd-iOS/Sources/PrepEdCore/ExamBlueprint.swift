@@ -80,7 +80,7 @@ public struct ExamBlueprint: Equatable, Sendable {
     }
 }
 
-public struct MockExamSelection: Equatable, Sendable {
+public struct MockExamSelection: Sendable {
     public let orderedQuestions: [PrepQuestion]
     public let scoredQuestionIDs: Set<String>
     public let durationMinutes: Int
@@ -190,7 +190,7 @@ public enum MockExamBuilder {
             let count = Int(exact.rounded(.down))
             return (subject, count, exact - Double(count), index)
         }
-        var remaining = totalItems - allocations.reduce(0) { $0 + $1.count }
+        let remaining = totalItems - allocations.reduce(0) { $0 + $1.count }
         for item in allocations.sorted(by: {
             $0.remainder == $1.remainder ? $0.index < $1.index : $0.remainder > $1.remainder
         }).prefix(remaining) {
@@ -278,7 +278,7 @@ public enum MockExamBuilder {
         for (index, domain) in domains.enumerated() {
             addEdge(source, domainStart + index, blueprint.domains[index].scoredItems)
         }
-        for (d, domain) in domains.enumerated() {
+        for (d, _) in domains.enumerated() {
             for (a, age) in ages.enumerated() {
                 let key = "\(domain)::\(age)"
                 let node = domainStart + d
@@ -286,7 +286,7 @@ public enum MockExamBuilder {
                 addEdge(node, ageStart + a, pools[key]?.count ?? 0)
             }
         }
-        for (index, age) in ages.enumerated() {
+        for index in ages.indices {
             addEdge(ageStart + index, sink, blueprint.ageGroups[index].scoredItems)
         }
 
