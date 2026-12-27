@@ -964,3 +964,12 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0501 — orbital cellulitis:** AAO EyeWiki Orbital Cellulitis entry is marked Up to Date August 12, 2026 and directly covers proptosis, chemosis, painful/restricted extraocular movements, visual changes, urgent assessment, and CT.
 - Updated the audit, undated register, and regression tests.
 - Reconciled inventory: **553 questions; 777 references; 220 pre-2022 instances across 182 locators (201 citation strings, 197 questions); 56 undated instances across 55 unique locators**.
+
+
+## Publisher verification continuation — elder abuse, E/M coding, and nursing theory (2026-12-27)
+
+- **BARKLEY-0516 — elder abuse:** NCEA What Is Elder Abuse? page displays Last Modified March 25, 2025; it supports the definition and categories of abuse and neglect. The separate 2025 USPSTF I statement applies to routine screening of asymptomatic people, not evaluation when abuse is suspected.
+- **BARKLEY-0519 — office/outpatient E/M coding:** AMA's official 2023 CPT Office/Outpatient E/M Descriptors and Guidelines are effective January 1, 2023; they support selecting visit levels using medical decision making or total time. The CMS May 2026 MLN source remains the current Medicare companion.
+- **BARKLEY-0530 — Orem self-care deficit theory:** replaced the inaccessible/undated StatPearls entry with Yip's peer-reviewed SAGE Open Nursing practice update, published online April 20, 2021 (DOI 10.1177/23779608211011993), which directly explains Orem's theory and advanced-practice application.
+- Updated audit, undated register, and regression tests.
+- Reconciled inventory: **553 questions; 777 references; 221 pre-2022 instances across 183 locators (202 citation strings, 198 questions); 53 undated instances across 52 unique locators**.
