@@ -244,22 +244,20 @@ struct StudySessionView: View {
                     Text(errorMessage).font(.footnote).foregroundStyle(.orange)
                 }
 
-                ForEach(Array(displayedOptions(for: question).enumerated()), id: \.element.id) { item in
-                    let option = item.element
-                    let displayID = ["A", "B", "C", "D"][item.offset]
+                ForEach(displayedOptions(for: question)) { option in
                     Button {
                         guard !submitted else { return }
-                        selectedAnswer = option.id
+                        selectedAnswer = option.optionID
                     } label: {
                         HStack(alignment: .top, spacing: 12) {
-                            Text(displayID)
+                            Text(option.label)
                                 .font(.headline)
                                 .frame(width: 28, height: 28)
-                                .background(optionFill(option.id, question: question, mode: mode), in: Circle())
+                                .background(optionFill(option.optionID, question: question, mode: mode), in: Circle())
                             Text(option.text)
                                 .multilineTextAlignment(.leading)
                             Spacer(minLength: 0)
-                            if selectedAnswer == option.id {
+                            if selectedAnswer == option.optionID {
                                 Image(systemName: "checkmark.circle.fill")
                             }
                         }
@@ -267,11 +265,11 @@ struct StudySessionView: View {
                         .foregroundStyle(.white)
                         .padding(13)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(Color.white.opacity(selectedAnswer == option.id ? 0.14 : 0.06), in: RoundedRectangle(cornerRadius: 12))
-                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.id ? Color.cyan : Color.clear, lineWidth: 1))
+                        .background(Color.white.opacity(selectedAnswer == option.optionID ? 0.14 : 0.06), in: RoundedRectangle(cornerRadius: 12))
+                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.optionID ? Color.cyan : Color.clear, lineWidth: 1))
                     }
-                    .accessibilityLabel("Option \(displayID): \(option.text)")
-                    .accessibilityAddTraits(selectedAnswer == option.id ? .isSelected : [])
+                    .accessibilityLabel("Option \(option.label): \(option.text)")
+                    .accessibilityAddTraits(selectedAnswer == option.optionID ? .isSelected : [])
                     .buttonStyle(.plain)
                     .disabled(submitted)
                 }
@@ -355,15 +353,14 @@ struct StudySessionView: View {
         UserDefaults.standard.set(bookmarkedQuestionIDs.sorted(), forKey: bookmarkKey)
     }
 
-    private func displayedOptions(for question: PrepQuestion) -> [AnswerOption] {
+    private func displayedOptions(for question: PrepQuestion) -> [DisplayedAnswerOption] {
         let order = optionOrderByQuestion[question.id] ?? question.options.map(\.id)
-        return order.compactMap { optionID in question.options.first { $0.id == optionID } }
+        return AnswerOptionPresenter.present(question: question, optionOrder: order)
     }
 
     private func displayLabel(for optionID: String, question: PrepQuestion) -> String {
         let order = optionOrderByQuestion[question.id] ?? question.options.map(\.id)
-        guard let index = order.firstIndex(of: optionID), index < 4 else { return optionID }
-        return ["A", "B", "C", "D"][index]
+        return AnswerOptionPresenter.displayLabel(for: optionID, optionOrder: order)
     }
 
     private func optionFill(_ optionID: String, question: PrepQuestion, mode: StudyMode) -> Color {
