@@ -610,3 +610,10 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - The inaccessible ACOG PCOS FAQ was removed because the 2023 international evidence-based PCOS guideline directly supports the item.
 - The inaccessible AAD tinea capitis page was removed; the 2024–2027 AAP Red Book chapter remains.
 - No access-limited citation remains in the 42-instance undated register. Current source inventory: **773 references; 220 pre-2022; 42 undated across 39 locators**.
+
+
+### Additional older-guideline corrections — December 27, 2026
+
+- **BARKLEY-0171:** removed the 2014 AAP bronchiolitis CPG as an active authority because AAP CPGs automatically expire after five years unless reaffirmed/revised/retired and no reaffirmation notice was located. NICE NG9 (last updated August 9, 2021) now directly supports supportive management, no routine salbutamol/corticosteroids, and the oxygen threshold.
+- **BARKLEY-0323:** replaced the 2009 rotavirus MMWR with the CDC 2025 catch-up schedule, updated July 2, 2025 and currently identified by CDC as applicable following the March 16, 2026 court stay.
+- Pre-2022 references now total **219** across **181** source locators, **200** citation strings, and **196** questions.
