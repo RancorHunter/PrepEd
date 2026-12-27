@@ -437,7 +437,7 @@ Independent comparison of all 553 batch references against the undated-reference
 ## Final source-inventory reconciliation — 2026-12-27
 
 - eCFR §164.512(j) is dated by its current-through December 22, 2026 / last-amended December 18, 2026 metadata; it is not an undated source.
-- CMS incident-to page citation now carries the CMS parent-hub last-modified date May 13, 2026; removed the stale undated-register row.
+- CMS Incident To child page itself has no date and remains undated; its parent hub's May 13, 2026 date is recorded separately as a currentness cross-check.
 - Final recomputed inventory: **553 questions; 785 references; 201 pre-2022 instances across 164 locators; 124 undated instances across 123 locators**. Release remains **HOLD**.
 
 
@@ -446,3 +446,9 @@ Independent comparison of all 553 batch references against the undated-reference
 The latest all-bank recount supersedes earlier intermediate inventory snapshots in this append-only report: **553 questions; 785 reference instances; 201 pre-2022 instances; 124 undated instances across 123 unique source locators**. The undated register has 124 entries and matches the current batch citations. The CMS Incident To child page remains undated; the May 13, 2026 parent-hub date is retained only in the audit metadata.
 
 **Release remains HOLD.** The previous integrated CI run 52075488207 passed 199/199 tests, browser regression, cross-certification/storage-failure smoke, production-hosted acceptance smoke, and 12 accessibility view/environment checks with zero violations. This final source/register correction and associated regression-test update occurred after that run; newest-head CI must be completed before the release gate can be reconsidered. Production wait and separate production-browser-smoke steps were skipped, although the production-hosted acceptance smoke passed.
+
+
+## Febrile-seizure guideline disposition — 2026-12-27
+
+- The AAP 2011 simple febrile-seizure CPG is treated as historical/expired as an active CPG under the AAP five-year lifecycle policy; no reaffirmation was located.
+- The 2024 systematic review of international guidelines is the current synthesis used for the simple-seizure definition and routine-testing principle.
