@@ -28,13 +28,19 @@ public enum ContentRepositoryError: Error, LocalizedError, Sendable {
 public struct ContentRepository: Sendable {
     public let baseURL: URL
     public let internalPreviewBaseURL: URL?
+    private let session: URLSession
+    private let cache: ContentDiskCache
 
     public init(
         baseURL: URL = URL(string: "https://preped.onrender.com")!,
-        internalPreviewBaseURL: URL? = nil
+        internalPreviewBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/aacn-ccrn-adult-foundation"),
+        session: URLSession = .shared,
+        cache: ContentDiskCache = .shared
     ) {
         self.baseURL = baseURL
         self.internalPreviewBaseURL = internalPreviewBaseURL
+        self.session = session
+        self.cache = cache
     }
 
     public func loadQuestions(for certification: Certification) async throws -> [PrepQuestion] {
@@ -63,8 +69,9 @@ public struct ContentRepository: Sendable {
             // Production deliberately omits the CCRN draft asset. Preview must be
             // explicitly configured to point at a local/internal preview host.
             isPreview = true
-            questions = try await ContentRepository(baseURL: internalPreviewBaseURL)
-                .fetchArray(path: "data/ccrn/questions.json")
+            questions = try await ContentRepository(
+                baseURL: internalPreviewBaseURL, session: session, cache: cache
+            ).fetchArray(path: "data/ccrn/questions.json")
         }
 
         let eligible = questions.filter { $0.isEligible(for: certification, preview: isPreview) }
@@ -114,17 +121,17 @@ public struct ContentRepository: Sendable {
         var request = URLRequest(url: url)
         // Reuse previously downloaded immutable JSON when offline. URLCache stores
         // each source file independently so a partial batch download can recover.
-        request.cachePolicy = .returnCacheDataElseLoad
+        request.cachePolicy = .useProtocolCachePolicy
         request.timeoutInterval = 25
         do {
-            let (data, response) = try await URLSession.shared.data(for: request)
+            let (data, response) = try await session.data(for: request)
             guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
                 throw ContentRepositoryError.invalidResponse(path)
             }
-            await ContentDiskCache.shared.store(data, for: url)
+            await cache.store(data, for: url)
             return data
         } catch {
-            if let cached = await ContentDiskCache.shared.load(for: url) {
+            if let cached = await cache.load(for: url) {
                 return cached
             }
             throw error
