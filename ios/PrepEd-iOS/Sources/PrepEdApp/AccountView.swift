@@ -20,12 +20,18 @@ struct AccountView: View {
                 }
             } else {
                 Section(creatingAccount ? "Create a PrepEd account" : "Sign in") {
+                    #if os(iOS)
                     TextField("Username", text: $username)
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
                         .textContentType(.username)
+                    #else
+                    TextField("Username", text: $username)
+                    #endif
                     SecureField("Password", text: $password)
+                        #if os(iOS)
                         .textContentType(creatingAccount ? .newPassword : .password)
+                        #endif
                     Button(creatingAccount ? "Create account" : "Sign in") {
                         Task { await submit() }
                     }
