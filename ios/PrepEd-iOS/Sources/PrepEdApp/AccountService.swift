@@ -80,6 +80,28 @@ public final class AccountService: ObservableObject {
         Self.deleteKeychain(service: keychainService)
     }
 
+    /// Fetches only the signed-in user's certification slice from the shared
+    /// progress row. Row-level security enforces ownership on the server.
+    public func fetchCertificationProgress(certificationID: String) async throws -> [String: Any]? {
+        let auth = try await validAuth()
+        var components = URLComponents(url: projectURL.appending(path: "rest/v1/user_progress"), resolvingAgainstBaseURL: false)!
+        components.queryItems = [
+            URLQueryItem(name: "select", value: "payload"),
+            URLQueryItem(name: "user_id", value: "eq.\\(auth.account.id)")
+        ]
+        var request = URLRequest(url: components.url!)
+        request.httpMethod = "GET"
+        request.setValue(publishableKey, forHTTPHeaderField: "apikey")
+        request.setValue("Bearer \\(auth.accessToken)", forHTTPHeaderField: "Authorization")
+        let (data, response) = try await URLSession.shared.data(for: request)
+        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+            throw Self.serverError(data, fallback: "Could not load cloud progress.")
+        }
+        let rows = (try? JSONSerialization.jsonObject(with: data)) as? [[String: Any]]
+        let payload = rows?.first?["payload"] as? [String: Any]
+        return payload?[certificationID] as? [String: Any]
+    }
+
     /// Syncs one certification slice while preserving other certifications in the
     /// same user_progress payload. RLS remains the server-side ownership boundary.
     public func syncCertificationProgress(_ progress: [String: Any], certificationID: String) async throws {
