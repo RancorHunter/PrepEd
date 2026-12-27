@@ -911,3 +911,14 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 
 
 **Register-index reconciliation (December 27, 2026):** BARKLEY-0408 retains the ACAAI Eye Allergy citation as the single direct source after the irrelevant AAO PPP was removed. Its undated-register reference index was shifted from 1 to 0 to match the revised question array. The independent full-bank recount confirms **783 references; 216 pre-2022 instances across 178 locators (199 citation strings, 193 questions); 73 undated instances across 72 locators**. The register now matches every undated citation instance exactly.
+
+
+## Publisher verification and guideline lifecycle — SOAP, pediatric leukemia, lipid screening, ASA, and ANA (2026-12-27)
+
+- **BARKLEY-0435 — SOAP documentation:** NCBI Bookshelf StatPearls SOAP Notes displays Last Update August 28, 2023; it supports the assessment section as diagnostic synthesis/problem list.
+- **BARKLEY-0410 — childhood leukemia symptoms:** ACS page displays Last Revised July 22, 2025. Removed a duplicate citation to the older URL path; one current source remains.
+- **BARKLEY-0464 — universal lipid screening ages 9–11:** removed the 2012 NHLBI Integrated Pediatric Cardiovascular Guidelines as the primary source for this specific recommendation. The 2026 ACC/AHA multisociety dyslipidemia guideline directly recommends lipid-profile screening in children aged 9–11 years not previously tested; it is now the sole reference for this item.
+- **BARKLEY-0534 — p-value interpretation:** ASA's publisher PDF dates its Statement on Statistical Significance and P-Values to March 7, 2016; citation now records that date.
+- **BARKLEY-0537 — veracity and fidelity:** replaced the superseded 2015 ANA Code of Ethics with the official revised 2025 Code of Ethics for Nurses. The new edition edits the nine prior provisions and adds a tenth global provision; the scenario's truthfulness, integrity, trustworthiness, and commitment concepts remain aligned.
+- Updated the question-level audit, register, and regression tests. Removed the duplicate ACS citation and one superseded NHLBI citation; no answer keys or question wording changed.
+- Reconciled inventory: **553 questions; 781 reference instances; 217 pre-2022 instances across 179 locators (200 citation strings, 194 questions); 68 undated instances across 67 unique locators**.
