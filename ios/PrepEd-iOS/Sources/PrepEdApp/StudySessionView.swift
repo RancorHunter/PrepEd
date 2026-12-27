@@ -2,6 +2,7 @@ import SwiftUI
 import PrepEdCore
 
 struct StudySessionView: View {
+    @Environment(\.scenePhase) private var scenePhase
     let certification: Certification
 
     @ObservedObject private var account = AccountService.shared
@@ -72,6 +73,9 @@ struct StudySessionView: View {
             if selectedMode != nil { resetSession() }
             await restoreProgress()
             await preloadQuestions()
+        }
+        .onChange(of: scenePhase) { _, phase in
+            if phase == .active { saveProgress() }
         }
         .task(id: startedAt) {
             guard let startedAt, let mode = selectedMode,
