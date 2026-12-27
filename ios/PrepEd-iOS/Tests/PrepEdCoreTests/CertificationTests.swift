@@ -21,9 +21,9 @@ final class CertificationTests: XCTestCase {
         XCTAssertEqual(Certification.fnpC.sourceQuestionCount, Certification.fnpBC.sourceQuestionCount)
     }
 
-    func testDraftProductsAreNotMarkedAsProductionSources() {
+    func testOnlyCCRNRequiresHostGatedPreview() {
         XCTAssertEqual(Certification.ccrnAdult.contentStage, .internalPreview)
-        XCTAssertEqual(Certification.barkley.contentStage, .internalPreview)
+        XCTAssertEqual(Certification.barkley.contentStage, .standardSession)
     }
 
     func testSourceBankInventoryCounts() {
