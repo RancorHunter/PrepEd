@@ -294,6 +294,11 @@ test("Barkley undated-reference instance register matches the current question b
   assert.equal(register.undatedReferenceInstances, undated.length);
   assert.equal(register.records.length, undated.length);
   assert.equal(register.uniqueUndatedSourceLocators, new Set(register.records.map(item=>item.sourceLocator).filter(Boolean)).size);
+  const pre2022 = all.flatMap(q=>(q.references||[]).map(reference=>({questionId:q.questionId,reference,year:(reference.match(/\\b(?:19|20)\\d{2}\\b/)||[])[0]})).filter(item=>item.year&&Number(item.year)<2022));
+  assert.equal(register.pre2022ReferenceInstances, pre2022.length);
+  assert.equal(register.pre2022SourceLocators, new Set(pre2022.map(item=>(item.reference.match(/https?:\\/\\/\\S+/)||[])[0]?.replace(/[),.;]+$/,"")).filter(Boolean)).size);
+  assert.equal(register.pre2022UniqueCitationStrings, new Set(pre2022.map(item=>item.reference)).size);
+  assert.equal(register.pre2022Questions, new Set(pre2022.map(item=>item.questionId)).size);
   const questions = new Map(all.map(q=>[q.questionId,q]));
   for (const record of register.records) {
     const question = questions.get(record.questionId);
