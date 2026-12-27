@@ -44,3 +44,20 @@ test("Barkley expanded register preserves and reconciles all 553 individual revi
     assert.equal(q.reviewDisposition, Number(q.questionId.slice(-4)) <= 550 ? "CORRECTED" : "APPROVED");
   }
 });
+
+
+test("Barkley undated-reference register has individual completed date and claim-fit dispositions for all 42 instances", () => {
+  const register = read("../docs/barkley-undated-reference-instance-register-2026-12-26.json");
+  assert.equal(register.records.length, 42);
+  assert.equal(register.summary.dateChecksCompleted, 42);
+  assert.equal(register.summary.claimFitDispositionsCompleted, 42);
+  assert.equal(register.summary.unresolved, 0);
+  assert.equal(new Set(register.records.map(r => r.sourceLocator)).size, 39);
+  for (const record of register.records) {
+    assert.equal(record.dateVerifiedOn, "2026-12-27", record.questionId);
+    assert.ok(record.dateVerificationStatus, record.questionId + " missing date disposition");
+    assert.ok(record.claimFitStatus, record.questionId + " missing claim-fit disposition");
+    assert.ok(record.claimFitNote, record.questionId + " missing claim-fit note");
+    assert.ok(!/pending_source_date_verification|access_limited/.test(record.disposition + " " + record.verificationStatus), record.questionId + " remains unresolved");
+  }
+});
