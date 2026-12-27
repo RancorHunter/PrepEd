@@ -602,7 +602,7 @@ test("Barkley HHS HIPAA, Common Rule, and Belmont source dates reconcile with th
   assert.equal(register.pre2022ReferenceInstances,216);
   assert.equal(register.pre2022SourceLocators,178);
   assert.equal(register.pre2022UniqueCitationStrings,199);
-  assert.equal(register.pre2022Questions,194);
+  assert.equal(register.pre2022Questions,193);
   assert.equal(register.undatedReferenceInstances,73);
   assert.equal(register.uniqueUndatedSourceLocators,72);
   for(const url of [
@@ -633,7 +633,7 @@ test("Barkley AAP, NCCIH, AASLD, SAMHSA, and eCFR sources are dated and claim-al
   assert.equal(register.pre2022ReferenceInstances,216);
   assert.equal(register.pre2022SourceLocators,178);
   assert.equal(register.pre2022UniqueCitationStrings,199);
-  assert.equal(register.pre2022Questions,194);
+  assert.equal(register.pre2022Questions,193);
   assert.equal(register.undatedReferenceInstances,73);
   assert.equal(register.uniqueUndatedSourceLocators,72);
   const removed=[
@@ -685,7 +685,7 @@ test("Barkley ODS, Oxford CEBM, and child-welfare sources carry verified publica
   assert.equal(register.pre2022ReferenceInstances,216);
   assert.equal(register.pre2022SourceLocators,178);
   assert.equal(register.pre2022UniqueCitationStrings,199);
-  assert.equal(register.pre2022Questions,194);
+  assert.equal(register.pre2022Questions,193);
   for(const id of ["BARKLEY-0268","BARKLEY-0299","BARKLEY-0337"]) assert.ok(!register.records.some(r=>r.questionId===id));
 });
 
@@ -722,7 +722,8 @@ test("Barkley ABA burn-depth, NIH PJP prophylaxis, AAO allergy-source relevance,
   assert.equal(register.undatedReferenceInstances,73);
   assert.equal(register.uniqueUndatedSourceLocators,72);
   assert.equal(register.pre2022ReferenceInstances,216);
-  for(const id of ["BARKLEY-0403","BARKLEY-0408","BARKLEY-0412","BARKLEY-0480"]) assert.ok(!register.records.some(r=>r.questionId===id));
+  for(const id of ["BARKLEY-0403","BARKLEY-0412","BARKLEY-0480"]) assert.ok(!register.records.some(r=>r.questionId===id));
+  assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0408"&&r.referenceIndex===0));
 });
 
 
@@ -744,7 +745,7 @@ test("Barkley dizziness, ankylosing-spondylitis, stenosis, oral-cancer, and TMD 
   assert.equal(register.pre2022ReferenceInstances,216);
   assert.equal(register.pre2022SourceLocators,178);
   assert.equal(register.pre2022UniqueCitationStrings,199);
-  assert.equal(register.pre2022Questions,194);
+  assert.equal(register.pre2022Questions,193);
   for(const id of ["BARKLEY-0479","BARKLEY-0488","BARKLEY-0489","BARKLEY-0505","BARKLEY-0506"]) assert.ok(!register.records.some(r=>r.questionId===id));
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0513"));
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0515"));
