@@ -277,6 +277,11 @@ def validate_blueprint_feasibility(
 
 def validate_cmc_2026_topic_coverage(questions: list[dict], blueprint: dict) -> str:
     source = blueprint.get("source", {})
+    expected_bank_total = int(blueprint.get("questionBank", {}).get("totalSourceQuestions", -1))
+    if expected_bank_total >= 0 and len(questions) != expected_bank_total:
+        raise AssertionError(
+            f"CMC source total mismatch: blueprint={expected_bank_total}, actual={len(questions)}"
+        )
     if source.get("effectiveDate") != "2026-11-19":
         raise AssertionError("CMC blueprint must use the AACN test plan effective 2026-11-19")
     percentages = [int(item.get("publishedPercent", -1)) for item in blueprint.get("domains", [])]
