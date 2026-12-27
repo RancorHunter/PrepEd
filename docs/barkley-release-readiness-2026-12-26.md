@@ -386,3 +386,8 @@ Verified the current NCI PDQ publisher update dates for childhood ALL (April 21,
 ## AHA publisher verification — 2026-12-27
 
 Directly checked four AHA publisher pages for PDA, ASD, coarctation, and angina. Recorded their displayed review dates (July 30, 2026; April 14, 2026; April 14, 2026; January 30, 2025). Claim-fit notes distinguish the angina overview from the separate medication label used for nitroglycerin instructions. Inventory: **787 references; 203 pre-2022; 129 undated instances**. Release remains **HOLD**.
+
+
+## Undated-reference register reconciliation — 2026-12-27
+
+Independent comparison of all 553 batch references against the undated-reference instance register found one stale record for the replaced BARKLEY-0525 Chapter 15 manual URL. Removed it. Reconciled source inventory: **787 reference instances; 203 pre-2022; 128 undated instances across 127 locators**. No missing undated citations remain in the current batch/register comparison. Release remains **HOLD** pending remaining publisher checks, full-bank semantic/evidence closure, and complete newest-head browser/accessibility validation.
