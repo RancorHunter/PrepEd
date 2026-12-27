@@ -112,7 +112,7 @@ public final class AccountService: ObservableObject {
     /// Syncs one certification slice while preserving other certifications in the
     /// same user_progress payload. RLS remains the server-side ownership boundary.
     public func syncProgressState(
-        _ progress: [String: Any],
+        _ incomingProgress: Data,
         expectedAccountID: String? = nil
     ) async throws {
         guard let expectedID = expectedAccountID ?? account?.id else {
@@ -122,8 +122,7 @@ public final class AccountService: ObservableObject {
         let previous = progressSyncTail
         let operation = Task { @MainActor in
             await previous?.value
-            let payload = try JSONSerialization.jsonObject(with: encodedProgress) as? [String: Any] ?? [:]
-            try await self.performProgressSync(payload, expectedAccountID: expectedID)
+            try await self.performProgressSync(encodedProgress, expectedAccountID: expectedID)
         }
         progressSyncTail = Task { @MainActor in
             _ = try? await operation.value
@@ -148,29 +147,10 @@ public final class AccountService: ObservableObject {
         get.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
         let (data, _) = try await URLSession.shared.data(for: get)
         let rows = try JSONSerialization.jsonObject(with: data) as? [[String: Any]] ?? []
-        var payload = rows.first?["payload"] as? [String: Any] ?? [:]
-        for (key, value) in progress {
-            if let incoming = value as? [String: Any],
-               let existing = payload[key] as? [String: Any] {
-                var merged = existing
-                if let oldAttempts = existing["attempts"] as? [[String: Any]],
-                   let newAttempts = incoming["attempts"] as? [[String: Any]] {
-                    var byIdentity: [String: [String: Any]] = [:]
-                    for attempt in oldAttempts + newAttempts {
-                        let identity = [
-                            attempt["questionId"] as? String ?? "",
-                            attempt["attemptedAt"] as? String ?? "",
-                            attempt["selectedOptionId"] as? String ?? ""
-                        ].joined(separator: "|")
-                        byIdentity[identity] = attempt
-                    }
-                    merged["attempts"] = Array(byIdentity.values)
-                }
-                payload[key] = merged.merging(incoming) { _, new in new }
-            } else {
-                payload[key] = value
-            }
-        }
+        let existingPayload = rows.first?["payload"] as? [String: Any] ?? [:]
+        let existingData = try JSONSerialization.data(withJSONObject: existingPayload)
+        let mergedData = try ProgressPayloadMerger.merge(existing: existingData, incoming: incomingProgress)
+        let payload = try JSONSerialization.jsonObject(with: mergedData) as? [String: Any] ?? [:]
         var post = URLRequest(url: url.appending(queryItems: [
             URLQueryItem(name: "on_conflict", value: "user_id")
         ]))
