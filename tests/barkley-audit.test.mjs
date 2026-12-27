@@ -511,3 +511,18 @@ test("Barkley simple febrile seizure item labels the 2011 AAP CPG historical and
   assert.match(q.references[0],/five years after publication/i);
   assert.match(q.references[1],/2024 systematic review/i);
 });
+
+
+test("Barkley current-through eCFR and CMS cross-linked page dates reconcile", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const hipaa=all.find(q=>q.questionId==="BARKLEY-0295");
+  assert.ok(hipaa.references.some(r=>r.includes("ecfr.gov")&&r.includes("current through December 22, 2026")));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0295"&&r.referenceIndex===1));
+  const cms=all.find(q=>q.questionId==="BARKLEY-0525");
+  assert.ok(cms.references.some(r=>r.includes("hub:")&&r.includes("last modified May 13, 2026")));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0361"&&r.referenceIndex===1));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0362"&&r.referenceIndex===1));
+});
