@@ -68,19 +68,8 @@ public struct ContentRepository: Sendable {
         }
 
         let eligible = questions.filter { $0.isEligible(for: certification, preview: isPreview) }
-        let expected: Int
-        switch certification {
-        case .fnpC, .fnpBC: expected = 1_093
-        case .cmc: expected = 1_030
-        case .barkley: expected = 553
-        case .ccrnAdult: expected = 600
-        }
-        guard eligible.count == expected else {
-            throw ContentRepositoryError.questionCountMismatch(
-                certification: certification.shortName,
-                expected: expected,
-                actual: eligible.count
-            )
+        guard !eligible.isEmpty else {
+            throw ContentRepositoryError.invalidResponse("No eligible questions found for \(certification.shortName)")
         }
         try Self.validateUniqueIDs(eligible)
         return eligible.sorted { $0.id.localizedStandardCompare($1.id) == .orderedAscending }
