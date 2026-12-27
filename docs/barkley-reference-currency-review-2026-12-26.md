@@ -641,3 +641,12 @@ The AAO EyeNet HZO article was dated January 1, 2020 in the prior publisher/sour
 - The 2016 AAP clinical report on early puberty has a five-year automatic-expiration policy unless reaffirmed/revised/retired; it is not being treated as current guideline authority. The 2026 Endocrine Society guideline is the current specialty guideline.
 - One undated reference instance removed; no question stem, answer key, rationale, distractor explanation, or clinical pearl changed.
 - Reconciled inventory: **553 questions; 782 reference instances; 195 pre-2022 instances across 157 locators; 175 undated instances across 174 unique locators**.
+
+
+### Publisher verification — antidepressant, fluoroquinolone, and montelukast safety (December 27, 2026)
+
+- **BARKLEY-0204 — antidepressant boxed warning:** replaced the undated FDA overview with DailyMed's current sertraline hydrochloride label, updated October 22, 2026. It is specific to the medication in the stem and directly supports the young-adult suicidality warning and close monitoring.
+- **BARKLEY-0422 — fluoroquinolone safety:** dated the FDA systemic fluoroquinolone disabling-side-effect communication to July 26, 2016; added the FDA class communication dated July 10, 2018 for serious hypoglycemia and mental-health effects. Removed the undated general class index because the two dated FDA communications directly support the tested tendon, neuropathy, CNS, and restricted-use claims.
+- **BARKLEY-0461 — montelukast boxed warning:** direct FDA page identifies the Drug Safety Communication date March 4, 2020. Added this date to the citation; it supports the neuropsychiatric boxed warning and restricted use for allergic rhinitis.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Three undated instances removed; two instances moved into the pre-2022 inventory.
+- Reconciled inventory: **553 questions; 782 reference instances; 197 pre-2022 instances across 159 locators; 172 undated instances across 171 unique locators**.
