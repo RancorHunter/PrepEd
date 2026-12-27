@@ -102,6 +102,194 @@ def validate_question_structure(name: str, questions: list[dict]):
         raise AssertionError(f"{name}: {len(failures)} content-structure failures; first findings: {failures[:15]}")
 
 
+
+
+def largest_remainder(items: list[dict], total: int) -> dict[str, int]:
+    weight = sum(int(item.get("scoredItems", 0)) for item in items)
+    if weight <= 0:
+        raise AssertionError("Blueprint domain weights must total above zero")
+    allocations = []
+    for index, item in enumerate(items):
+        exact = total * int(item.get("scoredItems", 0)) / weight
+        base = int(exact)
+        allocations.append({"id": item["id"], "count": base, "remainder": exact - base, "index": index})
+    remaining = total - sum(item["count"] for item in allocations)
+    for item in sorted(allocations, key=lambda value: (-value["remainder"], value["index"]))[:remaining]:
+        item["count"] += 1
+    return {item["id"]: item["count"] for item in allocations}
+
+
+def maximum_age_domain_flow(questions: list[dict], blueprint: dict, domain_quotas: dict[str, int],
+                            age_quotas: dict[str, int], mapping_key: str) -> int:
+    domains = [item["id"] for item in blueprint["domains"]]
+    ages = [item["id"] for item in blueprint["ageDistribution"]]
+    pools = Counter()
+    for question in questions:
+        mapping = question.get("examMappings", {}).get(mapping_key, {})
+        domain = mapping.get("practiceDomain")
+        if domain not in domains:
+            continue
+        matching_ages = [
+            age for age in question.get("taxonomy", {}).get("ageGroups", [])
+            if age in ages
+        ]
+        if len(matching_ages) == 1:
+            pools[(domain, matching_ages[0])] += 1
+
+    source = 0
+    domain_start = 1
+    age_start = domain_start + len(domains)
+    sink = age_start + len(ages)
+    graph: list[list[list[int]]] = [[] for _ in range(sink + 1)]
+
+    def add_edge(start: int, end: int, capacity: int):
+        forward = [end, len(graph[end]), capacity]
+        reverse = [start, len(graph[start]), 0]
+        graph[start].append(forward)
+        graph[end].append(reverse)
+
+    for index, domain in enumerate(domains):
+        add_edge(source, domain_start + index, domain_quotas[domain])
+    for domain_index, domain in enumerate(domains):
+        for age_index, age in enumerate(ages):
+            add_edge(domain_start + domain_index, age_start + age_index, pools[(domain, age)])
+    for index, age in enumerate(ages):
+        add_edge(age_start + index, sink, age_quotas[age])
+
+    flow = 0
+    while True:
+        parent_node = [-1] * len(graph)
+        parent_edge = [-1] * len(graph)
+        parent_node[source] = source
+        queue = [source]
+        cursor = 0
+        while cursor < len(queue) and parent_node[sink] == -1:
+            node = queue[cursor]
+            cursor += 1
+            for edge_index, edge in enumerate(graph[node]):
+                if edge[2] > 0 and parent_node[edge[0]] == -1:
+                    parent_node[edge[0]] = node
+                    parent_edge[edge[0]] = edge_index
+                    queue.append(edge[0])
+                    if edge[0] == sink:
+                        break
+        if parent_node[sink] == -1:
+            break
+        amount = float("inf")
+        node = sink
+        while node != source:
+            previous = parent_node[node]
+            amount = min(amount, graph[previous][parent_edge[node]][2])
+            node = previous
+        node = sink
+        while node != source:
+            previous = parent_node[node]
+            edge_index = parent_edge[node]
+            reverse_index = graph[previous][edge_index][1]
+            graph[previous][edge_index][2] -= amount
+            graph[node][reverse_index][2] += amount
+            node = previous
+        flow += int(amount)
+    return flow
+
+
+def validate_blueprint_feasibility(
+    name: str,
+    questions: list[dict],
+    blueprint_path: str,
+    statuses: set[str],
+    mapping_key: str | None = None,
+    domain_key: str | None = None,
+    cmc_domains: bool = False,
+    aanpcb_age_marginals: bool = False,
+) -> str:
+    blueprint = read_json(ROOT / blueprint_path)
+    exam = blueprint["exam"]
+    total = int(exam["totalItems"])
+    scored = int(exam["scoredItems"])
+    pretest = int(exam["pretestItems"])
+    if total != scored + pretest:
+        raise AssertionError(f"{name}: blueprint total does not equal scored plus pretest items")
+
+    eligible = []
+    for question in questions:
+        if question.get("reviewStatus") not in statuses:
+            continue
+        if mapping_key and question.get("examMappings", {}).get(mapping_key, {}).get("eligible") is not True:
+            continue
+        eligible.append(question)
+    if len(eligible) < total:
+        raise AssertionError(f"{name}: eligible bank has {len(eligible)} questions; exam requires {total}")
+
+    domains = blueprint["domains"]
+    quotas = largest_remainder(domains, scored)
+    available = Counter()
+    domain_ids = {item["id"] for item in domains}
+    for question in eligible:
+        if cmc_domains:
+            raw = (question.get("domain") or "").strip().lower()
+            normalized = {
+                "i. cardiovascular conditions": "cardiovascular-conditions",
+                "ii. non-cardiovascular conditions": "non-cardiovascular-conditions",
+                "iii. therapeutic interventions": "therapeutic-interventions",
+                "iv. monitoring and diagnostics": "monitoring-and-diagnostics",
+            }.get(raw)
+            if normalized is None:
+                normalized = re.sub(r"[^a-z0-9]+", "-", re.sub(r"^[ivx]+\\.\\s*", "", raw)).strip("-")
+        else:
+            normalized = question.get("examMappings", {}).get(mapping_key, {}).get(domain_key)
+        if normalized in domain_ids:
+            available[normalized] += 1
+
+    if aanpcb_age_marginals:
+        age_quotas = largest_remainder(blueprint["ageDistribution"], scored)
+        flow = maximum_age_domain_flow(eligible, blueprint, quotas, age_quotas, mapping_key)
+        if flow != scored:
+            raise AssertionError(f"{name}: domain/age marginal allocation can fill only {flow}/{scored} scored items")
+        distribution = f"domain/age flow={flow}/{scored}"
+    else:
+        shortages = {
+            domain: {"needed": quota, "available": available[domain]}
+            for domain, quota in quotas.items()
+            if available[domain] < quota
+        }
+        if shortages:
+            raise AssertionError(f"{name}: mock-exam domain shortages {shortages}")
+        distribution = f"domain quotas={quotas}"
+
+    remaining = len(eligible) - scored
+    if remaining < pretest:
+        raise AssertionError(f"{name}: simulated pretest pool has {remaining}; needs {pretest}")
+    return f"eligible={len(eligible)}; {distribution}; pretest pool={remaining}/{pretest} required"
+
+
+def validate_barkley_mock_feasibility(questions: list[dict]) -> str:
+    subjects = [
+        "cardiovascular", "dermatology", "endocrine-metabolic", "eyes-ears-nose-throat",
+        "gastrointestinal-hepatobiliary", "general-primary-care", "hematology-immunology",
+        "musculoskeletal-rheumatology", "neurology-psychiatry", "pediatrics-development",
+        "preventive-health", "professional-role-evidence", "renal-genitourinary",
+        "respiratory-infectious", "womens-health-pregnancy"
+    ]
+    eligible = [
+        question for question in questions
+        if question.get("reviewStatus") == "draft"
+        and question.get("examMappings", {}).get("barkleyPrep", {}).get("eligible") is True
+    ]
+    counts = Counter(question.get("taxonomy", {}).get("subjectId") for question in eligible)
+    missing = [subject for subject in subjects if counts[subject] == 0]
+    if missing:
+        raise AssertionError(f"Barkley mock exam has empty subject pools: {missing}")
+    if len(eligible) < 100:
+        raise AssertionError(f"Barkley mock exam needs 100 questions; eligible bank has {len(eligible)}")
+    allocation = largest_remainder(
+        [{"id": subject, "scoredItems": counts[subject]} for subject in subjects], 100
+    )
+    if any(value < 1 for value in allocation.values()):
+        raise AssertionError("Barkley proportional mock exam cannot represent every subject")
+    return f"eligible={len(eligible)}; 100-item proportional allocation={allocation}"
+
+
 def main():
     report = []
 
@@ -118,6 +306,17 @@ def main():
     if fnpc == 0 or fnpbc == 0:
         raise AssertionError("FNP certification mapping yielded an empty eligible bank")
 
+    report.append(("FNP-C mock exam", 1, fnpc, validate_blueprint_feasibility(
+        "FNP-C", fnp, "data/fnp/blueprints/aanpcb-fnp-c.json",
+        {"clinically_reviewed", "approved_for_release"},
+        mapping_key="aanpcbFnpC", domain_key="practiceDomain", aanpcb_age_marginals=True
+    )))
+    report.append(("FNP-BC mock exam", 1, fnpbc, validate_blueprint_feasibility(
+        "FNP-BC", fnp, "data/fnp/blueprints/ancc-fnp-bc.json",
+        {"clinically_reviewed", "approved_for_release"},
+        mapping_key="anccFnpBc", domain_key="contentDomain"
+    )))
+
     barkley_paths, barkley = collect("data/barkley/batches/batch-*.json")
     barkley_count = validate_ids("Barkley", barkley)
     validate_question_structure("Barkley", barkley)
@@ -127,6 +326,8 @@ def main():
     report.append(("Barkley", len(barkley_paths), barkley_count, f"eligible={barkley_eligible}"))
     if barkley_eligible == 0:
         raise AssertionError("Barkley mapping yielded an empty eligible bank")
+
+    report.append(("Barkley mock exam", 1, barkley_eligible, validate_barkley_mock_feasibility(barkley)))
 
     cmc_paths = sorted(
         path for path in (ROOT / "content/cmc/batches").glob("batch-*.json")
@@ -150,6 +351,11 @@ def main():
     if cmc_eligible == 0:
         raise AssertionError("CMC verified source bank yielded no eligible questions")
 
+    report.append(("CMC mock exam", 1, cmc_eligible, validate_blueprint_feasibility(
+        "CMC", cmc, "data/cmc/blueprint.json",
+        {"evidence_based_verified", "release_approved"}, cmc_domains=True
+    )))
+
     ccrn_paths = sorted(ROOT.glob("data/ccrn/questions.json"))
     if ccrn_paths:
         ccrn = unwrap_questions(read_json(ccrn_paths[0]), ccrn_paths[0])
@@ -159,6 +365,11 @@ def main():
             q.get("reviewStatus") in {"draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"})
         report.append(("CCRN internal preview", len(ccrn_paths), ccrn_count,
                        f"preview-eligible={ccrn_eligible}; production publishing intentionally excluded"))
+        report.append(("CCRN mock exam preview", 1, ccrn_eligible, validate_blueprint_feasibility(
+            "CCRN Adult", ccrn, "data/ccrn/blueprint.json",
+            {"draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"},
+            mapping_key="ccrnAdultDirectCare", domain_key="domain"
+        )))
     else:
         report.append(("CCRN internal preview", 0, 0,
                        "SKIPPED: source bank is not present on this branch; production publishing remains excluded"))
