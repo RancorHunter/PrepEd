@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 777 reference instances; 193 pre-2022 reference instances across 154 source locators (176 unique citation strings, 178 questions); 186 undated reference instances across 185 unique source locators (152 questions). These counts are reconciled against the current 13 batch files and the undated-reference instance register. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
+**Current inventory (2026-12-27):** 553 questions; 777 reference instances; 193 pre-2022 reference instances across 154 source locators (176 unique citation strings, 178 questions); 183 undated reference instances across 182 unique source locators (149 questions). These counts are reconciled against the current 13 batch files and the undated-reference instance register. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -578,7 +578,7 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0245 — shingles:** CDC's Clinical Overview of Shingles was published June 27, 2024.
 - **BARKLEY-0235, 0238, 0240, and 0244:** current AAD/AAP patient/clinical pages checked; no publication/update date is displayed, so they remain explicitly undated.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. One irrelevant reference was removed; four remaining citations were dated; current-page checks were recorded for the dermatology source group.
-- Reconciled inventory after removing the unrelated BARKLEY-0239 PsA treatment citation: **553 questions; 777 reference instances; 193 pre-2022 instances across 154 source locators (176 unique citation strings, 178 questions); 186 undated instances across 185 source locators (152 questions)**. The question batch, audit-register finding, and undated-reference instance register now agree.
+- Reconciled inventory after removing the unrelated BARKLEY-0239 PsA treatment citation: **553 questions; 777 reference instances; 193 pre-2022 instances across 154 source locators (176 unique citation strings, 178 questions); 183 undated instances across 182 source locators (149 questions)**. The question batch, audit-register finding, and undated-reference instance register now agree.
 
 
 **Additional dermatology verification:** AAD pityriasis rosea guidance was last updated October 24, 2024; CDC Clinical Care of Scabies is dated December 18, 2023; the tinea capitis citation now points to the April 2024 AAP Red Book chapter (2024–2027 edition). No question content changed.
@@ -589,3 +589,12 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0087 — thyroid nodule evaluation:** opened the American Thyroid Association patient-information page directly. It supports TSH testing, thyroid ultrasound, and fine-needle biopsy as components of evaluation. The page displays no publication/update date; the site's 2026 copyright is not treated as a publication date. The separately cited ATA clinical practice guideline remains the guideline-level authority.
 - **BARKLEY-0112 — pancreatic cancer diagnosis:** opened the National Cancer Institute's current Testing & Diagnosis page directly. It supports CT, MRI/MRCP, PET, ultrasound/endoscopic ultrasound, biopsy, staging, and molecular testing. No publication/update date is displayed.
 - Both citations remain in the undated register with explicit publisher-page findings; no question content or reference counts changed.
+
+
+### Publisher verification — NIMH mental-health topic pages (December 27, 2026)
+
+- **BARKLEY-0201 — major depressive disorder:** NIMH's official Depression page displays “Last Reviewed: December 2024.” The page provides current general depression information; the question's specific DSM-5-TR symptom-count and duration criteria remain stated in the rationale and are not attributed to this overview page alone.
+- **BARKLEY-0207 — bipolar disorder:** NIMH's official Bipolar Disorder page displays “Last Reviewed: December 2024.” It describes manic and depressive episodes and remains supplementary context for the screening/recognition item.
+- **BARKLEY-0210 — anxiety disorders:** NIMH's official Anxiety Disorders page displays “Last Reviewed: December 2024.” It describes anxiety disorders and their functional impact; it is supplementary background, not a stand-alone source for specific GAD diagnostic criteria.
+- Updated the three citation strings and their question-level audit notes, then removed the now-dated instances from the undated register. No stems, answer keys, rationales, distractor explanations, or clinical pearls changed.
+- Reconciled inventory: **553 questions; 777 reference instances; 193 pre-2022 instances; 183 undated instances across 182 source locators**.
