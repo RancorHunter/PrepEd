@@ -598,3 +598,12 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0210 — anxiety disorders:** NIMH's official Anxiety Disorders page displays “Last Reviewed: December 2024.” It describes anxiety disorders and their functional impact; it is supplementary background, not a stand-alone source for specific GAD diagnostic criteria.
 - Updated the three citation strings and their question-level audit notes, then removed the now-dated instances from the undated register. No stems, answer keys, rationales, distractor explanations, or clinical pearls changed.
 - Reconciled inventory: **553 questions; 777 reference instances; 193 pre-2022 instances; 183 undated instances across 182 source locators**.
+
+
+### Publisher verification — dermatology, NEI, and CDC STI currency (December 27, 2026)
+
+- **BARKLEY-0238 — seborrheic keratosis:** direct AAD publisher pages for symptoms and diagnosis/treatment both display “Last updated: 1/26/23.” Added the publisher-confirmed date to both citations and removed both instances from the undated queue. The sources support the characteristic clinical appearance and the need to biopsy/remove lesions that resemble skin cancer.
+- **BARKLEY-0253 — age-related macular degeneration:** NEI's page directly displays “Last updated: June 22, 2021.” It remains supplementary patient-education support for central vision, drusen, and AMD staging; the AAO 2024 Preferred Practice Pattern with subsequent 2025 and 2026 updates remains the primary clinical reference. The NEI source is now counted in the pre-2022 inventory rather than as undated.
+- **BARKLEY-0270–0273 — gonorrhea, chlamydia, primary syphilis, and outpatient PID:** CDC's provider Clinical Guidance page was directly checked. It was published July 31, 2024, updated July 17, 2025, and explicitly identifies the 2021 STI Treatment Guidelines as CDC's most current comprehensive evidence-based recommendations. Added this dated currency cross-check to each question; the disease-specific CDC pages remain the direct regimen sources. CDC's umbrella STI page itself was last reviewed June 13, 2023.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Only references and audit notes were updated.
+- Reconciled inventory: **553 questions; 781 reference instances; 194 pre-2022 instances across 155 locators; 180 undated instances across 179 locators**.
