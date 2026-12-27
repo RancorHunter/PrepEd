@@ -1,72 +1,90 @@
 # PrepEd iOS
 
-A native SwiftUI iOS application project, maintained independently from the browser app inside the PrepEd repository. It consumes the existing PrepEd content and services through read-only adapters; it does not maintain manually edited copies of question banks.
+A native SwiftUI iOS application maintained independently from the browser app. It consumes existing PrepEd content and services through read-only adapters; it does not maintain manually edited copies of the certification banks.
 
 ## Project
 
-- Native SwiftUI application entry point: `Sources/PrepEdApp/PrepEdApp.swift`.
+- Native SwiftUI application entry point: Sources/PrepEdApp/PrepEdApp.swift.
 - Minimum deployment target: iOS 17.
-- Bundle identifier: `com.preped.mobile`.
-- Swift Package Manager package with separate `PrepEdApp` and `PrepEdCore` products.
-- xtool project configuration: `xtool.yml`.
-- The separate `RancorHunter/xtool` source repository is used as the build-tool foundation and is not modified by this project.
+- Bundle identifier: com.preped.mobile.
+- Swift Package Manager products: PrepEdApp and PrepEdCore.
+- xtool configuration: xtool.yml.
+- The separate RancorHunter/xtool repository is the build-tool foundation and is not modified by this project.
 
-## Certification boundaries
+## Certification boundaries and current source inventory
 
-| Product | Source and eligibility boundary |
-|---|---|
-| AANPCB FNP-C | Shared FNP bank, AANPCB mapping and clinical review status |
-| ANCC FNP-BC | Shared FNP bank, independent ANCC mapping and clinical review status |
-| Barkley Prep | Separate Barkley batch bank, Barkley mapping and browser-compatible draft eligibility |
-| AACN CMC | Separate CMC batch bank and evidence-based review status |
-| AACN CCRN Adult | Internal preview only; no production source URL is configured by default |
+| Product | Source and eligibility boundary | Current source count |
+|---|---|---:|
+| AANPCB FNP-C | Shared FNP bank; AANPCB mapping and clinical review status | 1,093 |
+| ANCC FNP-BC | Same source bank; independent ANCC mapping and progress namespace | 1,093 |
+| Barkley Prep | Separate batch bank; Barkley mapping and browser-compatible draft eligibility | 553 |
+| AACN CMC | Separate batch bank; evidence-based review status | 1,030 |
+| AACN CCRN Adult | Dedicated feature-branch bank; internal preview only | 600 |
 
-FNP-C and FNP-BC share source questions but retain separate certification IDs, mappings and progress namespaces. CMC and Barkley remain separate products. CCRN cannot load through the production content host unless an explicit internal-preview host is supplied.
+FNP-C and FNP-BC share source questions but retain separate certification IDs, mappings, blueprint selection, and progress namespaces. Barkley and CMC remain separate products.
+
+FNP-C, FNP-BC, Barkley, and CMC content is fetched from the current PrepEd Render static-content host. The native app reads CCRN from the dedicated feat/aacn-ccrn-adult-foundation branch on GitHub because CCRN preview content is not published to the production static site. CCRN is visibly marked as internal preview and is not a learner-release bank.
+
+The current FNP source count is 1,093. A prior project inventory recorded 1,104; the historical 11-question discrepancy remains a content-reconciliation item and is not silently filled or discarded by the iOS app.
+
+AACN reports CCRN Adult exam administration suspended until further notice as of December 26, 2026. The app displays this status and links to AACN's administration FAQ; the anticipated resumption timing is subject to change. The app must not represent CCRN as currently schedulable.
 
 ## Implemented native experience
 
 - Certification library and certification overview.
-- Question presentation, answer selection, scoring feedback, correct-answer rationale, distractor explanations, clinical pearls and references.
-- Nine study-mode entry points: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam and Concept Quiz.
-- Subject/concept filters and configurable custom session length.
-- Timed-session expiry.
+- Question presentation with per-session answer-option shuffling while retaining original answer IDs.
+- Correct-answer rationale, explanations for distractors, clinical pearls, and references.
+- Ten study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Bookmarked Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz.
+- Subject and concept filters, configurable custom session length, and timed-session expiry.
+- Blueprint-driven mock exams:
+  - FNP-C: 150 total / 135 scored / 15 simulated pretest / 180 minutes, including domain and age-group marginals.
+  - FNP-BC: 175 total / 150 scored / 25 simulated pretest / 210 minutes.
+  - CCRN Adult: 150 total / 125 scored / 25 simulated pretest / 180 minutes.
+  - CMC: 90 total / 75 scored / 15 simulated pretest / 120 minutes.
+  - Barkley: separate 100-question proportional mock exam.
+- Mock exams suppress correctness feedback until post-exam review. Simulated pretest items are excluded from scores and progress attempts; unanswered scored questions are recorded at completion.
+- Progress summary with attempts, accuracy, missed questions, and weakest subject.
+- Local bookmarks and a Bookmarked Questions study mode.
 - Account sign-in and registration through the existing PrepEd Supabase authentication endpoints.
-- Keychain-backed credential storage and account-scoped local progress.
-- Certification-scoped progress sync using the browser `user_progress` payload format.
-- Per-source-file persistent cache for offline recovery after content has been downloaded.
+- Keychain-backed credentials and account/certification-scoped local progress.
+- Browser-compatible user_progress payload keys. Same-device cloud writes are serialized; multi-device read/merge/upsert remains non-atomic and requires further validation.
+- Per-source-file disk cache with HTTP cache revalidation and offline fallback after content has been downloaded. Cache storage is best-effort and may be purged by iOS.
 
-Some study modes still need broader parity testing against the browser app, and cloud synchronization needs multi-device concurrency validation. The native app is not release-ready until those tests and the physical-iPhone acceptance gate pass.
+Level Up uses difficulty tags that actually exist in each bank. The current Barkley bank has only the moderate tag and CMC has no difficulty tags, so those products currently fall back to mixed eligible practice rather than inventing difficulty levels.
 
 ## Build and test
 
-From this directory, with Swift 6.1+ and the required Apple SDKs installed:
+Requirements: macOS, Xcode with iOS Simulator SDKs, Swift 6.1+, and xtool.
 
-```sh
-swift package dump-package
-swift test
-swift build --target PrepEdApp
-```
+From ios/PrepEd-iOS:
+- swift package dump-package
+- python3 scripts/content_inventory.py
+- swift test
+- swift build --target PrepEdApp
 
-With xtool installed and configured:
+To build, install, and launch on an iOS Simulator:
+- brew install xtool-org/tap/xtool
+- xcrun simctl list devices available
+- xcrun simctl boot SIMULATOR-UDID
+- xcrun simctl bootstatus SIMULATOR-UDID -b
+- xtool dev run --simulator
+- xcrun simctl launch SIMULATOR-UDID com.preped.mobile
 
-```sh
-xtool dev
-```
+The CI workflow performs the package tests, source/blueprint feasibility audit, macOS app-target compile, and xtool simulator install/launch smoke test. It uploads a simulator screenshot artifact. A successful simulator smoke test is not physical-device acceptance.
 
-The first device run requires Apple signing setup and a connected iPhone. A macOS Swift package build is compile validation, not proof of an iOS simulator or physical-device installation.
+A physical iPhone run still requires a connected device and xtool's device-signing setup. No Apple credentials are stored in this repository or CI.
 
-## Content audit
+## Content and release QA
 
-The inventory script derives counts from checked-in source assets and validates IDs, option structure, answer keys, rationale coverage, references and current eligibility mappings:
+scripts/content_inventory.py validates IDs, answer structure, rationale and reference coverage, eligibility mappings, blueprint domain quotas, FNP-C domain/age feasibility, Barkley proportional allocation, and scored/pretest pool sufficiency against the checked-in banks.
 
-```sh
-python3 scripts/content_inventory.py
-```
+This remains a structural and selection-feasibility audit, not a complete clinical correctness review, publisher-level verification, or independent release approval.
 
-This is a structural audit, not a clinical accuracy review, publisher verification, or release approval.
+Outstanding release gates include physical-iPhone acceptance, real-account authentication and cloud-sync testing, multi-device conflict handling, full VoiceOver/dynamic-type testing, session recovery after app termination, and App Store assets/privacy/legal metadata. Bookmarks currently remain on-device and do not sync across devices.
 
 ## Release boundary
 
 - The browser app remains intact and is not replaced by this native project.
-- This development branch does not authorize production deployment, merging, App Store publication, paid services, or changes to the xtool source repository.
-- Simulator and physical-device acceptance must be recorded separately; neither may be inferred from Swift package CI.
+- All development changes remain on feat/preped-ios-native-foundation.
+- No production deployment, merge, App Store publication, paid service, or xtool source modification is authorized by this project setup.
+- Simulator and physical-device acceptance are recorded separately; neither may be inferred from a macOS Swift package build.
