@@ -8,9 +8,9 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **780 reference instances**. The regenerated register identifies **159 pre-2022 reference instances** and **273 reference instances without a parseable year** across **250 unique source locators**. A missing year is not treated as evidence that a source is old or obsolete.
+**Current inventory (2026-12-27):** 553 questions; 780 reference instances; 164 pre-2022 reference instances; 266 undated reference instances across 244 unique source locators. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
 
-The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **124**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
+The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
 **Disposition key**
 - *Updated/paired in this audit*: a current replacement or complementary guideline was added, an incorrect DOI/attribution was corrected, or an obsolete label/classification was replaced.
