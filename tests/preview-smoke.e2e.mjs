@@ -40,10 +40,11 @@ async function waitForBankCount(expected) {
 async function subjectNames() {
   return page.locator("#categories .cat span").allTextContents();
 }
-async function verifySubjectNavigation(certification, expectedCount, previewDrafts = false) {
+async function verifySubjectNavigation(certification, expectedCount, previewDrafts = false, expectedSubjects = null) {
   const previewQuery = previewDrafts ? "preview=drafts&" : "";
   await page.goto(baseUrl + "/fnp.html?" + previewQuery + "certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
+  if (expectedSubjects) assert.deepEqual(await subjectNames(), expectedSubjects, certification + " displays the official blueprint domain list");
   assert.equal(await page.locator("#contentPlanTitle").count(), 0, certification + " has no legacy content-plan panel");
   assert.equal(await page.locator("#presetTests").count(), 0, certification + " has no inherited focused-test catalog");
   assert.equal(await page.locator("#status").count(), 0, certification + " has no obsolete status banner");
@@ -144,7 +145,7 @@ try {
   if (baseUrl.includes("127.0.0.1")) {
     // CCRN remains draft-only: exercise it in local preview mode, never expose
     // draft content through the normal production route.
-    await verifySubjectNavigation("ccrn-adult-direct-care", 600, true);
+    await verifySubjectNavigation("ccrn-adult-direct-care", 600, true, expectedCcrn);
     await verifyQuickQuestion("ccrn-adult-direct-care", 600, true);
     await page.evaluate(() => localStorage.clear());
     await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
