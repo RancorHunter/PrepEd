@@ -1,16 +1,16 @@
 # AACN CCRN Adult — Release Readiness Report
 
-**Assessment date:** 2026-12-26  
+**Assessment date:** 2026-12-27  
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `feat/aacn-ccrn-adult-foundation`  
 **Pull request:** [#21](https://github.com/RancorHunter/PrepEd/pull/21)  
-**Current branch head at report creation:** `d6f6435754a060b9020dfb35c3d477a7e4244e4f`  
+**Verified content head:** `5255e8134f4223c5cb2afbf573ffb69765220ffc`  
 **Question bank:** `data/ccrn/questions.json`  
 **Blueprint:** `data/ccrn/blueprint.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The question bank and blueprint audit are complete, and the most recent integrated CI run passed on an earlier branch commit. The current branch head contains ledger/documentation reconciliation after that run and has not yet received a fresh integrated CI run. The release gate remains closed until CI is rerun on the exact current head and the outstanding guideline watchlist is acknowledged.
+**Release status: HOLD — not release-approved.** The question bank and blueprint audit are complete. Integrated CI run [52060756797](https://github.com/RancorHunter/PrepEd/actions/runs/52060756797) passed on verified content head `5255e8134f4223c5cb2afbf573ffb69765220ffc`. The run includes a new regression assertion that the clinical-review ledger's Git blob SHA exactly matches the runtime question-bank file. This report/ledger reconciliation is metadata-only; the updated head will receive a fresh integrated run. The release gate remains closed pending independent clinical release authorization and acknowledgement of the guideline watchlist.
 
 No merge, deployment, or protected-branch modification was performed. PR #21 remains draft and unmerged.
 
@@ -18,10 +18,11 @@ No merge, deployment, or protected-branch modification was performed. PR #21 rem
 
 - Questions: **600**.
 - IDs: **600 unique sequential IDs**, `CCRN-ADULT-0001` through `CCRN-ADULT-0600`.
-- Question-bank blob SHA: `7dd4911f72f99af26fa7e42e28331267d8446ff1`.
+- Question-bank blob SHA: `b401cca268e08bac6143753a9cdc24c0c0296b1e`.
 - Clinical/evidence review outcomes: **600 reviewed; 0 pending**.
 - Editorial disposition: **472 retained after editorial review; 128 revised and rechecked**.
-- The evidence ledger's bank blob SHA matches the question-bank blob SHA.
+- The evidence ledger's bank blob SHA matches the question-bank blob SHA (`b401cca268e08bac6143753a9cdc24c0c0296b1e`).
+- A regression test now recomputes the Git blob SHA from the runtime bank file and asserts exact equality with the ledger; the previously stale ledger SHA was corrected.
 - No valid questions were removed to satisfy count or blueprint targets.
 
 ## Blueprint alignment
