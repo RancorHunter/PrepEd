@@ -27,39 +27,49 @@ public enum ContentRepositoryError: Error, LocalizedError, Sendable {
 /// copied into the iOS target or maintained as a second bank.
 public struct ContentRepository: Sendable {
     public let baseURL: URL
+    public let internalPreviewBaseURL: URL?
 
-    public init(baseURL: URL = URL(string: "https://preped.onrender.com")!) {
+    public init(
+        baseURL: URL = URL(string: "https://preped.onrender.com")!,
+        internalPreviewBaseURL: URL? = nil
+    ) {
         self.baseURL = baseURL
+        self.internalPreviewBaseURL = internalPreviewBaseURL
     }
 
     public func loadQuestions(
         for certification: Certification,
-        allowInternalPreview: Bool = false
-    ) async throws -> [PrepQuestion] {
+            ) async throws -> [PrepQuestion] {
         let questions: [PrepQuestion]
+        let isPreview: Bool
         switch certification {
         case .fnpC, .fnpBC:
+            isPreview = false
             questions = try await fetchArray(path: "data/fnp/questions.json")
         case .cmc:
+            isPreview = false
             questions = try await fetchBatches(
                 paths: (1...23).map { String(format: "content/cmc/batches/batch-%03d.json", $0) },
                 wrapped: true
             )
         case .barkley:
+            isPreview = false
             questions = try await fetchBatches(
                 paths: (1...13).map { String(format: "data/barkley/batches/batch-%02d.json", $0) },
                 wrapped: false
             )
         case .ccrnAdult:
-            guard allowInternalPreview else {
+            guard let internalPreviewBaseURL else {
                 throw ContentRepositoryError.certificationNotPublished(certification.shortName)
             }
-            // Production deliberately omits the CCRN draft asset. Do not silently
-            // fall back to an unapproved branch, bundled copy, or GitHub raw URL.
-            throw ContentRepositoryError.certificationNotPublished(certification.shortName)
+            // Production deliberately omits the CCRN draft asset. Preview must be
+            // explicitly configured to point at a local/internal preview host.
+            isPreview = true
+            questions = try await ContentRepository(baseURL: internalPreviewBaseURL)
+                .fetchArray(path: "data/ccrn/questions.json")
         }
 
-        let eligible = questions.filter { $0.isEligible(for: certification) }
+        let eligible = questions.filter { $0.isEligible(for: certification, preview: isPreview) }
         let expected: Int
         switch certification {
         case .fnpC, .fnpBC: expected = 1_093
