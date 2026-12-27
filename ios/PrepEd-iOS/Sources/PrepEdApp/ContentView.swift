@@ -10,6 +10,7 @@ private enum PrepEdPalette {
 
 struct ContentView: View {
     @State private var selectedCertification: Certification?
+    @State private var showingAccount = false
 
     var body: some View {
         NavigationStack {
@@ -38,6 +39,9 @@ struct ContentView: View {
             .navigationDestination(item: $selectedCertification) { certification in
                 CertificationOverview(certification: certification)
             }
+            .sheet(isPresented: $showingAccount) {
+                NavigationStack { AccountView() }
+            }
         }
         .tint(PrepEdPalette.ice)
     }
@@ -49,6 +53,14 @@ struct ContentView: View {
                     .font(.system(size: 34, weight: .bold, design: .rounded))
                     .foregroundStyle(.white)
                 Spacer()
+                Button {
+                    showingAccount = true
+                } label: {
+                    Image(systemName: AccountService.shared.account == nil ? "person.crop.circle" : "person.crop.circle.fill")
+                        .font(.title2)
+                        .foregroundStyle(PrepEdPalette.ice)
+                }
+                .accessibilityLabel("PrepEd account")
                 Image(systemName: "graduationcap.fill")
                     .font(.title2)
                     .foregroundStyle(PrepEdPalette.ice)
