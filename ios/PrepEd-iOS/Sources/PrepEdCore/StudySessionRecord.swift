@@ -83,7 +83,7 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
         try container.encode(scorePercent, forKey: .percent)
         try container.encode(scorePercent, forKey: .scorePercent)
         try container.encode(durationSeconds, forKey: .durationSeconds)
-        try container.encode(durationMinutes ?? durationSeconds / 60, forKey: .durationMinutes)
+        try container.encodeIfPresent(durationMinutes, forKey: .durationMinutes)
         try container.encodeIfPresent(isMockExam, forKey: .isMockExam)
         try container.encodeIfPresent(examTotalItems, forKey: .examTotalItems)
         try container.encodeIfPresent(scoredItems, forKey: .scoredItems)
