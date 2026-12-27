@@ -135,6 +135,6 @@ private struct QuestionBatch: Decodable {
     let questions: [PrepQuestion]
 }
 
-private struct QuestionBank: Decodable {
+struct QuestionBank: Decodable {
     let questions: [PrepQuestion]
 }
