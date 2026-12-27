@@ -438,7 +438,7 @@ Independent comparison of all 553 batch references against the undated-reference
 
 - eCFR §164.512(j) is dated by its current-through December 22, 2026 / last-amended December 18, 2026 metadata; it is not an undated source.
 - CMS Incident To child page itself has no date and remains undated; its parent hub's May 13, 2026 date is recorded separately as a currentness cross-check.
-- Final recomputed inventory: **553 questions; 785 references; 201 pre-2022 instances across 164 locators; 124 undated instances across 123 locators**. Release remains **HOLD**.
+- Final recomputed inventory: **553 questions; 785 references; 204 pre-2022 instances across 166 locators; 105 undated instances across 104 locators**. Release remains **HOLD**.
 
 
 ## Authoritative current inventory and release gate — 2026-12-27
@@ -458,8 +458,8 @@ The latest all-bank recount supersedes earlier intermediate inventory snapshots 
 
 - NCQA credentialing article dated November 19, 2024 replaces an undated landing page; it directly supports qualification verification and recredentialing.
 - AAIDD 12th-edition definition manual (2021) and APA Dictionary entry updated November 15, 2023 replace two undated references for intellectual disability criteria.
-- Current inventory: **785 references; 202 pre-2022 instances across 165 locators; 121 undated instances across 120 locators**. Release remains **HOLD**.
+- Current inventory: **785 references; 204 pre-2022 instances across 166 locators; 105 undated instances across 104 locators**. Release remains **HOLD**.
 
 ## Additional publisher verification — CDC, CMS, DailyMed, and AAD — 2026-12-27
 
-Verified and updated 16 reference instances across AAD, CDC, CMS, and DailyMed. Replaced obsolete DailyMed setids for simvastatin and amiodarone, normalized the CDC HPV URL, and aligned pediatric AD with AAD's first pediatric-specific guideline. Current inventory: **785 references; 203 pre-2022; 105 undated instances across 104 locators**. No answer keys changed. The new source/data changes require another newest-head CI run before release.
+Verified and updated 16 reference instances across AAD, CDC, CMS, and DailyMed. Replaced obsolete DailyMed setids for simvastatin and amiodarone, normalized the CDC HPV URL, and aligned pediatric AD with AAD's first pediatric-specific guideline. Current inventory: **785 references; 204 pre-2022 instances across 166 locators; 105 undated instances across 104 locators**. No answer keys changed. The new source/data changes require another newest-head CI run before release.
