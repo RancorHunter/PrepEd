@@ -29,15 +29,6 @@ public enum Certification: String, CaseIterable, Identifiable, Hashable, Sendabl
         }
     }
 
-    public var sourceQuestionCount: Int {
-        switch self {
-        case .fnpC, .fnpBC: 1_093
-        case .ccrnAdult: 600
-        case .barkley: 553
-        case .cmc: 1_030
-        }
-    }
-
     /// Mirrors the inspected PrepEd source registry. Runtime eligibility is authoritative.
     public var contentStage: ContentStage {
         switch self {
