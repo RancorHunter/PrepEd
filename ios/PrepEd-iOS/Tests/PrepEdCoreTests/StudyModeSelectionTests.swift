@@ -67,6 +67,31 @@ final class StudyModeSelectionTests: XCTestCase {
         XCTAssertTrue(result.questions.allSatisfy { $0.subjectID == "respiratory" })
     }
 
+    func testWeakestSubjectReturnsEmptyWhenThereIsNoPerformanceHistory() throws {
+        let questions = try fixtures(20)
+        let result = try StudyModeSelector.select(
+            mode: .weakestSubject,
+            questions: questions,
+            certification: .fnpC,
+            subjectPerformance: [:]
+        )
+        XCTAssertTrue(result.questions.isEmpty)
+    }
+
+    func testWeakestSubjectDoesNotBroadenWhenWeakestSubjectIsAbsentFromBank() throws {
+        let questions = try fixtures(20)
+        let result = try StudyModeSelector.select(
+            mode: .weakestSubject,
+            questions: questions,
+            certification: .fnpC,
+            subjectPerformance: [
+                "endocrine": .init(attempts: 10, incorrect: 9),
+                "cardiovascular": .init(attempts: 10, incorrect: 1)
+            ]
+        )
+        XCTAssertTrue(result.questions.isEmpty)
+    }
+
     func testBuildYourOwnAppliesSubjectAndConceptTogether() throws {
         let questions = try fixtures(40)
         let result = try StudyModeSelector.select(
