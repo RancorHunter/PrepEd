@@ -736,3 +736,12 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0497 — rubella:** CDC Clinical Overview published July 15, 2024; directly supports unreliable clinical diagnosis, isolation, and reporting.
 - Updated all 15 citation instances and question-level audit notes; removed the 15 publisher-dated instances from the undated register. No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed.
 - Reconciled inventory: **553 questions; 785 reference instances; 203 pre-2022 instances; 138 undated instances across 137 unique source locators**.
+
+
+### Publisher verification and claim correction — CMS Medicare billing sources (December 27, 2026)
+
+- **BARKLEY-0517 — ICD-10-CM:** CMS Overview of Coding & Classification Systems page last modified September 29, 2026. It distinguishes ICD-10-CM diagnosis coding (maintained by CDC/NCHS) from ICD-10-PCS procedure coding (maintained by CMS). Dated the citation and removed it from the undated register.
+- **BARKLEY-0519 — office E/M coding:** replaced the legacy CMS PDF URL with the current MLN006764 Evaluation and Management Services booklet, May 2026. It supports selection by medical decision making or qualifying time and current documentation requirements. Dated the citation and removed it from the undated register.
+- **BARKLEY-0524 — NP Medicare payment:** replaced the undated/legacy APRN booklet with CMS's current APRN page (last modified May 13, 2026) and the Medicare Claims Processing Manual Chapter 12, section 120 (Rev. 2656, issued May 7, 2026). Tightened the stem to specify a non-facility setting and clarified that the 85% is the fee-schedule allowance, while Medicare generally pays 80% of the allowed amount after the deductible. This corrects a scope ambiguity; answer remains C.
+- **BARKLEY-0525 — incident-to:** replaced the legacy manual-only citation with CMS's current Incident To Services & Supplies page and the current Chapter 12 manual. Revised the rationale/pearl to state the publisher-confirmed initiating-service, active-involvement, office/clinic, expense, and direct-supervision requirements; removed an unsupported generalized virtual-presence assertion. The CMS operational page has no displayed date and remains explicitly undated.
+- Reconciled inventory after this tranche: **553 questions; 787 reference instances; 203 pre-2022 instances; 136 undated instances across 135 unique locators**.
