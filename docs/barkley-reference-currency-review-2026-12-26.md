@@ -867,3 +867,12 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0317 — Klinefelter syndrome:** removed NBK1526. PubMed identifies that Bookshelf ID as Rubinstein-Taybi syndrome, not Klinefelter syndrome. Replaced it with the European Academy of Andrology Klinefelter guideline (January 2021; DOI 10.1111/andr.12909) and the Klinefelter StatPearls review (last updated May 5, 2025).
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated the question-level clinical-review audit and added a regression test for exact source attribution and register exclusion.
 - Reconciled inventory after these corrections: **553 questions; 785 reference instances; 211 pre-2022 instances across 173 source locators (194 unique citation strings, 190 questions); 90 undated instances across 89 unique source locators**. The three corrected/dated items no longer appear in the undated register.
+
+
+## Publisher verification continuation — ODS, Oxford CEBM, and child-welfare law (2026-12-27)
+
+- **BARKLEY-0268 — vitamin B12 versus folate:** NIH ODS fact sheet displays Updated July 2, 2025; supports MMA as a sensitive marker and explicitly notes renal insufficiency can raise MMA.
+- **BARKLEY-0299 — randomized controlled trials:** Oxford CEBM's current page identifies the OCEBM Levels of Evidence 2, version 2.1, and its citation history identifies the 2011 framework. The accompanying Introductory Document is explicitly the 2011 document. Both citations now carry the source year. Treat as a foundational evidence-hierarchy framework, not as a current clinical guideline.
+- **BARKLEY-0337 — mandatory child-abuse reporting:** Child Welfare Information Gateway report is a 2023 U.S. HHS/ACF/Children's Bureau publication; it provides state-specific statutory reporting requirements.
+- Updated question citations, question-level audit findings, the undated instance register, and regression assertions. No question content or answer keys changed.
+- Reconciled inventory: **553 questions; 785 reference instances; 213 pre-2022 instances across 175 source locators (196 citation strings, 191 questions); 86 undated instances across 85 unique source locators**.
