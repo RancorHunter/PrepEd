@@ -7,6 +7,7 @@ hardcoded. This is a structural/mapping audit, not a clinical-content review.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from collections import Counter
 
@@ -53,11 +54,61 @@ def eligible_count(questions, predicate):
     return sum(1 for question in questions if predicate(question))
 
 
+def validate_question_structure(name: str, questions: list[dict]):
+    failures = []
+    for question in questions:
+        question_id = question.get("questionId") or question.get("id") or "<missing-id>"
+        stem = question.get("stem")
+        options = question.get("options")
+        if not isinstance(stem, str) or not stem.strip():
+            failures.append(f"{question_id}: missing stem")
+            continue
+        if isinstance(options, list):
+            option_ids = {item.get("id") for item in options if isinstance(item, dict)}
+        elif isinstance(options, dict):
+            option_ids = set(options.keys())
+        else:
+            failures.append(f"{question_id}: invalid options structure")
+            continue
+        if option_ids != {"A", "B", "C", "D"}:
+            failures.append(f"{question_id}: options must contain A-D exactly")
+        answer = question.get("correctOptionId") or question.get("correctAnswer")
+        if answer not in option_ids:
+            failures.append(f"{question_id}: correct answer does not match an option")
+        rationale = question.get("rationale")
+        correct_rationale = rationale.get("correctAnswer") if isinstance(rationale, dict) else rationale
+        if not isinstance(correct_rationale, str) or not correct_rationale.strip():
+            failures.append(f"{question_id}: missing correct-answer rationale")
+        distractors = set()
+        if isinstance(rationale, dict) and isinstance(rationale.get("distractors"), list):
+            distractors = {
+                item.get("optionId") for item in rationale["distractors"]
+                if isinstance(item, dict) and isinstance(item.get("whyIncorrect"), str)
+                and item["whyIncorrect"].strip()
+            }
+        if not distractors:
+            legacy = question.get("distractorRationales", "")
+            if isinstance(legacy, str):
+                distractors = {
+                    match.group(1) for match in re.finditer(r"(?:^|\\s)([A-D]):\\s*([^\\n]+)", legacy)
+                    if match.group(2).strip()
+                }
+        expected_distractors = option_ids - {answer}
+        if not expected_distractors.issubset(distractors):
+            failures.append(f"{question_id}: missing distractor explanations for {sorted(expected_distractors - distractors)}")
+        references = question.get("references")
+        if not isinstance(references, list) or not references:
+            failures.append(f"{question_id}: missing references")
+    if failures:
+        raise AssertionError(f"{name}: {len(failures)} content-structure failures; first findings: {failures[:15]}")
+
+
 def main():
     report = []
 
     fnp_paths, fnp = collect("data/fnp/questions.json")
     fnp_count = validate_ids("FNP shared bank", fnp)
+    validate_question_structure("FNP shared bank", fnp)
     fnpc = eligible_count(fnp, lambda q:
         q.get("examMappings", {}).get("aanpcbFnpC", {}).get("eligible") is True
         and q.get("reviewStatus") in {"clinically_reviewed", "approved_for_release"})
@@ -70,6 +121,7 @@ def main():
 
     barkley_paths, barkley = collect("data/barkley/batches/batch-*.json")
     barkley_count = validate_ids("Barkley", barkley)
+    validate_question_structure("Barkley", barkley)
     barkley_eligible = eligible_count(barkley, lambda q:
         q.get("examMappings", {}).get("barkleyPrep", {}).get("eligible") is True
         and q.get("reviewStatus") == "draft")
@@ -92,6 +144,7 @@ def main():
     for path in cmc_paths:
         cmc.extend(unwrap_questions(read_json(path), path))
     cmc_count = validate_ids("CMC", cmc)
+    validate_question_structure("CMC", cmc)
     cmc_eligible = eligible_count(cmc, lambda q:
         q.get("clinicalReviewStatus") in {"evidence_based_verified", "release_approved"})
     report.append(("CMC", len(cmc_paths), cmc_count, f"verified eligible={cmc_eligible}"))
@@ -102,6 +155,7 @@ def main():
     if ccrn_paths:
         ccrn = unwrap_questions(read_json(ccrn_paths[0]), ccrn_paths[0])
         ccrn_count = validate_ids("CCRN internal preview", ccrn)
+        validate_question_structure("CCRN internal preview", ccrn)
         ccrn_eligible = eligible_count(ccrn, lambda q:
             q.get("reviewStatus") in {"draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"})
         report.append(("CCRN internal preview", len(ccrn_paths), ccrn_count,
