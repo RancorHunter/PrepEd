@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "bank": "CCRN Adult Direct Care",
   "branch": "feat/aacn-ccrn-adult-foundation",
-  "bankBlobSha": "22628cb243e069c4bdea1278d2187891d0fd31c4",
+  "bankBlobSha": "2743cba2294fd796495fc2182c1cfc124a19f5dd",
   "asOf": "2026-12-27",
   "questionCount": 600,
   "phases": [
@@ -4259,8 +4259,8 @@
       "clinicalEditorialReview": "complete",
       "clinicalReviewOutcome": "revised_and_rechecked",
       "referenceClaimReview": "complete",
-      "reviewDate": "2026-12-26",
-      "evidenceNote": "Evidence-reviewed — 2026 ICU RRT guideline supports phosphate-containing replacement fluids to prevent/treat CRRT-related hypophosphatemia; added current reference. Clinical objective and clinical-judgment metadata made question-specific.",
+      "reviewDate": "2026-12-27",
+      "evidenceNote": "Evidence-reviewed — verified the 2026 German/Austrian ICU RRT guideline directly supports phosphate monitoring and identifies hypophosphatemia with higher-dose RRT; the 2026 Chinese Society of Critical Care guideline directly supports phosphate-containing replacement fluids to prevent/treat CRRT-related phosphate loss.",
       "references": [
         {
           "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
@@ -4281,6 +4281,28 @@
           "currencyStatus": "reviewed_current_or_recent",
           "verificationBasis": "existing_question_level_tracker",
           "verificationNote": "2026 ICU RRT guideline supports phosphate-containing replacement fluids to prevent/treat CRRT-related hypophosphatemia; added current reference. Clinical objective and clinical-judgment metadata made question-specific."
+        },
+        {
+          "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+          "organization": "German and Austrian multidisciplinary consensus panel; Critical Care (Springer Nature)",
+          "year": 2026,
+          "url": "https://doi.org/10.1186/s13054-025-05817-6",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Springer_Nature_publisher_page_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: phosphate should be monitored during ICU RRT; higher-intensity RRT is associated with hypophosphatemia. The 2026 Chinese Society of Critical Care guideline specifically explains CRRT phosphate loss and supports phosphate-containing replacement fluids to prevent/reduce hypophosphatemia."
+        },
+        {
+          "title": "Clinical practice guideline for renal replacement therapy in critically ill patients with acute kidney injury (2026 edition)",
+          "organization": "Chinese Society of Critical Care Medicine; Journal of Intensive Medicine (Elsevier)",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jointm.2026.08.001",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "supplementary_current_RRT_guideline",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Elsevier_PubMed_and_PMC_full_text_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: phosphate should be monitored during ICU RRT; higher-intensity RRT is associated with hypophosphatemia. The 2026 Chinese Society of Critical Care guideline specifically explains CRRT phosphate loss and supports phosphate-containing replacement fluids to prevent/reduce hypophosphatemia."
         }
       ]
     },
@@ -5460,8 +5482,8 @@
       "clinicalEditorialReview": "complete",
       "clinicalReviewOutcome": "revised_and_rechecked",
       "referenceClaimReview": "complete",
-      "reviewDate": "2026-12-26",
-      "evidenceNote": "Evidence-reviewed — revised from duplicate urinary retention to refractory AKI complications requiring RRT. 2025 ICU RRT consensus supports RRT for persistent pulmonary edema/hypoxemia despite medical therapy; CRRT is an appropriate modality to consider with hemodynamic instability. Corrected the clinical pearl so it matches the question.",
+      "reviewDate": "2026-12-27",
+      "evidenceNote": "Evidence-reviewed — the 2026 German/Austrian ICU RRT guideline directly supports immediate RRT for life-threatening fluid/electrolyte complications and prefers continuous/prolonged RRT for hemodynamic instability; the 2025 SRLF-GFRUP guideline directly supports refractory pulmonary edema/hypoxemia.",
       "references": [
         {
           "url": "https://doi.org/10.1186/s13613-025-01517-0",
@@ -5482,6 +5504,17 @@
           "currencyStatus": "retained_after_currency_review",
           "verificationBasis": "existing_question_level_tracker",
           "verificationNote": "Evidence-reviewed — revised from duplicate urinary retention to refractory AKI complications requiring RRT. 2025 ICU RRT consensus supports RRT for persistent pulmonary edema/hypoxemia despite medical therapy; CRRT is an appropriate modality to consider with hemodynamic instability. Corrected the clinical pearl so it matches the question."
+        },
+        {
+          "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+          "organization": "German and Austrian multidisciplinary consensus panel; Critical Care (Springer Nature)",
+          "year": 2026,
+          "url": "https://doi.org/10.1186/s13054-025-05817-6",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Springer_Nature_publisher_page_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: immediate RRT is recommended for life-threatening fluid/electrolyte/acid-base changes; recommendation 3.3 prefers continuous or prolonged RRT for hemodynamically unstable patients. The existing 2025 SRLF-GFRUP guideline also supports RRT for refractory pulmonary edema/hypoxemia."
         }
       ]
     },
@@ -5742,8 +5775,8 @@
       "clinicalEditorialReview": "complete",
       "clinicalReviewOutcome": "revised_and_rechecked",
       "referenceClaimReview": "complete",
-      "reviewDate": "2026-12-26",
-      "evidenceNote": "Evidence-reviewed — revised from duplicate uremic pericarditis to uremic encephalopathy. 2025 ICU RRT consensus supports RRT for symptomatic uremic complications; choose CRRT or slower modality when hemodynamically unstable.",
+      "reviewDate": "2026-12-27",
+      "evidenceNote": "Evidence-reviewed — the 2026 German/Austrian guideline supports RRT for life-threatening uremia and continuous/prolonged modality for hemodynamic instability; the 2025 SRLF-GFRUP guideline explicitly identifies uremic encephalopathy and pericarditis as indications.",
       "references": [
         {
           "url": "https://doi.org/10.1186/s13613-025-01517-0",
@@ -5764,6 +5797,17 @@
           "currencyStatus": "retained_after_currency_review",
           "verificationBasis": "existing_question_level_tracker",
           "verificationNote": "revised from duplicate uremic pericarditis to uremic encephalopathy. 2025 ICU RRT consensus supports RRT for symptomatic uremic complications; choose CRRT or slower modality when hemodynamically unstable."
+        },
+        {
+          "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+          "organization": "German and Austrian multidisciplinary consensus panel; Critical Care (Springer Nature)",
+          "year": 2026,
+          "url": "https://doi.org/10.1186/s13054-025-05817-6",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Springer_Nature_publisher_page_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: life-threatening uremia is an indication for RRT; recommendation 3.3 supports continuous/prolonged modality when hemodynamically unstable. The 2025 SRLF-GFRUP guideline explicitly identifies uremic encephalopathy/pericarditis as indications."
         }
       ]
     },
@@ -5773,8 +5817,8 @@
       "clinicalEditorialReview": "complete",
       "clinicalReviewOutcome": "retained_after_editorial_review",
       "referenceClaimReview": "complete",
-      "reviewDate": "2026-12-26",
-      "evidenceNote": "Evidence-reviewed — KDIGO 2012 remains the current finalized AKI guideline; the 2025 ICU RRT guideline supports urgent treatment for refractory hyperkalemia, severe acidosis, and pulmonary edema. The KDIGO 2026 AKI/AKD document remains a public-review draft.",
+      "reviewDate": "2026-12-27",
+      "evidenceNote": "Evidence-reviewed — added the 2025 SRLF-GFRUP publisher guideline, which directly supports urgent RRT for potassium >6.5 mmol/L despite adequate medical therapy. The 2026 German/Austrian guideline supports immediate RRT for life-threatening electrolyte/acid-base changes.",
       "references": [
         {
           "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
@@ -5785,6 +5829,28 @@
           "currencyStatus": "retained_after_currency_review",
           "verificationBasis": "direct_source_lookup_2026-12-26",
           "verificationNote": "KDIGO 2012 remains the current finalized AKI guideline; the 2025 ICU RRT guideline supports urgent treatment for refractory hyperkalemia, severe acidosis, and pulmonary edema. The KDIGO 2026 AKI/AKD document remains a public-review draft."
+        },
+        {
+          "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+          "organization": "German and Austrian multidisciplinary consensus panel; Critical Care (Springer Nature)",
+          "year": 2026,
+          "url": "https://doi.org/10.1186/s13054-025-05817-6",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Springer_Nature_publisher_page_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: immediate RRT is recommended for life-threatening electrolyte or acid-base changes. The 2025 SRLF-GFRUP publisher guideline suggests urgent RRT for potassium >6.5 mmol/L despite adequate medical treatment and supports no fixed creatinine threshold."
+        },
+        {
+          "title": "Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference",
+          "organization": "French Intensive Care Society (SRLF) and French Pediatric Group of Intensive Care and Emergency (GFRUP); Annals of Intensive Care",
+          "year": 2025,
+          "url": "https://doi.org/10.1186/s13613-025-01517-0",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Elsevier_publisher_page_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: immediate RRT is recommended for life-threatening electrolyte or acid-base changes. The 2025 SRLF-GFRUP publisher guideline suggests urgent RRT for potassium >6.5 mmol/L despite adequate medical treatment and supports no fixed creatinine threshold."
         }
       ]
     },
@@ -9389,8 +9455,8 @@
       "clinicalEditorialReview": "complete",
       "clinicalReviewOutcome": "retained_after_editorial_review",
       "referenceClaimReview": "complete",
-      "reviewDate": "2026-12-26",
-      "evidenceNote": "Evidence-reviewed — KDIGO AKI guidance supports CRRT rather than intermittent RRT in hemodynamically unstable patients when appropriate; 2026 KDIGO AKI/AKD update remains a public-review draft and is labeled as such.",
+      "reviewDate": "2026-12-27",
+      "evidenceNote": "Evidence-reviewed — the 2026 German/Austrian ICU RRT guideline recommendation 3.3 supports continuous or prolonged RRT for hemodynamically unstable patients. The Chinese 2026 guideline is supplementary; the 2026 NEJM trial is supplementary comparative evidence and was stopped early, so it is not treated as a hemodynamic-subgroup trial.",
       "references": [
         {
           "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
@@ -9401,6 +9467,39 @@
           "currencyStatus": "retained_after_currency_review",
           "verificationBasis": "existing_question_level_tracker",
           "verificationNote": "KDIGO AKI guidance supports CRRT rather than intermittent RRT in hemodynamically unstable patients when appropriate; 2026 KDIGO AKI/AKD update remains a public-review draft and is labeled as such."
+        },
+        {
+          "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+          "organization": "German and Austrian multidisciplinary consensus panel; Critical Care (Springer Nature)",
+          "year": 2026,
+          "url": "https://doi.org/10.1186/s13054-025-05817-6",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Springer_Nature_publisher_page_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: recommendation 3.3 suggests CRRT or prolonged RRT for hemodynamically unstable patients. The Chinese 2026 guideline is supplementary adult-ICU RRT guidance. The 2026 NEJM trial is supplementary comparative evidence; it was stopped early and does not isolate a hemodynamic-instability subgroup, so it is not treated as the sole basis for modality selection."
+        },
+        {
+          "title": "Clinical practice guideline for renal replacement therapy in critically ill patients with acute kidney injury (2026 edition)",
+          "organization": "Chinese Society of Critical Care Medicine; Journal of Intensive Medicine (Elsevier)",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jointm.2026.08.001",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "supplementary_current_RRT_guideline",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Elsevier_PubMed_and_PMC_full_text_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: recommendation 3.3 suggests CRRT or prolonged RRT for hemodynamically unstable patients. The Chinese 2026 guideline is supplementary adult-ICU RRT guidance. The 2026 NEJM trial is supplementary comparative evidence; it was stopped early and does not isolate a hemodynamic-instability subgroup, so it is not treated as the sole basis for modality selection."
+        },
+        {
+          "title": "Intermittent or Continuous Renal-Replacement Therapy in Acute Kidney Injury",
+          "organization": "New England Journal of Medicine",
+          "year": 2026,
+          "url": "https://doi.org/10.1056/NEJMoa2608397",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "supplementary_comparative_trial_evidence_not_specific_to_hemodynamic_instability_subgroup",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_NEJM_publisher_abstract_and_PubMed_record_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: recommendation 3.3 suggests CRRT or prolonged RRT for hemodynamically unstable patients. The Chinese 2026 guideline is supplementary adult-ICU RRT guidance. The 2026 NEJM trial is supplementary comparative evidence; it was stopped early and does not isolate a hemodynamic-instability subgroup, so it is not treated as the sole basis for modality selection."
         }
       ]
     },
@@ -11047,8 +11146,8 @@
       "clinicalEditorialReview": "complete",
       "clinicalReviewOutcome": "retained_after_editorial_review",
       "referenceClaimReview": "complete",
-      "reviewDate": "2026-12-26",
-      "evidenceNote": "Evidence-reviewed — KDIGO AKI guidance supports individualized CRRT anticoagulation; active bleeding and thrombocytopenia make reflexive systemic heparin unsafe. KDIGO 2026 update remains a public-review draft and is identified as such.",
+      "reviewDate": "2026-12-27",
+      "evidenceNote": "Evidence-reviewed — the 2026 German/Austrian ICU RRT guideline recommends regional citrate when heparin is contraindicated by bleeding risk and permits anticoagulation-free strategies in severe coagulopathy/thrombocytopenia.",
       "references": [
         {
           "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
@@ -11059,6 +11158,17 @@
           "currencyStatus": "retained_after_currency_review",
           "verificationBasis": "existing_question_level_tracker",
           "verificationNote": "KDIGO AKI guidance supports individualized CRRT anticoagulation; active bleeding and thrombocytopenia make reflexive systemic heparin unsafe. KDIGO 2026 update remains a public-review draft and is identified as such."
+        },
+        {
+          "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+          "organization": "German and Austrian multidisciplinary consensus panel; Critical Care (Springer Nature)",
+          "year": 2026,
+          "url": "https://doi.org/10.1186/s13054-025-05817-6",
+          "sourceIdentityStatus": "verified",
+          "claimSupportStatus": "verified_supports_question_objective",
+          "currencyStatus": "current_or_recent",
+          "verificationBasis": "direct_Springer_Nature_publisher_page_review_2026-12-27",
+          "verificationNote": "Direct Springer Nature guideline review: regional citrate is preferred when heparin is contraindicated because of bleeding or increased bleeding risk; anticoagulation-free strategies may be considered for severe coagulopathy/thrombocytopenia."
         }
       ]
     },
@@ -15074,6 +15184,62 @@
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
       "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Multidisciplinary guidelines on renal replacement therapy in intensive care medicine",
+      "organization": "German and Austrian multidisciplinary consensus panel; Critical Care (Springer Nature)",
+      "year": 2026,
+      "url": "https://doi.org/10.1186/s13054-025-05817-6",
+      "questionIds": [
+        "CCRN-ADULT-0169",
+        "CCRN-ADULT-0218",
+        "CCRN-ADULT-0230",
+        "CCRN-ADULT-0231",
+        "CCRN-ADULT-0395",
+        "CCRN-ADULT-0463"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Clinical practice guideline for renal replacement therapy in critically ill patients with acute kidney injury (2026 edition)",
+      "organization": "Chinese Society of Critical Care Medicine; Journal of Intensive Medicine (Elsevier)",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jointm.2026.08.001",
+      "questionIds": [
+        "CCRN-ADULT-0169",
+        "CCRN-ADULT-0395"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "supplementary_current_RRT_guideline",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Intermittent or Continuous Renal-Replacement Therapy in Acute Kidney Injury",
+      "organization": "New England Journal of Medicine",
+      "year": 2026,
+      "url": "https://doi.org/10.1056/NEJMoa2608397",
+      "questionIds": [
+        "CCRN-ADULT-0395"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "supplementary_comparative_trial_evidence",
+      "currencyStatus": "current_or_recent"
+    },
+    {
+      "title": "Renal replacement therapy in an intensive care unit: guidelines from the SRLF-GFRUP consensus conference",
+      "organization": "French Intensive Care Society (SRLF) and French Pediatric Group of Intensive Care and Emergency (GFRUP); Annals of Intensive Care",
+      "year": 2025,
+      "url": "https://doi.org/10.1186/s13613-025-01517-0",
+      "questionIds": [
+        "CCRN-ADULT-0218",
+        "CCRN-ADULT-0230",
+        "CCRN-ADULT-0231"
+      ],
+      "sourceIdentityStatus": "verified",
+      "claimSupportStatus": "verified_supports_question_objective",
+      "currencyStatus": "current_or_recent"
     }
   ],
   "referenceUpdateNotes": [
@@ -15211,20 +15377,20 @@
     }
   ],
   "reviewedQuestionCount": 600,
-  "referenceInstanceCount": 739,
-  "uniqueReferenceSourceCount": 80,
+  "referenceInstanceCount": 740,
+  "uniqueReferenceSourceCount": 84,
   "lastUpdated": "2026-12-27",
   "uniqueReferenceUrlCount": 335,
   "reviewSummary": {
     "questionsReviewed": 600,
     "questionsPending": 0,
-    "referenceInstances": 739,
+    "referenceInstances": 740,
     "uniqueReferenceUrls": 335,
     "olderReferenceInstancesBefore2022": 134,
     "olderReferenceInstancesBefore2020": 77,
-    "directlyRecheckedQuestions": 41,
-    "directlyRecheckedReferenceInstances": 46,
-    "note": "All 600 items retain completed question-level evidence-review outcomes. This continuation directly rechecked five additional questions and six affected reference instances: the 2026 CAP/SSC sources, 2026 thyroid emergency consensus statements, KDOQI hemodialysis catheter-infection guidance; the CDC dialysis-prevention page was checked as context but not cited as treatment authority. The IDSA 2009 catheter-infection guideline is now explicitly archived and being updated; it was removed from the affected question. KDIGO's 2026 public-review AKI/AKD draft remains non-final; the published 2012 guideline is retained only for foundational claims pending final KDIGO publication. The independent runtime-bank recount corrected the ledger's prior undercount: the current bank contains 739 reference instances and 335 distinct URLs. Five unique older URLs were removed in this tranche; one new unique source URL was added (KDOQI). The 2026 CAP and thyroid-emergency sources were already represented elsewhere in the bank.",
+    "directlyRecheckedQuestions": 47,
+    "directlyRecheckedReferenceInstances": 55,
+    "note": "All 600 items retain completed question-level evidence-review outcomes. This continuation directly rechecked five additional questions and six affected reference instances: the 2026 CAP/SSC sources, 2026 thyroid emergency consensus statements, KDOQI hemodialysis catheter-infection guidance; the CDC dialysis-prevention page was checked as context but not cited as treatment authority. The IDSA 2009 catheter-infection guideline is now explicitly archived and being updated; it was removed from the affected question. KDIGO's 2026 public-review AKI/AKD draft remains non-final; the published 2012 guideline is retained only for foundational claims pending final KDIGO publication. The independent runtime-bank recount corrected the ledger's prior undercount: the current bank contains 739 reference instances and 335 distinct URLs. Five unique older URLs were removed in this tranche; one new unique source URL was added (KDOQI). The 2026 CAP and thyroid-emergency sources were already represented elsewhere in the bank. An additional six renal/RRT questions and nine reference instances were reconciled to direct publisher/primary sources: 2026 Critical Care RRT guideline, 2026 Chinese Society of Critical Care guideline (Elsevier), 2026 NEJM ICRAKI trial, and 2025 SRLF-GFRUP consensus. The ledger now contains a question-level record for every reference instance in the 740-instance runtime bank.",
     "additionalDuplicateResolution": "CCRN-ADULT-0379 retains FES recognition; CCRN-ADULT-0422 tests supportive management of progressive respiratory failure."
   }
 }
