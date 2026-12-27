@@ -59,6 +59,50 @@ final class PrepQuestionDecodingTests: XCTestCase {
         XCTAssertTrue(question.isEligible(for: .ccrnAdult, preview: true))
     }
 
+
+    func testCorrectOptionIsNotRepeatedInDistractorExplanations() throws {
+        let json = """
+        {
+          "questionId": "FNP-TEST-0002",
+          "stem": "Which option is correct?",
+          "options": {"A":"Correct", "B":"Incorrect", "C":"Incorrect", "D":"Incorrect"},
+          "correctAnswer": "A",
+          "rationale": {
+            "correctAnswer": "A is correct.",
+            "distractors": [
+              {"optionId": "A", "whyIncorrect": "Must not appear."},
+              {"optionId": "B", "whyIncorrect": "B is incorrect."}
+            ]
+          },
+          "reviewStatus": "clinically_reviewed",
+          "examMappings": {"aanpcbFnpC": {"eligible": true}}
+        }
+        """
+        let question = try JSONDecoder().decode(PrepQuestion.self, from: Data(json.utf8))
+        XCTAssertEqual(question.rationale.distractors.map(\.optionID), ["B"])
+    }
+
+    func testDecodesWrappedCCRNBank() throws {
+        let json = """
+        {
+          "certificationId": "ccrn-adult-direct-care",
+          "questions": [{
+            "questionId": "CCRN-ADULT-0001",
+            "stem": "Which action is appropriate?",
+            "options": {"A":"One", "B":"Two", "C":"Three", "D":"Four"},
+            "correctOptionId": "A",
+            "rationale": "The first action is appropriate.",
+            "reviewStatus": "draft_needs_evidence_based_verification"
+          }]
+        }
+        """
+        let bank = try JSONDecoder().decode(QuestionBank.self, from: Data(json.utf8))
+        XCTAssertEqual(bank.questions.count, 1)
+        XCTAssertEqual(bank.questions.first?.id, "CCRN-ADULT-0001")
+        XCTAssertTrue(bank.questions[0].isEligible(for: .ccrnAdult, preview: true))
+        XCTAssertFalse(bank.questions[0].isEligible(for: .ccrnAdult))
+    }
+
     func testBarkleyDraftStatusIsPreservedAsStandardSession() throws {
         let json = """
         {
