@@ -8,7 +8,14 @@ public struct PrepEdAccount: Codable, Sendable {
 }
 
 private struct AuthResponse: Decodable {
-    struct User: Decodable { let id: String; let app_metadata: [String: String]?; let user_metadata: [String: String]? }
+    struct Metadata: Decodable {
+        let username: String?
+    }
+    struct User: Decodable {
+        let id: String
+        let app_metadata: Metadata?
+        let user_metadata: Metadata?
+    }
     let access_token: String
     let refresh_token: String
     let expires_in: Int
@@ -152,7 +159,7 @@ public final class AccountService: ObservableObject {
             throw Self.serverError(data, fallback: "Sign-in failed. Check your username and password.")
         }
         let decoded = try JSONDecoder().decode(AuthResponse.self, from: data)
-        let username = decoded.user.app_metadata?["username"] ?? decoded.user.user_metadata?["username"] ?? String(email.split(separator: "@").first ?? "Learner")
+        let username = decoded.user.app_metadata?.username ?? decoded.user.user_metadata?.username ?? String(email.split(separator: "@").first ?? "Learner")
         let account = PrepEdAccount(id: decoded.user.id, username: username)
         let auth = StoredAuth(
             accessToken: decoded.access_token,
