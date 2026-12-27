@@ -92,11 +92,9 @@ private struct CertificationCard: View {
                         .font(.caption)
                         .foregroundStyle(PrepEdPalette.muted)
                         .multilineTextAlignment(.leading)
-                    HStack(spacing: 8) {
-                        Text("\(certification.sourceQuestionCount.formatted()) source questions")
-                        Text("·")
-                        Text(stageLabel)
-                    }
+                    Text(stageLabel)
+                        .font(.caption2)
+                        .foregroundStyle(PrepEdPalette.muted)
                     .font(.caption2)
                     .foregroundStyle(PrepEdPalette.muted)
                 }
