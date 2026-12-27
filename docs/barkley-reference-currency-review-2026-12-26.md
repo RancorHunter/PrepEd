@@ -782,3 +782,13 @@ An independent batch-to-register comparison found one stale undated-register ent
 - **BARKLEY-0042 — inferior MI:** 2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS guideline is current for acute management. The question tests inferior-lead localization, so the 2018 Fourth Universal Definition of MI remains the appropriate source and is not superseded by a management guideline.
 - **BARKLEY-0034–0037 — valvular vs HCM:** kept distinct: 2020 ACC/AHA valvular guideline for valve evaluation; corrected q0036 to the 2024 HCM guideline.
 - Active references: **787 total; 200 pre-2022 instances across 163 locators; 128 undated instances across 127 locators**.
+
+
+### Publisher verification — HIPAA threat disclosure, scoliosis, diabetes insipidus, and anti-obesity labeling (December 27, 2026)
+
+- **BARKLEY-0295 — serious/imminent threat disclosure:** HHS HIPAA FAQ displays Last reviewed September 12, 2017. Replaced the Cornell CFR mirror with the official eCFR §164.512(j) text, current through December 22, 2026 and last amended December 18, 2026. The current regulation supports disclosure to avert a serious threat to health or safety; state-specific duty-to-warn/protect law still determines mandatory duties.
+- **BARKLEY-0335 — scoliosis:** Scoliosis Research Society official page directly checked. It supports Adams forward-bend test, scoliometer, standing radiographs, Cobb-angle measurement, and >10° threshold. No page date displayed; retained as undated.
+- **BARKLEY-0361 — diabetes insipidus:** Endotext diagnostic-testing PDF updated November 21, 2025; supports hypotonic polyuria confirmation and differentiation of AVP deficiency/resistance from primary polydipsia.
+- **BARKLEY-0362 — anti-obesity medication:** DailyMed Zepbound label updated December 17, 2026; supports the product-specific chronic weight-management indication.
+- Three undated instances removed; HHS FAQ moved into pre-2022 watchlist; official eCFR remains as a current, undated dynamic legal source.
+- Reconciled inventory: **553 questions; 787 references; 201 pre-2022 instances across 164 locators; 125 undated instances across 124 unique locators**.
