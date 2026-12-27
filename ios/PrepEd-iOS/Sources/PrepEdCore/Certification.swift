@@ -1,6 +1,6 @@
 import Foundation
 
-public enum Certification: String, CaseIterable, Identifiable, Sendable {
+public enum Certification: String, CaseIterable, Identifiable, Hashable, Sendable {
     case fnpC = "aanpcb-fnp-c"
     case fnpBC = "ancc-fnp-bc"
     case ccrnAdult = "ccrn-adult-direct-care"
