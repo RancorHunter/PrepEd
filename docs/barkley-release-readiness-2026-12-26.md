@@ -270,3 +270,12 @@ The latest source inventory remains **553 questions; 778 reference instances; 15
 - **BARKLEY-0270–0273:** CDC provider Clinical Guidance page published July 31, 2024 and updated July 17, 2025 explicitly states the 2021 STI Treatment Guidelines are CDC's most current comprehensive recommendations. Added this currentness cross-check while retaining disease-specific CDC pages for dosing/regimen claims.
 - Current reconciled inventory: **553 questions; 781 references; 194 pre-2022 instances across 155 locators; 180 undated instances across 179 locators**.
 - This tranche did not change stems, answer keys, rationales, distractors, or clinical pearls. Remaining undated sources and broader semantic/evidence checks remain open; release remains **HOLD**.
+
+
+## Publisher verification continuation — HZO, acne, and erythema multiforme (2026-12-27)
+
+- **BARKLEY-0246:** AAO EyeNet article dated January 1, 2020; AAO EyeWiki HZO page marked Up to Date by assigned editor September 28, 2026. The former moves to the pre-2022 watchlist; the latter leaves the undated register.
+- **BARKLEY-0248:** AAD 2024 acne guideline news release publisher date confirmed as January 31, 2024; citation dated and removed from undated register.
+- **BARKLEY-0249:** DermNet erythema multiforme article author/date confirmed February 2022; citation dated and removed from undated register. It directly supports target lesions, HSV association, and SJS/TEN distinction.
+- Current inventory: **553 questions; 781 references; 195 pre-2022 instances across 156 locators; 177 undated instances across 176 locators**.
+- No question content changed. Remaining undated sources and broader semantic/evidence checks remain open; release remains **HOLD**.
