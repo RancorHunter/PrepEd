@@ -39,3 +39,16 @@ jobs:
         run: swift test
       - name: Build native app target for macOS compile validation
         run: swift build --target PrepEdApp
+      - name: Build and launch the native app with xtool on iOS Simulator
+        run: |
+          brew install xtool-org/tap/xtool
+          xcrun simctl list devices available
+          xtool dev run --simulator
+          xcrun simctl io booted screenshot "$RUNNER_TEMP/preped-ios-simulator.png"
+      - name: Upload iOS Simulator smoke-test screenshot
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: preped-ios-simulator-smoke-test
+          path: ${{ runner.temp }}/preped-ios-simulator.png
+          if-no-files-found: ignore
