@@ -63,6 +63,28 @@ final class ProgressPayloadMergerTests: XCTestCase {
         XCTAssertEqual(attempts.first { $0["questionId"] as? String == "Q2" }?["correct"] as? Bool, false)
     }
 
+    func testLegacyCloudAttemptsAreScopedByCertificationAndScopedRecordsWin() throws {
+        let payload: [String: Any] = [
+            ProgressStorageKey.legacyCloudProgress: [
+                "attempts": [
+                    ["questionId": "FNP-1", "examId": Certification.fnpC.rawValue, "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "correct": true],
+                    ["questionId": "CMC-1", "examId": Certification.cmc.rawValue, "attemptedAt": "2026-12-01T11:00:00Z", "selectedOptionId": "B", "correct": true]
+                ]
+            ],
+            ProgressStorageKey.cloudProgress(certification: .fnpC): [
+                "attempts": [
+                    ["questionId": "FNP-1", "examId": Certification.fnpC.rawValue, "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "correct": false]
+                ]
+            ]
+        ]
+        let fnp = ProgressPayloadMerger.attempts(for: .fnpC, in: payload)
+        XCTAssertEqual(fnp.count, 1)
+        XCTAssertEqual(fnp.first?["correct"] as? Bool, false)
+        let cmc = ProgressPayloadMerger.attempts(for: .cmc, in: payload)
+        XCTAssertEqual(cmc.count, 1)
+        XCTAssertEqual(cmc.first?["questionId"] as? String, "CMC-1")
+    }
+
     func testIncomingNewCertificationKeyDoesNotReplaceExistingKeys() throws {
         let existing = ["existing": ["attempts": []]] as [String: Any]
         let incoming = ["new": ["attempts": []]] as [String: Any]

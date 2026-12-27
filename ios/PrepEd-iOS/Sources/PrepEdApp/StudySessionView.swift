@@ -705,8 +705,8 @@ struct StudySessionView: View {
         do {
             let cloudState = try await account.fetchProgressState()
             guard account.account?.id == expectedAccountID else { return }
-            if let cloudRecord = cloudState[cloudProgressKey] as? [String: Any],
-               let cloudAttempts = cloudRecord["attempts"] {
+            let cloudAttempts = ProgressPayloadMerger.attempts(for: certification, in: cloudState)
+            if !cloudAttempts.isEmpty {
                 let data = try JSONSerialization.data(withJSONObject: cloudAttempts)
                 let remote = try JSONDecoder().decode([StudyAttempt].self, from: data)
                 var merged = Dictionary<String, StudyAttempt>()

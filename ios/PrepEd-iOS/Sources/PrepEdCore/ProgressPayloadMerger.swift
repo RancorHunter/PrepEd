@@ -5,6 +5,39 @@ public enum ProgressPayloadMergerError: Error, Equatable {
 }
 
 public enum ProgressPayloadMerger {
+    /// Reads the certification-scoped attempts and migrates matching records from
+    /// the browser's legacy unscoped progress key without mixing certifications.
+    public static func attempts(for certification: Certification, in payload: [String: Any]) -> [[String: Any]] {
+        let scoped = (payload[ProgressStorageKey.cloudProgress(certification: certification)] as? [String: Any])?["attempts"] as? [[String: Any]] ?? []
+        let legacy = (payload[ProgressStorageKey.legacyCloudProgress] as? [String: Any])?["attempts"] as? [[String: Any]] ?? []
+        var byIdentity: [String: [String: Any]] = [:]
+        for attempt in legacy where attempt["examId"] as? String == certification.rawValue {
+            byIdentity[identity(of: attempt)] = attempt
+        }
+        for attempt in scoped {
+            byIdentity[identity(of: attempt)] = attempt
+        }
+        return byIdentity.values.sorted(by: attemptOrder)
+    }
+
+    private static func identity(of attempt: [String: Any]) -> String {
+        [
+            attempt["questionId"] as? String ?? "",
+            attempt["attemptedAt"] as? String ?? "",
+            attempt["selectedOptionId"] as? String ?? ""
+        ].joined(separator: "|")
+    }
+
+    private static func attemptOrder(_ lhs: [String: Any], _ rhs: [String: Any]) -> Bool {
+        let leftDate = lhs["attemptedAt"] as? String ?? ""
+        let rightDate = rhs["attemptedAt"] as? String ?? ""
+        if leftDate != rightDate { return leftDate < rightDate }
+        let leftID = lhs["questionId"] as? String ?? ""
+        let rightID = rhs["questionId"] as? String ?? ""
+        if leftID != rightID { return leftID < rightID }
+        return (lhs["selectedOptionId"] as? String ?? "") < (rhs["selectedOptionId"] as? String ?? "")
+    }
+
     /// Merges browser-compatible per-certification progress keys without discarding
     /// attempts already present in the remote payload.
     public static func merge(existing: Data, incoming: Data) throws -> Data {
@@ -24,22 +57,9 @@ public enum ProgressPayloadMerger {
                    let newAttempts = incomingRecord["attempts"] as? [[String: Any]] {
                     var byIdentity: [String: [String: Any]] = [:]
                     for attempt in oldAttempts + newAttempts {
-                        let identity = [
-                            attempt["questionId"] as? String ?? "",
-                            attempt["attemptedAt"] as? String ?? "",
-                            attempt["selectedOptionId"] as? String ?? ""
-                        ].joined(separator: "|")
-                        byIdentity[identity] = attempt
+                        byIdentity[identity(of: attempt)] = attempt
                     }
-                    mergedIncoming["attempts"] = byIdentity.values.sorted {
-                        let leftDate = $0["attemptedAt"] as? String ?? ""
-                        let rightDate = $1["attemptedAt"] as? String ?? ""
-                        if leftDate != rightDate { return leftDate < rightDate }
-                        let leftID = $0["questionId"] as? String ?? ""
-                        let rightID = $1["questionId"] as? String ?? ""
-                        if leftID != rightID { return leftID < rightID }
-                        return ($0["selectedOptionId"] as? String ?? "") < ($1["selectedOptionId"] as? String ?? "")
-                    }
+                    mergedIncoming["attempts"] = byIdentity.values.sorted(by: attemptOrder)
                 }
                 result[key] = existingRecord.merging(mergedIncoming) { _, new in new }
             } else {

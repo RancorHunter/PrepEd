@@ -11,6 +11,10 @@ public enum ProgressStorageKey {
         "preped.bookmarks.\(accountID ?? "guest").\(certification.rawValue)"
     }
 
+    public static var legacyCloudProgress: String {
+        namespace + "progress"
+    }
+
     public static func cloudProgress(certification: Certification) -> String {
         namespace + "progress:" + certification.rawValue
     }
