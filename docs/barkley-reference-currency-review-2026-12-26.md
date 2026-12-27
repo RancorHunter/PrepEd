@@ -538,3 +538,17 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 
 
 **BARKLEY-0183 source relevance correction:** replaced the delayed-puberty referral citation with the Merck Manual Professional Precocious Puberty page (full review June 2026; last updated October 2026), which directly supports the question's normal first pubertal signs in girls and boys. No question content or answer changed. Updated the pre-2022 inventory to remove this no-longer-used 2020 citation.
+
+
+### Publisher verification — headache, depression, and psychopharmacology references (December 27, 2026)
+
+- **BARKLEY-0190 — sumatriptan contraindications:** DailyMed label effective September 2, 2026; confirms contraindications including ischemic CAD and prior stroke/TIA.
+- **BARKLEY-0193 — tension-type headache:** ICHD-3 is the current International Headache Society classification; 3rd edition published 2018 and supplies the official frequent episodic criteria.
+- **BARKLEY-0202 — depression screening:** USPSTF final recommendation dated June 20, 2023; Grade B for adult depression screening and I statement for suicide-risk screening.
+- **BARKLEY-0203 — MDD treatment:** dated the official VA/DoD MDD guideline to its 2022 edition and linked the official PDF.
+- **BARKLEY-0205 — bupropion contraindications:** DailyMed label effective December 1, 2026 (revised December 2026); confirms current/prior bulimia or anorexia as a contraindication due to seizure risk.
+- **BARKLEY-0208 — serotonin syndrome:** FDA safety communication published March 22, 2016; directly identifies opioid-serotonergic interactions.
+- **BARKLEY-0209 — neuroleptic malignant syndrome:** StatPearls chapter last updated April 24, 2023; supports the defining clinical syndrome.
+- **BARKLEY-0201, 0204, 0207, 0210:** NIMH/FDA official pages were checked; no publication/update date is displayed, so they remain undated rather than receiving inferred years.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated seven dated question citations, four current-page verification statuses, their audit-register entries, and the undated-reference register.
+- Reconciled inventory: **553 questions; 778 reference instances; 186 pre-2022 instances; 202 undated instances across 201 undated source locators**.
