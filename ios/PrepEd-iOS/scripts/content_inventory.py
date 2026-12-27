@@ -90,7 +90,7 @@ def validate_question_structure(name: str, questions: list[dict]):
             legacy = question.get("distractorRationales", "")
             if isinstance(legacy, str):
                 distractors = {
-                    match.group(1) for match in re.finditer(r"(?:^|\\s)([A-D]):\\s*([^\\n]+)", legacy)
+                    match.group(1) for match in re.finditer(r"(?:^| )([A-D]): *(.*?)(?= [A-D]:|$)", legacy, flags=re.S)
                     if match.group(2).strip()
                 }
         expected_distractors = option_ids - {answer}
