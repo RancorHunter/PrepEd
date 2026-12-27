@@ -106,8 +106,9 @@ final class ExamBlueprintTests: XCTestCase {
             try question(id: "CMC-OTHER", domain: "III. Therapeutic Interventions", age: nil, mapping: "cmc")
         ]
         let result = try MockExamBuilder.build(questions: questions, blueprint: blueprint)
-        XCTAssertTrue(result.scoredQuestionIDs.contains("CMC-CV"))
-        XCTAssertTrue(result.scoredQuestionIDs.contains("CMC-TX"))
+        let scored = questions.filter { result.scoredQuestionIDs.contains($0.id) }
+        XCTAssertEqual(scored.filter { $0.subjectID == "cardiovascular-conditions" }.count, 1)
+        XCTAssertEqual(scored.filter { $0.subjectID == "therapeutic-interventions" }.count, 1)
     }
 
     func testBarkleyUsesProportionalSubjectAllocation() throws {
