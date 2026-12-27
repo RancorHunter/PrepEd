@@ -4,8 +4,8 @@
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
   "totalReferenceInstances": 785,
-  "undatedReferenceInstances": 153,
-  "uniqueUndatedSourceLocators": 152,
+  "undatedReferenceInstances": 138,
+  "uniqueUndatedSourceLocators": 137,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -429,26 +429,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     },
     {
-      "questionId": "BARKLEY-0367",
-      "topic": "Fecal-oral transmission",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Clinical Overview of Hepatitis A: primarily fecal-oral transmission through contaminated food/water or close contact; sexual transmission can occur. https://www.cdc.gov/hepatitis-a/hcp/clinical-overview/index.html",
-      "sourceLocator": "https://www.cdc.gov/hepatitis-a/hcp/clinical-overview/index.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0367",
-      "topic": "Fecal-oral transmission",
-      "referenceIndex": 1,
-      "referenceText": "CDC Yellow Book. Hepatitis A: transmission and prevention. https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/hepatitis-a.html",
-      "sourceLocator": "https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/hepatitis-a.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
-    },
-    {
       "questionId": "BARKLEY-0379",
       "topic": "Initial prenatal laboratory testing",
       "referenceIndex": 1,
@@ -634,16 +614,6 @@
       "referenceIndex": 2,
       "referenceText": "CDC. HPV Vaccination Recommendations. https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
       "sourceLocator": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0415",
-      "topic": "Varicella classically",
-      "referenceIndex": 1,
-      "referenceText": "CDC. Clinical Guidance for People at Risk for Severe Varicella: antiviral treatment and infection-control recommendations. https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html",
-      "sourceLocator": "https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
@@ -879,46 +849,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
     },
     {
-      "questionId": "BARKLEY-0439",
-      "topic": "level above the reference value warrants follow-up",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Recommended Actions Based on Blood Lead Level: venous BLL 3.5–9 µg/dL, follow-up testing at about 3 months and then 6–9 months as it declines. https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/",
-      "sourceLocator": "https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0439",
-      "topic": "level above the reference value warrants follow-up",
-      "referenceIndex": 1,
-      "referenceText": "CDC. Blood Lead Reference Value: 3.5 µg/dL for children. https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
-      "sourceLocator": "https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
-    },
-    {
-      "questionId": "BARKLEY-0441",
-      "topic": "Pediatric BMI-for-age: overweight classification",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Child and Teen BMI Categories: overweight is BMI-for-age >=85th and <95th percentile; obesity >=95th percentile. https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html",
-      "sourceLocator": "https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0441",
-      "topic": "Pediatric BMI-for-age: overweight classification",
-      "referenceIndex": 1,
-      "referenceText": "CDC. Plotting and Interpreting BMI-for-Age. https://www.cdc.gov/growth-chart-training/hcp/using-bmi/plotting-interpreting-bmi.html",
-      "sourceLocator": "https://www.cdc.gov/growth-chart-training/hcp/using-bmi/plotting-interpreting-bmi.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
-    },
-    {
       "questionId": "BARKLEY-0443",
       "topic": "Rear-facing car seat transition criteria",
       "referenceIndex": 1,
@@ -937,36 +867,6 @@
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0445",
-      "topic": "adhesive tape test",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Diagnosing Pinworms: tape test first thing in morning before washing, toileting or dressing, ideally three mornings in a row. https://www.cdc.gov/pinworm/diagnosing/",
-      "sourceLocator": "https://www.cdc.gov/pinworm/diagnosing/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0445",
-      "topic": "adhesive tape test",
-      "referenceIndex": 1,
-      "referenceText": "CDC. Clinical Overview of Pinworm Infection: mebendazole, albendazole or pyrantel; repeat treatment after 2 weeks and treat household contacts. https://www.cdc.gov/pinworm/hcp/clinical-overview/",
-      "sourceLocator": "https://www.cdc.gov/pinworm/hcp/clinical-overview/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
-    },
-    {
-      "questionId": "BARKLEY-0445",
-      "topic": "adhesive tape test",
-      "referenceIndex": 2,
-      "referenceText": "CDC. Preventing Pinworm Infection: hygiene, laundry and simultaneous household treatment. https://www.cdc.gov/pinworm/prevention/",
-      "sourceLocator": "https://www.cdc.gov/pinworm/prevention/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
     },
     {
       "questionId": "BARKLEY-0446",
@@ -1089,16 +989,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     },
     {
-      "questionId": "BARKLEY-0470",
-      "topic": "Annual influenza vaccination",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Who Needs a Flu Vaccine. https://www.cdc.gov/flu/vaccines/vaccinations.html",
-      "sourceLocator": "https://www.cdc.gov/flu/vaccines/vaccinations.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
       "questionId": "BARKLEY-0472",
       "topic": "Severe hyperkalemia",
       "referenceIndex": 0,
@@ -1184,46 +1074,6 @@
       "referenceIndex": 1,
       "referenceText": "North American Spine Society. Evidence-Based Clinical Guidelines for Diagnosis and Treatment of Degenerative Lumbar Spinal Stenosis. https://www.spine.org/Portals/0/assets/downloads/ResearchClinicalCare/Guidelines/LumbarStenosis.pdf",
       "sourceLocator": "https://www.spine.org/Portals/0/assets/downloads/ResearchClinicalCare/Guidelines/LumbarStenosis.pdf",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0492",
-      "topic": "Permethrin 1%",
-      "referenceIndex": 1,
-      "referenceText": "CDC. About Head Lice: diagnosis and prevention. https://www.cdc.gov/lice/about/index.html",
-      "sourceLocator": "https://www.cdc.gov/lice/about/index.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0495",
-      "topic": "Scarlet fever: group A streptococcal toxin-mediated illness",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Clinical Guidance for Scarlet Fever: diagnosis, RADT/throat culture and treatment. Penicillin/amoxicillin first-line for 10 days. https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html",
-      "sourceLocator": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0496",
-      "topic": "Mumps",
-      "referenceIndex": 1,
-      "referenceText": "CDC. Mumps Clinical Diagnosis Fact Sheet: reporting, specimen collection and isolation. https://www.cdc.gov/mumps/communication-resources/mumps-clinical-diagnosis.html",
-      "sourceLocator": "https://www.cdc.gov/mumps/communication-resources/mumps-clinical-diagnosis.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0497",
-      "topic": "Rubella",
-      "referenceIndex": 0,
-      "referenceText": "CDC. Clinical Overview of Rubella: clinical diagnosis unreliable; isolate and report suspected cases; PCR/serology; isolate 7 days after rash onset. https://www.cdc.gov/rubella/hcp/clinical-overview/",
-      "sourceLocator": "https://www.cdc.gov/rubella/hcp/clinical-overview/",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
