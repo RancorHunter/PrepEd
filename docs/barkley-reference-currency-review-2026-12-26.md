@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 776 reference instances; 221 pre-2022 reference instances; 51 undated reference instances across 50 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 777 reference instances; 221 pre-2022 reference instances; 50 undated reference instances across 49 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -254,7 +254,7 @@ The following table is regenerated from the **current final batch files**, after
 
 ## Accounting limitation for undated references
 
-The accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) records all 354 reference instances without a parseable year, across 317 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 259 locators have **not** been conclusively established; these records remain pending source-date verification rather than being labelled current.
+Historical snapshot only: the accompanying [undated-reference instance register](barkley-undated-reference-instance-register-2026-12-26.json) now records the current 50 reference instances without a parseable year, across 49 URL/source locators. Each instance has an explicit interim disposition and exact question linkage. The source dates and current publisher status for all 49 locators have **not** all been conclusively established; direct checks and access limitations are recorded per instance.
 
 ### Additional publisher-level replacements — NICE and AUA (December 26, 2026)
 
@@ -985,3 +985,6 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 
 
 - **BARKLEY-0407:** the CDC Epidemiology Glossary publisher page displays May 15, 2024; added that date to the citation and removed this source instance from the undated register. The definition of point prevalence is directly supported.
+
+
+**Final reconciliation after December 27 publisher tranche:** current bank 553 questions / 777 reference instances / 221 pre-2022 instances / 50 undated instances across 49 source locators. The undated register matches all current citation instances exactly (zero missing, zero stale). Older-source dispositions are documented individually; remaining source-page access limitations are explicit. This summary supersedes all earlier intermediate count snapshots in this append-only audit history.
