@@ -1,0 +1,39 @@
+name: PrepEd iOS Core
+
+on:
+  push:
+    branches:
+      - feat/preped-ios-native-foundation
+    paths:
+      - "ios/PrepEd-iOS/**"
+      - ".github/workflows/ios-core.yml"
+  pull_request:
+    paths:
+      - "ios/PrepEd-iOS/**"
+      - ".github/workflows/ios-core.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: preped-ios-core-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  swift-package:
+    name: Swift package tests and app target build
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: ios/PrepEd-iOS
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+      - name: Report Swift toolchain
+        run: swift --version
+      - name: Validate package manifest
+        run: swift package dump-package
+      - name: Run core unit tests
+        run: swift test
+      - name: Build native app target for macOS compile validation
+        run: swift build --target PrepEdApp
