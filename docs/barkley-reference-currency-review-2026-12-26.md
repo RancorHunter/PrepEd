@@ -535,3 +535,6 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0453 — diaper dermatitis:** HealthyChildren/AAP's Common Diaper Rashes & Treatments page was last updated December 18, 2024 and directly distinguishes irritant from candidal dermatitis and lists escalation signs.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed.
 - Reconciled inventory: **553 questions; 778 reference instances; 185 pre-2022 instances; 209 undated instances across 208 undated source locators**.
+
+
+**BARKLEY-0183 source relevance correction:** replaced the delayed-puberty referral citation with the Merck Manual Professional Precocious Puberty page (full review June 2026; last updated October 2026), which directly supports the question's normal first pubertal signs in girls and boys. No question content or answer changed. Updated the pre-2022 inventory to remove this no-longer-used 2020 citation.
