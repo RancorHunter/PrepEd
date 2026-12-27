@@ -282,3 +282,24 @@ test("Barkley bank loader rejects CCRN Adult and CMC payloads", async () => {
     );
   }
 });
+
+test("Barkley undated-reference instance register matches the current question bank", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register = JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const totalReferences = all.reduce((count,q)=>count+(q.references||[]).length,0);
+  const undated = all.flatMap(q=>(q.references||[]).map((reference,index)=>({questionId:q.questionId,index,reference})).filter(item=>! /\\b(?:19|20)\\d{2}\\b/.test(item.reference)));
+  assert.equal(register.questionCount, all.length);
+  assert.equal(register.totalReferenceInstances, totalReferences);
+  assert.equal(register.undatedReferenceInstances, undated.length);
+  assert.equal(register.records.length, undated.length);
+  assert.equal(register.uniqueUndatedSourceLocators, new Set(register.records.map(item=>item.sourceLocator).filter(Boolean)).size);
+  const questions = new Map(all.map(q=>[q.questionId,q]));
+  for (const record of register.records) {
+    const question = questions.get(record.questionId);
+    assert.ok(question, `missing question ${record.questionId}`);
+    assert.equal(question.references?.[record.referenceIndex], record.referenceText, `${record.questionId} reference ${record.referenceIndex} must match its current bank text`);
+    assert.ok(! /\\b(?:19|20)\\d{2}\\b/.test(record.referenceText), `${record.questionId} register record must remain undated`);
+    assert.ok(record.sourceLocator && record.referenceText.includes(record.sourceLocator), `${record.questionId} source locator must match its citation`);
+  }
+});
