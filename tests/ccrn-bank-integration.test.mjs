@@ -102,3 +102,29 @@ test("CCRN clinical-review ledger has a completed outcome for all 600 questions"
   assert.ok(ledger.questions.every(question => question.clinicalEditorialReview === "complete"));
   assert.ok(ledger.questions.every(question => question.referenceClaimReview === "complete"));
 });
+
+
+test("publisher-reconciled CCRN sources replace archived or superseded references", () => {
+  const byId = new Map(payload.questions.map(question => [question.questionId, question]));
+  const myxedema = "https://doi.org/10.1530/ETJ-26-0044";
+  const thyroidStorm = "https://doi.org/10.1530/ETJ-26-0043";
+  const q0199 = byId.get("CCRN-ADULT-0199");
+  const q0255 = byId.get("CCRN-ADULT-0255");
+  const q0254 = byId.get("CCRN-ADULT-0254");
+  assert.ok(q0199.references.some(reference => reference.url === myxedema));
+  assert.ok(q0255.references.some(reference => reference.url === myxedema));
+  assert.ok(q0254.references.some(reference => reference.url === thyroidStorm));
+  for (const id of ["CCRN-ADULT-0199", "CCRN-ADULT-0255"]) {
+    assert.ok(byId.get(id).references.every(reference => !/2014.*hypothyroidism/i.test(reference.title)));
+  }
+  assert.ok(q0254.references.every(reference => reference.year >= 2026));
+  const dialysis = byId.get("CCRN-ADULT-0209");
+  assert.match(dialysis.stem, /catheter hub and dialysis circuit/i);
+  assert.ok(dialysis.references.some(reference => reference.url.includes("kidney.org") && reference.title.includes("KDOQI")));
+  assert.ok(dialysis.references.some(reference => reference.url.includes("cdc.gov/dialysis-safety")));
+  assert.ok(dialysis.references.every(reference => !reference.url.includes("1093/cid/cis803")));
+  const capShock = byId.get("CCRN-ADULT-0095");
+  assert.ok(capShock.references.some(reference => reference.year === 2026 && reference.organization === "American Thoracic Society"));
+  assert.ok(capShock.references.some(reference => reference.title.includes("Surviving Sepsis Campaign") && reference.year === 2026));
+  assert.ok(capShock.references.every(reference => reference.year !== 2019));
+});
