@@ -4,7 +4,7 @@
 
 - Development branch: feat/preped-ios-native-foundation.
 - Application repository: RancorHunter/PrepEd.
-- Build-tool repository: RancorHunter/xtool, consumed read-only.
+- Build-tool repository: RancorHunter/xtool, consumed read-only. Its main branch was 54 commits behind xtool-org/xtool at the comparison point; the authorized fork is used unchanged rather than silently replaced or upgraded.
 - The browser application and production content host are not replaced or modified by the iOS project.
 - No merge, production deployment, App Store publication, paid service, or xtool source change has been performed.
 
@@ -34,7 +34,7 @@ The source inventory script now checks real-bank exam feasibility as well as str
 - CMC: the blueprint is the AACN test plan effective November 19, 2026. Its published weights are 21% / 21% / 44% / 14%; 75 scored items allocate 16 cardiovascular, 16 non-cardiovascular, 33 therapeutic interventions, and 10 monitoring/diagnostics. The residual pool is sufficient for 15 simulated pretest items. The inventory script also checks presence of key revised topics including SCAD, cardiac arrest/post-ROSC, dyslipidemia, delirium, cardiac MRI/CT, oxygen delivery, cardiac rehabilitation, digoxin levels, and transcatheter interventions.
 - Barkley: all 15 subject pools are represented; a 100-question proportional mock exam is feasible.
 
-CMC's 23 source batches use mixed top-level JSON shapes (arrays and wrapped question objects). The native repository adapter and its tests handle both. Three CMC items use grouped distractor explanations; the native decoder expands those groups to the applicable option IDs.
+The older CMC distribution previously used in project planning (43% cardiovascular, 18% other patient care, 23% therapeutic interventions, 16% monitoring/diagnostics) differs from AACN's current November 19, 2026 test plan. The native board-style mock exam follows the current official 21% / 21% / 44% / 14% plan; the older distribution is not silently substituted.\n\nCMC's 23 source batches use mixed top-level JSON shapes (arrays and wrapped question objects). The native repository adapter and its tests handle both. Three CMC items use grouped distractor explanations; the native decoder expands those groups to the applicable option IDs.
 
 Difficulty taxonomy audit:
 - FNP: 47 easy, 732 moderate, 314 hard.
@@ -47,7 +47,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 ## Native behavior implemented
 
 - SwiftUI application, certification library, and certification-specific content loading.
-- Ten study modes, including saved/bookmarked questions.
+- Ten study modes, including saved/bookmarked questions. The previously requested 36-option study/test catalog is not complete; this native foundation currently exposes ten modes.
 - Per-session answer-option shuffling while preserving original option IDs for scoring and progress records.
 - Correct rationale, distractor explanations, clinical pearls, and references.
 - Subject and concept filtering, custom session size, and timed quiz expiry.
@@ -56,12 +56,12 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 - Testable mock scoring and study-mode selection in PrepEdCore.
 - Progress summary, missed-question review, local bookmarks, and account/certification-scoped local history.
 - Keychain-backed authentication through existing PrepEd Supabase endpoints.
-- Browser-compatible cloud progress keys. Same-device cloud writes are serialized and bound to the account that initiated them; multi-device read/merge/upsert is still non-atomic.
+- Browser-compatible cloud progress keys. Same-device cloud writes are serialized and bound to the account that initiated them; the JSON merge logic is unit-tested, but multi-device read/merge/upsert is still non-atomic.
 - HTTP cache revalidation and per-file disk fallback for previously downloaded question content. Foregrounding the app retries cloud progress sync.
 
 ## Automated verification status
 
-The source inventory and blueprint-feasibility step passed in CI run #134 after the new feasibility checks were added. That run was superseded before Swift tests and app compilation completed. Earlier CI run #74 passed 13 Swift tests and the macOS app-target compile, but it predates the newer mock-exam, content-loader, progress, and bookmark changes.
+The source inventory and domain/age blueprint-feasibility step passed in CI run #134. That run was superseded before Swift tests and app compilation completed. The stricter CMC 2026 topic-match and bank-count checks, progress merge tests, and the full current app changes were added afterward and are awaiting the current-head CI run (#158 at the time of this report). Earlier CI run #74 passed 13 Swift tests and the macOS app-target compile, but it predates the newer mock-exam, content-loader, progress, and bookmark changes.
 
 The latest branch head must pass the full current workflow before those gates are marked complete. The workflow now:
 1. Reports the Swift toolchain and validates the Swift package manifest.
@@ -77,9 +77,10 @@ A macOS package build is not iOS Simulator acceptance. A simulator install/launc
 
 - Latest-head CI completion and review of all test, compile, and simulator logs.
 - Physical iPhone install, login, study, timed-session, offline, and progress-sync acceptance. No physical device is connected to this environment.
-- Real Supabase account integration and token-refresh testing.
+- Real Supabase account integration, token-refresh testing, password recovery, and account deletion flows.
 - Multi-device progress conflict handling. The current GET/merge/upsert flow is serialized only within one app process; it is not an atomic server-side merge.
 - Session recovery after app termination; active question sessions are not yet resumable.
+- Full session/exam history views and the complete 36-option study/test catalog.
 - Bookmarks are local to the device/account and do not sync across devices.
 - Full VoiceOver, Dynamic Type, contrast, and iPad layout audit.
 - User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.
