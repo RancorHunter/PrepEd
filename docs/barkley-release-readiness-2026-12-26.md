@@ -381,3 +381,8 @@ Updated BARKLEY-0517, 0519, 0524, and 0525 against current CMS publisher sources
 ## NCI pediatric oncology source verification — 2026-12-27
 
 Verified the current NCI PDQ publisher update dates for childhood ALL (April 21, 2025), Wilms tumor (April 15, 2025), and neuroblastoma (April 28, 2025). Confirmed claim fit against the three question objectives; no question content changed. Current inventory: **787 references; 203 pre-2022; 133 undated instances across 132 locators**. Remaining undated source and claim-alignment review remains open; release remains **HOLD**.
+
+
+## AHA publisher verification — 2026-12-27
+
+Directly checked four AHA publisher pages for PDA, ASD, coarctation, and angina. Recorded their displayed review dates (July 30, 2026; April 14, 2026; April 14, 2026; January 30, 2025). Claim-fit notes distinguish the angina overview from the separate medication label used for nitroglycerin instructions. Inventory: **787 references; 203 pre-2022; 129 undated instances**. Release remains **HOLD**.
