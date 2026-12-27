@@ -63,9 +63,9 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 
 ## Automated verification status
 
-The source inventory and domain/age blueprint-feasibility step passed in CI run #134. That run was superseded before Swift tests and app compilation completed. The stricter CMC 2026 topic-match and bank-count checks, progress merge tests, and the full current app changes were added afterward and are awaiting the current-head CI run (#158 at the time of this report). Earlier CI run #74 passed 13 Swift tests and the macOS app-target compile, but it predates the newer mock-exam, content-loader, progress, and bookmark changes.
+The application code commit verified by the latest completed core job is `493969d0120dae285a3c85b680217ac383c142b3`. GitHub Actions run [#52191189483](https://github.com/RancorHunter/PrepEd/actions/runs/52191189483) completed the Ubuntu core-test and content-inventory job successfully: **77 Swift tests passed with zero failures**, and the complete source inventory/blueprint-feasibility checks passed. The Apple-platform app-build and iOS Simulator smoke-test job is still queued as of 2026-12-27; current-head macOS compilation and simulator installation/launch are therefore not yet verified. Earlier full simulator run #52183399011 passed, but it predates the active-session and session-history UI changes and is not a substitute for current-head verification.
 
-The latest branch head must pass the full current workflow before those gates are marked complete. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
+This release-gate document is refreshed separately from the app code. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
 
 The workflow separates portable Swift core tests and source inventory on Ubuntu from Apple-platform app compilation and simulator smoke testing on macOS. The package manifest excludes the SwiftUI app target only on Linux; the app product remains present on macOS for native builds and xtool. This lets core-test results complete even if macOS simulator runners are queued.
 
@@ -113,6 +113,10 @@ No production database, Auth settings, Edge Functions, or user records were chan
 - User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.
 - App icon, launch assets, privacy policy, legal disclosures, and App Store metadata.
 - FNP count reconciliation is documented and confirmed by the complete source inventory: 1,093 unique IDs.
+- Barkley publisher-level source-currentness review, including undated citations and older AAP/AAN/ACOG guidance, plus final 553-question expansion CI/browser regression. The 553-question individual audit ledger is populated, but the expanded source-currentness/release gate is not closed.
+- CCRN's complete 600-question/120-topic clinical, evidence, and reference audit remains incomplete; maintain internal-preview status.
+- CMC independent clinical/reference audit remains separate from structural eligibility and the source metadata label `evidence_based_verified`.
+- FNP's 1,093-question individual audit register records 1,080 approved and 13 corrected dispositions; corrections and evidence are recorded, but source inventory completion is not a substitute for independent clinical release sign-off.
 - CCRN publisher/evidence review and administration-status refresh before any learner release.
 
 The inventory script is a structural, mapping, and selection-feasibility check. It does not establish clinical correctness, publisher-level source verification, or independent certification release readiness.

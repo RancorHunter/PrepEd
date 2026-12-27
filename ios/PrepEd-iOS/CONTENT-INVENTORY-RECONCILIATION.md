@@ -11,10 +11,10 @@
 | AANPCB FNP-C | 1,093 | 1,093 |
 | ANCC FNP-BC | 1,093 | 1,093 |
 | Barkley Prep | 553 | 553 draft-practice items |
-| AACN CMC | 1,030 | 1,030 evidence-verified items |
+| AACN CMC | 1,030 | 1,030 mapped eligible (source metadata: `evidence_based_verified`) |
 | AACN CCRN Adult | 600 | 600 internal-preview items |
 
-FNP-C and FNP-BC share the same 1,093 source questions but have separate mapping and progress namespaces. CCRN remains an internal preview and is not included in production publishing. These counts are source inventory and adapter eligibility results, not claims of independent certification approval.
+FNP-C and FNP-BC share the same 1,093 source questions but have separate mapping and progress namespaces. CCRN remains an internal preview and is not included in production publishing. These counts are source inventory and adapter eligibility results, not claims of independent certification approval. In particular, CMC's `evidence_based_verified` source label does not replace an independent clinical/reference audit.
 
 ## FNP historical count reconciliation
 
