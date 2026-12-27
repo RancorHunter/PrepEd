@@ -421,3 +421,12 @@ The current Barkley bank contains 553 questions and 782 reference instances. The
 - No question stem, answer key, rationale, or clinical pearl changed. The batch, question-level audit entries, and undated-reference register were synchronized.
 - Updated undated-source inventory: **553 questions; 780 total reference instances; 164 pre-2022 instances; 268 undated instances across 246 unique source locators**. The two newly dated citations were removed from the undated register; pre-2022 totals are unchanged.
 - Newest-head CI remains pending; no pass is claimed for these commits. PR remains draft/unmerged and release remains on HOLD.
+
+
+### Publisher date verification — Rome V and AASLD MASLD/FIB-4 (December 27, 2026)
+
+- **BARKLEY-0102 — IBS diagnostic criteria:** the Rome Foundation's publisher FAQ states that Rome V ships June 1, 2026; the current Rome V criteria page contains the IBS diagnostic criteria. Updated the citation to include the publisher-stated edition release date and current criteria page. The question already uses the Rome V frequency, association, and symptom-onset framework; no stem, answer, or rationale change was made.
+- **BARKLEY-0111 — FIB-4 assessment:** the AASLD Liver Fellow Network publisher page identifies Sofi Damjanovska as author and December 17, 2023 as publication date. It directly supports FIB-4 as the first-line noninvasive fibrosis risk assessment in MASLD and the use of secondary testing when indicated. Updated the citation with author/date metadata; the separate 2023 AASLD Practice Guidance citation was retained.
+- Updated the batch, question-level audit entries, and undated-reference register. No question wording, answer keys, or rationales changed.
+- Reconciled current register: **553 questions; 780 reference instances; 164 pre-2022 references; 266 undated instances across 244 unique source locators**. Two publisher-dated reference instances were removed from the undated queue; pre-2022 totals remain unchanged.
+- Newest-head CI is pending for these changes; no validation pass is claimed yet. PR remains draft/unmerged and release remains on HOLD.
