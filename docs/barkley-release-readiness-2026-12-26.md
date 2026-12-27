@@ -505,3 +505,13 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Removed the general AAO conjunctivitis PPP from BARKLEY-0408 because it did not directly address allergic conjunctivitis; ACAAI remains the claim-matched source.
 - Updated audit and register; added regression coverage. Inventory: **784 references; 214 pre-2022; 78 undated instances across 77 locators**.
 - Exact newest-head CI remains required. **Release remains HOLD** pending the remaining source queue, full-bank claim-by-claim verification, and integrated browser/accessibility/cross-certification results.
+
+
+## Publisher verification and claim-alignment continuation — 2026-12-27
+
+- Removed a BPPV guideline from the general dizziness-history item because it did not directly support the tested timing/trigger approach.
+- Corrected BARKLEY-0488's wrong PubMed link: PMID 286194 was unrelated nongonococcal urethritis; replaced with the 1984 modified New York ankylosing-spondylitis criteria paper (PMID 6231933).
+- Dated NASS lumbar stenosis guideline to 2011, ACS oral cancer page to March 23, 2026, and NIDCR TMD page to September 2026.
+- Directly opened NIA, AMA, and CAPC sources for BARKLEY-0513/0515; claims align, but pages show no publication/update dates and remain undated.
+- Inventory: **783 references; 216 pre-2022; 73 undated instances across 72 locators**. Added regression coverage.
+- Exact newest-head CI remains required. **Release remains HOLD** pending the remaining undated-source queue, complete source-to-claim verification, and full integrated CI/browser/accessibility/cross-certification results.
