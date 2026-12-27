@@ -443,3 +443,11 @@ The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging`
 - **BARKLEY-0301, 0302, 0304 — StatPearls “Piaget”:** the NCBI Bookshelf record displays the StatPearls 2026 January edition and the entry update date **January 9, 2023**. The page directly describes the sensorimotor, preoperational, concrete-operational, and formal-operational periods. The citations now include the edition and update date.
 - No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated the five affected question records, their audit-register entries, and the undated-reference instance register.
 - Reconciled inventory: **553 questions; 780 total reference instances; 169 pre-2022 instances; 258 undated instances across 242 undated source locators**. The five OpenStax instances are now counted as pre-2022; three StatPearls instances are dated 2023/2026 and removed from the undated queue. No citations were removed from the question bank.
+
+
+### Publisher verification — paediatric hydrocele and CDC candidiasis guidance (December 27, 2026)
+
+- **BARKLEY-0127 — hydrocele:** corrected a source attribution error. The uroweb.org guideline is issued by the European Association of Urology/European Society for Paediatric Urology, not the American Urological Association. The current EAU guideline page identifies the 2026 edition; the publisher's 2024 guideline PDF identifies hydrocele as a section updated in April 2024. Removed the duplicate citation to the same guideline URL and retained one accurately attributed citation.
+- **BARKLEY-0151 and BARKLEY-0453 — candidiasis:** CDC's MMWR identifies the STI Treatment Guidelines as published July 23, 2021; CDC's current STI guidance page continues to identify the 2021 guidelines as its current evidence-based recommendations and lists a last-reviewed date of June 13, 2023. Added publication/current-status metadata to both candidiasis references.
+- No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated three question records, their audit-register entries, and the undated-reference instance register.
+- Reconciled inventory: **553 questions; 779 reference instances; 171 pre-2022 instances; 254 undated instances across 239 undated source locators**.
