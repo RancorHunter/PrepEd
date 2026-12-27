@@ -527,3 +527,10 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Dated the ASA p-value statement to March 7, 2016 and replaced the 2015 ANA Code of Ethics with the revised 2025 edition.
 - Updated audit, register, and regression coverage. Inventory: **781 references; 217 pre-2022 instances across 179 locators; 68 undated instances across 67 locators**.
 - **Release remains HOLD.** The last completed integrated CI checkpoint passed, but these latest source/register/test edits require a new exact-head run before release-gate reconsideration.
+
+
+## Publisher verification continuation — 2026-12-27
+
+- Dated BARKLEY-0432 AHRQ Tool: Teach-Back to May 2023; BARKLEY-0451 NIDDK Hirschsprung page to its November 2021 review (retained as older supplementary patient education); BARKLEY-0452 pediatric GERD guideline to March 2018 and confirmed it remains the latest NASPGHAN-listed guideline; BARKLEY-0462 ALA inhaler-device page to November 5, 2026.
+- Updated audit, register, and regression tests. Inventory: **781 references; 219 pre-2022 instances; 64 undated instances across 63 locators**.
+- **Release remains HOLD** pending the remaining 64 undated instances, claim-by-claim source alignment, and final exact-head integrated testing.
