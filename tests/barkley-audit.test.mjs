@@ -359,3 +359,19 @@ test("Barkley sickle-cell and iron-deficiency references are correctly attribute
   assert.ok(ida.references.some(r=>r.includes("gutjnl-2021-325210")));
   assert.ok(!ida.references.some(r=>r.startsWith("British Society of Gastroenterology") && r.includes("10.1053/j.gastro.2020.06.046")));
 });
+
+
+test("Barkley FDA medication-safety sources use dated, claim-matched publisher records", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const q204=all.find(q=>q.questionId==="BARKLEY-0204");
+  assert.ok(q204.references.some(r=>r.includes("Updated October 22, 2026")&&r.includes("dailymed.nlm.nih.gov")));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0204"));
+  const q422=all.find(q=>q.questionId==="BARKLEY-0422");
+  assert.ok(q422.references.some(r=>r.includes("July 26, 2016")));
+  assert.ok(q422.references.some(r=>r.includes("July 10, 2018")));
+  const q461=all.find(q=>q.questionId==="BARKLEY-0461");
+  assert.ok(q461.references.some(r=>r.includes("March 4, 2020")));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0461"));
+});
