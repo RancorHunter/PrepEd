@@ -53,7 +53,7 @@ final class ExamBlueprintTests: XCTestCase {
         let ineligible = try JSONDecoder().decode(PrepQuestion.self, from: Data(ineligibleJSON.utf8))
         XCTAssertThrowsError(try MockExamBuilder.build(questions: [eligible, ineligible], blueprint: blueprint)) {
             XCTAssertEqual($0 as? MockExamSelectionError,
-                           .domainShortage(domain: "assessment", needed: 1, available: 1))
+                           .domainShortage(domain: "assessment", needed: 1, available: 0))
         }
     }
 
