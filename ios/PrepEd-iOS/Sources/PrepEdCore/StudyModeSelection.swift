@@ -41,7 +41,7 @@ public enum StudyMode: String, CaseIterable, Identifiable, Sendable {
         case .bookmarkedQuestions: "Practice questions you have saved for later."
         case .weakestSubject: "Focus on your lowest-performing subject."
         case .buildYourOwn: "A configurable practice set."
-        case .levelUp: "Build momentum with a short adaptive set."
+        case .levelUp: "A short set shaped by your accuracy and the difficulty tags available in this bank."
         case .mockExam: "A longer exam-style practice session."
         case .conceptQuiz: "Reinforce a focused clinical concept."
         }
