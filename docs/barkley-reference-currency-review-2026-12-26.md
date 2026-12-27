@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 779 reference instances; 171 pre-2022 reference instances; 254 undated reference instances across 240 unique source locators. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
+**Current inventory (2026-12-27):** 553 questions; 777 reference instances; 193 pre-2022 reference instances across 154 source locators (176 unique citation strings, 178 questions); 186 undated reference instances across 185 unique source locators (152 questions). These counts are reconciled against the current 13 batch files and the undated-reference instance register. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -578,7 +578,7 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0245 — shingles:** CDC's Clinical Overview of Shingles was published June 27, 2024.
 - **BARKLEY-0235, 0238, 0240, and 0244:** current AAD/AAP patient/clinical pages checked; no publication/update date is displayed, so they remain explicitly undated.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. One irrelevant reference was removed; four remaining citations were dated; current-page checks were recorded for the dermatology source group.
-- Reconciled inventory: **553 questions; 777 reference instances; 193 pre-2022 instances; 189 undated instances across 188 undated source locators**.
+- Reconciled inventory after removing the unrelated BARKLEY-0239 PsA treatment citation: **553 questions; 777 reference instances; 193 pre-2022 instances across 154 source locators (176 unique citation strings, 178 questions); 186 undated instances across 185 source locators (152 questions)**. The question batch, audit-register finding, and undated-reference instance register now agree.
 
 
 **Additional dermatology verification:** AAD pityriasis rosea guidance was last updated October 24, 2024; CDC Clinical Care of Scabies is dated December 18, 2023; the tinea capitis citation now points to the April 2024 AAP Red Book chapter (2024–2027 edition). No question content changed.
