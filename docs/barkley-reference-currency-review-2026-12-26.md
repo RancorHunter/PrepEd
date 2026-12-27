@@ -858,3 +858,12 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0501 — orbital cellulitis:** removed the AAP 2013 sinusitis CPG as active support under AAP's five-year automatic-expiration policy (no reaffirmation located); replaced it with the AAP Red Book 2024–2027 Systems-Based Treatment Table, published April 2024, which directly includes orbital cellulitis.
 - Removed eight verified dated/obsolete instances from the undated register. The 2018 and 2019 sources remain included in the pre-2022 count; the AASLD 2022 guidance is not pre-2022.
 - Reconciled inventory: **553 questions; 785 reference instances; 210 pre-2022 instances across 172 source locators; 93 undated instances across 92 unique source locators**.
+
+
+## Publisher verification and source-attribution correction — genetic references (2026-12-27)
+
+- **BARKLEY-0313 — Fragile X syndrome:** the NCBI GeneReviews chapter directly displays initial posting June 16, 1998 and last revision May 16, 2024. Updated the citation with the publisher's last-revision date. It supports FMR1 CGG-repeat expansion, full-mutation range, clinical features, and inheritance.
+- **BARKLEY-0316 — Turner syndrome:** removed NBK1116. PubMed identifies that Bookshelf ID as the general GeneReviews reference work, not a Turner syndrome chapter. Retained the directly relevant 2024 Aarhus International Turner Syndrome clinical practice guideline (advance access May 15, 2024; European Journal of Endocrinology 190[6]:G53–G151; DOI 10.1093/ejendo/lvae050), which covers diagnosis, growth, puberty, cardiovascular/renal comorbidities, and surveillance.
+- **BARKLEY-0317 — Klinefelter syndrome:** removed NBK1526. PubMed identifies that Bookshelf ID as Rubinstein-Taybi syndrome, not Klinefelter syndrome. Replaced it with the European Academy of Andrology Klinefelter guideline (January 2021; DOI 10.1111/andr.12909) and the Klinefelter StatPearls review (last updated May 5, 2025).
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated the question-level clinical-review audit and added a regression test for exact source attribution and register exclusion.
+- Reconciled inventory after these corrections: **553 questions; 785 reference instances; 211 pre-2022 instances across 173 source locators (194 unique citation strings, 190 questions); 90 undated instances across 89 unique source locators**. The three corrected/dated items no longer appear in the undated register.
