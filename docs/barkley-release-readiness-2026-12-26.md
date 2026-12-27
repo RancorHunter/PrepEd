@@ -543,3 +543,11 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Removed the 2016 UCSF transgender cervical-screening page; the 2021 ACOG Committee Opinion remains as the current professional source.
 - Updated audit, register, and regression tests. Inventory: **779 references; 218 pre-2022 instances across 180 locators; 59 undated instances across 58 locators**.
 - **Release remains HOLD** pending the remaining undated source queue and final newest-head CI. No merge or deployment.
+
+
+## Citation-date normalization and source lifecycle reconciliation — 2026-12-27
+
+- Corrected inventory methodology: publication dates are recognized in citation text, not inferred from year-like URL path fragments.
+- Updated publisher dates for 16 previously unlabelled sources, corrected AHA/ACC hypertension-in-pregnancy attribution, replaced the false FDA link with the current DailyMed lisinopril label, replaced superseded ACOG PB202 with PB222 (2020; 2025 interim update), and removed an unrelated venous-ulcer source from the psychosocial-development question.
+- Updated the audit and regression suite. Independent inventory: **777 references; 219 pre-2022 instances across 181 locators; 59 undated instances across 58 locators**. Undated register has zero missing/stale entries.
+- **Release remains HOLD** pending remaining undated-source verification, full claim-level source review, and newest-head integrated CI/browser/accessibility checks.
