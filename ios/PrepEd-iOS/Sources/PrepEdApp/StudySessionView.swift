@@ -62,6 +62,7 @@ struct StudySessionView: View {
     @State private var answers: [String: String] = [:]
     @State private var incorrectIDs: Set<String> = []
     @State private var completedIDs: Set<String> = []
+    @State private var subjectPerformance: [String: SubjectPerformance] = [:]
 
     private var progressKey: String { "preped.progress.\(account.account?.id ?? "guest").\(certification.rawValue)" }
     private var currentQuestion: PrepQuestion? {
@@ -298,8 +299,20 @@ struct StudySessionView: View {
             case .missedQuestions:
                 available = allQuestions.filter { incorrectIDs.contains($0.id) }
             case .questionOfDay:
-                available = Array(allQuestions.shuffled().prefix(1))
-            case .weakestSubject, .levelUp, .conceptQuiz, .buildYourOwn, .quick10, .timedQuiz, .mockExam:
+                let day = Calendar.current.ordinality(of: .day, in: .year, for: Date()) ?? 1
+                available = [allQuestions[(day - 1) % allQuestions.count]]
+            case .weakestSubject:
+                let weakestSubject = subjectPerformance
+                    .filter { $0.value.attempts > 0 }
+                    .min {
+                        Double($0.value.attempts - $0.value.incorrect) / Double($0.value.attempts)
+                        < Double($1.value.attempts - $1.value.incorrect) / Double($1.value.attempts)
+                    }?.key
+                let focused = weakestSubject.map { subject in
+                    allQuestions.filter { ($0.subjectID ?? "uncategorized") == subject }
+                } ?? []
+                available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
+            case .levelUp, .conceptQuiz, .buildYourOwn, .quick10, .timedQuiz, .mockExam:
                 available = Array(allQuestions.shuffled().prefix(mode.itemLimit))
             }
             guard !available.isEmpty else {
@@ -323,7 +336,16 @@ struct StudySessionView: View {
         submitted = true
         answers[question.id] = selectedAnswer
         completedIDs.insert(question.id)
-        if selectedAnswer != question.correctOptionID { incorrectIDs.insert(question.id) }
+        if selectedAnswer != question.correctOptionID {
+            incorrectIDs.insert(question.id)
+        } else {
+            incorrectIDs.remove(question.id)
+        }
+        let subject = question.subjectID ?? "uncategorized"
+        var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
+        performance.attempts += 1
+        if selectedAnswer != question.correctOptionID { performance.incorrect += 1 }
+        subjectPerformance[subject] = performance
         saveProgress()
     }
 
@@ -348,16 +370,19 @@ struct StudySessionView: View {
         // (including signing out to the guest profile).
         incorrectIDs = []
         completedIDs = []
+        subjectPerformance = [:]
         guard let data = UserDefaults.standard.data(forKey: progressKey),
               let saved = try? JSONDecoder().decode(LocalProgress.self, from: data) else { return }
         incorrectIDs = Set(saved.incorrectQuestionIDs)
         completedIDs = Set(saved.completedQuestionIDs)
+        subjectPerformance = saved.subjectPerformance
     }
 
     private func saveProgress() {
         let saved = LocalProgress(
             incorrectQuestionIDs: incorrectIDs.sorted(),
-            completedQuestionIDs: completedIDs.sorted()
+            completedQuestionIDs: completedIDs.sorted(),
+            subjectPerformance: subjectPerformance
         )
         guard let data = try? JSONEncoder().encode(saved) else { return }
         UserDefaults.standard.set(data, forKey: progressKey)
@@ -380,4 +405,31 @@ struct StudySessionView: View {
 private struct LocalProgress: Codable {
     let incorrectQuestionIDs: [String]
     let completedQuestionIDs: [String]
+    let subjectPerformance: [String: SubjectPerformance]
+
+    private enum CodingKeys: String, CodingKey {
+        case incorrectQuestionIDs, completedQuestionIDs, subjectPerformance
+    }
+
+    init(
+        incorrectQuestionIDs: [String],
+        completedQuestionIDs: [String],
+        subjectPerformance: [String: SubjectPerformance]
+    ) {
+        self.incorrectQuestionIDs = incorrectQuestionIDs
+        self.completedQuestionIDs = completedQuestionIDs
+        self.subjectPerformance = subjectPerformance
+    }
+
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        incorrectQuestionIDs = try container.decodeIfPresent([String].self, forKey: .incorrectQuestionIDs) ?? []
+        completedQuestionIDs = try container.decodeIfPresent([String].self, forKey: .completedQuestionIDs) ?? []
+        subjectPerformance = try container.decodeIfPresent([String: SubjectPerformance].self, forKey: .subjectPerformance) ?? [:]
+    }
+}
+
+private struct SubjectPerformance: Codable {
+    var attempts: Int
+    var incorrect: Int
 }
