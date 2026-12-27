@@ -648,3 +648,23 @@ test("Barkley AAP, NCCIH, AASLD, SAMHSA, and eCFR sources are dated and claim-al
   ];
   for(const url of removed) assert.ok(!register.records.some(r=>r.sourceLocator===url));
 });
+
+
+test("Barkley Turner, Klinefelter, and fragile-X references match the cited conditions and publisher dates", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const get=id=>all.find(q=>q.questionId===id);
+  assert.match(get("BARKLEY-0313").references[0],/last revision May 16, 2024/i);
+  assert.match(get("BARKLEY-0313").references[0],/NBK1384/);
+  assert.match(get("BARKLEY-0316").references[0],/Turner Syndrome.*2024/i);
+  assert.doesNotMatch(get("BARKLEY-0316").references.join(" "),/NBK1116/);
+  assert.match(get("BARKLEY-0317").references[0],/Klinefelter Syndrome.*2021/i);
+  assert.match(get("BARKLEY-0317").references[1],/Last update May 5, 2025/i);
+  assert.doesNotMatch(get("BARKLEY-0317").references.join(" "),/NBK1526/);
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  assert.equal(register.totalReferenceInstances,785);
+  assert.equal(register.undatedReferenceInstances,90);
+  assert.equal(register.uniqueUndatedSourceLocators,89);
+  assert.equal(register.pre2022ReferenceInstances,211);
+  for(const id of ["BARKLEY-0313","BARKLEY-0316","BARKLEY-0317"]) assert.ok(!register.records.some(r=>r.questionId===id));
+});
