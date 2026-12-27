@@ -671,3 +671,15 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0493 — onychomycosis:** AAD diagnosis/treatment page displays “Last updated: 6/26/25.” It supports diagnostic confirmation before oral antifungal therapy; the current DailyMed terbinafine label (updated August 4, 2026) remains the primary medication safety source. Dated citation and removed from undated register.
 - Three undated instances removed; no question content changed.
 - Reconciled inventory: **553 questions; 782 references; 198 pre-2022 instances across 160 locators; 168 undated instances across 167 unique locators**.
+
+
+### Question-to-reference claim alignment — cardiac murmurs and older guideline status (December 27, 2026)
+
+- **BARKLEY-0034 — aortic stenosis murmur:** added Merck Manual Professional Aortic Stenosis (full review June 2025; last updated September 2026) as the direct source for the harsh crescendo-decrescendo murmur and carotid radiation. The 2020 ACC/AHA guideline remains for echo/evaluation claims.
+- **BARKLEY-0035 — mitral regurgitation murmur:** added Merck Manual Professional Mitral Regurgitation (full review June 2025; last updated September 2026) as the direct source for a holosystolic apical murmur radiating to the left axilla. The 2020 ACC/AHA guideline remains for echo/evaluation claims.
+- **BARKLEY-0037 — diastolic murmur:** added Merck Manual Professional Cardiac Auscultation (full review April 2025; last updated September 2026), which explicitly states diastolic murmurs are always abnormal. The ACC/AHA guideline remains for echocardiographic evaluation.
+- **BARKLEY-0057–0058:** direct IDSA index labels the 2019 adult CAP guideline Current. The 2026 ATS update is supplementary; IDSA's non-endorsement is limited to antibiotic use in selected virus-positive CAP scenarios, which the questions do not test.
+- **BARKLEY-0082–0084:** direct ATA index still lists the 2014 hypothyroidism guideline; no later ATA replacement identified.
+- **BARKLEY-0241, 0242, 0277:** direct IDSA index explicitly labels the 2014 SSTI guideline Current; retained for bite/SSTI recommendations rather than treating age as supersession.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Three current Merck references were added to close a direct claim-fit gap.
+- Updated inventory: **553 questions; 785 reference instances; 198 pre-2022 instances across 160 locators; 168 undated instances across 167 locators**.
