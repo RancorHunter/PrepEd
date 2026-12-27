@@ -23,21 +23,21 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
     public func isEligible(for certification: Certification, preview: Bool = false) -> Bool {
         switch certification {
         case .fnpC:
-            examMappings["aanpcbFnpC"]?.eligible == true &&
+            return examMappings["aanpcbFnpC"]?.eligible == true &&
                 ["clinically_reviewed", "approved_for_release"].contains(reviewStatus ?? "")
         case .fnpBC:
-            examMappings["anccFnpBc"]?.eligible == true &&
+            return examMappings["anccFnpBc"]?.eligible == true &&
                 ["clinically_reviewed", "approved_for_release"].contains(reviewStatus ?? "")
         case .ccrnAdult:
             let allowed = preview
                 ? ["draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"]
                 : ["evidence_based_verified", "release_approved"]
-            allowed.contains(reviewStatus ?? "")
+            return allowed.contains(reviewStatus ?? "")
         case .barkley:
             // Mirrors the current browser registry's explicit releaseStatuses: ["draft"].
-            reviewStatus == "draft"
+            return reviewStatus == "draft"
         case .cmc:
-            ["evidence_based_verified", "release_approved"].contains(reviewStatus ?? "")
+            return ["evidence_based_verified", "release_approved"].contains(reviewStatus ?? "")
         }
     }
 
@@ -95,14 +95,14 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
         references = try Self.decodeReferences(from: container, decoder: decoder)
 
         let taxonomy = try? container.decode(QuestionTaxonomy.self, forKey: .taxonomy)
-        subjectID = taxonomy?.subjectID
-            ?? (try container.decodeIfPresent(String.self, forKey: .subjectId))
-            ?? (try container.decodeIfPresent(String.self, forKey: .domain))
-        subtopic = taxonomy?.subtopic
-            ?? (try container.decodeIfPresent(String.self, forKey: .subtopic))
-            ?? (try container.decodeIfPresent(String.self, forKey: .subcategory))
-        difficulty = taxonomy?.difficulty
-            ?? (try container.decodeIfPresent(String.self, forKey: .difficulty))
+        let decodedSubjectID = try container.decodeIfPresent(String.self, forKey: .subjectId)
+        let decodedDomain = try container.decodeIfPresent(String.self, forKey: .domain)
+        let decodedSubtopic = try container.decodeIfPresent(String.self, forKey: .subtopic)
+        let decodedSubcategory = try container.decodeIfPresent(String.self, forKey: .subcategory)
+        let decodedDifficulty = try container.decodeIfPresent(String.self, forKey: .difficulty)
+        subjectID = taxonomy?.subjectID ?? decodedSubjectID ?? decodedDomain
+        subtopic = taxonomy?.subtopic ?? decodedSubtopic ?? decodedSubcategory
+        difficulty = taxonomy?.difficulty ?? decodedDifficulty
         reviewStatus = try container.decodeIfPresent(String.self, forKey: .reviewStatus)
             ?? container.decodeIfPresent(String.self, forKey: .clinicalReviewStatus)
         examMappings = try container.decodeIfPresent([String: QuestionMapping].self, forKey: .examMappings) ?? [:]
