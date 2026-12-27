@@ -754,3 +754,13 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0456 — neuroblastoma:** NCI's Neuroblastoma Treatment PDQ displays its latest update as April 28, 2025; the page covers clinical presentation, staging, and treatment.
 - Removed these three publisher-dated PDQ instances from the undated register. No question content changed.
 - Reconciled inventory: **553 questions; 787 reference instances; 203 pre-2022 instances; 133 undated instances across 132 unique locators**.
+
+
+### Publisher verification — American Heart Association congenital-heart and angina pages (December 27, 2026)
+
+- **BARKLEY-0330 — patent ductus arteriosus:** AHA page last reviewed July 30, 2026; supports persistent ductus, shunt physiology, pulmonary overcirculation, murmur, and treatment options.
+- **BARKLEY-0331 — atrial septal defect:** AHA page last reviewed April 14, 2026; supports ASD physiology and clinical findings. The fixed-split-S2 finding remains supported by the separate clinical reference.
+- **BARKLEY-0332 — coarctation of the aorta:** AHA page last reviewed April 14, 2026; supports narrowing and differential upper/lower-body blood-pressure effects.
+- **BARKLEY-0342 — angina:** AHA page last reviewed January 30, 2025; supports general angina presentation and treatment context. Specific sublingual nitroglycerin instructions remain tied to the separate medication-label reference, not the AHA overview.
+- Four dated AHA instances removed from the undated register; no question content changed.
+- Reconciled inventory: **553 questions; 787 reference instances; 203 pre-2022 instances; 129 undated instances across 128 unique locators**.
