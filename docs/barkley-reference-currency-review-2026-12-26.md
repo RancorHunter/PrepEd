@@ -800,3 +800,11 @@ An independent batch-to-register comparison found one stale undated-register ent
 - **AAN essential-tremor guideline (2011):** CMS LCD L39591 states that the AAN guideline was reaffirmed in 2022. This is secondary corroboration; direct AAN status-page confirmation remains outstanding. The original 2011 publication date is preserved; no new guideline is claimed.
 - **ACOG Practice Bulletin 183 (Postpartum Hemorrhage):** ACOG's 2025 Clinical Practice Update (published October 1, 2025; DOI 10.1097/AOG.0000000000006024) is a focused update addressing nonsurgical hemorrhage-control devices, not a wholesale replacement of every PB183 recommendation. PB183 was removed from the misattributed BARKLEY-0138 item, which now uses the directly relevant 2025 AAFP late-pregnancy bleeding review. No current question is left relying on PB183 for placental-abruption diagnosis.
 - **ACOG CO700/PB193/PB200:** external institutional listings corroborate 2025 reaffirmation for some of these older documents, but direct ACOG current-status pages were not retrievable in this pass. They remain on the direct-publisher status watchlist; external listings are not represented as direct ACOG confirmation.
+
+
+### Final accounting correction — current-through sources and CMS page cross-link (December 27, 2026)
+
+- **BARKLEY-0295:** the eCFR citation explicitly records “current through December 22, 2026; last amended December 18, 2026.” It is therefore a dated current-through source under the register's four-digit-year rule, not an undated record.
+- **BARKLEY-0525:** the CMS incident-to page itself has no date, but the citation now records that the CMS Advanced Practice Non-Physician Practitioners hub linking it was last modified May 13, 2026; under the documented register method, the citation is dated and removed from the undated queue.
+- Updated the undated register to remove these two stale rows and reconcile the actual current bank inventory.
+- Recomputed directly from all 13 current batches: **553 questions; 785 references; 201 pre-2022 instances across 164 locators (184 unique citation strings across 183 questions); 123 undated instances across 122 unique locators**. The 553 question-level audit records remain complete.
