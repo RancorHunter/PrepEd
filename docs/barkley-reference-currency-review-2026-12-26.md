@@ -693,3 +693,17 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0291 — NP scope:** NCSBN's official NPA Toolkit directly supports the role of state Nurse Practice Acts and board rules; no date displayed.
 - **BARKLEY-0292 — licensure vs certification:** NCSBN and ANCC pages were checked separately. NCSBN supports legal practice authority from state law/boards; ANCC says certification demonstrates specialty expertise and validates knowledge. The ANCC register record's verification status was corrected so it no longer incorrectly repeats the adjacent NCSBN source status. Both remain undated.
 - No question content or reference counts changed. The undated register remains **168 instances across 167 locators**.
+
+
+### Publisher verification — doxycycline, SJS/TEN, HIV testing, and STI treatment pages (December 27, 2026)
+
+- **BARKLEY-0248 — doxycycline:** DailyMed label displays “Updated November 4, 2025” and “Revised 11/2025.” Dated the source; it directly supports pregnancy and tooth/bone-development warnings. AAD 2024 acne guidance remains the stewardship source.
+- **BARKLEY-0250 — SJS/TEN:** MSD Manual Professional displays Full Review and Last Updated September 2026. Dated the source; it supports clinical features and inpatient supportive management.
+- **BARKLEY-0270 — gonorrhea:** CDC disease-specific page displays Last Reviewed September 21, 2022.
+- **BARKLEY-0271 — chlamydia:** CDC disease-specific page displays Last Reviewed July 22, 2021.
+- **BARKLEY-0272 — primary/secondary syphilis:** CDC disease-specific page displays Last Reviewed July 22, 2021.
+- **BARKLEY-0273 — PID:** CDC disease-specific page displays Last Reviewed September 21, 2022.
+- For all four STI questions, the CDC provider Clinical Guidance index (published July 31, 2024; updated July 17, 2025) explicitly identifies the 2021 STI Treatment Guidelines as the current comprehensive evidence-based guidance. Dated the four disease-specific citations with their actual publisher review dates; the separate currentness cross-check remains in place.
+- **BARKLEY-0275 — HIV testing:** CDC page displays Published November 19, 2024; Updated and Reviewed August 17, 2026. It directly supports routine one-time screening ages 13–64 and annual screening for ongoing risk.
+- Seven undated instances removed; two 2021 citations moved into the pre-2022 watchlist.
+- Reconciled inventory: **553 questions; 785 reference instances; 200 pre-2022 instances across 162 locators; 161 undated instances across 160 unique locators**.
