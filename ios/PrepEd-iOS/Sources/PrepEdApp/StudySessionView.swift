@@ -8,6 +8,7 @@ struct StudySessionView: View {
     @State private var selectedMode: StudyMode?
     @State private var questions: [PrepQuestion] = []
     @State private var optionOrderByQuestion: [String: [String]] = [:]
+    @State private var bookmarkedQuestionIDs: Set<String> = []
     @State private var currentIndex = 0
     @State private var selectedAnswer: String?
     @State private var submitted = false
@@ -29,8 +30,15 @@ struct StudySessionView: View {
     @State private var selectedConcept = "All concepts"
     @State private var customQuestionCount = 20
 
-    private var progressKey: String { "preped.progress.\(account.account?.id ?? "guest").\(certification.rawValue)" }
-    private var cloudProgressKey: String { "preped:fnp:v1:progress:\(certification.rawValue)" }
+    private var progressKey: String {
+        ProgressStorageKey.localProgress(accountID: account.account?.id, certification: certification)
+    }
+    private var bookmarkKey: String {
+        ProgressStorageKey.localBookmarks(accountID: account.account?.id, certification: certification)
+    }
+    private var cloudProgressKey: String {
+        ProgressStorageKey.cloudProgress(certification: certification)
+    }
     private var hasSimulatedPretest: Bool {
         selectedMode == .mockExam && scoredQuestionIDs.count < questions.count
     }
@@ -103,6 +111,8 @@ struct StudySessionView: View {
         guard sourceQuestions.isEmpty else { return }
         do {
             sourceQuestions = try await ContentRepository().loadQuestions(for: certification)
+            bookmarkedQuestionIDs.formIntersection(Set(sourceQuestions.map(\.id)))
+            persistBookmarks()
         } catch {
             // Session launch retries the source fetch and presents a user-visible error.
         }
@@ -114,9 +124,13 @@ struct StudySessionView: View {
                 Text("Choose a study mode")
                     .font(.title2.bold())
                     .foregroundStyle(.white)
-                Text("Your activity is stored separately for \(certification.shortName) on this device.")
+                Text("Progress is isolated by certification and account. Signed-in attempts sync through PrepEd; bookmarks stay on this device.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
+
+                if !attempts.isEmpty || !bookmarkedQuestionIDs.isEmpty {
+                    progressSummaryCard
+                }
 
                 VStack(alignment: .leading, spacing: 10) {
                     Text("CUSTOM SESSION SETTINGS").font(.caption.bold()).tracking(1).foregroundStyle(.cyan)
@@ -189,6 +203,16 @@ struct StudySessionView: View {
                     Text(mode.rawValue.uppercased())
                         .font(.caption.bold()).tracking(1.2).foregroundStyle(.cyan)
                     Spacer()
+                    Button {
+                        toggleBookmark(question)
+                    } label: {
+                        Label(
+                            bookmarkedQuestionIDs.contains(question.id) ? "Saved" : "Save",
+                            systemImage: bookmarkedQuestionIDs.contains(question.id) ? "bookmark.fill" : "bookmark"
+                        )
+                        .font(.caption.weight(.semibold))
+                    }
+                    .accessibilityLabel(bookmarkedQuestionIDs.contains(question.id) ? "Remove bookmark" : "Bookmark question")
                     Text("\(currentIndex + 1) of \(questions.count)")
                         .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                 }
@@ -262,6 +286,62 @@ struct StudySessionView: View {
             }
             .padding(20)
         }
+    }
+
+    private var progressSummaryCard: some View {
+        let correct = attempts.filter(\.correct).count
+        let accuracy = attempts.isEmpty ? 0 : Int((Double(correct) / Double(attempts.count) * 100).rounded())
+        let weakest = subjectPerformance
+            .filter { $0.value.attempts > 0 }
+            .min { $0.value.accuracy < $1.value.accuracy }
+        return VStack(alignment: .leading, spacing: 12) {
+            Text("YOUR PROGRESS").font(.caption.bold()).tracking(1).foregroundStyle(.cyan)
+            HStack(spacing: 0) {
+                progressMetric("Attempts", value: "\(attempts.count)")
+                Spacer()
+                progressMetric("Accuracy", value: "\(accuracy)%")
+                Spacer()
+                progressMetric("Missed", value: "\(incorrectIDs.count)")
+                Spacer()
+                progressMetric("Saved", value: "\(bookmarkedQuestionIDs.count)")
+            }
+            if let weakest {
+                Text("Lowest subject accuracy: \(subjectLabel(weakest.key)) · \(Int((weakest.value.accuracy * 100).rounded()))%")
+                    .font(.footnote).foregroundStyle(.secondary)
+            }
+            HStack {
+                if !incorrectIDs.isEmpty {
+                    Button("Review missed") { Task { await begin(.missedQuestions) } }
+                        .font(.footnote.weight(.semibold))
+                }
+                if !bookmarkedQuestionIDs.isEmpty {
+                    Button("Study saved") { Task { await begin(.bookmarkedQuestions) } }
+                        .font(.footnote.weight(.semibold))
+                }
+            }
+        }
+        .padding(14)
+        .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
+    }
+
+    private func progressMetric(_ title: String, value: String) -> some View {
+        VStack(alignment: .leading, spacing: 3) {
+            Text(value).font(.headline.monospacedDigit()).foregroundStyle(.white)
+            Text(title).font(.caption2).foregroundStyle(.secondary)
+        }
+    }
+
+    private func toggleBookmark(_ question: PrepQuestion) {
+        if bookmarkedQuestionIDs.contains(question.id) {
+            bookmarkedQuestionIDs.remove(question.id)
+        } else {
+            bookmarkedQuestionIDs.insert(question.id)
+        }
+        persistBookmarks()
+    }
+
+    private func persistBookmarks() {
+        UserDefaults.standard.set(bookmarkedQuestionIDs.sorted(), forKey: bookmarkKey)
     }
 
     private func displayedOptions(for question: PrepQuestion) -> [AnswerOption] {
@@ -406,6 +486,9 @@ struct StudySessionView: View {
             let allQuestions = sourceQuestions.isEmpty
                 ? try await ContentRepository().loadQuestions(for: certification)
                 : sourceQuestions
+            sourceQuestions = allQuestions
+            bookmarkedQuestionIDs.formIntersection(Set(allQuestions.map(\.id)))
+            persistBookmarks()
             guard !allQuestions.isEmpty else {
                 throw ContentRepositoryError.invalidResponse("No questions are available for this certification")
             }
@@ -418,6 +501,7 @@ struct StudySessionView: View {
                 questions: allQuestions,
                 certification: certification,
                 incorrectQuestionIDs: incorrectIDs,
+                bookmarkedQuestionIDs: bookmarkedQuestionIDs,
                 subjectPerformance: progress,
                 selectedSubject: selectedBuildSubject == "All subjects" ? nil : selectedBuildSubject,
                 selectedConcept: selectedConcept == "All concepts" ? nil : selectedConcept,
@@ -547,6 +631,7 @@ struct StudySessionView: View {
 
     @MainActor
     private func restoreProgress() async {
+        bookmarkedQuestionIDs = Set(UserDefaults.standard.stringArray(forKey: bookmarkKey) ?? [])
         incorrectIDs = []
         completedIDs = []
         subjectPerformance = [:]
