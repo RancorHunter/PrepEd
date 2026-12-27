@@ -130,7 +130,29 @@ public final class AccountService: ObservableObject {
         }
         let rows = (try? JSONSerialization.jsonObject(with: existingData)) as? [[String: Any]]
         var payload = rows?.first?["payload"] as? [String: Any] ?? [:]
-        for (key, value) in progress { payload[key] = value }
+        for (key, value) in progress {
+            if key.contains(":progress:"),
+               let incoming = value as? [String: Any],
+               let incomingAttempts = incoming["attempts"] as? [[String: Any]],
+               let existing = payload[key] as? [String: Any],
+               let existingAttempts = existing["attempts"] as? [[String: Any]] {
+                var merged = [String: [String: Any]]()
+                for attempt in existingAttempts + incomingAttempts {
+                    let identity = [
+                        attempt["questionId"] as? String ?? "",
+                        attempt["attemptedAt"] as? String ?? "",
+                        attempt["selectedOptionId"] as? String ?? ""
+                    ].joined(separator: "|")
+                    merged[identity] = attempt
+                }
+                let ordered = merged.values.sorted {
+                    ($0["attemptedAt"] as? String ?? "") < ($1["attemptedAt"] as? String ?? "")
+                }
+                payload[key] = ["attempts": ordered]
+            } else {
+                payload[key] = value
+            }
+        }
 
         var write = URLRequest(url: projectURL.appending(path: "rest/v1/user_progress?on_conflict=user_id"))
         write.httpMethod = "POST"
