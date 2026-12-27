@@ -438,4 +438,11 @@ Independent comparison of all 553 batch references against the undated-reference
 
 - eCFR §164.512(j) is dated by its current-through December 22, 2026 / last-amended December 18, 2026 metadata; it is not an undated source.
 - CMS incident-to page citation now carries the CMS parent-hub last-modified date May 13, 2026; removed the stale undated-register row.
-- Final recomputed inventory: **553 questions; 785 references; 201 pre-2022 instances across 164 locators; 123 undated instances across 122 locators**. Release remains **HOLD**.
+- Final recomputed inventory: **553 questions; 785 references; 201 pre-2022 instances across 164 locators; 124 undated instances across 123 locators**. Release remains **HOLD**.
+
+
+## Authoritative current inventory and release gate — 2026-12-27
+
+The latest all-bank recount supersedes earlier intermediate inventory snapshots in this append-only report: **553 questions; 785 reference instances; 201 pre-2022 instances; 124 undated instances across 123 unique source locators**. The undated register has 124 entries and matches the current batch citations. The CMS Incident To child page remains undated; the May 13, 2026 parent-hub date is retained only in the audit metadata.
+
+**Release remains HOLD.** The previous integrated CI run 52075488207 passed 199/199 tests, browser regression, cross-certification/storage-failure smoke, production-hosted acceptance smoke, and 12 accessibility view/environment checks with zero violations. This final source/register correction and associated regression-test update occurred after that run; newest-head CI must be completed before the release gate can be reconsidered. Production wait and separate production-browser-smoke steps were skipped, although the production-hosted acceptance smoke passed.
