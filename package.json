@@ -23,7 +23,8 @@
     "test:auth-live": "node tests/username-register-live-smoke.mjs",
     "test:accessibility": "node tests/accessibility-axe.e2e.mjs",
     "validate:ccrn": "node scripts/validate-ccrn-question-bank.mjs",
-    "audit:ccrn-topic-coverage": "node scripts/audit-ccrn-blueprint-topic-coverage.mjs"
+    "audit:ccrn-topic-coverage": "node scripts/audit-ccrn-blueprint-topic-coverage.mjs",
+    "build:preview": "node scripts/build-static-preview.mjs"
   },
   "devDependencies": {
     "playwright": "1.66.0"
