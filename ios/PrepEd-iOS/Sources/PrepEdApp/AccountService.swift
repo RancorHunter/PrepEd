@@ -82,7 +82,7 @@ public final class AccountService: ObservableObject {
 
     /// Fetches only the signed-in user's certification slice from the shared
     /// progress row. Row-level security enforces ownership on the server.
-    public func fetchCertificationProgress(certificationID: String) async throws -> [String: Any]? {
+    public func fetchProgressState() async throws -> [String: Any] {
         let auth = try await validAuth()
         var components = URLComponents(url: projectURL.appending(path: "rest/v1/user_progress"), resolvingAgainstBaseURL: false)!
         components.queryItems = [
@@ -99,12 +99,12 @@ public final class AccountService: ObservableObject {
         }
         let rows = (try? JSONSerialization.jsonObject(with: data)) as? [[String: Any]]
         let payload = rows?.first?["payload"] as? [String: Any]
-        return payload?[certificationID] as? [String: Any]
+        return payload ?? [:]
     }
 
     /// Syncs one certification slice while preserving other certifications in the
     /// same user_progress payload. RLS remains the server-side ownership boundary.
-    public func syncCertificationProgress(_ progress: [String: Any], certificationID: String) async throws {
+    public func syncProgressState(_ progress: [String: Any]) async throws {
         let auth = try await validAuth()
         let userID = auth.account.id
         var read = URLComponents(url: projectURL.appending(path: "rest/v1/user_progress"), resolvingAgainstBaseURL: false)!
@@ -123,7 +123,7 @@ public final class AccountService: ObservableObject {
         }
         let rows = (try? JSONSerialization.jsonObject(with: existingData)) as? [[String: Any]]
         var payload = rows?.first?["payload"] as? [String: Any] ?? [:]
-        payload[certificationID] = progress
+        for (key, value) in progress { payload[key] = value }
 
         var write = URLRequest(url: projectURL.appending(path: "rest/v1/user_progress?on_conflict=user_id"))
         write.httpMethod = "POST"
