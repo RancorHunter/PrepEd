@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 773 reference instances; 219 pre-2022 reference instances across 181 source locators (200 citation strings, 196 questions); 42 undated reference instances across 39 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 773 reference instances; 219 pre-2022 reference instances across 181 source locators (200 citation strings, 196 questions); 42 undated reference instances across 39 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 42-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -1019,3 +1019,8 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0171 — bronchiolitis:** AAP's 2014 CPG states that AAP CPGs automatically expire five years after publication unless reaffirmed, revised, or retired; no reaffirmation notice was located. Replaced it as the active management source with NICE NG9 (published June 1, 2015; last updated August 9, 2021). NICE directly recommends against salbutamol and systemic/inhaled corticosteroids and sets a persistent SpO2 threshold below 90% for children aged six weeks and older. Updated the clinical pearl attribution; the keyed answer remains supportive care.
 - **BARKLEY-0323 — rotavirus:** replaced the 2009 MMWR as the active schedule citation with the CDC 2025 catch-up schedule, updated July 2, 2025 and currently identified by CDC as the applicable schedule after the March 16, 2026 court stay of later ACIP schedule changes. The 14-week-6-day first-dose and 8-month final-dose limits are unchanged.
 - Current pre-2022 inventory: **219 instances across 181 source locators (200 citation strings, 196 questions)**. Total and undated inventories remain 773 and 42 respectively.
+
+
+### Final current-head CI confirmation — December 27, 2026
+
+The exact content head validated by integrated run [52085079344](https://github.com/RancorHunter/PrepEd/actions/runs/52085079344) completed successfully: 221 tests passed, 0 failed, 0 skipped; local and production-targeted accessibility audits reported zero violations on all six views; real-browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke passed. The two production-live browser steps were skipped because this was a pull-request event. Current accounting is 775 references, 219 pre-2022 instances, and 42 undated instances across 39 source locators.
