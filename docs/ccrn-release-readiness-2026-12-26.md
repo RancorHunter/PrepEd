@@ -144,3 +144,12 @@ Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration rema
 - Real-browser regression, cross-certification/storage-failure smoke, production-hosted acceptance smoke, live-production availability wait, and production-hosted browser smoke all passed.
 - Current AACN notice dated December 10, 2026 states CCRN (Adult) exam content was compromised and exam administration remains suspended until further notice; AACN anticipates resumption toward the end of Q1 2027, subject to change. The current Adult CCRN test plan applies to exams taken on/after November 12, 2025 and is reflected in the branch blueprint.
 - PR #21 remains draft/open/unmerged. No merge, deployment, or protected-branch modification. FNP and CMC bank data were not changed by the CCRN work; cross-certification smoke checks passed.
+
+
+## Final autonomous gate reconciliation — December 27, 2026
+
+- Re-inspected the complete current `CCRN-ADULT-0200` record from the branch bank. It now has four unique options, correct option B, and exactly three distractor explanations for A/C/D; no invalid/correct option is included in the distractor map. The earlier validator failure is not present in the current bank.
+- Current bank/ledger linkage: 600 questions; bank blob SHA `b401cca268e08bac6143753a9cdc24c0c0296b1e`; 600/600 editorial outcomes complete (472 retained, 128 revised and rechecked); 733 reference instances; 338 unique URLs; 78 source locators. The current ledger reports 138 pre-2022 instances and 82 pre-2020 instances. These supersede the earlier stale 209/142 snapshot; age is not treated as automatic supersession.
+- Exact-head CI [run 52084886021](https://github.com/RancorHunter/PrepEd/actions/runs/52084886021) passed on `7edf3071a7fb6c920d2f76f0ffe036185049a6f5`: 197 tests passed, 0 failed, 0 skipped; validation job 20 successful steps, 0 failed, 2 conditionally skipped (live-production wait and production-hosted browser smoke). Local and production-targeted accessibility audits covered six views each with 0 violations; browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke passed.
+- Blueprint coverage remains 120/120 topics adequately covered; six domain counts total 600; answer distribution remains 150 per option.
+- Release remains HOLD: all 600 questions are draft-status and AACN exam administration remains suspended; the source watchlist (KDIGO AKI/AKD, HAP/VAP, severe TBI, CAP, catheter-related infection, ATA) remains subject to future publisher updates. No merge or deployment.
