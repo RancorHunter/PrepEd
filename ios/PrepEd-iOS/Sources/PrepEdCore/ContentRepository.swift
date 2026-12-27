@@ -78,7 +78,11 @@ public struct ContentRepository: Sendable {
     private func fetchArray(path: String) async throws -> [PrepQuestion] {
         let data = try await fetchData(path: path)
         do {
-            return try JSONDecoder().decode([PrepQuestion].self, from: data)
+            let decoder = JSONDecoder()
+            if let questions = try? decoder.decode([PrepQuestion].self, from: data) {
+                return questions
+            }
+            return try decoder.decode(QuestionBank.self, from: data).questions
         } catch {
             throw ContentRepositoryError.invalidResponse(path)
         }
@@ -128,5 +132,9 @@ public struct ContentRepository: Sendable {
 }
 
 private struct QuestionBatch: Decodable {
+    let questions: [PrepQuestion]
+}
+
+private struct QuestionBank: Decodable {
     let questions: [PrepQuestion]
 }
