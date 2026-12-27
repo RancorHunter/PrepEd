@@ -91,6 +91,15 @@ final class StudyModeSelectionTests: XCTestCase {
         XCTAssertTrue(result.questions.allSatisfy { $0.subtopic == "asthma" })
     }
 
+    func testConceptQuizDoesNotSilentlyBroadenAnUnknownConceptToTheWholeBank() throws {
+        let questions = try fixtures(30)
+        let result = try StudyModeSelector.select(
+            mode: .conceptQuiz, questions: questions, certification: .fnpC,
+            selectedConcept: "not-in-this-bank"
+        )
+        XCTAssertTrue(result.questions.isEmpty)
+    }
+
     func testLevelUpUsesRealAvailableDifficultyLevels() throws {
         let questions = try fixtures(20, difficulties: ["moderate", "hard"])
         let result = try StudyModeSelector.select(
