@@ -344,7 +344,7 @@ struct StudySessionView: View {
                                     .font(.subheadline.bold()).foregroundStyle(.green)
                                 Text(question.rationale.correctAnswer).foregroundStyle(.white)
                                 ForEach(question.rationale.distractors, id: \.optionID) { item in
-                                    Text("Option \(item.optionID): \(item.explanation)")
+                                    Text("Option \(displayLabel(for: item.optionID, question: question)): \(item.explanation)")
                                         .font(.footnote).foregroundStyle(.secondary)
                                 }
                                 if !question.clinicalPearl.isEmpty {
@@ -452,6 +452,7 @@ struct StudySessionView: View {
         if selectedMode == .mockExam {
             return
         }
+        if selectedAnswer != question.correctOptionID { sessionIncorrectCount += 1 }
         recordStudyAttempt(question, selectedAnswer: selectedAnswer, unanswered: false)
         saveProgress()
     }
