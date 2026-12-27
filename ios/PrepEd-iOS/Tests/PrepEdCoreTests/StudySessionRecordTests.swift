@@ -15,7 +15,8 @@ final class StudySessionRecordTests: XCTestCase {
             incorrect: 15,
             unanswered: 5,
             scorePercent: 85,
-            durationSeconds: 3600
+            durationSeconds: 3600,
+            durationMinutes: 60
         )
         let data = try JSONEncoder().encode(record)
         XCTAssertEqual(try JSONDecoder().decode(StudySessionRecord.self, from: data), record)
