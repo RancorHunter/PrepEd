@@ -63,6 +63,33 @@ final class ProgressPayloadMergerTests: XCTestCase {
         XCTAssertEqual(attempts.first { $0["questionId"] as? String == "Q2" }?["correct"] as? Bool, false)
     }
 
+    func testBookmarkMergeUsesLatestChangesAndPreservesUnchangedBookmarks() throws {
+        let bookmarksKey = ProgressStorageKey.cloudBookmarks(certification: .fnpC)
+        let changesKey = ProgressStorageKey.cloudBookmarkChanges(certification: .fnpC)
+        let existing: [String: Any] = [
+            bookmarksKey: ["A", "B"],
+            changesKey: [
+                "A": ["bookmarked": true, "updatedAt": 100],
+                "B": ["bookmarked": true, "updatedAt": 100]
+            ]
+        ]
+        let incoming: [String: Any] = [
+            bookmarksKey: ["B", "C"],
+            changesKey: [
+                "B": ["bookmarked": false, "updatedAt": 200],
+                "C": ["bookmarked": true, "updatedAt": 200]
+            ]
+        ]
+        let data = try ProgressPayloadMerger.merge(
+            existing: JSONSerialization.data(withJSONObject: existing),
+            incoming: JSONSerialization.data(withJSONObject: incoming)
+        )
+        let result = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
+        XCTAssertEqual(Set(result[bookmarksKey] as? [String] ?? []), Set(["A", "C"]))
+        let changes = try XCTUnwrap(result[changesKey] as? [String: Any])
+        XCTAssertEqual((changes["B"] as? [String: Any])?["bookmarked"] as? Bool, false)
+    }
+
     func testLegacyCloudAttemptsAreScopedByCertificationAndScopedRecordsWin() throws {
         let payload: [String: Any] = [
             ProgressStorageKey.legacyCloudProgress: [

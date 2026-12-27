@@ -18,4 +18,16 @@ public enum ProgressStorageKey {
     public static func cloudProgress(certification: Certification) -> String {
         namespace + "progress:" + certification.rawValue
     }
+
+    public static func cloudBookmarks(certification: Certification) -> String {
+        namespace + "bookmarks:" + certification.rawValue
+    }
+
+    public static func cloudBookmarkChanges(certification: Certification) -> String {
+        namespace + "bookmarkChanges:" + certification.rawValue
+    }
+
+    public static func localBookmarkChanges(accountID: String?, certification: Certification) -> String {
+        "preped.bookmarkChanges.\\(accountID ?? "guest").\\(certification.rawValue)"
+    }
 }

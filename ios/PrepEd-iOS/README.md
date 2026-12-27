@@ -48,7 +48,7 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
   - Barkley: separate 100-question proportional mock exam.
 - Mock exams suppress correctness feedback until post-exam review. Simulated pretest items are excluded from scores and progress attempts; unanswered scored questions are recorded at completion.
 - Progress summary with attempts, accuracy, missed questions, and weakest subject.
-- Local bookmarks and a Bookmarked Questions study mode.
+- Account/certification-scoped bookmarks with timestamped cloud changes, cross-device merge, and a Bookmarked Questions study mode.
 - Account sign-in and registration through the existing PrepEd Supabase authentication endpoints.
 - Keychain-backed credentials and account/certification-scoped local progress.
 - Browser-compatible user_progress payload keys. Same-device cloud writes are serialized; multi-device read/merge/upsert remains non-atomic and requires further validation.
@@ -84,7 +84,7 @@ scripts/content_inventory.py validates IDs, answer structure, rationale and refe
 
 This remains a structural and selection-feasibility audit, not a complete clinical correctness review, publisher-level verification, or independent release approval.
 
-Outstanding release gates include physical-iPhone acceptance, real-account authentication and cloud-sync testing, multi-device conflict handling, full VoiceOver/dynamic-type testing, session recovery after app termination, and App Store assets/privacy/legal metadata. Bookmarks currently remain on-device and do not sync across devices.
+Outstanding release gates include physical-iPhone acceptance, real-account authentication and cloud-sync testing, multi-device conflict handling, full VoiceOver/dynamic-type testing, session recovery after app termination, and App Store assets/privacy/legal metadata. Bookmark sync now uses the browser-compatible bookmark and bookmark-change keys; real-account, multi-device conflict acceptance remains a release test.
 
 ## Release boundary
 

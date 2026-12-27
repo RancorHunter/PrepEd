@@ -83,7 +83,7 @@ A macOS package build is not iOS Simulator acceptance. A simulator install/launc
 - Multi-device progress conflict handling. The current GET/merge/upsert flow is serialized only within one app process; it is not an atomic server-side merge.
 - Session recovery after app termination; active question sessions are not yet resumable.
 - Full session/exam history views and the complete 36-option study/test catalog.
-- Bookmarks are local to the device/account and do not sync across devices.
+- Bookmark state and timestamped add/remove changes now use browser-compatible cloud keys; multi-device conflict behavior still requires real-account acceptance testing.
 - Full VoiceOver, Dynamic Type, contrast, and iPad layout audit.
 - User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.
 - App icon, launch assets, privacy policy, legal disclosures, and App Store metadata.

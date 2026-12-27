@@ -50,7 +50,20 @@ public enum ProgressPayloadMerger {
 
         var result = existingPayload
         for (key, value) in incomingPayload {
-            if let incomingRecord = value as? [String: Any],
+            if key.contains(":bookmarks:"), let incomingIDs = value as? [String] {
+                let existingIDs = result[key] as? [String] ?? []
+                result[key] = Array(Set(existingIDs + incomingIDs)).sorted()
+            } else if key.contains(":bookmarkChanges:"), let incomingChanges = value as? [String: Any] {
+                var mergedChanges = result[key] as? [String: Any] ?? [:]
+                for (questionID, rawChange) in incomingChanges {
+                    guard let change = rawChange as? [String: Any] else { continue }
+                    let previous = mergedChanges[questionID] as? [String: Any]
+                    if previous == nil || updatedAt(change) >= updatedAt(previous!) {
+                        mergedChanges[questionID] = change
+                    }
+                }
+                result[key] = mergedChanges
+            } else if let incomingRecord = value as? [String: Any],
                let existingRecord = result[key] as? [String: Any] {
                 var mergedIncoming = incomingRecord
                 if let oldAttempts = existingRecord["attempts"] as? [[String: Any]],
@@ -66,9 +79,28 @@ public enum ProgressPayloadMerger {
                 result[key] = value
             }
         }
+        let bookmarkChangeKeys = result.keys.filter { $0.contains(":bookmarkChanges:") }
+        for key in bookmarkChangeKeys {
+            let bookmarksKey = key.replacingOccurrences(of: ":bookmarkChanges:", with: ":bookmarks:")
+            var bookmarks = Set(result[bookmarksKey] as? [String] ?? [])
+            let changes = result[key] as? [String: Any] ?? [:]
+            for (questionID, rawChange) in changes {
+                let change = rawChange as? [String: Any]
+                if change?["bookmarked"] as? Bool == true {
+                    bookmarks.insert(questionID)
+                } else {
+                    bookmarks.remove(questionID)
+                }
+            }
+            result[bookmarksKey] = bookmarks.sorted()
+        }
         guard JSONSerialization.isValidJSONObject(result) else {
             throw ProgressPayloadMergerError.invalidPayload
         }
         return try JSONSerialization.data(withJSONObject: result)
+    }
+
+    private static func updatedAt(_ change: [String: Any]) -> Double {
+        (change["updatedAt"] as? NSNumber)?.doubleValue ?? (change["updatedAt"] as? Double ?? 0)
     }
 }

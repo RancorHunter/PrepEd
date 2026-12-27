@@ -10,6 +10,7 @@ struct StudySessionView: View {
     @State private var questions: [PrepQuestion] = []
     @State private var optionOrderByQuestion: [String: [String]] = [:]
     @State private var bookmarkedQuestionIDs: Set<String> = []
+    @State private var bookmarkChanges: [String: BookmarkChange] = [:]
     @State private var currentIndex = 0
     @State private var selectedAnswer: String?
     @State private var submitted = false
@@ -39,6 +40,15 @@ struct StudySessionView: View {
     }
     private var cloudProgressKey: String {
         ProgressStorageKey.cloudProgress(certification: certification)
+    }
+    private var cloudBookmarksKey: String {
+        ProgressStorageKey.cloudBookmarks(certification: certification)
+    }
+    private var cloudBookmarkChangesKey: String {
+        ProgressStorageKey.cloudBookmarkChanges(certification: certification)
+    }
+    private var bookmarkChangesKey: String {
+        ProgressStorageKey.localBookmarkChanges(accountID: account.account?.id, certification: certification)
     }
     private var hasSimulatedPretest: Bool {
         selectedMode == .mockExam && scoredQuestionIDs.count < questions.count
@@ -380,11 +390,39 @@ struct StudySessionView: View {
         } else {
             bookmarkedQuestionIDs.insert(question.id)
         }
-        persistBookmarks()
+        bookmarkChanges[question.id] = BookmarkChange(
+            bookmarked: bookmarkedQuestionIDs.contains(question.id),
+            updatedAt: Date().timeIntervalSince1970 * 1000
+        )
+        saveBookmarks()
     }
 
     private func persistBookmarks() {
         UserDefaults.standard.set(bookmarkedQuestionIDs.sorted(), forKey: bookmarkKey)
+        if let data = try? JSONEncoder().encode(bookmarkChanges) {
+            UserDefaults.standard.set(data, forKey: bookmarkChangesKey)
+        }
+    }
+
+    private func saveBookmarks() {
+        persistBookmarks()
+        guard let expectedAccountID = account.account?.id else { return }
+        let changes = bookmarkChanges.mapValues { change in
+            ["bookmarked": change.bookmarked, "updatedAt": change.updatedAt] as [String: Any]
+        }
+        let snapshot: [String: Any] = [
+            cloudBookmarksKey: bookmarkedQuestionIDs.sorted(),
+            cloudBookmarkChangesKey: changes
+        ]
+        guard let data = try? JSONSerialization.data(withJSONObject: snapshot) else { return }
+        Task {
+            do {
+                try await account.syncProgressState(data, expectedAccountID: expectedAccountID)
+            } catch {
+                guard account.account?.id == expectedAccountID else { return }
+                errorMessage = "Bookmarks saved on this device; cloud sync pending: \\(error.localizedDescription)"
+            }
+        }
     }
 
     private func displayedOptions(for question: PrepQuestion) -> [DisplayedAnswerOption] {
@@ -685,6 +723,12 @@ struct StudySessionView: View {
     @MainActor
     private func restoreProgress() async {
         bookmarkedQuestionIDs = Set(UserDefaults.standard.stringArray(forKey: bookmarkKey) ?? [])
+        if let data = UserDefaults.standard.data(forKey: bookmarkChangesKey),
+           let saved = try? JSONDecoder().decode([String: BookmarkChange].self, from: data) {
+            bookmarkChanges = saved
+        } else {
+            bookmarkChanges = [:]
+        }
         if !sourceQuestions.isEmpty {
             bookmarkedQuestionIDs.formIntersection(Set(sourceQuestions.map(\.id)))
             persistBookmarks()
@@ -705,6 +749,28 @@ struct StudySessionView: View {
         do {
             let cloudState = try await account.fetchProgressState()
             guard account.account?.id == expectedAccountID else { return }
+            let localChanges = bookmarkChanges.mapValues { change in
+                ["bookmarked": change.bookmarked, "updatedAt": change.updatedAt] as [String: Any]
+            }
+            let localBookmarkPayload: [String: Any] = [
+                cloudBookmarksKey: bookmarkedQuestionIDs.sorted(),
+                cloudBookmarkChangesKey: localChanges
+            ]
+            let existingPayloadData = try JSONSerialization.data(withJSONObject: cloudState)
+            let localBookmarkData = try JSONSerialization.data(withJSONObject: localBookmarkPayload)
+            let mergedBookmarkData = try ProgressPayloadMerger.merge(
+                existing: existingPayloadData, incoming: localBookmarkData
+            )
+            let mergedPayload = try JSONSerialization.jsonObject(with: mergedBookmarkData) as? [String: Any] ?? [:]
+            bookmarkedQuestionIDs = Set(mergedPayload[cloudBookmarksKey] as? [String] ?? [])
+            let rawBookmarkChanges = mergedPayload[cloudBookmarkChangesKey] as? [String: Any] ?? [:]
+            bookmarkChanges = rawBookmarkChanges.reduce(into: [:]) { result, entry in
+                guard let value = entry.value as? [String: Any],
+                      let bookmarked = value["bookmarked"] as? Bool else { return }
+                let updatedAt = (value["updatedAt"] as? NSNumber)?.doubleValue ?? 0
+                result[entry.key] = BookmarkChange(bookmarked: bookmarked, updatedAt: updatedAt)
+            }
+            persistBookmarks()
             let cloudAttempts = ProgressPayloadMerger.attempts(for: certification, in: cloudState)
             if !cloudAttempts.isEmpty {
                 let data = try JSONSerialization.data(withJSONObject: cloudAttempts)
@@ -719,6 +785,7 @@ struct StudySessionView: View {
             rebuildProgressIndexes()
             persistLocalProgress()
             saveProgress()
+            saveBookmarks()
         } catch {
             guard account.account?.id == expectedAccountID else { return }
             rebuildProgressIndexes()
@@ -815,6 +882,11 @@ private struct StudyAttempt: Codable {
     let subjectId: String?
     let domain: String?
     let attemptedAt: String
+}
+
+private struct BookmarkChange: Codable {
+    let bookmarked: Bool
+    let updatedAt: Double
 }
 
 private struct SubjectPerformance: Codable {
