@@ -34,7 +34,9 @@ The source inventory script now checks real-bank exam feasibility as well as str
 - CMC: the blueprint is the AACN test plan effective November 19, 2026. Its published weights are 21% / 21% / 44% / 14%; 75 scored items allocate 16 cardiovascular, 16 non-cardiovascular, 33 therapeutic interventions, and 10 monitoring/diagnostics. The residual pool is sufficient for 15 simulated pretest items. The inventory script also checks presence of key revised topics including SCAD, cardiac arrest/post-ROSC, dyslipidemia, delirium, cardiac MRI/CT, oxygen delivery, cardiac rehabilitation, digoxin levels, and transcatheter interventions.
 - Barkley: all 15 subject pools are represented; a 100-question proportional mock exam is feasible.
 
-The older CMC distribution previously used in project planning (43% cardiovascular, 18% other patient care, 23% therapeutic interventions, 16% monitoring/diagnostics) differs from AACN's current November 19, 2026 test plan. The native board-style mock exam follows the current official 21% / 21% / 44% / 14% plan; the older distribution is not silently substituted.\n\nCMC's 23 source batches use mixed top-level JSON shapes (arrays and wrapped question objects). The native repository adapter and its tests handle both. Three CMC items use grouped distractor explanations; the native decoder expands those groups to the applicable option IDs.
+The older CMC distribution previously used in project planning (43% cardiovascular, 18% other patient care, 23% therapeutic interventions, 16% monitoring/diagnostics) differs from AACN's current November 19, 2026 test plan. The native board-style mock exam follows the current official 21% / 21% / 44% / 14% plan; the older distribution is not silently substituted.
+
+CMC's 23 source batches use mixed top-level JSON shapes (arrays and wrapped question objects). The native repository adapter and its tests handle both. Three CMC items use grouped distractor explanations; the native decoder expands those groups to the applicable option IDs.
 
 Difficulty taxonomy audit:
 - FNP: 47 easy, 732 moderate, 314 hard.
@@ -76,6 +78,27 @@ The workflow now:
 6. Boots an iOS Simulator, installs the app through xtool, launches com.preped.mobile, and captures a screenshot artifact.
 
 A macOS package build is not iOS Simulator acceptance. A simulator install/launch is not physical-device acceptance.
+
+## Supabase authentication and synchronization audit (2026-12-27)
+
+Read-only inspection of the connected PrepEd Supabase project confirmed:
+
+- Project status is ACTIVE_HEALTHY.
+- `public.user_progress` has RLS enabled.
+- SELECT, INSERT, and UPDATE policies restrict rows to `auth.uid() = user_id`; UPDATE has a matching WITH CHECK.
+- The only deployed Edge Function is `username-register` (version 2, `verify_jwt=false`), which validates registration requests and uses a registration-rate-limit RPC.
+- The only custom public/private SQL functions found are `consume_registration_attempt` and `set_user_progress_updated_at()`. There is no atomic progress-merge RPC, account-deletion function, or password-recovery function.
+- Supabase security checks report leaked-password protection disabled (warning). Two private rate-limit tables have RLS enabled without policies, denying client access by default.
+
+The native password policy now matches browser and Edge Function validation: at least 10 JavaScript-compatible UTF-16 code units and no more than 72 UTF-8 bytes. Unicode boundary regression tests are included.
+
+Outstanding server/account gates cannot be safely solved with client-only changes:
+- Multi-device progress merge still uses a non-atomic read/merge/upsert. A server-side transaction/RPC or normalized conflict-safe write model is required. Production schema changes and deployments are outside the current authorization.
+- Accounts use synthetic `users.preped.invalid` addresses, so email password recovery cannot reach the account owner. A verified recovery channel or secure owner-assisted recovery design is required.
+- Account deletion requires a privileged server-side function to revoke sessions and delete Auth/progress records. No such endpoint is deployed.
+- Leaked-password protection is a Supabase Auth project setting, not a repository code change. It remains disabled and requires an authorized settings change.
+
+No production database, Auth settings, Edge Functions, or user records were changed during this audit. Real-account authentication, refresh, cross-device, recovery, and deletion tests remain unperformed because they require controlled test-account credentials and server endpoints.
 
 ## Outstanding release gates
 
