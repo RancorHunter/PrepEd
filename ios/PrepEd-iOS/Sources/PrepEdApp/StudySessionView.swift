@@ -386,16 +386,42 @@ struct StudySessionView: View {
                 DisclosureGroup("Study and exam history (\(sessionHistory.count))") {
                     VStack(alignment: .leading, spacing: 10) {
                         ForEach(sessionHistory) { record in
-                            VStack(alignment: .leading, spacing: 3) {
-                                HStack {
-                                    Text(record.mode).font(.subheadline.weight(.semibold)).foregroundStyle(.white)
-                                    Spacer()
-                                    Text(String(record.completedAt.prefix(10))).font(.caption).foregroundStyle(.secondary)
+                            DisclosureGroup {
+                                let sessionAttempts = attempts.filter { $0.sessionID == record.id }
+                                if sessionAttempts.isEmpty {
+                                    Text("Detailed question attempts are not available for this legacy history record.")
+                                        .font(.caption).foregroundStyle(.secondary)
+                                } else {
+                                    ForEach(Array(sessionAttempts.enumerated()), id: \.offset) { _, attempt in
+                                        HStack(alignment: .top) {
+                                            VStack(alignment: .leading, spacing: 2) {
+                                                Text(sourceQuestions.first(where: { $0.id == attempt.questionId })?.title ?? attempt.questionId)
+                                                    .font(.caption.weight(.medium)).foregroundStyle(.white)
+                                                Text(attempt.questionId).font(.caption2).foregroundStyle(.secondary)
+                                            }
+                                            Spacer()
+                                            Text(attempt.unanswered ? "Unanswered" : (attempt.correct ? "Correct" : "Incorrect"))
+                                                .font(.caption).foregroundStyle(attempt.correct ? .green : (attempt.unanswered ? .secondary : .orange))
+                                        }
+                                    }
                                 }
-                                Text("\(record.correct)/\(record.total) correct · \(record.scorePercent)% · \(record.durationSeconds / 60) min")
-                                    .font(.caption).foregroundStyle(.secondary)
-                                Text("\(record.answered) answered · \(record.incorrect) incorrect · \(record.unanswered) unanswered")
-                                    .font(.caption2).foregroundStyle(.secondary)
+                            } label: {
+                                VStack(alignment: .leading, spacing: 3) {
+                                    HStack {
+                                        Text(record.mode).font(.subheadline.weight(.semibold)).foregroundStyle(.white)
+                                        Spacer()
+                                        Text(String(record.completedAt.prefix(10))).font(.caption).foregroundStyle(.secondary)
+                                    }
+                                    if record.answered == 0 && record.correct == 0 && record.incorrect == 0 && record.unanswered == 0 {
+                                        Text("\(record.total) questions · legacy summary · detailed scoring unavailable")
+                                            .font(.caption).foregroundStyle(.secondary)
+                                    } else {
+                                        Text("\(record.correct)/\(record.total) correct · \(record.scorePercent)% · \(record.durationSeconds / 60) min")
+                                            .font(.caption).foregroundStyle(.secondary)
+                                        Text("\(record.answered) answered · \(record.incorrect) incorrect · \(record.unanswered) unanswered")
+                                            .font(.caption2).foregroundStyle(.secondary)
+                                    }
+                                }
                             }
                             .padding(.vertical, 4)
                         }
@@ -982,8 +1008,11 @@ struct StudySessionView: View {
             if !cloudHistory.isEmpty {
                 let historyData = try JSONSerialization.data(withJSONObject: cloudHistory)
                 let remoteHistory = try JSONDecoder().decode([StudySessionRecord].self, from: historyData)
-                var mergedHistory = Dictionary(uniqueKeysWithValues: sessionHistory.map { ($0.id, $0) })
-                for record in remoteHistory { mergedHistory[record.id] = record }
+                func historyIdentity(_ record: StudySessionRecord) -> String {
+                    [record.completedAt, record.mode, String(record.total)].joined(separator: "|")
+                }
+                var mergedHistory = Dictionary(uniqueKeysWithValues: sessionHistory.map { (historyIdentity($0), $0) })
+                for record in remoteHistory { mergedHistory[historyIdentity(record)] = record }
                 sessionHistory = mergedHistory.values.sorted { $0.completedAt > $1.completedAt }
             }
             rebuildProgressIndexes()
@@ -1087,8 +1116,8 @@ private struct StudyAttempt: Codable {
     let subjectId: String?
     let domain: String?
     let attemptedAt: String
-    let sessionID: String? = nil
-    let mode: String? = nil
+    let sessionID: String?
+    let mode: String?
 }
 
 private struct BookmarkChange: Codable {
