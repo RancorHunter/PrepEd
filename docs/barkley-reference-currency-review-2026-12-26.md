@@ -660,3 +660,14 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 ### Publisher verification — iPLEDGE REMS current operational requirements (December 27, 2026)
 
 - **BARKLEY-0247 — isotretinoin safety:** opened the FDA's live Questions and Answers on the iPLEDGE REMS directly. It confirms embryo-fetal toxicity, required patient enrollment and prescriber/pharmacy registration, and the latest modifications approved February 9, 2026 and fully implemented November 15, 2026. The Q&A itself shows no publication/update date; retained as undated rather than mislabeling implementation dates as a page date. The content is current and directly supports the question's fetal-risk/REMS claims.
+
+
+### Publisher verification — actinic keratosis, atopic dermatitis, rosacea, molluscum, and onychomycosis (December 27, 2026)
+
+- **BARKLEY-0237 — actinic keratosis:** AAD diagnosis/treatment page displays “Last updated: 2/23/22.” The separate AAD focused guideline update published June 2022 remains the guideline-level source; dated the patient/clinical page and removed it from the undated register.
+- **BARKLEY-0401 — pediatric atopic dermatitis:** direct AAD guideline index check confirms the 2025 focused update for adult therapy and the 2023 guideline set for pediatric AD. The index page itself has no displayed publication/update date, so it remains undated; the AAP 2025 pediatric clinical report remains the primary source for this child's skin-directed treatment.
+- **BARKLEY-0402 — rosacea:** direct AAD Resource Center page check confirms its clinical description supports central facial erythema, flushing, papules/pustules, and lack of comedones. No page date is displayed; retained as undated supplementary diagnosis support.
+- **BARKLEY-0491 — molluscum:** AAD diagnosis/treatment page displays “Last updated: 3/10/25.” It supports umbilicated papules, natural history, prevention, and treatment. Dated citation and removed from undated register.
+- **BARKLEY-0493 — onychomycosis:** AAD diagnosis/treatment page displays “Last updated: 6/26/25.” It supports diagnostic confirmation before oral antifungal therapy; the current DailyMed terbinafine label (updated August 4, 2026) remains the primary medication safety source. Dated citation and removed from undated register.
+- Three undated instances removed; no question content changed.
+- Reconciled inventory: **553 questions; 782 references; 198 pre-2022 instances across 160 locators; 168 undated instances across 167 unique locators**.
