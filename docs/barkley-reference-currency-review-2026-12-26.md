@@ -551,4 +551,4 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0209 — neuroleptic malignant syndrome:** StatPearls chapter last updated April 24, 2023; supports the defining clinical syndrome.
 - **BARKLEY-0201, 0204, 0207, 0210:** NIMH/FDA official pages were checked; no publication/update date is displayed, so they remain undated rather than receiving inferred years.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated seven dated question citations, four current-page verification statuses, their audit-register entries, and the undated-reference register.
-- Reconciled inventory: **553 questions; 778 reference instances; 186 pre-2022 instances; 202 undated instances across 201 undated source locators**.
+- Reconciled inventory: **553 questions; 778 reference instances; 187 pre-2022 instances; 202 undated instances across 201 undated source locators**.
