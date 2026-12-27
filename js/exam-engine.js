@@ -255,3 +255,11 @@ export function scoreMockExam(mockExam, responses) {
   const scoredItems = mockExam.items.filter(item => item.scoring === "scored").map(item => item.question);
   return scoreAttempt(scoredItems, responses);
 }
+
+/**
+ * Keep correct-answer feedback hidden during a mock exam, including after an
+ * individual response is submitted. Reveal it only in the post-exam review.
+ */
+export function shouldRevealAnswer({ isMockExam = false, reviewMode = false, submitted = false } = {}) {
+  return Boolean(submitted && (!isMockExam || reviewMode));
+}

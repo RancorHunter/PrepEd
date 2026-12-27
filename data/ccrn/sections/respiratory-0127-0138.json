@@ -1,0 +1,846 @@
+{
+  "sectionId": "respiratory",
+  "sectionLabel": "Respiratory",
+  "targetQuestions": 72,
+  "completedQuestions": 60,
+  "questionRange": {
+    "first": 127,
+    "last": 138
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0127",
+      "number": 127,
+      "title": "ARDS with elevated plateau pressure during lung-protective ventilation",
+      "stem": "A patient with moderate-to-severe ARDS is ventilated with a low tidal volume based on predicted body weight. Plateau pressure is repeatedly 34 cm H2O. Which adjustment should the team anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase tidal volume to improve carbon dioxide clearance"
+        },
+        {
+          "id": "B",
+          "text": "Increase respiratory rate without reassessing total minute ventilation"
+        },
+        {
+          "id": "C",
+          "text": "Increase inspiratory pressure until oxygen saturation reaches 100%"
+        },
+        {
+          "id": "D",
+          "text": "Further reduce tidal volume as needed to target plateau pressure below 30 cm H2O while monitoring pH and synchrony"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "A plateau pressure above 30 cm H2O suggests excessive alveolar distending pressure. In ARDS, use lung-protective ventilation with tidal volume generally 4–8 mL/kg predicted body weight and target plateau pressure below 30 cm H2O. If needed, reduce tidal volume toward 4 mL/kg and manage permissive hypercapnia while monitoring acid-base status and patient synchrony.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Raising tidal volume increases alveolar stretch and ventilator-induced lung injury risk when plateau pressure is already excessive."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A higher respiratory rate may increase minute ventilation but does not directly lower plateau pressure; monitor for air trapping if rate is increased."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Increasing inspiratory pressure to force saturation to 100% ignores lung-protective targets and risks further overdistension."
+          }
+        ]
+      },
+      "clinicalPearl": "In ARDS, protect the lung: target low tidal volume and plateau pressure below 30 cm H2O.",
+      "references": [
+        {
+          "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024,
+          "url": "https://doi.org/10.4187/respcare.12007"
+        },
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "ARDS with elevated plateau pressure during lung-protective ventilation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Apply lung-protective ventilation targets and respond to excessive plateau pressure without increasing alveolar injury.",
+        "learningObjective": "Reduce excessive plateau pressure in ARDS by lowering tidal volume within the 4–8 mL/kg predicted-body-weight range as needed, targeting plateau pressure below 30 cm H2O while monitoring pH and synchrony."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0128",
+      "number": 128,
+      "title": "Mechanical ventilation with elevated peak and plateau pressures",
+      "stem": "A patient with worsening ARDS has a peak inspiratory pressure of 42 cm H2O and a plateau pressure of 35 cm H2O. Breath sounds are diminished bilaterally without wheezing, and the circuit is patent. Which problem is most likely?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduced respiratory-system compliance from worsening alveolar injury or edema"
+        },
+        {
+          "id": "B",
+          "text": "Isolated increased airway resistance from bronchospasm"
+        },
+        {
+          "id": "C",
+          "text": "A kinked ventilator circuit as the only explanation"
+        },
+        {
+          "id": "D",
+          "text": "Patient biting the endotracheal tube"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "When both peak and plateau pressures are elevated, reduced respiratory-system compliance is likely. In ARDS, worsening alveolar edema, consolidation, or overdistension can increase plateau pressure. Assess the patient, review tidal volume and PEEP, evaluate for pneumothorax or other acute changes, and coordinate lung-protective ventilator adjustment.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Isolated airway resistance usually raises peak pressure while plateau pressure remains relatively normal; both pressures are elevated here."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A kink or obstruction can raise peak pressure disproportionately, but the patent circuit and elevated plateau pressure indicate reduced compliance."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Biting can increase peak pressure through airway obstruction but does not best explain the elevated plateau pressure and bilateral compliance change."
+          }
+        ]
+      },
+      "clinicalPearl": "High peak plus high plateau pressure suggests reduced respiratory-system compliance; high peak with a normal plateau suggests increased airway resistance.",
+      "references": [
+        {
+          "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024,
+          "url": "https://doi.org/10.4187/respcare.12007"
+        },
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Reduced respiratory-system compliance and elevated plateau pressure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate increased airway resistance from reduced respiratory-system compliance using peak and plateau pressures",
+        "learningObjective": "Interpret concurrent elevation of peak and plateau pressures as reduced respiratory-system compliance and anticipate lung-protective reassessment and correction of the cause."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0129",
+      "number": 129,
+      "title": "Interpretation of absent chest-tube bubbling after lung re-expansion",
+      "stem": "A patient with a chest tube for pneumothorax is now comfortable, oxygenation is stable, and breath sounds have improved. There is no bubbling in the water-seal chamber and no tidaling in the tubing. Follow-up imaging shows full lung re-expansion, and the tubing is not kinked. What is the most appropriate interpretation and action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "The lung may have re-expanded with no ongoing air leak; confirm system function and imaging with the treating team and follow the removal plan"
+        },
+        {
+          "id": "B",
+          "text": "The patient has an immediate tension pneumothorax and requires routine clamping"
+        },
+        {
+          "id": "C",
+          "text": "The chest tube is definitely obstructed and should be forcefully stripped"
+        },
+        {
+          "id": "D",
+          "text": "The drainage system should be disconnected to test for an air leak"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "In a clinically stable patient with radiographic lung re-expansion and no ongoing bubbling, absence of tidaling may reflect resolution of the pneumothorax and cessation of the air leak. Confirm that the drainage system is patent and that all side holes remain intrapleural, review imaging and the clinical course with the treating team, and follow the prescribed chest-tube removal process. Absence of tidaling in a deteriorating patient would instead raise concern for obstruction.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "The patient is stable and imaging confirms re-expansion; there is no evidence of tension physiology, and routine clamping is not indicated."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Obstruction is an important differential when tidaling stops, particularly with clinical deterioration, but the stable patient and re-expanded lung support resolution after system patency is confirmed. Forceful stripping is not routine."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Disconnecting the drainage system can introduce air and compromise the closed system; it is not an appropriate test for air leak."
+          }
+        ]
+      },
+      "clinicalPearl": "In a stable patient with radiographic re-expansion, cessation of bubbling and tidaling may indicate resolution; confirm system patency and follow the prescribed removal plan rather than clamping or stripping routinely.",
+      "references": [
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219371"
+        },
+        {
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219784"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Chest-tube function after pneumothorax resolution",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate expected cessation of air leak from obstruction using patient stability and imaging",
+        "learningObjective": "Interpret absent chest-tube bubbling and tidaling in a stable patient with radiographic lung re-expansion as possible resolution after confirming system patency and following the prescribed removal plan."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0130",
+      "number": 130,
+      "title": "Mechanisms of oxygen-induced hypercapnia in COPD",
+      "stem": "A patient with severe COPD receives high-concentration oxygen for acute hypoxemia. Oxygen saturation rises to 100%, but PaCO2 increases substantially and the patient becomes somnolent. Which mechanism best explains oxygen-associated hypercapnia?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Complete suppression of the hypoxic respiratory drive is the sole and dominant mechanism"
+        },
+        {
+          "id": "B",
+          "text": "Oxygen directly increases cellular carbon dioxide production"
+        },
+        {
+          "id": "C",
+          "text": "Supplemental oxygen causes acute paralysis of the respiratory muscles"
+        },
+        {
+          "id": "D",
+          "text": "Worsened ventilation-perfusion matching and the Haldane effect contribute; reduced ventilatory drive may also play a role"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Oxygen-induced hypercapnia is multifactorial. Reversal of hypoxic pulmonary vasoconstriction can worsen ventilation-perfusion matching and increase physiologic dead space; the Haldane effect also increases dissolved CO2 as hemoglobin becomes oxygenated. Reduced ventilatory drive can contribute, but the older explanation that oxygen simply removes the hypoxic drive is incomplete. Titrate oxygen to the recommended target and assess urgently for ventilatory failure.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The 'loss of hypoxic drive' explanation alone is oversimplified; worsening V/Q matching and the Haldane effect are important mechanisms."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Supplemental oxygen does not directly increase cellular CO2 production as the primary mechanism."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Oxygen does not directly paralyze respiratory muscles; somnolence reflects hypercapnia or other clinical deterioration."
+          }
+        ]
+      },
+      "clinicalPearl": "Oxygen-induced hypercapnia in COPD is multifactorial; worsened V/Q matching and the Haldane effect are important, so use controlled oxygen rather than withholding oxygen.",
+      "references": [
+        {
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "year": 2026,
+          "url": "https://goldcopd.org/2026-gold-report-and-pocket-guide/"
+        },
+        {
+          "title": "Oxygen-induced hypercapnia: physiological mechanisms and clinical implications",
+          "organization": "Monaldi Archives for Chest Disease",
+          "year": 2022,
+          "url": "https://doi.org/10.4081/monaldi.2022.2399"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Oxygen-induced hypercapnia and ventilation-perfusion mismatch",
+        "difficulty": "hard",
+        "clinicalJudgment": "Explain mechanisms of oxygen-associated CO2 retention without withholding needed oxygen",
+        "learningObjective": "Explain oxygen-induced hypercapnia in COPD through worsened ventilation-perfusion matching and the Haldane effect, with reduced ventilatory drive as a contributing rather than sole mechanism."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0131",
+      "number": 131,
+      "title": "Refractory acute severe asthma requiring adjunctive therapy",
+      "stem": "A patient with life-threatening asthma remains severely bronchospastic after repeated inhaled short-acting beta-agonist and ipratropium treatments plus systemic corticosteroids. The patient is tiring but remains able to protect the airway. Which adjunct should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Routine broad-spectrum antibiotics"
+        },
+        {
+          "id": "B",
+          "text": "Intravenous magnesium sulfate as an adjunct for severe exacerbation not responding to initial therapy"
+        },
+        {
+          "id": "C",
+          "text": "Routine intravenous aminophylline as first-line escalation"
+        },
+        {
+          "id": "D",
+          "text": "Sedation to suppress respiratory effort without securing the airway"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "For a severe asthma exacerbation that responds inadequately to initial inhaled bronchodilator therapy and systemic corticosteroids, intravenous magnesium sulfate may be considered as an adjunct to improve bronchodilation. Continue close monitoring and prepare for escalation if fatigue, hypercapnia, altered consciousness, or inadequate ventilation develops.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Antibiotics are not routine treatment for asthma exacerbation unless a bacterial infection is independently suspected."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Intravenous aminophylline is not routine first-line escalation because benefit is limited and adverse effects can be substantial."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Sedation can impair respiratory drive and airway protection and is unsafe as a substitute for treating severe bronchospasm or securing a failing airway."
+          }
+        ]
+      },
+      "clinicalPearl": "Consider IV magnesium sulfate for severe asthma that remains poorly responsive to initial inhaled bronchodilators and systemic corticosteroids.",
+      "references": [
+        {
+          "title": "Global Strategy for Asthma Management and Prevention: 2026 Strategy Report",
+          "organization": "Global Initiative for Asthma",
+          "year": 2026,
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Adjunctive treatment for refractory acute severe asthma",
+        "difficulty": "hard",
+        "clinicalJudgment": "Select evidence-based escalation after inadequate response to initial asthma therapy",
+        "learningObjective": "Anticipate intravenous magnesium sulfate as an adjunct in severe asthma exacerbation that remains poorly responsive to initial inhaled bronchodilators and systemic corticosteroids."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0132",
+      "number": 132,
+      "title": "Secondary bacterial aspiration pneumonia after an initial aspiration event",
+      "stem": "A patient aspirated gastric contents during a period of depressed consciousness. Forty-eight hours later, the patient has persistent fever, purulent sputum, leukocytosis, and worsening focal infiltrates rather than improving oxygenation. Which interpretation and action are most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "This is always chemical pneumonitis; antibiotics are never indicated"
+        },
+        {
+          "id": "B",
+          "text": "Antibiotics should have been given prophylactically at the moment of aspiration regardless of findings"
+        },
+        {
+          "id": "C",
+          "text": "Suspect secondary bacterial aspiration pneumonia; reassess, obtain indicated cultures, and initiate empiric antimicrobial therapy based on severity and local guidance"
+        },
+        {
+          "id": "D",
+          "text": "Give systemic corticosteroids instead of antimicrobial therapy"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Chemical pneumonitis may follow aspiration and can improve with supportive care without antibiotics. Persistent or worsening fever, purulent sputum, leukocytosis, and progressive infiltrates after the initial event raise concern for secondary bacterial aspiration pneumonia. Reassess for infection, obtain indicated cultures when feasible, and initiate antimicrobial therapy based on clinical severity and local guidance.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Chemical pneumonitis does not always require antibiotics, but evolving clinical evidence of bacterial infection warrants reassessment and treatment."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Routine prophylactic antibiotics immediately after every aspiration event are not supported and can promote unnecessary antimicrobial exposure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Corticosteroids are not a substitute for antimicrobial treatment when bacterial aspiration pneumonia is suspected."
+          }
+        ]
+      },
+      "clinicalPearl": "Do not give routine prophylactic antibiotics for chemical aspiration; reassess and treat when the clinical course supports secondary bacterial pneumonia.",
+      "references": [
+        {
+          "title": "Chemical Pneumonitis and Aspiration Pneumonia",
+          "organization": "MSD Manual Professional Edition",
+          "year": 2026,
+          "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/pneumonia/chemical-pneumonitis-and-aspiration-pneumonia"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Secondary bacterial aspiration pneumonia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Distinguish early chemical pneumonitis from evolving bacterial aspiration pneumonia",
+        "learningObjective": "Recognize secondary bacterial aspiration pneumonia from persistent or worsening infectious findings after aspiration and initiate indicated cultures and empiric therapy without routine prophylactic antibiotics."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0133",
+      "number": 133,
+      "title": "Pneumonia with respiratory deterioration in profound neutropenia",
+      "stem": "A patient with acute leukemia receiving induction chemotherapy has profound neutropenia, fever, new pulmonary infiltrates, and increasing oxygen needs. The patient is not hypotensive. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait for sputum culture results before initiating therapy"
+        },
+        {
+          "id": "B",
+          "text": "Promptly obtain appropriate cultures without delaying empiric antimicrobial therapy and escalate monitoring for deterioration"
+        },
+        {
+          "id": "C",
+          "text": "Treat as uncomplicated viral bronchitis unless a pathogen is cultured"
+        },
+        {
+          "id": "D",
+          "text": "Withhold antimicrobials until the absolute neutrophil count recovers"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Febrile neutropenia with pulmonary infiltrates is a high-risk infection requiring prompt empiric antimicrobial treatment. Obtain blood and other indicated cultures promptly when feasible, but do not delay therapy for results. Monitor closely for progression to sepsis and respiratory failure.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Waiting for cultures delays time-critical empiric treatment in a high-risk neutropenic patient."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Profound neutropenia, fever, and infiltrates should not be presumed to be uncomplicated viral bronchitis."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Waiting for neutrophil recovery leaves a potentially life-threatening infection untreated."
+          }
+        ]
+      },
+      "clinicalPearl": "In febrile neutropenia, obtain cultures quickly but do not delay empiric antimicrobial therapy.",
+      "references": [
+        {
+          "title": "Empirical and targeted antimicrobial therapy in patients with febrile neutropenia and haematological malignancy or after haematopoietic cell transplantation: recommendations from the 10th European Conference on Infections in Leukaemia",
+          "organization": "European Conference on Infections in Leukaemia",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/S1473-3099(25)00619-X"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Pneumonia and febrile neutropenia in acute leukemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize empiric antimicrobial therapy in high-risk febrile neutropenia with pulmonary infection",
+        "learningObjective": "Recognize pneumonia in profound neutropenia from acute leukemia treatment as a high-risk infection and obtain cultures promptly without delaying empiric antimicrobial therapy or respiratory/sepsis monitoring."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0134",
+      "number": 134,
+      "title": "Pleural effusion with worsening hypoxemia and mediastinal shift",
+      "stem": "A patient with a large unilateral pleural effusion develops increasing dyspnea and hypoxemia. Imaging shows substantial compression of the adjacent lung and mediastinal shift. Which intervention should the nurse anticipate after clinical assessment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Routine fluid bolus to push the mediastinum back"
+        },
+        {
+          "id": "B",
+          "text": "Therapeutic drainage of the effusion with monitoring for complications and re-expansion pulmonary edema"
+        },
+        {
+          "id": "C",
+          "text": "Immediate chest physiotherapy as the sole treatment"
+        },
+        {
+          "id": "D",
+          "text": "Avoid all drainage because pleural fluid cannot affect ventilation"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "A large pleural effusion can compress lung tissue and impair ventilation. Therapeutic drainage may improve symptoms and respiratory mechanics, but the procedure should be individualized and performed with attention to volume removed, symptoms, and complications such as pneumothorax or re-expansion pulmonary edema.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A fluid bolus does not drain the pleural collection and may worsen volume status."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Chest physiotherapy alone cannot relieve substantial mechanical compression from a large pleural effusion."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A large effusion can compress lung tissue and impair ventilation; drainage may be clinically indicated."
+          }
+        ]
+      },
+      "clinicalPearl": "Large symptomatic pleural effusions can impair ventilation; therapeutic drainage requires monitoring for pneumothorax and re-expansion edema.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023
+        },
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219371"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Pleural effusion with worsening hypoxemia and mediastinal shift",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret pleural-fluid compression and mediastinal shift as a cause of impaired ventilation and anticipate therapeutic drainage.",
+        "learningObjective": "Recognize a large symptomatic pleural effusion causing lung compression and mediastinal shift and anticipate therapeutic drainage with monitoring for pneumothorax and re-expansion pulmonary edema."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0135",
+      "number": 135,
+      "title": "Endotracheal tube cuff leak with low-pressure ventilator alarm",
+      "stem": "A mechanically ventilated patient develops a low-pressure alarm and a lower-than-set exhaled tidal volume. An audible air leak is heard around the mouth, and measured endotracheal tube cuff pressure is below the prescribed range. What is the nurse's priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess tube position and cuff integrity, restore an appropriate cuff seal per protocol, and escalate if the leak persists"
+        },
+        {
+          "id": "B",
+          "text": "Increase PEEP to compensate for the leak without assessing the airway"
+        },
+        {
+          "id": "C",
+          "text": "Increase tidal volume until the exhaled volume matches the set volume"
+        },
+        {
+          "id": "D",
+          "text": "Disconnect the ventilator and leave the patient unsupported"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "A low-pressure alarm with reduced exhaled volume and an audible leak suggests loss of the endotracheal tube cuff seal or tube displacement. Assess the patient and tube position, measure cuff pressure with a manometer, restore the prescribed cuff pressure without overinflation, and notify the respiratory/critical-care team if the leak persists or tube integrity is uncertain. Excessive cuff pressure can injure tracheal mucosa.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Increasing PEEP does not correct a cuff leak and may conceal an airway-seal problem."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Increasing tidal volume does not correct the leak and can create excessive ventilatory pressures."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Disconnecting the ventilator without providing ventilation creates immediate risk of hypoxemia."
+          }
+        ]
+      },
+      "clinicalPearl": "A low-pressure alarm with reduced exhaled volume and audible leak requires cuff and tube assessment; maintain an appropriate cuff pressure and avoid overinflation.",
+      "references": [
+        {
+          "title": "AARC Clinical Practice Guideline: Patient-Ventilator Assessment",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024,
+          "url": "https://doi.org/10.4187/respcare.12007"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Endotracheal tube cuff leak and airway seal",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate cuff leak from circuit disconnection and restore a safe airway seal",
+        "learningObjective": "Recognize an endotracheal tube cuff leak from a low-pressure alarm and reduced exhaled volume, assess tube position and cuff integrity, and restore appropriate cuff pressure without overinflation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0136",
+      "number": 136,
+      "title": "Refractory severe ARDS and referral for venovenous ECMO",
+      "stem": "A patient with severe ARDS has a PaO2/FiO2 ratio of 55 despite optimized lung-protective ventilation, appropriate PEEP, prolonged prone positioning, and adjunctive therapy. Hemodynamics are stable, and the underlying cause is potentially reversible. Which action should the team consider next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase tidal volume above lung-protective targets to normalize PaCO2"
+        },
+        {
+          "id": "B",
+          "text": "Use prolonged high-pressure recruitment maneuvers as the next routine step"
+        },
+        {
+          "id": "C",
+          "text": "Delay consultation until cardiac arrest occurs"
+        },
+        {
+          "id": "D",
+          "text": "Urgently consult an experienced ECMO center to assess candidacy for venovenous extracorporeal membrane oxygenation"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "For selected patients with severe ARDS and refractory hypoxemia despite optimized conventional care, early consultation with an experienced ECMO center is appropriate. VV-ECMO may provide gas-exchange support while limiting injurious ventilator settings. Candidacy depends on reversibility, duration of injurious ventilation, contraindications, comorbidities, and center expertise; it is not automatic for every patient with ARDS.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Increasing tidal volume above lung-protective targets increases ventilator-induced lung injury risk."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Prolonged high-pressure recruitment maneuvers are not recommended routinely and can cause barotrauma and hemodynamic compromise."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Waiting for cardiac arrest delays potentially life-saving specialist assessment; referral should occur before irreversible deterioration."
+          }
+        ]
+      },
+      "clinicalPearl": "For potentially reversible severe ARDS with refractory hypoxemia despite optimized conventional support, seek early assessment by an experienced VV-ECMO center.",
+      "references": [
+        {
+          "title": "An Update on Management of Adult Patients with Acute Respiratory Distress Syndrome: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2024,
+          "url": "https://doi.org/10.1164/rccm.202311-2011ST"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Refractory ARDS and VV-ECMO referral",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize failure of optimized conventional ARDS support and escalate for advanced extracorporeal support assessment",
+        "learningObjective": "Identify potentially reversible severe ARDS with refractory hypoxemia despite optimized conventional therapy and arrange early evaluation by an experienced VV-ECMO center."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0137",
+      "number": 137,
+      "title": "Acute pulmonary embolism with an absolute contraindication to anticoagulation",
+      "stem": "A hemodynamically stable patient is diagnosed with acute proximal pulmonary embolism but has an active intracranial hemorrhage that makes therapeutic anticoagulation temporarily contraindicated. What intervention should the team consider?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Systemic thrombolysis despite active intracranial bleeding."
+        },
+        {
+          "id": "B",
+          "text": "A temporary/retrievable inferior vena cava filter when anticoagulation is absolutely contraindicated, with a plan to remove it once anticoagulation becomes safe."
+        },
+        {
+          "id": "C",
+          "text": "No intervention or follow-up because the patient is currently stable."
+        },
+        {
+          "id": "D",
+          "text": "Routine permanent filter placement for every patient with pulmonary embolism."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "For acute PE when anticoagulation is absolutely contraindicated, a retrievable IVC filter may be considered to reduce additional embolization risk. Reassess frequently and remove the filter when anticoagulation can safely begin. Filters are not routine substitutes for anticoagulation when anticoagulation is feasible.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Systemic thrombolysis is contraindicated in active intracranial hemorrhage because of catastrophic bleeding risk."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The patient has confirmed acute PE and an absolute temporary contraindication to anticoagulation; a documented management plan and follow-up are required."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Permanent filters are not routine; retrievable filters should be removed when the contraindication resolves."
+          }
+        ]
+      },
+      "clinicalPearl": "For acute PE with an absolute temporary contraindication to anticoagulation, consider a retrievable IVC filter and remove it once anticoagulation can safely resume.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/CIR.0000000000001415"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Pulmonary embolism with contraindication to systemic thrombolysis",
+        "difficulty": "hard",
+        "clinicalJudgment": "Manage acute pulmonary embolism when anticoagulation is absolutely contraindicated",
+        "learningObjective": "Select a retrievable IVC filter for an appropriate stable patient with acute PE and an absolute temporary contraindication to anticoagulation, with planned retrieval once safe."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0138",
+      "number": 138,
+      "title": "Acute respiratory distress after central line placement",
+      "stem": "Immediately after subclavian central venous catheter placement, a patient develops sudden pleuritic chest pain, dyspnea, and reduced breath sounds on the insertion side. What complication should be suspected?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Iatrogenic pneumothorax requiring prompt assessment and escalation"
+        },
+        {
+          "id": "B",
+          "text": "Expected post-procedure discomfort requiring no evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Acute pulmonary edema from excess fluid administration"
+        },
+        {
+          "id": "D",
+          "text": "Ventilator-associated pneumonia"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Subclavian central venous access can cause iatrogenic pneumothorax. Sudden pleuritic pain, dyspnea, and unilateral reduced breath sounds after placement require prompt respiratory and hemodynamic assessment, bedside ultrasound or imaging as appropriate, and urgent treatment based on severity.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "New unilateral findings immediately after subclavian line placement should not be dismissed as routine discomfort."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Pulmonary edema generally causes bilateral findings and does not best explain sudden unilateral changes after subclavian access."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "VAP does not arise immediately after line placement and does not explain abrupt unilateral findings."
+          }
+        ]
+      },
+      "clinicalPearl": "After subclavian central access, sudden unilateral respiratory findings should prompt evaluation for iatrogenic pneumothorax.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute respiratory distress after central line placement",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize postprocedural unilateral respiratory findings as possible iatrogenic pneumothorax and prioritize urgent assessment.",
+        "learningObjective": "Recognize iatrogenic pneumothorax after subclavian central-line placement from acute unilateral respiratory findings and escalate for prompt imaging and treatment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

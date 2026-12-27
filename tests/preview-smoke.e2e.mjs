@@ -9,6 +9,7 @@ page.on("pageerror", error => pageErrors.push(error.message));
 
 const expectedFnp = ["Cardiovascular","Respiratory and Infectious Disease","Endocrine, Metabolic, and Hematology","Gastrointestinal and Hepatobiliary","Women's Health, Pregnancy, and Pediatrics","Neurology and Psychiatry","Musculoskeletal and Rheumatology","Renal and Genitourinary","Dermatology and HEENT","Geriatrics, Prevention, Professional Practice, and Mixed Cases","Advanced Pharmacology and Medication Safety","Integrated Multisystem Cases","Population Health, Screening, and Prevention"];
 const expectedCmc = ["I. Cardiovascular Conditions","II. Non-Cardiovascular Conditions","III. Therapeutic Interventions","IV. Monitoring and Diagnostics"];
+const expectedCcrn = ["Cardiovascular","Respiratory","Endocrine, Hematology/Immunology, GI, Renal/GU, Integumentary","Musculoskeletal, Neurological, Behavioral/Psychosocial","Multisystem","Professional Caring and Ethical Practice"];
 
 async function exposeLearnerForUnauthenticatedRegression(target) {
   await target.waitForFunction(() => {
@@ -39,9 +40,11 @@ async function waitForBankCount(expected) {
 async function subjectNames() {
   return page.locator("#categories .cat span").allTextContents();
 }
-async function verifySubjectNavigation(certification, expectedCount) {
-  await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
+async function verifySubjectNavigation(certification, expectedCount, previewDrafts = false, expectedSubjects = null) {
+  const previewQuery = previewDrafts ? "preview=drafts&" : "";
+  await page.goto(baseUrl + "/fnp.html?" + previewQuery + "certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
+  if (expectedSubjects) assert.deepEqual(await subjectNames(), expectedSubjects, certification + " displays the official blueprint domain list");
   assert.equal(await page.locator("#contentPlanTitle").count(), 0, certification + " has no legacy content-plan panel");
   assert.equal(await page.locator("#presetTests").count(), 0, certification + " has no inherited focused-test catalog");
   assert.equal(await page.locator("#status").count(), 0, certification + " has no obsolete status banner");
@@ -81,8 +84,9 @@ async function verifySubjectNavigation(certification, expectedCount) {
   await page.evaluate(() => localStorage.clear()); // prevent the next certification smoke case from auto-restoring this test session
 }
 
-async function verifyQuickQuestion(certification, expectedCount) {
-  await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
+async function verifyQuickQuestion(certification, expectedCount, previewDrafts = false) {
+  const previewQuery = previewDrafts ? "preview=drafts&" : "";
+  await page.goto(baseUrl + "/fnp.html?" + previewQuery + "certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
   await page.locator('[data-mode="quick"]').click();
   await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
@@ -138,6 +142,43 @@ try {
   await verifyQuickQuestion("cmc", 1030);
   await verifyQuickQuestion("barkley-prep", 553);
 
+  if (baseUrl.includes("127.0.0.1")) {
+    // CCRN remains draft-only: exercise it in local preview mode, never expose
+    // draft content through the normal production route.
+    await verifySubjectNavigation("ccrn-adult-direct-care", 600, true, expectedCcrn);
+    await verifyQuickQuestion("ccrn-adult-direct-care", 600, true);
+    const localCcrnAsset = await page.request.get(baseUrl + "/data/ccrn/questions.json");
+    assert.equal(localCcrnAsset.status(), 200, "the explicit local preview build includes the CCRN question asset");
+    const localCcrnPayload = await localCcrnAsset.json();
+    assert.equal(localCcrnPayload.questions.length, 600, "the local preview asset contains exactly 600 CCRN questions");
+    await page.evaluate(() => localStorage.clear());
+    await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
+    await waitForBankCount(600);
+    await page.locator("#examSelect").selectOption("aanpcb-fnp-c");
+    await waitForBankCount(1093);
+    await page.locator("#examSelect").selectOption("ccrn-adult-direct-care");
+    await waitForBankCount(600);
+    await page.goto(baseUrl + "/fnp.html?preview=drafts", { waitUntil: "domcontentloaded" });
+    await waitForBankCount(600);
+    assert.equal(await page.locator("#examSelect").inputValue(), "ccrn-adult-direct-care",
+      "the selected CCRN certification is restored after reload without a certification query parameter");
+    await page.evaluate(() => localStorage.clear());
+    await page.goto(baseUrl + "/fnp.html?certification=ccrn-adult-direct-care", { waitUntil: "networkidle" });
+    assert.notEqual(await page.locator("#bankCount").textContent().then(value => value.trim()), "600",
+      "the normal local route does not expose draft-only CCRN questions");
+    assert.equal(await page.locator("#questionArea.active").count(), 0,
+      "the normal local route cannot start a draft-only CCRN session");
+    console.log("ccrn-adult-direct-care: preview, navigation, feedback, switching, persistence, and default release guard passed");
+  } else {
+    await page.evaluate(() => localStorage.clear());
+    await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "networkidle" });
+    assert.notEqual(await page.locator("#bankCount").textContent().then(value => value.trim()), "600",
+      "the preview=drafts query cannot expose unreleased CCRN questions on the production host");
+    const productionCcrnAsset = await page.request.get(baseUrl + "/data/ccrn/questions.json");
+    assert.ok([403, 404].includes(productionCcrnAsset.status()),
+      "the production static site does not publish the unreleased CCRN question JSON asset");
+    console.log("ccrn-adult-direct-care: production preview query and direct JSON asset access did not expose the draft bank");
+  }
 
   // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
   await page.goto(baseUrl + "/fnp.html?certification=aanpcb-fnp-c", { waitUntil: "domcontentloaded" });

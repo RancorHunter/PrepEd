@@ -1,0 +1,822 @@
+{
+  "sectionId": "musculoskeletal-neurological-behavioral",
+  "sectionLabel": "Musculoskeletal, Neurological, and Behavioral/Psychosocial",
+  "targetQuestions": 108,
+  "completedQuestions": 108,
+  "questionRange": {
+    "start": 373,
+    "end": 384
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0373",
+      "number": 373,
+      "title": "Post-thrombolysis neurologic deterioration",
+      "stem": "During IV thrombolysis for ischemic stroke, a patient develops sudden severe headache, vomiting, and declining consciousness. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop the infusion if ongoing and activate emergency stroke evaluation for urgent brain imaging."
+        },
+        {
+          "id": "B",
+          "text": "Give an additional antiplatelet dose immediately."
+        },
+        {
+          "id": "C",
+          "text": "Leave the patient flat and unattended."
+        },
+        {
+          "id": "D",
+          "text": "Reassure the family that headache is an expected effect."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Sudden headache, vomiting, and neurologic decline raise concern for intracranial hemorrhage; stop the infusion and urgently escalate.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Antiplatelet therapy is not an immediate response to suspected post-thrombolysis hemorrhage."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Immediate airway, neurologic, and hemodynamic assessment is required; leaving the patient unattended is unsafe."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Severe new headache with vomiting and neurologic decline is a red flag, not a routine effect."
+          }
+        ]
+      },
+      "clinicalPearl": "Sudden headache, vomiting, and neurologic decline raise concern for intracranial hemorrhage; stop the infusion and urgently escalate.",
+      "references": [
+        {
+          "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "organization": "American Heart Association and American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000513"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "post-thrombolysis neurologic deterioration",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize suspected intracranial hemorrhage during IV thrombolysis",
+        "learningObjective": "Treat sudden severe headache, vomiting, and neurologic decline during thrombolysis as possible intracranial hemorrhage; stop alteplase if ongoing and activate emergency stroke imaging and stabilization."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0374",
+      "number": 374,
+      "title": "Apixaban-associated intracerebral hemorrhage and anticoagulant reversal",
+      "stem": "A patient taking apixaban for atrial fibrillation presents with acute spontaneous intracerebral hemorrhage. The last dose was taken two hours ago, and the patient is neurologically deteriorating. Andexanet alfa is no longer available in the United States. Which reversal strategy should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer andexanet alfa because it remains the routinely available FDA-approved U.S. reversal product."
+        },
+        {
+          "id": "B",
+          "text": "Wait for a drug-specific anti-Xa level before initiating any reversal despite the ongoing neurologic deterioration."
+        },
+        {
+          "id": "C",
+          "text": "Hold apixaban and urgently administer four-factor prothrombin complex concentrate under the institutional factor-Xa-inhibitor reversal protocol."
+        },
+        {
+          "id": "D",
+          "text": "Give vitamin K and fresh-frozen plasma as the specific reversal treatment for apixaban."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Stop apixaban and initiate urgent reversal for anticoagulant-associated intracerebral hemorrhage. In the United States, andexanet alfa is no longer marketed or licensed; current practice should follow the institutional protocol using four-factor PCC or activated PCC when appropriate, with neurocritical-care and pharmacy coordination.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Do not delay urgent reversal in a deteriorating patient while awaiting a drug-specific level when recent apixaban exposure is known or strongly suspected."
+          },
+          {
+            "optionId": "A",
+            "whyIncorrect": "Andexanet alfa was withdrawn from the U.S. market and its biologics license was revoked; it should not be presented as an available U.S. treatment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Vitamin K reverses vitamin K antagonists, not factor Xa inhibitors; plasma is not a specific apixaban reversal agent."
+          }
+        ]
+      },
+      "clinicalPearl": "For factor Xa inhibitor-associated ICH, stop the drug and initiate urgent reversal; in the United States, use current institutional PCC-based protocols because andexanet alfa is no longer marketed.",
+      "references": [
+        {
+          "title": "2022 Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+          "organization": "American Heart Association/American Stroke Association",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/STR.0000000000000407"
+        },
+        {
+          "title": "Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+          "organization": "U.S. Food and Drug Administration",
+          "year": 2025,
+          "url": "https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "Factor Xa inhibitor-associated intracerebral hemorrhage",
+        "difficulty": "hard",
+        "clinicalJudgment": "Reverse apixaban-associated intracerebral hemorrhage using currently available U.S. therapy",
+        "learningObjective": "Recognize recent factor Xa inhibitor exposure with deteriorating ICH and anticipate urgent protocol-directed reversal with four-factor PCC when andexanet is unavailable in the United States."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0375",
+      "number": 375,
+      "title": "Convulsive status epilepticus first-line therapy",
+      "stem": "A patient has continuous generalized convulsive activity for 6 minutes and IV access is present. Which medication class is the immediate first-line treatment?",
+      "options": [
+        {
+          "id": "A",
+          "text": "An oral antiseizure medication."
+        },
+        {
+          "id": "B",
+          "text": "A maintenance antiseizure dose by feeding tube."
+        },
+        {
+          "id": "C",
+          "text": "An antipsychotic for agitation."
+        },
+        {
+          "id": "D",
+          "text": "A benzodiazepine administered promptly by an appropriate route."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "A benzodiazepine is first-line treatment for ongoing convulsive status; airway and cardiorespiratory support occur concurrently.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Oral medication is unsafe during active convulsions and is not rapid first-line therapy."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Maintenance dosing does not rapidly terminate active convulsive status and enteral administration is unsafe."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Antipsychotics do not terminate epileptic seizures and delay appropriate therapy."
+          }
+        ]
+      },
+      "clinicalPearl": "A benzodiazepine is first-line treatment for ongoing convulsive status; airway and cardiorespiratory support occur concurrently.",
+      "references": [
+        {
+          "title": "Emergency Neurological Life Support (ENLS): Status Epilepticus Protocol, Version 6.0",
+          "organization": "Neurocritical Care Society",
+          "year": 2024,
+          "url": "https://www.neurocriticalcare.org/Portals/0/ENLS%205.0/ENLS%206.0/Protocol%20V6_0%20Status%20Epilepticus.pdf"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "convulsive status epilepticus first-line therapy",
+        "difficulty": "hard",
+        "clinicalJudgment": "Administer benzodiazepine promptly as first-line convulsive status therapy",
+        "learningObjective": "Treat continuous generalized convulsive activity lasting at least five minutes with an appropriate benzodiazepine promptly while supporting airway, ventilation, circulation, and glucose assessment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0376",
+      "number": 376,
+      "title": "Autonomic dysreflexia: persistent hypertension after trigger removal",
+      "stem": "A patient with a T4 spinal cord injury develops autonomic dysreflexia. The nurse sits the patient upright, loosens clothing, and relieves a kinked urinary catheter. Blood pressure remains 202/110 mm Hg. What should the nurse anticipate next?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lay the patient flat and wait for spontaneous normalization."
+        },
+        {
+          "id": "B",
+          "text": "Administer a long-acting oral antihypertensive and discontinue monitoring."
+        },
+        {
+          "id": "C",
+          "text": "Follow the emergency protocol for a rapid-onset, short-acting antihypertensive while maintaining upright positioning and frequent blood-pressure checks."
+        },
+        {
+          "id": "D",
+          "text": "Encourage Valsalva maneuvers to reduce sympathetic tone."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "When severe hypertension persists after positioning and trigger removal, a rapid-onset short-acting antihypertensive may be required under the autonomic-dysreflexia protocol. Continue upright positioning and frequent BP monitoring because pressure can fall rapidly once the trigger resolves.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Supine positioning can worsen hypertension and increases risk of complications."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A long-acting oral drug is not preferred for an acute episode because BP may fall quickly after trigger resolution; close monitoring is essential."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Valsalva may intensify autonomic stimulation and does not treat persistent severe hypertension."
+          }
+        ]
+      },
+      "clinicalPearl": "If severe hypertension persists after removing the autonomic-dysreflexia trigger, use protocol-directed short-acting treatment and frequent BP reassessment; avoid long-acting agents that may cause prolonged hypotension.",
+      "references": [
+        {
+          "title": "Evaluation and Management of Autonomic Dysreflexia and Other Autonomic Dysfunctions",
+          "organization": "Paralyzed Veterans of America",
+          "year": 2021,
+          "url": "https://pva.org/research-resources/publications/"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "autonomic dysreflexia after spinal cord injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Treat persistent severe hypertension after initial autonomic-dysreflexia measures",
+        "learningObjective": "After upright positioning and trigger removal, continue frequent BP monitoring and anticipate a short-acting antihypertensive per protocol if severe hypertension persists."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0377",
+      "number": 377,
+      "title": "Rapid immunotherapy for myasthenic crisis",
+      "stem": "A patient with myasthenia gravis is admitted with myasthenic crisis, progressive bulbar weakness, and respiratory failure requiring intubation. In addition to ventilatory support, which treatment should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pyridostigmine dose escalation as the sole acute crisis treatment."
+        },
+        {
+          "id": "B",
+          "text": "Rapid immunotherapy with IVIG or plasma exchange under neurology/critical-care direction."
+        },
+        {
+          "id": "C",
+          "text": "Routine prophylactic antibiotics as the primary treatment."
+        },
+        {
+          "id": "D",
+          "text": "High-dose oral sedatives to reduce respiratory muscle demand."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Myasthenic crisis requires airway and ventilatory support plus rapid immunomodulatory therapy, typically IVIG or plasma exchange, selected according to patient factors and local expertise. Identify and treat precipitating factors and coordinate longer-term immunosuppression separately.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Pyridostigmine provides symptomatic benefit but does not rapidly treat the autoimmune process causing crisis and may increase secretions during intubation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Antibiotics are indicated for a suspected or confirmed infection trigger, not as primary treatment of the autoimmune crisis."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Sedatives can worsen respiratory depression and do not treat neuromuscular-junction autoimmunity."
+          }
+        ]
+      },
+      "clinicalPearl": "Myasthenic crisis requires airway support and rapid immunotherapy with IVIG or plasma exchange; pyridostigmine alone is not crisis treatment.",
+      "references": [
+        {
+          "title": "International Consensus Guidance for Management of Myasthenia Gravis",
+          "organization": "Neurology",
+          "year": 2021,
+          "url": "https://doi.org/10.1212/WNL.0000000000011124"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "myasthenic crisis and airway protection",
+        "difficulty": "hard",
+        "clinicalJudgment": "Initiate rapid immunotherapy for myasthenic crisis",
+        "learningObjective": "Recognize myasthenic crisis with respiratory/bulbar failure and anticipate rapid immunomodulatory treatment with IVIG or plasma exchange in addition to airway and critical-care support."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0378",
+      "number": 378,
+      "title": "Severe bradyarrhythmia from Guillain-Barré dysautonomia",
+      "stem": "A patient with Guillain-Barré syndrome develops abrupt episodes of profound bradycardia with pauses and transient hypotension. Which nursing plan is safest?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Maintain continuous ECG and hemodynamic monitoring, urgently notify the critical-care team, and ensure emergency chronotropic and pacing capability is available."
+        },
+        {
+          "id": "B",
+          "text": "Transfer to an unmonitored room between episodes."
+        },
+        {
+          "id": "C",
+          "text": "Give scheduled antihypertensive medication for all blood-pressure fluctuations."
+        },
+        {
+          "id": "D",
+          "text": "Encourage independent ambulation during episodes to increase heart rate."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Severe autonomic instability in GBS can cause abrupt bradyarrhythmias, pauses, and hemodynamic collapse. Continuous monitoring and immediate access to emergency treatment and pacing capability are appropriate; treatment is individualized to the rhythm and clinical status.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Autonomic episodes can recur abruptly and may be life-threatening even after a symptom-free interval."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Fixed antihypertensive dosing may worsen hypotension when autonomic tone changes rapidly."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Ambulation during severe bradycardia and hypotension creates immediate fall and perfusion risk."
+          }
+        ]
+      },
+      "clinicalPearl": "GBS dysautonomia can cause sudden severe bradycardia or asystolic pauses; maintain continuous ECG monitoring and ensure emergency rhythm support is immediately available.",
+      "references": [
+        {
+          "title": "Diagnosis and Management of Guillain–Barré Syndrome in Ten Steps",
+          "organization": "Nature Reviews Neurology",
+          "year": 2019,
+          "url": "https://doi.org/10.1038/s41582-019-0250-9"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "guillain-barré syndrome dysautonomia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Respond to severe bradyarrhythmia from Guillain-Barré dysautonomia",
+        "learningObjective": "Recognize profound bradycardia or pauses as a life-threatening manifestation of GBS autonomic instability and prepare immediate rhythm support, emergency treatment, and pacing capability with continuous monitoring."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0379",
+      "number": 379,
+      "title": "Fat embolism syndrome after long-bone fracture",
+      "stem": "A young adult with a femoral shaft fracture develops progressive hypoxemia, confusion, tachycardia, and a petechial rash over the upper chest about 36 hours after injury. Chest imaging shows new bilateral patchy opacities. Which complication should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Isolated pulmonary contusion from the original impact"
+        },
+        {
+          "id": "B",
+          "text": "Fat embolism syndrome associated with the long-bone fracture"
+        },
+        {
+          "id": "C",
+          "text": "Acute transfusion-associated circulatory overload"
+        },
+        {
+          "id": "D",
+          "text": "Uncomplicated postoperative atelectasis"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The delayed combination of hypoxemia, neurologic change, and petechiae after a long-bone fracture is characteristic of fat embolism syndrome. Management is primarily supportive, including oxygenation and ventilation as needed, hemodynamic support, and close neurologic and respiratory monitoring.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Pulmonary contusion generally follows the initial chest trauma and does not explain the characteristic delayed combination of petechiae and neurologic dysfunction after a long-bone fracture."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "TACO is temporally related to transfusion and usually presents with evidence of hydrostatic volume overload; no transfusion or volume-overload pattern is described."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Atelectasis may cause hypoxemia but does not account for the petechial rash and acute neurologic changes after a major long-bone fracture."
+          }
+        ]
+      },
+      "clinicalPearl": "After long-bone trauma, new hypoxemia plus neurologic changes and petechiae should raise concern for fat embolism syndrome; treatment is supportive.",
+      "references": [
+        {
+          "title": "Fat embolism syndrome after trauma: What you need to know",
+          "organization": "Journal of Trauma and Acute Care Surgery",
+          "year": 2024,
+          "url": "https://doi.org/10.1097/TA.0000000000004434"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "Fat embolism syndrome after long-bone fracture",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize fat embolism syndrome after long-bone fracture",
+        "learningObjective": "Integrate delayed hypoxemia, neurologic change, petechiae, and bilateral infiltrates after long-bone fracture as fat embolism syndrome and prioritize supportive respiratory and hemodynamic care."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0380",
+      "number": 380,
+      "title": "Impending herniation: urgent neurocritical intervention",
+      "stem": "A patient with severe TBI develops a new unilateral fixed dilated pupil, declining consciousness, and extensor posturing. Which intervention should the nurse anticipate while emergency neurosurgical evaluation is activated?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Wait for repeat CT before initiating any intervention."
+        },
+        {
+          "id": "B",
+          "text": "Lower MAP to reduce cerebral blood flow."
+        },
+        {
+          "id": "C",
+          "text": "Provide prescribed hyperosmolar therapy and airway/perfusion support while preparing for definitive neurocritical intervention."
+        },
+        {
+          "id": "D",
+          "text": "Perform repeated painful stimulation to obtain a more accurate neurologic score."
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "The findings indicate impending herniation. Activate neurocritical/neurosurgical response immediately, protect oxygenation and cerebral perfusion, and administer prescribed hyperosmolar therapy (such as hypertonic saline or mannitol) while definitive management proceeds.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Waiting for imaging before escalating or treating a clinical herniation emergency risks catastrophic delay."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Hypotension lowers cerebral perfusion pressure and can worsen secondary brain injury."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Repeated stimulation does not treat herniation and can increase physiologic stress; urgent stabilization takes priority."
+          }
+        ]
+      },
+      "clinicalPearl": "A new fixed dilated pupil with declining consciousness after severe TBI is impending herniation until proven otherwise; escalate immediately, protect perfusion, and deliver prescribed hyperosmolar therapy.",
+      "references": [
+        {
+          "title": "Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition",
+          "organization": "Brain Trauma Foundation",
+          "year": 2016,
+          "url": "https://braintrauma.org/coma/guidelines/severe-tbi-4th-edition"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "traumatic brain injury and herniation warning signs",
+        "difficulty": "hard",
+        "clinicalJudgment": "Treat impending herniation in severe traumatic brain injury",
+        "learningObjective": "Recognize unilateral fixed pupil, declining consciousness, and posturing as impending herniation and immediately activate neurocritical care for airway/perfusion support and prescribed hyperosmolar therapy."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0381",
+      "number": 381,
+      "title": "ICU altered mental status and oversedation",
+      "stem": "An older ICU patient receiving opioids and sedatives becomes difficult to arouse, with fluctuating attention when awakened. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assess arousal and ventilation, review medication exposure, and evaluate reversible causes before attributing the change to delirium."
+        },
+        {
+          "id": "B",
+          "text": "Assume hypoactive delirium and continue all sedatives unchanged."
+        },
+        {
+          "id": "C",
+          "text": "Give an additional sedative to prevent agitation."
+        },
+        {
+          "id": "D",
+          "text": "Avoid checking glucose or oxygenation because the change is behavioral."
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Arousal and respiratory status must be assessed; medication review and evaluation for reversible causes guide safe treatment.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Medication effect, oversedation, metabolic abnormalities, and delirium can overlap and require assessment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Additional sedation may worsen respiratory depression and obscure neurologic assessment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Hypoglycemia and hypoxemia are reversible causes of altered mental status requiring prompt evaluation."
+          }
+        ]
+      },
+      "clinicalPearl": "Arousal and respiratory status must be assessed; medication review and evaluation for reversible causes guide safe treatment.",
+      "references": [
+        {
+          "title": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "icu altered mental status and oversedation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Assess oversedation and reversible causes of altered mental status in ICU",
+        "learningObjective": "Assess arousal, ventilation, glucose, oxygenation, and medication exposure before attributing fluctuating attention to delirium; adjust sedation only through the prescribed plan."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0382",
+      "number": 382,
+      "title": "Agitation as a manifestation of hypoxemia",
+      "stem": "A postoperative patient becomes restless and attempts to remove oxygen. SpO2 is 82% on room air, respiratory rate 32/min, and breath sounds are diminished. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Treat agitation as a psychiatric problem and request a sedative."
+        },
+        {
+          "id": "B",
+          "text": "Address oxygenation and ventilation immediately while assessing the cause of respiratory deterioration."
+        },
+        {
+          "id": "C",
+          "text": "Apply restraints before assessing respiratory status."
+        },
+        {
+          "id": "D",
+          "text": "Ask the patient to walk to reduce anxiety."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Correcting hypoxemia and identifying respiratory compromise take priority over suppressing behavior.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Agitation may be an early manifestation of hypoxemia; sedation can worsen respiratory compromise."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Restraints do not correct hypoxemia and may delay lifesaving treatment."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Exertion is unsafe during significant hypoxemia and respiratory distress."
+          }
+        ]
+      },
+      "clinicalPearl": "Correcting hypoxemia and identifying respiratory compromise take priority over suppressing behavior.",
+      "references": [
+        {
+          "title": "A Focused Update to the Clinical Practice Guidelines for the Prevention and Management of Pain, Anxiety, Agitation/Sedation, Delirium, Immobility, and Sleep Disruption in Adult Patients in the ICU",
+          "organization": "Society of Critical Care Medicine",
+          "year": 2025,
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/focused-update-padis-guideline"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "agitation as a manifestation of hypoxemia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize respiratory stabilization when agitation accompanies hypoxemia",
+        "learningObjective": "Recognize agitation with severe hypoxemia and tachypnea as respiratory compromise and immediately support oxygenation/ventilation while evaluating the cause."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0383",
+      "number": 383,
+      "title": "Decision-making capacity in expressive aphasia",
+      "stem": "A patient with expressive aphasia is asked to consent to a procedure and cannot produce spoken words. What is the most appropriate approach?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Assume the patient lacks capacity because speech is impaired."
+        },
+        {
+          "id": "B",
+          "text": "Ask a family member to decide without assessing the patient."
+        },
+        {
+          "id": "C",
+          "text": "Proceed without consent because the patient cannot speak."
+        },
+        {
+          "id": "D",
+          "text": "Use communication aids and adequate response time, and assess understanding of the specific decision."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Supported communication helps distinguish language-production impairment from impaired decision-making.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Expressive aphasia alone does not establish impaired understanding or decision-making capacity."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "A surrogate is not automatically required; assess the patient's capacity and preferences with communication support."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Inability to speak does not eliminate informed-consent requirements when the patient has capacity."
+          }
+        ]
+      },
+      "clinicalPearl": "Supported communication helps distinguish language-production impairment from impaired decision-making.",
+      "references": [
+        {
+          "title": "2026 Guideline for Adult Stroke Rehabilitation and Recovery",
+          "organization": "American Heart Association and American Stroke Association",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/STR.0000000000000536"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "decision-making capacity in expressive aphasia",
+        "difficulty": "hard",
+        "clinicalJudgment": "Assess decision-making capacity with supported communication in aphasia",
+        "learningObjective": "Use communication aids and adequate response time to assess understanding of the specific decision; do not equate impaired speech production with incapacity."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0384",
+      "number": 384,
+      "title": "Benzodiazepine withdrawal and seizure risk",
+      "stem": "A patient with long-term benzodiazepine use has the medication abruptly withheld on admission and develops tremor, agitation, and perceptual disturbances. What should the nurse anticipate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue withholding medication without monitoring because dependence is behavioral."
+        },
+        {
+          "id": "B",
+          "text": "Administer alcohol to prevent withdrawal symptoms."
+        },
+        {
+          "id": "C",
+          "text": "Give an antipsychotic alone and disregard withdrawal history."
+        },
+        {
+          "id": "D",
+          "text": "Promptly notify the prescriber and anticipate an individualized supervised taper or withdrawal treatment plan."
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Abrupt discontinuation can cause severe withdrawal, including seizures; management should be individualized and supervised.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Physiologic dependence can occur and abrupt cessation after prolonged use may be medically dangerous."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Alcohol is not a safe or evidence-based withdrawal treatment."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Antipsychotic monotherapy does not address withdrawal physiology or reliably prevent seizures."
+          }
+        ]
+      },
+      "clinicalPearl": "Abrupt discontinuation can cause severe withdrawal, including seizures; management should be individualized and supervised.",
+      "references": [
+        {
+          "title": "Joint Clinical Practice Guideline on Benzodiazepine Tapering",
+          "organization": "ASAM and partner societies",
+          "year": 2025,
+          "url": "https://www.asam.org/quality-care/clinical-guidelines/benzodiazepine-tapering"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "musculoskeletal-neurological-behavioral",
+        "subtopic": "benzodiazepine withdrawal and seizure risk",
+        "difficulty": "hard",
+        "clinicalJudgment": "Treat acute benzodiazepine-withdrawal seizure risk after abrupt cessation",
+        "learningObjective": "Recognize withdrawal after long-term benzodiazepine interruption and coordinate immediate monitored treatment and an individualized taper plan to prevent seizures and delirium."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "musculoskeletal-neurological-behavioral",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

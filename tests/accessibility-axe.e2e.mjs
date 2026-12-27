@@ -124,6 +124,44 @@ try {
   await page.locator("#subjectDetail:not([hidden])").waitFor({ timeout: 10000 });
   await audit(page, "Subject detail view");
 
+  // Audit the unreleased CCRN bank only on the local PR build. Never request
+  // preview=drafts from the production host; the normal release route remains guarded.
+  if (baseURL.includes("127.0.0.1")) {
+    await page.goto(baseURL + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "networkidle" });
+    await page.waitForFunction(() => document.querySelector("#bankCount")?.textContent?.trim() === "600", null, { timeout: 30000 });
+    await audit(page, "CCRN Adult draft subject browser");
+
+    await page.locator("#categories button").first().click();
+    await page.locator("#subjectDetail:not([hidden])").waitFor({ timeout: 10000 });
+    await audit(page, "CCRN Adult draft subject detail");
+
+    await page.locator("#startSubject").click();
+    await page.locator("#questionArea.active").waitFor({ timeout: 10000 });
+    await audit(page, "CCRN Adult draft active question");
+
+    await page.setViewportSize({ width: 390, height: 844 });
+    await audit(page, "CCRN Adult draft mobile question view");
+    await page.setViewportSize({ width: 1365, height: 900 });
+  }
+
+  // Barkley is an active certification route, so audit its learner views in
+  // both local and production accessibility passes.
+  await page.goto(baseURL + "/fnp.html?certification=barkley-prep", { waitUntil: "networkidle" });
+  await page.waitForFunction(() => document.querySelector("#bankCount")?.textContent?.trim() === "553", null, { timeout: 30000 });
+  await audit(page, "Barkley subject browser");
+
+  await page.locator("#categories button").first().click();
+  await page.locator("#subjectDetail:not([hidden])").waitFor({ timeout: 10000 });
+  await audit(page, "Barkley subject detail");
+
+  await page.locator("#startSubject").click();
+  await page.locator("#questionArea.active").waitFor({ timeout: 10000 });
+  await audit(page, "Barkley active question");
+
+  await page.setViewportSize({ width: 390, height: 844 });
+  await audit(page, "Barkley mobile question view");
+  await page.setViewportSize({ width: 1365, height: 900 });
+
   assert.deepEqual(pageErrors, [], "the audited learner pages should not throw browser runtime errors");
   await learnerContext.close();
 } finally {

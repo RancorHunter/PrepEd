@@ -7,6 +7,7 @@ on:
       - "Unified-PrepEd-release"
       - "chore/preped-acceptance-reconciliation-2026-12-25"
       - "chore/fnp-content-plan-integration"
+      - "feat/aacn-ccrn-adult-foundation"
   pull_request:
     branches:
       - main
@@ -24,14 +25,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
           node-version: 22
           cache: npm
       - name: Install locked dependencies
         run: npm ci
       - name: Run question-bank, reference, review-inventory, and unit checks
+        env:
+          PREPED_INCLUDE_CCRN_DRAFTS: ${{ github.head_ref == 'feat/aacn-ccrn-adult-foundation' || github.ref == 'refs/heads/feat/aacn-ccrn-adult-foundation' }}
         run: npm run check
 
       - name: Verify live Supabase username registration and password auth without creating accounts
@@ -43,7 +46,7 @@ jobs:
         run: npm run audit:overlap
       - name: Upload FNP objective-overlap audit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: fnp-objective-overlap-screen-${{ github.run_id }}
           path: artifacts/fnp-objective-overlap-screen.json
@@ -54,7 +57,7 @@ jobs:
         run: npm run audit:cmc-overlap
       - name: Upload CMC objective-overlap audit
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cmc-objective-overlap-screen-${{ github.run_id }}
           path: data/cmc/duplicate-screen-latest.json
@@ -62,7 +65,7 @@ jobs:
           retention-days: 90
       - name: Upload clinical-review inventory
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: clinical-review-inventory-${{ github.run_id }}
           path: data/clinical-review-inventory.json

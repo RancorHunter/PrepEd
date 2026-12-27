@@ -13,6 +13,14 @@ PrepEd is a static HTML/CSS/JavaScript study application with a shared learner e
 
 The FNP-C and FNP-BC products share `data/fnp/questions.json` but retain independent exam mappings and progress namespaces. CMC and Barkley are separate banks.
 
+## CCRN Adult development-only bank
+
+The 600-question AACN CCRN Adult bank is still in development and is not an active production product. The default static build used by Render intentionally omits `data/ccrn/questions.json`; the public blueprint metadata may be included, but the draft question asset is not published.
+
+For local QA only, run `npm run build:preview` to opt in to the CCRN question asset. The CCRN `preview=drafts` app route is also host-gated to localhost, 127.0.0.1, and the designated integration-preview host. FNP, CMC, and Barkley preview behavior is unchanged.
+
+This build exclusion protects the deployed static site; it does not make the source file private in the Git repository. Repository visibility and branch permissions continue to govern source access.
+
 **CMC exam-status note:** AACN reported that CMC exam administration remains suspended as of its December 10, 2026 certification-administration FAQ. PrepEd's CMC study bank remains available as a study resource; learners should check [AACN's current exam-administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026) for scheduling status.
 
 ## Shared study modes

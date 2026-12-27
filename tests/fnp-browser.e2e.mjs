@@ -614,7 +614,8 @@ try{
   await mobile.locator('[data-mode="quick"]').click();
   const dimensions=await mobile.evaluate(()=>({
     viewport:document.documentElement.clientWidth,
-    document:document.documentElement.scrollWidth
+    document:document.documentElement.scrollWidth,
+    overflowing:[...document.querySelectorAll("body *")].map(el=>({tag:el.tagName,id:el.id,className:typeof el.className==="string"?el.className:"",text:(el.innerText||"").slice(0,90),left:Math.round(el.getBoundingClientRect().left),right:Math.round(el.getBoundingClientRect().right),width:Math.round(el.getBoundingClientRect().width),scrollWidth:el.scrollWidth,clientWidth:el.clientWidth})).filter(el=>el.right>391||el.left<0||el.scrollWidth>el.clientWidth+2).slice(0,30)
   }));
   assert.ok(dimensions.document<=dimensions.viewport+1,"mobile layout should not overflow horizontally: "+JSON.stringify(dimensions));
 

@@ -1,0 +1,846 @@
+{
+  "sectionId": "respiratory",
+  "sectionLabel": "Respiratory",
+  "targetQuestions": 72,
+  "completedQuestions": 48,
+  "questionRange": {
+    "first": 115,
+    "last": 126
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0115",
+      "number": 115,
+      "title": "Acute respiratory distress with severe hypoxemia despite high-flow oxygen",
+      "stem": "A patient with pneumonia has escalating work of breathing, a respiratory rate of 38/min, and persistent hypoxemia despite high-flow nasal oxygen at high settings. The patient is becoming fatigued but remains able to follow commands. Which action is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue the same support for several hours because high-flow oxygen prevents intubation"
+        },
+        {
+          "id": "B",
+          "text": "Administer a sedative to reduce respiratory drive"
+        },
+        {
+          "id": "C",
+          "text": "Discontinue oxygen to obtain an accurate room-air saturation"
+        },
+        {
+          "id": "D",
+          "text": "Urgently reassess for impending respiratory failure and prepare for controlled intubation if deterioration persists"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Persistent severe hypoxemia, marked work of breathing, and fatigue despite high-flow oxygen indicate possible failure of noninvasive support. Promptly summon the airway team, optimize preoxygenation and hemodynamic preparation, and proceed to controlled intubation when clinically indicated rather than delaying until arrest.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Continuing unchanged despite worsening fatigue and refractory hypoxemia risks delayed airway control and emergency deterioration."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Sedation can suppress respiratory drive and impair airway protection in a patient already tiring."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Removing oxygen to obtain a baseline saturation would expose the patient to avoidable severe hypoxemia."
+          }
+        ]
+      },
+      "clinicalPearl": "Recognize failure of escalating oxygen support early; controlled airway management is safer than crash intubation.",
+      "references": [
+        {
+          "title": "AARC Clinical Practice Guideline: Management of Adult Patients With Oxygen in the Acute Care Setting",
+          "organization": "American Association for Respiratory Care",
+          "year": 2022,
+          "url": "https://doi.org/10.4187/respcare.09294"
+        },
+        {
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/ajrccm/aamag302"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute respiratory distress with severe hypoxemia despite high-flow oxygen",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize failure of high-flow oxygen and impending respiratory fatigue and prioritize controlled airway management before arrest.",
+        "learningObjective": "Recognize high-flow oxygen failure from persistent hypoxemia, marked work of breathing, and fatigue, and prepare for controlled airway escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0116",
+      "number": 116,
+      "title": "Choose empiric antimicrobial coverage for ventilator-associated pneumonia with multidrug-resistance risk",
+      "stem": "A mechanically ventilated patient develops new fever, purulent secretions, worsening oxygenation, and a new infiltrate after several days in the ICU. The patient has recent IV antibiotic exposure and local data show substantial MRSA and resistant Pseudomonas prevalence. Cultures are pending. Which approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Withhold empiric therapy until final cultures return, regardless of clinical deterioration."
+        },
+        {
+          "id": "B",
+          "text": "Obtain appropriate cultures promptly and initiate empiric coverage for likely resistant pathogens according to local antibiogram and patient risk, then reassess for de-escalation."
+        },
+        {
+          "id": "C",
+          "text": "Use a single narrow-spectrum agent that does not cover likely resistant organisms."
+        },
+        {
+          "id": "D",
+          "text": "Continue the same empiric regimen indefinitely without reviewing cultures or response."
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "For suspected VAP with risk factors for resistant pathogens, obtain respiratory and blood cultures when feasible without delaying needed therapy, then select empiric coverage based on local antibiogram, prior IV antibiotics, severity, and MRSA/Pseudomonas risk. Reassess microbiology and clinical response promptly and narrow therapy when appropriate.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Waiting for final cultures in a clinically deteriorating patient can delay treatment of serious infection."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Narrow therapy that omits likely resistant pathogens may be inadequate in a patient with defined MDR risk factors."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Failure to reassess cultures and response promotes unnecessary broad-spectrum exposure and resistance."
+          }
+        ]
+      },
+      "clinicalPearl": "In suspected VAP with MDR risk, obtain cultures and choose empiric coverage using local resistance data and patient risk, then de-escalate when results return.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1093/cid/ciw353",
+          "title": "Management of Adults With Hospital-acquired and Ventilator-associated Pneumonia: 2016 Clinical Practice Guidelines",
+          "organization": "IDSA/ATS",
+          "year": 2016
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilator-associated pneumonia with culture-directed de-escalation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Select risk-based empiric antimicrobial coverage for suspected VAP",
+        "learningObjective": "Use recent IV antibiotic exposure, severity, and local MRSA/Pseudomonas prevalence to select empiric therapy while cultures are pending, then de-escalate."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0117",
+      "number": 117,
+      "title": "Intermediate-high-risk pulmonary embolism without hemodynamic instability",
+      "stem": "A patient with confirmed acute pulmonary embolism is normotensive but has right-ventricular dysfunction on echocardiography and elevated cardiac troponin. The patient is receiving therapeutic anticoagulation and has no evidence of shock. Which management approach is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer systemic thrombolysis routinely because any RV dysfunction requires reperfusion"
+        },
+        {
+          "id": "B",
+          "text": "Continue therapeutic anticoagulation in a monitored setting with close reassessment; reserve rescue reperfusion for hemodynamic deterioration"
+        },
+        {
+          "id": "C",
+          "text": "Discharge the patient because blood pressure is normal"
+        },
+        {
+          "id": "D",
+          "text": "Withhold anticoagulation until the troponin normalizes"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "A normotensive patient with RV dysfunction and elevated cardiac biomarkers is at increased risk and requires risk-stratified monitoring and therapeutic anticoagulation. Routine systemic thrombolysis is not recommended for all intermediate-high-risk patients because major bleeding risk may outweigh benefit. Escalate promptly if hemodynamic deterioration occurs; rescue reperfusion may then be considered.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "RV dysfunction alone in a normotensive patient does not justify routine systemic thrombolysis; bleeding risk must be weighed against the absence of hemodynamic instability."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "RV dysfunction and elevated troponin indicate increased risk even when blood pressure is preserved; monitored care and reassessment are required."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Therapeutic anticoagulation is indicated unless contraindicated; troponin normalization is not a prerequisite."
+          }
+        ]
+      },
+      "clinicalPearl": "Intermediate-high-risk PE with RV dysfunction but preserved blood pressure requires anticoagulation and close monitoring; reserve rescue reperfusion for deterioration.",
+      "references": [
+        {
+          "title": "2026 AHA/ACC Multisociety Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+          "organization": "American Heart Association/American College of Cardiology and partner societies",
+          "year": 2026,
+          "url": "https://doi.org/10.1161/CIR.0000000000001415"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Intermediate-high-risk pulmonary embolism",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate intermediate-high-risk PE from high-risk PE and avoid routine thrombolysis in a normotensive patient",
+        "learningObjective": "Manage normotensive PE with RV dysfunction and elevated biomarkers using therapeutic anticoagulation, close monitored reassessment, and rescue reperfusion only if hemodynamic deterioration occurs."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0118",
+      "number": 118,
+      "title": "Acute pulmonary edema with noninvasive ventilation intolerance",
+      "stem": "A patient with acute cardiogenic pulmonary edema is placed on noninvasive positive-pressure ventilation. The patient develops worsening hypotension, reduced alertness, and inability to cooperate with the mask. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Increase inspiratory pressure without reassessment"
+        },
+        {
+          "id": "B",
+          "text": "Recognize NIV intolerance and hemodynamic/airway risk; urgently reassess and prepare for an alternate airway strategy if support is failing"
+        },
+        {
+          "id": "C",
+          "text": "Restrain the patient and continue NIV"
+        },
+        {
+          "id": "D",
+          "text": "Remove monitoring to reduce stimulation"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "NIV requires patient cooperation and adequate airway protection. Worsening hypotension, reduced consciousness, and inability to tolerate the interface signal failure or contraindication. Immediately reassess the cause, support hemodynamics, and prepare for controlled intubation when indicated.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Increasing pressure without reassessment can worsen hemodynamic compromise and does not address inability to protect the airway."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Restraint does not correct NIV failure and may increase distress or delay definitive airway management."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Removing monitoring during instability removes essential safety information."
+          }
+        ]
+      },
+      "clinicalPearl": "NIV is not appropriate to persist with when mental status, cooperation, or hemodynamics deteriorate.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1164/rccm.201703-0548ST",
+          "title": "Official ERS/ATS Clinical Practice Guidelines: Noninvasive Ventilation for Acute Respiratory Failure",
+          "organization": "ERS/ATS",
+          "year": 2017
+        },
+        {
+          "title": "Noninvasive Respiratory Support for Adult Patients With Acute Respiratory Failure: An Official American Thoracic Society Clinical Practice Guideline",
+          "organization": "American Thoracic Society",
+          "year": 2026,
+          "url": "https://doi.org/10.1093/ajrccm/aamag302"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute pulmonary edema with noninvasive ventilation intolerance",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize NIV failure from altered mentation, intolerance, and hemodynamic compromise and prioritize airway protection and escalation.",
+        "learningObjective": "Recognize NIV intolerance or failure in acute cardiogenic pulmonary edema from worsening hypotension, reduced alertness, and inability to cooperate; escalate for an alternate airway strategy."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0119",
+      "number": 119,
+      "title": "Chest-tube obstruction with loss of tidaling and clinical deterioration",
+      "stem": "A patient with a chest tube for pneumothorax develops sudden dyspnea and falling oxygen saturation. The water-seal chamber has stopped tidaling, and the tubing is visibly compressed beneath the patient. What is the priority action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Relieve the tubing compression, reassess the patient and drainage system, and urgently escalate persistent respiratory compromise"
+        },
+        {
+          "id": "B",
+          "text": "Clamp the chest tube and leave it clamped until the next radiograph"
+        },
+        {
+          "id": "C",
+          "text": "Strip or milk the tubing forcefully to restore flow"
+        },
+        {
+          "id": "D",
+          "text": "Disconnect the drainage system and leave the tube open to room air"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Loss of tidaling with sudden respiratory deterioration and visible tubing compression suggests impaired drainage from kinking or obstruction. Immediately relieve the external compression, assess respiratory and hemodynamic status, inspect the system for additional obstruction, and notify the treating team. Do not routinely clamp or strip the tube; if tension physiology is suspected, activate emergency escalation.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Clamping an obstructed chest tube can trap pleural air and precipitate or worsen tension pneumothorax."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Forceful stripping or milking can generate excessive negative pressure and is not routine chest-tube troubleshooting."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Disconnecting the system without a prescribed emergency maneuver risks loss of the closed drainage system and further air entry."
+          }
+        ]
+      },
+      "clinicalPearl": "Loss of tidaling with deterioration requires immediate patient assessment and inspection for kinks or obstruction; do not routinely clamp or strip a chest tube.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023
+        },
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219371"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Chest-tube obstruction and impaired drainage",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize loss of chest-tube function and correct external obstruction without creating tension physiology",
+        "learningObjective": "Recognize chest-tube obstruction from absent tidaling with respiratory deterioration, relieve external kinking, reassess the patient, and avoid routine clamping or stripping."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0120",
+      "number": 120,
+      "title": "Chest tube dislodgement after blunt thoracic trauma",
+      "stem": "A patient with a traumatic hemopneumothorax after blunt chest injury has a chest tube that is accidentally pulled completely out. The patient becomes acutely dyspneic and oxygen saturation falls. What is the immediate nursing action?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Attempt to reinsert the same tube through the existing tract"
+        },
+        {
+          "id": "B",
+          "text": "Leave the site open while obtaining a routine chest radiograph"
+        },
+        {
+          "id": "C",
+          "text": "Clamp the external tubing and reconnect the detached tube"
+        },
+        {
+          "id": "D",
+          "text": "Apply an appropriate sterile occlusive dressing according to emergency protocol, assess airway and breathing, provide oxygen, and summon urgent clinical assistance"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Complete chest-tube dislodgement in a patient with traumatic pleural injury can rapidly worsen pneumothorax or hemothorax and impair ventilation. Immediately manage the insertion site according to the institution's emergency protocol, support oxygenation, assess for recurrent or tension pneumothorax, and summon the trauma and respiratory teams for definitive management. Never blindly reinsert a contaminated tube.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A chest tube should not be blindly reinserted through a potentially contaminated tract; replacement requires trained clinicians."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Leaving the opening unmanaged and delaying assessment can worsen pleural air entry and respiratory compromise."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A completely dislodged tube cannot be restored by clamping or reconnecting external tubing."
+          }
+        ]
+      },
+      "clinicalPearl": "Following traumatic chest-tube removal, prioritize the patient's airway and breathing, manage the site per emergency protocol, and rapidly assess for recurrent or tension pleural injury.",
+      "references": [
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219371"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Thoracic trauma with traumatic hemopneumothorax and chest-drain emergency",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize airway, breathing, and pleural-site management after accidental chest-tube removal and recognize recurrent or tension pleural injury.",
+        "learningObjective": "Respond to accidental chest-tube dislodgement in traumatic hemopneumothorax by supporting oxygenation, managing the pleural opening per emergency protocol, and escalating for definitive tube replacement and assessment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0121",
+      "number": 121,
+      "title": "Ventilator-associated tracheal suctioning with acute desaturation",
+      "stem": "A ventilated patient develops coarse breath sounds and visible secretions in the endotracheal tube. During suctioning, oxygen saturation falls and the heart rate decreases. What is the best immediate response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stop suctioning, withdraw the catheter, restore oxygenation and reassess; resume only when stable and clinically indicated"
+        },
+        {
+          "id": "B",
+          "text": "Continue suctioning until the full planned duration is complete"
+        },
+        {
+          "id": "C",
+          "text": "Instill normal saline routinely into the endotracheal tube"
+        },
+        {
+          "id": "D",
+          "text": "Increase suction pressure to clear secretions faster"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Desaturation and bradycardia indicate suction-related intolerance and possible hypoxemia or vagal response. Stop the procedure, withdraw the catheter, restore oxygenation, and reassess. If suction remains necessary, use an evidence-based technique with the shortest effective duration and appropriate preoxygenation.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Continuing despite bradycardia and desaturation increases the risk of severe hypoxemia and dysrhythmia."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Routine saline instillation is generally avoided because it may worsen oxygenation and has not shown routine benefit."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Increasing suction pressure may cause mucosal injury and does not address the immediate adverse response."
+          }
+        ]
+      },
+      "clinicalPearl": "Stop suctioning when clinically significant desaturation or bradycardia develops; reoxygenate before reassessment.",
+      "references": [
+        {
+          "url": "https://doi.org/10.4187/respcare.09548",
+          "title": "AARC Clinical Practice Guidelines: Artificial Airway Suctioning",
+          "organization": "American Association for Respiratory Care",
+          "year": 2022
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Ventilator-associated tracheal suctioning with acute desaturation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize clinically significant suction intolerance and prioritize immediate cessation, reoxygenation, and reassessment.",
+        "learningObjective": "Recognize suction-related desaturation and bradycardia during artificial-airway suctioning and immediately stop the procedure, restore oxygenation, and reassess before resuming only if indicated."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0122",
+      "number": 122,
+      "title": "Spontaneous breathing trial with signs of intolerance",
+      "stem": "A patient undergoing a spontaneous breathing trial develops diaphoresis, accessory muscle use, tachycardia, and a rising respiratory rate. Oxygen saturation begins to decline. What should the nurse do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue the trial for another hour to obtain a definitive result"
+        },
+        {
+          "id": "B",
+          "text": "Terminate the trial, return to the prescribed ventilatory support, and notify the team to evaluate reversible causes"
+        },
+        {
+          "id": "C",
+          "text": "Increase sedation and keep the patient on the trial"
+        },
+        {
+          "id": "D",
+          "text": "Remove the pulse oximeter because motion may cause artifact"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "The combination of increased work of breathing, tachycardia, diaphoresis, and falling oxygen saturation indicates SBT intolerance. Return the patient to the prior support level, stabilize, and communicate findings so reversible contributors can be assessed before another trial.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "An SBT should be stopped when clear intolerance develops; prolonging it risks respiratory fatigue."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Increasing sedation can mask distress and depress respiratory drive rather than correct the cause of failure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Removing pulse oximetry eliminates an important safety measure during a failing trial."
+          }
+        ]
+      },
+      "clinicalPearl": "Recognize SBT failure early and restore support rather than allowing respiratory muscle fatigue.",
+      "references": [
+        {
+          "url": "https://doi.org/10.4187/respcare.11735",
+          "title": "AARC Clinical Practice Guideline: Spontaneous Breathing Trials for Liberation From Adult Mechanical Ventilation",
+          "organization": "American Association for Respiratory Care",
+          "year": 2024
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Spontaneous breathing trial with signs of intolerance",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify SBT failure early and prioritize return to ventilatory support and assessment of reversible causes.",
+        "learningObjective": "Identify spontaneous-breathing-trial intolerance from increased work of breathing, tachycardia, diaphoresis, and falling oxygen saturation; stop the trial and restore prescribed support."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0123",
+      "number": 123,
+      "title": "Failed cuff-leak test in a patient at high risk for post-extubation stridor",
+      "stem": "A patient has passed a spontaneous breathing trial but has several risk factors for post-extubation laryngeal edema, including prolonged intubation and traumatic airway instrumentation. After cuff deflation, no cuff leak is detected. Which action should the nurse anticipate before planned extubation?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer systemic corticosteroid therapy as prescribed with sufficient lead time before extubation, then reassess airway readiness"
+        },
+        {
+          "id": "B",
+          "text": "Extubate immediately because a successful spontaneous breathing trial excludes upper-airway obstruction"
+        },
+        {
+          "id": "C",
+          "text": "Repeat the spontaneous breathing trial until a cuff leak appears"
+        },
+        {
+          "id": "D",
+          "text": "Perform routine tracheostomy without further assessment"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "A cuff-leak test is most useful in patients considered at high risk for post-extubation stridor, not as a universal test for every patient. In a high-risk patient with a failed cuff-leak test, ATS/CHEST guidance supports systemic corticosteroids at least 4 hours before extubation. Continue clinical reassessment and ensure an airway rescue plan is available.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A successful spontaneous breathing trial assesses ventilatory readiness but does not exclude laryngeal edema or upper-airway obstruction."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A spontaneous breathing trial does not correct laryngeal edema; repeat SBTs do not substitute for airway-risk management."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A failed cuff-leak test alone does not mandate tracheostomy; use risk-directed treatment and reassessment."
+          }
+        ]
+      },
+      "clinicalPearl": "Use cuff-leak testing selectively in patients at high risk for post-extubation stridor; consider systemic corticosteroids at least 4 hours before extubation after a failed test.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1007/s00134-017-4911-5",
+          "title": "ATS/CHEST Clinical Practice Guideline: Liberation from Mechanical Ventilation in Critically Ill Adults",
+          "organization": "American Thoracic Society / American College of Chest Physicians",
+          "year": 2017
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Cuff-leak testing and post-extubation laryngeal edema",
+        "difficulty": "hard",
+        "clinicalJudgment": "Use airway-risk assessment to prevent post-extubation upper-airway obstruction",
+        "learningObjective": "Apply selective cuff-leak testing in high-risk patients and anticipate systemic corticosteroids at least 4 hours before extubation after a failed test."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0124",
+      "number": 124,
+      "title": "Pulmonary hypertension with acute right ventricular decompensation",
+      "stem": "A patient with severe pulmonary arterial hypertension develops acute hypoxemia and hypotension during an infection. The patient has elevated central venous pressure and echocardiographic RV dysfunction. Which intervention should be prioritized in the initial plan?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Apply routine high levels of PEEP without assessing RV effects"
+        },
+        {
+          "id": "B",
+          "text": "Treat the precipitating cause, optimize oxygenation and systemic perfusion, and avoid interventions that markedly increase pulmonary vascular resistance or RV afterload"
+        },
+        {
+          "id": "C",
+          "text": "Give large empiric fluid boluses to normalize central venous pressure"
+        },
+        {
+          "id": "D",
+          "text": "Stop the patient's chronic pulmonary vasodilator therapy without specialist input"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "Acute RV decompensation in pulmonary hypertension can be triggered by hypoxemia, infection, acidosis, arrhythmia, or interruption of therapy. Correct triggers, maintain oxygenation and systemic perfusion, avoid excessive airway pressures and worsening acidosis, and urgently involve clinicians experienced in pulmonary hypertension. Medication changes require specialist direction.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "High PEEP may impair venous return and increase RV afterload; ventilator settings must be individualized."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Excessive fluid can worsen RV dilation and septal shift when the RV is already failing."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Abruptly stopping pulmonary vasodilators can precipitate rebound pulmonary hypertension and requires specialist direction."
+          }
+        ]
+      },
+      "clinicalPearl": "In pulmonary hypertensive crisis, prevent hypoxemia, acidosis, and increased RV afterload while treating the trigger.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1183/13993003.00879-2022",
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "organization": "European Society of Cardiology and European Respiratory Society",
+          "year": 2022
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Pulmonary hypertension with acute right ventricular decompensation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize pulmonary hypertensive crisis with RV failure and prioritize trigger correction and preservation of systemic perfusion.",
+        "learningObjective": "Manage acute right-ventricular decompensation in pulmonary hypertension by treating triggers, optimizing oxygenation and systemic perfusion, and avoiding interventions that raise RV afterload."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0125",
+      "number": 125,
+      "title": "Re-expansion pulmonary edema after therapeutic thoracentesis",
+      "stem": "A patient undergoes rapid drainage of a large pleural effusion. Within an hour, the patient develops new cough, severe dyspnea, hypoxemia, and new ipsilateral alveolar opacities. Breath sounds remain present, and there is no sudden unilateral loss of air entry. Which complication should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tension pneumothorax"
+        },
+        {
+          "id": "B",
+          "text": "Pulmonary embolism"
+        },
+        {
+          "id": "C",
+          "text": "Bacterial pleural infection"
+        },
+        {
+          "id": "D",
+          "text": "Re-expansion pulmonary edema"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Re-expansion pulmonary edema is an uncommon complication that can occur after rapid re-expansion of a chronically collapsed lung following pleural drainage. It presents with cough, dyspnea, hypoxemia, and new alveolar infiltrates in the re-expanded lung. Stop further drainage, provide oxygen and supportive respiratory care, notify the treating team, and monitor closely for deterioration.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Tension pneumothorax more typically causes sudden unilateral absent or markedly diminished breath sounds and obstructive hemodynamic compromise; the described radiographic pattern and preserved air entry favor re-expansion edema."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "PE remains a differential diagnosis but does not best explain the immediate temporal relationship to rapid pleural drainage and new ipsilateral alveolar opacities."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Pleural infection generally evolves with infectious findings and does not usually cause acute alveolar edema within an hour of drainage."
+          }
+        ]
+      },
+      "clinicalPearl": "After rapid drainage of a large pleural effusion, new hypoxemia and ipsilateral alveolar opacities should raise concern for re-expansion pulmonary edema.",
+      "references": [
+        {
+          "url": "https://doi.org/10.1136/thorax-2022-219784",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "organization": "British Thoracic Society",
+          "year": 2023
+        },
+        {
+          "title": "British Thoracic Society Clinical Statement on Pleural Procedures",
+          "organization": "British Thoracic Society",
+          "year": 2023,
+          "url": "https://doi.org/10.1136/thorax-2022-219371"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Re-expansion pulmonary edema after pleural drainage",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize acute post-drainage lung injury and distinguish it from pneumothorax or infection",
+        "learningObjective": "Recognize re-expansion pulmonary edema from acute hypoxemia, cough, and ipsilateral alveolar opacities after rapid pleural drainage and initiate supportive escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0126",
+      "number": 126,
+      "title": "Transfusion-associated circulatory overload with acute pulmonary edema",
+      "stem": "A patient with chronic heart failure receives two units of red blood cells over a short interval. During the second unit, the patient develops acute dyspnea, hypertension, jugular venous distention, bilateral crackles, and a positive fluid balance. Which complication is most likely, and what action is appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Transfusion-associated circulatory overload; stop the transfusion, sit the patient upright, provide oxygen, notify the team/transfusion service, and anticipate diuresis if appropriate"
+        },
+        {
+          "id": "B",
+          "text": "Transfusion-related acute lung injury; continue the transfusion and observe"
+        },
+        {
+          "id": "C",
+          "text": "Anaphylaxis; administer oral antihistamine and complete the unit"
+        },
+        {
+          "id": "D",
+          "text": "Febrile nonhemolytic reaction; slow the transfusion and reassess later"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "The combination of acute respiratory distress, hypertension, jugular venous distention, pulmonary crackles, and positive fluid balance during transfusion strongly supports TACO, a hydrostatic pulmonary edema syndrome. Stop the transfusion, maintain IV access per protocol, position upright, provide oxygen and respiratory support, notify the provider and transfusion service, and anticipate diuretics when not contraindicated. Distinguish TACO from TRALI using the full clinical picture; both require immediate transfusion cessation and evaluation.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "TRALI is noncardiogenic pulmonary edema and is less consistent with marked hypertension, JVD, and positive fluid balance. The transfusion must be stopped for either suspected reaction."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Anaphylaxis typically presents with features such as urticaria, angioedema, bronchospasm, or hypotension; oral antihistamine and continuing the transfusion are unsafe."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A febrile nonhemolytic reaction does not explain the clear signs of hydrostatic volume overload and acute pulmonary edema; slowing rather than stopping the transfusion is inappropriate."
+          }
+        ]
+      },
+      "clinicalPearl": "TACO is hydrostatic pulmonary edema associated with transfusion; stop the product, support oxygenation, and consider diuresis when appropriate.",
+      "references": [
+        {
+          "title": "Association Bulletin #15-02: Transfusion-Associated Circulatory Overload (Updated March 2026)",
+          "organization": "AABB",
+          "year": 2026,
+          "url": "https://www.aabb.org/docs/default-source/default-document-library/resources/association-bulletins/ab15-02-revised.pdf"
+        },
+        {
+          "url": "https://www.cdc.gov/nhsn/pdfs/biovigilance/BV-HV-protocol-current.pdf",
+          "title": "NHSN Biovigilance Component: Hemovigilance Module Protocol v3.0",
+          "organization": "Centers for Disease Control and Prevention",
+          "year": 2025
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "respiratory",
+        "subtopic": "Acute respiratory distress with suspected transfusion-related lung injury",
+        "difficulty": "hard",
+        "clinicalJudgment": "Differentiate TACO from TRALI using volume status and hemodynamic findings and initiate the appropriate transfusion-reaction response.",
+        "learningObjective": "Recognize transfusion-associated circulatory overload from acute pulmonary edema with hypertension, JVD, crackles, and positive fluid balance; stop the transfusion and initiate volume-overload management."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "respiratory",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}

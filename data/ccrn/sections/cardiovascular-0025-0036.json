@@ -1,0 +1,846 @@
+{
+  "sectionId": "cardiovascular",
+  "sectionLabel": "Cardiovascular",
+  "targetQuestions": 78,
+  "completedQuestions": 12,
+  "questionRange": {
+    "first": 25,
+    "last": 36
+  },
+  "questions": [
+    {
+      "questionId": "CCRN-ADULT-0025",
+      "number": 25,
+      "title": "Papillary muscle rupture after myocardial infarction",
+      "stem": "A patient several days after an inferior myocardial infarction suddenly develops severe dyspnea, hypotension, diffuse crackles, and a new loud apical systolic murmur. Oxygenation worsens despite supplemental oxygen. Which complication should the nurse suspect and escalate immediately?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ventricular aneurysm causing chronic low-output heart failure"
+        },
+        {
+          "id": "B",
+          "text": "Post-infarction pericarditis without hemodynamic compromise"
+        },
+        {
+          "id": "C",
+          "text": "Acute severe mitral regurgitation from papillary muscle rupture"
+        },
+        {
+          "id": "D",
+          "text": "Isolated right ventricular infarction"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "A new murmur with abrupt pulmonary edema and shock after MI is highly concerning for papillary muscle rupture causing acute severe mitral regurgitation. Urgent echocardiography and cardiac-surgical evaluation are required; short-term mechanical circulatory support may be used as a bridge in selected patients.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A ventricular aneurysm is generally a later structural complication and does not best explain abrupt pulmonary edema with a new acute murmur."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Pericarditis typically causes pleuritic or positional pain and a friction rub, not acute severe pulmonary edema with a new regurgitant murmur."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Right ventricular infarction more typically causes systemic venous congestion and hypotension with relatively clear lungs, not sudden pulmonary edema."
+          }
+        ]
+      },
+      "clinicalPearl": "After MI, a new murmur plus sudden pulmonary edema or shock is a mechanical-complication emergency; do not attribute it to routine post-infarction heart failure.",
+      "references": [
+        {
+          "title": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "organization": "American College of Cardiology/American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001309"
+        },
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "organization": "European Society of Cardiology/European Association for Cardio-Thoracic Surgery",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/eurheartj/ehaf194"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Papillary muscle rupture and acute severe mitral regurgitation after MI",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize acute mechanical complication after myocardial infarction and activate urgent surgical escalation.",
+        "learningObjective": "Recognize papillary muscle rupture causing acute severe mitral regurgitation and pulmonary edema after myocardial infarction, and escalate for urgent surgical evaluation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0026",
+      "number": 26,
+      "title": "Acute severe mitral regurgitation and pulmonary edema",
+      "stem": "A patient with known degenerative mitral valve disease develops abrupt respiratory distress, pink frothy sputum, and hypotension. Bedside echocardiography shows a flail mitral leaflet with severe regurgitation and preserved left ventricular ejection fraction. Which interpretation is most accurate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A preserved ejection fraction does not exclude severe acute mitral regurgitation or low forward cardiac output"
+        },
+        {
+          "id": "B",
+          "text": "The preserved ejection fraction rules out cardiogenic pulmonary edema"
+        },
+        {
+          "id": "C",
+          "text": "The primary problem is isolated right ventricular failure"
+        },
+        {
+          "id": "D",
+          "text": "The patient should receive an unmonitored large-volume crystalloid bolus"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "In acute severe mitral regurgitation, total LV ejection fraction may appear preserved or hyperdynamic because blood is ejected into both the aorta and the low-impedance left atrium. Forward stroke volume can nevertheless be critically reduced, with abrupt elevation in left atrial and pulmonary venous pressures. Urgent specialist evaluation and hemodynamic stabilization are needed.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Ejection fraction measures total LV ejection, not effective forward output; acute MR can cause severe pulmonary edema despite a preserved EF."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "The findings directly demonstrate severe left-sided valvular regurgitation and pulmonary venous congestion, not isolated RV failure."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "A large unmonitored fluid bolus may worsen pulmonary edema and does not correct the regurgitant lesion."
+          }
+        ]
+      },
+      "clinicalPearl": "In acute MR, EF can be deceptively preserved; assess forward perfusion and pulmonary congestion rather than relying on EF alone.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        },
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "organization": "European Society of Cardiology/European Association for Cardio-Thoracic Surgery",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/eurheartj/ehaf194"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Valvular emergencies",
+        "difficulty": "hard",
+        "clinicalJudgment": "Interpret preserved ejection fraction in acute mitral regurgitation and assess effective forward cardiac output.",
+        "learningObjective": "Interpret acute severe mitral regurgitation with pulmonary edema and hypotension despite preserved ejection fraction as potentially low forward output requiring urgent escalation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0027",
+      "number": 27,
+      "title": "Acute right ventricular failure in critical illness",
+      "stem": "A patient with severe pulmonary hypertension becomes hypotensive and develops rising central venous pressure, falling cardiac output, and worsening oxygenation. Echocardiography shows a dilated, poorly contracting right ventricle with leftward septal shift. Which physiologic priority should guide management?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reduce right ventricular afterload while preserving systemic perfusion and adequate right coronary perfusion"
+        },
+        {
+          "id": "B",
+          "text": "Aggressively increase pulmonary vascular resistance to improve RV contractility"
+        },
+        {
+          "id": "C",
+          "text": "Give repeated large fluid boluses regardless of filling pressures"
+        },
+        {
+          "id": "D",
+          "text": "Use high levels of positive end-expiratory pressure without reassessing RV function"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "The findings indicate acute RV failure with ventricular interdependence. The RV is sensitive to increased pulmonary vascular resistance, excessive preload, hypoxemia, hypercapnia, acidosis, and excessive intrathoracic pressure. Management targets the precipitant, oxygenation and ventilation, reduction of RV afterload when appropriate, maintenance of systemic pressure, and careful preload optimization.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Increasing pulmonary vascular resistance worsens RV afterload and can further reduce forward flow."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Excess volume can distend the RV, worsen septal shift, and impair LV filling; fluids must be individualized to preload responsiveness."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Excessive PEEP can increase pulmonary vascular resistance and reduce venous return, worsening RV output in susceptible patients."
+          }
+        ]
+      },
+      "clinicalPearl": "In acute RV failure, more fluid is not automatically better; avoid factors that raise pulmonary vascular resistance and impair RV perfusion.",
+      "references": [
+        {
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "organization": "American Heart Association/American College of Cardiology/Heart Failure Society of America",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001063"
+        },
+        {
+          "title": "Escalating and De-escalating Temporary Mechanical Circulatory Support in Cardiogenic Shock: A Scientific Statement From the American Heart Association",
+          "organization": "American Heart Association",
+          "year": 2022,
+          "url": "https://doi.org/10.1161/CIR.0000000000001076"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Right ventricular failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Prioritize right-ventricular afterload reduction while preserving systemic and right-coronary perfusion.",
+        "learningObjective": "Prioritize reduction of right-ventricular afterload while preserving systemic and right-coronary perfusion in acute right-ventricular failure."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0028",
+      "number": 28,
+      "title": "Pulmonary hypertensive crisis with acute RV decompensation",
+      "stem": "A mechanically ventilated patient with severe pulmonary arterial hypertension becomes acutely hypoxemic and hypotensive during suctioning. The right ventricle is dilated on bedside ultrasound. Which immediate response is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Continue prolonged suctioning to clear all secretions before reassessment"
+        },
+        {
+          "id": "B",
+          "text": "Allow hypoxemia and hypercapnia to persist because they reduce pulmonary blood flow"
+        },
+        {
+          "id": "C",
+          "text": "Stop the provoking stimulus, restore oxygenation and ventilation, and urgently escalate targeted pulmonary-hypertension and RV-support measures"
+        },
+        {
+          "id": "D",
+          "text": "Administer a rapid systemic vasodilator without considering systemic blood pressure"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "Hypoxemia, hypercapnia, acidosis, pain, and airway stimulation can acutely raise pulmonary vascular resistance and precipitate a pulmonary hypertensive crisis with RV failure. Remove the trigger, optimize oxygenation and ventilation, correct acidosis, support systemic perfusion, and urgently involve the specialist team for targeted pulmonary vasodilator and vasoactive therapy.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Prolonged stimulation can worsen pulmonary vasoconstriction and RV decompensation; suction should be brief and clinically necessary."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Hypoxemia and hypercapnia increase pulmonary vascular resistance and worsen RV afterload."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Systemic vasodilation can further lower systemic pressure and compromise RV coronary perfusion; therapy must be selected and titrated to the hemodynamic state."
+          }
+        ]
+      },
+      "clinicalPearl": "In pulmonary hypertensive crisis, prevent and rapidly correct hypoxemia, hypercapnia, acidosis, pain, and unnecessary stimulation.",
+      "references": [
+        {
+          "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "organization": "European Society of Cardiology/European Respiratory Society",
+          "year": 2022,
+          "url": "https://doi.org/10.1093/eurheartj/ehac237"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Pulmonary hypertension and RV failure",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize pulmonary hypertensive crisis and remove triggers that increase pulmonary vascular resistance.",
+        "learningObjective": "Recognize pulmonary hypertensive crisis during a provoking stimulus and promptly correct hypoxemia, hypercapnia, and acidosis while escalating targeted RV support."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0029",
+      "number": 29,
+      "title": "Heart transplant rejection with new graft dysfunction",
+      "stem": "A heart-transplant recipient develops fatigue, dyspnea, low-grade fever, and a decline in exercise tolerance. Echocardiography shows a new reduction in graft systolic function. Which action is the best nursing priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Reassure the patient that denervation makes rejection unlikely"
+        },
+        {
+          "id": "B",
+          "text": "Treat empirically with an NSAID and defer transplant-team notification"
+        },
+        {
+          "id": "C",
+          "text": "Assume the symptoms represent expected chronic graft adaptation"
+        },
+        {
+          "id": "D",
+          "text": "Notify the transplant team promptly and anticipate evaluation for rejection and other causes of graft dysfunction"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "New symptoms and declining graft function after transplantation require prompt transplant-team evaluation. Rejection may present nonspecifically, and diagnosis relies on the transplant program's assessment, which may include endomyocardial biopsy, imaging, hemodynamic assessment, and evaluation for infection or other graft complications.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Cardiac denervation alters symptom patterns but does not protect the graft from cellular or antibody-mediated rejection."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Empiric NSAID treatment may be inappropriate and delays evaluation of potentially serious graft dysfunction."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "New functional decline and reduced systolic function are not assumed to be normal adaptation and require investigation."
+          }
+        ]
+      },
+      "clinicalPearl": "Transplant recipients may have atypical symptoms; new graft dysfunction warrants prompt specialist evaluation even without classic angina.",
+      "references": [
+        {
+          "title": "ISHLT Guidelines for the Care of Heart Transplant Recipients",
+          "organization": "International Society for Heart and Lung Transplantation",
+          "year": 2023,
+          "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiac transplantation",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize possible cardiac allograft rejection and escalate new graft dysfunction for specialist evaluation.",
+        "learningObjective": "Detect possible cardiac allograft rejection by integrating new graft dysfunction with hemodynamic and diagnostic changes and escalating promptly for transplant-team evaluation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0030",
+      "number": 30,
+      "title": "Bradycardia after heart transplantation",
+      "stem": "A recent heart-transplant recipient develops symptomatic bradycardia with hypotension. The bedside team considers atropine. Which principle is most important when anticipating the response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Atropine is guaranteed to produce a rapid normal chronotropic response"
+        },
+        {
+          "id": "B",
+          "text": "The transplanted heart is normally vagally innervated and responds identically to a native heart"
+        },
+        {
+          "id": "C",
+          "text": "Denervation can make the transplanted heart's response to atropine unpredictable or limited; prepare for pacing and specialist-directed therapy"
+        },
+        {
+          "id": "D",
+          "text": "Adenosine is the preferred treatment for symptomatic bradycardia"
+        }
+      ],
+      "correctOptionId": "C",
+      "rationale": {
+        "correctAnswer": "The transplanted heart is initially denervated, so autonomic drug responses differ from those of a native heart. Atropine may be ineffective or have a limited response in some transplant recipients. Symptomatic instability requires immediate assessment and escalation, with pacing and transplant-team-directed chronotropic support considered.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A reliable response to atropine cannot be assumed in a denervated transplanted heart."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "The transplanted heart lacks normal autonomic innervation, particularly early after transplantation."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Adenosine transiently blocks AV nodal conduction and is not treatment for symptomatic bradycardia."
+          }
+        ]
+      },
+      "clinicalPearl": "Know the altered autonomic physiology after transplantation; do not delay pacing or specialist escalation while waiting for an uncertain atropine response.",
+      "references": [
+        {
+          "title": "ISHLT Guidelines for the Care of Heart Transplant Recipients",
+          "organization": "International Society for Heart and Lung Transplantation",
+          "year": 2023,
+          "url": "https://www.ishlt.org/education-and-publications/standards-guidelines-detail/ishlt-guidelines-for-the-care-of-heart-transplant-recipients"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Cardiac transplantation and dysrhythmias",
+        "difficulty": "hard",
+        "clinicalJudgment": "Account for transplant denervation when evaluating symptomatic bradycardia and anticipating chronotropic therapy.",
+        "learningObjective": "Assess bradyarrhythmia after heart transplantation, recognize altered autonomic physiology, and prepare pacing support while reversible causes and graft function are evaluated."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0031",
+      "number": 31,
+      "title": "Large pericardial effusion with evolving hemodynamic compromise",
+      "stem": "A patient with malignancy has a known large pericardial effusion. The nurse notes increasing tachycardia, narrowing pulse pressure, rising jugular venous pressure, and new pulsus paradoxus. Blood pressure is trending downward. What is the priority?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Administer a diuretic to reduce right-sided filling pressures"
+        },
+        {
+          "id": "B",
+          "text": "Wait for profound hypotension before notifying the provider"
+        },
+        {
+          "id": "C",
+          "text": "Encourage ambulation to improve venous return"
+        },
+        {
+          "id": "D",
+          "text": "Escalate immediately for suspected evolving cardiac tamponade and prepare for urgent drainage assessment"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "The combination of a large effusion, tachycardia, elevated venous pressure, narrowing pulse pressure, pulsus paradoxus, and falling blood pressure suggests evolving tamponade. Tamponade is a clinical hemodynamic emergency; urgent bedside echocardiography and drainage assessment are needed, and deterioration should not be awaited.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Diuresis can reduce preload and worsen cardiac output in tamponade."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Tamponade may progress rapidly; waiting for profound hypotension delays life-saving evaluation."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Ambulation increases demand and is unsafe in a patient with evolving obstructive shock."
+          }
+        ]
+      },
+      "clinicalPearl": "A large effusion becomes an emergency when it impairs filling; trend perfusion and escalate before cardiovascular collapse.",
+      "references": [
+        {
+          "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+          "organization": "European Society of Cardiology",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/eurheartj/ehaf192"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Pericardial disease and obstructive shock",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize evolving cardiac tamponade and escalate before cardiovascular collapse.",
+        "learningObjective": "Recognize evolving cardiac tamponade from narrowing pulse pressure, rising JVP, pulsus paradoxus, and falling blood pressure and escalate for urgent drainage assessment."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0032",
+      "number": 32,
+      "title": "Obstructive mechanical prosthetic valve thrombosis",
+      "stem": "A patient with a mechanical mitral valve and subtherapeutic anticoagulation develops acute dyspnea, hypotension, and a markedly altered prosthetic valve click. Echocardiography suggests restricted leaflet motion and an increased transvalvular gradient. Which complication is most concerning?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Obstructive prosthetic valve thrombosis causing acute valve dysfunction"
+        },
+        {
+          "id": "B",
+          "text": "Expected variation in prosthetic valve sound without clinical significance"
+        },
+        {
+          "id": "C",
+          "text": "Chronic stable prosthesis-patient mismatch"
+        },
+        {
+          "id": "D",
+          "text": "Isolated sinus tachycardia from anxiety"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "Acute symptoms, a change in prosthetic valve sounds, restricted leaflet motion, and an increased gradient in a patient with inadequate anticoagulation strongly suggest obstructive prosthetic valve thrombosis. This is a time-critical condition requiring urgent cardiology and cardiac-surgical evaluation and individualized treatment based on valve type, obstruction severity, and bleeding risk.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "A new altered click accompanied by shock and objective obstruction is not a benign expected finding."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Prosthesis-patient mismatch is generally present from implantation and does not explain abrupt deterioration with restricted leaflet motion."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Anxiety does not explain the echocardiographic evidence of mechanical obstruction or hypotension."
+          }
+        ]
+      },
+      "clinicalPearl": "In a patient with a mechanical valve, acute dyspnea or shock plus altered valve sounds warrants urgent evaluation for prosthetic obstruction.",
+      "references": [
+        {
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "organization": "European Society of Cardiology/European Association for Cardio-Thoracic Surgery",
+          "year": 2025,
+          "url": "https://doi.org/10.1093/eurheartj/ehaf194"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Prosthetic valve complications",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize obstructive prosthetic-valve thrombosis and activate urgent definitive evaluation.",
+        "learningObjective": "Recognize obstructive mechanical prosthetic-valve thrombosis from acute valve dysfunction and hemodynamic compromise and escalate for urgent definitive evaluation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0033",
+      "number": 33,
+      "title": "Perivalvular abscess in infective endocarditis",
+      "stem": "A patient with infective endocarditis develops a new PR-interval prolongation followed by intermittent high-grade AV block. The patient is febrile and has a new regurgitant murmur. Which complication should the nurse suspect?",
+      "options": [
+        {
+          "id": "A",
+          "text": "A benign medication-related change that can be observed without escalation"
+        },
+        {
+          "id": "B",
+          "text": "Isolated sinus-node dysfunction unrelated to the infection"
+        },
+        {
+          "id": "C",
+          "text": "Expected resolution of endocarditis after the first antibiotic dose"
+        },
+        {
+          "id": "D",
+          "text": "Perivalvular extension with an aortic-root abscess involving the conduction system"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "New conduction delay or AV block in a patient with aortic valve endocarditis raises concern for perivalvular extension or aortic-root abscess near the conduction system. This requires urgent escalation, repeat imaging and specialist evaluation, and assessment for surgical management.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "A new progressive conduction abnormality in active endocarditis may signal invasive infection and cannot be presumed benign."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "The temporal association with active endocarditis and new valve findings makes local extension more concerning than isolated sinus-node disease."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Antibiotic initiation does not immediately eliminate infection or exclude destructive perivalvular complications."
+          }
+        ]
+      },
+      "clinicalPearl": "New AV conduction abnormalities during infective endocarditis are a red flag for perivalvular abscess.",
+      "references": [
+        {
+          "title": "2023 ESC Guidelines for the Management of Endocarditis",
+          "organization": "European Society of Cardiology",
+          "year": 2023,
+          "url": "https://doi.org/10.1093/eurheartj/ehad193"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Infective endocarditis complications",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize new conduction disease in endocarditis as a warning of perivalvular extension.",
+        "learningObjective": "Recognize new conduction delay in infective endocarditis as a warning of periannular extension or aortic-root abscess requiring urgent specialist evaluation."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0034",
+      "number": 34,
+      "title": "Early coronary graft failure after CABG",
+      "stem": "Several hours after coronary artery bypass surgery, a patient develops recurrent chest pressure, new ST-segment elevation, ventricular ectopy, and a rising vasopressor requirement. Chest tube output is unchanged. What is the priority nursing response?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Attribute the changes to expected postoperative myocardial stunning and reassess in four hours"
+        },
+        {
+          "id": "B",
+          "text": "Escalate immediately for suspected perioperative myocardial ischemia or graft failure and anticipate urgent diagnostic evaluation"
+        },
+        {
+          "id": "C",
+          "text": "Increase activity to assess functional recovery"
+        },
+        {
+          "id": "D",
+          "text": "Treat the ventricular ectopy alone without evaluating ischemia"
+        }
+      ],
+      "correctOptionId": "B",
+      "rationale": {
+        "correctAnswer": "New ischemic ECG changes, chest discomfort, ventricular ectopy, and hemodynamic deterioration soon after CABG raise concern for perioperative ischemia, graft compromise, or another surgical complication. Prompt escalation and urgent evaluation are necessary; the absence of increased chest tube output does not exclude graft failure.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "The combination of dynamic ischemia and hemodynamic decline cannot safely be dismissed as routine postoperative stunning."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Activity increases myocardial demand and is unsafe during suspected acute ischemia."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Treating ectopy without evaluating the underlying ischemic trigger misses a potentially reversible cause."
+          }
+        ]
+      },
+      "clinicalPearl": "After CABG, new ischemia plus hemodynamic deterioration requires urgent evaluation even when bleeding is not apparent.",
+      "references": [
+        {
+          "title": "Considerations on the Management of Acute Postoperative Ischemia After Cardiac Surgery: A Scientific Statement From the American Heart Association",
+          "organization": "American Heart Association",
+          "year": 2023,
+          "url": "https://doi.org/10.1161/CIR.0000000000001154"
+        },
+        {
+          "title": "2024 ESC Guidelines for the Management of Chronic Coronary Syndromes",
+          "organization": "European Society of Cardiology / European Association for Cardio-Thoracic Surgery",
+          "year": 2024,
+          "url": "https://doi.org/10.1093/eurheartj/ehae177"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Post-cardiac surgery complications",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize perioperative ischemia or early graft failure after CABG and escalate immediately.",
+        "learningObjective": "Recognize perioperative myocardial ischemia or early graft failure after CABG from recurrent ischemic symptoms, dynamic ECG changes, and hemodynamic decline and escalate immediately."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0035",
+      "number": 35,
+      "title": "Hyperkalemia with conduction-system toxicity",
+      "stem": "A patient with acute kidney injury has a potassium concentration of 7.1 mmol/L, progressive QRS widening, and loss of visible P waves. The patient is becoming hypotensive. Which intervention should the nurse anticipate first?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Insulin and dextrose only, with no membrane-stabilizing therapy"
+        },
+        {
+          "id": "B",
+          "text": "Oral potassium-binding therapy as the sole immediate intervention"
+        },
+        {
+          "id": "C",
+          "text": "A repeat potassium level before notifying the team"
+        },
+        {
+          "id": "D",
+          "text": "Immediate IV calcium to stabilize the cardiac membrane while hyperkalemia treatment is initiated"
+        }
+      ],
+      "correctOptionId": "D",
+      "rationale": {
+        "correctAnswer": "Severe hyperkalemia with ECG changes and hemodynamic compromise is an immediate arrhythmic emergency. IV calcium is given promptly to stabilize the myocardial membrane; it does not lower serum potassium. Potassium-shifting and potassium-removal therapies must also be initiated urgently according to the clinical plan.",
+        "distractors": [
+          {
+            "optionId": "A",
+            "whyIncorrect": "Insulin and dextrose shift potassium intracellularly but do not provide the immediate membrane stabilization needed in a patient with toxic ECG changes."
+          },
+          {
+            "optionId": "B",
+            "whyIncorrect": "Oral binders act too slowly and are not adequate sole emergency treatment for life-threatening ECG manifestations."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "Treatment must not be delayed for repeat confirmation when severe hyperkalemia and compatible ECG toxicity are already documented."
+          }
+        ]
+      },
+      "clinicalPearl": "Calcium protects the myocardium; insulin shifts potassium. These are complementary interventions, not substitutes.",
+      "references": [
+        {
+          "title": "Acute hyperkalemia in the emergency department: a summary from a Kidney Disease: Improving Global Outcomes conference",
+          "organization": "European Journal of Emergency Medicine / Kidney Disease: Improving Global Outcomes conference",
+          "year": 2020,
+          "url": "https://doi.org/10.1097/MEJ.0000000000000691"
+        },
+        {
+          "title": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Advanced Life Support",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001376"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Electrolyte-related dysrhythmias",
+        "difficulty": "hard",
+        "clinicalJudgment": "Identify life-threatening hyperkalemia from ECG toxicity and prioritize myocardial membrane stabilization.",
+        "learningObjective": "Identify hyperkalemia-related myocardial conduction toxicity from ECG changes and prioritize membrane stabilization followed by potassium-shifting and removal therapies."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    },
+    {
+      "questionId": "CCRN-ADULT-0036",
+      "number": 36,
+      "title": "Acquired long-QT syndrome with torsades de pointes",
+      "stem": "A critically ill patient receiving several QT-prolonging medications develops a prolonged QTc and then a self-terminating episode of polymorphic ventricular tachycardia with a twisting QRS axis. The patient is currently awake but reports palpitations. Which action is most appropriate?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Urgently escalate, discontinue or hold contributing QT-prolonging agents as directed, correct potassium and magnesium, and prepare IV magnesium"
+        },
+        {
+          "id": "B",
+          "text": "Administer a QT-prolonging antiarrhythmic to suppress the rhythm"
+        },
+        {
+          "id": "C",
+          "text": "Reassure the patient because the episode terminated spontaneously"
+        },
+        {
+          "id": "D",
+          "text": "Begin routine beta-blocker therapy without evaluating reversible causes"
+        }
+      ],
+      "correctOptionId": "A",
+      "rationale": {
+        "correctAnswer": "The rhythm is consistent with torsades de pointes associated with acquired long-QT syndrome. Even if it terminates spontaneously, recurrence can deteriorate into ventricular fibrillation. Remove precipitating drugs when possible, correct electrolyte abnormalities, administer IV magnesium as indicated, and prepare immediate defibrillation if sustained instability or pulselessness develops.",
+        "distractors": [
+          {
+            "optionId": "B",
+            "whyIncorrect": "Additional QT-prolonging drugs can worsen the substrate and increase recurrence risk."
+          },
+          {
+            "optionId": "C",
+            "whyIncorrect": "A self-terminating episode is a warning of potentially lethal recurrence and requires urgent treatment of reversible causes."
+          },
+          {
+            "optionId": "D",
+            "whyIncorrect": "Beta blockers may have roles in selected congenital long-QT syndromes but do not replace acute management of acquired drug-associated torsades."
+          }
+        ]
+      },
+      "clinicalPearl": "For acquired torsades, remove QT-prolonging triggers, correct electrolytes, and give IV magnesium; unstable sustained polymorphic VT requires immediate unsynchronized shock.",
+      "references": [
+        {
+          "title": "2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care: Adult Advanced Life Support",
+          "organization": "American Heart Association",
+          "year": 2025,
+          "url": "https://doi.org/10.1161/CIR.0000000000001376"
+        }
+      ],
+      "taxonomy": {
+        "subjectId": "cardiovascular",
+        "subtopic": "Electrolyte and medication-related dysrhythmias",
+        "difficulty": "hard",
+        "clinicalJudgment": "Recognize acquired torsades de pointes and prioritize magnesium, trigger removal, and electrolyte correction.",
+        "learningObjective": "Recognize acquired long-QT torsades de pointes and prioritize magnesium, defibrillation when unstable, and correction of medication and electrolyte contributors."
+      },
+      "examMappings": {
+        "ccrnAdultDirectCare": {
+          "eligible": true,
+          "domain": "cardiovascular",
+          "examPlanCategory": "Clinical Judgment"
+        }
+      },
+      "reviewStatus": "draft_needs_evidence_based_verification",
+      "authoringStatus": "complete_draft"
+    }
+  ]
+}
