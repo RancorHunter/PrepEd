@@ -121,7 +121,7 @@ test("publisher-reconciled CCRN sources replace archived or superseded reference
   const dialysis = byId.get("CCRN-ADULT-0209");
   assert.match(dialysis.stem, /catheter hub and dialysis circuit/i);
   assert.ok(dialysis.references.some(reference => reference.url.includes("kidney.org") && reference.title.includes("KDOQI")));
-  assert.ok(dialysis.references.some(reference => reference.url.includes("cdc.gov/dialysis-safety")));
+  assert.equal(dialysis.references.length, 1);
   assert.ok(dialysis.references.every(reference => !reference.url.includes("1093/cid/cis803")));
   const capShock = byId.get("CCRN-ADULT-0095");
   assert.ok(capShock.references.some(reference => reference.year === 2026 && reference.organization === "American Thoracic Society"));
