@@ -480,3 +480,12 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Inventory: **553 questions; 785 references; 211 pre-2022 instances; 90 undated instances across 89 locators**.
 - Exact newest-head integrated CI is required after these source, register, audit, report, and test changes. Earlier successful CI is not treated as validation of this head.
 - **Release remains HOLD.** Remaining publisher checks, claim-by-claim source review, and complete newest-head browser/accessibility/cross-certification validation must close before reconsideration. PR remains draft/unmerged; no deployment or protected-branch changes.
+
+
+## Publisher verification continuation — ODS, Oxford CEBM, and child-welfare law — 2026-12-27
+
+- Dated BARKLEY-0268 to NIH ODS's July 2, 2025 fact-sheet update; dated BARKLEY-0299's Oxford CEBM Levels of Evidence and Introductory Document to the 2011 framework; dated BARKLEY-0337 to Child Welfare Information Gateway's 2023 HHS/ACF report.
+- Replaced four undated instances; no question stems, answer keys, rationales, distractor explanations, or pearls changed.
+- Inventory: **785 references; 213 pre-2022 instances across 175 locators; 86 undated instances across 85 locators**.
+- Added a regression test for the three source dates and exact inventory reconciliation. A full newest-head CI run remains required after these edits.
+- **Release remains HOLD.** Remaining publisher checks and question-to-reference claim alignment are still in progress; full newest-head browser/accessibility/cross-certification results are not yet established.
