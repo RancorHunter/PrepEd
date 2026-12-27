@@ -403,3 +403,16 @@ test("Barkley cardiac murmur claims cite current direct Merck examination source
   const dia=all.find(q=>q.questionId==="BARKLEY-0037");
   assert.ok(dia.references.some(r=>r.includes("Cardiac Auscultation")&&r.includes("diastolic murmurs are always abnormal")));
 });
+
+
+test("Barkley undated publisher verification records remain source-specific", () => {
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const ncsbn=register.records.find(r=>r.questionId==="BARKLEY-0292"&&r.referenceIndex===0);
+  const ancc=register.records.find(r=>r.questionId==="BARKLEY-0292"&&r.referenceIndex===1);
+  assert.match(ncsbn.verificationStatus,/NCSBN official Nurse Practice Act Toolkit/i);
+  assert.match(ancc.verificationStatus,/ANCC official page/i);
+  assert.doesNotMatch(ancc.verificationStatus,/NCSBN official Nurse Practice Act Toolkit/i);
+  const melanoma=register.records.filter(r=>r.questionId==="BARKLEY-0235");
+  assert.equal(melanoma.length,2);
+  assert.ok(melanoma.every(r=>/AAD .*opened directly/i.test(r.verificationStatus)));
+});
