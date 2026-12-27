@@ -70,7 +70,7 @@ struct StudySessionView: View {
     @State private var customQuestionCount = 20
 
     private var progressKey: String { "preped.progress.\(account.account?.id ?? "guest").\(certification.rawValue)" }
-    private var cloudProgressKey: String { "progress:\(certification.rawValue)" }
+    private var cloudProgressKey: String { "preped:fnp:v1:progress:\(certification.rawValue)" }
     private var currentQuestion: PrepQuestion? {
         questions.indices.contains(currentIndex) ? questions[currentIndex] : nil
     }
