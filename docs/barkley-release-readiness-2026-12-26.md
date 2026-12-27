@@ -551,3 +551,10 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Updated publisher dates for 16 previously unlabelled sources, corrected AHA/ACC hypertension-in-pregnancy attribution, replaced the false FDA link with the current DailyMed lisinopril label, replaced superseded ACOG PB202 with PB222 (2020; 2025 interim update), and removed an unrelated venous-ulcer source from the psychosocial-development question.
 - Updated the audit and regression suite. Independent inventory: **777 references; 219 pre-2022 instances across 181 locators; 59 undated instances across 58 locators**. Undated register has zero missing/stale entries.
 - **Release remains HOLD** pending remaining undated-source verification, full claim-level source review, and newest-head integrated CI/browser/accessibility checks.
+
+
+## Publisher verification continuation — 2026-12-27
+
+- Dated AASLD hemochromatosis guideline to July 2011 (with 2022 EASL as newer primary source), ACR Acute Hip Pain 2024 Update to May 2025 publication, and AAO EyeWiki Orbital Cellulitis to its August 12, 2026 update.
+- Updated audit, register, and regression tests. Inventory: **777 references; 220 pre-2022 instances across 182 locators; 56 undated instances across 55 locators**.
+- **Release remains HOLD** pending the remaining source checks and newest-head CI.
