@@ -1,47 +1,90 @@
-# PrepEd iOS QA and Release Gates
+# PrepEd iOS — QA and Release Gates
 
-This checklist is the source of truth for native-app acceptance. A gate is complete only when its evidence is recorded against the tested commit.
+## Scope and protected boundaries
 
-## Automated validation
+- Development branch: feat/preped-ios-native-foundation.
+- Application repository: RancorHunter/PrepEd.
+- Build-tool repository: RancorHunter/xtool, consumed read-only.
+- The browser application and production content host are not replaced or modified by the iOS project.
+- No merge, production deployment, App Store publication, paid service, or xtool source change has been performed.
 
-| Gate | Latest evidence | Status |
-|---|---|---|
-| Swift package manifest | Earlier CI completed `swift package dump-package` successfully | Pass on earlier commit; rerun latest head |
-| Full source-bank inventory and structural checks | CI run 52123910891 completed inventory step successfully | Pass on earlier commit; rerun latest head |
-| PrepEdCore unit tests | CI run 52123910891 failed because stale source-count assertions remained and the app target also had macOS toolbar availability errors | Fixed in subsequent commits; latest-head run pending |
-| PrepEdApp macOS compile validation | Skipped after earlier unit-test failure | Pending |
-| iOS simulator build | No simulator build evidence recorded | Pending |
-| iOS simulator interaction smoke test | No simulator test evidence recorded | Pending |
-| Accessibility audit | No automated or manual report recorded | Pending |
-| Offline content and progress recovery | Disk-cache unit tests added; no passing latest-head CI evidence yet | Pending |
-| Cross-certification data isolation | Initial mapping and namespaced progress implementation exists; full runtime integration test not recorded | Pending |
-| Multi-device cloud progress conflict test | No concurrent-device test recorded; REST read/merge/upsert can still race across devices | Pending |
+## Verified source inventory
 
-## Manual device acceptance
+| Product | Current source count | Source eligibility |
+|---|---:|---|
+| AANPCB FNP-C | 1,093 | clinically_reviewed; AANPCB mapping |
+| ANCC FNP-BC | 1,093 | clinically_reviewed; ANCC mapping |
+| Barkley Prep | 553 | draft; Barkley mapping |
+| AACN CMC | 1,030 | evidence_based_verified |
+| AACN CCRN Adult | 600 | internal preview; evidence verification still required |
 
-| Gate | Evidence required | Status |
-|---|---|---|
-| Install on physical iPhone | Device model, iOS version, tested commit, install result | Blocked: no connected iPhone available to this environment |
-| Launch and navigation | Screenshots or test record for certification selection and overview | Pending |
-| Question workflow | Record selection, submit, rationale, next-question and completion behavior | Pending |
-| Authentication | Test account sign-in, registration, refresh, sign-out | Pending |
-| Progress persistence | Verify local progress after force-quit/relaunch | Pending |
-| Cloud progress | Verify account-scoped sync and restore across devices | Pending |
-| Offline behavior | Download content, disable network, launch and study; reconnect and verify sync | Pending |
-| Certification isolation | Verify FNP-C/FNP-BC, CMC, Barkley and CCRN data do not bleed across products | Pending |
+FNP-C and FNP-BC intentionally share the same 1,093-question source file, but use distinct mappings, blueprints, and progress IDs. The prior project inventory of 1,104 FNP questions differs from the current deployed 1,093; the historical 11-question discrepancy remains open.
 
-## Release restrictions
+FNP-C, FNP-BC, Barkley, and CMC are fetched from the current PrepEd Render static-content host, whose deployed source branch is Unified-PrepEd-release. CCRN is fetched from the dedicated feat/aacn-ccrn-adult-foundation branch on GitHub and is not served by the production static site.
 
-- Do not merge or deploy this branch without explicit authorization.
-- Do not publish to the App Store or incur paid services.
-- Do not modify the separate xtool source repository.
-- CCRN remains internal-preview content; its production asset is not configured.
-- A successful Swift package build is not an iOS simulator build and is not physical-device acceptance.
-- No release-ready claim is permitted until all applicable automated gates and physical-iPhone acceptance pass.
+AACN's checked-in status note reports CCRN Adult administration suspended until further notice as of December 26, 2026, with a possible resumption toward the end of Q1 2027 subject to change. The native certification overview displays this warning and links to AACN. CCRN must remain an internal preview and must not be described as currently schedulable.
 
-## Latest recorded development state
+## Blueprint and bank feasibility
 
-- Development branch: `feat/preped-ios-native-foundation`
-- Latest code commit before this checklist: `2ff242d38d38d62f3edfeba24045931020b4f1c9`
-- Latest code changes include native attempt history, browser-compatible progress payload integration, disk-backed per-asset content cache, configurable subject/concept study modes, timed-session expiry, and current-session scoring.
-- The newest full CI run for the code commit is queued; its result is not yet known.
+The source inventory script now checks real-bank exam feasibility as well as structural content integrity.
+
+- FNP-C: the 135 scored-item domain and age-group marginals can be filled from the current eligible bank; the 958-question residual pool is sufficient for 15 simulated pretest items.
+- FNP-BC: every published domain quota can be filled; the residual eligible pool is sufficient for 25 simulated pretest items.
+- CCRN Adult: every 125-item scored domain quota can be filled from the 600-question internal preview; the residual pool is sufficient for 25 simulated pretest items.
+- CMC: 75 scored items use the published domain weights (16 cardiovascular, 16 non-cardiovascular, 33 therapeutic interventions, 10 monitoring/diagnostics); the residual pool is sufficient for 15 simulated pretest items.
+- Barkley: all 15 subject pools are represented; a 100-question proportional mock exam is feasible.
+
+CMC's 23 source batches use mixed top-level JSON shapes (arrays and wrapped question objects). The native repository adapter and its tests handle both. Three CMC items use grouped distractor explanations; the native decoder expands those groups to the applicable option IDs.
+
+Difficulty taxonomy audit:
+- FNP: 47 easy, 732 moderate, 314 hard.
+- CCRN: 152 moderate, 448 hard.
+- Barkley: all 553 currently tagged moderate.
+- CMC: no difficulty tags are present.
+
+Level Up selects only difficulty values present in the selected bank. Barkley therefore uses its sole moderate level; CMC falls back to mixed eligible practice. No difficulty labels are fabricated.
+
+## Native behavior implemented
+
+- SwiftUI application, certification library, and certification-specific content loading.
+- Ten study modes, including saved/bookmarked questions.
+- Per-session answer-option shuffling while preserving original option IDs for scoring and progress records.
+- Correct rationale, distractor explanations, clinical pearls, and references.
+- Subject and concept filtering, custom session size, and timed quiz expiry.
+- Blueprint-driven FNP-C, FNP-BC, CCRN Adult, and CMC mock exams; separate Barkley proportional mock exam.
+- Mock exam feedback is hidden until post-exam review. Simulated pretest items are excluded from score and progress. Unanswered scored items are recorded at completion.
+- Testable mock scoring and study-mode selection in PrepEdCore.
+- Progress summary, missed-question review, local bookmarks, and account/certification-scoped local history.
+- Keychain-backed authentication through existing PrepEd Supabase endpoints.
+- Browser-compatible cloud progress keys. Same-device cloud writes are serialized and bound to the account that initiated them; multi-device read/merge/upsert is still non-atomic.
+- HTTP cache revalidation and per-file disk fallback for previously downloaded question content. Foregrounding the app retries cloud progress sync.
+
+## Automated verification status
+
+The source inventory and blueprint-feasibility step passed in CI run #134 after the new feasibility checks were added. That run was superseded before Swift tests and app compilation completed. Earlier CI run #74 passed 13 Swift tests and the macOS app-target compile, but it predates the newer mock-exam, content-loader, progress, and bookmark changes.
+
+The latest branch head must pass the full current workflow before those gates are marked complete. The workflow now:
+1. Reports the Swift toolchain and validates the Swift package manifest.
+2. Runs the source inventory and real-bank blueprint feasibility audit.
+3. Runs the complete PrepEdCore test suite.
+4. Compiles the native app target for macOS.
+5. Clones and builds RancorHunter/xtool from its own repository.
+6. Boots an iOS Simulator, installs the app through xtool, launches com.preped.mobile, and captures a screenshot artifact.
+
+A macOS package build is not iOS Simulator acceptance. A simulator install/launch is not physical-device acceptance.
+
+## Outstanding release gates
+
+- Latest-head CI completion and review of all test, compile, and simulator logs.
+- Physical iPhone install, login, study, timed-session, offline, and progress-sync acceptance. No physical device is connected to this environment.
+- Real Supabase account integration and token-refresh testing.
+- Multi-device progress conflict handling. The current GET/merge/upsert flow is serialized only within one app process; it is not an atomic server-side merge.
+- Session recovery after app termination; active question sessions are not yet resumable.
+- Bookmarks are local to the device/account and do not sync across devices.
+- Full VoiceOver, Dynamic Type, contrast, and iPad layout audit.
+- User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.
+- App icon, launch assets, privacy policy, legal disclosures, and App Store metadata.
+- Reconciliation of the historical FNP 1,104 versus current 1,093 question count.
+- CCRN publisher/evidence review and administration-status refresh before any learner release.
+
+The inventory script is a structural, mapping, and selection-feasibility check. It does not establish clinical correctness, publisher-level source verification, or independent certification release readiness.
