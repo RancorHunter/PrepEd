@@ -14,7 +14,6 @@ struct StudySessionView: View {
     @State private var mockReviewMode = false
     @State private var activeDurationMinutes: Int?
     @State private var scoredQuestionIDs: Set<String> = []
-    @State private var sessionScoredAnsweredCount = 0
     @State private var mockAttemptsRecorded = false
     @State private var loading = false
     @State private var errorMessage: String?
@@ -35,15 +34,12 @@ struct StudySessionView: View {
     private var hasSimulatedPretest: Bool {
         selectedMode == .mockExam && scoredQuestionIDs.count < questions.count
     }
-    private var mockExamCorrectCount: Int {
-        max(0, sessionScoredAnsweredCount - sessionIncorrectCount)
-    }
-    private var mockExamUnansweredCount: Int {
-        max(0, scoredQuestionIDs.count - sessionScoredAnsweredCount)
-    }
-    private var mockExamPercent: Int {
-        guard !scoredQuestionIDs.isEmpty else { return 0 }
-        return Int((Double(mockExamCorrectCount) / Double(scoredQuestionIDs.count) * 100).rounded())
+    private var mockExamScore: MockExamScore {
+        MockExamScorer.score(
+            questions: questions,
+            scoredQuestionIDs: scoredQuestionIDs,
+            responses: answers
+        )
     }
 
     private var currentQuestion: PrepQuestion? {
@@ -377,7 +373,7 @@ struct StudySessionView: View {
                     Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
                     Text("Session complete").font(.title.bold()).foregroundStyle(.white)
                     if selectedMode == .mockExam {
-                        Text("\(mockExamCorrectCount) correct · \(sessionIncorrectCount) incorrect · \(mockExamUnansweredCount) unanswered · \(mockExamPercent)%")
+                        Text("\(mockExamScore.correct) correct · \(mockExamScore.incorrect) incorrect · \(mockExamScore.unanswered) unanswered · \(mockExamScore.percent)%")
                             .foregroundStyle(.secondary)
                         Text("\(answers.count) / \(questions.count) total items answered")
                             .font(.footnote).foregroundStyle(.secondary)
@@ -441,7 +437,6 @@ struct StudySessionView: View {
             submitted = false
             answers = [:]
             sessionIncorrectCount = 0
-            sessionScoredAnsweredCount = 0
             mockAttemptsRecorded = false
             startedAt = Date()
         } catch {
@@ -455,10 +450,6 @@ struct StudySessionView: View {
         submitted = true
         answers[question.id] = selectedAnswer
         if selectedMode == .mockExam {
-            if scoredQuestionIDs.contains(question.id) {
-                sessionScoredAnsweredCount += 1
-                if selectedAnswer != question.correctOptionID { sessionIncorrectCount += 1 }
-            }
             return
         }
         recordStudyAttempt(question, selectedAnswer: selectedAnswer, unanswered: false)
@@ -544,7 +535,6 @@ struct StudySessionView: View {
         mockReviewMode = false
         activeDurationMinutes = nil
         scoredQuestionIDs = []
-        sessionScoredAnsweredCount = 0
         mockAttemptsRecorded = false
         questions = []
         optionOrderByQuestion = [:]
