@@ -239,7 +239,7 @@ final class ExamBlueprintTests: XCTestCase {
           "rationale":"Because",
           "taxonomy":{"subjectId":"\(subjectID)","subtopic":"fixture","difficulty":"moderate",\(ageJSON)},
           "examMappings":{"\(mapping)":{"eligible":true,"\(domainKey)":"\(domain)"}},
-          "reviewStatus":"clinically_reviewed"
+          "reviewStatus":"\(reviewStatus)"
         }
         """
         return try JSONDecoder().decode(PrepQuestion.self, from: Data(json.utf8))
