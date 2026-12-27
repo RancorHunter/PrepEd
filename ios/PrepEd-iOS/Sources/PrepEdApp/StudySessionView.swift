@@ -784,7 +784,7 @@ struct StudySessionView: View {
             guard let question = byID[questionID],
                   let order = snapshot.optionOrderByQuestion[questionID] else { return false }
             return order.count == question.options.count &&
-                Set(order) == Set(question.options.map(\\.id))
+                Set(order) == Set(question.options.map(\.id))
         }
         let savedAnswersMatchSource = snapshot.answers.allSatisfy { questionID, optionID in
             byID[questionID]?.options.contains(where: { $0.id == optionID }) == true
