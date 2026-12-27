@@ -20,6 +20,16 @@ final class ProgressStorageKeyTests: XCTestCase {
                        "preped:fnp:v1:bookmarkChanges:cmc")
     }
 
+    func testActiveSessionStorageIsIsolatedByAccountAndCertification() {
+        let accountA = ProgressStorageKey.localActiveSession(accountID: "user-a", certification: .fnpC)
+        let accountB = ProgressStorageKey.localActiveSession(accountID: "user-b", certification: .fnpC)
+        let fnpBC = ProgressStorageKey.localActiveSession(accountID: "user-a", certification: .fnpBC)
+        let guest = ProgressStorageKey.localActiveSession(accountID: nil, certification: .fnpC)
+        XCTAssertNotEqual(accountA, accountB)
+        XCTAssertNotEqual(accountA, fnpBC)
+        XCTAssertNotEqual(accountA, guest)
+    }
+
     func testLocalProgressAndBookmarksAreIsolatedByAccountAndCertification() {
         let accountA = ProgressStorageKey.localProgress(accountID: "user-a", certification: .fnpC)
         let accountB = ProgressStorageKey.localProgress(accountID: "user-b", certification: .fnpC)

@@ -280,6 +280,7 @@ struct StudySessionView: View {
                     Button {
                         guard !submitted else { return }
                         selectedAnswer = option.optionID
+                        persistActiveSession()
                     } label: {
                         HStack(alignment: .top, spacing: 12) {
                             Text(option.label)
@@ -556,7 +557,10 @@ struct StudySessionView: View {
                             .foregroundStyle(.secondary)
                     }
                     if selectedMode == .mockExam {
-                        Button("Review answers and rationales") { mockReviewMode = true }
+                        Button("Review answers and rationales") {
+                            mockReviewMode = true
+                            persistActiveSession()
+                        }
                             .buttonStyle(.borderedProminent).tint(.cyan)
                     }
                     Button("Return to study modes") { resetSession() }

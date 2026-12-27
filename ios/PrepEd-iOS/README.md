@@ -84,7 +84,7 @@ scripts/content_inventory.py validates IDs, answer structure, rationale and refe
 
 This remains a structural and selection-feasibility audit, not a complete clinical correctness review, publisher-level verification, or independent release approval.
 
-Outstanding release gates include physical-iPhone acceptance, real-account authentication and cloud-sync testing, multi-device conflict handling, full VoiceOver/dynamic-type testing, session recovery after app termination, and App Store assets/privacy/legal metadata. Bookmark sync now uses the browser-compatible bookmark and bookmark-change keys; real-account, multi-device conflict acceptance remains a release test.
+Outstanding release gates include physical-iPhone acceptance, real-account authentication and cloud-sync testing, multi-device conflict handling, full VoiceOver/dynamic-type testing, App Store assets/privacy/legal metadata. Local active-session recovery is implemented and awaits device acceptance testing. Bookmark sync now uses the browser-compatible bookmark and bookmark-change keys; real-account, multi-device conflict acceptance remains a release test.
 
 ## Release boundary
 

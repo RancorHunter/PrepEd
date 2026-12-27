@@ -106,7 +106,7 @@ Deno.serve(async (request: Request) => {
     }
     const passwordBytes = new TextEncoder().encode(password).length;
     if (password.length < 10 || passwordBytes > 72) {
-      return json(400, { error: "Use a password between 10 and 72 bytes." }, origin);
+      return json(400, { error: "Use at least 10 characters and no more than 72 UTF-8 bytes." }, origin);
     }
 
     const { data, error } = await admin.auth.admin.createUser({

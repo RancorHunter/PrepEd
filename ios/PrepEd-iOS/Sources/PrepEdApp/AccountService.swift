@@ -103,7 +103,7 @@ public final class AccountService: ObservableObject {
     public func register(username: String, password: String) async throws {
         let normalized = try Self.normalize(username)
         guard AccountPasswordPolicy.isValid(password) else {
-            throw AccountError.invalidCredentials("Use a password between 10 and 72 bytes.")
+            throw AccountError.invalidCredentials("Use at least 10 characters and no more than 72 UTF-8 bytes.")
         }
         isBusy = true
         defer { isBusy = false }

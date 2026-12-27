@@ -215,7 +215,7 @@ export async function initializeUsernameAuth({
     catch(error){setMessage(error.message,"error");return;}
     const password=String(passwordInput?.value||"");
     if(password.length<10||new TextEncoder().encode(password).length>72){
-      setMessage("Use a password between 10 and 72 bytes.","error");return;
+      setMessage("Use at least 10 characters and no more than 72 UTF-8 bytes.","error");return;
     }
     submitButton.disabled=true;
     setMessage(mode==="signup"?"Creating your account…":"Signing in…");
