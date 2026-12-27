@@ -518,3 +518,11 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0391 — panic disorder:** MSD Manual Professional's page was fully reviewed and last updated April 2026; it directly reflects DSM-5-TR recurrent unexpected attacks and the one-month concern/behavior-change criterion.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated six question citations, their audit-register entries, and the undated-reference register.
 - Reconciled inventory: **553 questions; 778 reference instances; 184 pre-2022 instances; 213 undated instances across 212 undated source locators**.
+
+
+### Publisher verification — RhD prophylaxis (December 27, 2026)
+
+- **BARKLEY-0141:** replaced the third-party GuidelineCentral summary with the primary ACOG Practice Bulletin No. 181 (August 2017; DOI 10.1097/AOG.0000000000002232). The summary page itself was last updated September 1, 2026, but the underlying ACOG bulletin remains the 2017 guideline. ACOG's December 2024 Clinical Practice Update is limited to abortion/pregnancy loss before 12 weeks and does not supersede routine 28-week antenatal prophylaxis. The ACOG patient FAQ remains a current-accessed but undated supplementary source.
+- **BARKLEY-0152:** the ACOG PCOS patient FAQ remains current-accessed but undated; the 2023 International Evidence-based PCOS Guideline is already included as the primary dated diagnostic source.
+- No question stem, answer key, rationale, distractor explanation, or clinical pearl changed.
+- Reconciled inventory: **553 questions; 778 reference instances; 185 pre-2022 instances; 212 undated instances across 211 undated source locators**.
