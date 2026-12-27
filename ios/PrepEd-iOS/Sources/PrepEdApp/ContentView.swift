@@ -36,7 +36,9 @@ struct ContentView: View {
                 .padding(.bottom, 36)
             }
             .background(PrepEdPalette.background.ignoresSafeArea())
+            #if os(iOS)
             .toolbar(.hidden, for: .navigationBar)
+            #endif
             .navigationDestination(item: $selectedCertification) { certification in
                 CertificationOverview(certification: certification)
             }
@@ -183,6 +185,8 @@ private struct CertificationOverview: View {
         .padding(22)
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(PrepEdPalette.background.ignoresSafeArea())
+        #if os(iOS)
         .toolbarColorScheme(.dark, for: .navigationBar)
+        #endif
     }
 }
