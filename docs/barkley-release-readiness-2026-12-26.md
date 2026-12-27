@@ -497,3 +497,11 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Four undated instances removed; no clinical content or answer keys changed. Added regression coverage.
 - Inventory: **785 references; 213 pre-2022 instances; 82 undated instances across 81 locators**. The BARKLEY-0530 Orem theory source remains in the undated queue.
 - Newest-head integrated CI is required after these changes. **Release remains HOLD** pending full remaining source review, claim alignment, and exact-head integrated testing.
+
+
+## Publisher verification and claim-fit correction — ABA, NIH, AAO, and Bárány Society — 2026-12-27
+
+- Dated BARKLEY-0403 to the 2022 ABA burn-depth/referral guideline; updated BARKLEY-0412 to the NIH ClinicalInfo Pneumocystis chapter and prophylaxis table publisher dates; dated BARKLEY-0480's Bárány diagnostic criteria to 2015.
+- Removed the general AAO conjunctivitis PPP from BARKLEY-0408 because it did not directly address allergic conjunctivitis; ACAAI remains the claim-matched source.
+- Updated audit and register; added regression coverage. Inventory: **784 references; 214 pre-2022; 78 undated instances across 77 locators**.
+- Exact newest-head CI remains required. **Release remains HOLD** pending the remaining source queue, full-bank claim-by-claim verification, and integrated browser/accessibility/cross-certification results.
