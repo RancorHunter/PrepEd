@@ -451,3 +451,12 @@ The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging`
 - **BARKLEY-0151 and BARKLEY-0453 — candidiasis:** CDC's MMWR identifies the STI Treatment Guidelines as published July 23, 2021; CDC's current STI guidance page continues to identify the 2021 guidelines as its current evidence-based recommendations and lists a last-reviewed date of June 13, 2023. Added publication/current-status metadata to both candidiasis references.
 - No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated three question records, their audit-register entries, and the undated-reference instance register.
 - Reconciled inventory: **553 questions; 779 reference instances; 171 pre-2022 instances; 254 undated instances across 240 undated source locators**.
+
+
+### Publisher date verification — Bell's palsy, immunization precautions, and teach-back (December 27, 2026)
+
+- **BARKLEY-0194 and BARKLEY-0195 — Bell's palsy:** the AAO-HNSF publisher page confirms first publication on November 4, 2013. The official organization continues to list the guideline as its published Bell's palsy guideline, and its 2026 quality resource still cites it. Added the verified publication date; retained it as the published guideline while monitoring for a replacement.
+- **BARKLEY-0327 and BARKLEY-0328 — immunization contraindications and precautions:** the CDC publisher page is dated July 25, 2024 and directly covers mild illness, severe allergic reactions, and valid contraindications/precautions. Added the publisher date.
+- **BARKLEY-0432 and BARKLEY-0541 — teach-back:** AHRQ's Health Literacy Universal Precautions Toolkit, 3rd Edition, Tool 5 page was created February 2024 and last reviewed April 2024. Added both dates. BARKLEY-0432's separate TeamSTEPPS source remains independently listed.
+- No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated six question records, their audit-register entries, and the undated-reference instance register.
+- Reconciled inventory: **553 questions; 779 reference instances; 173 pre-2022 instances; 248 undated instances across 237 undated source locators**.
