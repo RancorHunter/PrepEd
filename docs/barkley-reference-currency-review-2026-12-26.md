@@ -579,3 +579,6 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0235, 0238, 0240, and 0244:** current AAD/AAP patient/clinical pages checked; no publication/update date is displayed, so they remain explicitly undated.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. One irrelevant reference was removed; four remaining citations were dated; current-page checks were recorded for the dermatology source group.
 - Reconciled inventory: **553 questions; 777 reference instances; 193 pre-2022 instances; 189 undated instances across 188 undated source locators**.
+
+
+**Additional dermatology verification:** AAD pityriasis rosea guidance was last updated October 24, 2024; CDC Clinical Care of Scabies is dated December 18, 2023; the tinea capitis citation now points to the April 2024 AAP Red Book chapter (2024–2027 edition). No question content changed.
