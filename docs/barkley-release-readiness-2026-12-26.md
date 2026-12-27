@@ -303,3 +303,11 @@ Removed the stale undated-register row for BARKLEY-0246's AAO EyeNet article aft
 - **BARKLEY-0183:** removed the HealthyChildren/AAP puberty page last updated November 21, 2014. Retained current Merck Manual Professional (reviewed June 2026; updated October 2026) for first pubertal milestones and added the 2026 Endocrine Society Central Precocious Puberty guideline co-sponsored by AAP/PES for current evaluation thresholds.
 - The older 2016 AAP early-puberty clinical report has a five-year automatic-expiration policy unless reaffirmed/revised/retired; it is not treated as current guideline authority.
 - Current inventory: **553 questions; 782 references; 195 pre-2022 instances; 175 undated instances across 174 locators**. Release remains **HOLD**.
+
+
+## Publisher verification continuation — FDA medication safety sources (2026-12-27)
+
+- **BARKLEY-0204:** replaced the undated FDA overview with current DailyMed sertraline labeling, updated October 22, 2026; the source is specific to the named medication.
+- **BARKLEY-0422:** FDA systemic fluoroquinolone safety communication dated July 26, 2016; added July 10, 2018 FDA class warning communication and removed undated generic class index.
+- **BARKLEY-0461:** FDA montelukast boxed-warning page displays Drug Safety Communication date March 4, 2020; citation dated.
+- Current inventory: **553 questions; 782 references; 197 pre-2022 instances across 159 locators; 172 undated instances across 171 locators**. Release remains **HOLD**.
