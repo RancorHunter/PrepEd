@@ -54,7 +54,7 @@ Level Up uses difficulty tags that actually exist in each bank. The current Bark
 
 ## Build and test
 
-Requirements: macOS, Xcode with iOS Simulator SDKs, Swift 6.1+, and xtool.
+Requirements: macOS, Xcode with iOS Simulator SDKs, Swift 6.2+, and the authorized RancorHunter/xtool repository.
 
 From ios/PrepEd-iOS:
 - swift package dump-package
@@ -63,14 +63,14 @@ From ios/PrepEd-iOS:
 - swift build --target PrepEdApp
 
 To build, install, and launch on an iOS Simulator:
-- brew install xtool-org/tap/xtool
+- In the separate RancorHunter/xtool checkout, run swift build -c release and add its .build/release directory to PATH.
 - xcrun simctl list devices available
 - xcrun simctl boot SIMULATOR-UDID
 - xcrun simctl bootstatus SIMULATOR-UDID -b
 - xtool dev run --simulator
 - xcrun simctl launch SIMULATOR-UDID com.preped.mobile
 
-The CI workflow performs the package tests, source/blueprint feasibility audit, macOS app-target compile, and xtool simulator install/launch smoke test. It uploads a simulator screenshot artifact. A successful simulator smoke test is not physical-device acceptance.
+The CI workflow builds xtool from the separate RancorHunter/xtool repository, then performs the package tests, source/blueprint feasibility audit, macOS app-target compile, and xtool simulator install/launch smoke test. It uploads a simulator screenshot artifact. A successful simulator smoke test is not physical-device acceptance.
 
 A physical iPhone run still requires a connected device and xtool's device-signing setup. No Apple credentials are stored in this repository or CI.
 
