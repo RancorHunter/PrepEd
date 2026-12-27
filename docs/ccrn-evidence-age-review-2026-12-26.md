@@ -88,7 +88,7 @@ The ledger was reconciled against the 600-question runtime bank at the reference
 | Year | Source title | Currency disposition | Verification basis | Questions |
 |---:|---|---|---|---|
 | 2006 | Comparison of Two Fluid-Management Strategies in Acute Lung Injury | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0092 |
-| 2009 | Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0209 |
+| 2009 | Clinical Practice Guidelines for the Diagnosis and Management of Intravascular Catheter-Related Infection | replaced_after_publisher_archived_status | direct_publisher_verification_2026-12-27 | CCRN-ADULT-0209 |
 | 2010 | ANA Principles for Nursing Documentation | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0504 |
 | 2012 | ANA Principles for Delegation | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0497, CCRN-ADULT-0598 |
 | 2012 | Blunt Cardiac Injury, Screening for: Practice Management Guideline | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0054 |
@@ -96,8 +96,8 @@ The ledger was reconciled against the 600-question runtime bank at the reference
 | 2013 | Intra-abdominal hypertension and the abdominal compartment syndrome: updated consensus definitions and clinical practice guidelines from the World Society of the Abdominal Compartment Syndrome | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0215, CCRN-ADULT-0248, CCRN-ADULT-0404, CCRN-ADULT-0469 |
 | 2013 | Surgical Wounds: Incision and Surgical Dehiscence Guideline | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0247 |
 | 2014 | Consensus Statement on the Definition and Diagnostic Criteria of Paroxysmal Sympathetic Hyperactivity | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0365 |
-| 2014 | Guidelines for the Treatment of Hypothyroidism | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0255 |
-| 2014 | Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0199 |
+| 2014 | Guidelines for the Treatment of Hypothyroidism | replaced_for_myxedema_coma_by_2026_joint_consensus | direct_publisher_verification_2026-12-27 | CCRN-ADULT-0255 |
+| 2014 | Guidelines for the Treatment of Hypothyroidism: Prepared by the American Thyroid Association Task Force on Thyroid Hormone Replacement | replaced_for_myxedema_coma_by_2026_joint_consensus | direct_publisher_verification_2026-12-27 | CCRN-ADULT-0199 |
 | 2014 | IDSA Practice Guidelines for Skin and Soft Tissue Infections | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0219, CCRN-ADULT-0246 |
 | 2014 | Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0210 |
 | 2014 | SAMHSA's Concept of Trauma and Guidance for a Trauma-Informed Approach | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0317 |
@@ -107,7 +107,7 @@ The ledger was reconciled against the 600-question runtime bank at the reference
 | 2015 | EXTRIP Workgroup: Methanol | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0394 |
 | 2015 | Health Literacy Universal Precautions Toolkit, 2nd Edition | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0320, CCRN-ADULT-0486, CCRN-ADULT-0523, CCRN-ADULT-0547 |
 | 2015 | Management Priorities in Salicylate Toxicity | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0428 |
-| 2016 | 2016 Guidelines for the Management of Thyroid Storm | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0254 |
+| 2016 | 2016 Guidelines for the Management of Thyroid Storm | replaced_by_2026_joint_thyroid_storm_consensus | direct_publisher_verification_2026-12-27 | CCRN-ADULT-0254 |
 | 2016 | Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0194 |
 | 2016 | Emergency Management of Acute Adrenal Insufficiency (Adrenal Crisis) in Adult Patients | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0155, CCRN-ADULT-0235 |
 | 2016 | Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0304 |
@@ -127,7 +127,7 @@ The ledger was reconciled against the 600-question runtime bank at the reference
 | 2018 | Society for Endocrinology Clinical Guidance: Inpatient Management of Cranial Diabetes Insipidus | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0154, CCRN-ADULT-0253 |
 | 2018 | Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection and Flowchart for Acute Cholangitis | retained_after_currency_review | direct_source_lookup_2026-12-26 | CCRN-ADULT-0183 |
 | 2019 | A Consensus Redefinition of Transfusion-Related Acute Lung Injury | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0102 |
-| 2019 | Diagnosis and Management of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America | retained_after_currency_review | prior_individual_source_audit | CCRN-ADULT-0095 |
+| 2019 | Diagnosis and Management of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline of the American Thoracic Society and Infectious Diseases Society of America | removed_as_redundant_for_0095_after_2026_updates | direct_publisher_verification_2026-12-27 | CCRN-ADULT-0095 |
 | 2019 | Diagnosis and Management of Guillain–Barré Syndrome in Ten Steps | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0378 |
 | 2019 | Evaluation and Management of Obesity Hypoventilation Syndrome: An Official American Thoracic Society Clinical Practice Guideline | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0410 |
 | 2019 | KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update | retained_after_currency_review | existing_question_level_tracker | CCRN-ADULT-0264 |
@@ -200,7 +200,7 @@ The 2026 ATS adult CAP guideline is now published and is the current ATS guideli
 
 ### Catheter-related bloodstream infection
 
-IDSA's publisher page now explicitly labels the 2009 intravascular catheter-related infection guideline ARCHIVED and states that it is being updated. It was removed from CCRN-ADULT-0209. The item now cites the KDOQI 2019 vascular-access update (published in 2020), which directly addresses hemodialysis CVC infection, cultures before empiric therapy, and individualized catheter management, plus current CDC dialysis bloodstream-infection prevention guidance. The question stem now specifies cultures from the catheter hub and dialysis circuit. Sources: https://www.idsociety.org/practice-guideline/iv-catheter/; https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf; https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html.
+IDSA's publisher page now explicitly labels the 2009 intravascular catheter-related infection guideline ARCHIVED and states that it is being updated. It was removed from CCRN-ADULT-0209. The item now cites the KDOQI 2019 vascular-access update (published in 2020), which directly addresses hemodialysis CVC infection, cultures before empiric therapy, and individualized catheter management, CDC dialysis-prevention guidance was also checked as context but was not cited as a treatment authority. The question stem now specifies cultures from the catheter hub and dialysis circuit. Sources: https://www.idsociety.org/practice-guideline/iv-catheter/; https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf; https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html.
 
 ### Thyroid emergencies
 
