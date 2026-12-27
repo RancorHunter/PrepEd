@@ -748,7 +748,7 @@ struct StudySessionView: View {
             accountID: account.account?.id,
             certificationID: certification.rawValue,
             mode: mode.rawValue,
-            questionIDs: questions.map(\\.id),
+            questionIDs: questions.map(\.id),
             optionOrderByQuestion: optionOrderByQuestion,
             currentIndex: currentIndex,
             selectedAnswer: selectedAnswer,
@@ -772,7 +772,7 @@ struct StudySessionView: View {
               snapshot.isValid(
                 certificationID: certification.rawValue,
                 accountID: account.account?.id,
-                availableQuestionIDs: Set(sourceQuestions.map(\\.id))
+                availableQuestionIDs: Set(sourceQuestions.map(\.id))
               ),
               let mode = StudyMode(rawValue: snapshot.mode) else {
             UserDefaults.standard.removeObject(forKey: activeSessionKey)
