@@ -759,4 +759,9 @@ private struct StudyAttempt: Codable {
 private struct SubjectPerformance: Codable {
     var attempts: Int
     var incorrect: Int
+
+    var accuracy: Double {
+        guard attempts > 0 else { return 0 }
+        return Double(attempts - incorrect) / Double(attempts)
+    }
 }
