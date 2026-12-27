@@ -48,7 +48,7 @@ Blueprint definitions and source metadata are maintained in data/fnp/blueprints/
 PrepEd currently has four certification views:
 - AANPCB FNP-C and ANCC FNP-BC share the FNP master bank but use separate mappings, eligibility, exam configuration, and progress namespaces.
 - AACN CMC uses its own 1,026-question bank and four blueprint domains.
-- Barkley Prep uses its own 550-question bank and 15 subject sections.
+- Barkley Prep uses its own 553-question bank across 13 source batches and 15 subject sections.
 
 The former 36-card placeholder catalog is not a supported product catalog and is removed from the learner UI. The subject browser presents real clickable subject sections, opens a separate detail screen, and requires an explicit Start action before questions begin.
 

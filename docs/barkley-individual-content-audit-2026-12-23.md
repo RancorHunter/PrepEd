@@ -1,3 +1,5 @@
+> **Historical snapshot:** This 2026-12-23 audit was recorded against the then-current `feat/barkley-prep-foundation` branch. It is superseded for current classification, metadata, and regression status by [`barkley-subject-classification-audit.md`](barkley-subject-classification-audit.md). Current production is `Unified-PrepEd-release`; the active audit branch is `audit/barkley-subject-classification`.
+
 # Barkley Prep — Individual Content Audit
 
 **Audit date:** 2026-12-23  
@@ -90,3 +92,11 @@ A prior CI run exposed a validator null-guard defect, stale subject-count assert
 **Audit status: closed.** All 553 questions have completed individual audit records; all 541 original source answer keys match; no exact normalized duplicate stems remain; no missing reference lists or unresolved audit findings remain.
 
 **Current content checkpoint:** 553 / 553 questions have individual ledger entries; 550 are marked `corrected_and_verified` and 3 new questions are individually verified without changes. The baseline CI and production-hosted browser regression passed for the 550-question inventory before this expansion. The three new questions are individually reviewed, but the 553-question CI/browser regression remains pending on the expansion branch; no production deployment has occurred.
+
+
+## Current follow-up status — 2026-12-26
+
+- Current bank remains **553 questions across 13 batches**, with IDs `BARKLEY-0001`–`BARKLEY-0553`.
+- The separate subject-classification/content-contamination pass documents 65 corrected records; see `docs/barkley-subject-classification-audit.md` for question IDs and exact changes.
+- Latest CI for audit branch commit `c4b7637671d3fdc7bd6345a29be7530ac5da0b9d` passed question-bank/reference/inventory/unit checks, accessibility audits, real-browser regression, cross-certification/storage-failure smoke tests, and production-hosted acceptance smoke tests. Two live-production wait/browser steps were skipped by workflow conditions.
+- The 553-question source inventory and batch/ID integrity are preserved. No merge or deployment was performed.

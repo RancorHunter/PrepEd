@@ -1,6 +1,8 @@
-# Barkley Prep — 550-question bank and integration
+# Barkley Prep — recovery history and current bank status
 
 ## Product identity
+
+**Current inventory (2026-12-26):** Barkley Prep has 553 questions in 13 JSON batches (`BARKLEY-0001`–`BARKLEY-0553`) on production branch `Unified-PrepEd-release`. The current subject-classification audit is maintained on `audit/barkley-subject-classification`; its 553-question inventory, source taxonomy, exam mappings, and audit register reconcile. The historical 550-question statements below describe the earlier recovery baseline, not the current bank.
 
 Barkley Prep is a standalone prep option in PrepEd's **Certification** dropdown. It is not AANPCB FNP-C, ANCC FNP-BC, or AACN CMC. The dropdown is the app's product selector; it does not imply that every option is the name of a formal credential.
 
@@ -12,8 +14,8 @@ AACN CMC is a separate product and remains in content/cmc/ with its own 1,025-qu
 - The consolidated Barkley working copy contains the original 541 questions plus nine supplemental questions (542–550), with no missing question numbers.
 - The latest Q1–150 and Q150–541 working copies were reconciled into one sequential 541-question bank; the unchanged original remains preserved as the source artifact.
 - Questions 1–100 had answer explanations in separate answer-key sections. Those explanations were attached to their corresponding questions in the standardized learner copy.
-- The 550-question structured bank is stored in data/barkley/batches/ as 12 JSON batches.
-- IDs are stable and sequential: BARKLEY-0001 through BARKLEY-0550.
+- The historical 550-question structured baseline was stored in data/barkley/batches/ as 12 JSON batches; the current bank has 553 questions across 13 batches.
+- IDs are stable and sequential: BARKLEY-0001 through BARKLEY-0553 in the current inventory; the earlier recovery baseline ended at BARKLEY-0550.
 
 ## Standardized question format
 
@@ -39,4 +41,4 @@ Questions retain draft status. The application makes the Barkley draft bank avai
 
 ## GitHub boundaries
 
-The isolated implementation branch is feat/barkley-prep-foundation, based on integration/unified-certifications. The branch adds Barkley as its own bank and selector entry while retaining AACN CMC as a separate entry. The original FNP and CMC source branches are not modified.
+The historical implementation branch was `feat/barkley-prep-foundation`, based on `integration/unified-certifications`. That branch is no longer the Render production source. The current production branch is `Unified-PrepEd-release`; the current audit work is isolated on `audit/barkley-subject-classification`. Barkley remains its own bank and selector entry, separate from AACN CMC. The original FNP and CMC source branches are not modified.

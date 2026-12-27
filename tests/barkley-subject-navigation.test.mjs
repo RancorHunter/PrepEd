@@ -40,8 +40,8 @@ test("Barkley subject navigation rejects invalid or inconsistent subject mapping
 
 test("Barkley hematology/immunology includes reclassified questions and new coverage", () => {
   const hematology = getBarkleySubjectQuestions(questions, "hematology-immunology");
-  assert.equal(hematology.length, 25);
-  for (const number of [265, 266, 267, 268, 269, 278, 409, 410, 419, 456, 481, 482, 483, 484, 485, 486]) {
+  assert.equal(hematology.length, 26);
+  for (const number of [265, 266, 267, 268, 269, 278, 409, 410, 419, 420, 456, 481, 482, 483, 484, 485, 486]) {
     assert.ok(hematology.some(question => question.number === number), "expected hematology question " + number);
   }
   for (const topic of ["Hemophilia A: initial evaluation", "Thrombotic thrombocytopenic purpura", "Disseminated intravascular coagulation", "Heparin-induced thrombocytopenia", "Febrile neutropenia", "Aplastic anemia and bone-marrow failure", "Hereditary spherocytosis", "Sickle cell disease: acute chest syndrome", "Integrated interpretation of CBC, reticulocytes, iron studies, and smear"]) {

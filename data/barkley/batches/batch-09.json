@@ -3,7 +3,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0401",
     "number": 401,
-    "topic": "Clarithromycin–simvastatin CYP3A4 interaction",
+    "topic": "Atopic dermatitis in a child",
     "stem": "A 9-year-old with a history of asthma develops an itchy, dry rash in the antecubital and popliteal fossae. There is no fever, drainage, or evidence of secondary infection. Which treatment is most appropriate?",
     "options": [
       {
@@ -29,7 +29,7 @@
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "An adult companion should not be the default interpreter for a complex medication discussion. Under Section 1557, reliance on an unqualified adult is limited to an emergency or a specific private request by the patient with a qualified interpreter also present to confirm the communication."
+          "whyIncorrect": "Systemic antibiotics are not indicated for uncomplicated atopic dermatitis without evidence of secondary bacterial infection."
         },
         {
           "optionId": "C",
@@ -41,20 +41,21 @@
         }
       ]
     },
-    "clinicalPearl": "Offer a qualified medical interpreter at no cost and address the patient directly. Under the 2024 Section 1557 rule, an unqualified adult companion may be used only in limited circumstances (e.g., a specific private request with a qualified interpreter also present to confirm, or an emergency when no qualified interpreter is immediately available). Minor children are not routine interpreters.",
+    "clinicalPearl": "Use regular fragrance-free emollients and gentle skin care; treat flares with an appropriately selected topical anti-inflammatory. Evaluate for infection when crusting, purulence, fever, or rapidly worsening lesions are present.",
     "references": [
       "American Academy of Pediatrics. Atopic Dermatitis: Update on Skin-Directed Management. Clinical Report. Pediatrics. 2025;155(6):e2025071812. https://doi.org/10.1542/peds.2025-071812",
-      "American Academy of Dermatology. Atopic Dermatitis Clinical Guidelines. https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis"
+      "American Academy of Dermatology. Atopic Dermatitis Clinical Guidelines. AAD first-ever pediatric atopic dermatitis guideline; publisher announcement April 7, 2026 (https://www.aad.org/news/aad-issues-first-pediatric-atopic-dermatitis-guidelines). https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis/pediatric-atopic-dermatitis"
     ],
     "taxonomy": {
-      "subjectId": "endocrine-metabolic",
-      "subtopic": "Clarithromycin–simvastatin CYP3A4 interaction",
-      "difficulty": "moderate"
+      "subjectId": "dermatology",
+      "subtopic": "Atopic dermatitis: skin-directed management",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize pediatric atopic dermatitis and select appropriate first-line skin-directed treatment."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "endocrine-metabolic"
+        "contentDomain": "dermatology"
       }
     },
     "reviewStatus": "draft"
@@ -103,7 +104,7 @@
     },
     "clinicalPearl": "Ask about triggers such as heat, sunlight, alcohol, spicy foods, and temperature changes. Persistent ocular symptoms warrant assessment for ocular rosacea.",
     "references": [
-      "American Academy of Dermatology. Rosacea: Diagnosis and Treatment. https://www.aad.org/public/diseases/rosacea"
+      "American Academy of Dermatology. Rosacea: Diagnosis and Treatment. AAD Rosacea: Overview; last updated April 3, 2024. https://www.aad.org/public/diseases/rosacea/what-is/overview"
     ],
     "taxonomy": {
       "subjectId": "dermatology",
@@ -122,7 +123,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0403",
     "number": 403,
-    "topic": "Acetaminophen hepatotoxicity in chronic liver disease",
+    "topic": "Superficial partial-thickness thermal burn",
     "stem": "A patient presents after spilling hot liquid on the forearm. The affected area is red, painful, and has developed blisters. Which burn classification best describes this injury?",
     "options": [
       {
@@ -162,18 +163,19 @@
     },
     "clinicalPearl": "Cool a thermal burn with cool running water for about 20 minutes when feasible, avoid ice, and assess burn depth, location, size, and associated injuries. Refer burns involving critical areas or meeting American Burn Association burn-center criteria.",
     "references": [
-      "American Burn Association. Burn Patient Referral Guidelines: burn depth and referral criteria. https://www.ameriburn.org/burn-care-team/resources/guidelines-for-burn-patient-referral",
+      "American Burn Association. Guidelines for Burn Patient Referral. Copyright 2022. Defines superficial partial-thickness burns as moist, red, blanching, blistered, and very painful. https://www.ameriburn.org/storyblok-asset/x/b7f8f5d4e8/one-page-guidelines-for-burn-patient-referral-1.pdf",
       "American Red Cross. Burns: Types, Symptoms and First Aid; cool running water for 5–20 minutes and avoid ice. https://www.redcross.org/take-a-class/resources/learn-first-aid/burns"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
-      "subtopic": "Acetaminophen hepatotoxicity in chronic liver disease",
-      "difficulty": "moderate"
+      "subjectId": "general-primary-care",
+      "subtopic": "Thermal burn depth classification and initial assessment",
+      "difficulty": "moderate",
+      "learningObjective": "Classify a thermal burn by depth using clinical appearance and symptoms."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft"
@@ -182,7 +184,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0404",
     "number": 404,
-    "topic": "Transition from booster seat to adult seat belt",
+    "topic": "Adult Rule of Nines: entire arm TBSA",
     "stem": "An adult sustains a burn involving the entire right arm. Using the adult Rule of Nines, what percentage of total body surface area (TBSA) is involved?",
     "options": [
       {
@@ -191,7 +193,7 @@
       },
       {
         "id": "B",
-        "text": "Baseline and periodic thyroid and liver tests, ECG monitoring, and chest imaging at baseline with prompt evaluation of pulmonary or visual symptoms"
+        "text": "9%"
       },
       {
         "id": "C",
@@ -199,41 +201,42 @@
       },
       {
         "id": "D",
-        "text": "27%"
+        "text": "36%"
       }
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "A child may transition only when the vehicle lap-and-shoulder belt fits properly: lap belt snug across the upper thighs, shoulder belt across the chest and shoulder, back against the seat, knees bending at the edge, and feet supported. This is often around 4 feet 9 inches, but fit—not height or age alone—determines readiness. At 4 feet 8 inches, this child may still need a booster.",
+      "correctAnswer": "The entire arm of an adult accounts for 9% of total body surface area: approximately 4.5% for the anterior surface and 4.5% for the posterior surface.",
       "distractors": [
         {
           "optionId": "A",
-          "whyIncorrect": "Approximately 4.5% represents one-half of an adult arm."
+          "whyIncorrect": "4.5% represents approximately one surface (anterior or posterior) of one adult arm, not the entire arm."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Monitoring only thyroid, hepatic, pulmonary and ocular status is imprecise: routine ECG surveillance is also important, and routine ophthalmologic testing is generally symptom-directed rather than universal."
+          "whyIncorrect": "18% is the allocation for one entire adult leg, not one arm."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "This is not the standard adult Rule of Nines allocation for one arm."
+          "whyIncorrect": "36% represents a much larger combined body region and is not the allocation for one arm."
         }
       ]
     },
-    "clinicalPearl": "Use the 5-step seat-belt fit test: back against seat, knees bend at seat edge, feet supported, lap belt across upper thighs, shoulder belt across chest/shoulder. Many children need a booster until approximately 4 feet 9 inches and age 8–12; this 4-foot-8-inch child should remain in a booster unless all fit criteria are met. Children under 13 should ride in the rear seat.",
+    "clinicalPearl": "The adult Rule of Nines assigns 9% TBSA to each entire arm, 18% to each entire leg, 18% to the anterior trunk, 18% to the posterior trunk, and 9% to the head and neck. Count partial-thickness and deeper burns, not simple erythema. Use the Lund–Browder chart for children.",
     "references": [
       "World Health Organization. Standards and Recommendations for Burns Care in Mass Casualty Incidents. 2024. Annex 2: Wallace Rule of Nines (adult upper limb 9%). https://www.ncbi.nlm.nih.gov/books/NBK609553/",
       "NSW Agency for Clinical Innovation. Burn Size: Total Body Surface Area. February 2026: each adult arm 9%; exclude simple erythema. https://aci.health.nsw.gov.au/networks/burn-injury/resources/patient-management/size-tbsa"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
-      "subtopic": "Transition from booster seat to adult seat belt",
-      "difficulty": "moderate"
+      "subjectId": "general-primary-care",
+      "subtopic": "Adult thermal burn assessment: Rule of Nines and TBSA estimation",
+      "difficulty": "moderate",
+      "learningObjective": "Estimate adult burn total body surface area using the Rule of Nines and distinguish whole-limb from partial-surface percentages."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft"
@@ -242,7 +245,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0405",
     "number": 405,
-    "topic": "Hypokalemia increases digoxin toxicity risk",
+    "topic": "Acute urticaria: first-line antihistamine treatment",
     "stem": "A 32-year-old develops raised, intensely itchy wheals on the trunk and arms. Individual lesions disappear within several hours, but new lesions appear elsewhere. There is no airway involvement or hypotension. What is the preferred initial pharmacologic treatment?",
     "options": [
       {
@@ -280,14 +283,15 @@
         }
       ]
     },
-    "clinicalPearl": "Collect the tape sample first thing in the morning before bathing, toileting or dressing, preferably on 3 consecutive mornings. Treat the child and household members/caregivers at the same time with an appropriate antihelminthic and repeat the dose after 2 weeks; emphasize hand hygiene, short nails and laundering to prevent reinfection.",
+    "clinicalPearl": "Acute urticaria causes transient pruritic wheals, with individual lesions usually resolving within 24 hours. Use a second-generation H1 antihistamine as first-line treatment. Assess urgently for anaphylaxis when hives occur with airway symptoms, hypotension, syncope, or significant gastrointestinal/respiratory involvement.",
     "references": [
       "Zuberbier T, et al. The International EAACI/GA²LEN/EuroGuiDerm/APAAACI Guideline for Urticaria. Allergy. 2022. Standard-dose second-generation H1 antihistamine is first-line. https://onlinelibrary.wiley.com/doi/10.1111/all.15090"
     ],
     "taxonomy": {
       "subjectId": "dermatology",
-      "subtopic": "Hypokalemia increases digoxin toxicity risk",
-      "difficulty": "moderate"
+      "subtopic": "Acute urticaria: transient pruritic wheals and second-generation H1 antihistamines",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize acute urticaria and select a second-generation H1 antihistamine as first-line pharmacologic treatment when uncomplicated."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -341,7 +345,8 @@
     },
     "clinicalPearl": "Cumulative incidence (risk) is new cases divided by the disease-free population at the start of the interval. Always report the follow-up period; incidence rate instead uses person-time.",
     "references": [
-      "CDC. Principles of Epidemiology in Public Health Practice, Lesson 3: Incidence Proportion or Risk. New cases during the interval divided by the initially disease-free population. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html"
+      "CDC. Incidence. National Center for Health Statistics, Health, United States. Last reviewed 12 August 2022; defines incidence as new cases arising during a specified period, with the population at risk as the denominator. https://www.cdc.gov/nchs/hus/sources-definitions/incidence.htm",
+      "Jackson BR, Griffin PM. Describing Epidemiologic Data. In: CDC Field Epidemiology Manual, Chapter 6. Published August 8, 2024. https://www.cdc.gov/field-epi-manual/php/chapters/describing-epidemiologic-data.html"
     ],
     "taxonomy": {
       "subjectId": "respiratory-infectious",
@@ -400,8 +405,8 @@
     },
     "clinicalPearl": "Point prevalence is existing cases divided by the total population at a specified time. It is influenced by both incidence and disease duration.",
     "references": [
-      "CDC. Epidemiology Glossary: Point Prevalence. Number/proportion of existing cases at a specified point in time. https://www.cdc.gov/reproductive-health/glossary/",
-      "CDC. Principles of Epidemiology in Public Health Practice, Lesson 3: prevalence measures. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section2.html"
+      "CDC. Epidemiology Glossary. Published May 15, 2024. Current online glossary defines prevalence measures as the number or proportion of existing cases in a population; point prevalence is measured at a specified time. https://www.cdc.gov/reproductive-health/glossary/index.html",
+      "Jackson BR, Griffin PM. Describing Epidemiologic Data. In: CDC Field Epidemiology Manual, Chapter 6. Published August 8, 2024. https://www.cdc.gov/field-epi-manual/php/chapters/describing-epidemiologic-data.html"
     ],
     "taxonomy": {
       "subjectId": "professional-role-evidence",
@@ -420,7 +425,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0408",
     "number": 408,
-    "topic": "Positive predictive value",
+    "topic": "Allergic conjunctivitis",
     "stem": "A patient reports bilateral eye redness, intense itching, and watery discharge every spring. Symptoms worsen after outdoor exposure. What is the most likely diagnosis?",
     "options": [
       {
@@ -460,13 +465,13 @@
     },
     "clinicalPearl": "First-line management includes allergen avoidance, cool compresses, and topical antihistamine/mast-cell stabilizer drops when needed. Persistent symptoms or visual changes require reassessment.",
     "references": [
-      "American Academy of Ophthalmology. Conjunctivitis Preferred Practice Pattern. https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp",
       "American College of Allergy, Asthma & Immunology. Eye Allergy: Symptoms, triggers and treatment. https://acaai.org/allergies/allergic-conditions/eye-allergy/"
     ],
     "taxonomy": {
       "subjectId": "eyes-ears-nose-throat",
-      "subtopic": "Positive predictive value",
-      "difficulty": "moderate"
+      "subtopic": "Allergic conjunctivitis: seasonal bilateral itching and watery discharge",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize seasonal bilateral itching and watery discharge as features of allergic conjunctivitis and distinguish it from infectious or urgent ocular conditions."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -520,13 +525,14 @@
     },
     "clinicalPearl": "Families should have a written fever plan and seek urgent care for a temperature at or above the threshold specified by their hematology team (commonly 38.5°C/101.3°F). Do not delay emergency evaluation while attempting home antipyretic treatment.",
     "references": [
-      "National Heart, Lung, and Blood Institute. Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014. https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease",
-      "CDC. Sickle Cell Disease: Complications and Acute Care. https://www.cdc.gov/sickle-cell/about/index.html"
+      "CDC. Complications of Sickle Cell Disease: Fever. Published 15 May 2024; last updated 14 May 2024 and reviewed 15 May 2024. Fever ≥101.3°F (38.5°C) in a child with SCD requires emergency department/hospital evaluation. https://www.cdc.gov/sickle-cell/complications/fever.html",
+      "National Heart, Lung, and Blood Institute. Evidence-Based Management of Sickle Cell Disease: Expert Panel Report, 2014. https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
     ],
     "taxonomy": {
       "subjectId": "hematology-immunology",
-      "subtopic": "Number needed to treat from absolute risk reduction",
-      "difficulty": "moderate"
+      "subtopic": "Sickle cell disease: fever and risk of invasive bacterial infection",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize fever in a child with sickle cell disease as an urgent risk for invasive bacterial infection and arrange immediate emergency evaluation."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -580,13 +586,13 @@
     },
     "clinicalPearl": "Suspected childhood leukemia requires urgent referral to pediatric hematology/oncology. Do not delay evaluation by treating presumed nutritional anemia without investigating concerning features.",
     "references": [
-      "National Cancer Institute. Childhood Acute Lymphoblastic Leukemia Treatment (PDQ). https://www.cancer.gov/types/leukemia/hp/child-all-treatment-pdq",
-      "American Cancer Society. Signs and Symptoms of Childhood Leukemia. https://www.cancer.org/cancer/types/leukemia-in-children/detection-diagnosis-staging/signs-symptoms.html"
+      "American Cancer Society. Signs and Symptoms of Childhood Leukemia. Last revised July 22, 2025. https://www.cancer.org/cancer/types/leukemia-in-children/detection-diagnosis-staging/signs-and-symptoms.html"
     ],
     "taxonomy": {
       "subjectId": "hematology-immunology",
-      "subtopic": "OARS motivational interviewing framework",
-      "difficulty": "moderate"
+      "subtopic": "Childhood leukemia: initial CBC and peripheral smear",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize concerning features of childhood leukemia and identify CBC with differential and peripheral smear as initial diagnostic evaluation."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -600,7 +606,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0411",
     "number": 411,
-    "topic": "Antiretroviral therapy",
+    "topic": "Antiretroviral therapy initiation in HIV",
     "stem": "A newly diagnosed patient with HIV asks when antiretroviral therapy should begin. The patient's CD4 count is 620 cells/mm³, and the patient feels well. What is the best recommendation?",
     "options": [
       {
@@ -640,14 +646,15 @@
     },
     "clinicalPearl": "Review baseline viral load, CD4 count, resistance testing, hepatitis status, renal and hepatic function, drug interactions, and patient preferences. Discuss adherence and the benefits of sustained viral suppression.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
-      "subtopic": "Antiretroviral therapy",
-      "difficulty": "moderate"
+      "subjectId": "respiratory-infectious",
+      "subtopic": "Antiretroviral therapy initiation in HIV",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for antiretroviral therapy initiation in hiv."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft",
@@ -660,8 +667,8 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0412",
     "number": 412,
-    "topic": "TMP-SMX",
-    "stem": "A patient with HIV has a CD4 count of 145 cells/mm³ and is not taking opportunistic infection prophylaxis. Which medication is generally recommended to prevent Pneumocystis jirovecii pneumonia (PJP)?",
+    "topic": "Pneumocystis jirovecii pneumonia prophylaxis in HIV",
+    "stem": "A patient with HIV who has not yet started antiretroviral therapy (ART) has a CD4 count of 145 cells/mm³ and is not taking opportunistic infection prophylaxis. Which medication is generally recommended to prevent Pneumocystis jirovecii pneumonia (PJP)?",
     "options": [
       {
         "id": "A",
@@ -682,7 +689,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "TMP-SMX is the preferred prophylactic medication for most patients with HIV who meet PJP prophylaxis criteria, including those with CD4 counts below 200 cells/mm³.",
+      "correctAnswer": "For people with HIV who are not on ART or are initiating ART, NIH recommends primary PJP prophylaxis when CD4 is below 200 cells/mm³. Trimethoprim-sulfamethoxazole (TMP-SMX) is the preferred agent for most patients. For patients already on ART, prophylaxis criteria also consider viral load and CD4 trajectory.",
       "distractors": [
         {
           "optionId": "A",
@@ -698,22 +705,23 @@
         }
       ]
     },
-    "clinicalPearl": "Review the current HIV opportunistic infection guideline for prophylaxis initiation and discontinuation criteria. Consider G6PD status, renal function, allergies, and alternative agents when TMP-SMX cannot be used.",
+    "clinicalPearl": "Use current NIH criteria rather than a single CD4 cutoff for every patient: people not on ART or starting ART with CD4 <200 cells/mm³ should receive prophylaxis; for people on ART, consider prophylaxis at CD4 100–200 with detectable HIV RNA or CD4 <100 regardless of viral load. TMP-SMX is preferred; assess allergies, renal function, and G6PD before alternatives.",
     "taxonomy": {
-      "subjectId": "preventive-health",
-      "subtopic": "TMP-SMX",
-      "difficulty": "moderate"
+      "subjectId": "respiratory-infectious",
+      "subtopic": "HIV opportunistic infection prevention: TMP-SMX prophylaxis for PJP",
+      "difficulty": "moderate",
+      "learningObjective": "Identify TMP-SMX as preferred PJP prophylaxis for an eligible person with HIV and a CD4 count below 200 cells/mm³ who is not yet on ART or is initiating ART."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "preventive-health"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft",
     "references": [
-      "NIH. Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents With HIV: Pneumocystis Pneumonia. CD4 <200 when not on ART/starting ART; TMP-SMX preferred. https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis",
-      "NIH. Table: Antimicrobial Prophylaxis to Prevent First Episode of Opportunistic Infection. https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/prophylaxis-prevent-first-episode"
+      "NIH. Pneumocystis Pneumonia: Adult and Adolescent OIs. Updated May 27, 2026; reviewed May 27, 2026. Primary prophylaxis is indicated for people with HIV not on ART or starting ART with CD4 <200 cells/mm³; TMP-SMX is preferred. https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis",
+      "NIH. Table: Antimicrobial Prophylaxis to Prevent First Episode of Opportunistic Infection. Updated May 27, 2026; reviewed November 18, 2026. Confirms PCP prophylaxis indications and preferred TMP-SMX regimens. https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/prophylaxis-prevent-first-episode?view=brief"
     ]
   },
   {
@@ -772,14 +780,15 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Sexually Transmitted Infections Treatment Guidelines: Genital Herpes. Lesion-based HSV NAAT/PCR is the most sensitive test; HSV IgM is not recommended. https://www.cdc.gov/std/treatment-guidelines/herpes.htm"
+      "CDC. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports. 2021;70(4):1–187. Published 23 July 2021. https://www.cdc.gov/std/treatment-guidelines/",
+      "CDC. Genital Herpes. Current CDC online guidance; lesion-based HSV NAAT/PCR is the most sensitive test for active lesions; HSV IgM is not recommended. CDC Sexually Transmitted Infections Treatment Guidelines, 2021; underlying guideline published July 23, 2021; CDC guideline landing page last reviewed June 13, 2023. https://www.cdc.gov/std/treatment-guidelines/herpes.htm"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0414",
     "number": 414,
-    "topic": "HPV types 6 and 11 cause the majority of anogenital",
+    "topic": "HPV types 6 and 11 cause most anogenital warts",
     "stem": "A patient asks which human papillomavirus (HPV) types are responsible for most cases of external genital warts. Which response is correct?",
     "options": [
       {
@@ -820,8 +829,9 @@
     "clinicalPearl": "HPV vaccination prevents infection from several important oncogenic and wart-associated HPV types. Vaccination does not treat existing warts or established HPV infection.",
     "taxonomy": {
       "subjectId": "general-primary-care",
-      "subtopic": "HPV types 6 and 11 cause the majority of anogenital",
-      "difficulty": "moderate"
+      "subtopic": "Low-risk HPV genotypes 6 and 11: anogenital warts",
+      "difficulty": "moderate",
+      "learningObjective": "Identify HPV types 6 and 11 as the cause of most anogenital warts."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -831,8 +841,9 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Sexually Transmitted Infections Treatment Guidelines: Anogenital Warts. Approximately 90% are caused by nononcogenic HPV types 6 or 11. https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
-      "CDC. HPV Vaccination Recommendations. https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html"
+      "CDC. Sexually Transmitted Infections Treatment Guidelines, 2021. MMWR Recommendations and Reports. 2021;70(4):1–187. Published 23 July 2021. https://www.cdc.gov/std/treatment-guidelines/",
+      "CDC. Anogenital Warts. Current CDC online guidance; approximately 90% of anogenital warts are caused by nononcogenic HPV types 6 or 11. CDC Sexually Transmitted Infections Treatment Guidelines, 2021; underlying guideline published July 23, 2021; CDC guideline landing page last reviewed June 13, 2023. https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
+      "CDC. HPV Vaccination Recommendations. CDC HPV vaccination considerations; published July 9, 2024. https://www.cdc.gov/hpv/hcp/vaccination-considerations/"
     ]
   },
   {
@@ -891,15 +902,15 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Clinical Features of Chickenpox (Varicella): generalized pruritic rash with lesions in different stages at the same time. https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html",
-      "CDC. Clinical Guidance for People at Risk for Severe Varicella: antiviral treatment and infection-control recommendations. https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html"
+      "CDC. Clinical Features of Chickenpox (Varicella). Page dated 5 June 2024; lesions progress rapidly from macules to papules to vesicles before crusting, with lesions in different stages present simultaneously. https://www.cdc.gov/chickenpox/hcp/clinical-signs/index.html",
+      "CDC. Clinical Guidance for People at Risk for Severe Varicella: antiviral treatment and infection-control recommendations. published April 24, 2024. https://www.cdc.gov/chickenpox/hcp/clinical-guidance/index.html"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0416",
     "number": 416,
-    "topic": "Doxycycline",
+    "topic": "Rocky Mountain spotted fever: prompt doxycycline",
     "stem": "A 38-year-old presents with fever, severe headache, myalgia, and a rash involving the wrists and ankles after a recent tick exposure. Rocky Mountain spotted fever is suspected. What is the most appropriate treatment?",
     "options": [
       {
@@ -939,14 +950,15 @@
     },
     "clinicalPearl": "Early symptoms are nonspecific, and the classic rash may be absent initially. Treatment should be based on clinical suspicion and exposure history rather than waiting for confirmatory testing.",
     "taxonomy": {
-      "subjectId": "neurology-psychiatry",
-      "subtopic": "Doxycycline",
-      "difficulty": "moderate"
+      "subjectId": "respiratory-infectious",
+      "subtopic": "Rocky Mountain spotted fever: prompt doxycycline",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for rocky mountain spotted fever: prompt doxycycline."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "neurology-psychiatry"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft",
@@ -959,7 +971,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0417",
     "number": 417,
-    "topic": "Ritonavir strongly inhibits CYP3A and",
+    "topic": "Nirmatrelvir-ritonavir and CYP3A drug interactions",
     "stem": "A 67-year-old with symptomatic COVID-19 is at increased risk of progression to severe disease. The patient takes several chronic medications, including a statin and an anticoagulant. Which oral antiviral requires careful medication-interaction review because it contains a potent CYP3A inhibitor?",
     "options": [
       {
@@ -1000,8 +1012,9 @@
     "clinicalPearl": "Nirmatrelvir-ritonavir must be started within the recommended early treatment window, generally within five days of symptom onset. Assess renal function, hepatic considerations, contraindications, and drug interactions. Do not discontinue important medications without an appropriate plan.",
     "taxonomy": {
       "subjectId": "respiratory-infectious",
-      "subtopic": "Ritonavir strongly inhibits CYP3A and",
-      "difficulty": "moderate"
+      "subtopic": "COVID-19 antiviral therapy: ritonavir CYP3A inhibition and medication interactions",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize ritonavir as a potent CYP3A inhibitor and identify the need for medication-interaction review before nirmatrelvir-ritonavir."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -1011,15 +1024,14 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "FDA. Paxlovid Prescribing Information, revised February 2026: ritonavir is a CYP3A inhibitor; start within 5 days; contraindications and major drug interactions. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217188s016lbl.pdf",
-      "NIH. COVID-19 Treatment Guidelines: nirmatrelvir/ritonavir, interaction management and alternatives. https://www.covid19treatmentguidelines.nih.gov/"
+      "U.S. Food and Drug Administration. PAXLOVID (nirmatrelvir tablets; ritonavir tablets) Prescribing Information. Revised February 2026; ritonavir is a strong CYP3A inhibitor and the label lists contraindicated and clinically significant interactions, including simvastatin/lovastatin and several anticoagulants. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/217188s016lbl.pdf"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0418",
     "number": 418,
-    "topic": "St",
+    "topic": "St. John's wort interaction with hormonal contraception",
     "stem": "A 29-year-old taking combined oral contraceptives reports starting St. John's wort for low mood. Which concern should the NP discuss?",
     "options": [
       {
@@ -1060,8 +1072,9 @@
     "clinicalPearl": "Ask specifically about herbal products and supplements during medication reconciliation. Discuss reliable alternative contraception or a different treatment for mood symptoms when clinically appropriate.",
     "taxonomy": {
       "subjectId": "womens-health-pregnancy",
-      "subtopic": "St",
-      "difficulty": "moderate"
+      "subtopic": "Herbal supplement interaction: St. John's wort reduces hormonal contraceptive effectiveness",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize enzyme induction by St. John's wort as a cause of reduced hormonal contraceptive exposure and contraceptive failure risk."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -1071,8 +1084,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024: St. John's wort may decrease hormonal contraceptive effectiveness through enzyme induction. https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html",
-      "NHS Specialist Pharmacy Service. Using contraception with enzyme-inducing medicines: backup or alternative contraception and post-exposure precautions. https://www.sps.nhs.uk/articles/using-contraception-with-enzyme-inducing-medicines/"
+      "CDC. U.S. Medical Eligibility Criteria for Contraceptive Use, 2024: St. John's wort may decrease hormonal contraceptive effectiveness through enzyme induction. https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html"
     ]
   },
   {
@@ -1131,16 +1143,17 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "DailyMed. Warfarin Sodium Prescribing Information: garlic and Ginkgo biloba are associated with increased warfarin effect; monitor INR when botanicals are started/stopped. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36a919ce-7a21-40c0-9af5-2299bf2b1f97",
-      "NCCIH. Ginkgo: Usefulness and Safety—may increase bleeding risk with warfarin. https://www.nccih.nih.gov/health/ginkgo/index.html",
-      "NIH Office of Dietary Supplements. Omega-3 Fatty Acids Fact Sheet: usual fish-oil doses generally do not significantly affect warfarin anticoagulation; high-dose EPA nuance. https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
+      "DailyMed. Warfarin Sodium Prescribing Information. Current label section 7.5, SPL updated 9 November 2026; states some botanicals such as garlic and Ginkgo biloba may cause bleeding events and recommends more frequent INR monitoring when starting or stopping botanicals. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73b8e5ab-86f8-44f8-b290-346acb81c9ae",
+      "National Center for Complementary and Integrative Health. Garlic: Usefulness and Safety. Last updated February 2025. Garlic supplements may increase bleeding risk, especially with anticoagulants. https://www.nccih.nih.gov/health/garlic",
+      "National Center for Complementary and Integrative Health. Ginkgo: Usefulness and Safety. Last updated February 2025. Ginkgo may increase bleeding risk in people taking warfarin. https://www.nccih.nih.gov/health/ginkgo/index.html",
+      "NIH Office of Dietary Supplements. Omega-3 Fatty Acids Fact Sheet for Health Professionals. Updated 22 August 2025; high-dose EPA/DHA may increase bleeding time, while usual doses generally do not significantly affect warfarin anticoagulation. https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0420",
     "number": 420,
-    "topic": "TMP-SMX",
+    "topic": "Trimethoprim-sulfamethoxazole interaction with warfarin",
     "stem": "A 72-year-old taking stable warfarin therapy is prescribed trimethoprim-sulfamethoxazole for a urinary tract infection. Which complication is most important to anticipate?",
     "options": [
       {
@@ -1180,20 +1193,21 @@
     },
     "clinicalPearl": "If TMP-SMX is necessary, coordinate closer INR monitoring and consider an alternative antibiotic when clinically appropriate. Counsel the patient to report unusual bruising, bleeding, black stools, or hematuria.",
     "taxonomy": {
-      "subjectId": "respiratory-infectious",
-      "subtopic": "TMP-SMX",
-      "difficulty": "moderate"
+      "subjectId": "hematology-immunology",
+      "subtopic": "Antibiotic–anticoagulant interaction: TMP-SMX increases warfarin effect and INR",
+      "difficulty": "moderate",
+      "learningObjective": "Anticipate increased INR and bleeding risk when TMP-SMX is prescribed to a patient taking warfarin and arrange closer monitoring or an alternative when appropriate."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "respiratory-infectious"
+        "contentDomain": "hematology-immunology"
       }
     },
     "reviewStatus": "draft",
     "references": [
-      "DailyMed. Sulfamethoxazole/Trimethoprim Prescribing Information: may prolong prothrombin time with warfarin; reassess PT/INR. https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0e73842-6002-43c2-97fc-0cadc1bf6346",
-      "DailyMed. Warfarin Sodium Prescribing Information: more frequent INR monitoring when starting/stopping antibiotics and CYP2C9 inhibitors. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4cf3107-5646-4b91-8aae-94548e4409ef"
+      "DailyMed. Sulfamethoxazole/Trimethoprim Prescribing Information: may prolong prothrombin time with warfarin; reassess PT/INR. DailyMed sulfamethoxazole/trimethoprim SPL; effective April 2, 2026. https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0e73842-6002-43c2-97fc-0cadc1bf6346",
+      "DailyMed. Warfarin Sodium Prescribing Information: more frequent INR monitoring when starting/stopping antibiotics and CYP2C9 inhibitors. DailyMed warfarin sodium SPL; effective June 29, 2026. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4cf3107-5646-4b91-8aae-94548e4409ef"
     ]
   },
   {
@@ -1252,15 +1266,15 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "DailyMed. Clarithromycin Prescribing Information: strong CYP3A4 inhibition; concomitant simvastatin/lovastatin is contraindicated due to increased exposure and rhabdomyolysis risk. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dea5bd78-7f93-4bc4-a2e4-1b021f5fe098",
-      "DailyMed. Simvastatin Prescribing Information: avoid strong CYP3A4 inhibitors including clarithromycin. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f2f3e2a-7c6d-4a8f-9f6d-6b7b2f7f5d22"
+      "DailyMed. Clarithromycin Prescribing Information: strong CYP3A4 inhibition; concomitant simvastatin/lovastatin is contraindicated due to increased exposure and rhabdomyolysis risk. DailyMed clarithromycin extended-release SPL; effective December 9, 2026. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dea5bd78-7f93-4bc4-a2e4-1b021f5fe098",
+      "DailyMed. Simvastatin Prescribing Information: avoid strong CYP3A4 inhibitors including clarithromycin. DailyMed simvastatin SPL; label updated March 26, 2026. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4cc35f5f-2d3e-dedd-e063-6294a90a5cbe"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0422",
     "number": 422,
-    "topic": "Systemic fluoroquinolones carry important warnings for",
+    "topic": "Fluoroquinolone safety and restricted use",
     "stem": "A 58-year-old with uncomplicated sinus symptoms asks for ciprofloxacin because it helped during a previous illness. Which counseling point best reflects the safety concerns associated with fluoroquinolones?",
     "options": [
       {
@@ -1300,20 +1314,21 @@
     },
     "clinicalPearl": "Use fluoroquinolones only when the expected benefit outweighs the risks and the indication supports their use. Counsel patients to stop the medication and seek medical advice for new tendon pain, neuropathic symptoms, or serious neurologic effects.",
     "taxonomy": {
-      "subjectId": "preventive-health",
-      "subtopic": "Systemic fluoroquinolones carry important warnings for",
-      "difficulty": "moderate"
+      "subjectId": "general-primary-care",
+      "subtopic": "Fluoroquinolone safety and restricted use",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for fluoroquinolone safety and restricted use."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "preventive-health"
+        "contentDomain": "general-primary-care"
       }
     },
     "reviewStatus": "draft",
     "references": [
-      "FDA. Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics due to disabling side effects involving tendons, muscles, joints, nerves and CNS. https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics-due-disabling-side-effects",
-      "FDA. Fluoroquinolone labels: reserve for acute bacterial sinusitis when no alternative treatment options exist. https://www.fda.gov/drugs/information-drug-class/fluoroquinolone-antimicrobial-drugs"
+      "U.S. Food and Drug Administration. Drug Safety Communication: FDA Updates Warnings for Oral and Injectable Fluoroquinolone Antibiotics Due to Disabling Side Effects. July 26, 2016. https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics-due-disabling-side-effects",
+      "U.S. Food and Drug Administration. Drug Safety Communication: FDA Reinforces Safety Information About Serious Low Blood Sugar Levels and Mental Health Side Effects With Fluoroquinolone Antibiotics; Requires Label Changes. July 10, 2018. https://www.fda.gov/Drugs/DrugSafety/ucm611032.htm"
     ]
   },
   {
@@ -1372,8 +1387,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "AASLD. Palliative Care and Symptom-Based Management in Decompensated Cirrhosis: acetaminophen up to 2 g/day is generally safe and preferred over systemic NSAIDs. https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32378",
-      "AASLD. Pain Management in Patients With Cirrhosis. https://aasldpubs.onlinelibrary.wiley.com/doi/full/10.1002/hep.32198"
+      "AASLD Practice Guidance: Palliative Care and Symptom-Based Management in Decompensated Cirrhosis. First published February 1, 2022; acetaminophen up to 2 g/day is generally safe and preferred over systemic NSAIDs. https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.32378",
+      "Rakoski M, et al. Pain Management in Patients With Cirrhosis. Clinical Liver Disease. First published July 26, 2018; 11(6):135–140. Correct DOI: 10.1002/cld.711. https://aasldpubs.onlinelibrary.wiley.com/doi/full/10.1002/cld.711"
     ]
   },
   {
@@ -1433,14 +1448,14 @@
     "reviewStatus": "draft",
     "references": [
       "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation. Table 24: amiodarone monitoring schedule. https://www.jacc.org/doi/full/10.1016/j.jacc.2023.08.017",
-      "DailyMed. Amiodarone Hydrochloride Prescribing Information: pulmonary, hepatic, thyroid and ocular toxicity warnings. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b6f8e16-5e5d-4c3e-a9d7-2f5e0a6a8c34"
+      "DailyMed. Amiodarone Hydrochloride Prescribing Information: pulmonary, hepatic, thyroid and ocular toxicity warnings. DailyMed amiodarone hydrochloride SPL; label updated March 11, 2026. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=7ccd3733-c3af-4a11-8500-0f99194c1472"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0425",
     "number": 425,
-    "topic": "Hypokalemia increases digoxin binding to the",
+    "topic": "Hypokalemia increases digoxin toxicity risk",
     "stem": "A 78-year-old taking digoxin for heart failure reports nausea, poor appetite, confusion, and yellow-green visual disturbances. Which additional finding would increase concern for digoxin toxicity?",
     "options": [
       {
@@ -1481,8 +1496,9 @@
     "clinicalPearl": "Assess renal function, potassium, magnesium, medication interactions, ECG findings, and serum digoxin concentration when toxicity is suspected. A serum level must be interpreted in relation to the timing of the last dose.",
     "taxonomy": {
       "subjectId": "cardiovascular",
-      "subtopic": "Hypokalemia increases digoxin binding to the",
-      "difficulty": "moderate"
+      "subtopic": "Digoxin pharmacology: hypokalemia increases myocardial sensitivity to digoxin",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize hypokalemia as a factor that increases susceptibility to digoxin toxicity."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -1492,14 +1508,14 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "DailyMed. Digoxin Prescribing Information: hypokalemia/hypomagnesemia increase toxicity risk; obtain serum concentrations just before next dose or at least 6 hours after last dose. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfac7f13-28be-423d-9389-9089da29da17"
+      "DailyMed. Digoxin Prescribing Information: hypokalemia/hypomagnesemia increase toxicity risk; obtain serum concentrations just before next dose or at least 6 hours after last dose. DailyMed digoxin SPL; effective January 13, 2026. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfac7f13-28be-423d-9389-9089da29da17"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0426",
     "number": 426,
-    "topic": "Incidence measures new cases developing in an at-risk",
+    "topic": "Incidence rate: new cases per person-time",
     "stem": "A cohort study follows 2,000 adults who are free of a chronic disease at baseline. During follow-up, 40 new cases occur over 1,900 person-years of observation. What is the incidence rate per 1,000 person-years?",
     "options": [
       {
@@ -1540,8 +1556,9 @@
     "clinicalPearl": "Incidence rate uses person-time in the denominator and is expressed as cases per person-time. Cumulative incidence uses the number of people initially at risk and is expressed as a proportion over a specified interval.",
     "taxonomy": {
       "subjectId": "professional-role-evidence",
-      "subtopic": "Incidence measures new cases developing in an at-risk",
-      "difficulty": "moderate"
+      "subtopic": "Epidemiology: incidence rate calculated using person-years at risk",
+      "difficulty": "moderate",
+      "learningObjective": "Calculate an incidence rate using the number of new cases divided by total person-time at risk."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -1551,7 +1568,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Principles of Epidemiology in Public Health Practice, Third Edition: Lesson 3, Measures of Risk. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
+      "Jackson BR, Griffin PM. Describing Epidemiologic Data. In: CDC Field Epidemiology Manual, Chapter 6. Published August 8, 2024. https://www.cdc.gov/field-epi-manual/php/chapters/describing-epidemiologic-data.html"
     ]
   },
   {
@@ -1610,7 +1627,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Principles of Epidemiology in Public Health Practice, Third Edition: Lesson 3, Measures of Risk. https://www.cdc.gov/csels/dsepd/ss1978/lesson3/section2.html"
+      "Jackson BR, Griffin PM. Describing Epidemiologic Data. In: CDC Field Epidemiology Manual, Chapter 6. Published August 8, 2024. https://www.cdc.gov/field-epi-manual/php/chapters/describing-epidemiologic-data.html"
     ]
   },
   {
@@ -1669,7 +1686,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Principles of Epidemiology in Public Health Practice, Lesson 3: positive predictive value is true positives divided by all positive test results. https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson3/section6.html"
+      "Merck Manual Professional Edition. Understanding Medical Tests and Test Results. Full review and last update April 2026. Defines positive predictive value as the proportion of positive test results that truly have disease and explains prevalence dependence. https://www.merckmanuals.com/professional/special-subjects/clinical-decision-making/understanding-medical-tests-and-test-results"
     ]
   },
   {
@@ -1728,7 +1745,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "Cochrane Handbook for Systematic Reviews of Interventions, Chapter 15: NNT is derived from absolute risk difference and should be interpreted over a specified time frame. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15"
+      "Schünemann HJ, Vist GE, Higgins JP, et al. Chapter 15: Interpreting Results and Drawing Conclusions. Cochrane Handbook for Systematic Reviews of Interventions, version 6.5.1. Cochrane; 2026. Last updated November 2026. Covers absolute effects and number needed to treat. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15"
     ]
   },
   {
@@ -1787,14 +1804,14 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "SAMHSA. TIP 35: Enhancing Motivation for Change in Substance Use Disorder Treatment. OARS: open questions, affirmations, reflective listening, summaries. https://library.samhsa.gov/sites/default/files/tip-35-pep19-02-01-003.pdf"
+      "SAMHSA. TIP 35: Enhancing Motivation for Change in Substance Use Disorder Treatment. Publication date October 2019 (PEP19-02-01-003); SAMHSA resource page last updated March 10, 2026. OARS: open questions, affirmations, reflective listening, summaries. https://library.samhsa.gov/sites/default/files/tip-35-pep19-02-01-003.pdf (publisher record: https://library.samhsa.gov/product/tip-35-enhancing-motivation-change-substance-use-disorder-treatment/pep19-02-01-003)"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0431",
     "number": 431,
-    "topic": "qualified medical interpreter",
+    "topic": "Qualified medical interpreter use",
     "stem": "A patient with limited English proficiency presents for a complex medication discussion. The patient's adult child offers to interpret. What is the best approach?",
     "options": [
       {
@@ -1834,27 +1851,28 @@
     },
     "clinicalPearl": "Address the patient directly, use short sentences, pause for interpretation, and confirm understanding with teach-back. Document interpreter use according to organizational policy.",
     "taxonomy": {
-      "subjectId": "pediatrics-development",
-      "subtopic": "qualified medical interpreter",
-      "difficulty": "moderate"
+      "subjectId": "professional-role-evidence",
+      "subtopic": "Qualified medical interpreter use",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for qualified medical interpreter use."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "pediatrics-development"
+        "contentDomain": "professional-role-evidence"
       }
     },
     "reviewStatus": "draft",
     "references": [
       "HHS Office for Civil Rights. Section 1557 Final Rule: Language Access Provisions. Qualified interpreter requirements and limited exceptions for unqualified adult companions/minors. 2024. https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf",
-      "45 CFR §92.201. Meaningful access for individuals with limited English proficiency. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/section-92.201"
+      "45 CFR §92.201. Meaningful access for individuals with limited English proficiency. eCFR current through December 22, 2026. https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92/section-92.201"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0432",
     "number": 432,
-    "topic": "Teach-back asks patients to explain information in",
+    "topic": "Teach-back communication technique",
     "stem": "An NP explains a new medication regimen and asks the patient to describe in their own words how they will take each medication at home. Which communication technique is being used?",
     "options": [
       {
@@ -1895,8 +1913,9 @@
     "clinicalPearl": "Frame teach-back as a test of the clinician's explanation, not the patient's intelligence. For example: \"I want to make sure I explained this clearly. How will you take this medicine when you get home?\"",
     "taxonomy": {
       "subjectId": "professional-role-evidence",
-      "subtopic": "Teach-back asks patients to explain information in",
-      "difficulty": "moderate"
+      "subtopic": "Patient education: teach-back method to confirm understanding",
+      "difficulty": "moderate",
+      "learningObjective": "Identify teach-back as a method for confirming patient understanding by asking the patient to explain information in their own words."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -1906,8 +1925,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, Tool 5: Use the Teach-Back Method. https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
-      "AHRQ. Tool: Teach-Back. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html"
+      "Agency for Healthcare Research and Quality. Health Literacy Universal Precautions Toolkit, 3rd Edition. Use the Teach-Back Method: Tool 5. Page originally created February 2024; last reviewed April 2024. https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html",
+      "Agency for Healthcare Research and Quality. Tool: Teach-Back. Page last reviewed May 2023; originally created May 2023. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html"
     ]
   },
   {
@@ -1966,7 +1985,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Community Health Assessment and Group Evaluation (CHANGE) Action Guide: assess community needs, assets, priorities and barriers. https://www.cdc.gov/healthy-places/php/healthy-communities/"
+      "Centers for Disease Control and Prevention. Community Health Assessment and Group Evaluation (CHANGE) Tool: About CHANGE. Archived CDC tool page; supports identifying community strengths, needs, improvement priorities, and resource allocation. https://archive.cdc.gov/www_cdc_gov/nccdphp/dnpao/state-local-programs/change-tool/about.html"
     ]
   },
   {
@@ -2025,14 +2044,14 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Guide to Taking a Sexual History: the Five Ps—partners, practices, protection from STIs, past history of STIs, and pregnancy intention. https://www.cdc.gov/sti/hcp/clinical-guidance/taking-a-sexual-history.html"
+      "CDC. Guide to Taking a Sexual History: the Five Ps—partners, practices, protection from STIs, past history of STIs, and pregnancy intention. CDC Taking a Sexual History; published June 26, 2024. https://www.cdc.gov/sti/hcp/clinical-guidance/taking-a-sexual-history.html"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0435",
     "number": 435,
-    "topic": "assessment summarizes the clinician's interpretation of",
+    "topic": "SOAP documentation: the assessment section",
     "stem": "An NP documents a visit using the SOAP format. Which information belongs primarily in the assessment section?",
     "options": [
       {
@@ -2073,8 +2092,9 @@
     "clinicalPearl": "A defensible assessment connects subjective and objective findings to the diagnostic impression. Document uncertainty and important differential diagnoses when clinically relevant.",
     "taxonomy": {
       "subjectId": "general-primary-care",
-      "subtopic": "assessment summarizes the clinician's interpretation of",
-      "difficulty": "moderate"
+      "subtopic": "Clinical documentation: assessment includes working diagnosis and differential",
+      "difficulty": "moderate",
+      "learningObjective": "Distinguish the assessment section of a SOAP note from subjective history, objective findings, and the plan."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -2084,7 +2104,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "StatPearls. SOAP Notes. NCBI Bookshelf: subjective, objective, assessment and plan documentation. https://www.ncbi.nlm.nih.gov/books/NBK482263/"
+      "Podder V, Lew V, Ghassemzadeh S. SOAP Notes. StatPearls [Internet]. Last update August 28, 2023. https://www.ncbi.nlm.nih.gov/books/NBK482263/"
     ]
   },
   {
@@ -2143,8 +2163,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "HHS. HIPAA Privacy Rule: permitted uses/disclosures and protections for protected health information. https://www.hhs.gov/hipaa/for-professionals/privacy/index.html",
-      "HHS. HIPAA Breach Notification Rule: impermissible disclosures and required risk assessment/notification. https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
+      "HHS. HIPAA Privacy Rule: permitted uses/disclosures and protections for protected health information. Underlying final rule published December 28, 2000 (65 FR 82462); HHS 2013 Omnibus final rule published January 25, 2013 (78 FR 5566). Current HHS guidance page checked December 27, 2026; no separate page update date is displayed. https://www.hhs.gov/hipaa/for-professionals/privacy/index.html",
+      "HHS. HIPAA Breach Notification Rule: impermissible disclosures and required risk assessment/notification. Final rule published August 24, 2009 (74 FR 42740); amended by the 2013 Omnibus final rule published January 25, 2013 (78 FR 5566). Current HHS guidance page checked December 27, 2026; no separate page update date is displayed. https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html"
     ]
   },
   {
@@ -2263,7 +2283,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "American Academy of Pediatrics. Neurodiagnostic Evaluation of the Child With a Simple Febrile Seizure. Pediatrics. 2011;127:389–394. EEG, labs and neuroimaging are not routinely indicated in a neurologically healthy child with a simple febrile seizure. https://publications.aap.org/pediatrics/article/127/2/389/65189/Neurodiagnostic-Evaluation-of-the-Child-With-a"
+      "American Academy of Pediatrics, Subcommittee on Febrile Seizures. Febrile Seizures: Guideline for the Neurodiagnostic Evaluation of the Child With a Simple Febrile Seizure. Pediatrics. 2011;127(2):389-394. doi:10.1542/peds.2010-3318. Historical/expired as an active AAP CPG: AAP states CPGs automatically expire five years after publication unless reaffirmed, revised, or retired; no reaffirmation notice was located. Retained only as historical background, not as a current AAP guideline. https://doi.org/10.1542/peds.2010-3318",
+      "Corsello A, Marangoni MB, Macchi M, et al. Febrile Seizures: A Systematic Review of Different Guidelines. Pediatr Neurol. 2024. doi:10.1016/j.pediatrneurol.2024.03.024. Confirms the common simple febrile seizure definition: generalized, less than 15 minutes, and no recurrence within 24 hours. https://doi.org/10.1016/j.pediatrneurol.2024.03.024"
     ]
   },
   {
@@ -2322,8 +2343,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Recommended Actions Based on Blood Lead Level: venous BLL 3.5–9 µg/dL, follow-up testing at about 3 months and then 6–9 months as it declines. https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/",
-      "CDC. Blood Lead Reference Value: 3.5 µg/dL for children. https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
+      "CDC. Recommended Actions Based on Blood Lead Level: venous BLL 3.5–9 µg/dL, follow-up testing at about 3 months and then 6–9 months as it declines. published November 27, 2026. https://www.cdc.gov/lead-prevention/hcp/clinical-guidance/",
+      "CDC. Blood Lead Reference Value: 3.5 µg/dL for children. publisher page dated August 25, 2026; it documents CDC's October 28, 2021 adoption of the 3.5 µg/dL reference value. https://www.cdc.gov/lead-prevention/php/news-features/updates-blood-lead-reference-value.html"
     ]
   },
   {
@@ -2389,7 +2410,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0441",
     "number": 441,
-    "topic": "Overweight",
+    "topic": "Pediatric BMI-for-age: overweight classification",
     "stem": "A 13-year-old has a BMI at the 92nd percentile for age and sex. How should this BMI category be classified?",
     "options": [
       {
@@ -2429,20 +2450,21 @@
     },
     "clinicalPearl": "Interpret BMI using age- and sex-specific growth charts in children and adolescents. Assess growth trajectory, comorbidities, family history, nutrition, activity, sleep, and psychosocial factors.",
     "taxonomy": {
-      "subjectId": "eyes-ears-nose-throat",
-      "subtopic": "Overweight",
-      "difficulty": "moderate"
+      "subjectId": "endocrine-metabolic",
+      "subtopic": "Pediatric BMI-for-age: overweight classification",
+      "difficulty": "moderate",
+      "learningObjective": "Apply the appropriate clinical assessment, management, or safety principle for pediatric bmi-for-age: overweight classification."
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "eyes-ears-nose-throat"
+        "contentDomain": "endocrine-metabolic"
       }
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Child and Teen BMI Categories: overweight is BMI-for-age >=85th and <95th percentile; obesity >=95th percentile. https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html",
-      "CDC. Plotting and Interpreting BMI-for-Age. https://www.cdc.gov/growth-chart-training/hcp/using-bmi/plotting-interpreting-bmi.html"
+      "CDC. Child and Teen BMI Categories: overweight is BMI-for-age >=85th and <95th percentile; obesity >=95th percentile. published/updated June 28, 2024. https://www.cdc.gov/bmi/child-teen-calculator/bmi-categories.html",
+      "CDC. Plotting and Interpreting BMI-for-Age. updated June 18, 2024. https://www.cdc.gov/growth-chart-training/hcp/using-bmi/plotting-interpreting-bmi.html"
     ]
   },
   {
@@ -2502,14 +2524,14 @@
     "reviewStatus": "draft",
     "references": [
       "American Academy of Pediatrics. Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity. Pediatrics. 2023;151(2):e2022060640. KAS 12: offer pharmacotherapy to adolescents aged >=12 with obesity as an adjunct to intensive health behavior and lifestyle treatment. https://publications.aap.org/pediatrics/article/151/2/e2022060640/190443/Clinical-Practice-Guideline-for-the-Evaluation-and",
-      "FDA. Wegovy Prescribing Information: pediatric weight management indication in adolescents aged 12 years and older with obesity. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf"
+      "U.S. Food and Drug Administration. Wegovy (semaglutide) Prescribing Information. 2026 label; recent major changes include 2025 revisions. Confirms pediatric weight-management indication for patients aged 12 years and older with obesity. https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/215256s030lbl.pdf"
     ]
   },
   {
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0443",
     "number": 443,
-    "topic": "Children should remain rear-facing until they reach the",
+    "topic": "Rear-facing car seat transition criteria",
     "stem": "A parent asks when a toddler can transition from a rear-facing car seat to a forward-facing seat. What is the best recommendation?",
     "options": [
       {
@@ -2550,8 +2572,9 @@
     "clinicalPearl": "Follow the car seat manufacturer's limits and the current AAP recommendations. Proper installation and correct harness use are essential.",
     "taxonomy": {
       "subjectId": "pediatrics-development",
-      "subtopic": "Children should remain rear-facing until they reach the",
-      "difficulty": "moderate"
+      "subtopic": "Pediatric passenger safety: remain rear-facing until seat limits are reached",
+      "difficulty": "moderate",
+      "learningObjective": "Apply current child passenger-safety guidance by keeping a toddler rear-facing until reaching the car seat manufacturer's height or weight limit."
     },
     "examMappings": {
       "barkleyPrep": {
@@ -2681,9 +2704,9 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CDC. Diagnosing Pinworms: tape test first thing in morning before washing, toileting or dressing, ideally three mornings in a row. https://www.cdc.gov/pinworm/diagnosing/",
-      "CDC. Clinical Overview of Pinworm Infection: mebendazole, albendazole or pyrantel; repeat treatment after 2 weeks and treat household contacts. https://www.cdc.gov/pinworm/hcp/clinical-overview/",
-      "CDC. Preventing Pinworm Infection: hygiene, laundry and simultaneous household treatment. https://www.cdc.gov/pinworm/prevention/"
+      "CDC. Diagnosing Pinworms: tape test first thing in morning before washing, toileting or dressing, ideally three mornings in a row. updated February 20, 2024. https://www.cdc.gov/pinworm/diagnosing/",
+      "CDC. Clinical Overview of Pinworm Infection: mebendazole, albendazole or pyrantel; repeat treatment after 2 weeks and treat household contacts. published February 20, 2024. https://www.cdc.gov/pinworm/hcp/clinical-overview/",
+      "CDC. Preventing Pinworm Infection: hygiene, laundry and simultaneous household treatment. updated April 29, 2026. https://www.cdc.gov/pinworm/prevention/"
     ]
   },
   {
@@ -2742,8 +2765,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "AAFP. Nursemaid's Elbow: Reduction Techniques and Clinical Management. American Family Physician. https://www.aafp.org/afp/2024/0200/nursemaids-elbow",
-      "StatPearls. Nursemaid Elbow. NCBI Bookshelf: hyperpronation and supination-flexion reduction maneuvers. https://www.ncbi.nlm.nih.gov/books/NBK430777/"
+      "AAFP. Nursemaid's Elbow: Reduction Techniques and Clinical Management. American Family Physician. Published February 2024. https://www.aafp.org/afp/2024/0200/nursemaids-elbow",
+      "Nardi NM, Schaefer TJ. Nursemaid Elbow. StatPearls [Internet]. Last update August 14, 2023. https://www.ncbi.nlm.nih.gov/books/NBK430777/"
     ]
   },
   {
@@ -2870,7 +2893,7 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0449",
     "number": 449,
-    "topic": "Fever, severe joint pain, painful restricted range of",
+    "topic": "Suspected septic arthritis in a child",
     "stem": "A 6-year-old presents with fever, severe hip pain, and refusal to bear weight. The hip is held in a position of comfort, and passive movement causes significant pain. What is the most appropriate action?",
     "options": [
       {
@@ -2911,8 +2934,9 @@
     "clinicalPearl": "Septic arthritis is an orthopedic emergency. Evaluation commonly includes inflammatory markers, blood cultures, imaging, and urgent joint aspiration when indicated. Prompt antibiotics and drainage may be necessary.",
     "taxonomy": {
       "subjectId": "musculoskeletal-rheumatology",
-      "subtopic": "Fever, severe joint pain, painful restricted range of",
-      "difficulty": "moderate"
+      "subtopic": "Pediatric septic arthritis: fever, painful restricted joint movement, and refusal to bear weight",
+      "difficulty": "moderate",
+      "learningObjective": "Recognize a febrile child with a painful, restricted joint and refusal to bear weight as a possible septic arthritis emergency."
     },
     "examMappings": {
       "barkleyPrep": {

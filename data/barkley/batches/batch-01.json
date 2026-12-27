@@ -633,7 +633,7 @@
     },
     "clinicalPearl": "Smoking cessation counseling for a current smoker is also commonly categorized as primary prevention of tobacco-related disease, although it treats an existing behavior.",
     "references": [
-      "Leavell and Clark prevention framework; standard preventive medicine terminology. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+      "Public Health Scotland. The Three Levels of Prevention. Publisher page last updated 14 December 2026; defines primary prevention as preventing problems before they occur. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -692,7 +692,7 @@
     },
     "clinicalPearl": "HPV vaccination is primary prevention; cervical screening is secondary prevention.",
     "references": [
-      "Standard preventive medicine terminology; CDC cervical cancer prevention resources. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+      "Centers for Disease Control and Prevention. Screening for Cervical Cancer. Updated February 26, 2025. Current CDC public guidance describes screening tests and age-specific screening options. https://www.cdc.gov/cervical-cancer/screening/index.html"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -711,8 +711,8 @@
     "schemaVersion": "1.0.0",
     "questionId": "BARKLEY-0013",
     "number": 13,
-    "topic": "Tertiary prevention",
-    "stem": "A patient is recovering after a myocardial infarction and is referred to a structured cardiac rehabilitation program to improve function and reduce recurrent events. Which prevention level is this?",
+    "topic": "Secondary prevention",
+    "stem": "A patient recovering after a myocardial infarction is referred to a structured cardiac rehabilitation program that includes exercise training, risk-factor management, and counseling to reduce the risk of future cardiac events. Which level of prevention is this?",
     "options": [
       {
         "id": "A",
@@ -731,31 +731,32 @@
         "text": "Primordial prevention."
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Cardiac rehabilitation limits disability and complications after established cardiovascular disease.",
+      "correctAnswer": "Cardiac rehabilitation is explicitly described by the American Heart Association as a medically supervised secondary-prevention program. It combines exercise training with cardiovascular risk-factor management to reduce future events after established cardiovascular disease.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "Primary prevention. The patient already has established cardiovascular disease."
+          "optionId": "A",
+          "whyIncorrect": "Tertiary prevention. Although rehabilitation can improve function and limit disability, the AHA specifically classifies cardiac rehabilitation as a secondary-prevention program because it targets recurrent events and modifiable cardiovascular risks."
         },
         {
-          "optionId": "C",
-          "whyIncorrect": "Secondary prevention. The intervention is not screening for early disease; it is rehabilitation after an event."
+          "optionId": "B",
+          "whyIncorrect": "Primary prevention aims to prevent the initial development of disease; this patient already experienced a myocardial infarction."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Primordial prevention. Primordial prevention prevents development of population-level risk factors."
+          "whyIncorrect": "Primordial prevention seeks to prevent the emergence of risk factors at a population or societal level, not manage recurrent-event risk after myocardial infarction."
         }
       ]
     },
-    "clinicalPearl": "Cardiac rehabilitation includes exercise training, risk-factor management, education, and psychosocial support.",
+    "clinicalPearl": "The AHA identifies cardiac rehabilitation as secondary prevention after myocardial infarction. Rehabilitation programs may also improve function and reduce disability, but exam classification should follow the intervention's stated purpose: reducing recurrent cardiovascular events and controlling established risk factors.",
     "references": [
-      "AHA/ACC cardiac rehabilitation guidance; standard preventive medicine terminology. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+      "American Heart Association and American Association of Cardiovascular and Pulmonary Rehabilitation. Core Components of Cardiac Rehabilitation Programs: 2024 Update. Updated 24 September 2024; identifies cardiac rehabilitation as a medically supervised secondary-prevention program. https://professional.heart.org/en/science-news/core-components-of-cardiac-rehabilitation-programs-2024-update",
+      "Public Health Scotland. The Three Levels of Prevention. Publisher page last updated 14 December 2026. https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
-      "subtopic": "Tertiary prevention",
+      "subtopic": "Secondary prevention",
       "difficulty": "moderate"
     },
     "examMappings": {
@@ -810,7 +811,8 @@
     },
     "clinicalPearl": "Immunocompromised adults may receive dose 2 after 1–2 months when an accelerated schedule is beneficial; follow current CDC notes.",
     "references": [
-      "CDC Adult Immunization Schedule and Notes (current posted schedule). https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html"
+      "CDC. Adult Immunization Schedule Notes, United States, 2025. Published 2 July 2025; adult schedule addendum updated 27 April 2026. Recombinant zoster vaccine: two doses 2–6 months apart for immunocompetent adults aged 50 years and older; shortened interval for selected immunocompromised adults. https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html",
+      "CDC. Shingles Vaccine Recommendations. Reviewed 22 October 2024. https://www.cdc.gov/vaccines/vpd/shingles/hcp/"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -928,7 +930,7 @@
     },
     "clinicalPearl": "Tdap is recommended during each pregnancy, regardless of the interval since the previous Tdap dose.",
     "references": [
-      "CDC Adult Immunization Schedule and pregnancy vaccination guidance. https://www.cdc.gov/pertussis/vaccines/tdap-vaccination-during-pregnancy.html"
+      "CDC. Tdap Vaccination for Pregnant Women. Updated 2 December 2025; recommends Tdap during every pregnancy at 27–36 weeks, preferably earlier in that interval. https://www.cdc.gov/pertussis/vaccines/tdap-vaccination-during-pregnancy.html"
     ],
     "taxonomy": {
       "subjectId": "womens-health-pregnancy",
@@ -987,7 +989,7 @@
     },
     "clinicalPearl": "If the two doses in a two-dose schedule are given less than 5 months apart, an additional dose is needed. Immunocompromised persons need three doses even when starting at ages 9–14.",
     "references": [
-      "CDC HPV vaccination recommendations and Adult Immunization Schedule Notes. https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html"
+      "Centers for Disease Control and Prevention. HPV Vaccine Recommendations: Vaccination Considerations. Updated July 9, 2024. Two-dose series for most persons starting before age 15; three doses for those starting at ages 15–26 and for immunocompromised persons; a third dose is required when the first two are less than five months apart. https://www.cdc.gov/hpv/hcp/vaccination-considerations/"
     ],
     "taxonomy": {
       "subjectId": "preventive-health",
@@ -1046,7 +1048,7 @@
     },
     "clinicalPearl": "Match counseling to readiness: explore ambivalence during contemplation and help patients in preparation develop a specific quit plan and treatment supports.",
     "references": [
-      "Prochaska and DiClemente transtheoretical model; standard behavioral counseling reference. https://cancercontrol.cancer.gov/brp/research/constructs/stages"
+      "Miskimins K, Kaufmann A, Haaga DAF. Comparative Analysis of Alternate Measures of Readiness to Quit Smoking: Stages of Change and the Contemplation Ladder. Substance Abuse and Rehabilitation. 2023;14:167-171. doi:10.2147/SAR.S440691. https://pmc.ncbi.nlm.nih.gov/articles/PMC10712342/"
     ],
     "taxonomy": {
       "subjectId": "general-primary-care",
@@ -1459,7 +1461,7 @@
     },
     "clinicalPearl": "Tongue swelling and voice change can signal impending airway obstruction in ACE-inhibitor angioedema; arrange emergency airway-focused care and never restart the ACE inhibitor.",
     "references": [
-      "AAAAI/ACAAI practice parameters for angioedema; ACE inhibitor prescribing information. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e56f3738-3103-3ba4-e053-2a95a90aebb4"
+      "DailyMed. Lisinopril tablet: U.S. prescribing information, section 5.2 (Angioedema and Anaphylactoid Reactions). Current label accessed 26 December 2026; directs prompt discontinuation and appropriate therapy/monitoring for head-and-neck angioedema. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e4c11545-00da-4675-856a-7e600a2f4bd9"
     ],
     "taxonomy": {
       "subjectId": "general-primary-care",
@@ -1990,7 +1992,8 @@
     },
     "clinicalPearl": "Aortic stenosis classically produces a harsh crescendo–decrescendo systolic ejection murmur at the right upper sternal border with radiation to the carotids. Exertional dyspnea, angina, or syncope in a patient with suspected stenosis warrants prompt echocardiographic assessment of valve severity and ventricular function.",
     "references": [
-      "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation. 2021;143:e72-e227. doi:10.1161/CIR.0000000000000923. Supports evaluation of suspected valvular disease and echocardiographic assessment. Diastolic murmurs in adults require evaluation. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923"
+      "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation. 2021;143:e72-e227. doi:10.1161/CIR.0000000000000923. Supports evaluation of suspected valvular disease and echocardiographic assessment. Diastolic murmurs in adults require evaluation. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923",
+      "Merck Manual Professional Edition. Aortic Stenosis. Full review June 2025; last updated September 2026. Describes the harsh crescendo-decrescendo ejection murmur at the upper sternal borders with radiation to the carotids. https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/aortic-stenosis"
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
@@ -2049,7 +2052,8 @@
     },
     "clinicalPearl": "Mitral regurgitation causes backflow from the left ventricle into the left atrium during systole, producing a holosystolic murmur best heard at the apex and often radiating to the left axilla. Echocardiography is used to confirm the lesion, quantify severity, and assess left-ventricular and left-atrial effects.",
     "references": [
-      "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation. 2021;143:e72-e227. doi:10.1161/CIR.0000000000000923. Supports evaluation of suspected valvular disease and echocardiographic assessment. Diastolic murmurs in adults require evaluation. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923"
+      "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation. 2021;143:e72-e227. doi:10.1161/CIR.0000000000000923. Supports evaluation of suspected valvular disease and echocardiographic assessment. Diastolic murmurs in adults require evaluation. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923",
+      "Merck Manual Professional Edition. Mitral Regurgitation. Full review June 2025; last updated September 2026. Describes the holosystolic murmur best heard at the apex and radiating toward the left axilla. https://www.merckmanuals.com/professional/cardiovascular-disorders/valvular-disorders/mitral-regurgitation"
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
@@ -2108,7 +2112,7 @@
     },
     "clinicalPearl": "Standing and the strain phase of Valsalva reduce venous return and left-ventricular volume. In hypertrophic obstructive cardiomyopathy, the smaller ventricular cavity intensifies dynamic outflow obstruction, making the murmur louder; squatting generally increases preload and softens it. Exertional presyncope merits prompt cardiac evaluation.",
     "references": [
-      "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation. 2021;143:e72-e227. doi:10.1161/CIR.0000000000000923. Supports evaluation of suspected valvular disease and echocardiographic assessment. Diastolic murmurs in adults require evaluation. https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014"
+      "Ommen SR, Ho CY, Asif IM, et al. 2024 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy. J Am Coll Cardiol. 2024;83(23):2324–2405. Published online May 8, 2024. DOI: 10.1016/j.jacc.2024.02.014. https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014"
     ],
     "taxonomy": {
       "subjectId": "cardiovascular",
@@ -2167,7 +2171,8 @@
     },
     "clinicalPearl": "A diastolic murmur in an adult is generally pathologic rather than an innocent flow murmur. Arrange timely cardiac evaluation, usually including transthoracic echocardiography, to identify the valve lesion and assess its severity; urgency depends on symptoms and hemodynamic stability.",
     "references": [
-      "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation. 2021;143:e72-e227. doi:10.1161/CIR.0000000000000923. Supports evaluation of suspected valvular disease and echocardiographic assessment. Diastolic murmurs in adults require evaluation. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923"
+      "Otto CM, et al. 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease. Circulation. 2021;143:e72-e227. doi:10.1161/CIR.0000000000000923. Supports evaluation of suspected valvular disease and echocardiographic assessment. Diastolic murmurs in adults require evaluation. https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923",
+      "Merck Manual Professional Edition. Cardiac Auscultation. Full review April 2025; last updated September 2026. States that diastolic murmurs are always abnormal and require evaluation. https://www.merckmanuals.com/professional/cardiovascular-disorders/approach-to-the-cardiac-patient/cardiac-auscultation"
     ],
     "taxonomy": {
       "subjectId": "general-primary-care",
