@@ -316,3 +316,8 @@ Removed the stale undated-register row for BARKLEY-0246's AAO EyeNet article aft
 ### FDA inventory correction — 2026-12-27
 
 Both prior undated BARKLEY-0422 references were replaced by dated FDA communications (July 26, 2016 and July 10, 2018); the latter now uses FDA's archived URL ucm611032.htm. Corrected inventory: **553 questions; 782 references; 198 pre-2022 instances across 160 locators; 171 undated instances across 170 locators**.
+
+
+## iPLEDGE publisher verification — 2026-12-27
+
+- **BARKLEY-0247:** FDA Q&A page directly checked. It confirms embryo-fetal toxicity, iPLEDGE REMS requirements, and modifications approved February 9, 2026 and fully implemented November 15, 2026. The Q&A page itself has no displayed publication/update date and remains in the undated register; content currency and claim fit are verified.
