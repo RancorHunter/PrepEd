@@ -499,7 +499,7 @@ test("Barkley CMS billing questions use current publisher guidance and exclude s
   assert.doesNotMatch(q525.references.join(" "),/clm104c12\.pdf|bp102c15\.pdf/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
+  assert.equal(register.undatedReferenceInstances,45);
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0&&r.sourceLocator.includes("incident-services-supplies")));
 });
 
@@ -565,8 +565,8 @@ test("Barkley CDC, CMS, DailyMed, and AAD publisher dates reconcile with the und
   assert.match(get("BARKLEY-0526").references[0],/August 14, 2026/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   const datedUrls=[
     "https://www.aad.org/public/diseases/skin-cancer",
     "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis/pediatric-atopic-dermatitis",
@@ -603,8 +603,8 @@ test("Barkley HHS HIPAA, Common Rule, and Belmont source dates reconcile with th
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
   assert.equal(register.pre2022Questions,197);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   for(const url of [
     "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html",
     "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
@@ -634,8 +634,8 @@ test("Barkley AAP, NCCIH, AASLD, SAMHSA, and eCFR sources are dated and claim-al
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
   assert.equal(register.pre2022Questions,197);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   const removed=[
     "https://www.aap.org/en/practice-management/bright-futures/",
     "https://www.nccih.nih.gov/health/garlic",
@@ -663,8 +663,8 @@ test("Barkley Turner, Klinefelter, and fragile-X references match the cited cond
   assert.doesNotMatch(get("BARKLEY-0317").references.join(" "),/NBK1526/);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   for(const id of ["BARKLEY-0313","BARKLEY-0316","BARKLEY-0317"]) assert.ok(!register.records.some(r=>r.questionId===id));
 });
@@ -680,8 +680,8 @@ test("Barkley ODS, Oxford CEBM, and child-welfare sources carry verified publica
   assert.match(get("BARKLEY-0337").references[1],/2023/);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
@@ -700,8 +700,8 @@ test("Barkley StatPearls references display verified publisher update dates", ()
   assert.match(get("BARKLEY-0504").references[1],/Last update July 4, 2023/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   for(const id of ["BARKLEY-0379","BARKLEY-0446","BARKLEY-0485","BARKLEY-0504"]) assert.ok(!register.records.some(r=>r.questionId===id&&r.referenceIndex===1));
 });
 
@@ -719,8 +719,8 @@ test("Barkley ABA burn-depth, NIH PJP prophylaxis, AAO allergy-source relevance,
   assert.match(get("BARKLEY-0480").references[1],/2015;25\(1\):1-7/);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   for(const id of ["BARKLEY-0412","BARKLEY-0480"]) assert.ok(!register.records.some(r=>r.questionId===id));
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0403"&&r.referenceIndex===1));
@@ -741,8 +741,8 @@ test("Barkley dizziness, ankylosing-spondylitis, stenosis, oral-cancer, and TMD 
   assert.match(get("BARKLEY-0506").references[0],/Last reviewed September 2026/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
@@ -767,8 +767,8 @@ test("Barkley SOAP, childhood leukemia, pediatric lipid screening, ASA statistic
   assert.match(get("BARKLEY-0537").references[0],/revised 2025 edition/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
@@ -787,8 +787,8 @@ test("Barkley teach-back, Hirschsprung, infant GERD, and pediatric inhaler-devic
   assert.match(get("BARKLEY-0462").references[0],/last updated November 5, 2026/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
@@ -809,8 +809,8 @@ test("Barkley AHA syncope, De Quervain, Cochrane NNT, KDIGO hyperkalemia, and tr
   assert.match(get("BARKLEY-0540").references[0],/American College of Obstetricians.*Published February 2021/);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
@@ -860,8 +860,8 @@ test("Barkley hemochromatosis, acute hip imaging, and orbital cellulitis sources
   assert.match(get("BARKLEY-0501").references[0],/Last updated August 12, 2026/);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
@@ -879,8 +879,8 @@ test("Barkley elder-abuse, office E/M, and Orem theory references have current o
   assert.match(get("BARKLEY-0530").references[0],/Published online April 20, 2021/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,775);
-  assert.equal(register.undatedReferenceInstances,44);
-  assert.equal(register.uniqueUndatedSourceLocators,43);
+  assert.equal(register.undatedReferenceInstances,45);
+  assert.equal(register.uniqueUndatedSourceLocators,42);
   assert.equal(register.pre2022ReferenceInstances,220);
   assert.equal(register.pre2022SourceLocators,182);
   assert.equal(register.pre2022UniqueCitationStrings,201);
