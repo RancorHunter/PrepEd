@@ -20,15 +20,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  swift-package:
-    name: Swift package tests and app target build
-    runs-on: macos-26
+  core-tests:
+    name: Swift core tests and content audit
+    runs-on: ubuntu-24.04
     defaults:
       run:
         working-directory: ios/PrepEd-iOS
     steps:
       - name: Check out source
         uses: actions/checkout@v7
+      - name: Set up Swift 6.2.1
+        uses: swift-actions/setup-swift@v2
+        with:
+          swift-version: "6.2.1"
       - name: Report Swift toolchain
         run: swift --version
       - name: Validate package manifest
@@ -37,6 +41,19 @@ jobs:
         run: python3 scripts/content_inventory.py
       - name: Run core unit tests
         run: swift test
+
+  ios-simulator:
+    name: Native app build and iOS Simulator smoke test
+    needs: core-tests
+    runs-on: macos-26
+    defaults:
+      run:
+        working-directory: ios/PrepEd-iOS
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+      - name: Report Apple-platform Swift toolchain
+        run: swift --version
       - name: Build native app target for macOS compile validation
         run: swift build --target PrepEdApp
       - name: Build and launch the native app with xtool on iOS Simulator

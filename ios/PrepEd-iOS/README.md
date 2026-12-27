@@ -74,7 +74,7 @@ To build, install, and launch on an iOS Simulator:
 - xtool dev run --simulator
 - xcrun simctl launch SIMULATOR-UDID com.preped.mobile
 
-The CI workflow builds xtool from the separate RancorHunter/xtool repository, then performs the package tests, source/blueprint feasibility audit, macOS app-target compile, and xtool simulator install/launch smoke test. It uploads a simulator screenshot artifact. A successful simulator smoke test is not physical-device acceptance.
+The CI workflow runs the Swift core tests and source/blueprint feasibility audit on Ubuntu, then builds the native app target and runs the xtool install/launch smoke test on an iOS Simulator on macOS. It pins the separate RancorHunter/xtool checkout to the documented commit. It uploads a simulator screenshot artifact. A successful simulator smoke test is not physical-device acceptance.
 
 A physical iPhone run still requires a connected device and xtool's device-signing setup. No Apple credentials are stored in this repository or CI.
 
