@@ -839,3 +839,11 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0526 — NPI:** CMS National Provider Identifier Standard page last modified August 14, 2026.
 - Removed 16 directly dated instances from the undated register; the two CDC STI guideline citations remain counted as pre-2022 publications despite the 2023 review date.
 - Reconciled inventory after this tranche: **553 questions; 785 reference instances; 204 pre-2022 instances across 166 source locators; 105 undated instances across 104 unique source locators**.
+
+### Publisher verification — HHS HIPAA, Common Rule, and Belmont sources (December 27, 2026)
+
+- **BARKLEY-0436 — HIPAA/PHI disclosure:** dated the HHS Privacy Rule source to the underlying final rule published December 28, 2000 (65 FR 82462), including the 2013 Omnibus final rule (January 25, 2013; 78 FR 5566). Dated the HHS Breach Notification Rule to its final rule published August 24, 2009 (74 FR 42740), amended by the 2013 Omnibus rule. The HHS guidance pages themselves display no separate update date; the underlying regulations are dated and remain current.
+- **BARKLEY-0535 — IRB/human-subject protections:** dated 45 CFR Part 46 to the revised Common Rule published January 19, 2017 (82 FR 7149), effective July 19, 2018. The current HHS OHRP codification was checked directly.
+- **BARKLEY-0536 — research ethics:** dated the Belmont Report to its HHS publisher date, April 18, 1979. Retained as a foundational ethics document, not represented as a modern clinical guideline.
+- Removed four dated HHS source instances from the undated register. These remain counted as pre-2022 references because the underlying regulations/report were published before 2022.
+- Reconciled inventory: **553 questions; 785 reference instances; 208 pre-2022 instances across 170 source locators; 101 undated instances across 100 unique source locators**.
