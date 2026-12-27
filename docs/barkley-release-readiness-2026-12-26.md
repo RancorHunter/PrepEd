@@ -37,12 +37,11 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 
 ## Reference-currency review
 
-Current source inventory:
-- Reference instances: **778**.
-- Pre-2022 reference instances: **158**.
-- Distinct pre-2022 source locators: **128**.
-- Questions touched by pre-2022 references: **117**.
-- References with no parseable year: **290**.
+Current source inventory (recomputed from the current 13 batch files on 2026-12-27):
+- Reference instances: **776**.
+- Pre-2022 reference instances: **221**.
+- Undated reference instances: **51** across **50** source locators.
+- The undated register contains 51 exact question/reference instances; it is not a proxy for unreviewed content. Access-limited URLs remain explicitly pending direct publisher confirmation.
 
 The complete source-locator-to-question inventory and dispositions are in [`docs/barkley-reference-currency-review-2026-12-26.md`](docs/barkley-reference-currency-review-2026-12-26.md).
 
@@ -63,7 +62,7 @@ The complete source-locator-to-question inventory and dispositions are in [`docs
 
 Some older citations remain the last located specialty guidance or foundational material rather than a newly issued guideline. Examples requiring continued source-page monitoring before production release include the AAP 2011 simple febrile-seizure guideline (no explicit reaffirmation located in this pass), AAN 2011 essential-tremor treatment guideline, older ACOG obstetric bulletins, and the 2004 antipsychotic metabolic-monitoring consensus. These are documented as retained for narrow claims or watchlist items, not presented as newly issued guidance.
 
-The 290 undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
+The 51 remaining undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
 
 ## Integrated CI and validation
 
@@ -566,3 +565,12 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Replaced inaccessible undated StatPearls Orem entry with a peer-reviewed 2021 SAGE Open Nursing theory update.
 - Updated audit, register, and regression tests. Inventory: **777 references; 221 pre-2022 instances; 53 undated instances across 52 locators**.
 - **Release remains HOLD** pending the remaining source queue and exact-head CI.
+
+
+## Publisher verification continuation — December 27, 2026
+
+- Rechecked direct publisher pages for the remaining undated register. Pages with no displayed date remain explicitly undated; failed or redirected page access is marked access-limited.
+- Removed the APA panic-disorder URL after direct access redirected to an APA 404 page; replaced it with the NLM MedlinePlus entry reviewed May 15, 2026, while retaining the current MSD Manual Professional page.
+- Replaced the off-topic CDC archived reference on BARKLEY-0428 (it addressed attributable proportion/public-health impact, not PPV) with the Merck Manual Professional source fully reviewed and updated April 2026.
+- Current bank: 553 questions; 776 references; 221 pre-2022; 51 undated across 50 locators. Full integrated CI on exact branch head 8caff88fdba222423e685f452d69a6e4367ecce8 passed run 52082498044 (217 tests passed, 0 failed, 0 skipped; 22 steps succeeded, 0 failed, 2 production-live steps skipped). These latest reference corrections postdate that run and require a new exact-head CI run.
+- Release remains HOLD. No merge, deployment, or protected-branch changes.
