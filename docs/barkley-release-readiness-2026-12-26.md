@@ -471,3 +471,12 @@ Dated four HHS source instances by the underlying publisher-confirmed regulatory
 ## AAP, NCCIH, AASLD, SAMHSA, and eCFR source reconciliation — 2026-12-27
 
 Verified eight additional source instances. Updated AAP Periodicity Schedule, NCCIH garlic/ginkgo pages, SAMHSA TIP 35, and eCFR current text; corrected the q0423 AASLD DOI mismatch; replaced the expired AAP 2013 sinusitis CPG in q0501 with the 2024–2027 AAP Red Book orbital-cellulitis table. Current inventory: **785 references; 210 pre-2022 instances across 172 locators; 93 undated instances across 92 locators**. A new newest-head CI run is required after these changes.
+
+
+## Source-attribution and undated-register reconciliation — 2026-12-27
+
+- Corrected three genetic-condition citations after direct publisher/catalogue verification: BARKLEY-0313 GeneReviews FMR1 chapter date (May 16, 2024); BARKLEY-0316 removed a generic GeneReviews book-front-matter citation and retains the 2024 Aarhus Turner guideline; BARKLEY-0317 removed a Rubinstein-Taybi chapter misattributed as Klinefelter and now cites the 2021 EAA guideline plus 2025 StatPearls review.
+- Added a regression test that checks the correct condition/source pairs, dates, and undated-register exclusions.
+- Inventory: **553 questions; 785 references; 211 pre-2022 instances; 90 undated instances across 89 locators**.
+- Exact newest-head integrated CI is required after these source, register, audit, report, and test changes. Earlier successful CI is not treated as validation of this head.
+- **Release remains HOLD.** Remaining publisher checks, claim-by-claim source review, and complete newest-head browser/accessibility/cross-certification validation must close before reconsideration. PR remains draft/unmerged; no deployment or protected-branch changes.
