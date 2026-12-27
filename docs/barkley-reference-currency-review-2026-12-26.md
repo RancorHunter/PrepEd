@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 775 reference instances; 220 pre-2022 reference instances across 182 source locators (201 citation strings, 197 questions); 45 undated reference instances across 42 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 773 reference instances; 220 pre-2022 reference instances across 182 source locators (201 citation strings, 197 questions); 42 undated reference instances across 39 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -1004,3 +1004,11 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - Removed redundant/inaccessible ACOG early-pregnancy FAQ and NHS SPS St. John's wort interaction references; retained the dated ACOG Practice Bulletin and CDC U.S. MEC 2024 as the direct clinical sources.
 - Replaced the inaccessible CDC Reye syndrome URL with MSD Manual Professional (full review April 2025; last updated December 2025), directly supporting the aspirin/salicylate association.
 - Reconciled inventory: **553 questions; 775 references; 220 pre-2022; 45 undated instances across 42 locators**. A linked August 2026 Medicaid enrollment report is not misrepresented as the publication date of the Medicaid overview page.
+
+
+### Final access-limited citation disposition — December 27, 2026
+
+- **BARKLEY-0141:** replaced inaccessible ACOG patient FAQ with the 2026 SMFM statement endorsed by ACOG in June 2026; it explicitly supports 26–28-week RhIg prophylaxis for eligible unsensitized RhD-negative patients. ACOG PB 181 (2017, reaffirmed 2024) remains cited.
+- **BARKLEY-0152:** removed inaccessible ACOG PCOS FAQ; the 2023 International Evidence-based PCOS Guideline directly supports the diagnostic criteria and adult AMH nuance.
+- **BARKLEY-0244:** removed inaccessible AAD tinea capitis page; retained the AAP Red Book 2024–2027 chapter as the direct current specialty source.
+- All three previously access-limited instances were removed from the undated register. Current inventory: **773 references; 220 pre-2022; 42 undated across 39 locators**.
