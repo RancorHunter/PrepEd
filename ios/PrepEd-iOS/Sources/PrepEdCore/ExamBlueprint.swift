@@ -91,6 +91,7 @@ public enum MockExamSelectionError: Error, Equatable, LocalizedError {
     case invalidBlueprint
     case domainShortage(domain: String, needed: Int, available: Int)
     case ageDistributionInfeasible
+    case duplicateQuestionID(String)
 
     public var errorDescription: String? {
         switch self {
@@ -100,12 +101,18 @@ public enum MockExamSelectionError: Error, Equatable, LocalizedError {
             "Not enough eligible questions in \(domain): need \(needed), have \(available)."
         case .ageDistributionInfeasible:
             "The eligible questions cannot satisfy the AANPCB age-group and domain distribution simultaneously."
+        case .duplicateQuestionID(let id):
+            "The question pool contains a duplicate ID: \\(id)."
         }
     }
 }
 
 public enum MockExamBuilder {
     public static func build(questions: [PrepQuestion], blueprint: ExamBlueprint) throws -> MockExamSelection {
+        var seenIDs = Set<String>()
+        for question in questions where !seenIDs.insert(question.id).inserted {
+            throw MockExamSelectionError.duplicateQuestionID(question.id)
+        }
         guard blueprint.totalItems == blueprint.scoredItems + blueprint.pretestItems,
               blueprint.domains.reduce(0, { $0 + $1.scoredItems }) == blueprint.scoredItems else {
             throw MockExamSelectionError.invalidBlueprint
@@ -224,6 +231,7 @@ public enum MockExamBuilder {
         case .cmc: mappingKey = "cmc"
         }
         let mapping = question.examMappings[mappingKey]
+        if certification != .cmc && mapping?.eligible != true { return nil }
         switch certification {
         case .fnpC: return mapping?.practiceDomain
         case .fnpBC: return mapping?.contentDomain
@@ -251,7 +259,8 @@ public enum MockExamBuilder {
         var ageAvailable = Dictionary(uniqueKeysWithValues: ages.map { ($0, 0) })
 
         for question in questions {
-            guard let domain = question.examMappings["aanpcbFnpC"]?.practiceDomain,
+            guard question.examMappings["aanpcbFnpC"]?.eligible == true,
+                  let domain = question.examMappings["aanpcbFnpC"]?.practiceDomain,
                   domains.contains(domain) else { continue }
             let matchingAges = question.ageGroups.filter { ages.contains($0) }
             guard matchingAges.count == 1, let age = matchingAges.first else { continue }
