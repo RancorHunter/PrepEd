@@ -541,3 +541,49 @@ test("Barkley credentialing and intellectual-disability sources are dated and cl
   assert.ok(id.references.some(r=>r.includes("Updated November 15, 2023")&&r.includes("dictionary.apa.org")));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0312"));
 });
+
+
+test("Barkley CDC, CMS, DailyMed, and AAD publisher dates reconcile with the undated register", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches","batch-"+String(i).padStart(2,"0")+".json"),"utf8")));
+  const get=id=>all.find(q=>q.questionId===id);
+  assert.match(get("BARKLEY-0235").references[1],/last updated July 30, 2026/i);
+  assert.match(get("BARKLEY-0401").references[1],/April 7, 2026/i);
+  assert.match(get("BARKLEY-0402").references[0],/April 3, 2024/i);
+  assert.match(get("BARKLEY-0413").references[1],/2021.*June 13, 2023/i);
+  assert.match(get("BARKLEY-0414").references[1],/2021.*June 13, 2023/i);
+  assert.match(get("BARKLEY-0414").references[2],/July 9, 2024/i);
+  assert.match(get("BARKLEY-0434").references[0],/June 26, 2024/i);
+  assert.match(get("BARKLEY-0420").references[0],/April 2, 2026/i);
+  assert.match(get("BARKLEY-0420").references[1],/June 29, 2026/i);
+  assert.match(get("BARKLEY-0421").references[0],/December 9, 2026/i);
+  assert.match(get("BARKLEY-0421").references[1],/March 26, 2026/i);
+  assert.match(get("BARKLEY-0424").references[1],/March 11, 2026/i);
+  assert.match(get("BARKLEY-0425").references[0],/January 13, 2026/i);
+  assert.match(get("BARKLEY-0478").references[2],/November 30, 2026/i);
+  assert.match(get("BARKLEY-0515").references[1],/September 8, 2026/i);
+  assert.match(get("BARKLEY-0526").references[0],/August 14, 2026/i);
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  assert.equal(register.totalReferenceInstances,785);
+  assert.equal(register.undatedReferenceInstances,105);
+  assert.equal(register.uniqueUndatedSourceLocators,104);
+  const datedUrls=[
+    "https://www.aad.org/public/diseases/skin-cancer",
+    "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis/pediatric-atopic-dermatitis",
+    "https://www.aad.org/public/diseases/rosacea/what-is/overview",
+    "https://www.cdc.gov/std/treatment-guidelines/herpes.htm",
+    "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm",
+    "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html",
+    "https://www.cdc.gov/sti/hcp/clinical-guidance/taking-a-sexual-history.html",
+    "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f0e73842-6002-43c2-97fc-0cadc1bf6346",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a4cf3107-5646-4b91-8aae-94548e4409ef",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dea5bd78-7f93-4bc4-a2e4-1b021f5fe098",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f2f3e2a-7c6d-4a8f-9f6d-6b7b2f7f5d22",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b6f8e16-5e5d-4c3e-a9d7-2f5e0a6a8c34",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=dfac7f13-28be-423d-9389-9089da29da17",
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6183e248-76a7-9a35-e063-6294a90a527d",
+    "https://www.cms.gov/medicare/payment/fee-for-service-providers/hospice",
+    "https://www.cms.gov/Regulations-and-Guidance/Administrative-Simplification/NationalProvIdentStand"
+  ];
+  for(const url of datedUrls) assert.ok(!register.records.some(r=>r.sourceLocator===url),`dated source remains undated: ${url}`);
+});
