@@ -77,6 +77,59 @@ final class ExamBlueprintTests: XCTestCase {
         }
     }
 
+    func testCCRNSelectionUsesDomainMappingField() throws {
+        let blueprint = ExamBlueprint(
+            certification: .ccrnAdult, totalItems: 3, scoredItems: 2, pretestItems: 1,
+            durationMinutes: 3,
+            domains: [.init(id: "cardiovascular", scoredItems: 1), .init(id: "respiratory", scoredItems: 1)]
+        )
+        let questions = [
+            try question(id: "CCRN-CV", domain: "cardiovascular", age: nil, mapping: "ccrnAdultDirectCare"),
+            try question(id: "CCRN-RESP", domain: "respiratory", age: nil, mapping: "ccrnAdultDirectCare"),
+            try question(id: "CCRN-OTHER", domain: "respiratory", age: nil, mapping: "ccrnAdultDirectCare")
+        ]
+        let result = try MockExamBuilder.build(questions: questions, blueprint: blueprint)
+        XCTAssertTrue(result.scoredQuestionIDs.contains("CCRN-CV"))
+        XCTAssertTrue(result.scoredQuestionIDs.contains("CCRN-RESP"))
+    }
+
+    func testCMCSelectionNormalizesPublisherSubjectLabels() throws {
+        let blueprint = ExamBlueprint(
+            certification: .cmc, totalItems: 3, scoredItems: 2, pretestItems: 1,
+            durationMinutes: 3,
+            domains: [.init(id: "cardiovascular-conditions", scoredItems: 1),
+                      .init(id: "therapeutic-interventions", scoredItems: 1)]
+        )
+        let questions = [
+            try question(id: "CMC-CV", domain: "I. Cardiovascular Conditions", age: nil, mapping: "cmc"),
+            try question(id: "CMC-TX", domain: "III. Therapeutic Interventions", age: nil, mapping: "cmc"),
+            try question(id: "CMC-OTHER", domain: "III. Therapeutic Interventions", age: nil, mapping: "cmc")
+        ]
+        let result = try MockExamBuilder.build(questions: questions, blueprint: blueprint)
+        XCTAssertTrue(result.scoredQuestionIDs.contains("CMC-CV"))
+        XCTAssertTrue(result.scoredQuestionIDs.contains("CMC-TX"))
+    }
+
+    func testBarkleyUsesProportionalSubjectAllocation() throws {
+        let subjects = [
+            "cardiovascular", "dermatology", "endocrine-metabolic", "eyes-ears-nose-throat",
+            "gastrointestinal-hepatobiliary", "general-primary-care", "hematology-immunology",
+            "musculoskeletal-rheumatology", "neurology-psychiatry", "pediatrics-development",
+            "preventive-health", "professional-role-evidence", "renal-genitourinary",
+            "respiratory-infectious", "womens-health-pregnancy"
+        ]
+        let questions = try subjects.enumerated().map { index, subject in
+            try question(id: "BARKLEY-\(index)", domain: subject, age: nil,
+                         mapping: "barkleyPrep", subjectID: subject)
+        }
+        let result = try MockExamBuilder.buildBarkleyProportional(
+            questions: questions, totalItems: 15, durationMinutes: 15
+        )
+        XCTAssertEqual(result.totalItems, 15)
+        XCTAssertEqual(result.scoredQuestionIDs.count, 15)
+        XCTAssertEqual(result.durationMinutes, 15)
+    }
+
     func testANCCSelectionUsesCertificationSpecificContentDomain() throws {
         let blueprint = ExamBlueprint(
             certification: .fnpBC, totalItems: 3, scoredItems: 2, pretestItems: 1,
@@ -94,9 +147,20 @@ final class ExamBlueprintTests: XCTestCase {
         XCTAssertTrue(result.scoredQuestionIDs.contains("ANCC-P"))
     }
 
-    private func question(id: String, domain: String, age: String?, mapping: String = "aanpcbFnpC") throws -> PrepQuestion {
+    private func question(
+        id: String,
+        domain: String,
+        age: String?,
+        mapping: String = "aanpcbFnpC",
+        subjectID: String = "fixture"
+    ) throws -> PrepQuestion {
         let ageJSON = age.map { #""ageGroups":["\#($0)"]"# } ?? #""ageGroups":[] "#
-        let domainKey = mapping == "aanpcbFnpC" ? "practiceDomain" : "contentDomain"
+        let domainKey: String
+        switch mapping {
+        case "aanpcbFnpC": domainKey = "practiceDomain"
+        case "ccrnAdultDirectCare": domainKey = "domain"
+        default: domainKey = "contentDomain"
+        }
         let json = """
         {
           "questionId":"\(id)",
@@ -105,7 +169,7 @@ final class ExamBlueprintTests: XCTestCase {
           "options":{"A":"One","B":"Two","C":"Three","D":"Four"},
           "correctOptionId":"A",
           "rationale":"Because",
-          "taxonomy":{"subjectId":"fixture","subtopic":"fixture","difficulty":"moderate",\(ageJSON)},
+          "taxonomy":{"subjectId":"\(subjectID)","subtopic":"fixture","difficulty":"moderate",\(ageJSON)},
           "examMappings":{"\(mapping)":{"eligible":true,"\(domainKey)":"\(domain)"}},
           "reviewStatus":"clinically_reviewed"
         }
