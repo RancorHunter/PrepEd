@@ -57,8 +57,11 @@ public enum ProgressPayloadMerger {
                 var mergedChanges = result[key] as? [String: Any] ?? [:]
                 for (questionID, rawChange) in incomingChanges {
                     guard let change = rawChange as? [String: Any] else { continue }
-                    let previous = mergedChanges[questionID] as? [String: Any]
-                    if previous == nil || updatedAt(change) >= updatedAt(previous!) {
+                    if let previous = mergedChanges[questionID] as? [String: Any] {
+                        if updatedAt(change) >= updatedAt(previous) {
+                            mergedChanges[questionID] = change
+                        }
+                    } else {
                         mergedChanges[questionID] = change
                     }
                 }
@@ -85,8 +88,9 @@ public enum ProgressPayloadMerger {
             var bookmarks = Set(result[bookmarksKey] as? [String] ?? [])
             let changes = result[key] as? [String: Any] ?? [:]
             for (questionID, rawChange) in changes {
-                let change = rawChange as? [String: Any]
-                if change?["bookmarked"] as? Bool == true {
+                guard let change = rawChange as? [String: Any],
+                      let bookmarked = change["bookmarked"] as? Bool else { continue }
+                if bookmarked {
                     bookmarks.insert(questionID)
                 } else {
                     bookmarks.remove(questionID)

@@ -1,4 +1,6 @@
-# FNP source and structural reconciliation — 2026-12-23
+# FNP source and structural reconciliation — updated 2026-12-27
+
+> **Current inventory:** the active master now contains 1,093 unique questions. The detailed 1,086-question structural and reference metrics below are the dated December 23 audit snapshot; the December 27 inventory and category distribution are recorded in the current-state section below.
 
 ## Canonical bank and category shards
 
@@ -55,11 +57,11 @@ The original **1,104-question historical master has been recovered** from reposi
 - Commit `b709d673370eab97796a62e6a066f4202beeda50` removed 20 confirmed duplicate records, reducing the active master to 1,084 records and 1,084 unique IDs.
 - The 20 full original records are now preserved in `data/fnp/source-archive/fnp-duplicate-records-removed-2026-12-21.json`; they remain provenance records and are not loaded into the learner bank.
 - The metadata at the removal commit still declared 1,104 total questions and WHP 136 even though the active JSON master had been reduced to 1,084. The subsequent cleanup branch corrected the active metadata to 1,084 and WHP 133.
-- The current master contains 1,086 unique IDs: the 1,084 active-record baseline after the 20-record duplicate archive, plus FNP-WHP-0135 (reintroduced after the duplicate pass) and FNP-WHP-0095 (the later unique menopausal vasomotor-symptom question). Thus the current total reconciles as 1,104 − 20 archived duplicate records + 2 later active records = 1,086. The reintroduced WHP-0135 retains the same identifier, and its original archived version remains preserved.
+- The 1,086 count in the December 23 audit was an intermediate snapshot. The current master contains **1,093 unique IDs**. Exact reconciliation: the post-removal 1,084-record master plus nine later active records equals 1,093. Against the original 1,104-record master, 19 records remain archived as confirmed duplicates, one archived record (FNP-WHP-0135) was reintroduced under its original ID, and eight additional unique records were added: FNP-WHP-0095, FNP-GPP-1087, FNP-CV-1037, FNP-EMH-1029, FNP-WHP-0157, FNP-RI-1023, FNP-DH-0994, and FNP-DH-0995. Thus 1,104 − 19 archived records + 8 new active records = 1,093. The full original 20-record archive remains preserved; WHP-0135 is active again, leaving 19 archived records excluded from the learner bank.
 
 The Dec 20 WHP transcript for overall questions 951–1084 contains 134 numbered IDs. The prior content-level reconciliation identified 38 repeated stem pairs; the FNP-WHP-0076 / FNP-WHP-0116 pair shares a stem but tests distinct objectives and is retained as two questions. This yields 96 distinct learning objectives in that 134-entry sequence. Two unique source items absent from the 1,084 baseline were added as WHP-0137 and WHP-0138; 18 further WHP questions (WHP-0139 through WHP-0156) were subsequently added during the historical completion pass. The 1,104 count is therefore a real pre-dedup master, not a fabricated or purely estimated total.
 
-The current WHP category count is 135. The historical WHP count of 136 was reduced by the duplicate-removal commit, which removed three WHP records: FNP-WHP-0040, FNP-WHP-0046, and FNP-WHP-0135. The uploaded 1,084-record source ZIP contains the infant RSV and preeclampsia-prevention items under original IDs FNP-RI-1019 and FNP-PH-0031; the 1,104-record repository master and current bank represent those same learning items as FNP-WHP-0135 and FNP-WHP-0136. FNP-WHP-0135 was later reintroduced after the duplicate pass, and FNP-WHP-0095 was added as a unique menopause question. The other two removed WHP records remain excluded because their learning objectives are represented in Respiratory/Infectious (FNP-RI-0918, bronchiolitis) and Dermatology/HEENT (FNP-DH-0019, adolescent acne). This explains the current WHP count: 136 − 3 duplicate WHP records + 2 later active WHP records = 135. No unrelated question was moved to force the count.
+The current WHP category count is **136**. The historical WHP count was also 136. Of the three archived WHP records, FNP-WHP-0135 was reintroduced, while FNP-WHP-0040 and FNP-WHP-0046 remain archived because their objectives are represented in Respiratory/Infectious (FNP-RI-0918, bronchiolitis) and Dermatology/HEENT (FNP-DH-0019, adolescent acne). Two later unique WHP questions, FNP-WHP-0095 and FNP-WHP-0157, are active. The net category count is therefore 136 − 2 remaining archived WHP duplicates + 2 new active WHP questions = 136. No unrelated question was moved to force the count.
 
 FNP-WHP-0135 and FNP-WHP-1025 previously overlapped on first-season infant RSV monoclonal-antibody eligibility. FNP-WHP-1025 has now been revised to the distinct 2026–2027 AAP second-season high-risk recommendation for a child with Down syndrome, preserving both question IDs while eliminating the repeated decision objective.
 
@@ -67,6 +69,29 @@ The uploaded 1,084-record ZIP and preserved repository snapshot remain valuable 
 
 
 
+
+## Current active category inventory — 2026-12-27
+
+The current 1,093-question master was recounted directly from the FNP taxonomy subject IDs. These are active learner-bank counts, not the historical pre-dedup category snapshot:
+
+| Category | Active questions |
+|---|---:|
+| Cardiovascular | 129 |
+| Respiratory / Infectious | 85 |
+| Endocrine / Metabolic / Hematology | 97 |
+| Gastrointestinal / Hepatobiliary | 102 |
+| Women's Health / Pregnancy / Pediatrics | 136 |
+| Neurology / Psychiatry | 84 |
+| Musculoskeletal / Rheumatology | 75 |
+| Renal / Genitourinary | 84 |
+| Dermatology / HEENT | 76 |
+| Geriatrics / Prevention / Professional / Mixed | 42 |
+| Advanced Pharmacology / Medication Safety | 58 |
+| Integrated Multisystem | 59 |
+| Population Health / Screening / Prevention | 66 |
+| **Total** | **1,093** |
+
+The earlier 1,104 category snapshot describes the pre-dedup master. The 11-question net difference is explained by the 19 archived duplicate records that remain excluded and eight later unique additions, offset by reintroduction of FNP-WHP-0135. The current source-bank inventory and CI audit both report 1,093 unique active IDs.
 
 ## Archived duplicate-record disposition map
 
@@ -99,7 +124,7 @@ The archived records remain preserved in data/fnp/source-archive/fnp-duplicate-r
 
 ## Disposition
 
-The current master and all 13 shards remain canonical. The historical count reconciliation preserves the 20 removed source records in the provenance archive. A separate subsequent overlap correction revised FNP-WHP-1025 to the 2026–2027 second-season high-risk RSV recommendation so it tests a distinct objective from FNP-WHP-0135. The recoverable 1,084-record ZIP, exact 1,104-record repository master, archived duplicate records, and 1,086-record current master now have their count differences and provenance documented.
+The current 1,093-record master and all 13 shards remain canonical. The historical count reconciliation preserves all 20 removed source records in the provenance archive, with 19 remaining excluded and FNP-WHP-0135 reintroduced. A separate subsequent overlap correction revised FNP-WHP-1025 to the 2026–2027 second-season high-risk RSV recommendation so it tests a distinct objective from FNP-WHP-0135. The recoverable 1,084-record post-removal master, exact 1,104-record pre-dedup master, archived duplicate records, and 1,093-record current master now have their count differences and provenance documented.
 
 
 Final automated closeout: the production-branch CI run 51504256681 passed the FNP overlap adjudication, all 161 unit/structural/reference tests, and the real-browser and production-hosted smoke suites. The 1,104-to-1,086 source reconciliation and WHP 135 active-count result are now covered by the documented source archive and per-record disposition map.

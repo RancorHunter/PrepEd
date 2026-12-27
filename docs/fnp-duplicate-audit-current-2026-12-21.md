@@ -1,5 +1,7 @@
 # FNP duplicate and near-duplicate screen — 2026-12-21
 
+> Historical snapshot: this 1,084-question result describes the December 21 post-dedup bank. The active master was subsequently expanded and now contains 1,093 unique IDs; see docs/fnp-reconciliation-audit-2026-12-23.md for the December 27 reconciliation and current category counts.
+
 ## Result
 
 - Scope: **1,084 FNP questions** mapped for AANPCB FNP-C and ANCC FNP-BC.

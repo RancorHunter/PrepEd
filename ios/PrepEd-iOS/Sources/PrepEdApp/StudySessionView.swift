@@ -85,7 +85,10 @@ struct StudySessionView: View {
             await preloadQuestions()
         }
         .onChange(of: scenePhase) { _, phase in
-            if phase == .active { saveProgress() }
+            if phase == .active {
+                saveProgress()
+                saveBookmarks()
+            }
         }
         .task(id: startedAt) {
             guard let startedAt, let mode = selectedMode,

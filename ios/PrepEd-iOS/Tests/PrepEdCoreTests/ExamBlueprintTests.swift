@@ -57,9 +57,9 @@ final class ExamBlueprintTests: XCTestCase {
         }
     }
 
-    func testDomainQuotasSumToScoredExamItems() {
+    func testDomainQuotasSumToScoredExamItems() throws {
         for certification in [Certification.fnpC, .fnpBC, .ccrnAdult, .cmc] {
-            let blueprint = try! XCTUnwrap(ExamBlueprint.forCertification(certification))
+            let blueprint = try XCTUnwrap(ExamBlueprint.forCertification(certification))
             XCTAssertEqual(blueprint.domains.reduce(0) { $0 + $1.scoredItems }, blueprint.scoredItems)
             XCTAssertEqual(blueprint.scoredItems + blueprint.pretestItems, blueprint.totalItems)
         }
