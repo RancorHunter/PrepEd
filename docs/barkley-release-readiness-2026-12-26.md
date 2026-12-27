@@ -371,3 +371,8 @@ Both prior undated BARKLEY-0422 references were replaced by dated FDA communicat
 ## Additional publisher verification — CDC source tranche (2026-12-27)
 
 Fifteen CDC source instances across BARKLEY-0367, 0415, 0439, 0441, 0445, 0470, 0492, 0495, 0496, and 0497 were checked against CDC publisher pages. Dates were recorded exactly as displayed; the head-lice citation was normalized to the canonical URL. No question content changed. Inventory reconciled to 785 references, 203 pre-2022 instances, and 138 undated instances across 137 source locators. The remaining undated-source queue and full-bank claim-alignment review remain open; release remains **HOLD**.
+
+
+## CMS Medicare billing source and claim-fit tranche — 2026-12-27
+
+Updated BARKLEY-0517, 0519, 0524, and 0525 against current CMS publisher sources. The NP 85% PFS question now explicitly specifies non-facility services and distinguishes the fee-schedule allowance from Medicare's usual 80% payment share. The incident-to item now reflects CMS's current direct-supervision and initiating-service requirements and no longer makes a broad unsupported virtual-presence claim. Current inventory: **787 references; 203 pre-2022; 136 undated instances**. Full claim-fit review and browser/accessibility acceptance remain open; release remains **HOLD**.
