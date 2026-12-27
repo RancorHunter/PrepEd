@@ -683,3 +683,13 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0241, 0242, 0277:** direct IDSA index explicitly labels the 2014 SSTI guideline Current; retained for bite/SSTI recommendations rather than treating age as supersession.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Three current Merck references were added to close a direct claim-fit gap.
 - Updated inventory: **553 questions; 785 reference instances; 198 pre-2022 instances across 160 locators; 168 undated instances across 167 locators**.
+
+
+### Publisher verification — melanoma, psoriasis, tinea capitis, and nursing credentialing (December 27, 2026)
+
+- **BARKLEY-0235 — melanoma recognition/biopsy:** both AAD pages opened directly. The ABCDE page explicitly defines asymmetry, border, color, diameter, and evolution; the diagnosis page says biopsy is the only way to confirm skin cancer. Neither page displays a publication/update date; both remain undated but claim-fit verified.
+- **BARKLEY-0239 — psoriasis:** AAD signs/symptoms page directly supports sharply demarcated plaques with silvery scale and nail pitting. No date displayed; retained as undated.
+- **BARKLEY-0244 — tinea capitis:** the exact AAD URL could not be opened by the current source reader, so no date/currentness claim is made. The cited AAP Red Book 2024–2027 chapter remains the primary current pediatric treatment source.
+- **BARKLEY-0291 — NP scope:** NCSBN's official NPA Toolkit directly supports the role of state Nurse Practice Acts and board rules; no date displayed.
+- **BARKLEY-0292 — licensure vs certification:** NCSBN and ANCC pages were checked separately. NCSBN supports legal practice authority from state law/boards; ANCC says certification demonstrates specialty expertise and validates knowledge. The ANCC register record's verification status was corrected so it no longer incorrectly repeats the adjacent NCSBN source status. Both remain undated.
+- No question content or reference counts changed. The undated register remains **168 instances across 167 locators**.
