@@ -412,3 +412,12 @@ The current Barkley bank contains 553 questions and 782 reference instances. The
 - Reconciled instance register after removing the two now-dated BARKLEY-0124 citation instances: **553 questions; 780 total references; 164 pre-2022 instances; 270 undated instances across 248 unique undated source locators**. Pre-2022 counts are unchanged. The undated register now contains 270 records.
 - The content and documentation commits have been pushed to the Barkley audit branch. Newest-head CI is pending; no validation result is claimed for these commits yet.
 - PR remains draft/unmerged; release remains on HOLD. No deployment or protected-branch change was made.
+
+
+### Publisher date verification — urolithiasis imaging and medical expulsive therapy (December 27, 2026)
+
+- **BARKLEY-0119 — suspected ureteral stone imaging:** the ACR publisher document labels the Appropriateness Criteria **“New 2023”** and supports noncontrast CT as usually appropriate initial imaging for nonpregnant adults with acute flank pain and suspected stone disease. The citation now records the publisher's 2023 designation and claim-specific scope.
+- **BARKLEY-0120 — medical expulsive therapy:** the EAU publisher citation-information page identifies the Urolithiasis guideline as the 2026 edition (ISBN 978-94-92671-32-5). The question's EAU citation now records the edition and the relevant Section 3.4.3 claim about alpha-blockers for distal ureteral stones greater than 5 mm in suitable patients.
+- No question stem, answer key, rationale, or clinical pearl changed. The batch, question-level audit entries, and undated-reference register were synchronized.
+- Updated undated-source inventory: **553 questions; 780 total reference instances; 164 pre-2022 instances; 268 undated instances across 246 unique source locators**. The two newly dated citations were removed from the undated register; pre-2022 totals are unchanged.
+- Newest-head CI remains pending; no pass is claimed for these commits. PR remains draft/unmerged and release remains on HOLD.
