@@ -67,6 +67,7 @@ final class QuestionDecodingTests: XCTestCase {
         XCTAssertEqual(question.options.count, 4)
         XCTAssertEqual(question.correctOptionID, "B")
         XCTAssertEqual(question.rationale.distractors.count, 3)
+        XCTAssertEqual(Set(question.rationale.distractors.map(\.optionID)), Set(["A", "C", "D"]))
         XCTAssertTrue(question.isEligible(for: .cmc))
     }
 
