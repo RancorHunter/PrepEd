@@ -655,3 +655,8 @@ The AAO EyeNet HZO article was dated January 1, 2020 in the prior publisher/sour
 ### Final FDA-source inventory reconciliation (December 27, 2026)
 
 The fluoroquinolone question's two prior citations were both undated in the register; both have now been replaced by dated FDA communications (July 26, 2016 and July 10, 2018). The 2018 link now uses FDA's archived publisher URL ucm611032.htm. The antidepressant overview was replaced with current DailyMed sertraline labeling, and the montelukast citation was dated March 4, 2020. Recomputed from all current batches: **553 questions; 782 references; 198 pre-2022 instances across 160 locators (181 citation strings across 182 questions); 171 undated instances across 170 locators**.
+
+
+### Publisher verification — iPLEDGE REMS current operational requirements (December 27, 2026)
+
+- **BARKLEY-0247 — isotretinoin safety:** opened the FDA's live Questions and Answers on the iPLEDGE REMS directly. It confirms embryo-fetal toxicity, required patient enrollment and prescriber/pharmacy registration, and the latest modifications approved February 9, 2026 and fully implemented November 15, 2026. The Q&A itself shows no publication/update date; retained as undated rather than mislabeling implementation dates as a page date. The content is current and directly supports the question's fetal-risk/REMS claims.
