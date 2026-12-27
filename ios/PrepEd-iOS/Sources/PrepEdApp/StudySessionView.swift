@@ -50,6 +50,7 @@ private enum StudyMode: String, CaseIterable, Identifiable {
 struct StudySessionView: View {
     let certification: Certification
 
+    @ObservedObject private var account = AccountService.shared
     @State private var selectedMode: StudyMode?
     @State private var questions: [PrepQuestion] = []
     @State private var currentIndex = 0
@@ -62,7 +63,7 @@ struct StudySessionView: View {
     @State private var incorrectIDs: Set<String> = []
     @State private var completedIDs: Set<String> = []
 
-    private var progressKey: String { "preped.progress.\(certification.rawValue)" }
+    private var progressKey: String { "preped.progress.\(account.account?.id ?? "guest").\(certification.rawValue)" }
     private var currentQuestion: PrepQuestion? {
         questions.indices.contains(currentIndex) ? questions[currentIndex] : nil
     }
@@ -80,6 +81,7 @@ struct StudySessionView: View {
         .navigationBarTitleDisplayMode(.inline)
         .toolbarColorScheme(.dark, for: .navigationBar)
         .task { restoreProgress() }
+        .onChange(of: account.account?.id) { _, _ in restoreProgress() }
     }
 
     private var modePicker: some View {
@@ -340,6 +342,19 @@ struct StudySessionView: View {
         )
         guard let data = try? JSONEncoder().encode(saved) else { return }
         UserDefaults.standard.set(data, forKey: progressKey)
+        guard account.account != nil else { return }
+        let snapshot: [String: Any] = [
+            "completedQuestionIDs": completedIDs.sorted(),
+            "incorrectQuestionIDs": incorrectIDs.sorted(),
+            "updatedAt": ISO8601DateFormatter().string(from: Date())
+        ]
+        Task {
+            do {
+                try await account.syncCertificationProgress(snapshot, certificationID: certification.rawValue)
+            } catch {
+                errorMessage = "Progress saved on this device; cloud sync pending: \(error.localizedDescription)"
+            }
+        }
     }
 }
 
