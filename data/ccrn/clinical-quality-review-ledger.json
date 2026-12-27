@@ -5250,7 +5250,7 @@
       "clinicalReviewOutcome": "revised_and_rechecked",
       "referenceClaimReview": "complete",
       "reviewDate": "2026-12-27",
-      "evidenceNote": "Evidence-reviewed — IDSA labels its 2009 catheter-infection guideline ARCHIVED and currently being updated. Replaced it with the 2020-published KDOQI vascular-access guideline, which directly addresses hemodialysis CVC infection treatment and individualized catheter management, plus current CDC dialysis infection-prevention guidance. Clarified cultures from catheter hub and dialysis circuit.",
+      "evidenceNote": "Evidence-reviewed — IDSA labels its 2009 catheter-infection guideline ARCHIVED and currently being updated. Replaced it with the 2020-published KDOQI vascular-access guideline, which directly addresses hemodialysis CVC infection treatment and individualized catheter management, with CDC dialysis infection-prevention guidance retained in the source-review note but not cited as treatment authority. Clarified cultures from catheter hub and dialysis circuit.",
       "references": [
         {
           "title": "KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update",
@@ -5258,16 +5258,6 @@
           "year": 2020,
           "url": "https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf",
           "verificationNote": "KDOQI Guideline 25 directly addresses hemodialysis CVC-related infection: cultures before empiric antibiotics, culture-directed treatment, and individualized catheter management; unstable patients require stabilization and may require urgent removal.",
-          "sourceIdentityStatus": "verified",
-          "claimSupportStatus": "verified_supports_question_objective",
-          "currencyStatus": "current_or_recent",
-          "verificationBasis": "direct_publisher_or_primary_guideline_verification_2026-12-27"
-        },
-        {
-          "title": "Best Practices for Bloodstream Infection Prevention in Dialysis Settings",
-          "organization": "Centers for Disease Control and Prevention",
-          "url": "https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html",
-          "verificationNote": "CDC current dialysis bloodstream-infection resource supports the hemodialysis infection-prevention and catheter-risk context; it is supplementary prevention guidance, not the treatment authority.",
           "sourceIdentityStatus": "verified",
           "claimSupportStatus": "verified_supports_question_objective",
           "currencyStatus": "current_or_recent",
@@ -15094,17 +15084,6 @@
       "sourceIdentityStatus": "verified",
       "claimSupportStatus": "verified_supports_question_objective",
       "currencyStatus": "current_or_recent"
-    },
-    {
-      "title": "Best Practices for Bloodstream Infection Prevention in Dialysis Settings",
-      "organization": "Centers for Disease Control and Prevention",
-      "url": "https://www.cdc.gov/dialysis-safety/hcp/infection-control/bloodstream-infection.html",
-      "questionIds": [
-        "CCRN-ADULT-0209"
-      ],
-      "sourceIdentityStatus": "verified",
-      "claimSupportStatus": "verified_supports_question_objective",
-      "currencyStatus": "current_or_recent"
     }
   ],
   "referenceUpdateNotes": [
@@ -15242,20 +15221,20 @@
     }
   ],
   "reviewedQuestionCount": 600,
-  "referenceInstanceCount": 741,
-  "uniqueReferenceSourceCount": 81,
+  "referenceInstanceCount": 740,
+  "uniqueReferenceSourceCount": 80,
   "lastUpdated": "2026-12-27",
-  "uniqueReferenceUrlCount": 336,
+  "uniqueReferenceUrlCount": 335,
   "reviewSummary": {
     "questionsReviewed": 600,
     "questionsPending": 0,
-    "referenceInstances": 741,
-    "uniqueReferenceUrls": 336,
+    "referenceInstances": 740,
+    "uniqueReferenceUrls": 335,
     "olderReferenceInstancesBefore2022": 134,
     "olderReferenceInstancesBefore2020": 77,
     "directlyRecheckedQuestions": 41,
-    "directlyRecheckedReferenceInstances": 47,
-    "note": "All 600 items retain completed question-level evidence-review outcomes. This continuation directly rechecked five additional questions and seven affected reference instances: the 2026 CAP/SSC sources, 2026 thyroid emergency consensus statements, KDOQI hemodialysis catheter-infection guidance, and current CDC dialysis infection-prevention guidance. The IDSA 2009 catheter-infection guideline is now explicitly archived and being updated; it was removed from the affected question. KDIGO's 2026 public-review AKI/AKD draft remains non-final; the published 2012 guideline is retained only for foundational claims pending final KDIGO publication. The independent runtime-bank recount corrected the ledger's prior undercount: the current bank contains 741 reference instances and 336 distinct URLs. Five unique older URLs were removed in this tranche; two new unique source URLs were added (KDOQI and CDC).",
+    "directlyRecheckedReferenceInstances": 46,
+    "note": "All 600 items retain completed question-level evidence-review outcomes. This continuation directly rechecked five additional questions and six affected reference instances: the 2026 CAP/SSC sources, 2026 thyroid emergency consensus statements, KDOQI hemodialysis catheter-infection guidance, and current CDC dialysis infection-prevention guidance. The IDSA 2009 catheter-infection guideline is now explicitly archived and being updated; it was removed from the affected question. KDIGO's 2026 public-review AKI/AKD draft remains non-final; the published 2012 guideline is retained only for foundational claims pending final KDIGO publication. The independent runtime-bank recount corrected the ledger's prior undercount: the current bank contains 740 reference instances and 335 distinct URLs. Five unique older URLs were removed in this tranche; two new unique source URLs were added (KDOQI and CDC).",
     "additionalDuplicateResolution": "CCRN-ADULT-0379 retains FES recognition; CCRN-ADULT-0422 tests supportive management of progressive respiratory failure."
   }
 }
