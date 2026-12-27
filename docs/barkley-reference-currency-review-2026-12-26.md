@@ -896,3 +896,15 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0480 — Ménière disease:** PubMed confirms the Bárány Society diagnostic-criteria article was published in 2015 (J Vestib Res. 25[1]:1–7; DOI 10.3233/VES-150549). The separate AAO-HNSF 2020 guideline remains the more recent primary clinical guideline.
 - Updated source citations, audit records, register, and regression tests. Removed one non-claim-matched citation; no question stems, answers, or teaching content changed.
 - Reconciled inventory: **553 questions; 784 reference instances; 214 pre-2022 instances across 176 locators (197 citation strings, 192 questions); 78 undated instances across 77 unique locators**.
+
+
+## Publisher verification and claim-alignment continuation — dizziness, axial spondyloarthritis, stenosis, oral cancer, and TMD (2026-12-27)
+
+- **BARKLEY-0479 — dizziness history:** removed the BPPV-specific AAO-HNS guideline because the item asks about the general timing/trigger approach, not BPPV diagnosis or management. GRACE-3 remains the claim-matched source.
+- **BARKLEY-0488 — ankylosing spondylitis:** corrected a materially wrong PubMed link. PMID 286194 is a 1979 nongonococcal urethritis article. Replaced it with the actual modified New York criteria paper: van der Linden et al., *Arthritis & Rheumatism*. 1984;27(4):361–368; DOI 10.1002/art.1780270401; PMID 6231933. The separate 2022 ASAS-EULAR recommendations remain current management guidance.
+- **BARKLEY-0489 — lumbar spinal stenosis:** NASS's official completed-guidelines index identifies the stenosis guideline as completed in 2011 and does not list a newer stenosis-specific guideline. Dated the citation 2011 and retained the 2024 AAFP review as newer clinical support; no recent reaffirmation is implied.
+- **BARKLEY-0505 — oral leukoplakia:** ACS Oral Cavity and Oropharyngeal Cancer page displays Last Revised March 23, 2026; retained as supplementary education, with the 2026 ADA living guideline as the primary biopsy/referral authority.
+- **BARKLEY-0506 — temporomandibular disorder:** NIDCR TMD page displays Last Reviewed September 2026; it supports conservative first-line care and avoiding irreversible procedures, alongside the 2023 BMJ guideline.
+- **BARKLEY-0513 and BARKLEY-0515:** opened NIA advance-directives, AMA Opinion 5.2, and CAPC About Palliative Care pages directly. Each supports its claim, but no page-level publication/update date is displayed; they remain explicitly undated. The CAPC training page's date was not transferred to the separate CAPC child page.
+- Updated question-level audit, source register, and regression tests. Removed one non-claim-matched reference and corrected one wrong source link.
+- Reconciled inventory: **553 questions; 783 reference instances; 216 pre-2022 instances across 178 locators (199 citation strings, 194 questions); 73 undated instances across 72 unique locators**.
