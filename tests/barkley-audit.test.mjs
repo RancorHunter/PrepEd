@@ -894,7 +894,7 @@ test("Barkley panic and predictive-value citations resolve to current claim-alig
   for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   const panic=all.find(q=>q.questionId==="BARKLEY-0391");
-  assert.ok(panic.references.some(r=>r.includes("medlineplus.gov/encycl/article/000924.htm") && /May 15, 2026/.test(r)));
+  assert.ok(panic.references.some(r=>r.includes("medlineplus.gov/ency/article/000924.htm") && /May 15, 2026/.test(r)));
   assert.ok(panic.references.some(r=>r.includes("msdmanuals.com/professional/") && /April 2026/.test(r)));
   assert.ok(!panic.references.some(r=>r.includes("psychiatry.org/patients-families/anxiety-disorders/panic-disorder")));
   const ppv=all.find(q=>q.questionId==="BARKLEY-0428");
@@ -912,7 +912,8 @@ test("Barkley older essential-tremor and antipsychotic-monitoring sources are re
   for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
   const tremor=all.find(q=>q.questionId==="BARKLEY-0197");
   assert.match(tremor.stem,/commonly used medication options/i);
-  assert.match(tremor.rationale.correctAnswer,/2026.*insufficient evidence/i);
+  assert.match(tremor.rationale.correctAnswer,/2026/i);
+  assert.match(tremor.rationale.correctAnswer,/insufficient for confident efficacy conclusions/i);
   assert.ok(tremor.references.some(r=>r.includes("doi.org/10.1002/mds.70184") && /January 20, 2026/.test(r)));
   const monitoring=all.find(q=>q.questionId==="BARKLEY-0213");
   assert.ok(monitoring.references.some(r=>r.includes("Standards of Care in Diabetes—2026") && /2.16b/.test(r)));
