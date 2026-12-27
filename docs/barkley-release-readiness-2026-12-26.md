@@ -340,3 +340,12 @@ Both prior undated BARKLEY-0422 references were replaced by dated FDA communicat
 - ATA professional index still lists the 2014 hypothyroidism guideline; no newer ATA replacement identified.
 - IDSA explicitly labels its 2014 SSTI guideline Current, including relevant bite/SSTI guidance.
 - Inventory: **553 questions; 785 references; 198 pre-2022; 168 undated instances across 167 locators**. Release remains **HOLD** pending remaining undated-source and semantic audit closure.
+
+
+## Publisher verification continuation — melanoma, psoriasis, tinea, and nursing credentials (2026-12-27)
+
+- AAD melanoma ABCDE and diagnosis/biopsy pages directly checked; both remain undated but claim-fit verified.
+- AAD psoriasis signs/symptoms page directly checked; no date displayed; claim-fit verified.
+- AAD tinea capitis URL was inaccessible to the source reader; no date inferred. AAP Red Book 2024–2027 remains the primary clinical source.
+- NCSBN NPA Toolkit and ANCC certification pages checked separately. Corrected the ANCC register record so its verification status accurately reflects ANCC rather than NCSBN.
+- No bank/reference-count changes. Inventory remains **785 references; 168 undated instances across 167 locators**. Release remains **HOLD**.
