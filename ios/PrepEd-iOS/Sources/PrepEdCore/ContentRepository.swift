@@ -37,9 +37,7 @@ public struct ContentRepository: Sendable {
         self.internalPreviewBaseURL = internalPreviewBaseURL
     }
 
-    public func loadQuestions(
-        for certification: Certification,
-            ) async throws -> [PrepQuestion] {
+    public func loadQuestions(for certification: Certification) async throws -> [PrepQuestion] {
         let questions: [PrepQuestion]
         let isPreview: Bool
         switch certification {
