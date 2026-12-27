@@ -308,3 +308,23 @@ test("Barkley undated-reference instance register matches the current question b
     assert.ok(record.sourceLocator && record.referenceText.includes(record.sourceLocator), `${record.questionId} source locator must match its citation`);
   }
 });
+
+
+test("NIMH publisher review dates are recorded for Barkley mental-health references", () => {
+  const all = [];
+  for (let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const expected = {
+    "BARKLEY-0201": "https://www.nimh.nih.gov/health/topics/depression",
+    "BARKLEY-0207": "https://www.nimh.nih.gov/health/topics/bipolar-disorder",
+    "BARKLEY-0210": "https://www.nimh.nih.gov/health/topics/anxiety-disorders"
+  };
+  const register = JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  for (const [id, locator] of Object.entries(expected)) {
+    const q = all.find(item => item.questionId === id);
+    assert.ok(q, `missing ${id}`);
+    const citation = q.references.find(reference => reference.includes(locator));
+    assert.ok(citation, `${id} retains its NIMH source`);
+    assert.match(citation, /last reviewed December 2024/i, `${id} records the publisher review date`);
+    assert.ok(!register.records.some(record => record.questionId === id && record.sourceLocator === locator), `${id} is not counted as undated`);
+  }
+});
