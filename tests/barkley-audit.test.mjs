@@ -722,7 +722,8 @@ test("Barkley ABA burn-depth, NIH PJP prophylaxis, AAO allergy-source relevance,
   assert.equal(register.undatedReferenceInstances,73);
   assert.equal(register.uniqueUndatedSourceLocators,72);
   assert.equal(register.pre2022ReferenceInstances,216);
-  for(const id of ["BARKLEY-0403","BARKLEY-0412","BARKLEY-0480"]) assert.ok(!register.records.some(r=>r.questionId===id));
+  for(const id of ["BARKLEY-0412","BARKLEY-0480"]) assert.ok(!register.records.some(r=>r.questionId===id));
+  assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0403"&&r.referenceIndex===1));
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0408"&&r.referenceIndex===0));
 });
 
