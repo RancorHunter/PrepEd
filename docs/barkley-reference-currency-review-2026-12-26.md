@@ -804,10 +804,14 @@ An independent batch-to-register comparison found one stale undated-register ent
 
 ### Final accounting correction — current-through sources and CMS page cross-link (December 27, 2026)
 
-- **BARKLEY-0295:** the eCFR citation explicitly records “current through December 22, 2026; last amended December 18, 2026.” It is therefore a dated current-through source under the register's four-digit-year rule, not an undated record.
-- **BARKLEY-0525:** the CMS incident-to page itself has no date, but the parent hub's May 13, 2026 last-modified date is recorded separately in the audit notes; it is not attributed to the undated child page, which remains in the undated register.
-- Updated the undated register to remove these two stale rows and reconcile the actual current bank inventory.
-- Recomputed directly from all 13 current batches: **553 questions; 785 references; 201 pre-2022 instances across 164 locators (184 unique citation strings across 183 questions); 123 undated instances across 122 unique locators**. The 553 question-level audit records remain complete.
+- **BARKLEY-0295:** eCFR §164.512(j) explicitly records “current through December 22, 2026; last amended December 18, 2026.” It is a dated current-through source and is not in the undated register.
+- **BARKLEY-0525:** the CMS Incident To child page itself has no publication/update date and remains in the undated register. The parent hub's May 13, 2026 last-modified date is recorded separately as a currentness cross-check, not attributed to the child page.
+- Recomputed directly from all 13 current batches: **553 questions; 785 references; 201 pre-2022 instances across 164 locators (184 unique citation strings across 183 questions); 124 undated instances across 123 unique locators**. The 553 question-level audit records remain complete.
+
+### Febrile-seizure guideline lifecycle — BARKLEY-0438 (December 27, 2026)
+
+- The 2011 AAP simple febrile-seizure CPG is historical/expired as an active guideline under the AAP five-year lifecycle policy; no reaffirmation was located.
+- Retained it only as historical context and added the 2024 systematic review of international guidelines as the current synthesis for the simple-seizure definition and routine-testing principle.
 
 
 ## Authoritative current inventory — 2026-12-27
