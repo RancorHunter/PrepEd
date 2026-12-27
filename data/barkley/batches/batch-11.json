@@ -1015,7 +1015,7 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CMS. Overview of Coding and Classification Systems: ICD-10-CM is used by providers to code diagnoses across healthcare settings. https://www.cms.gov/cms-guide-medical-technology-companies-and-other-interested-parties/coding/overview-coding-classification-systems",
+      "CMS. Overview of Coding and Classification Systems; page last modified September 29, 2026. ICD-10-CM is used for diagnosis coding and is maintained by CDC/NCHS. https://www.cms.gov/cms-guide-medical-technology-companies-and-other-interested-parties/coding/overview-coding-classification-systems",
       "CDC/NCHS. ICD-10-CM Official Guidelines for Coding and Reporting, FY 2026. https://www.cdc.gov/nchs/icd/icd-10-cm/index.html"
     ]
   },
@@ -1136,7 +1136,7 @@
     "reviewStatus": "draft",
     "references": [
       "American Medical Association. Office/Outpatient E/M Coding: selection by medical decision making or total time on date of encounter; MDM has three elements. https://www.ama-assn.org/practice-management/cpt/office-outpatient-evaluation-and-management-services-guidelines",
-      "CMS. Evaluation and Management Services Guide. https://www.cms.gov/files/document/mln006764-evaluation-management-services-guide.pdf"
+      "CMS. MLN006764, Evaluation and Management Services, May 2026. https://www.cms.gov/files/document/mln006764-evaluation-management-services.pdf"
     ]
   },
   {
@@ -1381,7 +1381,7 @@
     "questionId": "BARKLEY-0524",
     "number": 524,
     "topic": "Medicare payment for nurse practitioners",
-    "stem": "A nurse practitioner enrolls with Medicare and bills directly under the NP's own NPI for covered services that meet applicable requirements. What is the general Medicare physician fee schedule payment rate for services furnished and billed by an NP under the NP's own billing number?",
+    "stem": "A nurse practitioner enrolls with Medicare and bills directly under the NP's own NPI for a covered professional service furnished in an office or other non-facility setting. What is the general Medicare Physician Fee Schedule allowance for the NP's service, compared with the physician fee schedule amount for the same service?",
     "options": [
       {
         "id": "A",
@@ -1402,7 +1402,7 @@
     ],
     "correctOptionId": "C",
     "rationale": {
-      "correctAnswer": "Under the general Medicare Part B physician fee schedule rule, covered NP professional services billed under the NP's own billing number are generally allowed at 85% of the physician fee schedule amount in applicable non-facility settings. This describes the fee-schedule allowance, not the percentage Medicare necessarily pays to the provider after beneficiary cost sharing: Medicare generally pays its share (commonly 80% after the Part B deductible) of the allowed amount, with the beneficiary or supplemental coverage responsible for the remaining share. Payment rules can differ by setting and service.",
+      "correctAnswer": "For covered NP professional services furnished outside a hospital or skilled nursing facility and billed under the NP's own number, Medicare generally allows the lesser of the actual charge or 85% of the amount a physician receives under the Medicare Physician Fee Schedule. Medicare's payment to the provider is generally 80% of the allowed amount after the Part B deductible, with the remaining coinsurance generally the beneficiary's responsibility. Hospital and SNF settings have different payment rules.",
       "distractors": [
         {
           "optionId": "A",
@@ -1418,7 +1418,7 @@
         }
       ]
     },
-    "clinicalPearl": "Distinguish direct NP billing from qualifying incident-to billing; they are separate payment pathways with different requirements.",
+    "clinicalPearl": "Distinguish the 85% NP fee-schedule allowance from Medicare's usual 80% Part B payment share. Confirm the setting, actual charge, deductible, coinsurance, and any applicable facility rules.",
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Medicare payment for nurse practitioners",
@@ -1432,7 +1432,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CMS. Medicare Information for Advanced Practice Registered Nurses, Physician Assistants, and Other Non-Physician Practitioners. https://www.cms.gov/Outreach-and-Education/Medicare-Learning-Network-MLN/MLNProducts/Downloads/Medicare-Information-for-Advanced-Practice-Registered-Nurses-Physician-Assistants-and-Other-Non-Physician-Practitioners.pdf"
+      "CMS. Advanced Practice Registered Nurses (APRNs); page last modified May 13, 2026. NP services billed outside a hospital or SNF are paid at 80% of the lesser of actual charge or 85% of the physician PFS amount. https://www.cms.gov/medicare/payment/fee-schedules/physician-fee-schedule/advanced-practice-non-physician-practitioners/advanced-practice-registered-nurses-aprns",
+      "CMS. Medicare Claims Processing Manual, Chapter 12, section 120: NP/CNS services payment methodology; Rev. 2656, issued May 7, 2026. https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/clm104c12.pdf"
     ]
   },
   {
@@ -1461,7 +1462,7 @@
     ],
     "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Medicare incident-to is a distinct billing pathway, not a blanket way to bill an NP's professional service under a physician's NPI. An NP may bill professional services under the NP's own NPI at the applicable NP rate, or may furnish services in an auxiliary-personnel capacity incident to a supervising physician's or other eligible practitioner's professional services when all applicable requirements are met. These include an initiating professional service and active management of the course of treatment, an eligible billing relationship and setting, and the required level of supervision. The supervising practitioner who meets the requirements bills under their own NPI. Supervision rules and exceptions are setting- and service-specific; current regulations include limited virtual-presence provisions for certain services beginning in 2026. Verify current CMS rules before billing.",
+      "correctAnswer": "Incident-to billing is a separate Medicare pathway, not a blanket way to bill an NP's professional service under a physician's NPI. The service must be an integral part of the patient's normal treatment after an initiating professional service, with the supervising practitioner remaining actively involved. It must meet the applicable billing relationship, office/clinic setting, expense, and direct-supervision requirements; only the eligible supervising practitioner who meets the requirements bills the service. Requirements and exceptions are setting- and service-specific, so the current CMS rule for the exact service must be checked.",
       "distractors": [
         {
           "optionId": "A",
@@ -1477,7 +1478,7 @@
         }
       ]
     },
-    "clinicalPearl": "Never use incident-to billing solely to obtain a higher reimbursement rate. Confirm the current CMS rules for the exact setting and service.",
+    "clinicalPearl": "Never use incident-to billing solely to obtain a higher reimbursement rate. Verify the initiating service, active management, eligible billing practitioner, setting, direct supervision, and current CMS exceptions before submitting the claim.",
     "taxonomy": {
       "subjectId": "professional-role-evidence",
       "subtopic": "Incident-to billing",
@@ -1491,7 +1492,8 @@
     },
     "reviewStatus": "draft",
     "references": [
-      "CMS. Medicare Benefit Policy Manual, Chapter 15: Covered Medical and Other Health Services (incident-to requirements). https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/bp102c15.pdf"
+      "CMS. Incident To Services & Supplies. Current CMS operational guidance; page displays no publication/update date. https://www.cms.gov/medicare/payment/fee-schedules/physician-fee-schedule/advanced-practice-non-physician-practitioners/incident-services-supplies",
+      "CMS. Medicare Claims Processing Manual, Chapter 12, section 30.6.4, E/M services furnished incident to physician services by nonphysician practitioners; current manual chapter revision 2656 issued May 7, 2026. https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/clm104c12.pdf"
     ]
   },
   {
