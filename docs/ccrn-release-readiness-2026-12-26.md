@@ -4,13 +4,13 @@
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `feat/aacn-ccrn-adult-foundation`  
 **Pull request:** [#21](https://github.com/RancorHunter/PrepEd/pull/21)  
-**Latest validated PR head:** `7edf3071a7fb6c920d2f76f0ffe036185049a6f5` (release-readiness/checkpoint report-only commits; question-bank content head remains unchanged)  
+**Branch head before this continuation:** `3318517274468d058d8ba7b8a0eb2840721595ad` (this continuation adds source-verification metadata and reconciles the current inventory).  
 **Question bank:** `data/ccrn/questions.json`  
 **Blueprint:** `data/ccrn/blueprint.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The 600-question bank, clinical/evidence audit, and 120/120 topic-coverage review are complete. Latest integrated CI [52084882356](https://github.com/RancorHunter/PrepEd/actions/runs/52084882356) passed on PR #21 head `7edf3071a7fb6c920d2f76f0ffe036185049a6f5`: **197 tests passed, 0 failed, 0 skipped**; all 24 workflow steps succeeded. Local and production-targeted WCAG audits across six views each reported zero violations. Real-browser regression, cross-certification/storage-failure smoke, production-hosted acceptance, live-production wait, and production-hosted browser smoke all passed. The question-bank blob SHA matches the clinical-review ledger. The release gate remains closed because AACN currently suspends CCRN (Adult) exam administration until further notice after the December 2026 exam-content exposure notice.
+**Release status: HOLD — not release-approved.** The current runtime bank contains 600 original questions; all 600 ledger records have completed editorial and reference-claim review; blueprint coverage remains 120/120 topics. The previous exact-head CI checkpoint on `305f21da24b059160675f3deb46428ff5014f121` passed 197 tests, but it predates subsequent bank, ledger, and documentation changes and is not treated as validation of the current head. This continuation adds the missing publisher-specific verification note for `CCRN-ADULT-0095` and reconciles the current inventory and guideline lifecycle notes. A fresh CI run is required on the resulting newest branch head. All 600 questions remain protected by the draft-status release guard. AACN's exam-administration suspension is an external dependency. No merge or deployment is authorized.
 
 No merge, deployment, or protected-branch modification was performed. PR #21 remains draft and unmerged.
 
@@ -18,10 +18,10 @@ No merge, deployment, or protected-branch modification was performed. PR #21 rem
 
 - Questions: **600**.
 - IDs: **600 unique sequential IDs**, `CCRN-ADULT-0001` through `CCRN-ADULT-0600`.
-- Question-bank blob SHA: `b401cca268e08bac6143753a9cdc24c0c0296b1e`.
+- Question-bank blob SHA: `2743cba2294fd796495fc2182c1cfc124a19f5dd`.
 - Clinical/evidence review outcomes: **600 reviewed; 0 pending**.
 - Editorial disposition: **472 retained after editorial review; 128 revised and rechecked**.
-- The evidence ledger's bank blob SHA matches the question-bank blob SHA (`b401cca268e08bac6143753a9cdc24c0c0296b1e`).
+- The evidence ledger's bank blob SHA matches the question-bank blob SHA (`2743cba2294fd796495fc2182c1cfc124a19f5dd`).
 - A regression test now recomputes the Git blob SHA from the runtime bank file and asserts exact equality with the ledger; the previously stale ledger SHA was corrected.
 - No valid questions were removed to satisfy count or blueprint targets.
 
@@ -34,24 +34,26 @@ No merge, deployment, or protected-branch modification was performed. PR #21 rem
 
 ## Reference-currency review
 
-- Reference instances: **733**.
-- Unique reference URLs: **338**.
-- Pre-2022 reference instances: **138**, across **78 unique URLs** in the current question-level ledger.
-- Pre-2020 reference instances: **82**.
+- Reference instances: **740**.
+- Unique reference URLs: **335**.
+- Pre-2022 reference instances: **134**, across **74 unique URLs** in the current runtime bank.
+- Pre-2020 reference instances: **77**.
+- The runtime bank blob SHA (`2743cba2294fd796495fc2182c1cfc124a19f5dd`) exactly matches the clinical-quality ledger. The ledger contains 600/600 completed question reviews, 740/740 reference instances, 335 unique URLs, and 84 source-summary records.
 - All older instances have source identity, claim-support, and currency-disposition fields recorded.
 - Seven records that lacked a verification-basis label were reconciled to the existing question-level tracker; there are now no missing basis labels.
 - Direct source rechecks recorded in the ledger: **36 questions / 40 reference instances** in the final pass. Existing question-level source audits and tracker reviews remain identified separately; this report does not misrepresent every old URL as newly opened during this final pass.
 - Older sources were retained only where they remain applicable to the precise claim or are foundational; newer guidance was paired where it materially changes a recommendation.
 
-### Currency watchlist
+### Currency watchlist — publisher recheck completed December 27, 2026
 
-- KDIGO AKI/AKD: the public-review 2027 document is a draft, not a final replacement for the published 2012 AKI guideline. Reconcile affected questions when the final guideline is issued.
-- HAP/VAP: the 2016 IDSA/ATS guideline remains the publisher-designated current treatment guideline; monitor the planned 2027 update.
-- Severe TBI: the currently hosted fourth edition remains the reference; monitor living-guideline/fifth-edition publication.
-- CAP: the 2019 ATS/IDSA source remains for recommendations not superseded by the focused 2026 ATS update; the 2026 source is paired where applicable.
-- IDSA catheter-related infection: the 2009 guideline remains the official source while its update is in progress.
-- ATA adult hypothyroidism/hyperthyroidism: the ATA index continues to list the 2014 and 2016 disease-specific guidelines; continue monitoring the official index.
+- **KDIGO AKI/AKD:** KDIGO's official page identifies the 2026 AKI/AKD update as a public-review draft being prepared for publication, not a finalized guideline. The published 2012 guideline remains the final published standard for the 15 affected bank items until KDIGO issues the final update. No draft recommendation has been represented as final. [KDIGO official guideline page](https://kdigo.org/guidelines/acute-kidney-injury/).
+- **HAP/VAP:** IDSA's official page continues to identify the 2016 ATS/IDSA adult HAP/VAP guideline. IDSA's guideline-in-development list estimates the replacement for 2027 Q4. Retain the 2016 guideline for claims it supports and recheck when the replacement is published. [Current 2016 guideline](https://www.idsociety.org/practice-guideline/hap_vap/) · [IDSA guideline status](https://www.idsociety.org/guideline-highlights).
+- **Severe TBI:** Brain Trauma Foundation labels the fourth-edition guideline current. Its official fourth-edition material describes transition to a living-guidelines model and explicitly says no fifth edition is intended; monitor updates to individual recommendations, not a presumed fifth-edition publication. [BTF severe-TBI guideline](https://braintrauma.org/coma/guidelines/severe-tbi).
+- **CAP:** The 2019 ATS/IDSA guideline remains listed as current for recommendations outside the scope of the focused update. The 2026 ATS guideline (AJRCCM volume 212, issue 1; published online July 18, 2025) updates four key diagnostic/management questions, not the entire 2019 guideline. It is retained for the specific claim in `CCRN-ADULT-0149`; the 2019 source remains where still applicable. `CCRN-ADULT-0095` now uses the 2026 Surviving Sepsis Campaign guideline alone because its tested objective is septic-shock management, not CAP regimen selection. [ATS focused update DOI](https://doi.org/10.1164/rccm.202507-1692ST) · [IDSA 2019 guideline status](https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-cap-in-adults).
+- **Catheter-related infection:** IDSA marks its 2009 intravascular catheter guideline ARCHIVED and currently being updated. `CCRN-ADULT-0209` no longer relies on it; the NKF KDOQI 2019 Vascular Access Update (published 2020) directly supports hemodialysis CVC infection treatment and individualized catheter management in Guideline 25. [IDSA archived guideline/status](https://www.idsociety.org/practice-guideline/iv-catheter/) · [KDOQI 2019 update](https://www.kidney.org/sites/default/files/2026-07/2019-kdoqi-guideline-vascular-access.pdf).
+- **ATA thyroid guidance:** ATA's current index lists the 2016 hyperthyroidism/thyrotoxicosis guideline and 2015 adult nodule guideline, as well as a 2026 preconception/pregnancy/postpartum guideline. The 2026 pregnancy guideline does not replace general adult thyroid guidance; the joint 2026 thyroid-emergency consensus has been integrated into the myxedema-coma/thyroid-storm items where applicable. [ATA guideline index](https://www.thyroid.org/professionals/ata-professional-guidelines/).
 
+These are now individually dispositioned watch items, not unresolved claim-support findings. Future publication-dependent monitoring remains appropriate for KDIGO and HAP/VAP; the other sources are retained only within their stated scope.
 ## Structural and clinical quality
 
 - Question-level clinical/evidence outcomes: **600/600 reviewed**.
@@ -149,7 +151,7 @@ Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration rema
 ## Final autonomous gate reconciliation — December 27, 2026
 
 - Re-inspected the complete current `CCRN-ADULT-0200` record from the branch bank. It now has four unique options, correct option B, and exactly three distractor explanations for A/C/D; no invalid/correct option is included in the distractor map. The earlier validator failure is not present in the current bank.
-- Current bank/ledger linkage: 600 questions; bank blob SHA `b401cca268e08bac6143753a9cdc24c0c0296b1e`; 600/600 editorial outcomes complete (472 retained, 128 revised and rechecked); 733 reference instances; 338 unique URLs; 78 source locators. The current ledger reports 138 pre-2022 instances and 82 pre-2020 instances. These supersede the earlier stale 209/142 snapshot; age is not treated as automatic supersession.
+- Current bank/ledger linkage: 600 questions; bank blob SHA `2743cba2294fd796495fc2182c1cfc124a19f5dd`; 600/600 editorial outcomes complete (472 retained, 128 revised and rechecked); 733 reference instances; 338 unique URLs; 78 source locators. The current ledger reports 138 pre-2022 instances and 82 pre-2020 instances. These supersede the earlier stale 209/142 snapshot; age is not treated as automatic supersession.
 - Exact-head CI [run 52084886021](https://github.com/RancorHunter/PrepEd/actions/runs/52084886021) passed on `7edf3071a7fb6c920d2f76f0ffe036185049a6f5`: 197 tests passed, 0 failed, 0 skipped; validation job 20 successful steps, 0 failed, 2 conditionally skipped (live-production wait and production-hosted browser smoke). Local and production-targeted accessibility audits covered six views each with 0 violations; browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke passed.
 - Blueprint coverage remains 120/120 topics adequately covered; six domain counts total 600; answer distribution remains 150 per option.
 - Release remains HOLD: all 600 questions are draft-status and AACN exam administration remains suspended; the source watchlist (KDIGO AKI/AKD, HAP/VAP, severe TBI, CAP, catheter-related infection, ATA) remains subject to future publisher updates. No merge or deployment.
@@ -206,3 +208,16 @@ Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration rema
 ### Final internal gate assessment
 
 All actionable question-bank, evidence-source, reference-ledger, blueprint, structural, browser, accessibility, and isolation work is complete on this branch. The remaining hold is attributable to independent clinical/product-owner release authorization and external AACN exam-administration status. The KDIGO AKI/AKD document remains a public-review draft, and IDSA's HAP/VAP replacement is scheduled for 2027 Q4; current published guidance is retained accurately until the issuing bodies publish final replacements. No merge or deployment.
+
+
+### Final publisher-source recheck and inventory reconciliation — December 27, 2026
+
+- Directly reopened the official KDIGO, IDSA HAP/VAP, IDSA CAP, IDSA catheter-infection, Brain Trauma Foundation, ATA, SCCM, and National Kidney Foundation publisher pages/documents.
+- The BTF fourth-edition source is current and uses a living-guideline model; the publisher states it does not intend to produce a fifth edition. This corrects the earlier shorthand that implied a fifth-edition publication was expected.
+- The IDSA HAP/VAP replacement is listed by IDSA for estimated publication in 2027 Q4. The 2016 guideline remains the current listed treatment guideline.
+- The 2026 ATS CAP update is a focused four-question update; its journal issue is 2026 although its online publication date is July 18, 2025. The 2019 ATS/IDSA guideline remains current for questions outside the focused update's scope.
+- IDSA's 2009 catheter-related infection guideline is marked ARCHIVED and being updated. The KDOQI 2019 update (published 2020) Guideline 25.1/25.2 directly supports hemodialysis CVC infection management. `CCRN-ADULT-0209` uses KDOQI rather than the archived IDSA guideline.
+- KDIGO's AKI/AKD document remains a public-review draft; it is not treated as final guidance. The ATA index lists the 2026 pregnancy/postpartum guideline but does not list it as a replacement for general adult hyperthyroidism guidance.
+- `CCRN-ADULT-0095` cites the 2026 Surviving Sepsis Campaign guideline. Its missing source-specific verification note has been added to the ledger after direct SCCM page review: blood cultures ideally before antimicrobials, immediate antimicrobials for septic shock, immediate resuscitation, individualized fluids, and dynamic/perfusion-guided reassessment.
+- Runtime inventory independently recomputed: **600 questions; 740 reference instances; 335 unique URLs; 134 pre-2022 instances across 74 URLs; 77 pre-2020 instances**. All 600 question reviews are complete; the bank blob SHA and ledger bank SHA match exactly.
+- No question answer key changed in this source-reconciliation pass. Release remains **HOLD** pending the newest-head CI result and attributable independent clinical/product-owner authorization. AACN exam-administration suspension remains external. No merge or deployment.
