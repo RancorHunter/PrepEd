@@ -42,6 +42,18 @@ final class StudyModeSelectionTests: XCTestCase {
         XCTAssertEqual(Set(result.questions.map(\.id)), missedIDs)
     }
 
+    func testBookmarkedModeReturnsOnlySavedQuestions() throws {
+        let questions = try fixtures(20)
+        let bookmarked: Set<String> = ["Q-0002", "Q-0007", "Q-0014"]
+        let result = try StudyModeSelector.select(
+            mode: .bookmarkedQuestions,
+            questions: questions,
+            certification: .fnpC,
+            bookmarkedQuestionIDs: bookmarked
+        )
+        XCTAssertEqual(Set(result.questions.map(\.id)), bookmarked)
+    }
+
     func testWeakestSubjectSelectsLowestAccuracySubject() throws {
         let questions = try fixtures(20)
         let result = try StudyModeSelector.select(
