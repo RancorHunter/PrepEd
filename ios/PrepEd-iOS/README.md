@@ -27,7 +27,7 @@ FNP-C, FNP-BC, Barkley, and CMC content is fetched from the current PrepEd Rende
 
 The current FNP source count is 1,093. A prior project inventory recorded 1,104; the historical 11-question discrepancy remains a content-reconciliation item and is not silently filled or discarded by the iOS app.
 
-AACN reports CCRN Adult exam administration suspended until further notice as of December 26, 2026. The app displays this status and links to AACN's administration FAQ; the anticipated resumption timing is subject to change. The app must not represent CCRN as currently schedulable.
+AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC exam administration remain suspended until further notice. AACN anticipates CCRN Adult resumption toward the end of Q1 2027 and CMC toward the end of Q2 2027; both timelines are subject to change. The app displays the applicable warning for each product and must not represent either exam as currently schedulable.
 
 ## Implemented native experience
 
