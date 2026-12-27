@@ -235,7 +235,7 @@ def validate_blueprint_feasibility(
                 "iv. monitoring and diagnostics": "monitoring-and-diagnostics",
             }.get(raw)
             if normalized is None:
-                normalized = re.sub(r"[^a-z0-9]+", "-", re.sub(r"^[ivx]+\\.\\s*", "", raw)).strip("-")
+                normalized = re.sub(r"[^a-z0-9]+", "-", re.sub(r"^[ivx]+\.\s*", "", raw)).strip("-")
         else:
             normalized = question.get("examMappings", {}).get(mapping_key, {}).get(domain_key)
         if normalized in domain_ids:
