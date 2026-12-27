@@ -22,7 +22,7 @@ FNP-C and FNP-BC intentionally share the same 1,093-question source file, but us
 
 FNP-C, FNP-BC, Barkley, and CMC are fetched from the current PrepEd Render static-content host, whose deployed source branch is Unified-PrepEd-release. CCRN is fetched from the dedicated feat/aacn-ccrn-adult-foundation branch on GitHub and is not served by the production static site.
 
-AACN's checked-in status note reports CCRN Adult administration suspended until further notice as of December 26, 2026, with a possible resumption toward the end of Q1 2027 subject to change. The native certification overview displays this warning and links to AACN. CCRN must remain an internal preview and must not be described as currently schedulable.
+AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC exam administration remain suspended until further notice. AACN anticipates CCRN Adult resumption toward the end of Q1 2027 and CMC toward the end of Q2 2027; both timelines are subject to change. The native certification overview displays the applicable warning and links to AACN. Neither exam must be described as currently schedulable; CCRN remains an internal preview for separate content-quality reasons.
 
 ## Blueprint and bank feasibility
 
