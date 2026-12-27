@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-The current branch contains **553 questions** and **778 reference instances**. A repeat date-string scan identifies **158 pre-2022 reference instances**, mapped to **128 distinct URL/source locators** and 148 questions. There are **290 reference strings without a parseable year**; they are not counted as old merely because the year is absent.
+The current branch contains **553 questions** and **780 reference instances**. The regenerated register identifies **159 pre-2022 reference instances** and **273 reference instances without a parseable year** across **250 unique source locators**. A missing year is not treated as evidence that a source is old or obsolete.
 
 The earlier 131-instance count has been reconciled against the current bank. The latest scan yields **124**, after replacing or removing several obsolete/incorrect source citations. The list below accounts for every remaining pre-2022 instance by source locator and question ID.
 
@@ -384,3 +384,12 @@ The current 13-batch bank contains 553 questions and 782 reference instances. A 
 ### Inventory reconciliation after CDC source verification — December 26, 2026
 
 The current Barkley bank contains 553 questions and 782 reference instances. The undated-reference register now contains 276 instances across 253 unique source locators. The CDC cervical-screening and HPV-vaccine references were updated with explicit publisher dates and verified claims, reducing the undated queue. Undated entries remain unverified for date/status rather than automatically being considered obsolete.
+
+
+### Publisher-level verification tranche — 2026-12-26 (BARKLEY-0105, 0110, 0118)
+
+- **BARKLEY-0105 — celiac disease:** the prior ACG URL redirected to the general patient-topic page rather than the guideline. Replaced it with the publisher DOI resolver for the 2023 ACG guideline (Am J Gastroenterol. 2023;118(1):59–76; DOI 10.14309/ajg.0000000000002075). The PubMed record remains as a separate index citation.
+- **BARKLEY-0110 — hepatitis C diagnosis:** added CDC's publisher-confirmed update date, November 2, 2026, to its Clinical Screening and Diagnosis for Hepatitis C reference.
+- **BARKLEY-0118 — asymptomatic bacteriuria in pregnancy:** added the IDSA publisher-confirmed publication date, March 21, 2019, and DOI 10.1093/cid/ciy1121. The official IDSA page identifies this as its 2019 guideline and explicitly addresses pregnancy.
+- No question stems, answer keys, rationales, or clinical pearls changed. The clinical-review audit register and undated-source register were synchronized.
+- Reconciled current inventory: **553 questions; 780 reference instances; 159 pre-2022 instances; 273 undated instances across 250 unique source locators.**
