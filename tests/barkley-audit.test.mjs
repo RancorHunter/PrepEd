@@ -481,3 +481,33 @@ test("Barkley HCM and acute otitis media references use current claim-matched so
     assert.ok(q.references.some(r=>r.includes("reaffirmed 2022")));
   }
 });
+
+
+test("Barkley CMS billing questions use current publisher guidance and exclude stale manual sections", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches","batch-"+String(i).padStart(2,"0")+".json"),"utf8")));
+  const q524=all.find(q=>q.questionId==="BARKLEY-0524");
+  const q525=all.find(q=>q.questionId==="BARKLEY-0525");
+  assert.equal(q524.references.length,1);
+  assert.match(q524.stem,/non-facility setting/i);
+  assert.match(q524.references[0],/last modified May 13, 2026/i);
+  assert.match(q524.references[0],/advanced-practice-registered-nurses-aprns/);
+  assert.doesNotMatch(q524.references.join(" "),/clm104c12\.pdf/i);
+  assert.equal(q525.references.length,1);
+  assert.match(q525.references[0],/incident-services-supplies/);
+  assert.match(q525.references[0],/hub last modified May 13, 2026/i);
+  assert.doesNotMatch(q525.references.join(" "),/clm104c12\.pdf|bp102c15\.pdf/i);
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  assert.equal(register.totalReferenceInstances,785);
+  assert.equal(register.undatedReferenceInstances,128);
+  assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0&&r.sourceLocator.includes("incident-services-supplies")));
+});
+
+test("Barkley simple febrile seizure item labels the 2011 AAP CPG historical and retains 2024 synthesis", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches","batch-"+String(i).padStart(2,"0")+".json"),"utf8")));
+  const q=all.find(x=>x.questionId==="BARKLEY-0438");
+  assert.match(q.references[0],/historical\/expired as an active AAP CPG/i);
+  assert.match(q.references[0],/five years after publication/i);
+  assert.match(q.references[1],/2024 systematic review/i);
+});
