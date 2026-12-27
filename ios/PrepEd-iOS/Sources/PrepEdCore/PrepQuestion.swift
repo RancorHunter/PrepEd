@@ -147,20 +147,31 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
 
     private static func parseDistractors(_ source: String) -> [DistractorExplanation] {
         guard !source.isEmpty else { return [] }
-        let pattern = "(?:^|\\s)([A-D]):\\s*"
-        guard let regex = try? NSRegularExpression(pattern: pattern) else { return [] }
+        let pattern = "(?:^|\\s)([A-D](?:\\s*(?:and|&|,|/)\\s*[A-D])*)\\s*:\\s*"
+        guard let regex = try? NSRegularExpression(pattern: pattern),
+              let labelRegex = try? NSRegularExpression(pattern: "[A-D]") else { return [] }
         let nsSource = source as NSString
         let matches = regex.matches(in: source, range: NSRange(location: 0, length: nsSource.length))
-        return matches.enumerated().compactMap { index, match in
-            guard match.numberOfRanges > 1 else { return nil }
-            let letter = nsSource.substring(with: match.range(at: 1))
+        var result: [DistractorExplanation] = []
+        var seen = Set<String>()
+        for (index, match) in matches.enumerated() {
+            guard match.numberOfRanges > 1 else { continue }
+            let labelText = nsSource.substring(with: match.range(at: 1))
             let start = match.range.location + match.range.length
             let end = index + 1 < matches.count ? matches[index + 1].range.location : nsSource.length
-            guard end >= start else { return nil }
+            guard end >= start else { continue }
             let explanation = nsSource.substring(with: NSRange(location: start, length: end - start))
                 .trimmingCharacters(in: .whitespacesAndNewlines)
-            return explanation.isEmpty ? nil : DistractorExplanation(optionID: letter, explanation: explanation)
+            guard !explanation.isEmpty else { continue }
+            let labels = labelRegex.matches(in: labelText, range: NSRange(location: 0, length: (labelText as NSString).length))
+            for label in labels {
+                let optionID = (labelText as NSString).substring(with: label.range)
+                if seen.insert(optionID).inserted {
+                    result.append(DistractorExplanation(optionID: optionID, explanation: explanation))
+                }
+            }
         }
+        return result
     }
 }
 
