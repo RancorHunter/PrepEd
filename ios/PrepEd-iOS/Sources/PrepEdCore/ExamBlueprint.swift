@@ -6,6 +6,12 @@ public struct ExamDomainQuota: Equatable, Sendable {
     public init(id: String, scoredItems: Int) { self.id = id; self.scoredItems = scoredItems }
 }
 
+public struct ExamAgeQuota: Equatable, Sendable {
+    public let id: String
+    public let scoredItems: Int
+    public init(id: String, scoredItems: Int) { self.id = id; self.scoredItems = scoredItems }
+}
+
 public struct ExamBlueprint: Equatable, Sendable {
     public let certification: Certification
     public let totalItems: Int
@@ -13,15 +19,18 @@ public struct ExamBlueprint: Equatable, Sendable {
     public let pretestItems: Int
     public let durationMinutes: Int
     public let domains: [ExamDomainQuota]
+    public let ageGroups: [ExamAgeQuota]
 
     public init(certification: Certification, totalItems: Int, scoredItems: Int,
-                pretestItems: Int, durationMinutes: Int, domains: [ExamDomainQuota]) {
+                pretestItems: Int, durationMinutes: Int, domains: [ExamDomainQuota],
+                ageGroups: [ExamAgeQuota] = []) {
         self.certification = certification
         self.totalItems = totalItems
         self.scoredItems = scoredItems
         self.pretestItems = pretestItems
         self.durationMinutes = durationMinutes
         self.domains = domains
+        self.ageGroups = ageGroups
     }
 
     /// Mirrors the checked-in certification blueprints. Barkley has its own
@@ -33,6 +42,11 @@ public struct ExamBlueprint: Equatable, Sendable {
                 pretestItems: 15, durationMinutes: 180, domains: [
                     .init(id: "assess", scoredItems: 43), .init(id: "diagnose", scoredItems: 36),
                     .init(id: "plan", scoredItems: 36), .init(id: "evaluate", scoredItems: 20)
+                ], ageGroups: [
+                    .init(id: "newborn", scoredItems: 3), .init(id: "infant", scoredItems: 4),
+                    .init(id: "toddler", scoredItems: 5), .init(id: "child", scoredItems: 6),
+                    .init(id: "adolescent", scoredItems: 12), .init(id: "young-adult", scoredItems: 30),
+                    .init(id: "middle-adult", scoredItems: 35), .init(id: "older-adult", scoredItems: 40)
                 ])
         case .fnpBC:
             return ExamBlueprint(certification: certification, totalItems: 175, scoredItems: 150,
@@ -48,11 +62,11 @@ public struct ExamBlueprint: Equatable, Sendable {
                     .init(id: "endocrine-hematology-gi-renal-integumentary", scoredItems: 26),
                     .init(id: "musculoskeletal-neurological-behavioral", scoredItems: 23),
                     .init(id: "multisystem", scoredItems: 20),
-                    .init(id: "professional-caring-ethical-practice", scoredItems: 25)
+                    .init(id: "professional-caring-and-ethical-practice", scoredItems: 25)
                 ])
         case .cmc:
-            // CMC blueprint domain scoredItems are bank allocations, not exam counts.
-            // Apply its published percentages to the 75 scored exam items.
+            // CMC blueprint domain weights are bank allocations. Their published
+            // percentages yield 16/16/33/10 when applied to 75 scored exam items.
             return ExamBlueprint(certification: certification, totalItems: 90, scoredItems: 75,
                 pretestItems: 15, durationMinutes: 120, domains: [
                     .init(id: "cardiovascular-conditions", scoredItems: 16),
@@ -64,4 +78,222 @@ public struct ExamBlueprint: Equatable, Sendable {
             return nil
         }
     }
+}
+
+public struct MockExamSelection: Equatable, Sendable {
+    public let orderedQuestions: [PrepQuestion]
+    public let scoredQuestionIDs: Set<String>
+    public let durationMinutes: Int
+    public var totalItems: Int { orderedQuestions.count }
+}
+
+public enum MockExamSelectionError: Error, Equatable, LocalizedError {
+    case invalidBlueprint
+    case domainShortage(domain: String, needed: Int, available: Int)
+    case ageDistributionInfeasible
+
+    public var errorDescription: String? {
+        switch self {
+        case .invalidBlueprint:
+            "The exam blueprint has inconsistent item counts or quotas."
+        case let .domainShortage(domain, needed, available):
+            "Not enough eligible questions in \(domain): need \(needed), have \(available)."
+        case .ageDistributionInfeasible:
+            "The eligible questions cannot satisfy the AANPCB age-group and domain distribution simultaneously."
+        }
+    }
+}
+
+public enum MockExamBuilder {
+    public static func build(questions: [PrepQuestion], blueprint: ExamBlueprint) throws -> MockExamSelection {
+        guard blueprint.totalItems == blueprint.scoredItems + blueprint.pretestItems,
+              blueprint.domains.reduce(0, { $0 + $1.scoredItems }) == blueprint.scoredItems else {
+            throw MockExamSelectionError.invalidBlueprint
+        }
+
+        let scored: [PrepQuestion]
+        if blueprint.certification == .fnpC {
+            guard blueprint.ageGroups.reduce(0, { $0 + $1.scoredItems }) == blueprint.scoredItems else {
+                throw MockExamSelectionError.invalidBlueprint
+            }
+            scored = try allocateAANPCBMarginals(questions, blueprint: blueprint)
+        } else {
+            var selected: [PrepQuestion] = []
+            for quota in blueprint.domains {
+                let pool = questions.filter {
+                    domainID(for: $0, certification: blueprint.certification) == quota.id
+                }
+                guard pool.count >= quota.scoredItems else {
+                    throw MockExamSelectionError.domainShortage(
+                        domain: quota.id, needed: quota.scoredItems, available: pool.count
+                    )
+                }
+                selected.append(contentsOf: pool.shuffled().prefix(quota.scoredItems))
+            }
+            scored = selected
+        }
+
+        let scoredIDs = Set(scored.map(\.id))
+        let remaining = questions.filter { !scoredIDs.contains($0.id) }
+        guard remaining.count >= blueprint.pretestItems else {
+            throw MockExamSelectionError.domainShortage(
+                domain: "simulated pretest pool", needed: blueprint.pretestItems, available: remaining.count
+            )
+        }
+        let pretest = Array(remaining.shuffled().prefix(blueprint.pretestItems))
+        let ordered = (scored + pretest).shuffled()
+        guard ordered.count == blueprint.totalItems else {
+            throw MockExamSelectionError.invalidBlueprint
+        }
+        return MockExamSelection(
+            orderedQuestions: ordered,
+            scoredQuestionIDs: scoredIDs,
+            durationMinutes: blueprint.durationMinutes
+        )
+    }
+
+    private static func domainID(for question: PrepQuestion, certification: Certification) -> String? {
+        let mappingKey: String
+        switch certification {
+        case .fnpC: mappingKey = "aanpcbFnpC"
+        case .fnpBC: mappingKey = "anccFnpBc"
+        case .ccrnAdult: mappingKey = "ccrnAdultDirectCare"
+        case .barkley: mappingKey = "barkleyPrep"
+        case .cmc: mappingKey = "cmc"
+        }
+        let mapping = question.examMappings[mappingKey]
+        switch certification {
+        case .fnpC: return mapping?.practiceDomain
+        case .fnpBC: return mapping?.contentDomain
+        case .ccrnAdult: return mapping?.domain
+        case .barkley: return mapping?.contentDomain
+        case .cmc:
+            let raw = (mapping?.contentDomain ?? question.subjectID ?? "")
+                .lowercased()
+                .replacingOccurrences(of: #"^[ivx]+\.\\s*"#, with: "", options: .regularExpression)
+            return raw.replacingOccurrences(of: #"[^a-z0-9]+"#, with: "-", options: .regularExpression)
+                .trimmingCharacters(in: CharacterSet(charactersIn: "-"))
+        }
+    }
+
+    /// AANPCB uses simultaneous domain and age-group marginal quotas. A
+    /// maximum-flow allocation prevents greedy choices from starving a later quota.
+    private static func allocateAANPCBMarginals(
+        _ questions: [PrepQuestion],
+        blueprint: ExamBlueprint
+    ) throws -> [PrepQuestion] {
+        let domains = blueprint.domains.map(\.id)
+        let ages = blueprint.ageGroups.map(\.id)
+        var pools: [String: [PrepQuestion]] = [:]
+        var domainAvailable = Dictionary(uniqueKeysWithValues: domains.map { ($0, 0) })
+        var ageAvailable = Dictionary(uniqueKeysWithValues: ages.map { ($0, 0) })
+
+        for question in questions {
+            guard let domain = question.examMappings["aanpcbFnpC"]?.practiceDomain,
+                  domains.contains(domain) else { continue }
+            let matchingAges = question.ageGroups.filter { ages.contains($0) }
+            guard matchingAges.count == 1, let age = matchingAges.first else { continue }
+            let key = "\(domain)::\(age)"
+            pools[key, default: []].append(question)
+            domainAvailable[domain, default: 0] += 1
+            ageAvailable[age, default: 0] += 1
+        }
+
+        let source = 0
+        let domainStart = 1
+        let ageStart = domainStart + domains.count
+        let sink = ageStart + ages.count
+        var graph = Array(repeating: [FlowEdge](), count: sink + 1)
+        var pairEdges: [String: (node: Int, edge: Int)] = [:]
+
+        func addEdge(_ from: Int, _ to: Int, _ capacity: Int) {
+            let forward = FlowEdge(to: to, reverseIndex: graph[to].count, capacity: capacity, initialCapacity: capacity)
+            let reverse = FlowEdge(to: from, reverseIndex: graph[from].count, capacity: 0, initialCapacity: 0)
+            graph[from].append(forward)
+            graph[to].append(reverse)
+        }
+
+        for (index, domain) in domains.enumerated() {
+            addEdge(source, domainStart + index, blueprint.domains[index].scoredItems)
+        }
+        for (d, domain) in domains.enumerated() {
+            for (a, age) in ages.enumerated() {
+                let key = "\(domain)::\(age)"
+                let node = domainStart + d
+                pairEdges[key] = (node, graph[node].count)
+                addEdge(node, ageStart + a, pools[key]?.count ?? 0)
+            }
+        }
+        for (index, age) in ages.enumerated() {
+            addEdge(ageStart + index, sink, blueprint.ageGroups[index].scoredItems)
+        }
+
+        var flow = 0
+        while true {
+            var parentNode = Array(repeating: -1, count: graph.count)
+            var parentEdge = Array(repeating: -1, count: graph.count)
+            var queue = [source]
+            parentNode[source] = source
+            var cursor = 0
+            while cursor < queue.count && parentNode[sink] == -1 {
+                let node = queue[cursor]
+                cursor += 1
+                for (edgeIndex, edge) in graph[node].enumerated() where edge.capacity > 0 && parentNode[edge.to] == -1 {
+                    parentNode[edge.to] = node
+                    parentEdge[edge.to] = edgeIndex
+                    queue.append(edge.to)
+                    if edge.to == sink { break }
+                }
+            }
+            if parentNode[sink] == -1 { break }
+            var amount = Int.max
+            var node = sink
+            while node != source {
+                let previous = parentNode[node]
+                amount = min(amount, graph[previous][parentEdge[node]].capacity)
+                node = previous
+            }
+            node = sink
+            while node != source {
+                let previous = parentNode[node]
+                let edgeIndex = parentEdge[node]
+                let reverse = graph[previous][edgeIndex].reverseIndex
+                graph[previous][edgeIndex].capacity -= amount
+                graph[node][reverse].capacity += amount
+                node = previous
+            }
+            flow += amount
+        }
+
+        guard flow == blueprint.scoredItems else {
+            for domain in domains where (domainAvailable[domain] ?? 0) < (blueprint.domains.first { $0.id == domain }?.scoredItems ?? 0) {
+                throw MockExamSelectionError.domainShortage(
+                    domain: domain,
+                    needed: blueprint.domains.first { $0.id == domain }?.scoredItems ?? 0,
+                    available: domainAvailable[domain] ?? 0
+                )
+            }
+            throw MockExamSelectionError.ageDistributionInfeasible
+        }
+
+        var selected: [PrepQuestion] = []
+        for (key, location) in pairEdges {
+            let edge = graph[location.node][location.edge]
+            let used = edge.initialCapacity - edge.capacity
+            if used > 0 {
+                selected.append(contentsOf: (pools[key] ?? []).shuffled().prefix(used))
+            }
+        }
+        guard selected.count == blueprint.scoredItems else {
+            throw MockExamSelectionError.ageDistributionInfeasible
+        }
+        return selected
+    }
+}
+
+private struct FlowEdge {
+    let to: Int
+    let reverseIndex: Int
+    var capacity: Int
+    let initialCapacity: Int
 }
