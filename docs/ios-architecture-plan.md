@@ -10,7 +10,7 @@
 - PrepEd's production branch is `Unified-PrepEd-release` (inspected head `2a20d4f35d9a7208057b4262e7f86d3387004624`). Its static build contains FNP, CMC, and Barkley sources but does not contain the CCRN bank.
 - The current all-products development baseline is `feat/aacn-ccrn-adult-foundation` (inspected head `9d3c1d3bf394eef73fd5fd526025c0c87c17af72`). It contains the FNP, CMC, Barkley, and 600-question CCRN source trees, plus the shared certification registry and progress namespaces.
 - The CCRN source README explicitly says the default production static build omits the CCRN question asset and that the 600 questions remain draft/internal-preview content. This must remain enforced in the iOS app.
-- The certification registry marks FNP-C, FNP-BC, and CMC with production-source eligibility; Barkley is draft-only; CCRN is preview-only. Native UI visibility must not bypass those gates.
+- The certification registry marks FNP-C, FNP-BC, Barkley, and CMC as eligible under their existing standard-session status rules. Barkley's source records carry `reviewStatus: draft`, and the browser deliberately includes that status in its standard release-status list; the native app must mirror this exact policy rather than imposing a new draft-only restriction. CCRN is preview-only and must remain host-gated.
 - FNP-C and FNP-BC intentionally share one question bank but have distinct certification IDs, blueprint mappings, and progress namespaces.
 - PrepEd's current learner progress uses certification-scoped keys. The Supabase `user_progress` table stores one owner-scoped JSON payload per authenticated user. Native sync must preserve the existing payload/key semantics and row-level security.
 
@@ -21,7 +21,7 @@
 3. Treat PrepEd's question banks, blueprints, eligibility mappings, and references as the only content source of truth. Native adapters will normalize existing source formats at runtime; no hand-maintained bank copies or new question IDs.
 4. Implement a certification registry in Swift that mirrors stable certification IDs, while fetching authoritative eligibility and content from PrepEd rather than treating local counts as proof of release readiness.
 5. Preserve the distinct namespaces for FNP-C, FNP-BC, CCRN Adult, Barkley, and CMC. Do not infer certification identity from question IDs alone.
-6. Do not make the 600-question CCRN draft bank or draft-only Barkley items available in ordinary learner sessions. Preview access must be explicitly development-gated.
+6. Do not make the 600-question CCRN draft bank available in ordinary learner sessions. CCRN preview access must be explicitly development-gated. Preserve Barkley's current standard-session behavior as configured by the PrepEd registry.
 7. Integrate with the existing Supabase auth and `user_progress` service only after confirming the current live auth flow and schema. Never embed service-role credentials or other server secrets in the app.
 8. Add parity tests that compare native decoding and certification eligibility with the web adapters and source validators.
 
@@ -40,7 +40,7 @@ Counts describe source inventory only. They do not mean every item is eligible f
 ## Open architecture gates
 
 - Production currently omits CCRN; a mobile release cannot enable CCRN questions until the question bank is explicitly published through an approved content channel.
-- Barkley is marked draft-only in the inspected certification registry; confirm its approved learner-release status before enabling standard study sessions.
+- Preserve the browser registry's current Barkley status policy (`releaseStatuses: ["draft"]`); do not independently change its session eligibility during native porting.
 - The auth source files and SQL comments have inconsistent historical descriptions (username/password implementation versus passwordless/email comments). Confirm the live Supabase auth contract before implementing native sign-in.
 - Confirm the current production content URLs and the exact CMC/Barkley batch inventory before implementing remote loaders.
 - No iOS device, Apple signing session, or physical iPhone has been tested by this initial repository inspection.
