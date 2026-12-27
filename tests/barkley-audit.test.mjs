@@ -436,3 +436,28 @@ test("Barkley DailyMed, MSD, and CDC publisher dates are reconciled", () => {
     assert.ok(!register.records.some(r=>r.questionId===id && [1].includes(r.referenceIndex)));
   }
 });
+
+
+test("Barkley CDC vaccine, fall-risk, and OpenStax publisher dates reconcile", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const checks={
+    "BARKLEY-0282":"2017 PDF",
+    "BARKLEY-0305":"published April 22, 2020",
+    "BARKLEY-0308":"published April 22, 2020",
+    "BARKLEY-0321":"published and updated November 9, 2026",
+    "BARKLEY-0323":"published July 15, 2024",
+    "BARKLEY-0324":"reviewed July 2, 2025",
+    "BARKLEY-0325":"published July 9, 2024",
+    "BARKLEY-0326":"published March 30, 2026"
+  };
+  for(const [id,marker] of Object.entries(checks)){
+    const q=all.find(x=>x.questionId===id);
+    assert.ok(q.references.some(r=>r.includes(marker)),`${id} records publisher date ${marker}`);
+    const idx=Object.keys(checks).indexOf(id);
+    assert.ok(!register.records.some(r=>r.questionId===id&&r.referenceIndex===([0,0,0,1,0,1,1,0][idx])),`${id} dated source removed from undated register`);
+  }
+  const sched=all.find(q=>q.questionId==="BARKLEY-0324");
+  assert.ok(sched.references.some(r=>r.includes("March 16, 2026 preliminary-order notice")));
+});
