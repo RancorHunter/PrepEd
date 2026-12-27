@@ -56,6 +56,7 @@ struct StudySessionView: View {
     @State private var currentIndex = 0
     @State private var selectedAnswer: String?
     @State private var submitted = false
+    @State private var mockReviewMode = false
     @State private var loading = false
     @State private var errorMessage: String?
     @State private var startedAt: Date?
@@ -263,8 +264,11 @@ struct StudySessionView: View {
                     .disabled(submitted)
                 }
 
-                if submitted {
+                if submitted && mode != .mockExam {
                     rationaleView(question)
+                } else if submitted && mode == .mockExam {
+                    Text("Answer recorded. Correct answers and rationales will be available after the exam.")
+                        .font(.footnote).foregroundStyle(.secondary)
                 } else {
                     Button("Submit answer") { submit(question) }
                         .buttonStyle(.borderedProminent)
@@ -330,16 +334,54 @@ struct StudySessionView: View {
     }
 
     private var completionView: some View {
-        VStack(spacing: 14) {
-            Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
-            Text("Session complete").font(.title.bold()).foregroundStyle(.white)
-            Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect")
-                .foregroundStyle(.secondary)
-            Button("Return to study modes") { resetSession() }
-                .buttonStyle(.borderedProminent).tint(.cyan)
+        Group {
+            if selectedMode == .mockExam && mockReviewMode {
+                ScrollView {
+                    VStack(alignment: .leading, spacing: 16) {
+                        Text("Mock exam review").font(.title.bold()).foregroundStyle(.white)
+                        Text("Simulated practice items are not actual board pretest items.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                        ForEach(Array(questions.enumerated()), id: \.element.id) { index, question in
+                            VStack(alignment: .leading, spacing: 9) {
+                                Text("Question \(index + 1): \(question.title)")
+                                    .font(.headline).foregroundStyle(.cyan)
+                                Text(question.stem).foregroundStyle(.white)
+                                Text("Your answer: \(answers[question.id] ?? "Unanswered")")
+                                    .font(.subheadline).foregroundStyle(.secondary)
+                                Text("Correct answer: \(question.correctOptionID)")
+                                    .font(.subheadline.bold()).foregroundStyle(.green)
+                                Text(question.rationale.correctAnswer).foregroundStyle(.white)
+                                ForEach(question.rationale.distractors, id: \.optionID) { item in
+                                    Text("Option \(item.optionID): \(item.explanation)")
+                                        .font(.footnote).foregroundStyle(.secondary)
+                                }
+                            }
+                            .padding(14)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
+                        }
+                        Button("Return to study modes") { resetSession() }
+                            .buttonStyle(.borderedProminent).tint(.cyan)
+                    }
+                    .padding(20)
+                }
+            } else {
+                VStack(spacing: 14) {
+                    Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
+                    Text("Session complete").font(.title.bold()).foregroundStyle(.white)
+                    Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect")
+                        .foregroundStyle(.secondary)
+                    if selectedMode == .mockExam {
+                        Button("Review answers and rationales") { mockReviewMode = true }
+                            .buttonStyle(.borderedProminent).tint(.cyan)
+                    }
+                    Button("Return to study modes") { resetSession() }
+                        .buttonStyle(.bordered).tint(.cyan)
+                }
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .padding(24)
+            }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .padding(24)
     }
 
     @MainActor
@@ -466,6 +508,7 @@ struct StudySessionView: View {
 
     private func resetSession() {
         selectedMode = nil
+        mockReviewMode = false
         questions = []
         currentIndex = 0
         selectedAnswer = nil
