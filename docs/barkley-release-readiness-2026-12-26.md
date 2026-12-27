@@ -4,13 +4,13 @@
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `audit/barkley-subject-classification`  
 **Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
-**Validated content head:** `35dcde1fdc8ff162b87d0147da23805d22907836` (report-only follow-up commit may advance the branch head).  
+**Validated content head:** `fc26f7a091364835001d5790ee940823a6ee5e4f` (question-bank, audit-register, and test content; subsequent changes through branch head `ac4f7d9944aa96ac2e788013b761c5e5d7778a9b` were report-only).  
 **Question bank:** `data/barkley/batches/batch-01.json` through `batch-13.json`  
 **Audit register:** `data/barkley/clinical-review/audit-register.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete. Latest integrated CI [52085079344](https://github.com/RancorHunter/PrepEd/actions/runs/52085079344) passed on validated content head `35dcde1fdc8ff162b87d0147da23805d22907836`: **221 tests passed, 0 failed, 0 skipped**. All structural, unit, auth, local/production-targeted accessibility, real-browser regression, cross-certification/storage-failure, and production-hosted acceptance steps passed. The live-production wait and production-hosted browser step were skipped for this pull-request event. The current 42 undated instances have direct publisher checks recorded; no source remains access-limited. Remaining gate is the documented 42-item undated-source disposition/watchlist and final release review.
+**Release status: HOLD — not release-approved.** The 553-question bank has 553/553 audit records, 553 unique sequential IDs, zero unresolved audit findings, and 15 populated taxonomy subjects. The 42-instance undated-reference register is closed: 42/42 publisher-date checks, 42/42 claim-fit dispositions, zero unresolved records, and no access-limited source remains. The exact content head `fc26f7a091364835001d5790ee940823a6ee5e4f` passed integrated CI run [52091212143](https://github.com/RancorHunter/PrepEd/actions/runs/52091212143): 223 tests passed, 0 failed, 0 skipped; 22 of 24 workflow steps passed and the two production-live steps were conditionally skipped. Six local and six production-targeted views had zero WCAG 2.1 AA violations; browser regression, cross-certification/storage-failure, live auth, and hosted acceptance smoke passed. The current branch head before this report correction was `ac4f7d9944aa96ac2e788013b761c5e5d7778a9b`, with report-only changes after the validated content head; a fresh exact-newest-head CI run is required after this report update. The remaining release gate is formal independent release authorization. No merge or deployment was performed.
 
 No merge, deployment, or protected-branch modification was performed. PR #22 remains draft and unmerged.
 
@@ -38,10 +38,11 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 ## Reference-currency review
 
 Current source inventory (recomputed from the current 13 batch files on 2026-12-27):
-- Reference instances: **773**.
-- Pre-2022 reference instances: **221**.
+- Reference instances: **774**.
+- Pre-2022 reference instances: **220**.
+- Pre-2020 reference instances: **116**.
 - Undated reference instances: **42** across **39** source locators.
-- The undated register contains 42 exact question/reference instances; it is not a proxy for unreviewed content. Access-limited URLs remain explicitly pending direct publisher confirmation.
+- The undated register contains 42 exact question/reference instances. All 42 have individual publisher-date checks and claim-fit dispositions; 41 pages display no publication/update date, and one CMS child page has no date while its parent hub shows a May 13, 2026 last-modified date. No publication year was invented, and no access-limited source remains in the register.
 
 The complete source-locator-to-question inventory and dispositions are in [`docs/barkley-reference-currency-review-2026-12-26.md`](docs/barkley-reference-currency-review-2026-12-26.md).
 
@@ -58,11 +59,17 @@ The complete source-locator-to-question inventory and dispositions are in [`docs
 - Hemophilia A: duplicate/misattributed National Hemophilia Foundation citation removed; WFH source retained.
 - The AAP 2011 simple-febrile-seizure guideline is treated as legacy and paired with a 2024 systematic review. Current publisher checks also confirmed the relevant ATA thyroid guidelines remain listed; IDSA SSTI guidance remains listed for the tested recommendations; AAP child-passenger and child-abuse policies have recent reaffirmations; current 2025 USPSTF IPV screening guidance is included; and GINA 2026 is already paired with the NHLBI 2020 focused update.
 
-### Remaining source-currentness watchlist
+### Older-source disposition — final status
 
-Some older citations remain the last located specialty guidance or foundational material rather than a newly issued guideline. Examples requiring continued source-page monitoring before production release include the AAP 2011 simple febrile-seizure guideline (no explicit reaffirmation located in this pass), AAN 2011 essential-tremor treatment guideline, older ACOG obstetric bulletins, and the 2004 antipsychotic metabolic-monitoring consensus. These are documented as retained for narrow claims or watchlist items, not presented as newly issued guidance.
+- **AAP 2011 simple-febrile-seizure guideline:** retained only as historical/legacy context, not represented as an active current AAP guideline; paired with the 2024 systematic review of seven guidelines.
+- **AAN 2011 essential-tremor treatment guideline:** retained only as historical background where useful; the 2026 International Parkinson and Movement Disorder Society evidence review is added, and the question/rationale/pearl no longer describe propranolol or primidone as universally proven first-line therapy.
+- **Older ACOG obstetric bulletins:** retained only where publisher status and scope support the precise claim; relevant items are paired with current 2025/2026 updates or newer specialty guidance where needed (including the 2025 interim update and 2026 SMFM statement endorsed by ACOG).
+- **2004 antipsychotic metabolic-monitoring consensus:** removed as a primary authority for BARKLEY-0213; replaced with ADA Standards of Care in Diabetes—2026 recommendation 2.16b, the UW 2025 monitoring schedule, and current FDA labeling.
+- Other older references have individual source-locator dispositions in `docs/barkley-reference-currency-review-2026-12-26.md`. The latest reconciled older-source inventory is 220 pre-2022 instances (116 pre-2020); age alone is not treated as invalidity.
 
-The 42 remaining undated references are not classified as current simply because a year is absent. Their source identity and claim fit are included in the question-level content review, but the date-based screen cannot assess their currency without a publication date.
+### Undated-source disposition — final status
+
+All 42 exact reference instances have completed publisher-date checks and claim-fit dispositions. Forty-one publisher pages display no publication/update date; the CMS incident-to child page is undated while its parent hub was last modified 2026-05-13. The pages are retained only for the documented supplementary, operational, regulatory, ethics, education, or claim-specific roles. **42/42 dispositions complete; zero unresolved; zero access-limited.** No publication date was inferred from a direct access date or a related page.
 
 ## Integrated CI and validation
 
@@ -89,12 +96,13 @@ A separate current-branch data validation was run after the latest question/refe
 
 This is a direct data validation, **not a substitute for GitHub integrated CI**. Run 51959601726 completed successfully on the final checkpoint commit `8be3439aaabaa776e4cf73bf4846fefb8fb7603f`. It validated the exact newest Barkley source/question content at that checkpoint. This report amendment is documentation-only; no question, answer, taxonomy, reference, or application-code changes followed the successful checkpoint run.
 
-## Release blockers
+## Remaining release gates
 
-1. The final checkpoint commit passed integrated CI. The subsequent report-only amendment does not change question-bank or application content.
-2. Close the remaining source-currentness watchlist, especially older AAP/AAN/ACOG and antipsychotic-monitoring references, or explicitly retain them with verified publisher status and claim-specific rationale.
-3. Review undated references where the source identity or currentness cannot be established from the existing question-level audit.
-4. Obtain the product owner's release decision after the current-head validation gate passes.
+1. Complete the fresh integrated CI run on the newest branch head after this report correction; the latest validated content head remains `fc26f7a091364835001d5790ee940823a6ee5e4f` and subsequent commits are documentation-only.
+2. Obtain formal independent product-owner/release authorization.
+3. Keep PR #22 draft and unmerged until that authorization is recorded. No merge or deployment is authorized.
+
+The older-source dispositions and all 42 undated-source dispositions are complete; they are not outstanding release blockers.
 
 ## Repository state
 
@@ -710,3 +718,14 @@ All 15 subject categories are populated; the counts sum to the 553-question inve
 - **Accessibility:** 12 view audits (six local, six production-targeted), zero WCAG 2.1 AA violations.
 - **Browser and integration:** real-browser regression, cross-certification browser/storage-failure smoke, and live Supabase authentication checks passed; hosted acceptance smoke passed for FNP, CMC, Barkley, and mobile layout.
 - This run includes the completed 42-reference register, Oxford CEBM source addition, corrected older-source counts, and the 15-subject inventory. No merge or deployment.
+
+
+### Current source and inventory reconciliation — December 27, 2026
+
+- Independent extraction of all 13 batch files confirms **553 questions, 553 unique sequential IDs, 774 reference instances, and zero structural errors**. All 553 items have four unique options, valid answer keys, complete correct-answer rationales, three distractor explanations, clinical pearls, and references.
+- The 553-question audit register has 553 records; all 553 include primary-reference-support scope and zero unresolved findings.
+- The 42 undated instances reconcile exactly to the current bank: 42/42 date checks, 42/42 claim-fit dispositions, 39 unique source locators, zero missing/stale entries, and zero unresolved items. Forty-one pages show no publication/update date; one CMS child page has no date while its parent hub was last modified 2026-05-13.
+- Current source accounting: **774 total reference instances; 220 pre-2022; 116 pre-2020; 42 undated across 39 locators**. The 42 undated references are not classified as current merely because dates are absent; their permitted role and claim limitations are recorded individually.
+- The previously unresolved older-source examples have final dispositions: AAP 2011 febrile-seizure guideline is historical and paired with 2024 evidence; AAN 2011 essential-tremor guidance is qualified by the 2026 MDS evidence review; the 2004 antipsychotic consensus is no longer primary authority and has been replaced by ADA 2026/UW 2025/current FDA sources; relevant ACOG items have been checked against current reaffirmations and focused updates.
+- Latest verified content CI remains run 52091212143 on `fc26f7a091364835001d5790ee940823a6ee5e4f` (223 passed, 0 failed, 0 skipped; 22/24 steps succeeded; two event-gated production-live steps skipped). A new run is required for the updated report commit and will be checked against its exact SHA.
+- Remaining release gate: formal independent product-owner authorization. No merge or deployment.
