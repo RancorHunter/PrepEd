@@ -5,11 +5,12 @@ import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmar
 import { readStored, writeStored, removeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
 import { initializeUsernameAuth } from "./auth.js";
+import { isDraftPreviewAllowed } from "./draft-preview-guard.js";
 
 const $ = id => document.getElementById(id);
 const examSelect = $("examSelect");
 const params = new URLSearchParams(window.location.search);
-const previewDrafts = params.get("preview") === "drafts";
+const previewDrafts = params.get("preview") === "drafts" && isDraftPreviewAllowed(window.location.hostname);
 const requestedCertification = params.get("certification");
 const validCertifications=listCertifications().map(item=>item.id);
 if(requestedCertification&&validCertifications.includes(requestedCertification))examSelect.value=requestedCertification;
