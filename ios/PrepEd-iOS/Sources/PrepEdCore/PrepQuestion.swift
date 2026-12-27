@@ -34,8 +34,8 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
                 : ["evidence_based_verified", "release_approved"]
             return allowed.contains(reviewStatus ?? "")
         case .barkley:
-            // Mirrors the current browser registry's explicit releaseStatuses: ["draft"].
-            return reviewStatus == "draft"
+            // Keep Barkley eligibility tied to its own mapping and existing draft status.
+            return examMappings["barkleyPrep"]?.eligible == true && reviewStatus == "draft"
         case .cmc:
             return ["evidence_based_verified", "release_approved"].contains(reviewStatus ?? "")
         }
