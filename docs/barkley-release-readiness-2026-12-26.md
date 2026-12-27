@@ -463,3 +463,7 @@ The latest all-bank recount supersedes earlier intermediate inventory snapshots 
 ## Additional publisher verification — CDC, CMS, DailyMed, and AAD — 2026-12-27
 
 Verified and updated 16 reference instances across AAD, CDC, CMS, and DailyMed. Replaced obsolete DailyMed setids for simvastatin and amiodarone, normalized the CDC HPV URL, and aligned pediatric AD with AAD's first pediatric-specific guideline. Current inventory: **785 references; 204 pre-2022 instances across 166 locators; 105 undated instances across 104 locators**. No answer keys changed. The new source/data changes require another newest-head CI run before release.
+
+## HHS publisher verification — HIPAA, Common Rule, and Belmont — 2026-12-27
+
+Dated four HHS source instances by the underlying publisher-confirmed regulatory/report dates: HIPAA Privacy Rule (2000/2013), HIPAA Breach Notification Rule (2009/2013), revised Common Rule (2017 publication; 2018 effective), and Belmont Report (1979). Current inventory: **785 references; 208 pre-2022; 101 undated instances across 100 locators**. No question stems or answer keys changed. A new newest-head CI run is required after this source/register update.
