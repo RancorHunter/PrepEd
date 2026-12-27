@@ -4,8 +4,8 @@
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
   "totalReferenceInstances": 777,
-  "undatedReferenceInstances": 59,
-  "uniqueUndatedSourceLocators": 58,
+  "undatedReferenceInstances": 56,
+  "uniqueUndatedSourceLocators": 55,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -409,36 +409,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     },
     {
-      "questionId": "BARKLEY-0481",
-      "topic": "Elevated ferritin and transferrin saturation raise",
-      "referenceIndex": 1,
-      "referenceText": "AASLD. Diagnosis and Management of Hemochromatosis. https://www.aasld.org/practice-guidelines",
-      "sourceLocator": "https://www.aasld.org/practice-guidelines",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0487",
-      "topic": "shortened, externally rotated leg following a fall",
-      "referenceIndex": 1,
-      "referenceText": "American College of Radiology. ACR Appropriateness Criteria® Acute Hip Pain. Current official narrative, Variants 1 (traumatic acute hip pain, initial imaging) and 2 (suspected fracture after negative/indeterminate radiographs). https://acsearch.acr.org/docs/3082587/Narrative/",
-      "sourceLocator": "https://acsearch.acr.org/docs/3082587/Narrative/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "Corrected malformed source URL to the current ACR Acute Hip Pain narrative (Variant 1/2) and verified the publisher page 2026-12-27; no publication year is displayed on the live page, so the record remains undated."
-    },
-    {
-      "questionId": "BARKLEY-0501",
-      "topic": "Orbital cellulitis",
-      "referenceIndex": 0,
-      "referenceText": "American Academy of Ophthalmology. Orbital Cellulitis: clinical guidance—proptosis, painful/restricted extraocular movements and visual changes are emergency signs requiring urgent imaging/IV antibiotics and specialty care. https://www.aao.org/education/clinical-statement/orbital-cellulitis",
-      "sourceLocator": "https://www.aao.org/education/clinical-statement/orbital-cellulitis",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
       "questionId": "BARKLEY-0513",
       "topic": "Advance directives",
       "referenceIndex": 0,
@@ -599,8 +569,8 @@
       "verificationStatus": "CMS Incident To Services & Supplies child page opened directly 2026-12-27. It directly states the integral-part/initial-service/active-involvement, office/clinic, expense, and direct-supervision requirements. The child page displays no publication/update date. Its parent Advanced Practice Non-Physician Practitioners hub, which links to the child page, was last modified May 13, 2026. Retain the child citation as undated; parent-hub currentness is recorded separately."
     }
   ],
-  "pre2022ReferenceInstances": 219,
-  "pre2022SourceLocators": 181,
-  "pre2022UniqueCitationStrings": 200,
-  "pre2022Questions": 196
+  "pre2022ReferenceInstances": 220,
+  "pre2022SourceLocators": 182,
+  "pre2022UniqueCitationStrings": 201,
+  "pre2022Questions": 197
 }
