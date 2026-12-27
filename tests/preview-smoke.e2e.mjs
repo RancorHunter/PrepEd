@@ -170,7 +170,7 @@ try {
     await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "networkidle" });
     assert.notEqual(await page.locator("#bankCount").textContent().then(value => value.trim()), "600",
       "the preview=drafts query cannot expose unreleased CCRN questions on the production host");
-    console.log("ccrn-adult-direct-care: normal production route does not expose the 600-question draft bank");
+    console.log("ccrn-adult-direct-care: production-hosted preview=drafts request did not expose the 600-question draft bank");
   }
 
   // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
