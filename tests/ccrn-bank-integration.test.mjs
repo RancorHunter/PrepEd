@@ -162,4 +162,14 @@ test("every CCRN reference has complete identity, claim-fit, currency, and verif
       assert.ok(reference[field].trim(), `${reference.url} has empty ${field}`);
     }
   }
+
+  const capReference = ledger.questions.find(question => question.questionId === "CCRN-ADULT-0149")
+    .references.find(reference => reference.url === "https://doi.org/10.1164/rccm.202507-1692ST");
+  assert.match(capReference.verificationNote, /severe CAP/i);
+  assert.match(capReference.verificationNote, /corticosteroids/i);
+  assert.doesNotMatch(capReference.verificationNote, /Surviving Sepsis Campaign/i);
+
+  const sepsisReference = ledger.questions.find(question => question.questionId === "CCRN-ADULT-0095")
+    .references.find(reference => reference.url.includes("surviving-sepsis-campaign-international-guidelines"));
+  assert.match(sepsisReference.verificationNote, /Surviving Sepsis Campaign/i);
 });
