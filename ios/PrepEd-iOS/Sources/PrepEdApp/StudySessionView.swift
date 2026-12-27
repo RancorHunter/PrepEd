@@ -63,8 +63,10 @@ struct StudySessionView: View {
     @State private var incorrectIDs: Set<String> = []
     @State private var completedIDs: Set<String> = []
     @State private var subjectPerformance: [String: SubjectPerformance] = [:]
+    @State private var attempts: [StudyAttempt] = []
 
     private var progressKey: String { "preped.progress.\(account.account?.id ?? "guest").\(certification.rawValue)" }
+    private var cloudProgressKey: String { "preped:fnp:v1:progress:\(certification.rawValue)" }
     private var currentQuestion: PrepQuestion? {
         questions.indices.contains(currentIndex) ? questions[currentIndex] : nil
     }
@@ -342,6 +344,17 @@ struct StudySessionView: View {
             incorrectIDs.remove(question.id)
         }
         let subject = question.subjectID ?? "uncategorized"
+        attempts.append(StudyAttempt(
+            questionId: question.id,
+            certificationId: certification.rawValue,
+            examId: certification.rawValue,
+            selectedOptionId: selectedAnswer,
+            unanswered: false,
+            correct: selectedAnswer == question.correctOptionID,
+            subjectId: question.subjectID,
+            domain: question.subjectID,
+            attemptedAt: ISO8601DateFormatter().string(from: Date())
+        ))
         var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
         performance.attempts += 1
         if selectedAnswer != question.correctOptionID { performance.incorrect += 1 }
@@ -367,44 +380,63 @@ struct StudySessionView: View {
 
     @MainActor
     private func restoreProgress() async {
-        // Never carry a previous account's in-memory progress into another account
-        // (including signing out to the guest profile).
         incorrectIDs = []
         completedIDs = []
         subjectPerformance = [:]
+        attempts = []
         if let data = UserDefaults.standard.data(forKey: progressKey),
            let saved = try? JSONDecoder().decode(LocalProgress.self, from: data) {
-            incorrectIDs = Set(saved.incorrectQuestionIDs)
-            completedIDs = Set(saved.completedQuestionIDs)
-            subjectPerformance = saved.subjectPerformance
+            attempts = saved.attempts
         }
 
-        guard account.account != nil else { return }
-        do {
-            guard let cloud = try await account.fetchCertificationProgress(certificationID: certification.rawValue) else { return }
-            incorrectIDs.formUnion(cloud["incorrectQuestionIDs"] as? [String] ?? [])
-            completedIDs.formUnion(cloud["completedQuestionIDs"] as? [String] ?? [])
-            let cloudStats = cloud["subjectPerformance"] as? [String: [String: Int]] ?? [:]
-            for (subject, values) in cloudStats {
-                guard let attempts = values["attempts"], let incorrect = values["incorrect"] else { continue }
-                let remote = SubjectPerformance(attempts: attempts, incorrect: incorrect)
-                if let local = subjectPerformance[subject] {
-                    if remote.attempts > local.attempts { subjectPerformance[subject] = remote }
-                } else {
-                    subjectPerformance[subject] = remote
-                }
-            }
-            persistLocalProgress()
-        } catch {
-            errorMessage = "Cloud progress could not be refreshed; your on-device history is available. \\(error.localizedDescription)"
+        guard account.account != nil else {
+            rebuildProgressIndexes()
+            return
         }
+        do {
+            let cloudState = try await account.fetchProgressState()
+            if let cloudRecord = cloudState[cloudProgressKey] as? [String: Any],
+               let cloudAttempts = cloudRecord["attempts"] {
+                let data = try JSONSerialization.data(withJSONObject: cloudAttempts)
+                let remote = try JSONDecoder().decode([StudyAttempt].self, from: data)
+                var merged = Dictionary<String, StudyAttempt>()
+                for attempt in attempts + remote {
+                    let key = [attempt.questionId, attempt.attemptedAt, attempt.selectedOptionId ?? ""].joined(separator: "|")
+                    merged[key] = attempt
+                }
+                attempts = merged.values.sorted { $0.attemptedAt < $1.attemptedAt }
+            }
+            rebuildProgressIndexes()
+            persistLocalProgress()
+            saveProgress()
+        } catch {
+            rebuildProgressIndexes()
+            errorMessage = "Cloud progress could not be refreshed; your on-device history is available. \(error.localizedDescription)"
+        }
+    }
+
+    private func rebuildProgressIndexes() {
+        completedIDs = Set(attempts.map(\.questionId))
+        incorrectIDs = []
+        subjectPerformance = [:]
+        var latestByQuestion: [String: StudyAttempt] = [:]
+        for attempt in attempts {
+            latestByQuestion[attempt.questionId] = attempt
+            guard let subject = attempt.subjectId else { continue }
+            var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
+            performance.attempts += 1
+            if !attempt.correct { performance.incorrect += 1 }
+            subjectPerformance[subject] = performance
+        }
+        incorrectIDs = Set(latestByQuestion.values.filter { !$0.correct }.map(\.questionId))
     }
 
     private func persistLocalProgress() {
         let saved = LocalProgress(
             incorrectQuestionIDs: incorrectIDs.sorted(),
             completedQuestionIDs: completedIDs.sorted(),
-            subjectPerformance: subjectPerformance
+            subjectPerformance: subjectPerformance,
+            attempts: attempts
         )
         guard let data = try? JSONEncoder().encode(saved) else { return }
         UserDefaults.standard.set(data, forKey: progressKey)
@@ -413,25 +445,69 @@ struct StudySessionView: View {
     private func saveProgress() {
         persistLocalProgress()
         guard account.account != nil else { return }
+        guard let encoded = try? JSONEncoder().encode(attempts),
+              let attemptObjects = try? JSONSerialization.jsonObject(with: encoded) else { return }
         let snapshot: [String: Any] = [
-            "completedQuestionIDs": completedIDs.sorted(),
-            "incorrectQuestionIDs": incorrectIDs.sorted(),
-            "subjectPerformance": subjectPerformance.mapValues {
-                ["attempts": $0.attempts, "incorrect": $0.incorrect]
-            },
-            "updatedAt": ISO8601DateFormatter().string(from: Date())
+            cloudProgressKey: ["attempts": attemptObjects]
         ]
         Task {
             do {
-                try await account.syncCertificationProgress(snapshot, certificationID: certification.rawValue)
+                try await account.syncProgressState(snapshot)
             } catch {
                 errorMessage = "Progress saved on this device; cloud sync pending: \(error.localizedDescription)"
             }
         }
     }
+
 }
 
 private struct LocalProgress: Codable {
+    let incorrectQuestionIDs: [String]
+    let completedQuestionIDs: [String]
+    let subjectPerformance: [String: SubjectPerformance]
+    let attempts: [StudyAttempt]
+
+    private enum CodingKeys: String, CodingKey {
+        case incorrectQuestionIDs, completedQuestionIDs, subjectPerformance, attempts
+    }
+
+    init(
+        incorrectQuestionIDs: [String],
+        completedQuestionIDs: [String],
+        subjectPerformance: [String: SubjectPerformance],
+        attempts: [StudyAttempt]
+    ) {
+        self.incorrectQuestionIDs = incorrectQuestionIDs
+        self.completedQuestionIDs = completedQuestionIDs
+        self.subjectPerformance = subjectPerformance
+        self.attempts = attempts
+    }
+
+    init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        incorrectQuestionIDs = try container.decodeIfPresent([String].self, forKey: .incorrectQuestionIDs) ?? []
+        completedQuestionIDs = try container.decodeIfPresent([String].self, forKey: .completedQuestionIDs) ?? []
+        subjectPerformance = try container.decodeIfPresent([String: SubjectPerformance].self, forKey: .subjectPerformance) ?? [:]
+        attempts = try container.decodeIfPresent([StudyAttempt].self, forKey: .attempts) ?? []
+    }
+}
+
+private struct StudyAttempt: Codable {
+    let questionId: String
+    let certificationId: String
+    let examId: String
+    let selectedOptionId: String?
+    let unanswered: Bool
+    let correct: Bool
+    let subjectId: String?
+    let domain: String?
+    let attemptedAt: String
+}
+
+private struct SubjectPerformance: Codable {
+    var attempts: Int
+    var incorrect: Int
+}private struct LocalProgress: Codable {
     let incorrectQuestionIDs: [String]
     let completedQuestionIDs: [String]
     let subjectPerformance: [String: SubjectPerformance]
