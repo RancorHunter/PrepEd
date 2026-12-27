@@ -6,10 +6,10 @@
 
 ## Bank-wide age screen
 
-- Reference instances: 733
-- Reference instances dated before 2022: 138
-- Reference instances dated before 2020: 82
-- Distinct older source records (organization/title/year/URL): 101
+- Reference instances: 740
+- Reference instances dated before 2022: 134
+- Reference instances dated before 2020: 77
+- Distinct older source records (organization/title/year/URL): 97
 
 Age is a review trigger, not proof that a source is invalid. A guideline can remain the latest published authoritative guidance after several years; conversely, a recent source can still fail to support a question's exact recommendation.
 
@@ -47,7 +47,7 @@ Official source: https://www.idsociety.org/practice-guideline/hap_vap/
 
 ### Brain Trauma Foundation Severe TBI Guideline, Fourth Edition (2016)
 
-The fourth edition is cited in five reference instances (CCRN-ADULT-0284, CCRN-ADULT-0304, CCRN-ADULT-0339, CCRN-ADULT-0364, CCRN-ADULT-0380). The Brain Trauma Foundation still hosts the fourth edition as its current severe-TBI guideline page. BTF has also described a transition to a living-guideline model and a planned fifth edition. Retain the currently posted fourth edition as the published guideline, but monitor BTF's living-guideline/fifth-edition work and verify each ICP, neurosurgical, and hemodynamic claim against the applicable recommendation level.
+The fourth edition is cited in five reference instances (CCRN-ADULT-0284, CCRN-ADULT-0304, CCRN-ADULT-0339, CCRN-ADULT-0364, CCRN-ADULT-0380). The Brain Trauma Foundation still hosts the fourth edition as its current severe-TBI guideline page. BTF's fourth-edition materials describe a transition to a living-guideline model and explicitly state that BTF does not intend to produce a fifth edition. Retain the currently posted fourth edition as the current guideline, and monitor updates to individual recommendations under the living-guideline model and verify each ICP, neurosurgical, and hemodynamic claim against the applicable recommendation level.
 
 Official source: https://braintrauma.org/coma/guidelines/severe-tbi
 
@@ -56,12 +56,12 @@ Official source: https://braintrauma.org/coma/guidelines/severe-tbi
 - No citation was changed solely because of its publication year.
 - The 15 KDIGO AKI references are flagged for final KDIGO AKI/AKD guideline reconciliation.
 - The four HAP/VAP references remain linked to the official page's currently designated 2016 guideline; monitor for a replacement guideline rather than interpreting historical wording as a new update announcement.
-- The five severe-TBI references remain linked to the currently hosted BTF fourth edition, with the announced fifth-edition/living-guideline work on the watchlist.
-- The remaining 114 older reference instances across other sources were included in the 600-item question-level claim-fit review recorded in the tracker and ledger. This focused age-screen pass did not independently reopen every source URL; source currency should be rechecked where a publisher announces an update or a newer authoritative guideline appears.
+- The five severe-TBI references remain linked to the currently hosted BTF fourth edition, with living-guideline recommendation updates on the watchlist; BTF does not intend to publish a fifth edition.
+- The remaining 110 older reference instances across other sources were included in the 600-item question-level claim-fit review recorded in the tracker and ledger. This focused age-screen pass did not independently reopen every source URL; source currency should be rechecked where a publisher announces an update or a newer authoritative guideline appears.
 
 ## Limitation
 
-This pass verifies the age inventory and publisher-maintained status for selected high-frequency older sources. The separate question-level tracker and ledger record clinical/editorial and reference claim-fit review for all 600 items. The 82 pre-2020 reference instances are not automatically invalid; they remain visible currency-monitoring flags, and the 15 KDIGO AKI citations require another review when the final KDIGO AKI/AKD guideline is published. The bank remains in draft pending integrated release validation.
+This pass verifies the age inventory and publisher-maintained status for selected high-frequency older sources. The separate question-level tracker and ledger record clinical/editorial and reference claim-fit review for all 600 items. The 77 pre-2020 reference instances are not automatically invalid; they remain visible currency-monitoring flags, and the 15 KDIGO AKI citations require another review when the final KDIGO AKI/AKD guideline is published. The bank remains in draft pending integrated release validation.
 
 
 ## Date/title clarification — 2026-12-26
@@ -218,3 +218,15 @@ The 2026 German/Austrian multidisciplinary ICU RRT guideline (Critical Care, DOI
 The 2025 SRLF-GFRUP publisher guideline (DOI 10.1186/s13613-025-01517-0) directly supports urgent RRT for refractory hyperkalemia above 6.5 mmol/L, refractory pulmonary edema/hypoxemia, and severe uremic manifestations. The 2026 NEJM ICRAKI trial (DOI 10.1056/NEJMoa2608397; published October 14, 2026) is retained as supplementary comparative evidence with its early-stop limitation documented; it is not treated as a hemodynamic-instability subgroup trial.
 
 Six additional RRT questions and nine reference instances were reviewed and added to the question-level evidence ledger. The ledger now reconciles to all **740 runtime reference instances and 335 distinct URLs**, with no per-question reference mismatches.
+
+
+## Final authoritative inventory and publisher lifecycle reconciliation — 2026-12-27
+
+- Current runtime inventory: **600 questions; 740 reference instances; 335 distinct URLs; 134 pre-2022 instances across 74 URLs; 77 pre-2020 instances; 97 distinct older source metadata records**. The clinical-quality ledger reconciles to the same 740 reference instances and exact bank blob SHA. All 600 editorial and reference-claim reviews are complete.
+- **KDIGO AKI/AKD:** the official page still describes the 2026 update as a public-review draft being prepared for publication; the PDF title uses “KDIGO 2027 Clinical Practice Guideline” and bears a March 2026 draft date. Neither the official page nor the draft makes it a final guideline. Keep the published 2012 guideline as the latest final source until publication of the replacement; recheck the 15 affected instances when the final is issued.
+- **HAP/VAP:** IDSA continues to identify the 2016 ATS/IDSA treatment guideline as current and lists its replacement for estimated publication in 2027 Q4.
+- **Severe TBI:** BTF labels the fourth-edition guideline current and describes a living-guideline transition. Its fourth-edition source explicitly states that BTF does not intend to produce a fifth edition. Monitor updates to recommendations rather than a presumed fifth-edition release.
+- **CAP:** the 2019 ATS/IDSA guideline remains current for recommendations outside the scope of the focused 2026 ATS update. The focused update addresses four questions and is not a wholesale replacement.
+- **Catheter-related infection:** IDSA marks the 2009 guideline ARCHIVED and being updated. CCRN-ADULT-0209 now uses NKF KDOQI 2019 Update (published 2020), Guideline 25.1/25.2, for hemodialysis CVC infection treatment and individualized catheter management.
+- **ATA:** the current ATA index lists the 2016 adult hyperthyroidism/thyrotoxicosis and 2015 adult nodule guidelines, alongside a distinct 2026 preconception/pregnancy/postpartum guideline. The pregnancy guideline is not treated as a replacement for general adult thyroid guidance.
+- The previous 733/338/138/82 ledger snapshot is superseded by the runtime recount: **740 references, 335 URLs, 134 pre-2022, and 77 pre-2020**. Older age remains a review trigger, not an automatic defect.
