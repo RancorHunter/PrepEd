@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 777 reference instances; 221 pre-2022 reference instances; 50 undated reference instances across 49 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 778 reference instances; 220 pre-2022 reference instances across 182 source locators (201 citation strings, 197 questions); 50 undated reference instances across 49 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -988,3 +988,11 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 
 
 **Final reconciliation after December 27 publisher tranche:** current bank 553 questions / 777 reference instances / 221 pre-2022 instances / 50 undated instances across 49 source locators. The undated register matches all current citation instances exactly (zero missing, zero stale). Older-source dispositions are documented individually; remaining source-page access limitations are explicit. This summary supersedes all earlier intermediate count snapshots in this append-only audit history.
+
+
+### Superseded/older-source reconciliation — December 27, 2026
+
+- **BARKLEY-0197 — essential tremor:** the AAN 2011 treatment guideline remains listed as reaffirmed in 2022 in CMS LCD L39591, but a new International Parkinson and Movement Disorder Society evidence review first published January 20, 2026 assessed 31 randomized trials and concluded that evidence is insufficient to confidently support efficacy of available medical treatments because of study limitations and imprecision. Added the 2026 review and changed the stem from “first-line” to “commonly used medication options”; rationale and pearl now state the evidence uncertainty rather than treating propranolol/primidone as universally proven first-line therapies. The diagnosis and medication options remain recognizable teaching content.
+- **BARKLEY-0213 — second-generation antipsychotic monitoring:** removed the 2004 ADA/APA/AACE/NAASO consensus as a primary supporting citation and replaced it with ADA Standards of Care in Diabetes—2026 recommendation 2.16b (baseline screening, repeat at 12–16 weeks, then annually for patients prescribed second-generation antipsychotics). The UW Psychiatry Consultation Line May 2025 schedule continues to support weight/BMI, waist, blood pressure, glucose/A1c and lipids; current FDA labeling remains included.
+- **BARKLEY-0438 — simple febrile seizure:** the AAP 2011 clinical practice guideline is explicitly expired as an active guideline under the AAP five-year expiration policy unless reaffirmed/revised/retired. It remains only as historical background and is paired with the 2024 systematic review of seven guidelines; it is not represented as current AAP guidance.
+- Current inventory after these changes: **553 questions; 778 references; 220 pre-2022 instances across 182 locators (201 citation strings, 197 questions); 50 undated instances across 49 locators**.
