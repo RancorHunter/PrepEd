@@ -492,3 +492,6 @@ The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging`
 - **BARKLEY-0532 and BARKLEY-0533 — case-control/cohort design:** replaced archived CDC 1978 material with the CDC Field Epidemiology Manual, Chapter 7, published August 8, 2024; the chapter directly distinguishes the direction and use of cohort versus case-control studies.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated twelve question records, their audit-register entries, and the undated-reference register.
 - Reconciled inventory: **553 questions; 778 reference instances; 181 pre-2022 instances; 223 undated instances across 222 undated source locators**.
+
+
+The ACR Acute Hip Pain citation's access date remains in the verification-status field, not in the citation string. The publisher page displays no publication year, so the item remains correctly classified as undated by the automated year parser.
