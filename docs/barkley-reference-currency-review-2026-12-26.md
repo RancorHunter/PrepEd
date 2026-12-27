@@ -932,3 +932,14 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0462 — pediatric inhaler devices:** American Lung Association page displays Last Updated November 5, 2026 and directly covers metered-dose inhaler use with a valved holding chamber and mask.
 - Updated citations, audit notes, undated register, and regression tests. No question or answer content changed.
 - Reconciled inventory: **553 questions; 781 reference instances; 219 pre-2022 instances across 181 locators (202 citation strings, 196 questions); 64 undated instances across 63 unique locators**.
+
+
+## Publisher verification and citation correction — athlete syncope, De Quervain, NNT, hyperkalemia, and transgender screening (2026-12-27)
+
+- **BARKLEY-0338 — exertional syncope:** removed a mislabeled AHA/ACC citation. DOI 10.1161/CIR.0000000000000243 resolves to the 2015 aortic disease/Marfan sports statement, not the 14-element preparticipation screening statement. The 2025 AHA/ACC sports participation statement remains and directly supports the 14-point history and exertional syncope risk.
+- **BARKLEY-0400 — De Quervain tenosynovitis:** MSD Manual Professional page displays Full Review and Last Updated May 2024; it supports Finkelstein testing and conservative treatment.
+- **BARKLEY-0429 — number needed to treat:** Cochrane Handbook Chapter 15 is current version 6.5.1 (2026), last updated November 2026; it directly covers absolute effects and NNT.
+- **BARKLEY-0472 — acute hyperkalemia:** KDIGO conference report was published online June 17, 2020 and in print October 2020; newer 2023 AAFP and 2026 BMJ reviews remain supporting current sources.
+- **BARKLEY-0540 — cervical screening in transgender men:** removed the 2016 UCSF page; the 2021 ACOG Committee Opinion remains the current professional guidance and directly supports screening based on retained organs.
+- Updated question-level audit, register, and regression tests. Two citations were removed for misattribution/currency, and three remaining citations received publisher dates.
+- Reconciled inventory: **553 questions; 779 reference instances; 218 pre-2022 instances across 180 locators (201 citation strings, 195 questions); 59 undated instances across 58 unique locators**.
