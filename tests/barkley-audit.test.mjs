@@ -342,7 +342,7 @@ test("Barkley publisher dates and current CDC STI guideline status are reconcile
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0253" && r.sourceLocator?.includes("nei.nih.gov")));
   for (const id of ["BARKLEY-0270","BARKLEY-0271","BARKLEY-0272","BARKLEY-0273"]) {
     const q=all.find(item=>item.questionId===id);
-    assert.ok(q.references.some(r=>r.includes("published July 31, 2024; updated July 17, 2025")));
+    assert.ok(q.references.some(r=>/published July 31, 2024; updated July 17, 2025/i.test(r)));
   }
 });
 
