@@ -508,33 +508,3 @@ private struct SubjectPerformance: Codable {
     var attempts: Int
     var incorrect: Int
 }
-    let incorrectQuestionIDs: [String]
-    let completedQuestionIDs: [String]
-    let subjectPerformance: [String: SubjectPerformance]
-
-    private enum CodingKeys: String, CodingKey {
-        case incorrectQuestionIDs, completedQuestionIDs, subjectPerformance
-    }
-
-    init(
-        incorrectQuestionIDs: [String],
-        completedQuestionIDs: [String],
-        subjectPerformance: [String: SubjectPerformance]
-    ) {
-        self.incorrectQuestionIDs = incorrectQuestionIDs
-        self.completedQuestionIDs = completedQuestionIDs
-        self.subjectPerformance = subjectPerformance
-    }
-
-    init(from decoder: Decoder) throws {
-        let container = try decoder.container(keyedBy: CodingKeys.self)
-        incorrectQuestionIDs = try container.decodeIfPresent([String].self, forKey: .incorrectQuestionIDs) ?? []
-        completedQuestionIDs = try container.decodeIfPresent([String].self, forKey: .completedQuestionIDs) ?? []
-        subjectPerformance = try container.decodeIfPresent([String: SubjectPerformance].self, forKey: .subjectPerformance) ?? [:]
-    }
-}
-
-private struct SubjectPerformance: Codable {
-    var attempts: Int
-    var incorrect: Int
-}
