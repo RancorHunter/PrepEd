@@ -38,8 +38,7 @@ public enum Certification: String, CaseIterable, Identifiable, Sendable {
         }
     }
 
-    /// These gates reflect the currently inspected PrepEd source configuration.
-    /// They are not a substitute for the certification-specific release policy.
+    /// Mirrors the inspected PrepEd source registry. Runtime eligibility is authoritative.
     public var contentStage: ContentStage {
         switch self {
         case .fnpC, .fnpBC, .cmc: .productionSource
@@ -56,7 +55,7 @@ public enum Certification: String, CaseIterable, Identifiable, Sendable {
     }
 }
 
-public enum ContentStage: String, Sendable {
+public enum ContentStage: String, Equatable, Sendable {
     case productionSource
     case internalPreview
 }
