@@ -24,6 +24,39 @@ final class ExamBlueprintTests: XCTestCase {
         XCTAssertNil(ExamBlueprint.forCertification(.barkley))
     }
 
+    func testMockExamBuilderRejectsDuplicateQuestionIDs() throws {
+        let blueprint = ExamBlueprint(
+            certification: .fnpBC, totalItems: 2, scoredItems: 1, pretestItems: 1,
+            durationMinutes: 2, domains: [.init(id: "assessment", scoredItems: 1)]
+        )
+        let duplicate = try question(id: "DUPLICATE", domain: "assessment", age: nil, mapping: "anccFnpBc")
+        XCTAssertThrowsError(try MockExamBuilder.build(questions: [duplicate, duplicate], blueprint: blueprint)) {
+            XCTAssertEqual($0 as? MockExamSelectionError, .duplicateQuestionID("DUPLICATE"))
+        }
+    }
+
+    func testMockExamBuilderExcludesIneligibleMappedQuestions() throws {
+        let blueprint = ExamBlueprint(
+            certification: .fnpBC, totalItems: 2, scoredItems: 1, pretestItems: 1,
+            durationMinutes: 2, domains: [.init(id: "assessment", scoredItems: 1)]
+        )
+        let eligible = try question(id: "ELIGIBLE", domain: "assessment", age: nil, mapping: "anccFnpBc")
+        let ineligibleJSON = """
+        {
+          "questionId":"INELIGIBLE","title":"Fixture","stem":"Fixture stem",
+          "options":{"A":"One","B":"Two","C":"Three","D":"Four"},
+          "correctOptionId":"A","rationale":"Because",
+          "examMappings":{"anccFnpBc":{"eligible":false,"contentDomain":"assessment"}},
+          "reviewStatus":"clinically_reviewed"
+        }
+        """
+        let ineligible = try JSONDecoder().decode(PrepQuestion.self, from: Data(ineligibleJSON.utf8))
+        XCTAssertThrowsError(try MockExamBuilder.build(questions: [eligible, ineligible], blueprint: blueprint)) {
+            XCTAssertEqual($0 as? MockExamSelectionError,
+                           .domainShortage(domain: "assessment", needed: 1, available: 1))
+        }
+    }
+
     func testDomainQuotasSumToScoredExamItems() {
         for certification in [Certification.fnpC, .fnpBC, .ccrnAdult, .cmc] {
             let blueprint = try! XCTUnwrap(ExamBlueprint.forCertification(certification))
