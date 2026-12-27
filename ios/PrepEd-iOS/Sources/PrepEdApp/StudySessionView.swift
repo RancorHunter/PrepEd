@@ -14,6 +14,7 @@ struct StudySessionView: View {
     @State private var activeDurationMinutes: Int?
     @State private var scoredQuestionIDs: Set<String> = []
     @State private var sessionScoredAnsweredCount = 0
+    @State private var mockAttemptsRecorded = false
     @State private var loading = false
     @State private var errorMessage: String?
     @State private var startedAt: Date?
@@ -30,6 +31,20 @@ struct StudySessionView: View {
 
     private var progressKey: String { "preped.progress.\(account.account?.id ?? "guest").\(certification.rawValue)" }
     private var cloudProgressKey: String { "preped:fnp:v1:progress:\(certification.rawValue)" }
+    private var hasSimulatedPretest: Bool {
+        selectedMode == .mockExam && scoredQuestionIDs.count < questions.count
+    }
+    private var mockExamCorrectCount: Int {
+        max(0, sessionScoredAnsweredCount - sessionIncorrectCount)
+    }
+    private var mockExamUnansweredCount: Int {
+        max(0, scoredQuestionIDs.count - sessionScoredAnsweredCount)
+    }
+    private var mockExamPercent: Int {
+        guard !scoredQuestionIDs.isEmpty else { return 0 }
+        return Int((Double(mockExamCorrectCount) / Double(scoredQuestionIDs.count) * 100).rounded())
+    }
+
     private var currentQuestion: PrepQuestion? {
         questions.indices.contains(currentIndex) ? questions[currentIndex] : nil
     }
@@ -65,7 +80,11 @@ struct StudySessionView: View {
             guard !Task.isCancelled, selectedMode == mode, currentIndex < questions.count else { return }
             // End the timed session automatically when its clock expires.
             currentIndex = questions.count
-            saveProgress()
+            if mode == .mockExam {
+                recordMockExamAttempts()
+            } else {
+                recordUnansweredQuestions()
+            }
         }
         
     }
@@ -315,6 +334,17 @@ struct StudySessionView: View {
                                     Text("Option \(item.optionID): \(item.explanation)")
                                         .font(.footnote).foregroundStyle(.secondary)
                                 }
+                                if !question.clinicalPearl.isEmpty {
+                                    Text("Clinical pearl: \(question.clinicalPearl)")
+                                        .font(.footnote).foregroundStyle(.white)
+                                }
+                                ForEach(Array(question.references.enumerated()), id: \.offset) { _, reference in
+                                    if let url = reference.url {
+                                        Link(reference.title, destination: url).font(.footnote)
+                                    } else {
+                                        Text(reference.title).font(.footnote).foregroundStyle(.secondary)
+                                    }
+                                }
                             }
                             .padding(14)
                             .frame(maxWidth: .infinity, alignment: .leading)
@@ -330,10 +360,14 @@ struct StudySessionView: View {
                     Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
                     Text("Session complete").font(.title.bold()).foregroundStyle(.white)
                     if selectedMode == .mockExam {
-                        Text("\(sessionScoredAnsweredCount - sessionIncorrectCount) / \(scoredQuestionIDs.count) scored correct · \(answers.count) / \(questions.count) answered")
+                        Text("\(mockExamCorrectCount) correct · \(sessionIncorrectCount) incorrect · \(mockExamUnansweredCount) unanswered · \(mockExamPercent)%")
                             .foregroundStyle(.secondary)
-                        Text("Simulated pretest items are excluded from the score.")
+                        Text("\(answers.count) / \(questions.count) total items answered")
                             .font(.footnote).foregroundStyle(.secondary)
+                        if hasSimulatedPretest {
+                            Text("Simulated pretest items are excluded from the score.")
+                                .font(.footnote).foregroundStyle(.secondary)
+                        }
                     } else {
                         Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect")
                             .foregroundStyle(.secondary)
@@ -390,6 +424,7 @@ struct StudySessionView: View {
             answers = [:]
             sessionIncorrectCount = 0
             sessionScoredAnsweredCount = 0
+            mockAttemptsRecorded = false
             startedAt = Date()
         } catch {
             errorMessage = error.localizedDescription
@@ -401,19 +436,27 @@ struct StudySessionView: View {
         guard let selectedAnswer else { return }
         submitted = true
         answers[question.id] = selectedAnswer
-        completedIDs.insert(question.id)
-        if selectedAnswer != question.correctOptionID {
-            if selectedMode != .mockExam || scoredQuestionIDs.contains(question.id) {
-                sessionIncorrectCount += 1
+        if selectedMode == .mockExam {
+            if scoredQuestionIDs.contains(question.id) {
+                sessionScoredAnsweredCount += 1
+                if selectedAnswer != question.correctOptionID { sessionIncorrectCount += 1 }
             }
-            incorrectIDs.insert(question.id)
-        } else {
-            incorrectIDs.remove(question.id)
+            return
         }
-        if selectedMode == .mockExam && scoredQuestionIDs.contains(question.id) {
-            sessionScoredAnsweredCount += 1
-        }
-        let subject = question.subjectID ?? "uncategorized"
+        recordStudyAttempt(question, selectedAnswer: selectedAnswer, unanswered: false)
+        saveProgress()
+    }
+
+    private func recordStudyAttempt(
+        _ question: PrepQuestion,
+        selectedAnswer: String?,
+        unanswered: Bool
+    ) {
+        let isCorrect = selectedAnswer == question.correctOptionID
+        completedIDs.insert(question.id)
+        if isCorrect { incorrectIDs.remove(question.id) }
+        else { incorrectIDs.insert(question.id) }
+
         let mappingKey: String
         switch certification {
         case .fnpC: mappingKey = "aanpcbFnpC"
@@ -431,16 +474,39 @@ struct StudySessionView: View {
             certificationId: certification.rawValue,
             examId: certification.rawValue,
             selectedOptionId: selectedAnswer,
-            unanswered: false,
-            correct: selectedAnswer == question.correctOptionID,
+            unanswered: unanswered,
+            correct: isCorrect,
             subjectId: question.subjectID,
             domain: mappedDomain,
             attemptedAt: ISO8601DateFormatter().string(from: Date())
         ))
+
+        let subject = question.subjectID ?? "uncategorized"
         var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
         performance.attempts += 1
-        if selectedAnswer != question.correctOptionID { performance.incorrect += 1 }
+        if !isCorrect { performance.incorrect += 1 }
         subjectPerformance[subject] = performance
+    }
+
+    private func recordMockExamAttempts() {
+        guard !mockAttemptsRecorded else { return }
+        mockAttemptsRecorded = true
+        for question in questions where scoredQuestionIDs.contains(question.id) {
+            let answer = answers[question.id]
+            recordStudyAttempt(question, selectedAnswer: answer, unanswered: answer == nil)
+        }
+        saveProgress()
+    }
+
+    private func recordUnansweredQuestions() {
+        let unanswered = questions.filter { answers[$0.id] == nil }
+        guard !unanswered.isEmpty else {
+            saveProgress()
+            return
+        }
+        for question in unanswered {
+            recordStudyAttempt(question, selectedAnswer: nil, unanswered: true)
+        }
         saveProgress()
     }
 
@@ -448,7 +514,11 @@ struct StudySessionView: View {
         currentIndex += 1
         selectedAnswer = nil
         submitted = false
-        saveProgress()
+        if currentIndex >= questions.count && selectedMode == .mockExam {
+            recordMockExamAttempts()
+        } else {
+            saveProgress()
+        }
     }
 
     private func resetSession() {
@@ -457,6 +527,7 @@ struct StudySessionView: View {
         activeDurationMinutes = nil
         scoredQuestionIDs = []
         sessionScoredAnsweredCount = 0
+        mockAttemptsRecorded = false
         questions = []
         currentIndex = 0
         selectedAnswer = nil
