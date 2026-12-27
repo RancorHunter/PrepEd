@@ -587,3 +587,28 @@ test("Barkley CDC, CMS, DailyMed, and AAD publisher dates reconcile with the und
   ];
   for(const url of datedUrls) assert.ok(!register.records.some(r=>r.sourceLocator===url),`dated source remains undated: ${url}`);
 });
+
+
+test("Barkley HHS HIPAA, Common Rule, and Belmont source dates reconcile with the undated register", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches","batch-"+String(i).padStart(2,"0")+".json"),"utf8")));
+  const get=id=>all.find(q=>q.questionId===id);
+  assert.match(get("BARKLEY-0436").references[0],/December 28, 2000.*January 25, 2013/i);
+  assert.match(get("BARKLEY-0436").references[1],/August 24, 2009.*January 25, 2013/i);
+  assert.match(get("BARKLEY-0535").references[0],/January 19, 2017.*July 19, 2018/i);
+  assert.match(get("BARKLEY-0536").references[0],/April 18, 1979/i);
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  assert.equal(register.totalReferenceInstances,785);
+  assert.equal(register.pre2022ReferenceInstances,208);
+  assert.equal(register.pre2022SourceLocators,170);
+  assert.equal(register.pre2022UniqueCitationStrings,191);
+  assert.equal(register.pre2022Questions,187);
+  assert.equal(register.undatedReferenceInstances,101);
+  assert.equal(register.uniqueUndatedSourceLocators,100);
+  for(const url of [
+    "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html",
+    "https://www.hhs.gov/hipaa/for-professionals/breach-notification/index.html",
+    "https://www.hhs.gov/ohrp/regulations-and-policy/regulations/45-cfr-46/index.html",
+    "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html"
+  ]) assert.ok(!register.records.some(r=>r.sourceLocator===url));
+});
