@@ -344,6 +344,17 @@ struct StudySessionView: View {
             incorrectIDs.remove(question.id)
         }
         let subject = question.subjectID ?? "uncategorized"
+        let mappingKey: String
+        switch certification {
+        case .fnpC: mappingKey = "aanpcbFnpC"
+        case .fnpBC: mappingKey = "anccFnpBc"
+        case .ccrnAdult: mappingKey = "ccrnAdultDirectCare"
+        case .barkley: mappingKey = "barkleyPrep"
+        case .cmc: mappingKey = "cmc"
+        }
+        let mappedDomain = question.examMappings[mappingKey]?.practiceDomain
+            ?? question.examMappings[mappingKey]?.contentDomain
+            ?? question.subjectID
         attempts.append(StudyAttempt(
             questionId: question.id,
             certificationId: certification.rawValue,
@@ -352,7 +363,7 @@ struct StudySessionView: View {
             unanswered: false,
             correct: selectedAnswer == question.correctOptionID,
             subjectId: question.subjectID,
-            domain: question.subjectID,
+            domain: mappedDomain,
             attemptedAt: ISO8601DateFormatter().string(from: Date())
         ))
         var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
