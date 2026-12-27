@@ -20,7 +20,7 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
         options.first { $0.id == correctOptionID }
     }
 
-    public func isEligible(for certification: Certification) -> Bool {
+    public func isEligible(for certification: Certification, preview: Bool = false) -> Bool {
         switch certification {
         case .fnpC:
             examMappings["aanpcbFnpC"]?.eligible == true &&
@@ -29,7 +29,10 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
             examMappings["anccFnpBc"]?.eligible == true &&
                 ["clinically_reviewed", "approved_for_release"].contains(reviewStatus ?? "")
         case .ccrnAdult:
-            ["evidence_based_verified", "release_approved"].contains(reviewStatus ?? "")
+            let allowed = preview
+                ? ["draft_needs_evidence_based_verification", "evidence_based_verified", "release_approved"]
+                : ["evidence_based_verified", "release_approved"]
+            allowed.contains(reviewStatus ?? "")
         case .barkley:
             // Mirrors the current browser registry's explicit releaseStatuses: ["draft"].
             reviewStatus == "draft"
@@ -84,9 +87,9 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
         let distractorText = try container.decodeIfPresent(String.self, forKey: .distractorRationales)
         rationale = QuestionRationale(
             correctAnswer: decodedRationale.correctAnswer,
-            distractors: decodedRationale.distractors.isEmpty
+            distractors: (decodedRationale.distractors.isEmpty
                 ? Self.parseDistractors(distractorText ?? "")
-                : decodedRationale.distractors
+                : decodedRationale.distractors).filter { $0.optionID != correctOptionID }
         )
         clinicalPearl = try container.decodeIfPresent(String.self, forKey: .clinicalPearl) ?? ""
         references = try Self.decodeReferences(from: container, decoder: decoder)
