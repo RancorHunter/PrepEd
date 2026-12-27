@@ -628,3 +628,8 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0550 — iron-deficiency anemia:** corrected the BSG citation, which had duplicated the AGA DOI. Added the ASH 2026 diagnostic guideline and the BSG publisher's 2026 review status (next update due 2031). The AGA 2020 guideline remains only for GI-evaluation context; the case ferritin of 7 ng/mL is below the relevant diagnostic thresholds and is not affected by differing threshold conventions.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed in this tranche; references and source attribution were corrected/expanded.
 - Updated total: **553 questions; 783 reference instances; 195 pre-2022 instances across 156 locators; 177 undated instances across 176 locators**.
+
+
+### Inventory correction — final source-instance reconciliation for this tranche (December 27, 2026)
+
+The AAO EyeNet HZO article was dated January 1, 2020 in the prior publisher/source check and is therefore pre-2022, not undated. Its stale BARKLEY-0246 register row has now been removed. Recomputed directly from all 13 current question batches: **553 questions; 782 reference instances; 195 pre-2022 instances across 157 source locators (178 unique citation strings across 180 questions); 176 undated instances across 175 unique source locators**. The undated register and current question batches now reconcile exactly.
