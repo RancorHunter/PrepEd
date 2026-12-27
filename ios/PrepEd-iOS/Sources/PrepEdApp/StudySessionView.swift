@@ -132,14 +132,14 @@ struct StudySessionView: View {
                 Text("Progress is isolated by certification and account. Signed-in attempts sync through PrepEd; bookmarks stay on this device.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
-                if certification == .ccrnAdult {
+                if let notice = certification.administrationStatusNotice {
                     VStack(alignment: .leading, spacing: 5) {
-                        Text("CCRN exam administration is currently suspended.")
-                            .font(.subheadline.bold()).foregroundStyle(.orange)
-                        Text("This is an internal content-preview environment, not an indication that AACN is accepting exam appointments. AACN’s December 26, 2026 notice anticipates possible resumption toward the end of Q1 2027; the timeline may change.")
-                            .font(.footnote).foregroundStyle(.secondary)
-                        Link("AACN administration update", destination: URL(string: "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026")!)
-                            .font(.footnote)
+                        Text(notice)
+                            .font(.footnote).foregroundStyle(.orange)
+                        if let url = certification.administrationStatusURL {
+                            Link("AACN administration update", destination: url)
+                                .font(.footnote)
+                        }
                     }
                     .padding(12)
                     .frame(maxWidth: .infinity, alignment: .leading)
