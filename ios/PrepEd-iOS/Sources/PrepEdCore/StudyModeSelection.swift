@@ -5,6 +5,7 @@ public enum StudyMode: String, CaseIterable, Identifiable, Sendable {
     case quick10 = "Quick 10"
     case timedQuiz = "Timed Quiz"
     case missedQuestions = "Missed Questions"
+    case bookmarkedQuestions = "Bookmarked Questions"
     case weakestSubject = "Weakest Subject"
     case buildYourOwn = "Build Your Own"
     case levelUp = "Level Up"
@@ -17,7 +18,7 @@ public enum StudyMode: String, CaseIterable, Identifiable, Sendable {
         switch self {
         case .questionOfDay: 1
         case .quick10: 10
-        case .timedQuiz, .buildYourOwn, .conceptQuiz: 20
+        case .timedQuiz, .buildYourOwn, .conceptQuiz, .bookmarkedQuestions: 20
         case .missedQuestions, .weakestSubject, .levelUp: 10
         case .mockExam: 100
         }
@@ -37,6 +38,7 @@ public enum StudyMode: String, CaseIterable, Identifiable, Sendable {
         case .quick10: "Ten questions for a short study session."
         case .timedQuiz: "A timed set with a running clock."
         case .missedQuestions: "Review questions previously answered incorrectly."
+        case .bookmarkedQuestions: "Practice questions you have saved for later."
         case .weakestSubject: "Focus on your lowest-performing subject."
         case .buildYourOwn: "A configurable practice set."
         case .levelUp: "Build momentum with a short adaptive set."
@@ -81,6 +83,7 @@ public enum StudyModeSelector {
         questions: [PrepQuestion],
         certification: Certification,
         incorrectQuestionIDs: Set<String> = [],
+        bookmarkedQuestionIDs: Set<String> = [],
         subjectPerformance: [String: StudySubjectPerformance] = [:],
         selectedSubject: String? = nil,
         selectedConcept: String? = nil,
@@ -112,6 +115,10 @@ public enum StudyModeSelector {
         case .missedQuestions:
             selected = Array(questions.filter { incorrectQuestionIDs.contains($0.id) }
                 .shuffled().prefix(10))
+
+        case .bookmarkedQuestions:
+            selected = Array(questions.filter { bookmarkedQuestionIDs.contains($0.id) }
+                .shuffled().prefix(20))
 
         case .weakestSubject:
             let weakest = subjectPerformance
