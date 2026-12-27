@@ -349,3 +349,11 @@ Both prior undated BARKLEY-0422 references were replaced by dated FDA communicat
 - AAD tinea capitis URL was inaccessible to the source reader; no date inferred. AAP Red Book 2024–2027 remains the primary clinical source.
 - NCSBN NPA Toolkit and ANCC certification pages checked separately. Corrected the ANCC register record so its verification status accurately reflects ANCC rather than NCSBN.
 - No bank/reference-count changes. Inventory remains **785 references; 168 undated instances across 167 locators**. Release remains **HOLD**.
+
+
+## Publisher verification continuation — medication and CDC sources (2026-12-27)
+
+- DailyMed doxycycline label updated November 4, 2025; MSD SJS/TEN page fully reviewed/updated September 2026.
+- CDC disease-specific gonorrhea, chlamydia, syphilis, and PID pages display publisher review dates (September 21, 2022; July 22, 2021; July 22, 2021; September 21, 2022, respectively). CDC provider guidance index updated July 17, 2025 continues to identify the 2021 STI Guidelines as current comprehensive recommendations.
+- CDC HIV Testing page published November 19, 2024 and updated/reviewed August 17, 2026.
+- Current inventory: **553 questions; 785 references; 200 pre-2022 instances across 162 locators; 161 undated instances across 160 locators**. Release remains **HOLD**.
