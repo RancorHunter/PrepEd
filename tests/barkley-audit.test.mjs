@@ -806,7 +806,7 @@ test("Barkley AHA syncope, De Quervain, Cochrane NNT, KDIGO hyperkalemia, and tr
   assert.match(get("BARKLEY-0429").references[0],/Last Updated November 2026/i);
   assert.match(get("BARKLEY-0472").references[0],/Published online June 17, 2020/i);
   assert.equal(get("BARKLEY-0540").references.length,1);
-  assert.match(get("BARKLEY-0540").references[0],/ACOG.*2021/);
+  assert.match(get("BARKLEY-0540").references[0],/American College of Obstetricians.*Published February 2021/);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,777);
   assert.equal(register.undatedReferenceInstances,59);
@@ -831,7 +831,7 @@ test("Barkley citation-body dates exclude URL digits and current guideline/publi
   assert.match(get("BARKLEY-0134").references[0],/2025 AHA\/ACC.*Published online August 14, 2025/);
   assert.match(get("BARKLEY-0135").references[1],/DailyMed.*Revised December 12, 2025/);
   assert.equal(get("BARKLEY-0136").references.length,1);
-  assert.match(get("BARKLEY-0136").references[0],/Practice Bulletin No. 222.*Published June 2020.*2025 interim update/);
+  assert.match(get("BARKLEY-0136").references[0],/Practice Bulletin No. 222.*Published June 2020.*interim update 2025/);
   assert.match(get("BARKLEY-0139").references[0],/Published October 2018/);
   assert.match(get("BARKLEY-0147").references[0],/Published September 2024/);
   assert.equal(get("BARKLEY-0309").references.length,1);
