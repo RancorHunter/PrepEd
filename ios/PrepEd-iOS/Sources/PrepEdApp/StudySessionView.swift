@@ -316,8 +316,10 @@ struct StudySessionView: View {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
                         Text("Mock exam review").font(.title.bold()).foregroundStyle(.white)
-                        Text("Simulated practice items are not actual board pretest items.")
-                            .font(.footnote).foregroundStyle(.secondary)
+                        if hasSimulatedPretest {
+                            Text("Simulated practice items are not actual board pretest items.")
+                                .font(.footnote).foregroundStyle(.secondary)
+                        }
                         ForEach(Array(questions.enumerated()), id: \.element.id) { index, question in
                             VStack(alignment: .leading, spacing: 9) {
                                 Text("Question \(index + 1): \(question.title)")
@@ -369,7 +371,7 @@ struct StudySessionView: View {
                                 .font(.footnote).foregroundStyle(.secondary)
                         }
                     } else {
-                        Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect")
+                        Text("\(answers.count) answered · \(sessionIncorrectCount) incorrect · \(max(0, questions.count - answers.count)) unanswered")
                             .foregroundStyle(.secondary)
                     }
                     if selectedMode == .mockExam {
