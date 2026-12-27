@@ -948,3 +948,13 @@ test("Barkley bronchiolitis and rotavirus references use current guidance rather
   assert.ok(rota.references.some(r=>r.includes("child-adolescent-catch-up.html") && /2025/.test(r)));
   assert.ok(!rota.references.some(r=>r.includes("mmwrhtml/rr5802a1")));
 });
+
+
+test("Barkley evidence hierarchy question cites Oxford CEBM for the level-of-evidence claim", () => {
+  const all=[];
+  for(let i=1;i<=13;i++) all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const item=all.find(q=>q.questionId==="BARKLEY-0531");
+  assert.ok(item.references.some(r=>r.includes("cebm.ox.ac.uk/resources/levels-of-evidence/levels-of-evidence-introductory-document")));
+  assert.ok(item.references.some(r=>r.includes("cochrane.org/evidence/what-are-systematic-reviews")));
+  assert.equal(item.correctOptionId,"C");
+});
