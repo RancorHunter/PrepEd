@@ -6,7 +6,7 @@ public struct MockExamScore: Equatable, Sendable {
     public let correct: Int
     public let incorrect: Int
     public let unanswered: Int
-    public let percent: Int
+    public let percent: Double
 }
 
 public enum MockExamScorer {
@@ -20,7 +20,7 @@ public enum MockExamScorer {
         let correct = answered.filter { responses[$0.id] == $0.correctOptionID }.count
         let incorrect = answered.count - correct
         let unanswered = scored.count - answered.count
-        let percent = scored.isEmpty ? 0 : Int((Double(correct) / Double(scored.count) * 100).rounded())
+        let percent = scored.isEmpty ? 0 : (Double(correct) / Double(scored.count) * 1000).rounded() / 10
         return MockExamScore(
             total: scored.count,
             answered: answered.count,
