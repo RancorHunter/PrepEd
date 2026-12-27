@@ -357,3 +357,12 @@ Both prior undated BARKLEY-0422 references were replaced by dated FDA communicat
 - CDC disease-specific gonorrhea, chlamydia, syphilis, and PID pages display publisher review dates (September 21, 2022; July 22, 2021; July 22, 2021; September 21, 2022, respectively). CDC provider guidance index updated July 17, 2025 continues to identify the 2021 STI Guidelines as current comprehensive recommendations.
 - CDC HIV Testing page published November 19, 2024 and updated/reviewed August 17, 2026.
 - Current inventory: **553 questions; 785 references; 200 pre-2022 instances across 162 locators; 161 undated instances across 160 locators**. Release remains **HOLD**.
+
+
+## Publisher verification continuation — CDC vaccination and developmental sources (2026-12-27)
+
+- CDC TUG PDF is dated 2017; ≥12-second fall-risk threshold remains in the current STEADI tool.
+- OpenStax Psychology 2e publication date April 22, 2020 confirmed; both developmental-stage references dated as foundational theory sources.
+- CDC perinatal HepB overview dated November 9, 2026; rotavirus page July 15, 2024; immunization schedule notes reviewed July 2, 2025; HPV page July 9, 2024; meningococcal recommendations March 30, 2026.
+- CDC explicitly states the July 2, 2025 child/adolescent schedule remains current under the March 16, 2026 preliminary-order notice; no false claim that a 2026 schedule was issued.
+- Current inventory: **553 questions; 785 references; 203 pre-2022 instances across 165 locators; 153 undated instances across 152 locators**. Release remains **HOLD**.
