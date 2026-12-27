@@ -460,3 +460,13 @@ The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging`
 - **BARKLEY-0432 and BARKLEY-0541 — teach-back:** AHRQ's Health Literacy Universal Precautions Toolkit, 3rd Edition, Tool 5 page was created February 2024 and last reviewed April 2024. Added both dates. BARKLEY-0432's separate TeamSTEPPS source remains independently listed.
 - No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated six question records, their audit-register entries, and the undated-reference instance register.
 - Reconciled inventory: **553 questions; 779 reference instances; 173 pre-2022 instances; 248 undated instances across 237 undated source locators**.
+
+
+### Publisher verification — CDC diagnostic accuracy, ISTH/BSH DIC guidance, and hereditary spherocytosis (December 27, 2026)
+
+- **BARKLEY-0297 and BARKLEY-0298 — sensitivity/specificity:** replaced the redirecting undated CDC PDF URL with the current CDC OneLab versioned job aid. The PDF identifies version v.052322 (May 23, 2022); the CDC OneLab catalog lists the resource as published April 5, 2023.
+- **BARKLEY-0291 and BARKLEY-0292 — NCSBN NPA toolkit:** checked the live official publisher page. It remains a current toolkit for finding state/territory NPAs and board rules, but no publication/update date is displayed. It remains explicitly undated; do not infer a year. State-specific statutes and regulations remain the controlling authority for scope.
+- **BARKLEY-0544 — DIC:** corrected the false ISTH attribution. The previous ISTH citation linked to a BSH page. Replaced it with the actual 2025 ISTH SSC paper updating DIC definition and scoring, and added the accurate 2009 BSH guideline citation with its 2012 review date. The older BSH source is supplemental, not the sole current diagnostic basis.
+- **BARKLEY-0548 — hereditary spherocytosis:** corrected the Onkopedia URL, which previously pointed to BSH, and removed the duplicate citation. The actual DGHO Onkopedia guideline document is dated July 2022; its current publisher PDF version is dated March 31, 2026 and directly supports the diagnostic findings in the question.
+- No question stem, answer key, rationale, distractor explanation, or clinical pearl changed. Updated six question records, their audit-register entries, and the undated-reference register.
+- Reconciled inventory: **553 questions; 777 reference instances; 174 pre-2022 instances; 242 undated instances across 234 undated source locators**.
