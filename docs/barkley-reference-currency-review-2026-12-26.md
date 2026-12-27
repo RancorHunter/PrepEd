@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 773 reference instances; 219 pre-2022 reference instances across 181 source locators (200 citation strings, 196 questions); 42 undated reference instances across 39 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 42-record undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 774 reference instances; 220 pre-2022 reference instances (116 pre-2020) across 181 source locators (201 citation strings, 197 questions); 42 undated reference instances across 39 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled one-to-one against the 42-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -27,7 +27,7 @@ The pre-2022 inventory is an accounting list of dated citation instances, not a 
 - **BARKLEY-0486 — polycythemia vera:** replaced the superseded 2016 WHO classification with the 2022 WHO fifth edition and 2022 International Consensus Classification.
 - **BARKLEY-0493 — oral terbinafine:** replaced the 2012 FDA label PDF with current DailyMed labeling updated August 2026.
 - **BARKLEY-0438 — simple febrile seizure:** retained the AAP 2011 guideline as a legacy source only and paired it with a 2024 systematic review of seven guidelines (DOI 10.1016/j.pediatrneurol.2024.03.024).
-- **BARKLEY-0213 — olanzapine metabolic monitoring:** retained the 2004 ADA/APA consensus as foundational and paired it with the 2025 UW Psychiatry Consultation Line monitoring schedule and 2026 FDA olanzapine label.
+- **BARKLEY-0213 — olanzapine metabolic monitoring:** removed the 2004 ADA/APA consensus as a primary supporting citation; replaced it with ADA Standards of Care in Diabetes—2026 recommendation 2.16b, the 2025 UW Psychiatry Consultation Line monitoring schedule, and current 2026 FDA olanzapine labeling.
 - **BARKLEY-0542 — hemophilia A:** removed a duplicate/misattributed NHF citation that reused the WFH DOI; retained the verified WFH third-edition guideline.
 - **BARKLEY-0543 — TTP:** retained the 2020 ISTH diagnostic guideline and replaced the treatment citation with the 2025 focused update (DOI 10.1016/j.jtha.2025.06.002).
 - **BARKLEY-0546 — febrile neutropenia:** corrected the IDSA 2010 guideline DOI to 10.1093/cid/cir073 and marked it archived/foundational; retained the separate 2018 ASCO/IDSA outpatient guideline for triage and first-dose timing.
@@ -41,7 +41,7 @@ The pre-2022 inventory is an accounting list of dated citation instances, not a 
 
 ## Publisher-level checks completed in this continuation
 
-The following checks opened the source-owner or publisher page itself (not a secondary search snippet), recorded the displayed date/status, and compared the page to the specific learning objective. They are a targeted first tranche, not completion of the remaining 123 unique undated source locators (124 instances).
+The following checks opened the source-owner or publisher page itself (not a secondary search snippet), recorded the displayed date/status, and compared the page to the specific learning objective. This table is the first historical tranche; the separate final 42-instance register now records individual publisher-date and claim-fit dispositions for every undated citation in the current bank.
 
 | Source / affected question | Publisher-page finding | Disposition |
 |---|---|---|
@@ -1024,3 +1024,13 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 ### Final current-head CI confirmation — December 27, 2026
 
 The exact content head validated by integrated run [52085079344](https://github.com/RancorHunter/PrepEd/actions/runs/52085079344) completed successfully: 221 tests passed, 0 failed, 0 skipped; local and production-targeted accessibility audits reported zero violations on all six views; real-browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke passed. The two production-live browser steps were skipped because this was a pull-request event. Current accounting is 775 references, 219 pre-2022 instances, and 42 undated instances across 39 source locators.
+
+
+## Final authoritative source-disposition reconciliation — 2026-12-27
+
+- **Current all-bank inventory:** 553 questions; **774 reference instances; 220 pre-2022; 116 pre-2020; 42 undated instances across 39 source locators**. The pre-2022 count includes 201 citation strings across 197 questions and 181 source locators.
+- The 42 undated citation instances were individually checked against their source-owner/publisher pages and assigned date and claim-fit dispositions: **42/42 date checks complete; 42/42 claim-fit dispositions complete; zero unresolved; zero access-limited**. Forty-one pages display no publication/update date. The CMS Incident To child page has no date; its parent hub's May 13, 2026 last-modified date is recorded separately and is not assigned to the child page.
+- The current 42-record register matches the bank exactly: 42 current undated citations, 42 register rows, zero missing rows, and zero stale rows. A new regression test in tests/barkley-undated-register.test.mjs enforces this one-to-one mapping against all 13 batches.
+- **Older-source dispositions are closed:** AAP 2011 simple-febrile-seizure guideline is historical only and paired with the 2024 systematic review; AAN 2011 essential-tremor guideline is qualified by the 2026 MDS evidence review; the 2004 ADA/APA antipsychotic-monitoring consensus is no longer primary authority and is replaced by ADA 2026/UW 2025/current FDA sources; relevant ACOG bulletins have been checked against current reaffirmations and focused updates. The source-locator dispositions remain recorded in the preceding tables and question-level audit.
+- **BARKLEY-0513 and BARKLEY-0515:** the NIA advance-directives page directly supports living-will and health-care-proxy definitions, but the page displays no publication/update date; it remains undated. The AMA and CAPC pages are likewise retained only for their documented claim-specific roles, with no date inferred.
+- Current release blockers are not source-disposition tasks: all 42 undated items and older-source dispositions are complete. Remaining gate is formal independent product-owner authorization and the exact-newest-head integrated CI result. No merge or deployment.
