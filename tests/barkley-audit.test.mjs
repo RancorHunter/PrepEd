@@ -527,3 +527,17 @@ test("Barkley current-through eCFR and CMS cross-linked page dates reconcile", (
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0361"&&r.referenceIndex===1));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0362"&&r.referenceIndex===1));
 });
+
+
+test("Barkley credentialing and intellectual-disability sources are dated and claim matched", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const cred=all.find(q=>q.questionId==="BARKLEY-0293");
+  assert.ok(cred.references[0].includes("Published November 19, 2024")&&cred.references[0].includes("NCQA's Credentialing Standards"));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0293"&&r.referenceIndex===0));
+  const id=all.find(q=>q.questionId==="BARKLEY-0312");
+  assert.ok(id.references.some(r=>r.includes("12th ed.")&&r.includes("AAIDD")&&r.includes("2021")));
+  assert.ok(id.references.some(r=>r.includes("Updated November 15, 2023")&&r.includes("dictionary.apa.org")));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0312"));
+});
