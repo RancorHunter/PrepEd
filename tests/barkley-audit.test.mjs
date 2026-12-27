@@ -375,3 +375,19 @@ test("Barkley FDA medication-safety sources use dated, claim-matched publisher r
   assert.ok(q461.references.some(r=>r.includes("March 4, 2020")));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0461"));
 });
+
+
+test("Barkley AAD dermatology publisher dates and claim alignment are reconciled", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
+  const ak=all.find(q=>q.questionId==="BARKLEY-0237");
+  assert.ok(ak.references.some(r=>r.includes("last updated February 23, 2022")));
+  const molluscum=all.find(q=>q.questionId==="BARKLEY-0491");
+  assert.ok(molluscum.references.some(r=>r.includes("last updated March 10, 2025")));
+  const nail=all.find(q=>q.questionId==="BARKLEY-0493");
+  assert.ok(nail.references.some(r=>r.includes("last updated June 26, 2025")));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0237"&&r.referenceIndex===1));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0491"&&r.referenceIndex===1));
+  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0493"&&r.referenceIndex===0));
+});
