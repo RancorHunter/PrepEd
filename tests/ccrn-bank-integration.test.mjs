@@ -146,5 +146,8 @@ test("clinical-quality ledger accounts for every runtime reference instance", ()
   }
   assert.equal(ledger.referenceInstanceCount, totalReferences);
   assert.equal(ledger.uniqueReferenceUrlCount, new Set(payload.questions.flatMap(q => q.references.map(r => r.url))).size);
-  const bankBytes = fs.readFileSync(bankPath);\n  const blobHeader = Buffer.from(`blob ${bankBytes.length}\\0`);\n  const bankBlobSha = createHash("sha1").update(Buffer.concat([blobHeader, bankBytes])).digest("hex");\n  assert.equal(ledger.bankBlobSha, bankBlobSha);
+  const bankBytes = fs.readFileSync(bankPath);
+  const blobHeader = Buffer.from(`blob ${bankBytes.length}\\0`);
+  const bankBlobSha = createHash("sha1").update(Buffer.concat([blobHeader, bankBytes])).digest("hex");
+  assert.equal(ledger.bankBlobSha, bankBlobSha);
 });
