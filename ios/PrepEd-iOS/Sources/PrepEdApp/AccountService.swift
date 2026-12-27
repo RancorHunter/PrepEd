@@ -87,12 +87,12 @@ public final class AccountService: ObservableObject {
         var components = URLComponents(url: projectURL.appending(path: "rest/v1/user_progress"), resolvingAgainstBaseURL: false)!
         components.queryItems = [
             URLQueryItem(name: "select", value: "payload"),
-            URLQueryItem(name: "user_id", value: "eq.\\(auth.account.id)")
+            URLQueryItem(name: "user_id", value: "eq.\(auth.account.id)")
         ]
         var request = URLRequest(url: components.url!)
         request.httpMethod = "GET"
         request.setValue(publishableKey, forHTTPHeaderField: "apikey")
-        request.setValue("Bearer \\(auth.accessToken)", forHTTPHeaderField: "Authorization")
+        request.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
         let (data, response) = try await URLSession.shared.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Could not load cloud progress.")
