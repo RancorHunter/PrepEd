@@ -643,4 +643,16 @@ The prior tracker header overstated completion while 36 rows still read Pending.
 - **CCRN-ADULT-0254:** replaced the 2016 thyroid-storm reference with the 2026 joint consensus on thyroid storm (DOI 10.1530/ETJ-26-0043).
 - **CCRN-ADULT-0209:** the IDSA publisher page now labels its 2009 catheter-infection guideline ARCHIVED and states that an update is in progress. Replaced it with KDOQI's 2019 vascular-access update (published 2020) ; CDC dialysis-prevention guidance was checked but not used as treatment authority. Updated the stem to use catheter-hub and dialysis-circuit cultures, consistent with hemodialysis-specific guidance.
 - KDIGO's AKI/AKD public-review draft remains non-final; the published 2012 guideline is retained only for foundational claims until KDIGO publishes the final update. IDSA's 2016 HAP/VAP treatment guideline remains marked CURRENT, with a replacement listed in IDSA's development pipeline for 2027 Q4. The Brain Trauma Foundation continues to list its fourth-edition severe-TBI guideline as current; the 2020 decompressive-craniectomy update is also retained.
-- Current bank reconciliation: **600 questions; 739 reference instances; 335 distinct reference URLs; 134 references dated before 2022; 77 dated before 2020**. All 600 question-level review outcomes remain complete.
+- Current bank reconciliation: **600 questions; 740 reference instances; 335 distinct reference URLs; 134 references dated before 2022; 77 dated before 2020**. All 600 question-level review outcomes remain complete.
+
+
+## ICU renal-replacement therapy source reconciliation — 2026-12-27
+
+Six additional renal/RRT questions and nine reference instances were checked against direct publisher pages and full text. The runtime question bank and clinical-quality ledger now match exactly: 600 questions, 740 reference instances, 335 distinct URLs, 84 source records, zero per-question URL mismatches, and matching Git blob SHA.
+
+- **CCRN-ADULT-0169:** 2026 Critical Care guideline supports phosphate monitoring and hypophosphatemia risk with higher-dose RRT; the 2026 Chinese Society of Critical Care guideline specifically supports phosphate-containing replacement fluids to prevent/treat CRRT-related phosphate loss.
+- **CCRN-ADULT-0218:** 2026 Critical Care guideline supports immediate RRT for life-threatening fluid/electrolyte complications and continuous/prolonged modalities for hemodynamic instability; 2025 SRLF-GFRUP guidance supports refractory pulmonary edema/hypoxemia.
+- **CCRN-ADULT-0230:** 2026 Critical Care guideline supports RRT for life-threatening uremia and continuous/prolonged modality when unstable; 2025 SRLF-GFRUP guidance explicitly lists uremic encephalopathy/pericarditis as indications.
+- **CCRN-ADULT-0231:** added the 2025 SRLF-GFRUP publisher guideline, which supports urgent RRT for potassium above 6.5 mmol/L despite adequate medical therapy; 2026 Critical Care guidance supports immediate RRT for life-threatening electrolyte/acid-base changes.
+- **CCRN-ADULT-0395:** 2026 Critical Care recommendation 3.3 supports continuous or prolonged RRT for hemodynamically unstable patients. The 2026 Chinese guideline is supplementary; the 2026 NEJM ICRAKI trial is supplementary comparative evidence and was stopped early, so it is not treated as a hemodynamic-subgroup trial.
+- **CCRN-ADULT-0463:** 2026 Critical Care recommendation 4.2 prefers regional citrate when heparin is contraindicated by bleeding risk; anticoagulation-free strategies may be considered in severe coagulopathy/thrombocytopenia.
