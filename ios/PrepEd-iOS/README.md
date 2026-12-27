@@ -40,7 +40,7 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
   - FNP-C: 150 total / 135 scored / 15 simulated pretest / 180 minutes, including domain and age-group marginals.
   - FNP-BC: 175 total / 150 scored / 25 simulated pretest / 210 minutes.
   - CCRN Adult: 150 total / 125 scored / 25 simulated pretest / 180 minutes.
-  - CMC: 90 total / 75 scored / 15 simulated pretest / 120 minutes.
+  - CMC: 90 total / 75 scored / 15 simulated pretest / 120 minutes, using AACN's updated test plan effective November 19, 2026 (21% / 21% / 44% / 14%).
   - Barkley: separate 100-question proportional mock exam.
 - Mock exams suppress correctness feedback until post-exam review. Simulated pretest items are excluded from scores and progress attempts; unanswered scored questions are recorded at completion.
 - Progress summary with attempts, accuracy, missed questions, and weakest subject.
