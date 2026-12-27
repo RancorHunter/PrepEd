@@ -329,6 +329,10 @@ struct StudySessionView: View {
     }
 
     private func restoreProgress() {
+        // Never carry a previous account's in-memory progress into another account
+        // (including signing out to the guest profile).
+        incorrectIDs = []
+        completedIDs = []
         guard let data = UserDefaults.standard.data(forKey: progressKey),
               let saved = try? JSONDecoder().decode(LocalProgress.self, from: data) else { return }
         incorrectIDs = Set(saved.incorrectQuestionIDs)
