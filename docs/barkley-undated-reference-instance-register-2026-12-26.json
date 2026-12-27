@@ -4,8 +4,8 @@
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
   "totalReferenceInstances": 782,
-  "undatedReferenceInstances": 172,
-  "uniqueUndatedSourceLocators": 171,
+  "undatedReferenceInstances": 171,
+  "uniqueUndatedSourceLocators": 170,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -879,16 +879,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
     },
     {
-      "questionId": "BARKLEY-0422",
-      "topic": "Fluoroquinolone safety and restricted use",
-      "referenceIndex": 0,
-      "referenceText": "FDA. Drug Safety Communication: FDA updates warnings for oral and injectable fluoroquinolone antibiotics due to disabling side effects involving tendons, muscles, joints, nerves and CNS. https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics-due-disabling-side-effects",
-      "sourceLocator": "https://www.fda.gov/drugs/drug-safety-and-availability/fda-updates-warnings-oral-and-injectable-fluoroquinolone-antibiotics-due-disabling-side-effects",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
       "questionId": "BARKLEY-0423",
       "topic": "Excessive acetaminophen",
       "referenceIndex": 0,
@@ -1729,8 +1719,8 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     }
   ],
-  "pre2022ReferenceInstances": 197,
-  "pre2022SourceLocators": 159,
-  "pre2022UniqueCitationStrings": 180,
+  "pre2022ReferenceInstances": 198,
+  "pre2022SourceLocators": 160,
+  "pre2022UniqueCitationStrings": 181,
   "pre2022Questions": 182
 }
