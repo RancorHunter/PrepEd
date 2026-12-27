@@ -392,7 +392,7 @@ The current Barkley bank contains 553 questions and 782 reference instances. The
 - **BARKLEY-0110 — hepatitis C diagnosis:** added CDC's publisher-confirmed update date, November 2, 2026, to its Clinical Screening and Diagnosis for Hepatitis C reference.
 - **BARKLEY-0118 — asymptomatic bacteriuria in pregnancy:** added the IDSA publisher-confirmed publication date, March 21, 2019, and DOI 10.1093/cid/ciy1121. The official IDSA page identifies this as its 2019 guideline and explicitly addresses pregnancy.
 - No question stems, answer keys, rationales, or clinical pearls changed. The clinical-review audit register and undated-source register were synchronized.
-- Reconciled current inventory: **553 questions; 780 reference instances; 159 pre-2022 instances; 273 undated instances across 250 unique source locators.**
+- Reconciled Current inventory: **553 questions; 787 reference instances; 203 pre-2022 instances; 128 undated instances across 127 unique source locators**.
 
 
 ### Publisher verification and inventory reconciliation — BARKLEY-0114 (December 27, 2026)
@@ -764,3 +764,8 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 - **BARKLEY-0342 — angina:** AHA page last reviewed January 30, 2025; supports general angina presentation and treatment context. Specific sublingual nitroglycerin instructions remain tied to the separate medication-label reference, not the AHA overview.
 - Four dated AHA instances removed from the undated register; no question content changed.
 - Reconciled inventory: **553 questions; 787 reference instances; 203 pre-2022 instances; 129 undated instances across 128 unique locators**.
+
+
+### Register reconciliation correction — BARKLEY-0525 (December 27, 2026)
+
+An independent batch-to-register comparison found one stale undated-register entry for the former BARKLEY-0525 Medicare Benefit Policy Manual Chapter 15 URL. That citation had been replaced by the CMS Incident To Services & Supplies page; the stale entry is now removed. Rechecked all 553 questions in the batch-to-register comparison: 128 undated reference instances across 127 unique locators, with zero missing and zero stale entries.
