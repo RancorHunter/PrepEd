@@ -107,7 +107,12 @@ public struct ContentRepository: Sendable {
 
     private func fetchData(path: String) async throws -> Data {
         let url = baseURL.appending(path: path)
-        let (data, response) = try await URLSession.shared.data(from: url)
+        var request = URLRequest(url: url)
+        // Reuse previously downloaded immutable JSON when offline. URLCache stores
+        // each source file independently so a partial batch download can recover.
+        request.cachePolicy = .returnCacheDataElseLoad
+        request.timeoutInterval = 25
+        let (data, response) = try await URLSession.shared.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw ContentRepositoryError.invalidResponse(path)
         }
