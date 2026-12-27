@@ -124,7 +124,8 @@ final class ExamBlueprintTests: XCTestCase {
         ]
         let result = try MockExamBuilder.build(questions: questions, blueprint: blueprint)
         XCTAssertTrue(result.scoredQuestionIDs.contains("CCRN-CV"))
-        XCTAssertTrue(result.scoredQuestionIDs.contains("CCRN-RESP"))
+        XCTAssertEqual(["CCRN-RESP", "CCRN-OTHER"].filter { result.scoredQuestionIDs.contains($0) }.count, 1)
+        XCTAssertEqual(result.scoredQuestionIDs.count, 2)
     }
 
     func testCMCSelectionNormalizesPublisherSubjectLabels() throws {
