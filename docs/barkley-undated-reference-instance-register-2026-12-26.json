@@ -4,8 +4,8 @@
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
   "totalReferenceInstances": 781,
-  "undatedReferenceInstances": 68,
-  "uniqueUndatedSourceLocators": 67,
+  "undatedReferenceInstances": 64,
+  "uniqueUndatedSourceLocators": 63,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -339,16 +339,6 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     },
     {
-      "questionId": "BARKLEY-0432",
-      "topic": "Teach-back communication technique",
-      "referenceIndex": 1,
-      "referenceText": "AHRQ. Tool: Teach-Back. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html",
-      "sourceLocator": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
-    },
-    {
       "questionId": "BARKLEY-0433",
       "topic": "needs assessment identifies population health needs",
       "referenceIndex": 0,
@@ -439,41 +429,11 @@
       "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
     },
     {
-      "questionId": "BARKLEY-0451",
-      "topic": "Hirschsprung disease",
-      "referenceIndex": 0,
-      "referenceText": "National Institute of Diabetes and Digestive and Kidney Diseases. Hirschsprung Disease. https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease",
-      "sourceLocator": "https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0452",
-      "topic": "Physiologic gastroesophageal reflux in infancy",
-      "referenceIndex": 0,
-      "referenceText": "NASPGHAN/ESPGHAN. Pediatric Gastroesophageal Reflux Clinical Practice Guidelines. https://naspghan.org/files/Pediatric_Gastroesophageal_Reflux_Clinical.33.pdf",
-      "sourceLocator": "https://naspghan.org/files/Pediatric_Gastroesophageal_Reflux_Clinical.33.pdf",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
       "questionId": "BARKLEY-0454",
       "topic": "Aspirin and Reye syndrome in a child with influenza",
       "referenceIndex": 0,
       "referenceText": "CDC. Reye Syndrome. https://www.cdc.gov/reye-syndrome/about/index.html",
       "sourceLocator": "https://www.cdc.gov/reye-syndrome/about/index.html",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0462",
-      "topic": "Metered-dose inhaler with valved holding chamber and mask",
-      "referenceIndex": 0,
-      "referenceText": "American Lung Association. How to Use a Metered-Dose Inhaler with a Spacer and Mask. https://www.lung.org/lung-health-diseases/lung-disease-lookup/asthma/treatment/devices",
-      "sourceLocator": "https://www.lung.org/lung-health-diseases/lung-disease-lookup/asthma/treatment/devices",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
@@ -689,8 +649,8 @@
       "verificationStatus": "CMS Incident To Services & Supplies child page opened directly 2026-12-27. It directly states the integral-part/initial-service/active-involvement, office/clinic, expense, and direct-supervision requirements. The child page displays no publication/update date. Its parent Advanced Practice Non-Physician Practitioners hub, which links to the child page, was last modified May 13, 2026. Retain the child citation as undated; parent-hub currentness is recorded separately."
     }
   ],
-  "pre2022ReferenceInstances": 217,
-  "pre2022SourceLocators": 179,
-  "pre2022UniqueCitationStrings": 200,
-  "pre2022Questions": 194
+  "pre2022ReferenceInstances": 219,
+  "pre2022SourceLocators": 181,
+  "pre2022UniqueCitationStrings": 202,
+  "pre2022Questions": 196
 }
