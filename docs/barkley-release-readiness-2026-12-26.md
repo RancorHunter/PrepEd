@@ -534,3 +534,12 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Dated BARKLEY-0432 AHRQ Tool: Teach-Back to May 2023; BARKLEY-0451 NIDDK Hirschsprung page to its November 2021 review (retained as older supplementary patient education); BARKLEY-0452 pediatric GERD guideline to March 2018 and confirmed it remains the latest NASPGHAN-listed guideline; BARKLEY-0462 ALA inhaler-device page to November 5, 2026.
 - Updated audit, register, and regression tests. Inventory: **781 references; 219 pre-2022 instances; 64 undated instances across 63 locators**.
 - **Release remains HOLD** pending the remaining 64 undated instances, claim-by-claim source alignment, and final exact-head integrated testing.
+
+
+## Publisher verification and citation correction — 2026-12-27
+
+- Removed the misattributed BARKLEY-0338 AHA DOI (it resolved to an aortic disease/Marfan statement, not the 14-element preparticipation screen); the 2025 AHA/ACC statement remains.
+- Dated MSD De Quervain page to May 2024, Cochrane Handbook NNT chapter to November 2026, and KDIGO hyperkalemia conference report to 2020.
+- Removed the 2016 UCSF transgender cervical-screening page; the 2021 ACOG Committee Opinion remains as the current professional source.
+- Updated audit, register, and regression tests. Inventory: **779 references; 218 pre-2022 instances across 180 locators; 59 undated instances across 58 locators**.
+- **Release remains HOLD** pending the remaining undated source queue and final newest-head CI. No merge or deployment.
