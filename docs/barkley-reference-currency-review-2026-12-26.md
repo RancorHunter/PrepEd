@@ -650,3 +650,8 @@ The AAO EyeNet HZO article was dated January 1, 2020 in the prior publisher/sour
 - **BARKLEY-0461 — montelukast boxed warning:** direct FDA page identifies the Drug Safety Communication date March 4, 2020. Added this date to the citation; it supports the neuropsychiatric boxed warning and restricted use for allergic rhinitis.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Three undated instances removed; two instances moved into the pre-2022 inventory.
 - Reconciled inventory: **553 questions; 782 reference instances; 197 pre-2022 instances across 159 locators; 172 undated instances across 171 unique locators**.
+
+
+### Final FDA-source inventory reconciliation (December 27, 2026)
+
+The fluoroquinolone question's two prior citations were both undated in the register; both have now been replaced by dated FDA communications (July 26, 2016 and July 10, 2018). The 2018 link now uses FDA's archived publisher URL ucm611032.htm. The antidepressant overview was replaced with current DailyMed sertraline labeling, and the montelukast citation was dated March 4, 2020. Recomputed from all current batches: **553 questions; 782 references; 198 pre-2022 instances across 160 locators (181 citation strings across 182 questions); 171 undated instances across 170 locators**.
