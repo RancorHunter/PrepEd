@@ -38,7 +38,7 @@ Subject counts are documented in `docs/barkley-subject-classification-audit.md`.
 ## Reference-currency review
 
 Current source inventory (recomputed from the current 13 batch files on 2026-12-27):
-- Reference instances: **777**.
+- Reference instances: **778**.
 - Pre-2022 reference instances: **221**.
 - Undated reference instances: **50** across **49** source locators.
 - The undated register contains 50 exact question/reference instances; it is not a proxy for unreviewed content. Access-limited URLs remain explicitly pending direct publisher confirmation.
@@ -583,7 +583,15 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - **BARKLEY-0391:** removed an APA link that resolves to a 404 page; added NLM MedlinePlus (reviewed May 15, 2026) and retained MSD Manual Professional (fully reviewed/updated April 2026).
 - **BARKLEY-0428:** removed an unrelated CDC archived citation about attributable proportion and replaced it with the Merck Manual Professional diagnostic-test characteristics page (full review/last update April 2026), directly supporting PPV and prevalence dependence.
 - **BARKLEY-0407:** added the CDC publisher-displayed May 15, 2024 date to the Epidemiology Glossary citation.
-- Current inventory: **553 questions; 777 references; 221 pre-2022; 50 undated instances across 49 locators**. Independent batch/register reconciliation reports zero missing and zero stale undated entries.
+- Current inventory: **553 questions; 778 references; 220 pre-2022; 50 undated instances across 49 locators**. Independent batch/register reconciliation reports zero missing and zero stale undated entries.
 - Current exact-head CI required: these corrections and new regression tests were committed after the last successful integrated run 52082498044. No later run is claimed here.
 - **Release remains HOLD.** The current undated register includes pages with no displayed dates and sources whose publishers could not be accessed by the source reader. The older-source watchlist and full semantic claim-fit closure remain open. Production-live wait and separate production-browser smoke are not counted as passes.
 - PR #22 remains draft/open/unmerged. No deployment, main/protected-branch change, or unrelated bank modification.
+
+
+### Older-guideline reconciliation — December 27, 2026
+
+- **Essential tremor (BARKLEY-0197):** the AAN 2011 guideline is reported as reaffirmed in 2022 in CMS LCD L39591, but the MDS-EBM review first published January 20, 2026 concludes that current RCT evidence is insufficient to confidently support efficacy of available medical treatments. Added the new review and qualified the question's wording, rationale, and pearl. It no longer presents propranolol/primidone as universally proven first-line therapy.
+- **Antipsychotic metabolic monitoring (BARKLEY-0213):** removed the 2004 ADA/APA consensus as a primary citation and added ADA 2026 Standards recommendation 2.16b for baseline, 12–16-week, and annual glucose screening. Retained the UW 2025 comprehensive metabolic schedule and 2026 FDA olanzapine labeling.
+- **Simple febrile seizure (BARKLEY-0438):** AAP 2011 guideline remains labelled expired/historical, not active current guidance; it is paired with a 2024 systematic review of seven guidelines.
+- Reconciled current inventory: **778 references; 220 pre-2022; 50 undated across 49 locators**. The 2004 consensus removal accounts for one fewer pre-2022 instance; adding the 2026 tremor review accounts for one additional current reference.
