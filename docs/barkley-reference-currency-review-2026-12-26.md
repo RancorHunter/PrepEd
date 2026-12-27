@@ -825,3 +825,17 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0312 — intellectual disability definition:** replaced two undated general pages with the AAIDD 12th-edition manual (2021), the current definition/classification edition linked by AAIDD's official criteria page, and the APA Dictionary entry updated November 15, 2023. Both support intellectual-functioning and adaptive-behavior limitations with onset before age 22.
 - Three undated instances removed; one 2021 source added to the pre-2022 watchlist.
 - Reconciled inventory: **553 questions; 785 references; 202 pre-2022 instances across 165 locators; 121 undated instances across 120 unique locators**.
+
+### Publisher verification — CDC, CMS, DailyMed, and AAD source tranche (December 27, 2026)
+
+- **BARKLEY-0235 — melanoma recognition:** replaced the undated AAD diagnosis/treatment page with the current AAD Skin Cancer overview, last updated July 30, 2026; retained the ABCDE-specific page for the exact criteria.
+- **BARKLEY-0401 — pediatric atopic dermatitis:** replaced the general AAD guideline index with the dedicated first-ever pediatric AD guideline page; AAD announced the guideline April 7, 2026.
+- **BARKLEY-0402 — rosacea:** replaced the undated AAD overview with the current Rosacea Overview page, last updated April 3, 2024.
+- **BARKLEY-0413 and BARKLEY-0414 — genital herpes and anogenital warts:** dated both to CDC's 2021 STI Treatment Guidelines (published July 23, 2021; CDC guideline landing page last reviewed June 13, 2023). The 2021 publication year remains visible for older-source accounting; the 2023 publisher review date is separately recorded.
+- **BARKLEY-0414 — HPV vaccination:** normalized the legacy URL to CDC's current Vaccination Considerations page, published July 9, 2024.
+- **BARKLEY-0434 — sexual history:** CDC page published June 26, 2024.
+- **BARKLEY-0420, 0421, 0424, 0425, and 0478 — TMP-SMX/warfarin, clarithromycin/simvastatin, amiodarone, digoxin, and carbamazepine:** checked seven current DailyMed SPLs. Effective/updated dates recorded: April 2, 2026; June 29, 2026; December 9, 2026; March 26, 2026; March 11, 2026; January 13, 2026; and November 30, 2026. Replaced two obsolete DailyMed setids with current label pages for simvastatin and amiodarone.
+- **BARKLEY-0515 — hospice:** CMS hospice page last modified September 8, 2026.
+- **BARKLEY-0526 — NPI:** CMS National Provider Identifier Standard page last modified August 14, 2026.
+- Removed 16 directly dated instances from the undated register; the two CDC STI guideline citations remain counted as pre-2022 publications despite the 2023 review date.
+- Reconciled inventory after this tranche: **553 questions; 785 reference instances; 203 pre-2022 instances; 105 undated instances across 104 unique source locators**.
