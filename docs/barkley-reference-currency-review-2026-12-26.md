@@ -567,3 +567,15 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 - **BARKLEY-0234 — osteoporosis:** added BHOF Clinician's Guide publication date (online April 28, 2022; issue October 2022) and DOI; retained the ISCD 2023 positions.
 - No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated seven question citations, their audit-register entries, and the undated-reference register.
 - Reconciled inventory: **553 questions; 778 reference instances; 193 pre-2022 instances; 194 undated instances across 193 undated source locators**.
+
+
+### Publisher verification — dermatology and viral skin infections (December 27, 2026)
+
+- **BARKLEY-0236 — basal cell carcinoma:** AAD's patient page was last updated October 1, 2025.
+- **BARKLEY-0237 — actinic keratosis:** AAD's guideline page identifies a focused update published June 2022; its separate patient-treatment page remains current but undated.
+- **BARKLEY-0239 — plaque psoriasis:** removed an unrelated ACR/NPF PsA treatment guideline; the AAD psoriasis signs/symptoms page directly supports the diagnosis.
+- **BARKLEY-0243 — scabies:** CDC prevention page was published February 22, 2024, last updated December 12, 2023, and last reviewed December 18, 2023; the clinical-care page remains undated.
+- **BARKLEY-0245 — shingles:** CDC's Clinical Overview of Shingles was published June 27, 2024.
+- **BARKLEY-0235, 0238, 0240, and 0244:** current AAD/AAP patient/clinical pages checked; no publication/update date is displayed, so they remain explicitly undated.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. One irrelevant reference was removed; four remaining citations were dated; current-page checks were recorded for the dermatology source group.
+- Reconciled inventory: **553 questions; 777 reference instances; 193 pre-2022 instances; 189 undated instances across 188 undated source locators**.
