@@ -432,3 +432,10 @@ Independent comparison of all 553 batch references against the undated-reference
 - WCAG 2.1 AA automated audit: six views tested locally and six views tested against production; **0 violations in all 12 view/environment checks**.
 - Production-hosted acceptance smoke passed for AANPCB FNP-C, ANCC FNP-BC, CMC, Barkley, and mobile layout. The separate wait-for-live-production and production-browser-smoke steps were skipped; the production-hosted acceptance step itself passed.
 - The source correction and new regression tests in this continuation require a new newest-head run; the prior run is not represented as validating those later changes.
+
+
+## Final source-inventory reconciliation — 2026-12-27
+
+- eCFR §164.512(j) is dated by its current-through December 22, 2026 / last-amended December 18, 2026 metadata; it is not an undated source.
+- CMS incident-to page citation now carries the CMS parent-hub last-modified date May 13, 2026; removed the stale undated-register row.
+- Final recomputed inventory: **553 questions; 785 references; 201 pre-2022 instances across 164 locators; 123 undated instances across 122 locators**. Release remains **HOLD**.
