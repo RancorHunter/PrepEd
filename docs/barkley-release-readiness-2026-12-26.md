@@ -515,3 +515,6 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - Directly opened NIA, AMA, and CAPC sources for BARKLEY-0513/0515; claims align, but pages show no publication/update dates and remain undated.
 - Inventory: **783 references; 216 pre-2022; 73 undated instances across 72 locators**. Added regression coverage.
 - Exact newest-head CI remains required. **Release remains HOLD** pending the remaining undated-source queue, complete source-to-claim verification, and full integrated CI/browser/accessibility/cross-certification results.
+
+
+**Register reconciliation:** retained the directly relevant ACAAI Eye Allergy citation for BARKLEY-0408 at reference index 0 after removing the unrelated AAO PPP. Corrected the undated-register index and pre-2022 question count. Independent inventory: **783 references; 216 pre-2022 instances across 178 locators; 73 undated instances across 72 locators**.
