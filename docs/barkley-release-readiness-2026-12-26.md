@@ -403,3 +403,12 @@ Independent comparison of all 553 batch references against the undated-reference
 - ACOG IPV Committee Opinion 518 reaffirmed 2022; 2025 USPSTF is primary for screening.
 - 2025 ACS guideline is current for management; q0042's 2018 Universal Definition remains appropriate for ECG territory localization.
 - Current inventory: **787 references; 200 pre-2022 instances across 163 locators; 128 undated instances across 127 locators**. Release remains **HOLD**.
+
+
+## Publisher verification continuation — HIPAA, scoliosis, and endocrine medication sources (2026-12-27)
+
+- HHS HIPAA FAQ last reviewed September 12, 2017; official eCFR §164.512(j) replaces the Cornell mirror and is current through December 22, 2026 (last amended December 18, 2026).
+- SRS scoliosis diagnosis page directly checked; no date displayed; claim fit confirmed.
+- Endotext diabetes-insipidus diagnostic testing PDF updated November 21, 2025.
+- DailyMed Zepbound label updated December 17, 2026.
+- Current inventory: **787 references; 201 pre-2022 instances across 164 locators; 125 undated instances across 124 locators**. Release remains **HOLD**.
