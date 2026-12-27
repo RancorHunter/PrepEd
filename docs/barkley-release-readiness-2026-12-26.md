@@ -4,13 +4,13 @@
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `audit/barkley-subject-classification`  
 **Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
-**Current branch head:** see the live SHA on [PR #22](https://github.com/RancorHunter/PrepEd/pull/22); this report is updated on the same development branch.  
+**Validated content head:** `35dcde1fdc8ff162b87d0147da23805d22907836` (report-only follow-up commit may advance the branch head).  
 **Question bank:** `data/barkley/batches/batch-01.json` through `batch-13.json`  
 **Audit register:** `data/barkley/clinical-review/audit-register.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete. The latest exact-head integrated CI pass is run 52082498044 on 8caff88fdba222423e685f452d69a6e4367ecce8 (217 passed, 0 failed); the source and regression changes documented below postdate that run, so another exact-head integrated CI pass is required. Remaining source-page access limitations, older-guideline lifecycle checks, and production-live browser acceptance remain release gates.
+**Release status: HOLD — not release-approved.** The 553-question clinical/editorial audit and subject classification are complete. Latest integrated CI [52085079344](https://github.com/RancorHunter/PrepEd/actions/runs/52085079344) passed on validated content head `35dcde1fdc8ff162b87d0147da23805d22907836`: **221 tests passed, 0 failed, 0 skipped**. All structural, unit, auth, local/production-targeted accessibility, real-browser regression, cross-certification/storage-failure, and production-hosted acceptance steps passed. The live-production wait and production-hosted browser step were skipped for this pull-request event. The current 42 undated instances have direct publisher checks recorded; no source remains access-limited. Remaining gate is the documented 42-item undated-source disposition/watchlist and final release review.
 
 No merge, deployment, or protected-branch modification was performed. PR #22 remains draft and unmerged.
 
@@ -617,3 +617,14 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 - **BARKLEY-0171:** removed the 2014 AAP bronchiolitis CPG as an active authority because AAP CPGs automatically expire after five years unless reaffirmed/revised/retired and no reaffirmation notice was located. NICE NG9 (last updated August 9, 2021) now directly supports supportive management, no routine salbutamol/corticosteroids, and the oxygen threshold.
 - **BARKLEY-0323:** replaced the 2009 rotavirus MMWR with the CDC 2025 catch-up schedule, updated July 2, 2025 and currently identified by CDC as applicable following the March 16, 2026 court stay.
 - Pre-2022 references now total **219** across **181** source locators, **200** citation strings, and **196** questions.
+
+
+## Latest exact-head validation — December 27, 2026
+
+- Validated content head: `35dcde1fdc8ff162b87d0147da23805d22907836`.
+- Integrated CI [52085079344](https://github.com/RancorHunter/PrepEd/actions/runs/52085079344): **221 passed, 0 failed, 0 skipped**; job conclusion success. There were 22 successful workflow steps and two skipped steps (live-production wait and production-hosted browser smoke, both gated off for the PR event).
+- Accessibility: six views audited locally and the same six against production; all reported 0 WCAG 2.1 AA violations.
+- Real-browser regression, cross-certification/browser and storage-failure smoke, production-hosted acceptance smoke, live Supabase auth checks, and FNP/CMC audit artifact generation/upload all passed.
+- Current bank/reference inventory: 553 questions; 775 reference instances; 219 pre-2022 instances across 181 source locators (200 citation strings, 196 questions); 42 undated instances across 39 locators. The exact undated register reconciles with zero missing/stale records and no access-limited source entries.
+- All 553 questions have audit records, all include primary-reference-support scope, and no audit record has unresolved findings. Structural independent check: 553 questions, 4 options each, correct answer present, no duplicate IDs/numbers, and no missing references.
+- PR #22 remains draft/open/unmerged; no deployment or merge.
