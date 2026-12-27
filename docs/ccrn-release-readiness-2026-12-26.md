@@ -181,3 +181,28 @@ Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration rema
 - The clinical-quality ledger now accounts for **every runtime bank reference**: 600/600 question records; 740/740 reference instances; 335 distinct URLs; 84 source records; zero per-question URL mismatches; and an exact matching Git blob SHA.
 - Final source reconciliation directly rechecked 11 additional question records and 15 reference instances across the CAP/sepsis, thyroid-emergency, dialysis-catheter, and ICU RRT updates. No answer key changed; q0209 culture-source wording was clarified and q0231 gained a directly relevant 2025 RRT guideline citation.
 - The 2026 KDIGO AKI/AKD document remains a public-review draft; it is not substituted for finalized KDIGO guidance. The newly verified ICU RRT guidelines are used for their specific RRT claims, with their issuing organizations and geographic scope documented.
+
+
+## Final content, ledger, and exact-head CI confirmation — December 27, 2026
+
+### Inventory and blueprint
+
+- **600 questions**, all with four answer options and valid answer keys; answer distribution is exactly **150 A / 150 B / 150 C / 150 D**.
+- Six blueprint-domain counts: cardiovascular **78**; respiratory **72**; endocrine/hematology/GI/renal/integrumentary **126**; musculoskeletal/neurological/behavioral **108**; multisystem **96**; professional/caring/ethical practice **120**.
+- Official blueprint coverage: **120/120 topics adequately covered; 0 superficial, 0 partial, 0 uncovered**.
+- Editorial outcomes: **472 retained; 128 revised and rechecked**.
+- Final runtime inventory: **740 reference instances; 335 distinct URLs; 84 source records; 134 pre-2022 references; 77 pre-2020 references**.
+- The clinical-quality ledger now reconciles exactly to the runtime bank: **740/740 reference instances**, no per-question missing/extra URLs, and exact matching bank blob SHA. The earlier eight-reference ledger gap is closed.
+
+### Exact-head automated validation
+
+- **Verified content commit:** `4fa24e12d92a4f59cf931d506700f2460df8c682`.
+- **GitHub Actions:** [run 52092093073](https://github.com/RancorHunter/PrepEd/actions/runs/52092093073) — exact head SHA match, conclusion **success**.
+- **Automated tests:** **199 passed, 0 failed, 0 skipped**.
+- **Workflow:** 24 steps; 22 successful, 2 skipped. The skipped steps were the live-production wait and production-hosted browser smoke. The separate hosted acceptance smoke passed.
+- **Accessibility:** six local views and six production-targeted views; WCAG 2.1 AA axe checks produced **zero violations across all 12 views**.
+- **Integration/regression:** real-browser regression passed; cross-certification browser and storage-failure smoke passed; live Supabase username-registration/password-auth checks passed without creating accounts; hosted acceptance smoke passed for FNP, CMC, Barkley, and mobile layout.
+
+### Final internal gate assessment
+
+All actionable question-bank, evidence-source, reference-ledger, blueprint, structural, browser, accessibility, and isolation work is complete on this branch. The remaining hold is attributable to independent clinical/product-owner release authorization and external AACN exam-administration status. The KDIGO AKI/AKD document remains a public-review draft, and IDSA's HAP/VAP replacement is scheduled for 2027 Q4; current published guidance is retained accurately until the issuing bodies publish final replacements. No merge or deployment.
