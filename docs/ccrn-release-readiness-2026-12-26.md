@@ -64,11 +64,11 @@ No merge, deployment, or protected-branch modification was performed. PR #21 rem
 
 ## Integrated validation
 
-Latest completed integrated CI: [run 52061623827](https://github.com/RancorHunter/PrepEd/actions/runs/52061623827)
+Latest completed integrated CI: [run 52084394949](https://github.com/RancorHunter/PrepEd/actions/runs/52084394949)
 
-- Run head: `00c89e3463733fc3cb300bf8566243bca3ad2b27` (current PR #21 branch head).
+- Run head: `00584684257272f19aaa6cade299747bfb003241` (current PR #21 branch head at validation).
 - Workflow result: **success**.
-- Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
+- Validation job steps: **24 succeeded, 0 failed, 0 skipped**.
 - Passed checks included question-bank, reference, review-inventory and unit validation; username registration/password-auth checks without account creation; FNP/CMC objective-overlap artifact generation; Chromium and axe-core setup; local and production accessibility audits; browser regression; cross-certification/storage-failure smoke tests; and production-hosted acceptance smoke tests.
 - Skipped steps: **Wait for the live production application** and **Run production-hosted browser smoke tests**. The production-targeted accessibility audit passed; the two live-production wait/browser steps were skipped and are not counted as passes.
 - Test suite reported in the run: **197 passed, 0 failed**.
@@ -125,3 +125,12 @@ Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration rema
 - Latest branch head: `00c89e3463733fc3cb300bf8566243bca3ad2b27`.
 - Latest integrated CI: [52061623827](https://github.com/RancorHunter/PrepEd/actions/runs/52061623827), success. Unit suite 197/197; no failed or skipped tests. Accessibility audits (six views locally and six production-targeted) reported zero violations. Real-browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke passed. Live-production wait and production-hosted browser smoke were skipped.
 - Release remains **HOLD**. No merge or deployment.
+
+
+## Latest integrated run — December 27, 2026
+
+- PR #21 validation run [52084394949](https://github.com/RancorHunter/PrepEd/actions/runs/52084394949) completed successfully on head `00584684257272f19aaa6cade299747bfb003241`.
+- Unit suite: **197 passed, 0 failed, 0 skipped**.
+- Local and production-targeted WCAG audits: six views each, 0 violations.
+- Real-browser regression, cross-certification/storage-failure smoke, production-hosted acceptance smoke, live-production availability wait, and production-hosted browser smoke all passed.
+- PR #21 remains draft/open/unmerged. Release remains HOLD because the CCRN question bank remains in draft review status and AACN exam administration is suspended until further notice.
