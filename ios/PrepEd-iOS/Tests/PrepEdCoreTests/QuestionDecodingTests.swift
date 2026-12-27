@@ -71,6 +71,30 @@ final class QuestionDecodingTests: XCTestCase {
         XCTAssertTrue(question.isEligible(for: .cmc))
     }
 
+    func testGroupedCMCDistractorLabelsAreExpandedForEveryOption() throws {
+        let json = """
+        {
+          "id":"CMC-0033",
+          "domain":"III. Therapeutic Interventions",
+          "stem":"Which medication action requires careful review?",
+          "options":{"A":"Initiate beta-blocker","B":"Continue after stabilization","C":"Monitor heart rate","D":"Assess perfusion"},
+          "correctAnswer":"A",
+          "rationale":"Do not initiate during active shock.",
+          "distractorRationales":"B: Stable patients may benefit after stabilization. C and D: These are appropriate monitoring actions.",
+          "clinicalReviewStatus":"evidence_based_verified"
+        }
+        """
+        let question = try JSONDecoder().decode(PrepQuestion.self, from: Data(json.utf8))
+        XCTAssertEqual(
+            Set(question.rationale.distractors.map(\.optionID)),
+            Set(["B", "C", "D"])
+        )
+        XCTAssertEqual(
+            question.rationale.distractors.first(where: { $0.optionID == "C" })?.explanation,
+            "These are appropriate monitoring actions."
+        )
+    }
+
     func testBarkleyBatchShapeAndRegistryDraftStatus() throws {
         let json = """
         [{
