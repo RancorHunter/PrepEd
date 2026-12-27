@@ -495,11 +495,11 @@ test("Barkley CMS billing questions use current publisher guidance and exclude s
   assert.doesNotMatch(q524.references.join(" "),/clm104c12\.pdf/i);
   assert.equal(q525.references.length,1);
   assert.match(q525.references[0],/incident-services-supplies/);
-  assert.match(q525.references[0],/hub last modified May 13, 2026/i);
+  assert.doesNotMatch(q525.references[0],/hub last modified May 13, 2026/i);
   assert.doesNotMatch(q525.references.join(" "),/clm104c12\.pdf|bp102c15\.pdf/i);
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,785);
-  assert.equal(register.undatedReferenceInstances,128);
+  assert.equal(register.undatedReferenceInstances,124);
   assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0&&r.sourceLocator.includes("incident-services-supplies")));
 });
 
@@ -521,8 +521,9 @@ test("Barkley current-through eCFR and CMS cross-linked page dates reconcile", (
   assert.ok(hipaa.references.some(r=>r.includes("ecfr.gov")&&r.includes("current through December 22, 2026")));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0295"&&r.referenceIndex===1));
   const cms=all.find(q=>q.questionId==="BARKLEY-0525");
-  assert.ok(cms.references.some(r=>r.includes("hub:")&&r.includes("last modified May 13, 2026")));
-  assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0));
+  assert.ok(cms.references.some(r=>r.includes("incident-services-supplies")));
+  assert.doesNotMatch(cms.references.join(" "),/hub:|last modified May 13, 2026/i);
+  assert.ok(register.records.some(r=>r.questionId==="BARKLEY-0525"&&r.referenceIndex===0&&r.sourceLocator.includes("incident-services-supplies")));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0361"&&r.referenceIndex===1));
   assert.ok(!register.records.some(r=>r.questionId==="BARKLEY-0362"&&r.referenceIndex===1));
 });
