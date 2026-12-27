@@ -633,3 +633,11 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 ### Inventory correction — final source-instance reconciliation for this tranche (December 27, 2026)
 
 The AAO EyeNet HZO article was dated January 1, 2020 in the prior publisher/source check and is therefore pre-2022, not undated. Its stale BARKLEY-0246 register row has now been removed. Recomputed directly from all 13 current question batches: **553 questions; 782 reference instances; 195 pre-2022 instances across 157 source locators (178 unique citation strings across 180 questions); 176 undated instances across 175 unique source locators**. The undated register and current question batches now reconcile exactly.
+
+
+### Publisher verification — puberty sequence and 2026 endocrine guideline (December 27, 2026)
+
+- **BARKLEY-0183 — puberty onset:** direct publisher search identified the HealthyChildren/AAP “When Puberty Starts Early” page as last updated November 21, 2014. Removed this legacy, redundant patient page. Retained the Merck Manual Professional page (full review June 2026; last updated October 2026), which directly states that breast development is usually the first pubertal milestone in girls and testicular enlargement is first in boys. Added the 2026 Endocrine Society Central Precocious Puberty guideline, co-sponsored by AAP and PES, to support current early-puberty thresholds and evaluation context.
+- The 2016 AAP clinical report on early puberty has a five-year automatic-expiration policy unless reaffirmed/revised/retired; it is not being treated as current guideline authority. The 2026 Endocrine Society guideline is the current specialty guideline.
+- One undated reference instance removed; no question stem, answer key, rationale, distractor explanation, or clinical pearl changed.
+- Reconciled inventory: **553 questions; 782 reference instances; 195 pre-2022 instances across 157 locators; 175 undated instances across 174 unique locators**.
