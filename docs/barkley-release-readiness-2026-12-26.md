@@ -291,3 +291,8 @@ The latest source inventory remains **553 questions; 778 reference instances; 15
 - **BARKLEY-0550:** corrected the BSG DOI (10.1136/gutjnl-2021-325210), added the 2026 ASH iron-deficiency diagnostic guideline, and verified BSG publisher review in 2026 with update due 2031. AGA 2020 retained for GI evaluation only.
 - Updated inventory: **553 questions; 783 references; 195 pre-2022 instances; 177 undated instances**.
 - Release remains **HOLD** pending full remaining undated-source review, complete semantic claim-fit review, and newest-head integrated CI.
+
+
+### Final inventory correction — 2026-12-27
+
+Removed the stale undated-register row for BARKLEY-0246's AAO EyeNet article after confirming its January 1, 2020 publication date. Recomputed current inventory: **553 questions; 782 reference instances; 195 pre-2022 instances across 157 source locators; 176 undated instances across 175 source locators**. This supersedes the immediately preceding interim count of 783 references / 177 undated instances.
