@@ -19,6 +19,10 @@ final class StudySessionRecordTests: XCTestCase {
         )
         let data = try JSONEncoder().encode(record)
         XCTAssertEqual(try JSONDecoder().decode(StudySessionRecord.self, from: data), record)
+        let json = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
+        XCTAssertEqual(json["certificationId"] as? String, Certification.fnpC.rawValue)
+        XCTAssertEqual(json["percent"] as? Int, 85)
+        XCTAssertEqual(json["durationMinutes"] as? Int, 60)
     }
 
     func testBrowserLegacyHistoryRecordRemainsReadable() throws {

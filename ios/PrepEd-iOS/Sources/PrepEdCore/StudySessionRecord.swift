@@ -68,6 +68,29 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
         self.timeExpired = timeExpired
     }
 
+    public func encode(to encoder: Encoder) throws {
+        var container = encoder.container(keyedBy: CodingKeys.self)
+        try container.encode(id, forKey: .id)
+        try container.encodeIfPresent(certificationID, forKey: .certificationId)
+        try container.encode(mode, forKey: .mode)
+        try container.encode(startedAt, forKey: .startedAt)
+        try container.encode(completedAt, forKey: .completedAt)
+        try container.encode(total, forKey: .total)
+        try container.encode(answered, forKey: .answered)
+        try container.encode(correct, forKey: .correct)
+        try container.encode(incorrect, forKey: .incorrect)
+        try container.encode(unanswered, forKey: .unanswered)
+        try container.encode(scorePercent, forKey: .percent)
+        try container.encode(scorePercent, forKey: .scorePercent)
+        try container.encode(durationSeconds, forKey: .durationSeconds)
+        try container.encode(durationMinutes ?? durationSeconds / 60, forKey: .durationMinutes)
+        try container.encodeIfPresent(isMockExam, forKey: .isMockExam)
+        try container.encodeIfPresent(examTotalItems, forKey: .examTotalItems)
+        try container.encodeIfPresent(scoredItems, forKey: .scoredItems)
+        try container.encodeIfPresent(simulatedPretestItems, forKey: .simulatedPretestItems)
+        try container.encodeIfPresent(timeExpired, forKey: .timeExpired)
+    }
+
     public init(from decoder: Decoder) throws {
         let container = try decoder.container(keyedBy: CodingKeys.self)
         mode = try container.decodeIfPresent(String.self, forKey: .mode) ?? "Study session"
