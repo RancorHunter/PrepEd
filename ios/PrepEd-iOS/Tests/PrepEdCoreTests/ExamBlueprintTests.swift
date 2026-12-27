@@ -143,8 +143,9 @@ final class ExamBlueprintTests: XCTestCase {
         ]
         let result = try MockExamBuilder.build(questions: questions, blueprint: blueprint)
         XCTAssertEqual(result.scoredQuestionIDs.count, 2)
-        XCTAssertTrue(result.scoredQuestionIDs.contains("ANCC-A"))
-        XCTAssertTrue(result.scoredQuestionIDs.contains("ANCC-P"))
+        let scored = questions.filter { result.scoredQuestionIDs.contains($0.id) }
+        XCTAssertEqual(scored.filter { $0.examMappings["anccFnpBc"]?.contentDomain == "assessment" }.count, 1)
+        XCTAssertEqual(scored.filter { $0.examMappings["anccFnpBc"]?.contentDomain == "planning" }.count, 1)
     }
 
     private func question(
