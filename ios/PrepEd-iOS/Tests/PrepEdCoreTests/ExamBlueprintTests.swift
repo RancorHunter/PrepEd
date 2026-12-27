@@ -20,6 +20,7 @@ final class ExamBlueprintTests: XCTestCase {
         XCTAssertEqual(ExamBlueprint.forCertification(.ccrnAdult)?.scoredItems, 125)
         XCTAssertEqual(ExamBlueprint.forCertification(.cmc)?.totalItems, 90)
         XCTAssertEqual(ExamBlueprint.forCertification(.cmc)?.scoredItems, 75)
+        XCTAssertEqual(ExamBlueprint.forCertification(.cmc)?.domains.map(\.scoredItems), [16, 16, 33, 10])
         XCTAssertNil(ExamBlueprint.forCertification(.barkley))
     }
 
