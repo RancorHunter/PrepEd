@@ -366,3 +366,8 @@ Both prior undated BARKLEY-0422 references were replaced by dated FDA communicat
 - CDC perinatal HepB overview dated November 9, 2026; rotavirus page July 15, 2024; immunization schedule notes reviewed July 2, 2025; HPV page July 9, 2024; meningococcal recommendations March 30, 2026.
 - CDC explicitly states the July 2, 2025 child/adolescent schedule remains current under the March 16, 2026 preliminary-order notice; no false claim that a 2026 schedule was issued.
 - Current inventory: **553 questions; 785 references; 203 pre-2022 instances across 165 locators; 153 undated instances across 152 locators**. Release remains **HOLD**.
+
+
+## Additional publisher verification — CDC source tranche (2026-12-27)
+
+Fifteen CDC source instances across BARKLEY-0367, 0415, 0439, 0441, 0445, 0470, 0492, 0495, 0496, and 0497 were checked against CDC publisher pages. Dates were recorded exactly as displayed; the head-lice citation was normalized to the canonical URL. No question content changed. Inventory reconciled to 785 references, 203 pre-2022 instances, and 138 undated instances across 137 source locators. The remaining undated-source queue and full-bank claim-alignment review remain open; release remains **HOLD**.
