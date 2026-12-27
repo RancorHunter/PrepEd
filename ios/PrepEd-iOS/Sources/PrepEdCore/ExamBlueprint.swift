@@ -29,20 +29,20 @@ public struct ExamBlueprint: Equatable, Sendable {
     public static func forCertification(_ certification: Certification) -> ExamBlueprint? {
         switch certification {
         case .fnpC:
-            ExamBlueprint(certification: certification, totalItems: 150, scoredItems: 135,
+            return ExamBlueprint(certification: certification, totalItems: 150, scoredItems: 135,
                 pretestItems: 15, durationMinutes: 180, domains: [
                     .init(id: "assess", scoredItems: 43), .init(id: "diagnose", scoredItems: 36),
                     .init(id: "plan", scoredItems: 36), .init(id: "evaluate", scoredItems: 20)
                 ])
         case .fnpBC:
-            ExamBlueprint(certification: certification, totalItems: 175, scoredItems: 150,
+            return ExamBlueprint(certification: certification, totalItems: 175, scoredItems: 150,
                 pretestItems: 25, durationMinutes: 210, domains: [
                     .init(id: "assessment", scoredItems: 26), .init(id: "diagnosis", scoredItems: 25),
                     .init(id: "planning", scoredItems: 29), .init(id: "implementation", scoredItems: 50),
                     .init(id: "evaluation", scoredItems: 20)
                 ])
         case .ccrnAdult:
-            ExamBlueprint(certification: certification, totalItems: 150, scoredItems: 125,
+            return ExamBlueprint(certification: certification, totalItems: 150, scoredItems: 125,
                 pretestItems: 25, durationMinutes: 180, domains: [
                     .init(id: "cardiovascular", scoredItems: 16), .init(id: "respiratory", scoredItems: 15),
                     .init(id: "endocrine-hematology-gi-renal-integumentary", scoredItems: 26),
@@ -53,7 +53,7 @@ public struct ExamBlueprint: Equatable, Sendable {
         case .cmc:
             // CMC blueprint domain scoredItems are bank allocations, not exam counts.
             // Apply its published percentages to the 75 scored exam items.
-            ExamBlueprint(certification: certification, totalItems: 90, scoredItems: 75,
+            return ExamBlueprint(certification: certification, totalItems: 90, scoredItems: 75,
                 pretestItems: 15, durationMinutes: 120, domains: [
                     .init(id: "cardiovascular-conditions", scoredItems: 16),
                     .init(id: "non-cardiovascular-conditions", scoredItems: 16),
