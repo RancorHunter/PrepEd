@@ -566,7 +566,7 @@ test("Barkley CDC, CMS, DailyMed, and AAD publisher dates reconcile with the und
   const register=JSON.parse(fs.readFileSync(path.join(root,"docs/barkley-undated-reference-instance-register-2026-12-26.json"),"utf8"));
   assert.equal(register.totalReferenceInstances,785);
   assert.equal(register.undatedReferenceInstances,101);
-  assert.equal(register.uniqueUndatedSourceLocators,104);
+  assert.equal(register.uniqueUndatedSourceLocators,100);
   const datedUrls=[
     "https://www.aad.org/public/diseases/skin-cancer",
     "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis/pediatric-atopic-dermatitis",
