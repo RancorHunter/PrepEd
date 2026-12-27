@@ -188,7 +188,7 @@ Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration rema
 ### Inventory and blueprint
 
 - **600 questions**, all with four answer options and valid answer keys; answer distribution is exactly **150 A / 150 B / 150 C / 150 D**.
-- Six blueprint-domain counts: cardiovascular **78**; respiratory **72**; endocrine/hematology/GI/renal/integrumentary **126**; musculoskeletal/neurological/behavioral **108**; multisystem **96**; professional/caring/ethical practice **120**.
+- Six blueprint-domain counts: cardiovascular **78**; respiratory **72**; endocrine/hematology/GI/renal/integumentary **126**; musculoskeletal/neurological/behavioral **108**; multisystem **96**; professional/caring/ethical practice **120**.
 - Official blueprint coverage: **120/120 topics adequately covered; 0 superficial, 0 partial, 0 uncovered**.
 - Editorial outcomes: **472 retained; 128 revised and rechecked**.
 - Final runtime inventory: **740 reference instances; 335 distinct URLs; 84 source records; 134 pre-2022 references; 77 pre-2020 references**.
