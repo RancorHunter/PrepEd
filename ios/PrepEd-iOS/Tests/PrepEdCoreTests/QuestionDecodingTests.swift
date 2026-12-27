@@ -37,6 +37,7 @@ final class QuestionDecodingTests: XCTestCase {
         XCTAssertEqual(question.id, "FNP-CV-0001")
         XCTAssertEqual(question.options.count, 4)
         XCTAssertEqual(question.correctOptionID, "B")
+        XCTAssertEqual(question.subjectID, "cardiovascular-conditions")
         XCTAssertEqual(question.rationale.distractors.count, 3)
         XCTAssertTrue(question.isEligible(for: .fnpC))
         XCTAssertTrue(question.isEligible(for: .fnpBC))
