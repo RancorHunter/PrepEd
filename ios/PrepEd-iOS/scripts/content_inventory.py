@@ -213,7 +213,8 @@ def validate_blueprint_feasibility(
 
     eligible = []
     for question in questions:
-        if question.get("reviewStatus") not in statuses:
+        status = question.get("reviewStatus") or question.get("clinicalReviewStatus")
+        if status not in statuses:
             continue
         if mapping_key and question.get("examMappings", {}).get(mapping_key, {}).get("eligible") is not True:
             continue
