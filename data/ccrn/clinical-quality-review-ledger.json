@@ -2467,17 +2467,8 @@
       "clinicalReviewOutcome": "retained_after_editorial_review",
       "referenceClaimReview": "complete",
       "reviewDate": "2026-12-27",
-      "evidenceNote": "Evidence-reviewed — removed the 2019 CAP guideline as a redundant older source for this septic-shock item; current 2026 ATS CAP guidance supports the pneumonia context and the 2026 Surviving Sepsis Campaign guideline supports prompt sepsis escalation, antimicrobials, and perfusion-guided resuscitation.",
+      "evidenceNote": "Evidence-reviewed — the item tests recognition and immediate management of septic shock, not CAP diagnosis or antibiotic-selection guidance. Removed both CAP guideline citations because neither directly supports the sepsis-resuscitation decision; the 2026 Surviving Sepsis Campaign guideline is the direct primary source for timely antimicrobial therapy, cultures without harmful delay, and perfusion-guided resuscitation. The 2026 ATS CAP update remains cited by CCRN-ADULT-0149.",
       "references": [
-        {
-          "url": "https://doi.org/10.1164/rccm.202507-1692ST",
-          "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
-          "year": 2026,
-          "sourceIdentityStatus": "verified",
-          "claimSupportStatus": "verified_supports_question_objective",
-          "currencyStatus": "current_or_recent",
-          "verificationBasis": "direct_publisher_or_primary_guideline_verification_2026-12-27"
-        },
         {
           "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026",
           "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
@@ -14826,7 +14817,6 @@
       "year": 2026,
       "url": "https://doi.org/10.1164/rccm.202507-1692ST",
       "questionIds": [
-        "CCRN-ADULT-0095",
         "CCRN-ADULT-0149"
       ],
       "sourceIdentityStatus": "verified",
@@ -15141,7 +15131,7 @@
     },
     {
       "questionId": "CCRN-ADULT-0095",
-      "note": "Corrected the 2026 ATS CAP guideline publication year/title while retaining the 2019 ATS/IDSA guideline as the baseline for recommendations not covered by the focused update."
+      "note": "Removed both 2019 ATS/IDSA and 2026 ATS CAP citations from this septic-shock item because neither directly supports the sepsis-resuscitation decision. The 2026 Surviving Sepsis Campaign guideline is the direct source. The 2019 ATS/IDSA adult CAP guideline remains marked CURRENT on IDSA's official page; the 2026 ATS CAP guideline is a focused update and remains cited by CCRN-ADULT-0149."
     },
     {
       "questionId": "CCRN-ADULT-0100",
@@ -15221,20 +15211,20 @@
     }
   ],
   "reviewedQuestionCount": 600,
-  "referenceInstanceCount": 740,
+  "referenceInstanceCount": 739,
   "uniqueReferenceSourceCount": 80,
   "lastUpdated": "2026-12-27",
   "uniqueReferenceUrlCount": 335,
   "reviewSummary": {
     "questionsReviewed": 600,
     "questionsPending": 0,
-    "referenceInstances": 740,
+    "referenceInstances": 739,
     "uniqueReferenceUrls": 335,
     "olderReferenceInstancesBefore2022": 134,
     "olderReferenceInstancesBefore2020": 77,
     "directlyRecheckedQuestions": 41,
     "directlyRecheckedReferenceInstances": 46,
-    "note": "All 600 items retain completed question-level evidence-review outcomes. This continuation directly rechecked five additional questions and six affected reference instances: the 2026 CAP/SSC sources, 2026 thyroid emergency consensus statements, KDOQI hemodialysis catheter-infection guidance; the CDC dialysis-prevention page was checked as context but not cited as treatment authority. The IDSA 2009 catheter-infection guideline is now explicitly archived and being updated; it was removed from the affected question. KDIGO's 2026 public-review AKI/AKD draft remains non-final; the published 2012 guideline is retained only for foundational claims pending final KDIGO publication. The independent runtime-bank recount corrected the ledger's prior undercount: the current bank contains 740 reference instances and 335 distinct URLs. Five unique older URLs were removed in this tranche; one new unique source URL was added (KDOQI). The 2026 CAP and thyroid-emergency sources were already represented elsewhere in the bank.",
+    "note": "All 600 items retain completed question-level evidence-review outcomes. This continuation directly rechecked five additional questions and six affected reference instances: the 2026 CAP/SSC sources, 2026 thyroid emergency consensus statements, KDOQI hemodialysis catheter-infection guidance; the CDC dialysis-prevention page was checked as context but not cited as treatment authority. The IDSA 2009 catheter-infection guideline is now explicitly archived and being updated; it was removed from the affected question. KDIGO's 2026 public-review AKI/AKD draft remains non-final; the published 2012 guideline is retained only for foundational claims pending final KDIGO publication. The independent runtime-bank recount corrected the ledger's prior undercount: the current bank contains 739 reference instances and 335 distinct URLs. Five unique older URLs were removed in this tranche; one new unique source URL was added (KDOQI). The 2026 CAP and thyroid-emergency sources were already represented elsewhere in the bank.",
     "additionalDuplicateResolution": "CCRN-ADULT-0379 retains FES recognition; CCRN-ADULT-0422 tests supportive management of progressive respiratory failure."
   }
 }
