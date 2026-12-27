@@ -147,6 +147,10 @@ try {
     // draft content through the normal production route.
     await verifySubjectNavigation("ccrn-adult-direct-care", 600, true, expectedCcrn);
     await verifyQuickQuestion("ccrn-adult-direct-care", 600, true);
+    const localCcrnAsset = await page.request.get(baseUrl + "/data/ccrn/questions.json");
+    assert.equal(localCcrnAsset.status(), 200, "the explicit local preview build includes the CCRN question asset");
+    const localCcrnPayload = await localCcrnAsset.json();
+    assert.equal(localCcrnPayload.questions.length, 600, "the local preview asset contains exactly 600 CCRN questions");
     await page.evaluate(() => localStorage.clear());
     await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
     await waitForBankCount(600);
@@ -170,7 +174,10 @@ try {
     await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=ccrn-adult-direct-care", { waitUntil: "networkidle" });
     assert.notEqual(await page.locator("#bankCount").textContent().then(value => value.trim()), "600",
       "the preview=drafts query cannot expose unreleased CCRN questions on the production host");
-    console.log("ccrn-adult-direct-care: production-hosted preview=drafts request did not expose the 600-question draft bank");
+    const productionCcrnAsset = await page.request.get(baseUrl + "/data/ccrn/questions.json");
+    assert.ok([403, 404].includes(productionCcrnAsset.status()),
+      "the production static site does not publish the unreleased CCRN question JSON asset");
+    console.log("ccrn-adult-direct-care: production preview query and direct JSON asset access did not expose the draft bank");
   }
 
   // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
