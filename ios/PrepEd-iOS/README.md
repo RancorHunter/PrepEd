@@ -19,7 +19,7 @@ The current source inventory contains:
 - Barkley Prep: independent Barkley batches and progress namespace.
 - AACN CCRN Adult: 600-question development bank. Its default production static build intentionally excludes the question asset, and it remains internal-preview content.
 
-The first navigation shell displays all five certification identities but does not yet load question content, authenticate users, record attempts, or sync progress. The preview label is intentional: content eligibility must be enforced by the native data layer before a study session can start.
+The first navigation shell displays all five certification identities but does not yet load question content, authenticate users, record attempts, or sync progress. Barkley's existing browser registry permits its current draft-status items in standard sessions; the native app must preserve that behavior. CCRN remains host-gated internal preview only.
 
 ## Build with xtool
 
