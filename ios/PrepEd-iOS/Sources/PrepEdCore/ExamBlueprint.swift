@@ -275,7 +275,7 @@ public enum MockExamBuilder {
             graph[to].append(reverse)
         }
 
-        for (index, domain) in domains.enumerated() {
+        for index in domains.indices {
             addEdge(source, domainStart + index, blueprint.domains[index].scoredItems)
         }
         for (d, domain) in domains.enumerated() {
