@@ -907,4 +907,7 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0506 — temporomandibular disorder:** NIDCR TMD page displays Last Reviewed September 2026; it supports conservative first-line care and avoiding irreversible procedures, alongside the 2023 BMJ guideline.
 - **BARKLEY-0513 and BARKLEY-0515:** opened NIA advance-directives, AMA Opinion 5.2, and CAPC About Palliative Care pages directly. Each supports its claim, but no page-level publication/update date is displayed; they remain explicitly undated. The CAPC training page's date was not transferred to the separate CAPC child page.
 - Updated question-level audit, source register, and regression tests. Removed one non-claim-matched reference and corrected one wrong source link.
-- Reconciled inventory: **553 questions; 783 reference instances; 216 pre-2022 instances across 178 locators (199 citation strings, 194 questions); 73 undated instances across 72 unique locators**.
+- Reconciled inventory: **553 questions; 783 reference instances; 216 pre-2022 instances across 178 locators (199 citation strings, 193 questions); 73 undated instances across 72 unique locators**.
+
+
+**Register-index reconciliation (December 27, 2026):** BARKLEY-0408 retains the ACAAI Eye Allergy citation as the single direct source after the irrelevant AAO PPP was removed. Its undated-register reference index was shifted from 1 to 0 to match the revised question array. The independent full-bank recount confirms **783 references; 216 pre-2022 instances across 178 locators (199 citation strings, 193 questions); 73 undated instances across 72 locators**. The register now matches every undated citation instance exactly.
