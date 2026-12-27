@@ -154,8 +154,12 @@ try {
     await waitForBankCount(1093);
     await page.locator("#examSelect").selectOption("ccrn-adult-direct-care");
     await waitForBankCount(600);
+    await page.goto(baseUrl + "/fnp.html?preview=drafts", { waitUntil: "domcontentloaded" });
+    await waitForBankCount(600);
+    assert.equal(await page.locator("#examSelect").inputValue(), "ccrn-adult-direct-care",
+      "the selected CCRN certification is restored after reload without a certification query parameter");
     await page.evaluate(() => localStorage.clear());
-    console.log("ccrn-adult-direct-care: draft preview, subject navigation, quick-question feedback, and certification switching passed");
+    console.log("ccrn-adult-direct-care: draft preview, subject navigation, quick-question feedback, switching, and persistence passed");
   } else {
     await page.evaluate(() => localStorage.clear());
     await page.goto(baseUrl + "/fnp.html?certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
