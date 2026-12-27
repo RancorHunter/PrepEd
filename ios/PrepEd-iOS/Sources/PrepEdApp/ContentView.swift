@@ -121,7 +121,7 @@ private struct CertificationCard: View {
     }
 
     private var stageLabel: String {
-        certification.contentStage == .productionSource ? "Production source" : "Internal preview"
+        certification.contentStage == .standardSession ? "Standard-session source" : "Internal preview"
     }
 
     private var iconName: String {
@@ -146,10 +146,10 @@ private struct CertificationOverview: View {
                 .foregroundStyle(PrepEdPalette.muted)
 
             Label(
-                certification.contentStage == .productionSource
+                certification.contentStage == .standardSession
                     ? "Production content source identified"
                     : "Internal preview content — not approved for learner release",
-                systemImage: certification.contentStage == .productionSource ? "checkmark.circle" : "lock.shield"
+                systemImage: certification.contentStage == .standardSession ? "checkmark.circle" : "lock.shield"
             )
             .font(.subheadline)
             .foregroundStyle(PrepEdPalette.ice)
