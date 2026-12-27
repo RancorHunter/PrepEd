@@ -495,3 +495,14 @@ The prior NCI citation used the superseded `/types/pancreatic/diagnosis-staging`
 
 
 The ACR Acute Hip Pain citation's access date remains in the verification-status field, not in the citation string. The publisher page displays no publication year, so the item remains correctly classified as undated by the automated year parser.
+
+
+### Publisher verification — thyroid, HCV, torsion, and current drug labeling (December 27, 2026)
+
+- **BARKLEY-0087 — thyroid nodule:** the ATA patient-facing thyroid-nodule page remains live and supports TSH plus ultrasound but displays no date; it remains explicitly undated. The separate ATA 2015 adult thyroid nodule guideline (published 2016) remains the dated primary source.
+- **BARKLEY-0110 — active HCV diagnosis:** AASLD/IDSA HCV Guidance is a living document; publisher metadata states last update July 12, 2024 and last review January 15, 2025. The reference now records both dates and directs users to the live site.
+- **BARKLEY-0123 — finasteride/PSA:** DailyMed's current label was updated August 17, 2026 and revised August 2026. It supports the approximately 50% PSA reduction, new baseline, doubling isolated PSA after six months, and evaluation of confirmed rises from nadir.
+- **BARKLEY-0125 — testicular torsion:** updated the EAU Acute Scrotum citation to the 2026 Paediatric Urology guideline edition; the AUA 2021 curriculum remains a supplemental dated source.
+- **BARKLEY-0128 — sildenafil/nitrates:** DailyMed's current sildenafil label was revised July 2026 and explicitly contraindicates nitrates. The separate AHA patient page was checked but has no displayed publication/update date and remains undated.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Updated four question citations, two undated-source verification statuses, their audit-register entries, and the undated-reference instance register.
+- Reconciled inventory: **553 questions; 778 reference instances; 181 pre-2022 instances; 219 undated instances across 218 undated source locators**.
