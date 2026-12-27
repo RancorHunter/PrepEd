@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 777 reference instances; 193 pre-2022 reference instances across 154 source locators (176 unique citation strings, 178 questions); 183 undated reference instances across 182 unique source locators (149 questions). These counts are reconciled against the current 13 batch files and the undated-reference instance register. These values are reconciled against the current 13 batch files and the undated-reference instance register. The register preserves exact question IDs, reference indexes, citation text, and source locators. A missing year is not treated as evidence that a source is old or obsolete.
+**Current inventory (2026-12-27):** 553 questions; 785 reference instances; 201 pre-2022 reference instances; 124 undated reference instances across 123 unique source locators. These counts are reconciled against all 13 current batch files and the exact undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -41,7 +41,7 @@ The pre-2022 inventory is an accounting list of dated citation instances, not a 
 
 ## Publisher-level checks completed in this continuation
 
-The following checks opened the source-owner or publisher page itself (not a secondary search snippet), recorded the displayed date/status, and compared the page to the specific learning objective. They are a targeted first tranche, not completion of all 317 undated locators.
+The following checks opened the source-owner or publisher page itself (not a secondary search snippet), recorded the displayed date/status, and compared the page to the specific learning objective. They are a targeted first tranche, not completion of the remaining 123 unique undated source locators (124 instances).
 
 | Source / affected question | Publisher-page finding | Disposition |
 |---|---|---|
@@ -248,7 +248,7 @@ The following table is regenerated from the **current final batch files**, after
 ## Additional publisher-status recheck — 2026-12-26
 
 - **AAP simple febrile-seizure neurodiagnostic guideline (2011; BARKLEY-0438):** the AAP publisher page itself states that AAP clinical practice guidelines automatically expire five years after publication unless reaffirmed, revised, or retired. The official AAP Clinical Practice Guidelines collection still lists the 2011 document, but listing alone is not an explicit reaffirmation. No reaffirmation notice was located in this check. Disposition: **do not treat as an active current AAP CPG**; retain only as a legacy source for the narrow definition/evaluation content when paired with the 2024 systematic review of international guidelines. Reassess the question if it relies on an expired recommendation rather than a stable definition. Publisher source: https://publications.aap.org/pediatrics/article/127/2/389/65189/
-- **AAN essential-tremor treatment guideline (2011; question-level source retained in the prior watchlist):** AAN's official press release confirms that the 2011 document was an updated guideline at publication. The AAN guideline resource endpoint did not yield a verifiable current-status/reaffirmation notice in this pass. Disposition: **last located specialty guideline; current active status unconfirmed**. Retain only for claim-specific historical evidence, not as proof of a current treatment standard; publisher status remains an explicit watchlist item. Publisher source: https://www.aan.com/PressRoom/Home/PressRelease/995
+- **AAN essential-tremor treatment guideline (2011):** CMS LCD L39591 explicitly states that the AAN 2011 guideline was reaffirmed in 2022. This is secondary CMS corroboration, not a direct AAN status-page capture. Disposition: **reaffirmed in 2022 according to CMS; no new guideline issued**. Retain the original 2011 publication date and pair it with current evidence; direct AAN publisher confirmation remains on the watchlist. https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?LCDId=39591
 - **ACOG due-date, obstetric hemorrhage, tubal ectopic pregnancy, and placenta-previa guidance (BARKLEY-0129, 0138–0140):** searches of official ACOG-hosted material confirmed publication references for the legacy documents but did not establish an authoritative, explicit active/reaffirmed/retired status for each specific Committee Opinion/Practice Bulletin. ACOG's 2025 postpartum-hemorrhage educational material still cites Practice Bulletin 183 (2017), but this secondary citation is not an official reaffirmation notice. Disposition: **publisher status not conclusively established**; retain only for narrow claims that remain independently supported by current evidence and keep each document on the watchlist until the ACOG status page or current replacement is verified. Do not infer active status from a live URL.
 - This source-status recheck does not change question answers or clinical recommendations. It narrows the status labels to avoid implying current endorsement where only a live publisher URL or historic publication record was found.
 
@@ -306,7 +306,7 @@ Latest full-bank inventory: **553 questions; 778 reference instances; 158 pre-20
 
 ### Reconciled inventory after this tranche
 
-A fresh scan of all 13 current batch files confirms **553 questions**, **779 reference instances**, **156 pre-2022 reference instances** across **127 locators** and **147 distinct citation strings**, and **290 undated reference instances** across **259 locators**. The bank has no duplicate question IDs and no questions without references. The reduction of two pre-2022 instances reflects removal of the duplicated/misapplied 2017 PB 183 citation from BARKLEY-0138; the addition of a 2025 review preserves the total reference-instance count. The undated instance register remains a separate backlog and is not classified as current solely because a year is absent.
+Historical baseline snapshot from the initial source scan (before subsequent publisher tranches): 553 questions, 779 reference instances, 156 pre-2022 instances, and 290 undated instances. This is retained as an audit-history snapshot only; it is not the current inventory. Current inventory is stated at the top of this report and reconciled against the current batches and register.
 
 
 ### Additional publisher verification — acute scrotum (December 26, 2026)
@@ -792,3 +792,11 @@ An independent batch-to-register comparison found one stale undated-register ent
 - **BARKLEY-0362 — anti-obesity medication:** DailyMed Zepbound label updated December 17, 2026; supports the product-specific chronic weight-management indication.
 - Three undated instances removed; HHS FAQ moved into pre-2022 watchlist; official eCFR remains as a current, undated dynamic legal source.
 - Reconciled inventory: **553 questions; 787 references; 201 pre-2022 instances across 164 locators; 125 undated instances across 124 unique locators**.
+
+
+## Final older-guideline lifecycle reconciliation — 2026-12-27
+
+- **AAP simple febrile-seizure guideline (2011; BARKLEY-0438):** AAP's publisher page states that clinical practice guidelines automatically expire five years after publication unless reaffirmed, revised, or retired. No reaffirmation notice for this guideline was located; it is treated as historical/expired as an active AAP CPG. The question retains it only as historical background and pairs it with the 2024 systematic review of seven guidelines, which confirms the common simple-seizure definition and that routine EEG, blood tests, and neuroimaging are generally not required for a well-appearing child with a simple febrile seizure.
+- **AAN essential-tremor guideline (2011):** CMS LCD L39591 states that the AAN guideline was reaffirmed in 2022. This is secondary corroboration; direct AAN status-page confirmation remains outstanding. The original 2011 publication date is preserved; no new guideline is claimed.
+- **ACOG Practice Bulletin 183 (Postpartum Hemorrhage):** ACOG's 2025 Clinical Practice Update (published October 1, 2025; DOI 10.1097/AOG.0000000000006024) is a focused update addressing nonsurgical hemorrhage-control devices, not a wholesale replacement of every PB183 recommendation. PB183 was removed from the misattributed BARKLEY-0138 item, which now uses the directly relevant 2025 AAFP late-pregnancy bleeding review. No current question is left relying on PB183 for placental-abruption diagnosis.
+- **ACOG CO700/PB193/PB200:** external institutional listings corroborate 2025 reaffirmation for some of these older documents, but direct ACOG current-status pages were not retrievable in this pass. They remain on the direct-publisher status watchlist; external listings are not represented as direct ACOG confirmation.
