@@ -507,7 +507,7 @@ private struct StudyAttempt: Codable {
 private struct SubjectPerformance: Codable {
     var attempts: Int
     var incorrect: Int
-}private struct LocalProgress: Codable {
+}
     let incorrectQuestionIDs: [String]
     let completedQuestionIDs: [String]
     let subjectPerformance: [String: SubjectPerformance]
