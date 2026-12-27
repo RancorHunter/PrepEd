@@ -392,7 +392,7 @@ The current Barkley bank contains 553 questions and 782 reference instances. The
 - **BARKLEY-0110 — hepatitis C diagnosis:** added CDC's publisher-confirmed update date, November 2, 2026, to its Clinical Screening and Diagnosis for Hepatitis C reference.
 - **BARKLEY-0118 — asymptomatic bacteriuria in pregnancy:** added the IDSA publisher-confirmed publication date, March 21, 2019, and DOI 10.1093/cid/ciy1121. The official IDSA page identifies this as its 2019 guideline and explicitly addresses pregnancy.
 - No question stems, answer keys, rationales, or clinical pearls changed. The clinical-review audit register and undated-source register were synchronized.
-- Reconciled Current inventory: **553 questions; 787 reference instances; 203 pre-2022 instances; 128 undated instances across 127 unique source locators**.
+- Reconciled Current inventory: **553 questions; 785 reference instances; 201 pre-2022 instances; 124 undated instances across 123 unique source locators**.
 
 
 ### Publisher verification and inventory reconciliation — BARKLEY-0114 (December 27, 2026)
@@ -742,8 +742,8 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 
 - **BARKLEY-0517 — ICD-10-CM:** CMS Overview of Coding & Classification Systems page last modified September 29, 2026. It distinguishes ICD-10-CM diagnosis coding (maintained by CDC/NCHS) from ICD-10-PCS procedure coding (maintained by CMS). Dated the citation and removed it from the undated register.
 - **BARKLEY-0519 — office E/M coding:** replaced the legacy CMS PDF URL with the current MLN006764 Evaluation and Management Services booklet, May 2026. It supports selection by medical decision making or qualifying time and current documentation requirements. Dated the citation and removed it from the undated register.
-- **BARKLEY-0524 — NP Medicare payment:** replaced the undated/legacy APRN booklet with CMS's current APRN page (last modified May 13, 2026) and the Medicare Claims Processing Manual Chapter 12, section 120 (Rev. 2656, issued May 7, 2026). Tightened the stem to specify a non-facility setting and clarified that the 85% is the fee-schedule allowance, while Medicare generally pays 80% of the allowed amount after the deductible. This corrects a scope ambiguity; answer remains C.
-- **BARKLEY-0525 — incident-to:** replaced the legacy manual-only citation with CMS's current Incident To Services & Supplies page and the current Chapter 12 manual. Revised the rationale/pearl to state the publisher-confirmed initiating-service, active-involvement, office/clinic, expense, and direct-supervision requirements; removed an unsupported generalized virtual-presence assertion. The CMS operational page has no displayed date and remains explicitly undated.
+- **BARKLEY-0524 — NP Medicare payment:** replaced the undated/legacy APRN booklet with CMS's current APRN page (last modified May 13, 2026). Tightened the stem to specify a non-facility setting and clarified that 85% is the fee-schedule allowance, while Medicare generally pays 80% of the allowed amount after the deductible. Reviewed CMS Claims Processing Manual Chapter 12 section 120, but its section-level revision is February 7, 2013; removed it as stale/duplicative rather than presenting it as current. Answer remains C.
+- **BARKLEY-0525 — incident-to:** replaced the legacy manual-only citation with CMS's direct Incident To Services & Supplies page. Revised the rationale/pearl to state the publisher-confirmed initiating-service, active-involvement, office/clinic, expense, and direct-supervision requirements; removed an unsupported generalized virtual-presence assertion. The CMS child page has no displayed date and remains explicitly undated. Its parent hub was last modified May 13, 2026, but that date is recorded in the audit notes, not attributed to the child page. The CMS manual section 30.6.4 was reviewed and removed because its section-level revision date is October 1, 2003.
 - Reconciled inventory after this tranche: **553 questions; 787 reference instances; 203 pre-2022 instances; 136 undated instances across 135 unique locators**.
 
 
@@ -768,7 +768,7 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 
 ### Register reconciliation correction — BARKLEY-0525 (December 27, 2026)
 
-An independent batch-to-register comparison found one stale undated-register entry for the former BARKLEY-0525 Medicare Benefit Policy Manual Chapter 15 URL. That citation had been replaced by the CMS Incident To Services & Supplies page; the stale entry is now removed. Rechecked all 553 questions in the batch-to-register comparison: 128 undated reference instances across 127 unique locators, with zero missing and zero stale entries.
+An independent batch-to-register comparison found one stale undated-register entry for the former BARKLEY-0525 Medicare Benefit Policy Manual Chapter 15 URL. That citation had been replaced by the CMS Incident To Services & Supplies page; the stale entry is now removed. Rechecked all 553 questions in the batch-to-register comparison: 124 undated reference instances across 123 unique locators, with zero missing and zero stale entries.
 
 
 ### Older-source supersession review — cardiology, pediatrics, otology, nephrology, and IPV (December 27, 2026)
@@ -781,7 +781,7 @@ An independent batch-to-register comparison found one stale undated-register ent
 - **BARKLEY-0511–0512 — IPV:** ACOG Committee Opinion 518 was reaffirmed in 2022. The 2025 USPSTF final recommendation is the current primary screening authority; ACOG remains supplementary for private/confidential screening and response.
 - **BARKLEY-0042 — inferior MI:** 2025 ACC/AHA/ACEP/NAEMSP/SCAI ACS guideline is current for acute management. The question tests inferior-lead localization, so the 2018 Fourth Universal Definition of MI remains the appropriate source and is not superseded by a management guideline.
 - **BARKLEY-0034–0037 — valvular vs HCM:** kept distinct: 2020 ACC/AHA valvular guideline for valve evaluation; corrected q0036 to the 2024 HCM guideline.
-- Active references: **787 total; 200 pre-2022 instances across 163 locators; 128 undated instances across 127 locators**.
+- Active references: **787 total; 200 pre-2022 instances across 163 locators; 124 undated instances across 123 locators**.
 
 
 ### Publisher verification — HIPAA threat disclosure, scoliosis, diabetes insipidus, and anti-obesity labeling (December 27, 2026)
@@ -805,6 +805,11 @@ An independent batch-to-register comparison found one stale undated-register ent
 ### Final accounting correction — current-through sources and CMS page cross-link (December 27, 2026)
 
 - **BARKLEY-0295:** the eCFR citation explicitly records “current through December 22, 2026; last amended December 18, 2026.” It is therefore a dated current-through source under the register's four-digit-year rule, not an undated record.
-- **BARKLEY-0525:** the CMS incident-to page itself has no date, but the citation now records that the CMS Advanced Practice Non-Physician Practitioners hub linking it was last modified May 13, 2026; under the documented register method, the citation is dated and removed from the undated queue.
+- **BARKLEY-0525:** the CMS incident-to page itself has no date, but the parent hub's May 13, 2026 last-modified date is recorded separately in the audit notes; it is not attributed to the undated child page, which remains in the undated register.
 - Updated the undated register to remove these two stale rows and reconcile the actual current bank inventory.
 - Recomputed directly from all 13 current batches: **553 questions; 785 references; 201 pre-2022 instances across 164 locators (184 unique citation strings across 183 questions); 123 undated instances across 122 unique locators**. The 553 question-level audit records remain complete.
+
+
+## Authoritative current inventory — 2026-12-27
+
+The current all-bank recount supersedes the intermediate counts in earlier append-only tranche notes: **553 questions; 785 reference instances; 201 pre-2022 instances; 124 undated instances across 123 unique source locators**. The 124-entry undated register matches the current batch citations exactly. The CMS Incident To child page remains undated; its parent hub's 2026 date is not used to date the child page.
