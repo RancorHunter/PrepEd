@@ -72,6 +72,13 @@ final class ContentRepositoryTests: XCTestCase {
         XCTAssertEqual(questions.map(\.id), ["CCRN-TEST-001"])
     }
 
+    func testDefaultRepositoryUsesDedicatedCCRNPreviewBranch() {
+        XCTAssertEqual(
+            ContentRepository().internalPreviewBaseURL?.absoluteString,
+            "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/aacn-ccrn-adult-foundation"
+        )
+    }
+
     func testCCRNRemainsUnavailableWhenInternalPreviewIsDisabled() async {
         let repository = ContentRepository(
             baseURL: URL(string: "https://production-\(UUID().uuidString).test")!,
