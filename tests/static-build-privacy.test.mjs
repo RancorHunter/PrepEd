@@ -16,6 +16,6 @@ test("explicit preview build includes the CCRN question JSON for local QA", () =
 
 test("Render production configuration uses the default static build without the CCRN draft opt-in", async () => {
   const renderConfig = await readFile(new URL("../render.yaml", import.meta.url), "utf8");
-  assert.match(renderConfig, /buildCommand:\\s*npm run check && npm run build:static/);
-  assert.doesNotMatch(renderConfig, /PREPED_INCLUDE_CCRN_DRAFTS\\s*=\\s*true/);
+  assert.match(renderConfig, /buildCommand:\s*npm run check && npm run build:static/);
+  assert.doesNotMatch(renderConfig, /PREPED_INCLUDE_CCRN_DRAFTS\s*=\s*true/);
 });
