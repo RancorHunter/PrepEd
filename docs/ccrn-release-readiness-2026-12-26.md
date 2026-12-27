@@ -4,7 +4,7 @@
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `feat/aacn-ccrn-adult-foundation`  
 **Pull request:** [#21](https://github.com/RancorHunter/PrepEd/pull/21)  
-**Verified content head:** `5255e8134f4223c5cb2afbf573ffb69765220ffc`  
+**Verified content head:** `00c89e3463733fc3cb300bf8566243bca3ad2b27`  
 **Question bank:** `data/ccrn/questions.json`  
 **Blueprint:** `data/ccrn/blueprint.json`
 
@@ -64,9 +64,9 @@ No merge, deployment, or protected-branch modification was performed. PR #21 rem
 
 ## Integrated validation
 
-Latest completed integrated CI: [run 51959437517](https://github.com/RancorHunter/PrepEd/actions/runs/51959437517)
+Latest completed integrated CI: [run 52061623827](https://github.com/RancorHunter/PrepEd/actions/runs/52061623827)
 
-- Run head: `9c63c49e12292ea4c55afa887b2eb9baa7f38622` (the final checkpoint commit).
+- Run head: `00c89e3463733fc3cb300bf8566243bca3ad2b27` (current PR #21 branch head).
 - Workflow result: **success**.
 - Validation job steps: **22 succeeded, 0 failed, 2 skipped**.
 - Passed checks included question-bank, reference, review-inventory and unit validation; username registration/password-auth checks without account creation; FNP/CMC objective-overlap artifact generation; Chromium and axe-core setup; local and production accessibility audits; browser regression; cross-certification/storage-failure smoke tests; and production-hosted acceptance smoke tests.
@@ -118,3 +118,10 @@ The 600 questions remain `draft_needs_evidence_based_verification`. The loader's
 Official AACN FAQ checked December 26, 2026: CCRN Adult exam administration remains suspended until further notice. AACN's December 10, 2026 FAQ anticipates possible resumption toward the end of Q1 2027, explicitly subject to change. The FAQ states affected exams were compromised and testing will resume only after AACN/PSI complete the necessary exam-development and program updates. This is external exam availability, separate from PrepEd technical readiness. See [AACN Certification Exam Administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026).
 
 **Decision remains HOLD.** The question bank has passed technical validation, but no independent release approval is recorded and the official examination remains suspended.
+
+## Latest head confirmation — December 27, 2026
+
+- PR #21 remains open, draft, unmerged, and mergeable; base is Unified-PrepEd-release.
+- Latest branch head: `00c89e3463733fc3cb300bf8566243bca3ad2b27`.
+- Latest integrated CI: [52061623827](https://github.com/RancorHunter/PrepEd/actions/runs/52061623827), success. Unit suite 197/197; no failed or skipped tests. Accessibility audits (six views locally and six production-targeted) reported zero violations. Real-browser regression, cross-certification/storage-failure smoke, and production-hosted acceptance smoke passed. Live-production wait and production-hosted browser smoke were skipped.
+- Release remains **HOLD**. No merge or deployment.
