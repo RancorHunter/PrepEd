@@ -124,7 +124,7 @@ test("publisher-reconciled CCRN sources replace archived or superseded reference
   assert.equal(dialysis.references.length, 1);
   assert.ok(dialysis.references.every(reference => !reference.url.includes("1093/cid/cis803")));
   const capShock = byId.get("CCRN-ADULT-0095");
-  assert.ok(capShock.references.some(reference => reference.year === 2026 && reference.organization === "American Thoracic Society"));
-  assert.ok(capShock.references.some(reference => reference.title.includes("Surviving Sepsis Campaign") && reference.year === 2026));
-  assert.ok(capShock.references.every(reference => reference.year !== 2019));
+  assert.equal(capShock.references.length, 1);
+  assert.ok(capShock.references[0].title.includes("Surviving Sepsis Campaign") && capShock.references[0].year === 2026);
+  assert.ok(!capShock.references.some(reference => /pneumonia/i.test(reference.title)));
 });
