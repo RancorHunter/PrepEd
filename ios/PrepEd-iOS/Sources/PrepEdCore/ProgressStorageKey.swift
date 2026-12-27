@@ -34,4 +34,12 @@ public enum ProgressStorageKey {
     public static func localActiveSession(accountID: String?, certification: Certification) -> String {
         "preped.activeSession.\(accountID ?? "guest").\(certification.rawValue)"
     }
+
+    public static func localSessionHistory(accountID: String?, certification: Certification) -> String {
+        "preped.sessionHistory.\(accountID ?? "guest").\(certification.rawValue)"
+    }
+
+    public static func cloudSessionHistory(certification: Certification) -> String {
+        namespace + "examHistory:" + certification.rawValue
+    }
 }

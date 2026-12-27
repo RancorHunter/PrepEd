@@ -56,7 +56,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 - Blueprint-driven FNP-C, FNP-BC, CCRN Adult, and CMC mock exams; separate Barkley proportional mock exam.
 - Mock exam feedback is hidden until post-exam review. Simulated pretest items are excluded from score and progress. Unanswered scored items are recorded at completion.
 - Testable mock scoring and study-mode selection in PrepEdCore.
-- Progress summary, missed-question review, local bookmarks, account/certification-scoped local history, and locally persisted active-session recovery.
+- Progress summary, missed-question review, local bookmarks, account/certification-scoped attempt history, locally persisted active sessions, and completed study/exam history.
 - Keychain-backed authentication through existing PrepEd Supabase endpoints.
 - Browser-compatible cloud progress keys. Same-device cloud writes are serialized and bound to the account that initiated them; the JSON merge logic is unit-tested, but multi-device read/merge/upsert is still non-atomic.
 - HTTP cache revalidation and per-file disk fallback for previously downloaded question content. Foregrounding the app retries cloud progress sync.
@@ -107,7 +107,7 @@ No production database, Auth settings, Edge Functions, or user records were chan
 - Real Supabase account integration, token-refresh testing, password recovery, and account deletion flows.
 - Multi-device progress conflict handling. The current GET/merge/upsert flow is serialized only within one app process; it is not an atomic server-side merge.
 - Local account- and certification-scoped active-session recovery is implemented; simulator regression coverage and physical-device acceptance remain required.
-- Full session/exam history views.
+- Full session/exam history is implemented locally and syncs through the browser-compatible examHistory key; real-account and cross-device acceptance remain required.
 - Bookmark state and timestamped add/remove changes now use browser-compatible cloud keys; multi-device conflict behavior still requires real-account acceptance testing.
 - Full VoiceOver, Dynamic Type, contrast, and iPad layout audit.
 - User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.

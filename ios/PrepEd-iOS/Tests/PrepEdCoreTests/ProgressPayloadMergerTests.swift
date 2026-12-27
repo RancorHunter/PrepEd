@@ -63,6 +63,30 @@ final class ProgressPayloadMergerTests: XCTestCase {
         XCTAssertEqual(attempts.first { $0["questionId"] as? String == "Q2" }?["correct"] as? Bool, false)
     }
 
+    func testExamHistoryMergePreservesDistinctSessionsAndDeduplicatesMatchingBrowserRecords() throws {
+        let key = ProgressStorageKey.cloudSessionHistory(certification: .fnpC)
+        let existing: [String: Any] = [
+            key: [
+                ["completedAt": "2026-12-27T10:00:00.000Z", "mode": "Quick 10", "total": 10, "correct": 8],
+                ["completedAt": "2026-12-27T11:00:00.000Z", "mode": "Mock Exam", "total": 150, "correct": 120]
+            ]
+        ]
+        let incoming: [String: Any] = [
+            key: [
+                ["completedAt": "2026-12-27T10:00:00.000Z", "mode": "Quick 10", "total": 10, "correct": 8],
+                ["completedAt": "2026-12-27T12:00:00.000Z", "mode": "Timed Quiz", "total": 20, "correct": 17]
+            ]
+        ]
+        let data = try ProgressPayloadMerger.merge(
+            existing: JSONSerialization.data(withJSONObject: existing),
+            incoming: JSONSerialization.data(withJSONObject: incoming)
+        )
+        let result = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
+        let history = try XCTUnwrap(result[key] as? [[String: Any]])
+        XCTAssertEqual(history.count, 3)
+        XCTAssertEqual(history.first?["mode"] as? String, "Timed Quiz")
+    }
+
     func testBookmarkMergeUsesLatestChangesAndPreservesUnchangedBookmarks() throws {
         let bookmarksKey = ProgressStorageKey.cloudBookmarks(certification: .fnpC)
         let changesKey = ProgressStorageKey.cloudBookmarkChanges(certification: .fnpC)

@@ -7,6 +7,7 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
     public let accountID: String?
     public let certificationID: String
     public let mode: String
+    public let sessionID: String
     public let questionIDs: [String]
     public let optionOrderByQuestion: [String: [String]]
     public let currentIndex: Int
@@ -26,6 +27,7 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
         accountID: String?,
         certificationID: String,
         mode: String,
+        sessionID: String,
         questionIDs: [String],
         optionOrderByQuestion: [String: [String]],
         currentIndex: Int,
@@ -44,6 +46,7 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
         self.accountID = accountID
         self.certificationID = certificationID
         self.mode = mode
+        self.sessionID = sessionID
         self.questionIDs = questionIDs
         self.optionOrderByQuestion = optionOrderByQuestion
         self.currentIndex = currentIndex
@@ -68,6 +71,7 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
         guard version == 1,
               certificationID == expectedCertificationID,
               accountID == expectedAccountID,
+              !sessionID.isEmpty,
               !questionIDs.isEmpty,
               questionSet.count == questionIDs.count,
               questionSet.isSubset(of: availableQuestionIDs),

@@ -20,6 +20,19 @@ final class ProgressStorageKeyTests: XCTestCase {
                        "preped:fnp:v1:bookmarkChanges:cmc")
     }
 
+    func testSessionHistoryKeysMatchBrowserNamespaceAndRemainAccountScopedLocally() {
+        XCTAssertEqual(ProgressStorageKey.cloudSessionHistory(certification: .fnpC),
+                       "preped:fnp:v1:examHistory:aanpcb-fnp-c")
+        XCTAssertNotEqual(
+            ProgressStorageKey.localSessionHistory(accountID: "user-a", certification: .fnpC),
+            ProgressStorageKey.localSessionHistory(accountID: "user-b", certification: .fnpC)
+        )
+        XCTAssertNotEqual(
+            ProgressStorageKey.localSessionHistory(accountID: "user-a", certification: .fnpC),
+            ProgressStorageKey.localSessionHistory(accountID: "user-a", certification: .fnpBC)
+        )
+    }
+
     func testActiveSessionStorageIsIsolatedByAccountAndCertification() {
         let accountA = ProgressStorageKey.localActiveSession(accountID: "user-a", certification: .fnpC)
         let accountB = ProgressStorageKey.localActiveSession(accountID: "user-b", certification: .fnpC)

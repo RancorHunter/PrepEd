@@ -21,6 +21,8 @@ struct StudySessionView: View {
     @State private var loading = false
     @State private var errorMessage: String?
     @State private var startedAt: Date?
+    @State private var sessionID: String?
+    @State private var sessionHistory: [StudySessionRecord] = []
     @State private var answers: [String: String] = [:]
     @State private var sessionIncorrectCount = 0
     @State private var incorrectIDs: Set<String> = []
@@ -52,6 +54,12 @@ struct StudySessionView: View {
     }
     private var activeSessionKey: String {
         ProgressStorageKey.localActiveSession(accountID: account.account?.id, certification: certification)
+    }
+    private var sessionHistoryKey: String {
+        ProgressStorageKey.localSessionHistory(accountID: account.account?.id, certification: certification)
+    }
+    private var cloudSessionHistoryKey: String {
+        ProgressStorageKey.cloudSessionHistory(certification: certification)
     }
     private var hasSimulatedPretest: Bool {
         selectedMode == .mockExam && scoredQuestionIDs.count < questions.count
@@ -113,6 +121,7 @@ struct StudySessionView: View {
             } else {
                 recordUnansweredQuestions()
             }
+            recordSessionCompletion()
             persistActiveSession()
         }
         
@@ -373,6 +382,28 @@ struct StudySessionView: View {
                 Text("Lowest subject accuracy: \(subjectLabel(weakest.key)) · \(Int((weakest.value.accuracy * 100).rounded()))%")
                     .font(.footnote).foregroundStyle(.secondary)
             }
+            if !sessionHistory.isEmpty {
+                DisclosureGroup("Study and exam history (\(sessionHistory.count))") {
+                    VStack(alignment: .leading, spacing: 10) {
+                        ForEach(sessionHistory) { record in
+                            VStack(alignment: .leading, spacing: 3) {
+                                HStack {
+                                    Text(record.mode).font(.subheadline.weight(.semibold)).foregroundStyle(.white)
+                                    Spacer()
+                                    Text(String(record.completedAt.prefix(10))).font(.caption).foregroundStyle(.secondary)
+                                }
+                                Text("\(record.correct)/\(record.total) correct · \(record.scorePercent)% · \(record.durationSeconds / 60) min")
+                                    .font(.caption).foregroundStyle(.secondary)
+                                Text("\(record.answered) answered · \(record.incorrect) incorrect · \(record.unanswered) unanswered")
+                                    .font(.caption2).foregroundStyle(.secondary)
+                            }
+                            .padding(.vertical, 4)
+                        }
+                    }
+                    .padding(.top, 8)
+                }
+                .tint(.cyan)
+            }
             HStack {
                 if !incorrectIDs.isEmpty {
                     Button("Review missed") { Task { await begin(.missedQuestions) } }
@@ -450,7 +481,7 @@ struct StudySessionView: View {
         if mode == .mockExam { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
         guard submitted else { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
         if optionID == question.correctOptionID { return .green }
-        if optionID == selectedAnswer { return .red }
+        if optionID == selectedAnswer { return .orange }
         return .gray.opacity(0.35)
     }
 
@@ -459,7 +490,7 @@ struct StudySessionView: View {
             Label(selectedAnswer == question.correctOptionID ? "Correct" : "Incorrect",
                   systemImage: selectedAnswer == question.correctOptionID ? "checkmark.circle.fill" : "xmark.circle.fill")
                 .font(.headline)
-                .foregroundStyle(selectedAnswer == question.correctOptionID ? .green : .red)
+                .foregroundStyle(selectedAnswer == question.correctOptionID ? .green : .orange)
             Text(question.rationale.correctAnswer)
                 .foregroundStyle(.white)
             ForEach(question.rationale.distractors, id: \.optionID) { item in
@@ -617,6 +648,7 @@ struct StudySessionView: View {
             sessionIncorrectCount = 0
             mockAttemptsRecorded = false
             startedAt = Date()
+            sessionID = UUID().uuidString
             persistActiveSession()
         } catch {
             errorMessage = error.localizedDescription
@@ -669,7 +701,9 @@ struct StudySessionView: View {
             correct: isCorrect,
             subjectId: question.subjectID,
             domain: mappedDomain,
-            attemptedAt: ISO8601DateFormatter().string(from: Date())
+            attemptedAt: ISO8601DateFormatter().string(from: Date()),
+            sessionID: sessionID,
+            mode: selectedMode?.rawValue
         ))
 
         let subject = question.subjectID ?? "uncategorized"
@@ -724,7 +758,60 @@ struct StudySessionView: View {
         } else {
             saveProgress()
         }
+        if currentIndex >= questions.count {
+            recordSessionCompletion()
+        }
         persistActiveSession()
+    }
+
+    private func recordSessionCompletion() {
+        guard let sessionID, let startedAt, let mode = selectedMode,
+              !sessionHistory.contains(where: { $0.id == sessionID }) else { return }
+        let sessionAttempts = attempts.filter { $0.sessionID == sessionID }
+        let answered = sessionAttempts.filter { !$0.unanswered }.count
+        let correct = sessionAttempts.filter(\.correct).count
+        let incorrect = sessionAttempts.filter { !$0.correct && !$0.unanswered }.count
+        let unanswered = sessionAttempts.filter(\.unanswered).count
+        let total = mode == .mockExam ? scoredQuestionIDs.count : questions.count
+        let score = mode == .mockExam
+            ? mockExamScore.percent
+            : (answered == 0 ? 0 : Int((Double(correct) / Double(answered) * 100).rounded()))
+        let formatter = ISO8601DateFormatter()
+        formatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        let completedAt = formatter.string(from: Date())
+        let record = StudySessionRecord(
+            id: sessionID,
+            certificationID: certification.rawValue,
+            mode: mode.rawValue,
+            startedAt: formatter.string(from: startedAt),
+            completedAt: completedAt,
+            total: total,
+            answered: answered,
+            correct: correct,
+            incorrect: incorrect,
+            unanswered: unanswered,
+            scorePercent: score,
+            durationSeconds: max(0, Int(Date().timeIntervalSince(startedAt)))
+        )
+        sessionHistory.insert(record, at: 0)
+        saveSessionHistory()
+    }
+
+    private func saveSessionHistory() {
+        guard let localData = try? JSONEncoder().encode(sessionHistory) else { return }
+        UserDefaults.standard.set(localData, forKey: sessionHistoryKey)
+        guard let expectedAccountID = account.account?.id,
+              let records = try? JSONSerialization.jsonObject(with: localData) else { return }
+        let payload = [cloudSessionHistoryKey: records]
+        guard let data = try? JSONSerialization.data(withJSONObject: payload) else { return }
+        Task {
+            do {
+                try await account.syncProgressState(data, expectedAccountID: expectedAccountID)
+            } catch {
+                guard account.account?.id == expectedAccountID else { return }
+                errorMessage = "Study history saved on this device; cloud sync pending: \(error.localizedDescription)"
+            }
+        }
     }
 
     private func resetSession() {
@@ -739,6 +826,7 @@ struct StudySessionView: View {
         selectedAnswer = nil
         submitted = false
         startedAt = nil
+        sessionID = nil
         UserDefaults.standard.removeObject(forKey: activeSessionKey)
     }
 
@@ -748,6 +836,7 @@ struct StudySessionView: View {
             accountID: account.account?.id,
             certificationID: certification.rawValue,
             mode: mode.rawValue,
+            sessionID: sessionID ?? "",
             questionIDs: questions.map(\.id),
             optionOrderByQuestion: optionOrderByQuestion,
             currentIndex: currentIndex,
@@ -807,6 +896,7 @@ struct StudySessionView: View {
         }
         questions = restored
         selectedMode = mode
+        sessionID = snapshot.sessionID
         optionOrderByQuestion = snapshot.optionOrderByQuestion
         currentIndex = snapshot.currentIndex
         selectedAnswer = snapshot.selectedAnswer
@@ -840,6 +930,12 @@ struct StudySessionView: View {
         if let data = UserDefaults.standard.data(forKey: progressKey),
            let saved = try? JSONDecoder().decode(LocalProgress.self, from: data) {
             attempts = saved.attempts
+        }
+        if let data = UserDefaults.standard.data(forKey: sessionHistoryKey),
+           let saved = try? JSONDecoder().decode([StudySessionRecord].self, from: data) {
+            sessionHistory = saved.sorted { $0.completedAt > $1.completedAt }
+        } else {
+            sessionHistory = []
         }
 
         guard let expectedAccountID = account.account?.id else {
@@ -882,10 +978,19 @@ struct StudySessionView: View {
                 }
                 attempts = merged.values.sorted { $0.attemptedAt < $1.attemptedAt }
             }
+            let cloudHistory = cloudState[cloudSessionHistoryKey] as? [[String: Any]] ?? []
+            if !cloudHistory.isEmpty {
+                let historyData = try JSONSerialization.data(withJSONObject: cloudHistory)
+                let remoteHistory = try JSONDecoder().decode([StudySessionRecord].self, from: historyData)
+                var mergedHistory = Dictionary(uniqueKeysWithValues: sessionHistory.map { ($0.id, $0) })
+                for record in remoteHistory { mergedHistory[record.id] = record }
+                sessionHistory = mergedHistory.values.sorted { $0.completedAt > $1.completedAt }
+            }
             rebuildProgressIndexes()
             persistLocalProgress()
             saveProgress()
             saveBookmarks()
+            saveSessionHistory()
         } catch {
             guard account.account?.id == expectedAccountID else { return }
             rebuildProgressIndexes()
@@ -982,6 +1087,8 @@ private struct StudyAttempt: Codable {
     let subjectId: String?
     let domain: String?
     let attemptedAt: String
+    let sessionID: String? = nil
+    let mode: String? = nil
 }
 
 private struct BookmarkChange: Codable {

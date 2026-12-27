@@ -50,7 +50,21 @@ public enum ProgressPayloadMerger {
 
         var result = existingPayload
         for (key, value) in incomingPayload {
-            if key.contains(":bookmarks:"), let incomingIDs = value as? [String] {
+            if key.contains(":examHistory:"), let incomingHistory = value as? [[String: Any]] {
+                let existingHistory = result[key] as? [[String: Any]] ?? []
+                var byIdentity: [String: [String: Any]] = [:]
+                for record in existingHistory + incomingHistory {
+                    let identity = [
+                        record["completedAt"] as? String ?? "",
+                        record["mode"] as? String ?? "",
+                        String((record["total"] as? NSNumber)?.intValue ?? 0)
+                    ].joined(separator: "|")
+                    byIdentity[identity] = record
+                }
+                result[key] = byIdentity.values.sorted {
+                    ($0["completedAt"] as? String ?? "") > ($1["completedAt"] as? String ?? "")
+                }
+            } else if key.contains(":bookmarks:"), let incomingIDs = value as? [String] {
                 let existingIDs = result[key] as? [String] ?? []
                 result[key] = Array(Set(existingIDs + incomingIDs)).sorted()
             } else if key.contains(":bookmarkChanges:"), let incomingChanges = value as? [String: Any] {
