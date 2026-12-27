@@ -233,4 +233,5 @@ public struct QuestionMapping: Decodable, Sendable {
     public let eligible: Bool
     public let practiceDomain: String?
     public let contentDomain: String?
+    public let domain: String?
 }
