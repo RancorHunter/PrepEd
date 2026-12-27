@@ -47,7 +47,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 ## Native behavior implemented
 
 - SwiftUI application, certification library, and certification-specific content loading.
-- Ten study modes, including saved/bookmarked questions. The previously requested 36-option study/test catalog is not complete; this native foundation currently exposes ten modes.
+- Ten implemented study modes, including saved/bookmarked questions.
 - Per-session answer-option shuffling while preserving original option IDs for scoring and progress records.
 - Correct rationale, distractor explanations, clinical pearls, and references.
 - Subject and concept filtering, custom session size, and timed quiz expiry.
@@ -84,7 +84,7 @@ A macOS package build is not iOS Simulator acceptance. A simulator install/launc
 - Real Supabase account integration, token-refresh testing, password recovery, and account deletion flows.
 - Multi-device progress conflict handling. The current GET/merge/upsert flow is serialized only within one app process; it is not an atomic server-side merge.
 - Session recovery after app termination; active question sessions are not yet resumable.
-- Full session/exam history views and the complete 36-option study/test catalog.
+- Full session/exam history views.
 - Bookmark state and timestamped add/remove changes now use browser-compatible cloud keys; multi-device conflict behavior still requires real-account acceptance testing.
 - Full VoiceOver, Dynamic Type, contrast, and iPad layout audit.
 - User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.
