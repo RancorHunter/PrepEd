@@ -129,10 +129,13 @@ public enum StudyModeSelector {
                         : $0.value.accuracy < $1.value.accuracy
                 }
                 .first?.key
+            // Never broaden a weakest-subject session to the full bank. If there
+            // is no recorded weakest subject, or its subject has no eligible items
+            // in this certification bank, return an empty session instead.
             let pool = weakest.map { subject in
                 questions.filter { ($0.subjectID ?? "uncategorized") == subject }
             } ?? []
-            selected = Array((pool.isEmpty ? questions : pool).shuffled().prefix(10))
+            selected = Array(pool.shuffled().prefix(10))
 
         case .buildYourOwn:
             var pool = questions
