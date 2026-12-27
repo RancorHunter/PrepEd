@@ -641,12 +641,13 @@ struct StudySessionView: View {
             attempts = saved.attempts
         }
 
-        guard account.account != nil else {
+        guard let expectedAccountID = account.account?.id else {
             rebuildProgressIndexes()
             return
         }
         do {
             let cloudState = try await account.fetchProgressState()
+            guard account.account?.id == expectedAccountID else { return }
             if let cloudRecord = cloudState[cloudProgressKey] as? [String: Any],
                let cloudAttempts = cloudRecord["attempts"] {
                 let data = try JSONSerialization.data(withJSONObject: cloudAttempts)
@@ -662,6 +663,7 @@ struct StudySessionView: View {
             persistLocalProgress()
             saveProgress()
         } catch {
+            guard account.account?.id == expectedAccountID else { return }
             rebuildProgressIndexes()
             errorMessage = "Cloud progress could not be refreshed; your on-device history is available. \(error.localizedDescription)"
         }
