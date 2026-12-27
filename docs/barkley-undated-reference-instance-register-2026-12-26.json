@@ -4,8 +4,8 @@
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
   "totalReferenceInstances": 778,
-  "undatedReferenceInstances": 223,
-  "uniqueUndatedSourceLocators": 222,
+  "undatedReferenceInstances": 219,
+  "uniqueUndatedSourceLocators": 218,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -16,17 +16,7 @@
       "sourceLocator": "https://www.thyroid.org/thyroid-nodules/",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0110",
-      "topic": "Confirming active hepatitis C",
-      "referenceIndex": 1,
-      "referenceText": "AASLD-IDSA. HCV Guidance: Recommendations for Testing, Managing, and Treating Hepatitis C. https://www.hcvguidelines.org/",
-      "sourceLocator": "https://www.hcvguidelines.org/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
+      "verificationStatus": "American Thyroid Association patient guidance reviewed 2026-12-27; the live page supports TSH testing and ultrasound but displays no publication/update date. The 2016-published ATA adult thyroid nodule guideline remains separately cited in this question."
     },
     {
       "questionId": "BARKLEY-0112",
@@ -39,36 +29,6 @@
       "verificationStatus": "NCI publisher page rechecked 2026-12-27; current Testing & Diagnosis locator; no publication/update date displayed; remains undated by the register's year-parsing rule."
     },
     {
-      "questionId": "BARKLEY-0123",
-      "topic": "Finasteride and PSA interpretation",
-      "referenceIndex": 0,
-      "referenceText": "U.S. Food and Drug Administration. Finasteride tablets: prescribing information, section 5.1 Effects on Prostate Specific Antigen (PSA) and the Use of PSA in Prostate Cancer Detection. DailyMed current labeling: PSA decreases by approximately 50% within six months; establish a new baseline and evaluate confirmed rises from nadir. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9cb6a9f1-f7a6-46be-9b2b-8f228c821b4d",
-      "sourceLocator": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9cb6a9f1-f7a6-46be-9b2b-8f228c821b4d",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0125",
-      "topic": "Testicular torsion",
-      "referenceIndex": 1,
-      "referenceText": "European Association of Urology. EAU Guidelines on Paediatric Urology, Section 8: Acute Scrotum. Current online guideline. Supports immediate treatment and urgent surgical exploration for suspected/confirmed testicular torsion; Doppler ultrasound must not delay intervention. https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum",
-      "sourceLocator": "https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0128",
-      "topic": "Sildenafil and nitrates",
-      "referenceIndex": 0,
-      "referenceText": "U.S. Food and Drug Administration. Sildenafil tablets: prescribing information. Concomitant use with organic nitrates or nitric oxide donors is contraindicated because sildenafil potentiates nitrate-related hypotension. DailyMed. https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99bc66a4-05d1-4372-a25a-1153d7af580e",
-      "sourceLocator": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=99bc66a4-05d1-4372-a25a-1153d7af580e",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
       "questionId": "BARKLEY-0128",
       "topic": "Sildenafil and nitrates",
       "referenceIndex": 2,
@@ -76,7 +36,7 @@
       "sourceLocator": "https://www.heart.org/en/health-topics/consumer-healthcare/what-is-cardiovascular-disease/sex-and-heart-disease",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
+      "verificationStatus": "American Heart Association patient guidance on sex and heart disease reviewed 2026-12-27; it reiterates nitrate/PDE5-inhibitor cautions but displays no publication/update date; remains undated."
     },
     {
       "questionId": "BARKLEY-0141",
@@ -2241,6 +2201,6 @@
   ],
   "pre2022ReferenceInstances": 181,
   "pre2022SourceLocators": 143,
-  "pre2022UniqueCitationStrings": 166,
+  "pre2022UniqueCitationStrings": 164,
   "pre2022Questions": 169
 }
