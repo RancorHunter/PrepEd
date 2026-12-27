@@ -4,8 +4,8 @@
   "branch": "audit/barkley-subject-classification",
   "questionCount": 553,
   "totalReferenceInstances": 778,
-  "undatedReferenceInstances": 213,
-  "uniqueUndatedSourceLocators": 212,
+  "undatedReferenceInstances": 212,
+  "uniqueUndatedSourceLocators": 211,
   "method": "A citation is considered undated when its full reference string contains no four-digit year in the 1900–2099 range. Each instance is preserved with its question ID, topic, exact citation text, and URL locator when present. This is an accounting/disposition register, not proof that the publisher page has no publication date. Records for BARKLEY-0124 were removed after the two source citations were replaced with dated publisher documents on 2026-12-27. BARKLEY-0119 and BARKLEY-0120 references were removed from the undated queue after publisher pages confirmed ACR's New 2023 designation and the EAU 2026 Urolithiasis edition on 2026-12-27. BARKLEY-0102 Rome V and BARKLEY-0111 AASLD MASLD clinical pearl instances were removed from the undated queue after publisher date verification on 2026-12-27.",
   "records": [
     {
@@ -41,22 +41,12 @@
     {
       "questionId": "BARKLEY-0141",
       "topic": "Rh(D) immune globulin",
-      "referenceIndex": 0,
-      "referenceText": "ACOG. Prevention of Rh D Alloimmunization. Guideline summary (recommendation: offer prophylactic anti-D immune globulin to unsensitized RhD-negative pregnant patients at 28 weeks). https://www.guidelinecentral.com/guideline/308447/",
-      "sourceLocator": "https://www.guidelinecentral.com/guideline/308447/",
-      "publicationYear": null,
-      "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
-    },
-    {
-      "questionId": "BARKLEY-0141",
-      "topic": "Rh(D) immune globulin",
       "referenceIndex": 1,
       "referenceText": "ACOG. The Rh Factor: How It Can Affect Your Pregnancy. https://www.acog.org/womens-health/faqs/the-rh-factor-how-it-can-affect-your-pregnancy",
       "sourceLocator": "https://www.acog.org/womens-health/faqs/the-rh-factor-how-it-can-affect-your-pregnancy",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publication date and current publisher status not independently established in this audit pass"
+      "verificationStatus": "ACOG patient FAQ reviewed 2026-12-27; live page discusses RhD incompatibility but displays no publication/update date; retained as undated. Routine 28-week prophylaxis is supported by the separate 2017 ACOG Practice Bulletin."
     },
     {
       "questionId": "BARKLEY-0147",
@@ -76,7 +66,7 @@
       "sourceLocator": "https://www.acog.org/womens-health/faqs/polycystic-ovary-syndrome-pcos",
       "publicationYear": null,
       "disposition": "retained_for_claim_specific_use_pending_source_date_verification",
-      "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
+      "verificationStatus": "ACOG patient FAQ reviewed 2026-12-27; live page discusses PCOS but displays no publication/update date; retained as undated. The dated 2023 International Evidence-based Guideline remains the primary diagnostic reference in this question."
     },
     {
       "questionId": "BARKLEY-0183",
@@ -2139,8 +2129,8 @@
       "verificationStatus": "citation_contains_no_parseable_year; publisher date/current status not established in this review tranche"
     }
   ],
-  "pre2022ReferenceInstances": 184,
-  "pre2022SourceLocators": 146,
-  "pre2022UniqueCitationStrings": 167,
-  "pre2022Questions": 172
+  "pre2022ReferenceInstances": 185,
+  "pre2022SourceLocators": 147,
+  "pre2022UniqueCitationStrings": 168,
+  "pre2022Questions": 173
 }
