@@ -401,7 +401,7 @@ struct StudySessionView: View {
                                             }
                                             Spacer()
                                             Text(attempt.unanswered ? "Unanswered" : (attempt.correct ? "Correct" : "Incorrect"))
-                                                .font(.caption).foregroundStyle(attempt.correct ? .green : (attempt.unanswered ? .secondary : .orange))
+                                                .font(.caption).foregroundStyle(attempt.unanswered ? Color.secondary : (attempt.correct ? Color.green : Color.orange))
                                         }
                                     }
                                 }
