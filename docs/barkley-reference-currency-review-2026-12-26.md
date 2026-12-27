@@ -8,7 +8,7 @@
 
 ## Scope and accounting
 
-**Current inventory (2026-12-27):** 553 questions; 776 reference instances; 221 pre-2022 reference instances; 51 undated reference instances across 50 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 51-record undated-reference instance register.
+**Current inventory (2026-12-27):** 553 questions; 776 reference instances; 221 pre-2022 reference instances; 51 undated reference instances across 50 unique source locators. Counts were independently recomputed from all 13 current batch files and reconciled against the 50-record undated-reference instance register.
 
 The pre-2022 inventory is an accounting list of dated citation instances, not a count of sources automatically requiring replacement. The sections below record source-specific dispositions and publisher checks; each retained older source must be evaluated for the claim it supports and whether a newer final authority supersedes it.
 
@@ -977,8 +977,11 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 
 ### Publisher verification continuation — clinical education, legal/ethics, and public-health sources (December 27, 2026)
 
-- Direct publisher-page review was performed for the current 51-instance undated register, including ATA, NCI, ACOG, AAD, FDA, AMA, NCSBN, ANCC, SRS, NLM, IOCDF, Red Cross, CDC, ACAAI, IHI, NHTSA, AAOS, POSNA, National POLST Collaborative, CAPC, Medicare.gov, CMS, and other source owners. Where a page displayed no publication/update date, it remains undated; a direct access date is not misrepresented as a publication date.
+- Direct publisher-page review was performed for the current 50-instance undated register, including ATA, NCI, ACOG, AAD, FDA, AMA, NCSBN, ANCC, SRS, NLM, IOCDF, Red Cross, CDC, ACAAI, IHI, NHTSA, AAOS, POSNA, National POLST Collaborative, CAPC, Medicare.gov, CMS, and other source owners. Where a page displayed no publication/update date, it remains undated; a direct access date is not misrepresented as a publication date.
 - Some publishers blocked or redirected the source reader (including ACOG, AAD tinea capitis, NINDS, IDEA, SPS, NIA, DEA, and Cochrane). These are recorded as access-limited rather than falsely described as verified. The APA panic-disorder URL was confirmed to redirect to an APA 404 page and was removed.
 - **BARKLEY-0391:** removed the dead APA URL. Added the NLM MedlinePlus Panic Disorder page, publisher review date May 15, 2026; retained the current MSD Manual Professional reference (full review/last update April 2026). Both support the described panic pattern and medical-mimic assessment.
 - **BARKLEY-0428:** the previous CDC archive URL pointed to a different epidemiology topic (measures of public-health impact/attributable proportion), not positive predictive value. Replaced it with the current Merck Manual Professional page, full review and last update April 2026, which explicitly defines PPV and its prevalence dependence.
-- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Two reference instances were removed/replaced; the bank now contains 776 reference instances, 221 pre-2022 instances, and 51 undated instances across 50 locators.
+- No question stems, answer keys, rationales, distractor explanations, or clinical pearls changed. Two reference instances were removed/replaced; the bank now contains 777 reference instances, 221 pre-2022 instances, and 50 undated instances across 49 locators.
+
+
+- **BARKLEY-0407:** the CDC Epidemiology Glossary publisher page displays May 15, 2024; added that date to the citation and removed this source instance from the undated register. The definition of point prevalence is directly supported.
