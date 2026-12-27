@@ -467,3 +467,7 @@ Verified and updated 16 reference instances across AAD, CDC, CMS, and DailyMed. 
 ## HHS publisher verification — HIPAA, Common Rule, and Belmont — 2026-12-27
 
 Dated four HHS source instances by the underlying publisher-confirmed regulatory/report dates: HIPAA Privacy Rule (2000/2013), HIPAA Breach Notification Rule (2009/2013), revised Common Rule (2017 publication; 2018 effective), and Belmont Report (1979). Current inventory: **785 references; 208 pre-2022; 101 undated instances across 100 locators**. No question stems or answer keys changed. A new newest-head CI run is required after this source/register update.
+
+## AAP, NCCIH, AASLD, SAMHSA, and eCFR source reconciliation — 2026-12-27
+
+Verified eight additional source instances. Updated AAP Periodicity Schedule, NCCIH garlic/ginkgo pages, SAMHSA TIP 35, and eCFR current text; corrected the q0423 AASLD DOI mismatch; replaced the expired AAP 2013 sinusitis CPG in q0501 with the 2024–2027 AAP Red Book orbital-cellulitis table. Current inventory: **785 references; 210 pre-2022 instances across 172 locators; 93 undated instances across 92 locators**. A new newest-head CI run is required after these changes.
