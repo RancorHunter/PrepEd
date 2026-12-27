@@ -89,10 +89,9 @@ def validate_question_structure(name: str, questions: list[dict]):
         if not distractors:
             legacy = question.get("distractorRationales", "")
             if isinstance(legacy, str):
-                distractors = {
-                    match.group(1) for match in re.finditer(r"(?:^| )([A-D]): *(.*?)(?= [A-D]:|$)", legacy, flags=re.S)
-                    if match.group(2).strip()
-                }
+                normalized = re.sub(r"\\*\\*|__", "", legacy)
+                for match in re.finditer(r"(?m)(?:^|\\s)([A-D](?:\\s*(?:,|and|&)\\s*[A-D])*)\\s*:", normalized):
+                    distractors.update(re.findall(r"[A-D]", match.group(1)))
         expected_distractors = option_ids - {answer}
         if not expected_distractors.issubset(distractors):
             failures.append(f"{question_id}: missing distractor explanations for {sorted(expected_distractors - distractors)}")
