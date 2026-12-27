@@ -768,7 +768,7 @@ The fluoroquinolone question's two prior citations were both undated in the regi
 
 ### Register reconciliation correction — BARKLEY-0525 (December 27, 2026)
 
-An independent batch-to-register comparison found one stale undated-register entry for the former BARKLEY-0525 Medicare Benefit Policy Manual Chapter 15 URL. That citation had been replaced by the CMS Incident To Services & Supplies page; the stale entry is now removed. Rechecked all 553 questions in the batch-to-register comparison: 124 undated reference instances across 123 unique locators, with zero missing and zero stale entries.
+A later independent batch-to-register comparison found that BARKLEY-0295's eCFR citation explicitly records current text through December 22, 2026 and a last amendment date of December 18, 2026; it was removed from the undated register. BARKLEY-0525's CMS Incident To child page remains undated and is retained in the register; its parent-hub update date is recorded separately. Rechecked all 553 questions: 124 undated reference instances across 123 unique locators, with zero missing and zero stale entries.
 
 
 ### Older-source supersession review — cardiology, pediatrics, otology, nephrology, and IPV (December 27, 2026)
