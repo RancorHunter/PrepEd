@@ -116,11 +116,19 @@ public struct ContentRepository: Sendable {
         // each source file independently so a partial batch download can recover.
         request.cachePolicy = .returnCacheDataElseLoad
         request.timeoutInterval = 25
-        let (data, response) = try await URLSession.shared.data(for: request)
-        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-            throw ContentRepositoryError.invalidResponse(path)
+        do {
+            let (data, response) = try await URLSession.shared.data(for: request)
+            guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+                throw ContentRepositoryError.invalidResponse(path)
+            }
+            await ContentDiskCache.shared.store(data, for: url)
+            return data
+        } catch {
+            if let cached = await ContentDiskCache.shared.load(for: url) {
+                return cached
+            }
+            throw error
         }
-        return data
     }
 
     private static func validateUniqueIDs(_ questions: [PrepQuestion]) throws {
@@ -137,4 +145,40 @@ private struct QuestionBatch: Decodable {
 
 struct QuestionBank: Decodable {
     let questions: [PrepQuestion]
+}
+
+
+/// Persistent per-asset cache. It keeps each immutable source JSON file separately,
+/// allowing a partial multi-batch download to recover while offline.
+actor ContentDiskCache {
+    static let shared = ContentDiskCache()
+
+    private let directory: URL
+
+    init(directory: URL? = nil) {
+        self.directory = directory ?? FileManager.default.urls(
+            for: .cachesDirectory,
+            in: .userDomainMask
+        ).first!.appendingPathComponent("PrepEdContentCache", isDirectory: true)
+        try? FileManager.default.createDirectory(
+            at: self.directory,
+            withIntermediateDirectories: true
+        )
+    }
+
+    func load(for url: URL) -> Data? {
+        try? Data(contentsOf: fileURL(for: url))
+    }
+
+    func store(_ data: Data, for url: URL) {
+        try? data.write(to: fileURL(for: url), options: .atomic)
+    }
+
+    private func fileURL(for url: URL) -> URL {
+        let key = Data(url.absoluteString.utf8).base64EncodedString()
+            .replacingOccurrences(of: "/", with: "_")
+            .replacingOccurrences(of: "+", with: "-")
+            .replacingOccurrences(of: "=", with: "")
+        return directory.appendingPathComponent(key).appendingPathExtension("json")
+    }
 }
