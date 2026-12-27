@@ -461,3 +461,23 @@ test("Barkley CDC vaccine, fall-risk, and OpenStax publisher dates reconcile", (
   const sched=all.find(q=>q.questionId==="BARKLEY-0324");
   assert.ok(sched.references.some(r=>r.includes("March 16, 2026 preliminary-order notice")));
 });
+
+
+test("Barkley HCM and acute otitis media references use current claim-matched sources", () => {
+  const all=[];
+  for(let i=1;i<=13;i++)all.push(...JSON.parse(fs.readFileSync(path.join(root,"data/barkley/batches",`batch-${String(i).padStart(2,"0")}.json`),"utf8")));
+  const hcm=all.find(q=>q.questionId==="BARKLEY-0036");
+  assert.ok(hcm.references.some(r=>r.includes("2024 AHA/ACC/AMSSM/HRS/PACES/SCMR")&&r.includes("10.1016/j.jacc.2024.02.014")));
+  assert.ok(!hcm.references.some(r=>r.includes("2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease")));
+  for(const id of ["BARKLEY-0167","BARKLEY-0168"]){
+    const q=all.find(x=>x.questionId===id);
+    assert.ok(q.references.some(r=>r.includes("Pediatrics in Review. 2025;46(3):139")));
+    assert.ok(!q.references.some(r=>r.includes("peds.2012-3488")));
+  }
+  const vision=all.find(q=>q.questionId==="BARKLEY-0339");
+  assert.ok(vision.references.some(r=>r.includes("reaffirmed February 2022")));
+  for(const id of ["BARKLEY-0511","BARKLEY-0512"]){
+    const q=all.find(x=>x.questionId===id);
+    assert.ok(q.references.some(r=>r.includes("reaffirmed 2022")));
+  }
+});
