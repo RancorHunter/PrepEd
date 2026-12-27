@@ -1,52 +1,6 @@
 import SwiftUI
 import PrepEdCore
 
-private enum StudyMode: String, CaseIterable, Identifiable {
-    case questionOfDay = "Question of the Day"
-    case quick10 = "Quick 10"
-    case timedQuiz = "Timed Quiz"
-    case missedQuestions = "Missed Questions"
-    case weakestSubject = "Weakest Subject"
-    case buildYourOwn = "Build Your Own"
-    case levelUp = "Level Up"
-    case mockExam = "Mock Exam"
-    case conceptQuiz = "Concept Quiz"
-
-    var id: String { rawValue }
-
-    var itemLimit: Int {
-        switch self {
-        case .questionOfDay: 1
-        case .quick10: 10
-        case .timedQuiz, .buildYourOwn, .conceptQuiz: 20
-        case .missedQuestions, .weakestSubject, .levelUp: 10
-        case .mockExam: 100
-        }
-    }
-
-    var durationMinutes: Int? {
-        switch self {
-        case .timedQuiz: 20
-        case .mockExam: 100
-        default: nil
-        }
-    }
-
-    var description: String {
-        switch self {
-        case .questionOfDay: "A focused daily question."
-        case .quick10: "Ten questions for a short study session."
-        case .timedQuiz: "A timed set with a running clock."
-        case .missedQuestions: "Review questions previously answered incorrectly."
-        case .weakestSubject: "Focus on your lowest-performing subject."
-        case .buildYourOwn: "A configurable practice set."
-        case .levelUp: "Build momentum with a short adaptive set."
-        case .mockExam: "A longer exam-style practice session."
-        case .conceptQuiz: "Reinforce a focused clinical concept."
-        }
-    }
-}
-
 struct StudySessionView: View {
     let certification: Certification
 
@@ -408,67 +362,23 @@ struct StudySessionView: View {
             guard !allQuestions.isEmpty else {
                 throw ContentRepositoryError.invalidResponse("No questions are available for this certification")
             }
-            let available: [PrepQuestion]
-            activeDurationMinutes = mode.durationMinutes
-            scoredQuestionIDs = []
             mockReviewMode = false
-            switch mode {
-            case .missedQuestions:
-                available = allQuestions.filter { incorrectIDs.contains($0.id) }
-            case .questionOfDay:
-                let day = Calendar.current.ordinality(of: .day, in: .year, for: Date()) ?? 1
-                available = [allQuestions[(day - 1) % allQuestions.count]]
-            case .weakestSubject:
-                let weakestSubject = subjectPerformance
-                    .filter { $0.value.attempts > 0 }
-                    .min {
-                        Double($0.value.attempts - $0.value.incorrect) / Double($0.value.attempts)
-                        < Double($1.value.attempts - $1.value.incorrect) / Double($1.value.attempts)
-                    }?.key
-                let focused = weakestSubject.map { subject in
-                    allQuestions.filter { ($0.subjectID ?? "uncategorized") == subject }
-                } ?? []
-                available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
-            case .buildYourOwn:
-                let subjectFiltered = selectedBuildSubject == "All subjects"
-                    ? allQuestions
-                    : allQuestions.filter { $0.subjectID == selectedBuildSubject }
-                let focused = selectedConcept == "All concepts"
-                    ? subjectFiltered
-                    : subjectFiltered.filter { ($0.subtopic ?? $0.title) == selectedConcept }
-                available = Array(focused.shuffled().prefix(customQuestionCount))
-            case .conceptQuiz:
-                let focused = selectedConcept == "All concepts"
-                    ? allQuestions
-                    : allQuestions.filter { ($0.subtopic ?? $0.title) == selectedConcept }
-                available = Array(focused.shuffled().prefix(mode.itemLimit))
-            case .levelUp:
-                let totalAttempts = subjectPerformance.values.reduce(0) { $0 + $1.attempts }
-                let totalIncorrect = subjectPerformance.values.reduce(0) { $0 + $1.incorrect }
-                let accuracy = totalAttempts == 0 ? 0 : Double(totalAttempts - totalIncorrect) / Double(totalAttempts)
-                let actualLevels = Set(allQuestions.compactMap { $0.difficulty?.lowercased() })
-                let targetDifficulty = DifficultyProgression.availableDifficulty(
-                    accuracy: accuracy, availableLevels: actualLevels
-                )
-                let focused = targetDifficulty.map { target in
-                    allQuestions.filter { ($0.difficulty ?? "").lowercased() == target }
-                } ?? []
-                available = Array((focused.isEmpty ? allQuestions : focused).shuffled().prefix(mode.itemLimit))
-            case .mockExam:
-                let selection: MockExamSelection
-                if certification == .barkley {
-                    selection = try MockExamBuilder.buildBarkleyProportional(questions: allQuestions)
-                } else if let blueprint = ExamBlueprint.forCertification(certification) {
-                    selection = try MockExamBuilder.build(questions: allQuestions, blueprint: blueprint)
-                } else {
-                    throw ContentRepositoryError.invalidResponse("No mock-exam blueprint is configured for this certification")
-                }
-                available = selection.orderedQuestions
-                scoredQuestionIDs = selection.scoredQuestionIDs
-                activeDurationMinutes = selection.durationMinutes
-            case .quick10, .timedQuiz:
-                available = Array(allQuestions.shuffled().prefix(mode.itemLimit))
+            let progress = subjectPerformance.mapValues {
+                StudySubjectPerformance(attempts: $0.attempts, incorrect: $0.incorrect)
             }
+            let selection = try StudyModeSelector.select(
+                mode: mode,
+                questions: allQuestions,
+                certification: certification,
+                incorrectQuestionIDs: incorrectIDs,
+                subjectPerformance: progress,
+                selectedSubject: selectedBuildSubject == "All subjects" ? nil : selectedBuildSubject,
+                selectedConcept: selectedConcept == "All concepts" ? nil : selectedConcept,
+                customQuestionCount: customQuestionCount
+            )
+            let available = selection.questions
+            scoredQuestionIDs = selection.scoredQuestionIDs
+            activeDurationMinutes = selection.durationMinutes
             guard !available.isEmpty else {
                 throw ContentRepositoryError.invalidResponse("No eligible questions for \(mode.rawValue)")
             }
