@@ -886,3 +886,13 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0504 — oral candidiasis:** StatPearls Oral Candidiasis, last updated July 4, 2023; supports clinical presentation and management. AAP Red Book 2024–2027 remains the pediatric specialty source.
 - Updated citations, audit findings, undated register, and regression tests. No answer keys or question teaching fields changed.
 - Reconciled inventory: **553 questions; 785 references; 213 pre-2022 instances; 82 undated instances across 81 unique locators**. BARKLEY-0530's Orem theory reference remains undated pending a verifiable chapter-level publisher date.
+
+
+## Publisher verification and claim-fit correction — ABA, NIH, AAO, and Bárány Society (2026-12-27)
+
+- **BARKLEY-0403 — superficial partial-thickness burn:** replaced the generic ABA referral landing page with the official 2022 ABA one-page referral/depth guideline. It directly describes superficial partial-thickness burns as moist, red, blanching, blistered, and very painful.
+- **BARKLEY-0408 — allergic conjunctivitis:** removed the AAO 2023 general conjunctivitis PPP because the publisher page did not discuss allergic conjunctivitis and was not direct support for this item. Retained ACAAI's Eye Allergy page as the directly relevant source.
+- **BARKLEY-0412 — PJP prophylaxis in HIV:** verified NIH ClinicalInfo Pneumocystis chapter updated/reviewed May 27, 2026; verified the separate prophylaxis table updated May 27, 2026 and reviewed November 18, 2026. Both support prophylaxis for patients not on/starting ART with CD4 <200 and TMP-SMX as preferred.
+- **BARKLEY-0480 — Ménière disease:** PubMed confirms the Bárány Society diagnostic-criteria article was published in 2015 (J Vestib Res. 25[1]:1–7; DOI 10.3233/VES-150549). The separate AAO-HNSF 2020 guideline remains the more recent primary clinical guideline.
+- Updated source citations, audit records, register, and regression tests. Removed one non-claim-matched citation; no question stems, answers, or teaching content changed.
+- Reconciled inventory: **553 questions; 784 reference instances; 214 pre-2022 instances across 176 locators (197 citation strings, 192 questions); 78 undated instances across 77 unique locators**.
