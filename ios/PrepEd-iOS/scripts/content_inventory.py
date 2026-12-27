@@ -77,7 +77,15 @@ def main():
     if barkley_eligible == 0:
         raise AssertionError("Barkley mapping yielded an empty eligible bank")
 
-    cmc_paths, cmc = collect("content/cmc/batches/batch-*.json", wrapped=True)
+    cmc_paths = sorted(
+        path for path in (ROOT / "content/cmc/batches").glob("batch-*.json")
+        if __import__("re").fullmatch(r"batch-\\d{3}\\.json", path.name)
+    )
+    if not cmc_paths:
+        raise AssertionError("No numbered CMC source batches found")
+    cmc = []
+    for path in cmc_paths:
+        cmc.extend(unwrap_questions(read_json(path), path))
     cmc_count = validate_ids("CMC", cmc)
     cmc_eligible = eligible_count(cmc, lambda q:
         q.get("clinicalReviewStatus") in {"evidence_based_verified", "release_approved"})
