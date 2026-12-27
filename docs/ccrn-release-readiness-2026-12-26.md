@@ -228,3 +228,17 @@ All actionable question-bank, evidence-source, reference-ledger, blueprint, stru
 A fresh review of the issuing organization's current pages found that the severe-TBI fourth-edition guideline remains labeled **CURRENT** on the guideline page, while BTF's separate Clinical Practice Guidelines project page announces a new fifth edition of its flagship adult severe-TBI guideline. The older living-guidelines page describes a prior transition model and must not be used to assert that no fifth edition will be produced. No fifth-edition guideline text or publication date is posted on the current guideline page. The five CCRN questions citing the fourth edition remain supported by the current published guideline; citations and answers were not changed. Monitor the announced project and re-review affected claims when the publisher posts a draft or final update.
 
 Primary publisher sources: https://braintrauma.org/coma/guidelines/severe-tbi and https://braintrauma.org/research-news/clinical-practice-guidelines.
+
+
+
+## CI runtime-remediation checkpoint — December 27, 2026
+
+The validation, preview, and Pages workflows now use Node 24-compatible action releases: checkout v7, setup-node v7, upload-artifact v7, configure-pages v6, upload-pages-artifact v5, and deploy-pages v5. The exact warning-source analysis and commit list are recorded in `docs/ci-action-runtime-remediation-2026-12-27.md`.
+
+The workflow-configuration head `95ee3cf99b93baa095160de4b9f8ea5a3e32fd27` passed:
+- Push run [52100890670](https://github.com/RancorHunter/PrepEd/actions/runs/52100890670): **205 tests passed, 0 failed; 24/24 workflow steps succeeded; 0 skipped**.
+- Pull-request run [52100895824](https://github.com/RancorHunter/PrepEd/actions/runs/52100895824): **205 tests passed, 0 failed; 22 steps succeeded, 2 event-gated production wait/browser steps skipped**. Production-hosted acceptance smoke passed.
+- Both runs completed with **zero** Node.js 20, `punycode`, or `url.parse()` deprecation warnings.
+- Accessibility: **20 views total** (10 local, 10 production-targeted), **0 WCAG 2.1 AA axe violations**.
+
+The report-only remediation record is committed after that exact workflow-configuration checkpoint; CI was automatically triggered again for the updated report head. No question-bank or application code changed in this report amendment. Release remains **HOLD** pending attributable independent clinical/product-owner authorization and AACN exam-administration status. No merge or deployment.
