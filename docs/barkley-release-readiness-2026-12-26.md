@@ -4,13 +4,13 @@
 **Repository:** `RancorHunter/PrepEd`  
 **Development branch:** `audit/barkley-subject-classification`  
 **Pull request:** [#22](https://github.com/RancorHunter/PrepEd/pull/22)  
-**Validated branch head before this report update:** `226d134a8c00b51291f025e077b016f70ae7c439` (includes the exact 42-row bank/register reconciliation test, final source-currency report, and Barkley accessibility views; no question-bank content changed in this continuation).  
+**Validated branch head before this report update:** `8497f37db017f3bae962861079f9ac43e2e31c07` (includes the source register tests, 10-view local/production Barkley accessibility audit, and the shared production-safe draft-preview host guard; no question-bank content changed in this continuation).  
 **Question bank:** `data/barkley/batches/batch-01.json` through `batch-13.json`  
 **Audit register:** `data/barkley/clinical-review/audit-register.json`
 
 ## Decision
 
-**Release status: HOLD — not release-approved.** The current branch head `226d134a8c00b51291f025e077b016f70ae7c439` passed exact-head integrated CI run [52094267355](https://github.com/RancorHunter/PrepEd/actions/runs/52094267355): **224 tests passed, 0 failed, 0 skipped**; 22 of 24 workflow steps passed and the two production-live steps were conditionally skipped for this pull-request event. Ten local and ten production-targeted accessibility views (including Barkley subject browser, subject detail, active question, and mobile question) had zero WCAG 2.1 AA violations. Real-browser regression, cross-certification/storage-failure, live authentication (without creating accounts), and production-hosted acceptance smoke passed. The new regression test confirms all 42 undated citations map one-to-one to current bank references and each has date, claim-fit, and source dispositions. The 553-question audit remains complete with zero unresolved findings. The 42 undated-source dispositions and older-source dispositions are closed. The remaining release gate is formal independent product-owner authorization. No merge or deployment was performed.
+**Release status: HOLD — not release-approved.** The current branch head `8497f37db017f3bae962861079f9ac43e2e31c07` passed exact-head integrated CI run [52095054813](https://github.com/RancorHunter/PrepEd/actions/runs/52095054813): **225 tests passed, 0 failed, 0 skipped**; 22 of 24 workflow steps passed and the two production-live steps were conditionally skipped for this pull-request event. Ten local and ten production-targeted accessibility views (including Barkley subject browser, subject detail, active question, and mobile question) had zero WCAG 2.1 AA violations. The new draft-preview host guard and its unit tests passed; draft previews are limited to localhost, 127.0.0.1, and the designated integration-preview host, while production and arbitrary hosts are denied. Real-browser regression, cross-certification/storage-failure, live authentication (without creating accounts), and production-hosted acceptance smoke passed. The new regression test confirms all 42 undated citations map one-to-one to current bank references and each has date, claim-fit, and source dispositions. The 553-question audit remains complete with zero unresolved findings. The 42 undated-source dispositions and older-source dispositions are closed. The remaining release gate is formal independent product-owner authorization. No merge or deployment was performed.
 
 No merge, deployment, or protected-branch modification was performed. PR #22 remains draft and unmerged.
 
@@ -98,7 +98,7 @@ This is a direct data validation, **not a substitute for GitHub integrated CI**.
 
 ## Remaining release gates
 
-1. Run and inspect CI on the report-only commit created by this update; the immediately preceding exact-head validation passed on `226d134a8c00b51291f025e077b016f70ae7c439`.
+1. Run and inspect CI on the report-only commit created by this update; the immediately preceding exact-head validation passed on `8497f37db017f3bae962861079f9ac43e2e31c07`.
 2. Obtain formal independent product-owner/release authorization.
 3. Keep PR #22 draft and unmerged until that authorization is recorded. No merge or deployment is authorized.
 
@@ -733,11 +733,14 @@ All 15 subject categories are populated; the counts sum to the 553-question inve
 
 ### Final newest-head validation record — December 27, 2026
 
-- Exact validated branch head before this report-only amendment: `226d134a8c00b51291f025e077b016f70ae7c439`.
-- CI run [52094267355](https://github.com/RancorHunter/PrepEd/actions/runs/52094267355): **224 passed, 0 failed, 0 skipped**; workflow 22 successful steps, 0 failed, 2 event-gated production-live steps skipped.
+- Exact validated branch head before this report-only amendment: `8497f37db017f3bae962861079f9ac43e2e31c07`.
+- CI run [52095054813](https://github.com/RancorHunter/PrepEd/actions/runs/52095054813): **225 passed, 0 failed, 0 skipped**; workflow 22 successful steps, 0 failed, 2 event-gated production-live steps skipped.
 - Accessibility: ten local views and ten production-targeted views, zero WCAG 2.1 AA violations. Barkley-specific coverage includes subject browser, subject detail, active question, and mobile question in both environments.
+- The shared `preview=drafts` bypass is now host-gated in the application code and tested: only local development and the designated integration-preview host may load draft-only content; `preped.onrender.com` and arbitrary hosts are denied. This change is on the branch only and has not been deployed.
 - Browser regression, cross-certification isolation, storage-failure handling, authentication checks, and hosted acceptance smoke passed. The live authentication check created no accounts.
 - Source register test: all 42 undated citations map to current question/reference indices and source locators; 42/42 have completed publisher-date and claim-fit dispositions; zero unresolved.
 - This report amendment is documentation-only; a new CI run is required and will be inspected against the resulting exact branch head.
 
 - The exact 42-row register-to-bank mapping test and per-record publisher-date/claim-fit disposition assertions passed in the 224-test suite.
+
+- The current source-currency report and undated-reference register are reconciled to 774 references, 220 pre-2022, 116 pre-2020, and 42/42 undated-source dispositions complete; no access-limited source remains.
