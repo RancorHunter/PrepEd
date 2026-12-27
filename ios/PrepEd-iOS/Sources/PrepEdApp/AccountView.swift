@@ -1,0 +1,74 @@
+import SwiftUI
+
+struct AccountView: View {
+    @ObservedObject private var account = AccountService.shared
+    @Environment(\.dismiss) private var dismiss
+    @State private var username = ""
+    @State private var password = ""
+    @State private var creatingAccount = false
+    @State private var message: String?
+
+    var body: some View {
+        Form {
+            if let signedIn = account.account {
+                Section("Account") {
+                    LabeledContent("Username", value: signedIn.username)
+                    LabeledContent("Status", value: "Signed in")
+                    Button("Sign out", role: .destructive) {
+                        account.signOut()
+                    }
+                }
+            } else {
+                Section(creatingAccount ? "Create a PrepEd account" : "Sign in") {
+                    TextField("Username", text: $username)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                        .textContentType(.username)
+                    SecureField("Password", text: $password)
+                        .textContentType(creatingAccount ? .newPassword : .password)
+                    Button(creatingAccount ? "Create account" : "Sign in") {
+                        Task { await submit() }
+                    }
+                    .disabled(account.isBusy || username.isEmpty || password.isEmpty)
+                    if account.isBusy { ProgressView() }
+                    Button(creatingAccount ? "Already have an account? Sign in" : "New to PrepEd? Create an account") {
+                        creatingAccount.toggle()
+                        message = nil
+                    }
+                    .font(.footnote)
+                }
+                Section {
+                    Text("Your password is sent directly to PrepEd's Supabase authentication service over HTTPS. It is not stored by this app.")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            if let message {
+                Section("Message") { Text(message).foregroundStyle(.secondary) }
+            }
+        }
+        .navigationTitle("PrepEd Account")
+        .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            ToolbarItem(placement: .confirmationAction) {
+                Button("Done") { dismiss() }
+            }
+        }
+    }
+
+    @MainActor
+    private func submit() async {
+        message = nil
+        do {
+            if creatingAccount {
+                try await account.register(username: username, password: password)
+            } else {
+                try await account.signIn(username: username, password: password)
+            }
+            password = ""
+            message = "Signed in successfully."
+        } catch {
+            message = error.localizedDescription
+        }
+    }
+}
