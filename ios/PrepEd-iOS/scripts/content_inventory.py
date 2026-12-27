@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 from collections import Counter
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 
 
 def read_json(path: Path):
