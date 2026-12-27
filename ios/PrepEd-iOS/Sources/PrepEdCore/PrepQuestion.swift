@@ -103,13 +103,29 @@ public struct PrepQuestion: Decodable, Identifiable, Sendable {
         let decodedSubtopic = try container.decodeIfPresent(String.self, forKey: .subtopic)
         let decodedSubcategory = try container.decodeIfPresent(String.self, forKey: .subcategory)
         let decodedDifficulty = try container.decodeIfPresent(String.self, forKey: .difficulty)
-        subjectID = taxonomy?.subjectID ?? decodedSubjectID ?? decodedDomain
+        subjectID = Self.normalizeSubjectID(taxonomy?.subjectID ?? decodedSubjectID ?? decodedDomain)
         subtopic = taxonomy?.subtopic ?? decodedSubtopic ?? decodedSubcategory
         difficulty = taxonomy?.difficulty ?? decodedDifficulty
         ageGroups = taxonomy?.ageGroups ?? []
         reviewStatus = try container.decodeIfPresent(String.self, forKey: .reviewStatus)
             ?? container.decodeIfPresent(String.self, forKey: .clinicalReviewStatus)
         examMappings = try container.decodeIfPresent([String: QuestionMapping].self, forKey: .examMappings) ?? [:]
+    }
+
+    private static func normalizeSubjectID(_ value: String?) -> String? {
+        guard let value else { return nil }
+        switch value.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() {
+        case "i. cardiovascular conditions", "cardiovascular conditions":
+            return "cardiovascular-conditions"
+        case "ii. non-cardiovascular conditions", "non-cardiovascular conditions":
+            return "non-cardiovascular-conditions"
+        case "iii. therapeutic interventions", "therapeutic interventions":
+            return "therapeutic-interventions"
+        case "iv. monitoring and diagnostics", "monitoring and diagnostics":
+            return "monitoring-and-diagnostics"
+        default:
+            return value
+        }
     }
 
     private static func decodeOptions(
