@@ -582,3 +582,10 @@ The ACR Acute Hip Pain citation's access date remains in the verification-status
 
 
 **Additional dermatology verification:** AAD pityriasis rosea guidance was last updated October 24, 2024; CDC Clinical Care of Scabies is dated December 18, 2023; the tinea capitis citation now points to the April 2024 AAP Red Book chapter (2024–2027 edition). No question content changed.
+
+
+### Publisher verification — ATA thyroid-nodule and NCI pancreatic-diagnosis pages (December 27, 2026)
+
+- **BARKLEY-0087 — thyroid nodule evaluation:** opened the American Thyroid Association patient-information page directly. It supports TSH testing, thyroid ultrasound, and fine-needle biopsy as components of evaluation. The page displays no publication/update date; the site's 2026 copyright is not treated as a publication date. The separately cited ATA clinical practice guideline remains the guideline-level authority.
+- **BARKLEY-0112 — pancreatic cancer diagnosis:** opened the National Cancer Institute's current Testing & Diagnosis page directly. It supports CT, MRI/MRCP, PET, ultrasound/endoscopic ultrasound, biopsy, staging, and molecular testing. No publication/update date is displayed.
+- Both citations remain in the undated register with explicit publisher-page findings; no question content or reference counts changed.
