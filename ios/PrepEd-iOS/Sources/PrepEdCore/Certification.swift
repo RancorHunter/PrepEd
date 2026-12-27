@@ -41,8 +41,8 @@ public enum Certification: String, CaseIterable, Identifiable, Hashable, Sendabl
     /// Mirrors the inspected PrepEd source registry. Runtime eligibility is authoritative.
     public var contentStage: ContentStage {
         switch self {
-        case .fnpC, .fnpBC, .cmc: .productionSource
-        case .ccrnAdult, .barkley: .internalPreview
+        case .fnpC, .fnpBC, .barkley, .cmc: .standardSession
+        case .ccrnAdult: .internalPreview
         }
     }
 
@@ -56,6 +56,6 @@ public enum Certification: String, CaseIterable, Identifiable, Hashable, Sendabl
 }
 
 public enum ContentStage: String, Equatable, Sendable {
-    case productionSource
+    case standardSession
     case internalPreview
 }
