@@ -699,3 +699,14 @@ Verified eight additional source instances. Updated AAP Periodicity Schedule, NC
 | **Total** | **553** |
 
 All 15 subject categories are populated; the counts sum to the 553-question inventory and are consistent with the audited subject assignments.
+
+
+### Exact-head verification after final subject inventory — December 27, 2026
+
+- **Commit:** `ac4f7d9944aa96ac2e788013b761c5e5d7778a9b`.
+- **CI:** [run 52092262342](https://github.com/RancorHunter/PrepEd/actions/runs/52092262342) — exact head SHA match, **success**.
+- **Tests:** 223 passed, 0 failed, 0 skipped.
+- **Workflow:** 24 steps; 22 success, 2 skipped (live-production wait and production-hosted browser smoke). Production-hosted acceptance smoke passed.
+- **Accessibility:** 12 view audits (six local, six production-targeted), zero WCAG 2.1 AA violations.
+- **Browser and integration:** real-browser regression, cross-certification browser/storage-failure smoke, and live Supabase authentication checks passed; hosted acceptance smoke passed for FNP, CMC, Barkley, and mobile layout.
+- This run includes the completed 42-reference register, Oxford CEBM source addition, corrected older-source counts, and the 15-subject inventory. No merge or deployment.
