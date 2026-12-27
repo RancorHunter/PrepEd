@@ -159,7 +159,16 @@ try {
     assert.equal(await page.locator("#examSelect").inputValue(), "ccrn-adult-direct-care",
       "the selected CCRN certification is restored after reload without a certification query parameter");
     await page.evaluate(() => localStorage.clear());
-    console.log("ccrn-adult-direct-care: draft preview, subject navigation, quick-question feedback, switching, and persistence passed");
+    await page.goto(baseUrl + "/fnp.html?certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
+    await page.waitForFunction(() => {
+      const count = document.querySelector("#bankCount")?.textContent?.trim();
+      return Boolean(count && count !== "—");
+    }, null, { timeout: 30000 });
+    assert.notEqual(await page.locator("#bankCount").textContent().then(value => value.trim()), "600",
+      "the normal local route does not expose draft-only CCRN questions");
+    assert.equal(await page.locator("#questionArea.active").count(), 0,
+      "the normal local route cannot start a draft-only CCRN session");
+    console.log("ccrn-adult-direct-care: preview, navigation, feedback, switching, persistence, and default release guard passed");
   } else {
     await page.evaluate(() => localStorage.clear());
     await page.goto(baseUrl + "/fnp.html?certification=ccrn-adult-direct-care", { waitUntil: "domcontentloaded" });
