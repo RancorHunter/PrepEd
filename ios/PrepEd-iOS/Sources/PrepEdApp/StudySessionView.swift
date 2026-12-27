@@ -170,7 +170,7 @@ struct StudySessionView: View {
                         .background(Color.white.opacity(0.07), in: RoundedRectangle(cornerRadius: 15))
                     }
                     .buttonStyle(.plain)
-                    .disabled(loading)
+                    .disabled(loading || (mode == .missedQuestions && incorrectIDs.isEmpty) || (mode == .bookmarkedQuestions && bookmarkedQuestionIDs.isEmpty))
                 }
                 if loading { ProgressView("Loading PrepEd content…").tint(.cyan).foregroundStyle(.white) }
                 if let errorMessage {
@@ -233,6 +233,9 @@ struct StudySessionView: View {
                 Text(question.stem)
                     .font(.title3.weight(.medium)).foregroundStyle(.white)
                     .fixedSize(horizontal: false, vertical: true)
+                if let errorMessage {
+                    Text(errorMessage).font(.footnote).foregroundStyle(.orange)
+                }
 
                 ForEach(Array(displayedOptions(for: question).enumerated()), id: \.element.id) { item in
                     let option = item.element
