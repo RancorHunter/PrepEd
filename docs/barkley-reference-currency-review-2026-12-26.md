@@ -943,3 +943,15 @@ The current all-bank recount supersedes the intermediate counts in earlier appen
 - **BARKLEY-0540 — cervical screening in transgender men:** removed the 2016 UCSF page; the 2021 ACOG Committee Opinion remains the current professional guidance and directly supports screening based on retained organs.
 - Updated question-level audit, register, and regression tests. Two citations were removed for misattribution/currency, and three remaining citations received publisher dates.
 - Reconciled inventory: **553 questions; 779 reference instances; 218 pre-2022 instances across 180 locators (201 citation strings, 195 questions); 59 undated instances across 58 unique locators**.
+
+
+## Citation-date normalization and source lifecycle reconciliation — 2026-12-27
+
+**Inventory method correction:** a publication year is counted only when it appears in the citation text before the URL. Numeric years embedded only in a URL path or DOI are not accepted as publisher-confirmed publication dates. This prevents URL path fragments (for example, /2021/02/) from silently changing the dated/undated classification.
+
+- Added publisher-confirmed citation dates for the 2026 acute PE guideline; 2014 ATA hypothyroidism guidance; 2016 ATA hyperthyroidism guidance; 2021 IDSA/SHEA CDI focused update; 2020 ACOG GBS Committee Opinion; 2025 AHA/ACC hypertension-in-pregnancy recommendations; 2020 ACOG preeclampsia PB222 with its 2025 interim update; 2018 ACOG placenta previa PB192; 2024 Menopause Society terminology; 2022 AAO vision-screening statement; 2014 Endocrine Society acromegaly guideline; 2019 AAFP plantar-fasciitis review; 2026 FDA Wegovy label; 2024 AAFP nursemaid-elbow review; 2005 NCI Theory at a Glance; and 2021 ACOG transgender-care Committee Opinion.
+- **BARKLEY-0134/0135:** corrected the source attribution. DOI 10.1016/j.jacc.2025.05.007 is the 2025 AHA/ACC multisociety adult hypertension guideline, not an ACOG or FDA page. It includes explicit pregnancy recommendations. Replaced the false FDA citation with the current DailyMed lisinopril label (revised December 12, 2025).
+- **BARKLEY-0136:** removed superseded ACOG PB202 (2019) and retained PB222 (June 2020), including the 2025 interim update to diagnostic criteria.
+- **BARKLEY-0309:** removed an unrelated venous-leg-ulcer guideline from the Erikson identity-versus-role-confusion item.
+- No answer keys or clinical teaching fields changed in this tranche.
+- Corrected inventory: **553 questions; 777 reference instances; 219 pre-2022 instances across 181 locators (200 unique citation strings, 196 questions); 59 undated instances across 58 unique locators**. The undated register has zero missing or stale instances when dates are parsed from citation text only.
