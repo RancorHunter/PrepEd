@@ -30,13 +30,23 @@ public enum Certification: String, CaseIterable, Identifiable, Hashable, Sendabl
     }
 
     public var administrationStatusNotice: String? {
-        guard self == .ccrnAdult else { return nil }
-        return "As of December 26, 2026, AACN states CCRN Adult exam administration remains suspended until further notice. AACN anticipates resumption toward the end of Q1 2027, but the timeline is subject to change. Do not treat the exam as currently schedulable."
+        switch self {
+        case .ccrnAdult:
+            return "As of December 26, 2026, AACN states CCRN Adult exam administration remains suspended until further notice. AACN anticipates resumption toward the end of Q1 2027, but the timeline is subject to change. Do not treat the exam as currently schedulable."
+        case .cmc:
+            return "As of December 10, 2026, AACN states CMC exam administration remains suspended until further notice. AACN anticipates resumption toward the end of Q2 2027, but the timeline is subject to change. Do not treat the exam as currently schedulable."
+        default:
+            return nil
+        }
     }
 
     public var administrationStatusURL: URL? {
-        guard self == .ccrnAdult else { return nil }
-        return URL(string: "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026")
+        switch self {
+        case .ccrnAdult, .cmc:
+            return URL(string: "https://www.aacn.org/newsroom/certification-exam-administration-faq-2026")
+        default:
+            return nil
+        }
     }
 
     /// Mirrors the inspected PrepEd source registry. Runtime eligibility is authoritative.
