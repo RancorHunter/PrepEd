@@ -1,0 +1,553 @@
+import Foundation
+import XCTest
+@testable import PrepEdApp
+@testable import PrepEdCore
+
+final class AccountServiceFailureInjectionTests: XCTestCase {
+    override func tearDown() {
+        AccountStubURLProtocol.handler = nil
+        super.tearDown()
+    }
+
+    @MainActor
+    func testConcurrentExpiredSessionRequestsShareOneRefreshTokenRotation() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    counters.increment("refresh")
+                    Thread.sleep(forTimeInterval: 0.15)
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-rotated", expiresIn: 3600))
+                }
+            }
+            if path == "/rest/v1/user_progress" {
+                counters.increment("progress-read")
+                return (200, Data("[]".utf8))
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        // Keep each result on MainActor and return only Void across task
+        // boundaries; the two tasks still overlap while refresh is suspended.
+        let first = Task { @MainActor in
+            _ = try await service.fetchProgressState()
+        }
+        let second = Task { @MainActor in
+            _ = try await service.fetchProgressState()
+        }
+        try await first.value
+        try await second.value
+        XCTAssertEqual(counters.value("refresh"), 1)
+        XCTAssertEqual(counters.value("progress-read"), 2)
+        service.signOut()
+    }
+
+
+
+    @MainActor
+    func testLatestSignInWinsWhenEarlierAuthenticationResponseArrivesLast() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            guard request.url?.path == "/auth/v1/token" else {
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+            let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "grant_type" })?.value
+            guard grant == "password" else {
+                return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
+            }
+            let attempt = counters.increment("password-sign-in")
+            if attempt == 1 {
+                counters.increment("sign-in-a-started")
+                Thread.sleep(forTimeInterval: 0.3)
+                return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            }
+            return (200, Self.authBody(userID: "user-b", username: "learner_b", refreshToken: "refresh-b", expiresIn: 3600))
+        }
+
+        let service = makeService()
+        let firstSignIn = Task { @MainActor in
+            do {
+                try await service.signIn(username: "learner_a", password: "test-password")
+                _ = counters.increment("sign-in-a-succeeded")
+            } catch {
+                _ = counters.increment("sign-in-a-rejected")
+            }
+        }
+        for _ in 0..<50 where counters.value("sign-in-a-started") == 0 {
+            try await Task.sleep(for: .milliseconds(10))
+        }
+        XCTAssertEqual(counters.value("sign-in-a-started"), 1)
+
+        try await service.signIn(username: "learner_b", password: "test-password")
+        await firstSignIn.value
+
+        XCTAssertEqual(counters.value("sign-in-a-succeeded"), 0)
+        XCTAssertEqual(counters.value("sign-in-a-rejected"), 1)
+        XCTAssertEqual(service.account?.id, "user-b")
+        service.signOut()
+    }
+
+    @MainActor
+    func testSuccessfulAccountSwitchReplacesTheActiveIdentityAndSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            guard request.url?.path == "/auth/v1/token" else {
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+            let attempt = counters.increment("password-sign-in")
+            if attempt == 1 {
+                return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            }
+            if attempt == 2 {
+                counters.increment("account-b-sign-in")
+                return (200, Self.authBody(userID: "user-b", username: "learner_b", refreshToken: "refresh-b", expiresIn: 3600))
+            }
+            return (400, Data(#"{"message":"unexpected sign-in attempt"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        XCTAssertEqual(service.account?.id, "user-a")
+
+        try await service.signIn(username: "learner_b", password: "test-password")
+        XCTAssertEqual(counters.value("account-b-sign-in"), 1)
+        XCTAssertEqual(service.account?.id, "user-b")
+        XCTAssertEqual(service.account?.username, "learner_b")
+        service.signOut()
+        XCTAssertNil(service.account)
+    }
+
+    @MainActor
+    func testFailedAccountSwitchAttemptPreservesExistingSignedInAccount() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            guard request.url?.path == "/auth/v1/token" else {
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+            let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "grant_type" })?.value
+            guard grant == "password" else {
+                return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
+            }
+            let attempt = counters.increment("password-sign-in")
+            if attempt == 1 {
+                return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            }
+            if attempt == 2 {
+                counters.increment("rejected-sign-in")
+                return (400, Data(#"{"message":"invalid login credentials"}"#.utf8))
+            }
+            return (400, Data(#"{"message":"unexpected sign-in attempt"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            try await service.signIn(username: "learner_b", password: "wrong-password")
+            XCTFail("Invalid credentials must not complete an account switch.")
+        } catch {
+            XCTAssertEqual(service.account?.id, "user-a")
+        }
+        XCTAssertEqual(counters.value("rejected-sign-in"), 1)
+        XCTAssertEqual(service.account?.id, "user-a")
+        service.signOut()
+    }
+
+    @MainActor
+    func testLateRefreshCannotReplaceAnAccountThatSignedInWhileItWasPending() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    let attempt = counters.increment("password-sign-in")
+                    if attempt == 1 {
+                        return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                    }
+                    return (200, Self.authBody(userID: "user-b", username: "learner_b", refreshToken: "refresh-b", expiresIn: 3600))
+                }
+                if grant == "refresh_token" {
+                    counters.increment("refresh")
+                    Thread.sleep(forTimeInterval: 0.35)
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-rotated", expiresIn: 3600))
+                }
+            }
+            if path == "/rest/v1/user_progress" {
+                return (200, Data("[]".utf8))
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        let staleRequest = Task { @MainActor in
+            do {
+                _ = try await service.fetchProgressState()
+                _ = counters.increment("stale-success")
+            } catch {
+                _ = counters.increment("stale-failure")
+            }
+        }
+
+        for _ in 0..<50 where counters.value("refresh") == 0 {
+            try await Task.sleep(for: .milliseconds(10))
+        }
+        XCTAssertEqual(counters.value("refresh"), 1)
+
+        try await service.signIn(username: "learner_b", password: "test-password")
+        await staleRequest.value
+        XCTAssertEqual(counters.value("stale-success"), 0)
+        XCTAssertEqual(counters.value("stale-failure"), 1)
+        XCTAssertEqual(service.account?.id, "user-b")
+        service.signOut()
+    }
+
+
+    @MainActor
+    func testSignOutDuringRefreshCannotRestoreTheClearedSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    counters.increment("refresh")
+                    Thread.sleep(forTimeInterval: 0.25)
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-rotated", expiresIn: 3600))
+                }
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        let staleRequest = Task { @MainActor in
+            do {
+                _ = try await service.fetchProgressState()
+                _ = counters.increment("stale-success")
+            } catch {
+                _ = counters.increment("stale-failure")
+            }
+        }
+        for _ in 0..<50 where counters.value("refresh") == 0 {
+            try await Task.sleep(for: .milliseconds(10))
+        }
+        XCTAssertEqual(counters.value("refresh"), 1)
+
+        service.signOut()
+        await staleRequest.value
+        XCTAssertEqual(counters.value("stale-success"), 0)
+        XCTAssertEqual(counters.value("stale-failure"), 1)
+        XCTAssertNil(service.account)
+    }
+
+    @MainActor
+    func testProgressSyncCanRetryAfterAnInterruptedNetworkResponse() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            }
+            if path == "/rest/v1/rpc/merge_user_progress" {
+                counters.recordBody(request.httpBody ?? Data())
+                let attempt = counters.increment("progress-sync")
+                if attempt == 1 {
+                    throw URLError(.networkConnectionLost)
+                }
+                return (200, Data("null".utf8))
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        let payload = Data(#"{"preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"FNP-TEST-001","selectedOptionId":"A","attemptedAt":"2026-12-28T00:00:00Z"}]}}"#.utf8)
+
+        do {
+            try await service.syncProgressState(payload, expectedAccountID: "user-a")
+            XCTFail("The simulated transport interruption must surface as a failed sync.")
+        } catch {
+            XCTAssertEqual(service.account?.id, "user-a")
+        }
+
+        try await service.syncProgressState(payload, expectedAccountID: "user-a")
+        XCTAssertEqual(counters.value("progress-sync"), 2)
+        let requestBodies = counters.recordedBodies()
+        XCTAssertEqual(requestBodies.count, 2)
+        XCTAssertEqual(requestBodies[0], requestBodies[1])
+        XCTAssertEqual(service.account?.id, "user-a")
+        service.signOut()
+    }
+
+
+    @MainActor
+    func testDefinitiveRefreshRejectionClearsExpiredAccountSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    counters.increment("refresh")
+                    return (401, Data(#"{"message":"invalid refresh token"}"#.utf8))
+                }
+            }
+            if path == "/rest/v1/user_progress" {
+                counters.increment("progress-read")
+                return (200, Data("[]".utf8))
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("A definitive refresh-token rejection must fail the protected request.")
+        } catch {
+            XCTAssertNil(service.account)
+        }
+
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("A cleared session must not retry cloud requests.")
+        } catch {
+            XCTAssertNil(service.account)
+        }
+        XCTAssertEqual(counters.value("refresh"), 1)
+        XCTAssertEqual(counters.value("progress-read"), 0)
+    }
+
+    @MainActor
+    func testTemporaryOfflineRefreshFailurePreservesSessionForNextRequest() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    let attempt = counters.increment("refresh")
+                    if attempt == 1 { throw URLError(.notConnectedToInternet) }
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-rotated", expiresIn: 3600))
+                }
+            }
+            if path == "/rest/v1/user_progress" {
+                return (200, Data("[]".utf8))
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("The first refresh should fail while the simulated device is offline.")
+        } catch {
+            XCTAssertEqual(service.account?.id, "user-a")
+        }
+
+        let state = try await service.fetchProgressState()
+        XCTAssertEqual(state.count, 0)
+        XCTAssertEqual(counters.value("refresh"), 2)
+        service.signOut()
+    }
+
+    @MainActor
+    func testKeychainSessionRestoresAfterServiceRecreationAndRefreshesExpiredAccessToken() async throws {
+        let counters = RequestCounters()
+        let keychainService = "com.preped.tests.restore.\(UUID().uuidString)"
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    counters.increment("refresh")
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-restored", expiresIn: 3600))
+                }
+            }
+            if path == "/rest/v1/user_progress" {
+                counters.increment("progress-read")
+                return (200, Data("[]".utf8))
+            }
+            if path == "/auth/v1/logout" {
+                counters.increment("logout")
+                return (204, Data())
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.protocolClasses = [AccountStubURLProtocol.self]
+        let session = URLSession(configuration: configuration)
+        let projectURL = URL(string: "https://preped-account-tests.invalid")!
+
+        let original = AccountService(
+            projectURL: projectURL,
+            publishableKey: "test-publishable-key",
+            session: session,
+            keychainService: keychainService
+        )
+        try await original.signIn(username: "learner_a", password: "test-password")
+        XCTAssertEqual(original.account?.id, "user-a")
+
+        // A newly constructed service instance models a fresh app process:
+        // its only source of the existing session is the persistent Keychain item.
+        let restored = AccountService(
+            projectURL: projectURL,
+            publishableKey: "test-publishable-key",
+            session: session,
+            keychainService: keychainService
+        )
+        XCTAssertEqual(restored.account?.id, "user-a")
+
+        _ = try await restored.fetchProgressState()
+        XCTAssertEqual(counters.value("refresh"), 1)
+        XCTAssertEqual(counters.value("progress-read"), 1)
+
+        let afterRotation = AccountService(
+            projectURL: projectURL,
+            publishableKey: "test-publishable-key",
+            session: session,
+            keychainService: keychainService
+        )
+        XCTAssertEqual(afterRotation.account?.id, "user-a")
+
+        afterRotation.signOut()
+        restored.signOut()
+        original.signOut()
+    }
+
+    @MainActor
+    private func makeService() -> AccountService {
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.protocolClasses = [AccountStubURLProtocol.self]
+        let session = URLSession(configuration: configuration)
+        return AccountService(
+            projectURL: URL(string: "https://preped-account-tests.invalid")!,
+            publishableKey: "test-publishable-key",
+            session: session,
+            keychainService: "com.preped.tests.\(UUID().uuidString)"
+        )
+    }
+
+    nonisolated private static func authBody(
+        userID: String,
+        username: String,
+        refreshToken: String,
+        expiresIn: Int
+    ) -> Data {
+        let body: [String: Any] = [
+            "access_token": "access-\(userID)",
+            "refresh_token": refreshToken,
+            "expires_in": expiresIn,
+            "user": [
+                "id": userID,
+                "user_metadata": ["username": username]
+            ]
+        ]
+        return (try? JSONSerialization.data(withJSONObject: body)) ?? Data()
+    }
+}
+
+private final class RequestCounters: @unchecked Sendable {
+    private let lock = NSLock()
+    private var counts: [String: Int] = [:]
+    private var bodies: [Data] = []
+
+    func recordBody(_ body: Data) {
+        lock.lock()
+        defer { lock.unlock() }
+        bodies.append(body)
+    }
+
+    func recordedBodies() -> [Data] {
+        lock.lock()
+        defer { lock.unlock() }
+        return bodies
+    }
+
+    @discardableResult
+    func increment(_ key: String) -> Int {
+        lock.lock()
+        defer { lock.unlock() }
+        counts[key, default: 0] += 1
+        return counts[key, default: 0]
+    }
+
+    func value(_ key: String) -> Int {
+        lock.lock()
+        defer { lock.unlock() }
+        return counts[key, default: 0]
+    }
+}
+
+private final class AccountStubURLProtocol: URLProtocol {
+    nonisolated(unsafe) static var handler: (@Sendable (URLRequest) throws -> (Int, Data))?
+
+    override class func canInit(with request: URLRequest) -> Bool { true }
+    override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
+
+    override func startLoading() {
+        guard let handler = Self.handler else {
+            client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
+            return
+        }
+        let request = self.request
+        // Run injected latency off URLSession's delegate queue so another
+        // authentication request can complete while a refresh is suspended.
+        let reference = WeakProtocolReference(self)
+        DispatchQueue.global().async {
+            do {
+                let (statusCode, data) = try handler(request)
+                guard let response = HTTPURLResponse(
+                    url: request.url!,
+                    statusCode: statusCode,
+                    httpVersion: "HTTP/1.1",
+                    headerFields: ["Content-Type": "application/json"]
+                ), let target = reference.value else { return }
+                target.client?.urlProtocol(target, didReceive: response, cacheStoragePolicy: .notAllowed)
+                target.client?.urlProtocol(target, didLoad: data)
+                target.client?.urlProtocolDidFinishLoading(target)
+            } catch {
+                guard let target = reference.value else { return }
+                target.client?.urlProtocol(target, didFailWithError: error)
+            }
+        }
+    }
+
+    override func stopLoading() {}
+
+}
+
+private final class WeakProtocolReference: @unchecked Sendable {
+    weak var value: AccountStubURLProtocol?
+    init(_ value: AccountStubURLProtocol) { self.value = value }
+}
