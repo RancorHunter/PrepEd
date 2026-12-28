@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 769 reference instances and 726 unique citation strings from 553 questions: 620 directly cited URLs plus five supplemental publisher-status records (625 total). It records 413 pending and 212 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 420 year-bearing and 349 yearless citation instances; these metadata counts do not establish source currency. One AAP source (BARKLEY-0180) is beyond the publisher's five-year review point without a newer reaffirmation located; that question remains held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 766 reference instances and 723 unique citation strings from 553 questions: 624 directly cited URLs plus five supplemental publisher-status records (629 total). It records 345 pending and 284 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 424 year-bearing and 342 yearless citation instances; these metadata counts do not establish source currency. One AAP source (BARKLEY-0180) is beyond the publisher's five-year review point without a newer reaffirmation located; that question remains held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -246,7 +246,7 @@ The source register `data/audits/barkley-publisher-source-register.json` now rec
 
 ## Current release disposition
 
-**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 631-record publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
+**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 629-record publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
 
 
 ### Additional Barkley ACOG/AAN publisher checks (2026-12-28)
@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 Run [#52222511687](https://github.com/RancorHunter/PrepEd/actions/runs/52222511687) completed the 625-URL link scan: 480 HTTP 2xx, 141 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501's current AAO EyeWiki link resolves. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 413 pending URLs and 212 non-pending dispositions, including 122 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 345 pending URLs and 284 non-pending dispositions, including 185 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -280,7 +280,7 @@ AAO states that PPP recommendations are reviewed annually and each remains valid
 
 ### Barkley source-register reconciliation (2026-12-28)
 
-The publisher register has been rebuilt from all 13 active batches. Verified totals: 553 unique questions, 769 reference instances, 726 unique citation strings, 620 directly cited URLs, and five supplemental publisher-status records (625 total). Every active citation variant and question ID maps to the register; per-source instance and variant totals reconcile exactly.
+The publisher register has been rebuilt from all 13 active batches. Verified totals: 553 unique questions, 766 reference instances, 723 unique citation strings, 624 directly cited URLs, and five supplemental publisher-status records (629 total). Every active citation variant and question ID maps to the register; per-source instance and variant totals reconcile exactly.
 
 Reference corrections were made without changing question stems, answer choices, keys, rationales, or clinical pearls. Corrections include the NCI symptom sources for BARKLEY-0112, direct ACR 2023/2024 narratives for BARKLEY-0100 and BARKLEY-0487, CDC archive lesson pages for BARKLEY-0426/0427 and BARKLEY-0532/0533, and canonical ASRM/AAO references for BARKLEY-0359, BARKLEY-0252, BARKLEY-0254, and BARKLEY-0408.
 
@@ -340,7 +340,7 @@ Latest register reconciliation: 553 questions; 769 references; 726 unique citati
 
 ### Final December 28 publisher update — medication labels and primary citations
 
-The active Barkley inventory was reconciled again against all 13 question batches after citation corrections: **553 questions, 771 reference instances, 726 unique citation strings, 626 directly cited URLs, and five supplemental records (631 total)**. Current source dispositions are **185 current, 12 currency-review-required, 58 claim-alignment-review-required, 11 current-source claim-alignment reviews, 2 access-restricted, 1 publisher-status hold, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, and 358 pending**. A source marked current is not equivalent to independent clinical approval.
+The active Barkley inventory was reconciled again against all 13 question batches after citation corrections: **553 questions, 766 reference instances, 723 unique citation strings, 624 directly cited URLs, and five supplemental records (629 total)**. Current source dispositions are **185 current, 18 currency-review-required, 58 claim-alignment-review-required, 16 current-source claim-alignment reviews, 2 access-restricted, 1 publisher-status hold, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, and 345 pending**. A source marked current is not equivalent to independent clinical approval.
 
 Fourteen current DailyMed labels were checked for question-linked medication claims: lisinopril (updated October 28, 2026); pioglitazone (effective December 8, 2026); metformin (effective July 8 and September 25, 2026, for two source labels); empagliflozin (updated January 21, 2026); hydrochlorothiazide (relevant warning sections dated September 11, 2026); finasteride (revised August 2026); sildenafil (section 4.1, July 2026 label); doxycycline (April 2025 label); warfarin (effective June 29, 2026); digoxin (effective July 2, 2025); carbamazepine (effective November 30, 2026); simvastatin (updated August 25, 2026); clarithromycin (effective December 9, 2026); and amiodarone (revised June 2026). The register now points to valid current DailyMed records for simvastatin, amiodarone, and lisinopril.
 
