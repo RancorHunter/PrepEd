@@ -223,10 +223,14 @@ jobs:
           sudo xcode-select --switch "$XCODE_APP"
           xcodebuild -version
           swift --version
+      - name: Lint Swift sources and validate Maestro YAML
+        run: |
+          SWIFT_FORMAT="$(xcrun --find swift-format)"
+          "$SWIFT_FORMAT" --version
+          "$SWIFT_FORMAT" lint --strict --recursive Sources Tests
+          ruby -e 'require "yaml"; ARGV.each { |f| YAML.load_file(f, aliases: true); puts "valid YAML: #{f}" }' "$GITHUB_WORKSPACE/.github/workflows/ios-core.yml" .maestro/*.yaml
       - name: Generate original 1024px app icon asset
         run: swift scripts/generate-app-icon.swift
-      - name: Build native app target for macOS compile validation
-        run: swift build --target PrepEdApp
       - name: Run Apple-platform account and offline-recovery failure-injection tests
         # The test runner owns @main; omit the app entry point only for this test build.
         run: swift test -Xswiftc -DPREPED_TESTING
@@ -258,6 +262,15 @@ jobs:
             -parallel-testing-enabled NO \
             -resultBundlePath "$RUNNER_TEMP/PrepEdApp-iOSSimulator.xcresult" \
             OTHER_SWIFT_FLAGS="-DPREPED_TESTING" \
+            CODE_SIGNING_ALLOWED=NO
+      - name: Run Xcode static analysis on the iOS Simulator target
+        timeout-minutes: 15
+        run: |
+          xcodebuild analyze \
+            -packagePath . \
+            -scheme PrepEdApp-Package \
+            -destination "platform=iOS Simulator,id=$DEVICE_UDID" \
+            -derivedDataPath "$RUNNER_TEMP/preped-ios-derived" \
             CODE_SIGNING_ALLOWED=NO
       - name: Install Swift 6.4.4 toolchain required by pinned xtool
         run: |
