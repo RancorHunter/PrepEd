@@ -123,7 +123,21 @@ Deno.serve(async (request: Request) => {
         : "Unable to create this account. Please check your details and try again.";
       return json(duplicate ? 409 : 400, { error: message }, origin);
     }
-    return json(201, { created: true, userId: data.user.id }, origin);
+    const recoveryBytes = crypto.getRandomValues(new Uint8Array(24));
+    const recoveryCode = btoa(String.fromCharCode(...recoveryBytes))
+      .replace(/\\+/g, "-").replace(/\\//g, "_").replace(/=+$/g, "");
+    const recoveryDigest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(recoveryCode));
+    const recoveryHash = Array.from(new Uint8Array(recoveryDigest))
+      .map(value => value.toString(16).padStart(2, "0")).join("");
+    const { error: recoveryStoreError } = await admin.rpc(
+      "store_account_recovery_code",
+      { p_user_id: data.user.id, p_code_hash: recoveryHash }
+    );
+    if (recoveryStoreError) {
+      await admin.auth.admin.deleteUser(data.user.id);
+      return json(503, { error: "Account recovery could not be initialized. Please try again." }, origin);
+    }
+    return json(201, { created: true, userId: data.user.id, recoveryCode }, origin);
   } catch (_error) {
     return json(500, { error: "Account registration is temporarily unavailable." }, origin);
   }
