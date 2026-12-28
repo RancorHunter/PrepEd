@@ -10,8 +10,8 @@ const accounts = [
   { username: "stg" + random().slice(0, 18), password: "Aa9!" + random() },
   { username: "stg" + random().slice(0, 18), password: "Bb8!" + random() }
 ];
-const sessions = [];
-const recoveryCodes = [];
+let activeSessionA;
+let activeSessionB;
 
 async function post(path, body, token) {
   const response = await fetch(base + path, {
@@ -35,7 +35,6 @@ async function register(account) {
   });
   assert.equal(result.response.status, 201, "Staging registration failed: " + (result.payload.error || result.response.status));
   assert.match(result.payload.recoveryCode, /^[A-Za-z0-9_-]{32}$/);
-  recoveryCodes.push(result.payload.recoveryCode);
   return result.payload.recoveryCode;
 }
 async function deleteAccount(account, session) {
@@ -47,7 +46,7 @@ async function deleteAccount(account, session) {
 try {
   const originalCode = await register(accounts[0]);
   const firstSession = await signIn(accounts[0]);
-  sessions.push(firstSession);
+  activeSessionA = firstSession;
   const rotated = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: firstSession.refresh_token
   });
@@ -57,7 +56,7 @@ try {
     refresh_token: firstSession.refresh_token
   });
   assert.notEqual(replay.response.status, 200, "Consumed staging refresh token remained reusable.");
-  sessions.push(rotated.payload);
+  activeSessionA = rotated.payload;
 
   const issued = await post("/functions/v1/issue-recovery-code", { password: accounts[0].password }, rotated.payload.access_token);
   assert.equal(issued.response.status, 200, "Staging recovery-code rotation failed.");
@@ -79,12 +78,11 @@ try {
   });
   assert.equal(reused.response.status, 400, "Staging recovery code was reusable.");
   const sessionA = await signIn(accounts[0]);
-  sessions.push(sessionA);
+  activeSessionA = sessionA;
 
   const codeB = await register(accounts[1]);
-  recoveryCodes.push(codeB);
   const sessionB = await signIn(accounts[1]);
-  sessions.push(sessionB);
+  activeSessionB = sessionB;
   const key = "preped:fnp:v1:progress:aanpcb-fnp-c";
   async function merge(session, questionId) {
     const result = await post("/rest/v1/rpc/merge_user_progress", {
@@ -117,9 +115,7 @@ try {
 } catch (error) {
   console.error(error);
   // Best-effort cleanup of any account for which a live session was acquired.
-  for (let i = 0; i < sessions.length; i++) {
-    const account = accounts[Math.min(i, accounts.length - 1)];
-    try { await deleteAccount(account, sessions[i]); } catch {}
-  }
+  if (activeSessionA) { try { await deleteAccount(accounts[0], activeSessionA); } catch {} }
+  if (activeSessionB) { try { await deleteAccount(accounts[1], activeSessionB); } catch {} }
   process.exitCode = 1;
 }
