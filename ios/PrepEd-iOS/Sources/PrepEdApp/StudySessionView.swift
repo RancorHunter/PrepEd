@@ -369,8 +369,9 @@ struct StudySessionView: View {
     }
 
     private var progressSummaryCard: some View {
-        let correct = attempts.filter { $0.correct }.count
-        let accuracy = attempts.isEmpty ? 0 : Int((Double(correct) / Double(attempts.count) * 100).rounded())
+        let answeredAttempts = attempts.filter { !$0.unanswered }
+        let correct = answeredAttempts.filter { $0.correct }.count
+        let accuracy = answeredAttempts.isEmpty ? 0 : Int((Double(correct) / Double(answeredAttempts.count) * 100).rounded())
         let weakest = subjectPerformance
             .filter { $0.value.attempts > 0 }
             .min { $0.value.accuracy < $1.value.accuracy }
@@ -711,8 +712,10 @@ struct StudySessionView: View {
     ) {
         let isCorrect = selectedAnswer == question.correctOptionID
         completedIDs.insert(question.id)
-        if isCorrect { incorrectIDs.remove(question.id) }
-        else { incorrectIDs.insert(question.id) }
+        if !unanswered {
+            if isCorrect { incorrectIDs.remove(question.id) }
+            else { incorrectIDs.insert(question.id) }
+        }
 
         let mappingKey: String
         switch certification {
@@ -740,11 +743,13 @@ struct StudySessionView: View {
             mode: selectedMode?.rawValue
         ))
 
-        let subject = question.subjectID ?? "uncategorized"
-        var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
-        performance.attempts += 1
-        if !isCorrect { performance.incorrect += 1 }
-        subjectPerformance[subject] = performance
+        if !unanswered {
+            let subject = question.subjectID ?? "uncategorized"
+            var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
+            performance.attempts += 1
+            if !isCorrect { performance.incorrect += 1 }
+            subjectPerformance[subject] = performance
+        }
     }
 
     private func recordMockExamAttempts() {
@@ -1053,7 +1058,7 @@ struct StudySessionView: View {
         incorrectIDs = []
         subjectPerformance = [:]
         var latestByQuestion: [String: StudyAttempt] = [:]
-        for attempt in attempts {
+        for attempt in attempts where !attempt.unanswered {
             latestByQuestion[attempt.questionId] = attempt
             guard let subject = attempt.subjectId else { continue }
             var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
