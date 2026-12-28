@@ -84,11 +84,11 @@ struct StudySessionView: View {
                 modePicker
             }
         }
-        .background(Color(red: 0.055, green: 0.075, blue: 0.095).ignoresSafeArea())
+        .background(PrepEdPalette.background.ignoresSafeArea())
         .navigationTitle(certification.shortName)
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
-        .toolbarColorScheme(.dark, for: .navigationBar)
+        
         #endif
         .task(id: account.account?.id) {
             if selectedMode != nil { resetSession() }
@@ -156,7 +156,7 @@ struct StudySessionView: View {
             VStack(alignment: .leading, spacing: 16) {
                 Text("Choose a study mode")
                     .font(.title2.bold())
-                    .foregroundStyle(.white)
+                    .foregroundStyle(PrepEdPalette.primary)
                 Text("Progress and bookmarks are isolated by certification and account. Signed-in attempts and bookmarks sync through PrepEd; local copies remain available offline.")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
@@ -179,7 +179,7 @@ struct StudySessionView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 10) {
-                    Text("CUSTOM SESSION SETTINGS").font(.caption.bold()).tracking(1).foregroundStyle(.cyan)
+                    Text("CUSTOM SESSION SETTINGS").font(.caption.bold()).tracking(1).foregroundStyle(PrepEdPalette.ice)
                     Picker("Subject", selection: $selectedBuildSubject) {
                         Text("All subjects").tag("All subjects")
                         ForEach(availableSubjects, id: \.self) { subject in
@@ -193,10 +193,10 @@ struct StudySessionView: View {
                         }
                     }
                     Stepper("Question count: \(customQuestionCount)", value: $customQuestionCount, in: 5...100, step: 5)
-                        .foregroundStyle(.white)
+                        .foregroundStyle(PrepEdPalette.primary)
                 }
                 .padding(14)
-                .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
+                .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 12))
 
                 ForEach(StudyMode.allCases) { mode in
                     Button {
@@ -210,14 +210,14 @@ struct StudySessionView: View {
                             Spacer()
                             Image(systemName: "chevron.right")
                         }
-                        .foregroundStyle(.white)
+                        .foregroundStyle(PrepEdPalette.primary)
                         .padding(16)
-                        .background(Color.white.opacity(0.07), in: RoundedRectangle(cornerRadius: 15))
+                        .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 15))
                     }
                     .buttonStyle(.plain)
                     .disabled(loading || (mode == .missedQuestions && incorrectIDs.isEmpty) || (mode == .bookmarkedQuestions && bookmarkedQuestionIDs.isEmpty))
                 }
-                if loading { ProgressView("Loading PrepEd content…").tint(.cyan).foregroundStyle(.white) }
+                if loading { ProgressView("Loading PrepEd content…").tint(PrepEdPalette.ice).foregroundStyle(PrepEdPalette.primary) }
                 if let errorMessage {
                     Text(errorMessage).font(.footnote).foregroundStyle(.red)
                 }
@@ -231,7 +231,7 @@ struct StudySessionView: View {
             if questions.isEmpty {
                 VStack(spacing: 14) {
                     Text("No questions available for this session.")
-                        .foregroundStyle(.white)
+                        .foregroundStyle(PrepEdPalette.primary)
                     Button("Choose another mode") { resetSession() }
                 }
             } else if currentIndex >= questions.count {
@@ -247,7 +247,7 @@ struct StudySessionView: View {
             VStack(alignment: .leading, spacing: 18) {
                 HStack {
                     Text(mode.rawValue.uppercased())
-                        .font(.caption.bold()).tracking(1.2).foregroundStyle(.cyan)
+                        .font(.caption.bold()).tracking(1.2).foregroundStyle(PrepEdPalette.ice)
                     Spacer()
                     Button {
                         toggleBookmark(question)
@@ -263,7 +263,7 @@ struct StudySessionView: View {
                         .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                 }
                 ProgressView(value: Double(currentIndex + 1), total: Double(questions.count))
-                    .tint(.cyan)
+                    .tint(PrepEdPalette.ice)
                     .accessibilityLabel("Question progress")
                     .accessibilityValue("\(currentIndex + 1) of \(questions.count)")
                 if let duration = activeDurationMinutes ?? mode.durationMinutes, let startedAt {
@@ -273,13 +273,13 @@ struct StudySessionView: View {
                         Text(String(format: "Time remaining %02d:%02d", remaining / 60, remaining % 60))
                             .accessibilityLabel("Time remaining \(remaining / 60) minutes and \(remaining % 60) seconds")
                             .font(.headline.monospacedDigit())
-                            .foregroundStyle(remaining < 60 ? .red : .cyan)
+                            .foregroundStyle(remaining < 60 ? .red : PrepEdPalette.ice)
                     }
                 }
                 Text(question.title)
-                    .font(.headline).foregroundStyle(.cyan)
+                    .font(.headline).foregroundStyle(PrepEdPalette.ice)
                 Text(question.stem)
-                    .font(.title3.weight(.medium)).foregroundStyle(.white)
+                    .font(.title3.weight(.medium)).foregroundStyle(PrepEdPalette.primary)
                     .fixedSize(horizontal: false, vertical: true)
                 if let errorMessage {
                     Text(errorMessage).font(.footnote).foregroundStyle(.orange)
@@ -304,11 +304,11 @@ struct StudySessionView: View {
                             }
                         }
                         .font(.body)
-                        .foregroundStyle(.white)
+                        .foregroundStyle(PrepEdPalette.primary)
                         .padding(13)
                         .frame(maxWidth: .infinity, alignment: .leading)
-                        .background(Color.white.opacity(selectedAnswer == option.optionID ? 0.14 : 0.06), in: RoundedRectangle(cornerRadius: 12))
-                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.optionID ? Color.cyan : Color.clear, lineWidth: 1))
+                        .background(PrepEdPalette.surface.opacity(selectedAnswer == option.optionID ? 1 : 0.72), in: RoundedRectangle(cornerRadius: 12))
+                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.optionID ? ColorPrepEdPalette.ice : Color.clear, lineWidth: 1))
                     }
                     .accessibilityLabel("Option \(option.label): \(option.text)")
                     .accessibilityAddTraits(selectedAnswer == option.optionID ? .isSelected : [])
@@ -323,7 +323,7 @@ struct StudySessionView: View {
                 } else {
                     Button("Submit answer") { submit(question) }
                         .buttonStyle(.borderedProminent)
-                        .tint(.cyan)
+                        .tint(PrepEdPalette.ice)
                         .disabled(selectedAnswer == nil)
                 }
 
@@ -332,12 +332,12 @@ struct StudySessionView: View {
                         advance()
                     }
                     .buttonStyle(.borderedProminent)
-                    .tint(.cyan)
+                    .tint(PrepEdPalette.ice)
                 }
                 if mode == .mockExam && currentIndex > 0 {
                     Button("Previous question") { previousMockQuestion() }
                         .buttonStyle(.bordered)
-                        .tint(.cyan)
+                        .tint(PrepEdPalette.ice)
                 }
                 if mode == .mockExam, answers[question.id] != nil {
                     Button("Clear response") {
@@ -352,7 +352,7 @@ struct StudySessionView: View {
                 if mode == .mockExam && !submitted {
                     Button("Skip question") { advance() }
                         .buttonStyle(.bordered)
-                        .tint(.cyan)
+                        .tint(PrepEdPalette.ice)
                     Text("You can leave an item unanswered and continue. Unanswered scored items receive no credit and are reported separately; simulated pretest items are excluded from scoring.")
                         .font(.caption).foregroundStyle(.secondary)
                 }
@@ -368,7 +368,7 @@ struct StudySessionView: View {
             .filter { $0.value.attempts > 0 }
             .min { $0.value.accuracy < $1.value.accuracy }
         return VStack(alignment: .leading, spacing: 12) {
-            Text("YOUR PROGRESS").font(.caption.bold()).tracking(1).foregroundStyle(.cyan)
+            Text("YOUR PROGRESS").font(.caption.bold()).tracking(1).foregroundStyle(PrepEdPalette.ice)
             HStack(spacing: 0) {
                 progressMetric("Attempts", value: "\(attempts.count)")
                 Spacer()
@@ -396,7 +396,7 @@ struct StudySessionView: View {
                                         HStack(alignment: .top) {
                                             VStack(alignment: .leading, spacing: 2) {
                                                 Text(sourceQuestions.first(where: { $0.id == attempt.questionId })?.title ?? attempt.questionId)
-                                                    .font(.caption.weight(.medium)).foregroundStyle(.white)
+                                                    .font(.caption.weight(.medium)).foregroundStyle(PrepEdPalette.primary)
                                                 Text(attempt.questionId).font(.caption2).foregroundStyle(.secondary)
                                             }
                                             Spacer()
@@ -408,7 +408,7 @@ struct StudySessionView: View {
                             } label: {
                                 VStack(alignment: .leading, spacing: 3) {
                                     HStack {
-                                        Text(record.mode).font(.subheadline.weight(.semibold)).foregroundStyle(.white)
+                                        Text(record.mode).font(.subheadline.weight(.semibold)).foregroundStyle(PrepEdPalette.primary)
                                         Spacer()
                                         Text(String(record.completedAt.prefix(10))).font(.caption).foregroundStyle(.secondary)
                                     }
@@ -428,7 +428,7 @@ struct StudySessionView: View {
                     }
                     .padding(.top, 8)
                 }
-                .tint(.cyan)
+                .tint(PrepEdPalette.ice)
             }
             HStack {
                 if !incorrectIDs.isEmpty {
@@ -442,12 +442,12 @@ struct StudySessionView: View {
             }
         }
         .padding(14)
-        .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
+        .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 12))
     }
 
     private func progressMetric(_ title: String, value: String) -> some View {
         VStack(alignment: .leading, spacing: 3) {
-            Text(value).font(.headline.monospacedDigit()).foregroundStyle(.white)
+            Text(value).font(.headline.monospacedDigit()).foregroundStyle(PrepEdPalette.primary)
             Text(title).font(.caption2).foregroundStyle(.secondary)
         }
     }
@@ -504,8 +504,8 @@ struct StudySessionView: View {
     }
 
     private func optionFill(_ optionID: String, question: PrepQuestion, mode: StudyMode) -> Color {
-        if mode == .mockExam { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
-        guard submitted else { return selectedAnswer == optionID ? .cyan : .gray.opacity(0.35) }
+        if mode == .mockExam { return selectedAnswer == optionID ? PrepEdPalette.ice : .gray.opacity(0.35) }
+        guard submitted else { return selectedAnswer == optionID ? PrepEdPalette.ice : .gray.opacity(0.35) }
         if optionID == question.correctOptionID { return .green }
         if optionID == selectedAnswer { return .orange }
         return .gray.opacity(0.35)
@@ -518,22 +518,22 @@ struct StudySessionView: View {
                 .font(.headline)
                 .foregroundStyle(selectedAnswer == question.correctOptionID ? .green : .orange)
             Text(question.rationale.correctAnswer)
-                .foregroundStyle(.white)
+                .foregroundStyle(PrepEdPalette.primary)
             ForEach(question.rationale.distractors, id: \.optionID) { item in
                 VStack(alignment: .leading, spacing: 3) {
-                    Text("Option \(displayLabel(for: item.optionID, question: question))").font(.caption.bold()).foregroundStyle(.cyan)
+                    Text("Option \(displayLabel(for: item.optionID, question: question))").font(.caption.bold()).foregroundStyle(PrepEdPalette.ice)
                     Text(item.explanation).font(.subheadline).foregroundStyle(.secondary)
                 }
             }
             if !question.clinicalPearl.isEmpty {
                 VStack(alignment: .leading, spacing: 4) {
-                    Text("CLINICAL PEARL").font(.caption.bold()).tracking(1).foregroundStyle(.cyan)
-                    Text(question.clinicalPearl).foregroundStyle(.white)
+                    Text("CLINICAL PEARL").font(.caption.bold()).tracking(1).foregroundStyle(PrepEdPalette.ice)
+                    Text(question.clinicalPearl).foregroundStyle(PrepEdPalette.primary)
                 }
             }
             if !question.references.isEmpty {
                 VStack(alignment: .leading, spacing: 6) {
-                    Text("REFERENCES").font(.caption.bold()).tracking(1).foregroundStyle(.cyan)
+                    Text("REFERENCES").font(.caption.bold()).tracking(1).foregroundStyle(PrepEdPalette.ice)
                     ForEach(Array(question.references.enumerated()), id: \.offset) { _, reference in
                         if let url = reference.url {
                             Link(reference.title, destination: url).font(.footnote)
@@ -546,7 +546,7 @@ struct StudySessionView: View {
         }
         .padding(15)
         .frame(maxWidth: .infinity, alignment: .leading)
-        .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 14))
+        .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 14))
     }
 
     private var completionView: some View {
@@ -554,7 +554,7 @@ struct StudySessionView: View {
             if selectedMode == .mockExam && mockReviewMode {
                 ScrollView {
                     VStack(alignment: .leading, spacing: 16) {
-                        Text("Mock exam review").font(.title.bold()).foregroundStyle(.white)
+                        Text("Mock exam review").font(.title.bold()).foregroundStyle(PrepEdPalette.primary)
                         if hasSimulatedPretest {
                             Text("Simulated practice items are not actual board pretest items.")
                                 .font(.footnote).foregroundStyle(.secondary)
@@ -562,22 +562,22 @@ struct StudySessionView: View {
                         ForEach(Array(questions.enumerated()), id: \.element.id) { index, question in
                             VStack(alignment: .leading, spacing: 9) {
                                 Text("Question \(index + 1): \(question.title)")
-                                    .font(.headline).foregroundStyle(.cyan)
-                                Text(question.stem).foregroundStyle(.white)
+                                    .font(.headline).foregroundStyle(PrepEdPalette.ice)
+                                Text(question.stem).foregroundStyle(PrepEdPalette.primary)
                                 Text("\(scoredQuestionIDs.contains(question.id) ? "Scored item" : "Simulated pretest item")")
-                                    .font(.caption.bold()).foregroundStyle(.cyan)
+                                    .font(.caption.bold()).foregroundStyle(PrepEdPalette.ice)
                                 Text("Your answer: \(answers[question.id].map { displayLabel(for: $0, question: question) } ?? "Unanswered")")
                                     .font(.subheadline).foregroundStyle(.secondary)
                                 Text("Correct answer: \(displayLabel(for: question.correctOptionID, question: question))")
                                     .font(.subheadline.bold()).foregroundStyle(.green)
-                                Text(question.rationale.correctAnswer).foregroundStyle(.white)
+                                Text(question.rationale.correctAnswer).foregroundStyle(PrepEdPalette.primary)
                                 ForEach(question.rationale.distractors, id: \.optionID) { item in
                                     Text("Option \(displayLabel(for: item.optionID, question: question)): \(item.explanation)")
                                         .font(.footnote).foregroundStyle(.secondary)
                                 }
                                 if !question.clinicalPearl.isEmpty {
                                     Text("Clinical pearl: \(question.clinicalPearl)")
-                                        .font(.footnote).foregroundStyle(.white)
+                                        .font(.footnote).foregroundStyle(PrepEdPalette.primary)
                                 }
                                 ForEach(Array(question.references.enumerated()), id: \.offset) { _, reference in
                                     if let url = reference.url {
@@ -589,17 +589,17 @@ struct StudySessionView: View {
                             }
                             .padding(14)
                             .frame(maxWidth: .infinity, alignment: .leading)
-                            .background(Color.white.opacity(0.06), in: RoundedRectangle(cornerRadius: 12))
+                            .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 12))
                         }
                         Button("Return to study modes") { resetSession() }
-                            .buttonStyle(.borderedProminent).tint(.cyan)
+                            .buttonStyle(.borderedProminent).tint(PrepEdPalette.ice)
                     }
                     .padding(20)
                 }
             } else {
                 VStack(spacing: 14) {
                     Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
-                    Text("Session complete").font(.title.bold()).foregroundStyle(.white)
+                    Text("Session complete").font(.title.bold()).foregroundStyle(PrepEdPalette.primary)
                     if selectedMode == .mockExam {
                         Text("\(mockExamScore.correct) correct · \(mockExamScore.incorrect) incorrect · \(mockExamScore.unanswered) unanswered · \(mockExamScore.percent)%")
                             .foregroundStyle(.secondary)
@@ -618,10 +618,10 @@ struct StudySessionView: View {
                             mockReviewMode = true
                             persistActiveSession()
                         }
-                            .buttonStyle(.borderedProminent).tint(.cyan)
+                            .buttonStyle(.borderedProminent).tint(PrepEdPalette.ice)
                     }
                     Button("Return to study modes") { resetSession() }
-                        .buttonStyle(.bordered).tint(.cyan)
+                        .buttonStyle(.bordered).tint(PrepEdPalette.ice)
                 }
                 .frame(maxWidth: .infinity, maxHeight: .infinity)
                 .padding(24)

@@ -7,9 +7,18 @@ struct AccountView: View {
     @State private var password = ""
     @State private var creatingAccount = false
     @State private var message: String?
+    @AppStorage("preped.appearance") private var appearance = "system"
 
     var body: some View {
         Form {
+            Section("Appearance") {
+                Picker("Color scheme", selection: $appearance) {
+                    Text("System").tag("system")
+                    Text("Light").tag("light")
+                    Text("Dark").tag("dark")
+                }
+                .accessibilityHint("Choose whether PrepEd follows the device appearance or uses light or dark mode.")
+            }
             if let signedIn = account.account {
                 Section("Account") {
                     LabeledContent("Username", value: signedIn.username)

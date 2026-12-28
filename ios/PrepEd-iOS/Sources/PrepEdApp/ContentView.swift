@@ -1,11 +1,24 @@
 import SwiftUI
 import PrepEdCore
 
-private enum PrepEdPalette {
-    static let background = Color(red: 0.055, green: 0.075, blue: 0.095)
-    static let surface = Color(red: 0.105, green: 0.135, blue: 0.165)
-    static let ice = Color(red: 0.42, green: 0.78, blue: 0.94)
-    static let muted = Color(red: 0.66, green: 0.72, blue: 0.77)
+enum PrepEdPalette {
+    #if os(iOS)
+    static let background = Color(uiColor: .systemBackground)
+    static let surface = Color(uiColor: .secondarySystemBackground)
+    static let primary = Color(uiColor: .label)
+    static let muted = Color(uiColor: .secondaryLabel)
+    static let ice = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.42, green: 0.78, blue: 0.94, alpha: 1)
+            : UIColor(red: 0.04, green: 0.35, blue: 0.52, alpha: 1)
+    })
+    #elseif os(macOS)
+    static let background = Color(nsColor: .windowBackgroundColor)
+    static let surface = Color(nsColor: .controlBackgroundColor)
+    static let primary = Color.primary
+    static let muted = Color.secondary
+    static let ice = Color.accentColor
+    #endif
 }
 
 struct ContentView: View {
@@ -54,7 +67,7 @@ struct ContentView: View {
             HStack {
                 Text("PrepEd")
                     .font(.system(size: 34, weight: .bold, design: .rounded))
-                    .foregroundStyle(.white)
+                    .foregroundStyle(PrepEdPalette.primary)
                 Spacer()
                 Button {
                     showingAccount = true
@@ -72,7 +85,7 @@ struct ContentView: View {
 
             Text("Prepare with purpose.")
                 .font(.title3.weight(.semibold))
-                .foregroundStyle(.white)
+                .foregroundStyle(PrepEdPalette.primary)
 
             Text("Choose a certification to continue your study plan.")
                 .font(.subheadline)
@@ -102,7 +115,7 @@ private struct CertificationCard: View {
                 VStack(alignment: .leading, spacing: 5) {
                     Text(certification.shortName)
                         .font(.headline)
-                        .foregroundStyle(.white)
+                        .foregroundStyle(PrepEdPalette.primary)
                     Text(certification.name)
                         .font(.caption)
                         .foregroundStyle(PrepEdPalette.muted)
@@ -155,7 +168,7 @@ private struct CertificationOverview: View {
         VStack(alignment: .leading, spacing: 18) {
             Text(certification.shortName)
                 .font(.largeTitle.bold())
-                .foregroundStyle(.white)
+                .foregroundStyle(PrepEdPalette.primary)
             Text(certification.name)
                 .font(.headline)
                 .foregroundStyle(PrepEdPalette.muted)
@@ -202,7 +215,7 @@ private struct CertificationOverview: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(PrepEdPalette.background.ignoresSafeArea())
         #if os(iOS)
-        .toolbarColorScheme(.dark, for: .navigationBar)
+        
         #endif
     }
 
