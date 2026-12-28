@@ -12246,6 +12246,26 @@
       "current_source_full_recommendation_review_required": 1,
       "current_source_claim_alignment_review_required": 21,
       "replace_with_primary_authority_for_clinical_claims": 2
+    },
+    "latest_link_check": {
+      "run_id": 52239050482,
+      "head_sha": "8e983f9f796307fa33cce44e1f25f1c6d9b5ff35",
+      "checked_at": "2026-12-28T06:24:30Z",
+      "unique_urls": 631,
+      "reachable_http_2xx": 485,
+      "access_restricted_401_403_407": 142,
+      "network_error": 3,
+      "http_5xx": 0,
+      "http_405": 1,
+      "network_error_urls": [
+        "https://ncea.acl.gov/",
+        "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/",
+        "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/"
+      ],
+      "http_405_urls": [
+        "https://www.nia.nih.gov/health/advance-care-planning-advance-directives-health-care"
+      ],
+      "note": "NCEA and both ASRM pages independently confirmed live via publisher search. NIA page independently confirmed current by publisher search but automated scanner receives human-verification HTTP 405. USPSTF prostate-screening URL now returns successfully. Transport failures are not treated as dead-source evidence."
     }
   },
   "unique_citation_string_count": 723,

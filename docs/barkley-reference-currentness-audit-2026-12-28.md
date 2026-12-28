@@ -442,3 +442,10 @@ Five previously pending AAOS source records were verified against the AAOS clini
 ## Current automated link scan — run #52239050482
 
 The 631-URL scan completed with **485 HTTP 2xx, 142 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405**. The network errors were NCEA and the two ASRM pages; official publisher search independently confirmed all three are live. The NIA canonical advance-care-planning page is manually confirmed by the publisher's search result but continues to return HTTP 405 to the automated scanner's request. Treat this as a publisher-side bot/human-verification restriction, not as a dead link. The USPSTF prostate-screening URL now resolves. The access-restricted and network-error classes are not evidence that a source is dead.
+
+
+## Final superseding source checkpoint — 2026-12-28
+
+After the five AAOS source-status updates, the reconciled source register has **631 records (626 directly cited URLs plus five supplemental records)**. Current dispositions: **190 current; 19 currency-review-required; 58 claim-alignment-review-required; 21 current-source/claim-alignment-review-required; two access-restricted; one publisher-status hold; one partial-claim/full-text review; one full-recommendation review; two primary-authority replacements; and 336 pending**. This is 295 non-pending records, but those dispositions do not constitute clinical approval.
+
+The latest completed 631-URL scan is [run #52239050482](https://github.com/RancorHunter/PrepEd/actions/runs/52239050482): **485 HTTP 2xx, 142 access-restricted, three network errors, zero HTTP 5xx, and one HTTP 405**. NCEA and both ASRM pages were independently confirmed live by publisher search despite scanner network errors. The NIA canonical page is confirmed current by NIA's publisher search result but returns human-verification HTTP 405 to automated requests. The USPSTF prostate-screening URL now resolves. The URL set is unchanged by subsequent disposition-only register updates.
