@@ -104,3 +104,17 @@ Issuing a recovery code previously created a temporary password-verification Aut
 - The live `username-register` version 2 function was inspected read-only. It enforces the registration rate-limit RPC and password length/byte limits, but does not run the HIBP range check. The source-branch helper must not be described as a production mitigation until a separately authorized deployment and verification.
 - Supabase Security Advisor currently returns one warning: built-in leaked-password protection disabled. Supabase documentation says the feature is available on Pro and above. This project is on the Free plan; do not upgrade or create paid resources without explicit approval.
 - No production schema, Auth setting, Edge Function, or user account was changed during this inspection. No user progress payload or credential was read.
+
+
+## Native refresh-token and account-switch race hardening — 2026-12-28
+
+The native `AccountService` now coalesces simultaneous expired-session refresh requests into one in-flight refresh operation. This prevents concurrent API calls from redeeming the same rotating refresh token and invalidating one another. A monotonically increasing auth generation plus refresh-token identity checks prevent a refresh response that returns after sign-out, account deletion, or successful account replacement from restoring stale credentials into Keychain or the active account state. Transport failures leave the stored session available for a later retry; definitive refresh rejection clears the session. One-time recovery codes are cleared when a new sign-in starts and on sign-out.
+
+Implementation commits: `9a8bce71d18df0be49dc2762bbcbdec2b63d50b3` and `c15fa6c221e27a47956ef4e4acee014a03066aba`. These source changes are awaiting the current-head CI run; the coalescing and stale-response behavior has not yet received dedicated automated URLSession failure-injection coverage or staging acceptance.
+
+## Interrupted-network and offline recovery evidence
+
+- Content downloads have a dedicated URLProtocol test proving that a previously cached FNP bank remains loadable after the transport becomes unavailable. Multi-file CMC/Barkley content is cached per asset, so successfully downloaded batches remain independently reusable after a partial outage.
+- Study attempts, bookmarks, exam history, and active-session snapshots are persisted locally before cloud synchronization. Sync failures surface a pending-sync message; the scene-active lifecycle reissues the local progress, bookmark, and history snapshots when the app returns to the foreground.
+- Active-session snapshots are keyed by account and certification and are validated against the current account, certification, available question IDs, and answer-option IDs before restoration. Invalid or stale snapshots are discarded rather than restored into a different account or changed source bank.
+- Existing coverage includes content-cache offline fallback and account/certification storage-key isolation. Dedicated app-level transport interruption/reconnect and active-session snapshot restart tests remain outstanding; these require the Apple-platform app test harness and simulator execution.
