@@ -29,7 +29,7 @@ PrepEd is an independent educational product. It is not affiliated with, sponsor
 
 **Keywords draft:** nursing,certification,FNP,CCRN,CMC,study,practice,exam prep
 
-**Support URL:** REQUIRED — provide and publish a maintained support page before submission.  
+**Support URL:** REQUIRED — publish the reviewed standalone [SUPPORT-PAGE-DRAFT.md](SUPPORT-PAGE-DRAFT.md) at a stable public HTTPS URL before submission.  
 **Privacy Policy URL:** REQUIRED — publish the reviewed standalone draft in [PRIVACY-POLICY-DRAFT.md](PRIVACY-POLICY-DRAFT.md) at a stable public HTTPS URL before submission.  
 **Marketing URL:** optional; do not invent one.  
 **Screenshots:** REQUIRED — capture genuine current app screens from the approved build; do not create mock functionality or imply unavailable features.  
