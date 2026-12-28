@@ -6,6 +6,11 @@ on:
       - feat/preped-ios-native-foundation
     paths:
       - "ios/PrepEd-iOS/**"
+      - "supabase/**"
+      - "js/auth.js"
+      - "fnp.html"
+      - "tests/sql/**"
+      - "scripts/test-atomic-progress-sync.sh"
       - ".github/workflows/ios-core.yml"
   pull_request:
     paths:
@@ -25,6 +30,18 @@ jobs:
   core-tests:
     name: Swift core tests and content audit
     runs-on: ubuntu-24.04
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
     defaults:
       run:
         working-directory: ios/PrepEd-iOS
@@ -41,6 +58,25 @@ jobs:
         run: swift package dump-package
       - name: Audit complete source-bank inventory and mappings
         run: python3 scripts/content_inventory.py
+      - name: Check browser authentication module syntax
+        working-directory: ${{ github.workspace }}
+        run: node --input-type=module --check < js/auth.js
+      - name: Set up Deno for Supabase Edge Function checks
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Type-check Supabase account Edge Functions
+        working-directory: ${{ github.workspace }}
+        run: |
+          deno check --no-lock supabase/functions/username-register/index.ts
+          deno check --no-lock supabase/functions/recover-account/index.ts
+          deno check --no-lock supabase/functions/issue-recovery-code/index.ts
+          deno check --no-lock supabase/functions/delete-account/index.ts
+      - name: Test atomic progress merge and concurrent writers on PostgreSQL 17
+        working-directory: ${{ github.workspace }}
+        env:
+          PGPASSWORD: postgres
+        run: bash scripts/test-atomic-progress-sync.sh
       - name: Run core unit tests
         run: swift test
 
