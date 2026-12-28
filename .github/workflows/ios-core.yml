@@ -98,7 +98,7 @@ jobs:
       - name: Set up Supabase CLI
         uses: supabase/setup-cli@v1
         with:
-          version: latest
+          version: "3.8.0"
       - name: Start local Supabase and apply migrations
         run: |
           supabase start -x studio,logflare,vector
@@ -183,7 +183,11 @@ jobs:
             sleep 3
             xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-$appearance.png"
           done
-          sips -g pixelWidth -g pixelHeight Resources/AppIcon.png
+          width="$(sips -g pixelWidth Resources/AppIcon.png | awk '/pixelWidth/ {print $2}')"
+          height="$(sips -g pixelHeight Resources/AppIcon.png | awk '/pixelHeight/ {print $2}')"
+          test "$width" = "1024"
+          test "$height" = "1024"
+          echo "Verified App Store icon: ${width}x${height}"
       - name: Upload iOS Simulator and App Store asset review artifacts
         if: always()
         uses: actions/upload-artifact@v4
