@@ -21,11 +21,11 @@ async function request(path, body, token) {
   const payload = await response.json().catch(() => ({}));
   return { response, payload };
 }
-async function signIn(password) {
+async function signIn(accountUsername, password) {
   const response = await fetch(base + "/auth/v1/token?grant_type=password", {
     method: "POST",
     headers,
-    body: JSON.stringify({ email: username + "@users.preped.invalid", password })
+    body: JSON.stringify({ email: accountUsername + "@users.preped.invalid", password })
   });
   const payload = await response.json().catch(() => ({}));
   assert.equal(response.status, 200, "Auth sign-in failed: " + (payload.msg || payload.message || response.status));
@@ -36,7 +36,7 @@ const registration = await request("/functions/v1/username-register", { username
 assert.equal(registration.response.status, 201, "Registration failed: " + (registration.payload.error || registration.response.status));
 const firstRecoveryCode = registration.payload.recoveryCode;
 assert.match(firstRecoveryCode, /^[A-Za-z0-9_-]{32}$/, "Registration did not return a valid one-time recovery code.");
-const createdSession = await signIn(initialPassword);
+const createdSession = await signIn(username, initialPassword);
 
 const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, createdSession.access_token);
 assert.equal(issue.response.status, 200, "Recovery-code issuance failed: " + (issue.payload.error || issue.response.status));
@@ -68,16 +68,69 @@ const oldPasswordAttempt = await fetch(base + "/auth/v1/token?grant_type=passwor
   method: "POST", headers, body: JSON.stringify({ email: username + "@users.preped.invalid", password: initialPassword })
 });
 assert.notEqual(oldPasswordAttempt.status, 200, "Old password remained valid after reset.");
-const resetSession = await signIn(resetPassword);
+const resetSession = await signIn(username, resetPassword);
 const userId = resetSession.user.id;
+const progressKey = "preped:fnp:v1:progress:aanpcb-fnp-c";
 
-const progress = await fetch(base + "/rest/v1/rpc/merge_user_progress", {
-  method: "POST",
-  headers: { ...headers, Authorization: "Bearer " + resetSession.access_token },
-  body: JSON.stringify({ p_incoming: { "preped:fnp:v1:progress:aanpcb-fnp-c": { attempts: [] } } })
+async function mergeProgress(accessToken, incoming) {
+  const response = await fetch(base + "/rest/v1/rpc/merge_user_progress", {
+    method: "POST",
+    headers: { ...headers, Authorization: "Bearer " + accessToken },
+    body: JSON.stringify({ p_incoming: incoming })
+  });
+  const details = response.status === 200 ? "" : await response.clone().text();
+  assert.equal(response.status, 200, "Progress merge failed: " + details);
+}
+
+async function readProgress(accessToken, targetUserId) {
+  const response = await fetch(
+    base + "/rest/v1/user_progress?user_id=eq." + targetUserId + "&select=user_id,payload",
+    { headers: { ...headers, Authorization: "Bearer " + accessToken } }
+  );
+  assert.equal(response.status, 200, "Progress read failed: " + await response.clone().text());
+  return response.json();
+}
+
+// Two independent sign-in sessions for one account simulate two devices. Both
+// write concurrently to the same certification key; the row-locked RPC must
+// preserve both attempts regardless of commit order.
+const secondDeviceSession = await signIn(username, resetPassword);
+await Promise.all([
+  mergeProgress(resetSession.access_token, {
+    [progressKey]: { attempts: [{ questionId: "SYNC-DEVICE-A", attemptedAt: "2026-12-28T03:30:00.000Z", selectedOptionId: "A" }] }
+  }),
+  mergeProgress(secondDeviceSession.access_token, {
+    [progressKey]: { attempts: [{ questionId: "SYNC-DEVICE-B", attemptedAt: "2026-12-28T03:30:01.000Z", selectedOptionId: "B" }] }
+  })
+]);
+const mergedProgress = await readProgress(resetSession.access_token, userId);
+assert.equal(mergedProgress.length, 1, "The first account did not receive its own progress row.");
+const mergedAttempts = mergedProgress[0].payload[progressKey].attempts;
+assert.deepEqual(
+  mergedAttempts.map(item => item.questionId).sort(),
+  ["SYNC-DEVICE-A", "SYNC-DEVICE-B"],
+  "Concurrent device writes did not preserve both question attempts."
+);
+
+// A second account uses the same local-storage key name but must have a
+// completely separate cloud row. Cross-account reads must be filtered by RLS.
+const secondUsername = "ci" + random().slice(0, 18);
+const secondPassword = "Other!" + random() + "Cc7";
+const secondRegistration = await request("/functions/v1/username-register", { username: secondUsername, password: secondPassword });
+assert.equal(secondRegistration.response.status, 201, "Second-account registration failed: " + (secondRegistration.payload.error || secondRegistration.response.status));
+const secondSession = await signIn(secondUsername, secondPassword);
+const secondUserId = secondSession.user.id;
+await mergeProgress(secondSession.access_token, {
+  [progressKey]: { attempts: [{ questionId: "ACCOUNT-TWO-ONLY", attemptedAt: "2026-12-28T03:31:00.000Z", selectedOptionId: "C" }] }
 });
-const progressError = progress.status === 200 ? "" : await progress.clone().text();
-assert.equal(progress.status, 200, "Could not create test progress before account deletion: " + progressError);
+const crossAccountRead = await readProgress(secondSession.access_token, userId);
+assert.deepEqual(crossAccountRead, [], "RLS exposed the first account's progress to the second account.");
+const secondOwnProgress = await readProgress(secondSession.access_token, secondUserId);
+assert.equal(secondOwnProgress.length, 1, "The second account's progress was not isolated in its own row.");
+assert.deepEqual(
+  secondOwnProgress[0].payload[progressKey].attempts.map(item => item.questionId),
+  ["ACCOUNT-TWO-ONLY"]
+);
 
 const wrongDelete = await request("/functions/v1/delete-account", { password: initialPassword }, resetSession.access_token);
 assert.equal(wrongDelete.response.status, 401, "Account deletion accepted an incorrect current password.");
@@ -97,4 +150,15 @@ const remainingProgress = await fetch(base + "/rest/v1/user_progress?user_id=eq.
 assert.equal(remainingProgress.status, 200);
 assert.deepEqual(await remainingProgress.json(), [], "Cloud progress did not cascade after account deletion.");
 
-console.log("Local Supabase Auth integration passed: registration, recovery-code rotation, one-time reset, password change, reauthentication, account deletion, and progress cascade.");
+const secondAdminUser = await fetch(base + "/auth/v1/admin/users/" + secondUserId, {
+  headers: { apikey: serviceKey, Authorization: "Bearer " + serviceKey }
+});
+assert.equal(secondAdminUser.status, 200, "Deleting the first account affected the second account.");
+const secondRemainingProgress = await fetch(base + "/rest/v1/user_progress?user_id=eq." + secondUserId + "&select=user_id,payload", {
+  headers: { apikey: serviceKey, Authorization: "Bearer " + serviceKey }
+});
+assert.equal(secondRemainingProgress.status, 200);
+const secondRows = await secondRemainingProgress.json();
+assert.equal(secondRows.length, 1, "Deleting the first account affected the second account's progress.");
+
+console.log("Local Supabase Auth integration passed: registration, recovery-code rotation, one-time reset, password change, two-device concurrent sync, cross-account RLS isolation, reauthentication, account deletion, and per-account progress cascade.");
