@@ -8,13 +8,13 @@
 
 - Project status: `ACTIVE_HEALTHY`; PostgreSQL 17.
 - `public.user_progress` has RLS enabled and owner-scoped SELECT/INSERT/UPDATE policies based on `auth.uid() = user_id`.
-- The `user_progress.user_id` foreign key cascades on Auth-user deletion.
+- The `user_progress.user_id` foreign key is verified as `ON DELETE CASCADE` (`pg_constraint.confdeltype = 'c'`). The live RLS policies are owner-scoped for SELECT, INSERT, and UPDATE; UPDATE has both `USING` and `WITH CHECK` predicates. The live table currently contains one row; no row contents were read.
 - Production migration history contains only:
   - `20261222225951_prepped_user_progress_rls`
   - `20261222230011_restrict_progress_table_grants`
   - `20261225055558_registration_rate_limit`
-- Production Edge Function inventory contains only `username-register` version 2 (`verify_jwt=false`). Production does **not** yet have `merge_user_progress`, `issue-recovery-code`, `recover-account`, or `delete-account`.
-- Supabase Security Advisor reports auth_leaked_password_protection as a warning. The native setting is disabled on the Free plan; registration and recovery use a custom HIBP Pwned Passwords range check that sends only the first five SHA-1 hash characters.
+- Production Edge Function inventory contains only `username-register` version 2 (`verify_jwt=false`). Its deployed source validates username/password length and registration rate limits, but has no breached-password check. Production does **not** yet have `merge_user_progress`, `issue-recovery-code`, `recover-account`, or `delete-account`.
+- Supabase Security Advisor reports `auth_leaked_password_protection` as a warning. The native setting is disabled; Supabase's current docs state this control is Pro plan and above. The deployed production `username-register` v2 source was inspected and **does not** perform the custom HaveIBeenPwned range check. The HIBP range helper exists only in the development branch and has not been deployed.
 - No production schema, Auth setting, Edge Function, or user record was changed in this work.
 
 ## Source-branch implementation — not production deployed
@@ -29,7 +29,7 @@ The development branch now contains `public.merge_user_progress(jsonb)`:
 - It enforces a 1 MiB payload limit and uses security-invoker execution with the authenticated role.
 - Browser and native source clients call the RPC instead of treating client-side read/merge/upsert as the final write.
 
-The latest completed core job for app/content commit `a388f9a879f8c3d594ca959471546cd7d493f03d` passed in workflow run [#52216783017](https://github.com/RancorHunter/PrepEd/actions/runs/52216783017). It passed all 77 Swift tests, the complete content inventory, Deno Edge Function type checks, and PostgreSQL 17 atomic-merge/concurrency/RLS/recovery-code tests. The same run's local Supabase Auth lifecycle job also passed.
+The core job in workflow [#52239050482](https://github.com/RancorHunter/PrepEd/actions/runs/52239050482) passed on commit `8e983f9f796307fa33cce44e1f25f1c6d9b5ff35`: Swift core tests, complete source inventory, Deno Edge Function type checks, and PostgreSQL 17 atomic-merge/concurrency/RLS tests. Its local Supabase Auth integration job also passed, including two concurrent device sessions, cross-account RLS isolation, recovery-code rotation/reset, account deletion, and per-account progress cascade. The source head has since advanced with content/audit-only corrections; the current-head run is tracked separately. The native iOS Simulator job remains queued/in progress and has not produced acceptance evidence.
 
 **Remaining gate:** the migration has not been applied to a staging or production database. Production migration/function deployment and rollout remain blocked pending explicit approval. The new client must not be released against production before the migration and matching Edge Functions are deployed.
 
@@ -77,7 +77,7 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 4. Obtain controlled real-account acceptance using dedicated test accounts; do not use production users or personal progress.
 5. Re-run Supabase Security Advisor. The leaked-password warning remains until the plan supports and the setting is enabled; the Free-plan application-level check is only a mitigation.
 
-**Current disposition:** source implementation, all 77 Swift tests, PostgreSQL concurrency/RLS tests, and the local Supabase Auth lifecycle have passed CI. Production/staging deployment and controlled account acceptance remain unapproved and incomplete. Native leaked-password protection remains unavailable on the current Free plan. The custom registration/recovery HIBP screening is now shared and has dedicated fail-closed/k-anonymity unit tests; current-head CI and staging acceptance are pending.
+**Current disposition:** source implementation, all 77 Swift tests, PostgreSQL concurrency/RLS tests, and the local Supabase Auth lifecycle have passed CI. Production/staging deployment and controlled account acceptance remain unapproved and incomplete. Native leaked-password protection remains unavailable on the current Free plan. The custom registration/recovery HIBP screening is now shared in the development branch and has dedicated fail-closed/k-anonymity unit tests. It is not deployed to production.
 
 ### Recovery failure-path hardening (2026-12-28)
 
@@ -94,3 +94,13 @@ The local Supabase Auth integration script now signs into the same synthetic acc
 Registration and password recovery use a shared Pwned Passwords range helper. It sends only the first five SHA-1 hash characters with the Add-Padding header; the full password and digest are never transmitted. The helper fails closed for non-success responses, malformed/empty responses, and network failures. Dedicated Deno unit tests now cover compromised-password detection, zero-count suffixes, prefix-only requests, padding, malformed responses, and service failures. The native Supabase leaked-password setting remains disabled because it is not available on the current Free plan; the custom check is the no-upgrade mitigation for new and recovered passwords, not a retroactive scan of existing accounts.
 
 Issuing a recovery code previously created a temporary password-verification Auth session without explicitly revoking it. The source implementation now calls the Admin sign-out API with local scope for that temporary session, preserving the caller's existing device session. The local account-flow integration test verifies the original access token remains valid after recovery-code issuance. These changes await current-head CI and staging acceptance.
+
+
+## Additional live-project verification — 2026-12-28
+
+- Supabase organization project listing contains only the single PrepEd project; **no isolated staging project exists**. A separate staging deployment therefore cannot be performed without creating another project or branch, which may incur charges. No project/branch was created.
+- Production migration history contains exactly the three migrations listed above. The development migration `20261228020000_atomic_progress_and_recovery` is not applied to production.
+- The live `public.user_progress` table has RLS enabled, with owner-matched SELECT/INSERT/UPDATE policies; UPDATE includes both ownership `USING` and `WITH CHECK`. The foreign key to `auth.users` is `ON DELETE CASCADE`. The live merge RPC is absent.
+- The live `username-register` version 2 function was inspected read-only. It enforces the registration rate-limit RPC and password length/byte limits, but does not run the HIBP range check. The source-branch helper must not be described as a production mitigation until a separately authorized deployment and verification.
+- Supabase Security Advisor currently returns one warning: built-in leaked-password protection disabled. Supabase documentation says the feature is available on Pro and above. This project is on the Free plan; do not upgrade or create paid resources without explicit approval.
+- No production schema, Auth setting, Edge Function, or user account was changed during this inspection. No user progress payload or credential was read.

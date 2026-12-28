@@ -391,3 +391,12 @@ BARKLEY-0123's superseded AUA 2023 BPH citation was replaced with the official 2
 **Current exact source inventory:** 553 questions, 766 reference instances, 720 unique citation strings, 628 directly cited URLs plus five supplemental records (633 total). Dispositions: 189 current, 20 currency-review-required, 58 claim-alignment-review-required, 30 current-source/claim-alignment-review-required, two access-restricted, one publisher-status hold, one partial-claim/full-text review, one full-recommendation review, two primary-authority replacements, and 329 pending. Full-bank citation reconciliation passes with no missing/extra variants.
 
 The current 633-URL scan including the updated AUA BPH URL is queued in [#52239896612](https://github.com/RancorHunter/PrepEd/actions/runs/52239896612). Prior 633-URL scan [#52239601573](https://github.com/RancorHunter/PrepEd/actions/runs/52239601573) recorded 487 HTTP 2xx, 142 access-restricted, three publisher-confirmed-live network errors, zero HTTP 5xx, and one NIA human-verification HTTP 405.
+
+
+### Live Supabase release-gate verification — 2026-12-28
+
+Read-only inspection confirms the sole PrepEd Supabase project is healthy on PostgreSQL 17. Production has only the three baseline migrations and only the deployed `username-register` v2 Edge Function. The development atomic-progress/recovery migration and `issue-recovery-code`, `recover-account`, and `delete-account` functions are not deployed. The production `merge_user_progress` RPC is absent.
+
+The live `user_progress` table has RLS enabled and owner-matched SELECT/INSERT/UPDATE policies; UPDATE includes both `USING` and `WITH CHECK`. Its Auth-user foreign key cascades on delete. The deployed registration function enforces the rate limit and password length but does not use the development branch's HIBP range-check helper. Security Advisor currently reports leaked-password protection disabled; Supabase documentation states native leaked-password protection is available on Pro and above. The project remains Free; no upgrade or paid resource was created.
+
+Only one Supabase project is present in the connected organization; no isolated staging project exists. No production changes, account changes, or user-data reads were performed. Staging acceptance and production deployment remain explicit-authorization gates.
