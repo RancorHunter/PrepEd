@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 619-record source register currently has 477 pending records and 142 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 619-record source register currently has 474 pending records and 142 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 764 reference instances and 721 unique citation strings from 553 questions: 614 directly cited URLs plus five supplemental publisher-status records (619 total). It records 477 pending and 142 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 403 year-bearing and 361 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 764 reference instances and 721 unique citation strings from 553 questions: 614 directly cited URLs plus five supplemental publisher-status records (619 total). It records 474 pending and 142 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 403 year-bearing and 361 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 Run [#52219772231](https://github.com/RancorHunter/PrepEd/actions/runs/52219772231) completed the 619-URL link scan: 475 HTTP 2xx, 140 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501's current AAO EyeWiki link resolves. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 478 pending URLs and 145 non-pending dispositions, including 59 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 474 pending URLs and 145 non-pending dispositions, including 62 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -311,7 +311,7 @@ BARKLEY-0517's outdated FY 2026 ICD-10-CM reference was replaced with the offici
 The expanded CDC review added currentness dispositions for 23 additional sources and flagged the USPSTF prostate-screening statement for currency watch because an update is in progress. BARKLEY-0517 now cites the FY 2027 CMS/NCHS ICD-10-CM guidelines. The source register currently reconciles 553 questions, 764 references, 721 citation strings, 614 directly cited URLs, and five supplemental records (619 total); 474 remain pending and 141 have non-pending dispositions.
 
 
-BARKLEY-0062's clinical pearl now specifies CDC's 21-day postexposure prophylaxis windows for asymptomatic household contacts and high-risk contacts, and cites the current CDC PEP guidance (updated December 2, 2025). The source register now reconciles 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total): 478 pending, 141 non-pending, including 62 current. All citation variants match the active batches.
+BARKLEY-0062's clinical pearl now specifies CDC's 21-day postexposure prophylaxis windows for asymptomatic household contacts and high-risk contacts, and cites the current CDC PEP guidance (updated December 2, 2025). The source register now reconciles 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total): 474 pending, 145 non-pending, including 62 current. All citation variants match the active batches.
 
 
 BARKLEY-0062's pertussis source set includes the CDC postexposure-prophylaxis page updated December 2, 2025 in addition to the PCR and treatment pages. BARKLEY-0409's CDC sickle-cell fever and infection pages are also confirmed current (updated May 14, 2024 and August 7, 2026).
