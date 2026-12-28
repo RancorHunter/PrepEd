@@ -1,0 +1,89 @@
+appId: com.preped.mobile
+---
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- tapOn: "PrepEd account"
+- tapOn: "New to PrepEd? Create an account"
+- tapOn: "Username"
+- inputText: "__USERNAME__"
+- tapOn: "Password"
+- inputText: "__PASSWORD__"
+- hideKeyboard
+- tapOn: "Create account"
+- extendedWaitUntil:
+    visible: "I've saved this code"
+    timeout: 60000
+- tapOn: "I've saved this code"
+- tapOn: "Done"
+- tapOn: "FNP-C"
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- tapOn: "Question of the Day"
+- extendedWaitUntil:
+    visible: "Submit answer"
+    timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "Option A:.*"
+      isRegex: true
+    direction: DOWN
+    timeout: 30000
+- tapOn:
+    text: "Option A:.*"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Submit answer"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Submit answer"
+- assertVisible:
+    text: "Correct|Incorrect"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Finish session"
+    direction: DOWN
+    timeout: 30000
+- stopApp
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- tapOn: "FNP-C"
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    visible: "Finish session"
+    timeout: 90000
+- tapOn: "Finish session"
+- assertVisible: "Session complete"
+- tapOn: "Return to study modes"
+- assertVisible: "YOUR PROGRESS"
+- stopApp
+- launchApp
+- tapOn: "PrepEd account"
+- assertVisible: "__USERNAME__"
+- assertVisible: "Signed in"
+- scrollUntilVisible:
+    element:
+      text: "Delete account and cloud progress"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Delete account and cloud progress"
+- scrollUntilVisible:
+    element:
+      text: "Current password"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Current password"
+- inputText: "__PASSWORD__"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      text: "Permanently delete account"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Permanently delete account"
+- extendedWaitUntil:
+    visible: "Your account and cloud progress have been deleted."
+    timeout: 45000

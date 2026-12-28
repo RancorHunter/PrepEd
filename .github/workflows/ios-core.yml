@@ -317,6 +317,37 @@ jobs:
           test "$width" = "1024"
           test "$height" = "1024"
           echo "Verified App Store icon: ${width}x${height}"
+      - name: Run native UI acceptance in iOS Simulator
+        timeout-minutes: 20
+        env:
+          PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
+          PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
+        run: |
+          set -euo pipefail
+          HOMEBREW_NO_AUTO_UPDATE=1 brew install maestro
+          maestro --version
+          FLOW_FILE="$RUNNER_TEMP/preped-native-acceptance.yaml"
+          sed \
+            -e "s/__USERNAME__/$PREPED_UI_TEST_USERNAME/g" \
+            -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \
+            .maestro/native-account-and-study.yaml > "$FLOW_FILE"
+          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
+          maestro test --device "$DEVICE_UDID" "$FLOW_FILE" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-ui.log"
+      - name: Clean up synthetic native UI account
+        if: always()
+        env:
+          PREPED_STAGING_URL: https://zqkkfekpjgktdcnroqje.supabase.co
+          PREPED_STAGING_PUBLISHABLE_KEY: sb_publishable_xlr0xrVlh29AIO3taKim9Q_g_HDgsai
+          PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
+          PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
+        run: node ../../scripts/cleanup-native-ui-test-account.mjs
+      - name: Capture native simulator application logs
+        if: always()
+        run: |
+          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
+          if [ -n "${DEVICE_UDID:-}" ]; then
+            xcrun simctl spawn "$DEVICE_UDID" log show --last 10m --style compact --predicate 'process == "PrepEdApp"' > "$GITHUB_WORKSPACE/artifacts/preped-ios-review/simulator-app.log" || true
+          fi
       - name: Upload iOS Simulator and App Store asset review artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -328,5 +359,6 @@ jobs:
             ${{ runner.temp }}/preped-ios-dark.png
             ${{ runner.temp }}/preped-ios-accessibility-text.png
             ${{ runner.temp }}/preped-ios-accessibility-contrast.png
+            artifacts/preped-ios-review/**
             ios/PrepEd-iOS/Resources/AppIcon.png
           if-no-files-found: ignore
