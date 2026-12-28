@@ -37,11 +37,22 @@ assert.equal(registration.response.status, 201, "Registration failed: " + (regis
 const firstRecoveryCode = registration.payload.recoveryCode;
 assert.match(firstRecoveryCode, /^[A-Za-z0-9_-]{32}$/, "Registration did not return a valid one-time recovery code.");
 const createdSession = await signIn(username, initialPassword);
+const firstRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
+  method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
+});
+assert.equal(firstRefresh.status, 200, "Initial refresh-token rotation failed: " + await firstRefresh.clone().text());
+const rotatedSession = await firstRefresh.json();
+assert.ok(rotatedSession.access_token && rotatedSession.refresh_token, "Refresh response omitted session tokens.");
+assert.notEqual(rotatedSession.refresh_token, createdSession.refresh_token, "Refresh token was not rotated.");
+const reusedRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
+  method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
+});
+assert.notEqual(reusedRefresh.status, 200, "The consumed refresh token remained reusable.");
 
-const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, createdSession.access_token);
+const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, rotatedSession.access_token);
 assert.equal(issue.response.status, 200, "Recovery-code issuance failed: " + (issue.payload.error || issue.response.status));
 const preservedSession = await fetch(base + "/auth/v1/user", {
-  headers: { ...headers, Authorization: "Bearer " + createdSession.access_token }
+  headers: { ...headers, Authorization: "Bearer " + rotatedSession.access_token }
 });
 assert.equal(preservedSession.status, 200, "Issuing a recovery code revoked the user's existing device session.");
 const currentRecoveryCode = issue.payload.recoveryCode;
@@ -59,7 +70,7 @@ const reset = await request("/functions/v1/recover-account", {
 assert.equal(reset.response.status, 200, "Password recovery failed: " + (reset.payload.error || reset.response.status));
 
 const staleRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
-  method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
+  method: "POST", headers, body: JSON.stringify({ refresh_token: rotatedSession.refresh_token })
 });
 assert.notEqual(staleRefresh.status, 200, "Password recovery did not revoke the prior session refresh token.");
 
