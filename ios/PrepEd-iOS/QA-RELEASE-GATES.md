@@ -145,7 +145,7 @@ On 2026-12-28, AACN's official [Certification Exam Administration FAQ](https://w
 
 ### Remaining unverified gates
 
-Source implementation now exists for atomic sync, recovery codes, and account deletion. PostgreSQL 17 merge/RLS/recovery tests and the normal local Supabase Auth lifecycle passed in run #52216783017. Remaining gates are: current-head native-app build and simulator acceptance; deploy the migration/functions to staging after authorization; staging failure-injection, controlled real-account, and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
+Source implementation now exists for atomic sync, recovery codes, and account deletion. PostgreSQL 17 merge/RLS/recovery tests and the local Supabase Auth lifecycle, including recovery-code 4xx restoration, passed in run #52217253594. Remaining gates are: current-head native-app build and simulator acceptance; deploy the migration/functions to staging after authorization; staging failure-injection, controlled real-account, and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
 
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
@@ -177,11 +177,11 @@ AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exa
 ### Additional release drafts
 
 - `TERMS-OF-USE-DRAFT.md` now contains a full legal-review draft with explicit placeholders for operator identity, contact details, governing law, and other jurisdiction-dependent terms.
-- `APP-STORE-METADATA-DRAFT.md` contains the draft privacy policy, store listing, and publication checklist. Neither legal document is approved or published.
+- `APP-STORE-METADATA-DRAFT.md` contains the store listing and publication checklist. The standalone `PRIVACY-POLICY-DRAFT.md` and `SUPPORT-PAGE-DRAFT.md` are separate publication drafts. None is approved or published.
 
 ### Current-head verification checkpoint
 
-Development head `c613021a0eae2fac2b3bbf961a43ca09a402b707` has GitHub Actions run [#52199522701](https://github.com/RancorHunter/PrepEd/actions/runs/52199522701) pending. It has not yet produced current-head test or simulator results. Earlier Ubuntu core tests passed on intermediate commit `9c0329c1ecf68f785fd1a1fd66e6d29e6d3e39e0`, but that run's macOS simulator job is still queued and its workflow definition had an incorrect working directory. Do not use it as app-build or simulator acceptance evidence.
+The latest backend/core verification run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594) passed 77 Swift tests, content inventory, Deno type checks, PostgreSQL 17 concurrency/RLS tests, and local Supabase Auth lifecycle. The latest full source/content run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) is running on the reconciled 616-record source register; its core and link-scan jobs are in progress. The native macOS build and iOS Simulator smoke test are not yet complete on the latest content head. No physical iPhone acceptance has been performed.
 
 
 ## Release blocker execution update — 2026-12-28
@@ -265,7 +265,7 @@ Three more source records were verified against official publisher resources and
 - BARKLEY-0378: ASRM 2026 *Fertility Evaluation of Infertile Women*; the 12-month threshold for patients younger than 35 is explicitly supported.
 - BARKLEY-0513: National Institute on Aging advance-care-planning resource; advance-directive and health-care-proxy descriptions align, with state-law caveats.
 
-GitHub Actions run #52216783017 scanned the reconciled 616-record register: 468 HTTP 2xx, 140 access-restricted (401/403/407), six network errors, one HTTP 500, and one HTTP 405. The six network-error pages (NCEA, USPSTF IPV, both ASRM pages, CDC 9-month milestones, and USPSTF colorectal screening) were independently confirmed as live official publisher pages. The NIA 405 page was also confirmed live. The AAO orbital-cellulitis page returning 500 remains unresolved. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
+The earlier run #52216783017 scan is superseded for the AAO source because BARKLEY-0501 now points to the current AAO EyeWiki page rather than the HTTP-500 clinical-statement URL. The latest 616-record scan in run #52217632693 is in progress; use its artifact for current reachability totals. Prior manual checks confirmed the NCEA, USPSTF IPV, both ASRM, CDC 9-month milestones, USPSTF colorectal screening, and NIA pages despite automated network/405 responses. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
 The current source register now records 520 pending URLs and 96 non-pending dispositions, including 14 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
