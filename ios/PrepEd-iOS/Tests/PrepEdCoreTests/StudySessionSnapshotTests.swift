@@ -104,4 +104,107 @@ final class StudySessionSnapshotTests: XCTestCase {
             availableQuestionIDs: ["Q1", "Q2"]
         ))
     }
+
+    func testSnapshotRoundTripsAndRestoresAgainstTheCurrentQuestionSource() throws {
+        let original = snapshot()
+        let data = try JSONEncoder().encode(original)
+        let decoded = try JSONDecoder().decode(StudySessionSnapshot.self, from: data)
+
+        XCTAssertTrue(decoded.isRestorable(
+            certificationID: Certification.fnpC.rawValue,
+            accountID: "user-1",
+            availableQuestions: try fixtureQuestions()
+        ))
+    }
+
+    func testRestorationRejectsAccountCertificationAndQuestionMismatches() throws {
+        let value = snapshot()
+        let questions = try fixtureQuestions()
+
+        XCTAssertFalse(value.isRestorable(
+            certificationID: Certification.fnpC.rawValue,
+            accountID: "user-2",
+            availableQuestions: questions
+        ))
+        XCTAssertFalse(value.isRestorable(
+            certificationID: Certification.fnpBC.rawValue,
+            accountID: "user-1",
+            availableQuestions: questions
+        ))
+        XCTAssertFalse(value.isRestorable(
+            certificationID: Certification.fnpC.rawValue,
+            accountID: "user-1",
+            availableQuestions: [questions[0]]
+        ))
+    }
+
+    func testRestorationRejectsRemovedAnswerOptionsAndChangedOptionOrders() throws {
+        let questions = try fixtureQuestions()
+        let invalidAnswer = StudySessionSnapshot(
+            accountID: "user-1",
+            certificationID: Certification.fnpC.rawValue,
+            mode: StudyMode.timedQuiz.rawValue,
+            sessionID: "session-invalid-answer",
+            questionIDs: ["Q1", "Q2"],
+            optionOrderByQuestion: ["Q1": ["A", "B"], "Q2": ["A", "B"]],
+            currentIndex: 1,
+            selectedAnswer: "Z",
+            submitted: false,
+            mockReviewMode: false,
+            activeDurationMinutes: 20,
+            scoredQuestionIDs: [],
+            mockAttemptsRecorded: false,
+            answers: ["Q1": "Z"],
+            sessionIncorrectCount: 0,
+            startedAt: startedAt,
+            savedAt: startedAt
+        )
+        XCTAssertFalse(invalidAnswer.isRestorable(
+            certificationID: Certification.fnpC.rawValue,
+            accountID: "user-1",
+            availableQuestions: questions
+        ))
+
+        let changedOrder = StudySessionSnapshot(
+            accountID: "user-1",
+            certificationID: Certification.fnpC.rawValue,
+            mode: StudyMode.timedQuiz.rawValue,
+            sessionID: "session-changed-order",
+            questionIDs: ["Q1", "Q2"],
+            optionOrderByQuestion: ["Q1": ["A", "B", "C"], "Q2": ["A", "B"]],
+            currentIndex: 1,
+            selectedAnswer: "B",
+            submitted: false,
+            mockReviewMode: false,
+            activeDurationMinutes: 20,
+            scoredQuestionIDs: [],
+            mockAttemptsRecorded: false,
+            answers: ["Q1": "A"],
+            sessionIncorrectCount: 0,
+            startedAt: startedAt,
+            savedAt: startedAt
+        )
+        XCTAssertFalse(changedOrder.isRestorable(
+            certificationID: Certification.fnpC.rawValue,
+            accountID: "user-1",
+            availableQuestions: questions
+        ))
+    }
+
+    private func fixtureQuestions() throws -> [PrepQuestion] {
+        try ["Q1", "Q2"].map { id in
+            let json = """
+            {
+              "questionId":"\\(id)",
+              "title":"Fixture",
+              "stem":"Fixture stem",
+              "options":{"A":"One","B":"Two"},
+              "correctOptionId":"A",
+              "rationale":"Because"
+            }
+            """
+            return try JSONDecoder().decode(PrepQuestion.self, from: Data(json.utf8))
+        }
+    }
+
 }
