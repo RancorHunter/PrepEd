@@ -114,7 +114,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | URLs with a non-pending source disposition | 78 |
 | URLs still pending disposition | 535 |
 
-The current register's 78 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 535 records are pending. These status counts are source-register records, not a claim that all 78 have passed clinical claim review.
+The current register's 81 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 535 records are pending. These status counts are source-register records, not a claim that all 78 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -153,7 +153,7 @@ AAP states that clinical practice guidelines automatically expire five years aft
 
 ### Release disposition
 
-The source register records 613 URLs: 78 have a non-pending disposition and 535 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
+The source register records 613 URLs: 81 have a non-pending disposition and 532 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
 
 No Barkley question text was changed in this expanded publisher triage. No independent pediatric/primary-care clinical signoff has been obtained. The Barkley clinical-content release gate remains open.
 
@@ -198,4 +198,33 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 613 unique URLs: 535 pending and 78 with non-pending dispositions. The non-pending statuses are: 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 613 unique URLs: 532 pending and 81 with non-pending dispositions. The non-pending statuses are: 3 current, 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
+
+
+## Additional publisher verification and link reachability — 2026-12-28
+
+### Newly verified current sources
+
+The source register now records three additional current publisher resources:
+
+- **BARKLEY-0359 — secondary amenorrhea with galactorrhea:** ASRM's 2024 *Current Evaluation of Amenorrhea* committee opinion replaces the 2008 document. The publisher's page supports excluding pregnancy and checking prolactin, TSH, and FSH; the mapped initial-workup claim is aligned. Canonical publisher URL: https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/
+- **BARKLEY-0378 — infertility evaluation after 12 months in a patient younger than 35:** ASRM's 2026 *Fertility Evaluation of Infertile Women* committee opinion replaces the 2021 document and explicitly supports evaluation at 12 months for women younger than 35 with regular unprotected intercourse and no known infertility factor. Canonical publisher URL: https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/
+- **BARKLEY-0513 — advance directives and health-care proxy:** the National Institute on Aging's official advance-care-planning page describes written treatment preferences and a health-care proxy/durable power of attorney; it also notes that state law determines surrogate decision-making when no directive exists. The mapped question's general educational claim aligns. The page does not display a publication/update date. Publisher URL: https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care
+
+These are publisher-source and mapped-claim checks, not independent clinician approval.
+
+### Automated URL reachability scan
+
+GitHub Actions run [#52215554261](https://github.com/RancorHunter/PrepEd/actions/runs/52215554261) checked all 613 source-register URLs. Results:
+
+| Classification | URLs |
+|---|---:|
+| Reachable (HTTP 2xx) | 465 |
+| Access restricted (HTTP 401/403/407) | 140 |
+| Server error (HTTP 5xx) | 4 |
+| Network error | 3 |
+| Other HTTP error (HTTP 405) | 1 |
+
+A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. Those sources require independent publisher-page/search verification. The four server errors, three network failures, and one 405 require targeted follow-up; do not label them dead without a second authoritative check. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
+
+The current register has **613 URL records: 532 pending and 81 with non-pending dispositions**, including three now marked current. The remaining pending and claim-alignment work is still substantial.
