@@ -1,2 +1,2 @@
 # PrepEd
-36-exam Nursing library, study modes, a sample interactive quiz, progress analytics, study streaks, mock exams, and question formats
+Nursing certification preparation platform with independent question banks, study modes, progress tracking, and mock exams.
