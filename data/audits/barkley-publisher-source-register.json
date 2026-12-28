@@ -2,8 +2,8 @@
   "generated_at": "2026-12-28",
   "branch": "feat/preped-ios-native-foundation",
   "source_question_count": 553,
-  "reference_instance_count": 760,
-  "unique_url_count": 612,
+  "reference_instance_count": 761,
+  "unique_url_count": 613,
   "references_without_url": [],
   "status_definitions": {
     "pending": "No direct publisher currency verification has been recorded.",
@@ -6829,6 +6829,25 @@
       "disposition": "pending"
     },
     {
+      "url": "https://www.cdc.gov/covid/hcp/clinical-care/outpatient-treatment.html",
+      "question_ids": [
+        "BARKLEY-0417"
+      ],
+      "citation_variants": [
+        "CDC. COVID-19 Treatment Clinical Care for Outpatients, updated October 8, 2026. https://www.cdc.gov/covid/hcp/clinical-care/outpatient-treatment.html"
+      ],
+      "organization_tags": [
+        "CDC"
+      ],
+      "publication_or_update_date": "2026-10-08",
+      "publisher_status": "Current CDC outpatient treatment guidance",
+      "checked_at": "2026-12-28",
+      "reviewer": "Publisher/source status checked 2026-12-28; question claim alignment and independent clinical review remain separate",
+      "disposition": "claim_alignment_review_required",
+      "publisher_status_evidence_url": "https://www.cdc.gov/covid/hcp/clinical-care/outpatient-treatment.html",
+      "publisher_status_note": "Use for eligibility and treatment-window context; drug-interaction details remain grounded in FDA labeling and IDSA guidance."
+    },
+    {
       "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
       "question_ids": [
         "BARKLEY-0068"
@@ -8332,23 +8351,6 @@
       "publisher_status_note": "Replaces retired URL."
     },
     {
-      "url": "https://www.covid19treatmentguidelines.nih.gov/",
-      "question_ids": [
-        "BARKLEY-0417"
-      ],
-      "citation_variants": [
-        "NIH. COVID-19 Treatment Guidelines: nirmatrelvir/ritonavir, interaction management and alternatives. https://www.covid19treatmentguidelines.nih.gov/"
-      ],
-      "citation_instances": 1,
-      "organization_tags": [],
-      "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
-    },
-    {
       "url": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b9a0ab5-d8bd-4cae-b86c-45740ee1015a",
       "question_ids": [
         "BARKLEY-0190"
@@ -9099,6 +9101,25 @@
       "checked_at": null,
       "reviewer": null,
       "disposition": "pending"
+    },
+    {
+      "url": "https://www.idsociety.org/practice-guideline/covid-19-guideline-treatment-and-management/",
+      "question_ids": [
+        "BARKLEY-0417"
+      ],
+      "citation_variants": [
+        "IDSA. Guidelines on the Treatment and Management of Patients with COVID-19: nirmatrelvir/ritonavir recommendation and interaction management. https://www.idsociety.org/practice-guideline/covid-19-guideline-treatment-and-management/"
+      ],
+      "organization_tags": [
+        "IDSA"
+      ],
+      "publication_or_update_date": "2026-09",
+      "publisher_status": "Current IDSA focused guideline page; updated within the past three months",
+      "checked_at": "2026-12-28",
+      "reviewer": "Publisher/source status checked 2026-12-28; question claim alignment and independent clinical review remain separate",
+      "disposition": "claim_alignment_review_required",
+      "publisher_status_evidence_url": "https://www.idsociety.org/practice-guideline/covid-19-guideline-treatment-and-management/",
+      "publisher_status_note": "IDSA recommends medication interaction screening and provides nirmatrelvir/ritonavir remarks; verify question-specific contraindications and dosing."
     },
     {
       "url": "https://www.idsociety.org/practice-guideline/lyme-disease/",
@@ -10993,14 +11014,14 @@
   "audit_progress": {
     "audit_date": "2026-12-28",
     "question_count": 553,
-    "reference_instances": 760,
+    "reference_instances": 761,
     "unique_citation_strings": null,
-    "unique_source_urls": 612,
-    "citation_instances_without_four_digit_year": 382,
-    "source_urls_with_publisher_triage": 75,
-    "source_urls_still_pending": 537,
+    "unique_source_urls": 613,
+    "citation_instances_without_four_digit_year": 383,
+    "source_urls_with_publisher_triage": 77,
+    "source_urls_still_pending": 536,
     "triaged_source_counts_by_organization": {
-      "CDC": 5,
+      "CDC": 6,
       "Child Welfare Information Gateway": 1,
       "ACC": 2,
       "AHA": 2,
@@ -11020,6 +11041,7 @@
       "CMS": 3,
       "Cochrane": 1,
       "DEA": 2,
+      "IDSA": 1,
       "Medicaid.gov": 1,
       "Medicare.gov": 2,
       "Merck Manual": 2,
@@ -11039,7 +11061,7 @@
       "BARKLEY-0348"
     ],
     "independent_clinical_signoff": "not obtained",
-    "notes": "Current 13-batch recount after reference repairs: 760 reference instances, 382 citation instances without a four-digit year, and 378 with a year; these are instances, not unique sources. The active source register contains 612 unique URLs, of which 75 have publisher/source-status triage and 537 remain pending. Unique question citation-string count is unset because the source register also contains audit-only evidence entries. Independent clinical signoff has not been obtained. The 2011 AAP simple-febrile-seizure guideline was removed from the active bank references because no reaffirmation was confirmed; an AAFP review now supports the question.",
+    "notes": "Current 13-batch recount after source repairs: 761 reference instances, 383 citation instances without a four-digit year, and 378 with a year. These are instances, not unique sources. The active source register contains 613 unique URLs; 77 have publisher/source-status triage and 536 remain pending. Unique question citation-string count is unset because audit-only evidence sources are also in the register. Independent clinical signoff has not been obtained. The retired NIH COVID-19 Treatment Guidelines URL was removed and replaced by current IDSA and CDC guidance.",
     "publisher_status_update": "AAP publisher status rechecked: AOM, sinusitis, ADHD, and well-appearing febrile-infant guidelines are listed in the current AAP CPG collection; bronchiolitis recommendations were reviewed and left unchanged by AAP committees in the December 2026 news update. The 2011 simple febrile seizure guideline was removed from the active bank and replaced with AAFP clinical reviews. Sudden Death in the Young remains held pending formal policy reaffirmation confirmation.",
     "citation_instances_with_four_digit_year": 378,
     "unique_question_citation_strings": null,
