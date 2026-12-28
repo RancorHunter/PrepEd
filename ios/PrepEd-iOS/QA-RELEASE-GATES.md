@@ -63,9 +63,9 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 
 ## Automated verification status
 
-The latest completed backend/core verification for the current recovery implementation is GitHub Actions run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594), on code commit `564e100e3d14bead0d157f9b2a2a069797e7f394`. It passed **77 Swift tests with zero failures**, content inventory/blueprint checks, Deno Edge Function type checks, PostgreSQL 17 atomic-merge/concurrency/RLS tests, and the local Supabase Auth lifecycle including the recovery-code 4xx-restoration change. The native app build and iOS Simulator smoke-test job in that run is queued; a current-head macOS build and simulator install/launch are not yet verified. The latest content/source-register update now has 625 records. Current-head run #52220973632 has completed the link audit and is running core/content checks; native build and expanded two-device account-flow integration remain pending.
+The latest job-level verification on the prior content head is GitHub Actions run [#52228512028](https://github.com/RancorHunter/PrepEd/actions/runs/52228512028). Its core job passed **77 Swift tests with zero failures**, source inventory/blueprint checks, browser-auth syntax, Deno Edge Function type checks, and PostgreSQL 17 atomic-merge/concurrency/RLS tests. Its local Supabase Auth integration passed registration, recovery-code rotation/reuse, password reset/change, reauthentication, two-device concurrent progress merge, cross-account RLS isolation, account deletion, and per-account progress cascade. Its Barkley URL scan job also passed. The overall run was later cancelled while the macOS native-app/Simulator job was still queued, so it is not iOS build or simulator evidence. Subsequent Barkley updates expanded the register to 631 records (626 directly cited URLs plus five supplemental), with 771 references and 726 unique citation strings. The current workflow rerun is required on the final content head.
 
-This release-gate document is refreshed separately from the app code. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
+This release-gate document is refreshed separately from the app code. The workflow now uses `cancel-in-progress: false` so a later push does not cancel an in-flight macOS simulator build; GitHub may still replace an older pending run in the same concurrency group. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
 
 The workflow separates portable Swift core tests and source inventory on Ubuntu from Apple-platform app compilation and simulator smoke testing on macOS. The package manifest excludes the SwiftUI app target only on Linux; the app product remains present on macOS for native builds and xtool. This lets core-test results complete even if macOS simulator runners are queued.
 
@@ -145,12 +145,12 @@ On 2026-12-28, AACN's official [Certification Exam Administration FAQ](https://w
 
 ### Remaining unverified gates
 
-Source implementation now exists for atomic sync, recovery codes, and account deletion. PostgreSQL 17 merge/RLS/recovery tests and the local Supabase Auth lifecycle, including recovery-code 4xx restoration, passed in run #52217253594. Remaining gates are: current-head native-app build and simulator acceptance; deploy the migration/functions to staging after authorization; staging failure-injection, controlled real-account, and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
+Source implementation now exists for atomic sync, recovery codes, and account deletion. PostgreSQL 17 merge/RLS/recovery tests and the expanded local Supabase Auth lifecycle, including recovery-code 4xx restoration, two-device concurrent writes, and cross-account RLS isolation, passed in run #52228512028. Remaining gates are: current-head native-app build and simulator acceptance; deploy the migration/functions to staging after authorization; staging failure-injection, controlled real-account, and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; the remaining Barkley publisher and claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
 
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
 
-The current machine-readable source register records 553 questions, 769 reference instances, 726 unique citation strings, and 620 directly cited URLs. The rebuilt publisher register reconciles every active citation and question ID, and includes five supplemental publisher-status records (625 total). The source-batch recount confirms 420 citation instances with a four-digit year and 349 without one; these metadata counts do not establish currentness.
+The current machine-readable source register records 553 questions, 771 reference instances, 726 unique citation strings, and 626 directly cited URLs. The rebuilt publisher register reconciles every active citation and question ID, and includes five supplemental publisher-status records (631 total). The source-batch recount confirms 423 citation instances with a four-digit year and 348 without one; these metadata counts do not establish currentness.
 
 Organization text-match counts in the stored citations: AAP 26 instances (10 without a year), AAN 2 (0 without a year), and ACOG 32 (13 without a year). These are not unique-source counts.
 
@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; AAP's 2026 subcommittee review reports recommendations unchanged from 2014. Publisher currentness is confirmed; oxygen threshold and management claims still require current evidence and pediatric clinician review.
 - BARKLEY-0438 no longer cites the AAP 2011 guideline; it now cites AAFP's 2019 clinical review and FP Essentials #523. The AAFP review is not a formal guideline, so EEG/lab/imaging claims still require current primary-guidance and pediatric-neurology review.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 625-record source register currently has 413 pending records and 212 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 631-record source register currently has 358 pending records and 273 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -246,7 +246,7 @@ The source register `data/audits/barkley-publisher-source-register.json` now rec
 
 ## Current release disposition
 
-**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 625-record publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
+**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 631-record publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
 
 
 ### Additional Barkley ACOG/AAN publisher checks (2026-12-28)
@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 625 records (620 directly cited URLs plus five supplemental); 413 pending and 212 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 631 records (626 directly cited URLs plus five supplemental); 358 pending and 273 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -336,3 +336,12 @@ The latest content changes also corrected citations for BARKLEY-0130 (ACOG, CDC,
 
 
 Latest register reconciliation: 553 questions; 769 references; 726 unique citation strings; 620 directly cited URLs plus five supplemental records (625 total). Dispositions: 122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 413 pending. Independent clinical signoff remains outstanding.
+
+
+### Final December 28 publisher update — medication labels and primary citations
+
+The active Barkley inventory was reconciled again against all 13 question batches after citation corrections: **553 questions, 771 reference instances, 726 unique citation strings, 626 directly cited URLs, and five supplemental records (631 total)**. Current source dispositions are **185 current, 12 currency-review-required, 58 claim-alignment-review-required, 11 current-source claim-alignment reviews, 2 access-restricted, 1 publisher-status hold, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, and 358 pending**. A source marked current is not equivalent to independent clinical approval.
+
+Fourteen current DailyMed labels were checked for question-linked medication claims: lisinopril (updated October 28, 2026); pioglitazone (effective December 8, 2026); metformin (effective July 8 and September 25, 2026, for two source labels); empagliflozin (updated January 21, 2026); hydrochlorothiazide (relevant warning sections dated September 11, 2026); finasteride (revised August 2026); sildenafil (section 4.1, July 2026 label); doxycycline (April 2025 label); warfarin (effective June 29, 2026); digoxin (effective July 2, 2025); carbamazepine (effective November 30, 2026); simvastatin (updated August 25, 2026); clarithromycin (effective December 9, 2026); and amiodarone (revised June 2026). The register now points to valid current DailyMed records for simvastatin, amiodarone, and lisinopril.
+
+Two misdirected primary-source links were repaired: BARKLEY-0123 now links to the official 2023 AUA BPH guideline amendment, and BARKLEY-0128 now links to the 2023 AHA/ACC chronic coronary disease guideline's nitrate/PDE5 recommendation. BARKLEY-0248's doxycycline counseling was narrowed to trimester-specific pregnancy risks and pediatric exceptions; BARKLEY-0419 now distinguishes usual-dose fish oil from high-dose purified EPA bleeding-risk evidence; BARKLEY-0421's topic label was repaired. These editorial changes do not constitute independent clinical signoff.

@@ -2,7 +2,7 @@ name: PrepEd iOS Core
 
 concurrency:
   group: preped-ios-core-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 on:
   push:
