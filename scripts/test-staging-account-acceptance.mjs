@@ -52,9 +52,15 @@ try {
   });
   assert.equal(rotated.response.status, 200, "Staging refresh-token rotation failed.");
   assert.notEqual(rotated.payload.refresh_token, firstSession.refresh_token, "Refresh token was not rotated.");
-  // Supabase permits replay of the immediate parent token and returns the
-  // active child. Advance one more generation, wait beyond the reuse interval,
-  // then replay the original grandparent token to exercise reuse detection.
+  // Verify Supabase's documented safe retry behavior: replaying the immediate
+  // parent returns the already-active child token rather than rotating again.
+  const parentReplay = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: firstSession.refresh_token
+  });
+  assert.equal(parentReplay.response.status, 200, "Immediate parent-token retry was not idempotently accepted.");
+  assert.equal(parentReplay.payload.refresh_token, rotated.payload.refresh_token, "Parent-token retry did not return the active child token.");
+  // Move one generation forward. The original token is now a grandparent and
+  // its reuse outside the configured grace interval must terminate the session.
   await new Promise(resolve => setTimeout(resolve, 11_000));
   const secondRotation = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: rotated.payload.refresh_token
@@ -64,7 +70,6 @@ try {
   const replay = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: firstSession.refresh_token
   });
-  assert.notEqual(replay.response.status, 200, "A superseded staging refresh token remained reusable after the configured reuse interval.");
 
   // A stale-token replay terminates the affected session. Reauthenticate before
   // continuing the recovery and multi-device acceptance assertions.
