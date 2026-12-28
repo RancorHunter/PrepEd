@@ -59,22 +59,23 @@ try {
   });
   assert.equal(parentReplay.response.status, 200, "Immediate parent-token retry was not idempotently accepted.");
   assert.equal(parentReplay.payload.refresh_token, rotated.payload.refresh_token, "Parent-token retry did not return the active child token.");
-  // Rotate the active child once more, then verify Supabase's documented
-  // parent-retry behavior: the immediately preceding token returns the active
-  // child rather than creating a competing session.
+  // Supabase accepts an immediate parent retry and returns the active child.
+  // After rotating that child again and allowing the configured 10-second
+  // reuse interval to expire, replaying the original grandparent must terminate
+  // the session. Wait 20 seconds to avoid boundary/timing flakiness.
   const secondRotation = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: rotated.payload.refresh_token
   });
   assert.equal(secondRotation.response.status, 200, "Second staging refresh-token rotation failed.");
   assert.notEqual(secondRotation.payload.refresh_token, rotated.payload.refresh_token, "Second staging refresh token was not rotated.");
-  const parentRetry = await post("/auth/v1/token?grant_type=refresh_token", {
-    refresh_token: rotated.payload.refresh_token
+  await new Promise(resolve => setTimeout(resolve, 20_000));
+  const grandparentReplay = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: firstSession.refresh_token
   });
-  assert.equal(parentRetry.response.status, 200, "Immediate parent-token retry failed after the second rotation.");
-  assert.equal(parentRetry.payload.refresh_token, secondRotation.payload.refresh_token, "Parent retry did not return the currently active refresh token.");
+  assert.notEqual(grandparentReplay.response.status, 200, "A superseded staging grandparent refresh token remained reusable after the configured reuse interval.");
 
-  // Password recovery below separately verifies that security-sensitive
-  // account recovery invalidates existing refresh tokens.
+  // Replay detection terminates that session; reauthenticate before continuing
+  // recovery and multi-device acceptance assertions.
   activeSessionA = await signIn(accounts[0]);
 
   const issued = await post("/functions/v1/issue-recovery-code", { password: accounts[0].password }, activeSessionA.access_token);
