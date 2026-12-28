@@ -13,14 +13,14 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Questions | 553 |
 | Questions with at least one reference | 553 |
 | Reference instances | 761 |
-| Unique citation strings | Not independently re-counted in the current register |
+| Unique citation strings | 718 |
 | Unique extracted URLs | 613 |
-| Reference instances with a four-digit publication year | Removed pending a fresh source-batch recount |
-| Reference instances without a four-digit publication year | Removed pending a fresh source-batch recount |
+| Reference instances with a four-digit publication year | 380 |
+| Reference instances without a four-digit publication year | 381 |
 
-**Important distinction:** the 613 unique URLs are source-register records, not 613 questions. Citation-year metadata is not used as a proxy for currentness; the earlier 393 yearless-instance figure is stale and has been withdrawn pending a fresh recount from the active question batches. Some citations point to dated journal articles; others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status.
+**Important distinction:** the 613 unique URLs are source-register records, not 613 questions. A fresh direct recount of all 13 active source batches found 380 citation instances containing a four-digit year and 381 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The canonical source register contains 613 normalized URL records; a simple raw-text URL regex finds 610 tokens because it does not correctly resolve all parenthesized DOI forms and truncated source strings.
 
-The machine-readable source register currently records 761 reference instances across 613 unique URLs for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The distinct citation-string count and year-presence counts require regeneration from the current source batches before they are reused as release assertions.
+The machine-readable source register currently records 761 reference instances across 613 unique URLs for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 718 unique citation strings, 380 year-bearing citation instances, and 381 without a four-digit year. The source register's 613 normalized URL records are canonical for the publisher audit.
 
 ## Organization-focused triage
 
@@ -110,7 +110,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Reference instances | 756 |
 | Unique citation strings | 718 |
 | Unique URLs | 609 |
-| Citation instances without a four-digit year in the stored text | Withdrawn pending fresh recount |
+| Citation instances without a four-digit year in the stored text | 381 |
 | URLs with a non-pending source disposition | 78 |
 | URLs still pending disposition | 535 |
 
@@ -198,4 +198,4 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 613 unique URLs: 535 pending and 78 with non-pending dispositions. The non-pending statuses are: 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. Citation-year counts have been withdrawn pending a fresh source-batch recount.
+The current machine-readable register records 613 unique URLs: 535 pending and 78 with non-pending dispositions. The non-pending statuses are: 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
