@@ -29,7 +29,7 @@ The development branch now contains `public.merge_user_progress(jsonb)`:
 - It enforces a 1 MiB payload limit and uses security-invoker execution with the authenticated role.
 - Browser and native source clients call the RPC instead of treating client-side read/merge/upsert as the final write.
 
-PostgreSQL 17 CI tests passed on intermediate commit `e0ae0ded115c2f29699060c12518386a4adab78a` (workflow run [#52212013317](https://github.com/RancorHunter/PrepEd/actions/runs/52212013317), core job). Coverage includes two concurrent writers, attempt deduplication, bookmark tombstones, malformed timestamps, exam history, legacy keys, cross-account RLS isolation, recovery-code one-time use, and Auth-deletion cascades.
+The latest completed core job for app/content commit `a388f9a879f8c3d594ca959471546cd7d493f03d` passed in workflow run [#52216783017](https://github.com/RancorHunter/PrepEd/actions/runs/52216783017). It passed all 77 Swift tests, the complete content inventory, Deno Edge Function type checks, and PostgreSQL 17 atomic-merge/concurrency/RLS/recovery-code tests. The same run's local Supabase Auth lifecycle job also passed.
 
 **Remaining gate:** the migration has not been applied to a staging or production database. Production migration/function deployment and rollout remain blocked pending explicit approval. The new client must not be released against production before the migration and matching Edge Functions are deployed.
 
@@ -42,7 +42,7 @@ The source branch implements a recovery-code model compatible with username-only
 - Signed-out recovery validates the username/code pair, consumes the code once, applies the password policy and Pwned Passwords screening, changes the password, and revokes sessions.
 - The native and browser clients display the code once and instruct the user to store it safely.
 
-The recovery Edge Functions and database migration are not deployed to production. Local Auth lifecycle integration is in CI but has not yet produced a successful completed run. This is source implementation, not live-account acceptance.
+The recovery Edge Functions and database migration are not deployed to production. Local Supabase Auth lifecycle integration passed in CI run #52216783017. This is synthetic local acceptance, not live-account or staging acceptance.
 
 ### Account deletion
 
@@ -54,7 +54,7 @@ The source branch implements a JWT-protected `delete-account` Edge Function that
 5. Relies on the verified `user_progress.user_id ON DELETE CASCADE` relationship and recovery-code cascade.
 6. Clears account-scoped local state in the clients.
 
-The function is not deployed to production. Local integration coverage is being completed.
+The function is not deployed to production. Local integration coverage passed in CI run #52216783017, including account deletion and progress cascade.
 
 ### Leaked-password protection
 
@@ -66,7 +66,7 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 
 - A local Supabase Auth integration test now creates randomized synthetic accounts and exercises registration, recovery-code rotation, one-time reset, old-code rejection, refresh-token revocation, current-password reauthentication, account deletion, and progress cascade.
 - PostgreSQL role/RLS tests use two synthetic identities and confirm one account cannot access another account's progress.
-- The integration job initially failed before test execution because GitHub API rate limiting prevented the setup action from resolving the latest Supabase CLI. The workflow now pins Supabase CLI 3.8.0; its rerun is pending.
+- The integration job initially failed because of GitHub API rate limiting during Supabase CLI setup and then exposed a missing baseline `user_progress` migration in the source branch. The branch now restores the two already-applied production baseline migration files and explicitly reloads the PostgREST schema cache after local migrations. Supabase CLI 3.8.0 is pinned. The complete local Auth lifecycle passed in run #52216783017.
 - No live production account was created, modified, reset, or deleted. No user credentials were inspected.
 
 ## Remaining authorization and acceptance gates
@@ -77,4 +77,8 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 4. Obtain controlled real-account acceptance using dedicated test accounts; do not use production users or personal progress.
 5. Re-run Supabase Security Advisor. The leaked-password warning remains until the plan supports and the setting is enabled; the Free-plan application-level check is only a mitigation.
 
-**Current disposition:** source implementation and PostgreSQL integration tests are in place; production deployment, successful local Auth lifecycle integration, live/staging account acceptance, and native leaked-password protection remain open.
+**Current disposition:** source implementation, all 77 Swift tests, PostgreSQL concurrency/RLS tests, and the local Supabase Auth lifecycle have passed CI. Production/staging deployment and controlled account acceptance remain unapproved and incomplete. Native leaked-password protection remains unavailable on the current Free plan.
+
+### Recovery failure-path hardening (2026-12-28)
+
+A consumed recovery code is now restored only when Supabase Auth returns a definitive 4xx password-update rejection. For 5xx, timeout, or otherwise ambiguous outcomes, the code is not restored because the password may already have changed; the endpoint returns a support-reconciliation response. This avoids accidentally making a one-time code reusable after an ambiguous commit. The failure-injection cases still need explicit staging validation.
