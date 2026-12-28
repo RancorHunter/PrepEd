@@ -165,6 +165,9 @@ struct AccountView: View {
                 Section("Message") { Text(message).foregroundStyle(.secondary) }
             }
         }
+        .scrollContentBackground(.hidden)
+        .background(PrepEdPalette.background)
+        .tint(PrepEdPalette.ice)
         .navigationTitle("PrepEd Account")
         #if os(iOS)
         .navigationBarTitleDisplayMode(.inline)
