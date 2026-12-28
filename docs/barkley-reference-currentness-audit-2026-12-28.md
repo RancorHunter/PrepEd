@@ -12,15 +12,15 @@ A direct recount of all 13 active Barkley JSON batches found:
 |---|---:|
 | Questions | 553 |
 | Questions with at least one reference | 553 |
-| Reference instances | 769 |
+| Reference instances | 771 |
 | Unique citation strings | 726 |
 | Publisher source-register URL records | 631 (626 directly cited + 5 supplemental) |
-| Reference instances with a four-digit publication year | 420 |
-| Reference instances without a four-digit publication year | 349 |
+| Reference instances with a four-digit publication year | 423 |
+| Reference instances without a four-digit publication year | 348 |
 
-**Important distinction:** the 631 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 420 citation instances containing a four-digit year and 349 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 771 reference instances and 726 unique citation strings to 626 directly cited URLs, plus five supplemental publisher-policy/status records (625 total).
+**Important distinction:** the 631 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 423 citation instances containing a four-digit year and 348 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 771 reference instances and 726 unique citation strings to 626 directly cited URLs, plus five supplemental publisher-policy/status records (631 total).
 
-The machine-readable source register currently records 769 reference instances across 631 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 726 unique citation strings, 420 year-bearing citation instances, and 349 without a four-digit year. The source register now reconciles exactly to the active batches: 769 citation instances, 726 unique citation strings, 626 directly cited URLs, and five supplemental publisher-status sources.
+The machine-readable source register currently records 771 reference instances across 631 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 726 unique citation strings, 423 year-bearing citation instances, and 348 without a four-digit year. The source register now reconciles exactly to the active batches: 771 citation instances, 726 unique citation strings, 626 directly cited URLs, and five supplemental publisher-status sources.
 
 ## Organization-focused triage
 
@@ -93,7 +93,7 @@ Current active sources: https://www.aafp.org/afp/2019/0401/p445 and AAFP FP Esse
 2. Deduplicate and verify all 626 directly cited URLs, recording redirects, dead links, access restrictions, superseded pages, and primary-source status.
 3. Complete AAP and ACOG source-specific review, including every question claim tied to each source.
 4. Review AAN references and any neurology claims against current AAN/AES guidance.
-5. Confirm the latest 769-instance/726-string/620-direct-URL reconciliation against the active batches.
+5. Confirm the latest 771-instance/726-string/626-direct-URL reconciliation against the active batches.
 6. Record source-by-source dispositions in a machine-readable register, linked to question IDs and claims.
 7. Have a qualified pediatric/primary-care clinician independently approve any clinical revisions before learner release.
 
@@ -107,14 +107,14 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Measure | Result |
 |---|---:|
 | Questions | 553 |
-| Reference instances | 769 |
+| Reference instances | 771 |
 | Unique citation strings | 726 |
 | Unique URLs | 626 |
-| Citation instances without a four-digit year in the stored text | 349 |
+| Citation instances without a four-digit year in the stored text | 348 |
 | URLs with a non-pending source disposition | 273 |
 | URLs still pending disposition | 358 |
 
-The current register's 273 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 358 records are pending. These status counts are source-register records, not a claim that all 212 have passed clinical claim review.
+The current register's 273 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 358 records are pending. These status counts are source-register records, not a claim that all 273 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -210,7 +210,7 @@ These are publisher-source and mapped-claim checks, not independent clinician ap
 
 ### Automated URL reachability scan
 
-GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the earlier 616-record register. Its results below are historical for reachability. The current 625-record register's reachability scan completed successfully in run [#52222941031](https://github.com/RancorHunter/PrepEd/actions/runs/52222941031); the link-audit job passed and its artifact checked all 625 source URLs.
+GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the earlier 616-record register. Its results below are historical for reachability. The earlier 625-record register's reachability scan completed successfully in run [#52222941031](https://github.com/RancorHunter/PrepEd/actions/runs/52222941031); the link-audit job passed and its artifact checked all 625 source URLs.
 
 | Classification | URLs |
 |---|---:|
@@ -248,10 +248,10 @@ Primary publisher evidence:
 The source register was rebuilt from all 13 active question batches rather than retaining stale per-URL counters. Verification now passes exactly:
 
 - 553 questions and 553 unique question IDs
-- 769 reference instances
+- 771 reference instances
 - 726 unique citation strings
 - 626 directly cited URLs plus 5 supplemental publisher-status records = 631 register records
-- 769 per-source citation instances and 726 per-source citation variants
+- 771 per-source citation instances and 726 per-source citation variants
 - Every active question ID and every active citation variant is represented; no missing URL or citation-variant mappings remain
 
 Question stems, options, answer keys, rationales, and clinical pearls were not changed in this citation correction. The following source-reference issues were corrected:
@@ -265,10 +265,10 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 6 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 358 pending.
+Current source dispositions: 185 current, 12 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 6 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 358 pending.
 
 
-### Additional current-source confirmations from the current 625-record source set
+### Additional current-source confirmations from the current 631-record source set
 
 - **BARKLEY-0001:** the live USPSTF colorectal screening recommendation remains the 2021 statement: screen average-risk adults ages 45–75 and selectively screen ages 76–85. No superseding statement was located.
 - **BARKLEY-0156:** CDC's 9-month milestone page was reviewed December 15, 2026 and includes sitting without support; it cautions that milestone checklists are not substitutes for validated developmental screening.
@@ -325,28 +325,28 @@ The second CDC review batch verified 23 current source records and one source re
 - BARKLEY-0370: CDC prostate-screening page updated September 1, 2026; the 2018 USPSTF final statement is flagged for currency watch because an update is in progress.
 - BARKLEY-0495: CDC scarlet-fever guidance updated February 20, 2026.
 
-Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 769 reference instances, 726 unique citation strings, 620 directly cited URLs, and five supplemental records (625 total)**. Dispositions: **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 358 pending**.
+Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 771 reference instances, 726 unique citation strings, 626 directly cited URLs, and five supplemental records (631 total)**. Dispositions: **185 current, 12 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 358 pending**.
 
 
 The official USPSTF prediabetes/type 2 diabetes screening page was also checked directly: its August 24, 2021 final recommendation remains the posted final statement, with no update-in-progress notice on the page. It recommends screening asymptomatic, nonpregnant adults aged 35–70 years with overweight or obesity (Grade B). This source is now marked current; the automated scanner's network error is treated as an access limitation, not a dead link.
 
 
-Two additional current CDC sources are now represented in the register: the pertussis postexposure-prophylaxis page (December 2, 2025), cited by BARKLEY-0062 alongside the PCR and treatment pages, and CDC sickle-cell fever/infection guidance (updated May 14, 2024 and August 7, 2026), cited by BARKLEY-0409. The current disposition total is **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 413 pending**.
+Two additional current CDC sources are now represented in the register: the pertussis postexposure-prophylaxis page (December 2, 2025), cited by BARKLEY-0062 alongside the PCR and treatment pages, and CDC sickle-cell fever/infection guidance (updated May 14, 2024 and August 7, 2026), cited by BARKLEY-0409. The current disposition total is **185 current, 12 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 358 pending**.
 
 
 ### Additional content-integrity corrections — 2026-12-28
 
 - **BARKLEY-0409:** removed the 2014 NHLBI expert-panel report and a generic CDC overview URL from the active references; replaced them with the direct CDC sickle-cell fever page (updated May 14, 2024; reviewed May 15, 2024) and the CDC sickle-cell infection page (updated August 7, 2026). Both directly support urgent evaluation for fever/infection in a child with SCD. The prior source URLs were removed from the active register.
 - Corrected taxonomy/topic mismatches that could corrupt subject-level study navigation: BARKLEY-0306's topic now matches its Erikson toddler-development question; BARKLEY-0410's subtopic now describes the childhood leukemia workup; BARKLEY-0444 now identifies booster-seat transition; and BARKLEY-0451, -0452, -0453, -0455, -0456, -0457, -0458, and -0459 now have subtopics aligned with their actual clinical questions.
-- The active batches and machine-readable source register still reconcile exactly: 553 questions, 769 reference instances, 726 unique citation strings, 620 directly cited URLs, plus five supplemental records (625 total). All 769 reference instances and all 726 citation variants are represented in the register; zero active citation variants are unregistered.
+- The active batches and machine-readable source register still reconcile exactly: 553 questions, 769 reference instances, 726 unique citation strings, 626 directly cited URLs, plus five supplemental records (631 total). All 769 reference instances and all 726 citation variants are represented in the register; zero active citation variants are unregistered.
 
 
-The final network-error follow-up confirmed the USPSTF lung-cancer screening page is the live March 9, 2021 final recommendation: annual LDCT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. The page shows no replacement final statement or update-in-progress notice. This closes the last unverified network-error result in the 625-record link scan; the 141 access-restricted URLs remain a separate targeted-verification task.
+The final network-error follow-up confirmed the USPSTF lung-cancer screening page is the live March 9, 2021 final recommendation: annual LDCT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. The page shows no replacement final statement or update-in-progress notice. This closes the last unverified network-error result in the earlier 625-record link scan; the 141 access-restricted URLs remain a separate targeted-verification task.
 
 
 - **BARKLEY-0416:** CDC's RMSF clinical-care page (updated November 18, 2026) confirms doxycycline as presumptive first-line treatment for all ages, and the diagnosis page (updated November 19, 2026) explicitly says not to delay treatment for laboratory results or an initially negative test. The question's topic, taxonomy subject, and Barkley content-domain mapping were corrected to the infectious-disease domain.
 - **BARKLEY-0471 / BARKLEY-0551:** CDC's adult RSV vaccine guidance (updated February 24, 2026) confirms one dose for all adults aged 75+ and adults aged 50–74 at increased risk; no annual repeat is recommended. BARKLEY-0471's truncated topic/subtopic was corrected.
-- Current register dispositions now total **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 6 current-source claim-alignment reviews, and 413 pending** (625 records total).
+- Current register dispositions now total **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 6 current-source claim-alignment reviews, and 358 pending** (625 records total).
 
 
 - Additional truncated topic labels were repaired without changing stems, answer keys, or references: BARKLEY-0135 (ACE inhibitor use in pregnancy), -0345 (dental antibiotic prophylaxis), -0422 (fluoroquinolone safety), -0425 (hypokalemia/digoxin toxicity), -0432 (teach-back), -0435 (SOAP assessment), -0443 (rear-facing car seat transition), -0449 (suspected pediatric septic arthritis), -0473 (thiazide-associated hypokalemia), -0476 (acute glomerulonephritis), -0479 (initial dizziness evaluation), and -0495 (scarlet fever treatment).
@@ -378,7 +378,7 @@ The register now reconciles **553 questions, 769 reference instances, 726 unique
 
 The current active inventory is **553 questions, 769 reference instances, 726 unique citation strings, and 620 directly cited URLs**, plus five supplemental publisher-status records (**625 total**). The register has no duplicate URL records and all active citation variants map to exactly one source record. Current citations contain **420 year-bearing and 349 yearless instances**.
 
-Current dispositions: **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 413 pending** (273 non-pending, 625 total). These are source-review states, not independent clinical signoff.
+Current dispositions: **185 current, 12 currency-review-required, 58 claim-alignment-review-required, 1 publisher-status hold, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 11 current-source claim-alignment reviews, and 358 pending** (273 non-pending, 625 total). These are source-review states, not independent clinical signoff.
 
 
 ### Additional question-bank content-integrity corrections — 2026-12-28
@@ -395,3 +395,6 @@ The active-bank reconciliation now supersedes all earlier counts in this report:
 Fourteen current DailyMed labels were verified against the question-linked claims: lisinopril (October 28, 2026), pioglitazone (December 8, 2026), metformin (July 8 and September 25, 2026 labels), empagliflozin (January 21, 2026), hydrochlorothiazide (September 11, 2026 warning sections), finasteride (August 2026), sildenafil (July 2026), doxycycline (April 2025), warfarin (June 29, 2026), digoxin (July 2, 2025), carbamazepine (November 30, 2026), simvastatin (August 25, 2026), clarithromycin (December 9, 2026), and amiodarone (June 2026). Three incorrect/obsolete DailyMed identifiers were replaced with current official pages.
 
 BARKLEY-0123's AUA citation and BARKLEY-0128's AHA/ACC citation were corrected to the actual 2023 guideline URLs rather than duplicate DailyMed URLs. BARKLEY-0248's doxycycline counseling now reflects trimester-specific pregnancy evidence and pediatric exceptions; BARKLEY-0419 distinguishes usual-dose fish oil from high-dose purified EPA; BARKLEY-0421's truncated topic label was repaired. These updates do not replace question-by-question clinical review or qualified independent signoff.
+
+
+**Authoritative current reconciliation (supersedes earlier historical totals above):** the current register has 631 records, 626 directly cited URLs, 771 reference instances, and 726 unique citation variants. It records 185 current, 12 currency-review-required, 58 claim-alignment-review-required, 11 current-source claim-alignment reviews, 2 access-restricted, 1 publisher-status hold, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, and 358 pending. The 273 non-pending dispositions are not equivalent to full clinical approval.
