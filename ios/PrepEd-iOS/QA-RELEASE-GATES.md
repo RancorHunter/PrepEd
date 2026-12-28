@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley stems, options, answer keys, rationales, or clinical pearls were changed in this citation correction; several source references were corrected or updated. The 616-record source register currently has 521 pending records and 95 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley stems, options, answer keys, rationales, or clinical pearls were changed in this citation correction; several source references were corrected or updated. The 616-record source register currently has 520 pending records and 96 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 761 reference instances and 718 unique citation strings from 553 questions: 611 directly cited URLs plus five supplemental publisher-status records (616 total). It records 521 pending and 95 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 761 reference instances and 718 unique citation strings from 553 questions: 611 directly cited URLs plus five supplemental publisher-status records (616 total). It records 520 pending and 96 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 GitHub Actions run #52216783017 scanned the reconciled 616-record register: 468 HTTP 2xx, 140 access-restricted (401/403/407), six network errors, one HTTP 500, and one HTTP 405. The six network-error pages (NCEA, USPSTF IPV, both ASRM pages, CDC 9-month milestones, and USPSTF colorectal screening) were independently confirmed as live official publisher pages. The NIA 405 page was also confirmed live. The AAO orbital-cellulitis page returning 500 remains unresolved. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 521 pending URLs and 95 non-pending dispositions, including 13 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 521 pending URLs and 95 non-pending dispositions, including 14 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -288,3 +288,6 @@ The two CDC epidemiology sources are archival (updated/reviewed 2011–2012), so
 
 
 The latest publisher checks also confirm: USPSTF colorectal screening remains the 2021 recommendation (ages 45–75, with selective screening ages 76–85); CDC's 9-month milestone page was reviewed December 15, 2026; the USPSTF IPV/caregiver-abuse statement is dated June 24, 2025; and the NCEA resource page was last modified March 25, 2025. The USPSTF statement distinguishes routine screening of asymptomatic older/vulnerable adults (I statement) from clinical assessment when abuse is suspected.
+
+
+BARKLEY-0501's failing AAO orbital-cellulitis statement URL was replaced with the current AAO EyeWiki *Orbital Cellulitis* article, reviewed August 12, 2026. The source directly supports the question's orbital warning signs and emergency evaluation; the question content was not changed.
