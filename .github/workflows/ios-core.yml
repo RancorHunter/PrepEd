@@ -103,6 +103,11 @@ jobs:
         run: |
           supabase start -x studio,logflare,vector
           supabase db reset --local
+          # db reset applies migrations before PostgREST's final restart; explicitly
+          # reload the schema cache after the stack is healthy so newly-created RPCs
+          # are discoverable by the local REST endpoint.
+          supabase db query "NOTIFY pgrst, 'reload schema';" --output table
+          sleep 2
       - name: Run account lifecycle against local Auth and Edge Functions
         working-directory: ${{ github.workspace }}
         run: |
