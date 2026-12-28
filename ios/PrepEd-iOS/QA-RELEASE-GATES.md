@@ -265,7 +265,7 @@ Three more source records were verified against official publisher resources and
 - BARKLEY-0378: ASRM 2026 *Fertility Evaluation of Infertile Women*; the 12-month threshold for patients younger than 35 is explicitly supported.
 - BARKLEY-0513: National Institute on Aging advance-care-planning resource; advance-directive and health-care-proxy descriptions align, with state-law caveats.
 
-The earlier run #52216783017 scan is superseded for the AAO source because BARKLEY-0501 now points to the current AAO EyeWiki page rather than the HTTP-500 clinical-statement URL. The latest 616-record scan in run #52217632693 is in progress; use its artifact for current reachability totals. Prior manual checks confirmed the NCEA, USPSTF IPV, both ASRM, CDC 9-month milestones, USPSTF colorectal screening, and NIA pages despite automated network/405 responses. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
+The latest 616-record scan in run #52217632693 completed: 473 HTTP 2xx, 139 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501 now uses the current AAO EyeWiki page and its link resolves. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
 The current source register now records 520 pending URLs and 96 non-pending dispositions, including 14 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
