@@ -31,3 +31,29 @@ This migration is prepared in source only. It has **not** been applied to produc
 
 ## Production boundary
 Production schema changes remain unapproved. Apply only after staging tests, security review, and explicit production migration authorization.
+
+
+## Account endpoints now implemented in source
+
+- `username-register`: creates the Auth user, generates a 192-bit random recovery code, stores only its SHA-256 hash through a service-role-only RPC, and returns the code once to the registering user. If recovery-code storage fails, the newly created Auth user is deleted rather than leaving an account with no recovery path.
+- `issue-recovery-code`: lets an existing signed-in user enroll or rotate a recovery code after reauthentication with the current password. Requests are rate-limited.
+- `recover-account`: applies the same username/password policy, checks the proposed password against HIBP Pwned Passwords using the five-character SHA-1 k-anonymity range, consumes the recovery hash atomically once, updates the password through the Admin API, and revokes sessions.
+- `delete-account`: requires a valid user JWT and the current password, revokes sessions, then deletes the Auth identity. The `user_progress` and private recovery-code foreign keys cascade on Auth-user deletion. Browser and native clients clear account-scoped local progress after success.
+- The browser and native clients now call `public.merge_user_progress` rather than doing a read/merge/upsert sequence. The SQL row lock serializes concurrent writers for one account.
+
+## Password protection on the no-paid-plan constraint
+
+Supabase's built-in leaked-password-protection setting is a Pro-plan-and-above feature, not available on the Free plan. No upgrade or paid plan was selected. The Edge Functions therefore add a separate server-side Pwned Passwords range check on account creation and recovery. Only the first five characters of the SHA-1 hash are sent to Have I Been Pwned; the full hash and password remain in the Edge Function. Requests fail closed if the screening service is unavailable. This is an application-level mitigation, **not** a claim that Supabase's dashboard feature has been enabled, and it does not retroactively inspect existing passwords.
+
+References:
+- Supabase password security and plan requirement: https://supabase.com/docs/guides/auth/password-security
+- Supabase pricing matrix: https://supabase.com/pricing
+- HIBP range/k-anonymity and Add-Padding: https://haveibeenpwned.com/API/V3
+
+## Remaining integration gates
+
+- The migration and Edge Functions are source-controlled only. No production or staging Supabase schema, settings, functions, or data were changed.
+- Apply the migration to an isolated staging project, deploy all four functions, and run the PostgreSQL and live Auth integration suites before production authorization.
+- The one-time recovery code must be retained by the user. Accounts created before deployment can enroll using the signed-in "Generate recovery code" flow. If a user loses the code, there is no email reset route because the current product does not collect verified email addresses.
+- Recovery consumes the code before updating the password. If the Auth password update fails after code consumption, the user needs support-assisted recovery; this failure path must be exercised in staging and may warrant a transactional RPC redesign.
+- Account deletion is permanent and requires the current password. Confirm Auth deletion cascades the exact deployed progress tables and any future account-owned tables before release.
