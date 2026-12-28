@@ -270,7 +270,7 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 55 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 480 pending.
+Current source dispositions: 55 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 478 pending.
 
 
 ### Additional current-source confirmations from the current 619-record source set
@@ -334,3 +334,6 @@ Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir
 
 
 The official USPSTF prediabetes/type 2 diabetes screening page was also checked directly: its August 24, 2021 final recommendation remains the posted final statement, with no update-in-progress notice on the page. It recommends screening asymptomatic, nonpregnant adults aged 35–70 years with overweight or obesity (Grade B). This source is now marked current; the automated scanner's network error is treated as an access limitation, not a dead link.
+
+
+Two additional current CDC sources are now represented in the register: the pertussis postexposure-prophylaxis page (December 2, 2025), cited by BARKLEY-0062 alongside the PCR and treatment pages, and CDC sickle-cell fever/infection guidance (updated May 14, 2024 and August 7, 2026), cited by BARKLEY-0409. The current disposition total is **58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 478 pending**.
