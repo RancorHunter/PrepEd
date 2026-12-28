@@ -129,7 +129,7 @@ try {
   assert.deepEqual(await deletedRead.json(), [], "Deleted account progress was not cascaded.");
   await deleteAccount(accounts[1], sessionB);
 
-  console.log("STAGING ACCEPTANCE PASSED: two synthetic registrations, sign-in, refresh-token rotation/replay rejection, recovery-code rotation, one-time recovery, concurrent independent account progress, cross-account RLS isolation, account deletion, and progress cascade.");
+  console.log("STAGING ACCEPTANCE PASSED: two synthetic registrations, sign-in, refresh-token rotation and post-recovery session revocation, recovery-code rotation, one-time recovery, concurrent independent account progress, cross-account RLS isolation, account deletion, and progress cascade.");
 } catch (error) {
   console.error(error);
   // Best-effort cleanup: a failed replay assertion may have correctly revoked
