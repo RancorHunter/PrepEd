@@ -70,7 +70,21 @@ Deno.serve(async request => {
     });
     if (consumeError || !userId) return reply(400, { error: "Unable to verify recovery details. Check the username and recovery code." }, origin);
     const { error: updateError } = await admin.auth.admin.updateUserById(userId, { password });
-    if (updateError) return reply(503, { error: "The recovery code was accepted but the password could not be changed. Contact PrepEd support." }, origin);
+    if (updateError) {
+      // Restore the one-time code only when Auth returns a definitive client
+      // rejection. A timeout or server error is ambiguous: the password may
+      // already have changed, so do not risk making the same code reusable.
+      const status = Number((updateError as { status?: number }).status);
+      if (status >= 400 && status < 500) {
+        const { error: restoreError } = await admin.rpc("store_account_recovery_code", {
+          p_user_id: userId, p_code_hash: hash
+        });
+        if (!restoreError) {
+          return reply(503, { error: "The password could not be changed. Your recovery code remains valid; try again." }, origin);
+        }
+      }
+      return reply(503, { error: "The recovery attempt could not be completed safely. Contact PrepEd support before retrying." }, origin);
+    }
 
     // The Admin signOut endpoint requires a user's JWT, not a user ID.
     // Establish a short-lived session with the new password solely to obtain
