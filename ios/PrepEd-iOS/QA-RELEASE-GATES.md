@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The 613-URL source register currently has 532 pending records and 81 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The 613-URL source register currently has 528 pending records and 85 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 613 unique URLs; 532 pending and 81 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 613 unique URLs; 528 pending and 85 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -268,3 +268,11 @@ Three more source records were verified against official publisher resources and
 The automated link scan in run #52215554261 checked 613 URLs: 465 returned HTTP 2xx, 140 were blocked/restricted (401/403/407), four returned 5xx, three had network errors, and one returned 405. Access-restricted results are not classified as dead links. The eight non-2xx/non-restricted cases need targeted follow-up; link reachability is not publisher-currentness or clinical claim approval.
 
 The current source register now records 532 pending URLs and 81 non-pending dispositions, including three current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+
+
+Three AAO source records were also corrected and marked current:
+- BARKLEY-0252 now cites AAO's 2024 Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration PPP plus the AAO 2026 floaters/flashes resource.
+- BARKLEY-0254 now cites the official July 2025 Cataract in the Adult Eye PPP PDF.
+- BARKLEY-0408 now cites the 2023 Conjunctivitis PPP (publisher page dated February 2024), which includes allergic conjunctivitis.
+
+AAO states that PPP recommendations are reviewed annually and each remains valid for five years unless superseded. The question wording and answer keys were not changed. Source currency is not independent clinical signoff.
