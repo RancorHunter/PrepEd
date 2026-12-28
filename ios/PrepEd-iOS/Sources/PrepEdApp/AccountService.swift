@@ -53,6 +53,11 @@ public final class AccountService: ObservableObject {
     private let keychainService = "com.preped.ios.account"
     private var storedAuth: StoredAuth?
     private var progressSyncTail: Task<Void, Never>?
+    // Coalesce simultaneous refreshes so rotating refresh tokens are never
+    // redeemed concurrently by overlapping API requests.
+    private var refreshInFlight: Task<StoredAuth, Error>?
+    private var refreshInFlightID: UUID?
+    private var authGeneration = 0
 
     private init() {
         storedAuth = Self.readKeychain(service: keychainService)
@@ -103,6 +108,9 @@ public final class AccountService: ObservableObject {
                 account: newAccount
             )
             try Self.writeKeychain(newAuth, service: keychainService)
+            authGeneration += 1
+            refreshInFlight = nil
+            refreshInFlightID = nil
             storedAuth = newAuth
             account = newAccount
             lastError = nil
@@ -189,6 +197,9 @@ public final class AccountService: ObservableObject {
             throw Self.serverError(data, fallback: "Account deletion failed.")
         }
         ProgressStorageKey.clearLocalData(accountID: auth.account.id)
+        authGeneration += 1
+        refreshInFlight = nil
+        refreshInFlightID = nil
         storedAuth = nil
         account = nil
         recoveryCode = nil
@@ -196,6 +207,9 @@ public final class AccountService: ObservableObject {
     }
 
     public func signOut() {
+        authGeneration += 1
+        refreshInFlight = nil
+        refreshInFlightID = nil
         if let token = storedAuth?.accessToken {
             Task { [projectURL, publishableKey] in
                 var request = URLRequest(url: projectURL.appending(path: "auth/v1/logout"))
@@ -280,25 +294,69 @@ public final class AccountService: ObservableObject {
     private func validAuth() async throws -> StoredAuth {
         guard let auth = storedAuth else { throw AccountError.notSignedIn }
         if auth.expiresAt > Date() { return auth }
-        var request = URLRequest(url: projectURL.appending(path: "auth/v1/token").appending(queryItems: [URLQueryItem(name: "grant_type", value: "refresh_token")]))
+
+        if let refreshInFlight {
+            return try await refreshInFlight.value
+        }
+
+        let requestID = UUID()
+        let generation = authGeneration
+        let task = Task { @MainActor in
+            try await self.refreshAuth(auth, generation: generation)
+        }
+        refreshInFlight = task
+        refreshInFlightID = requestID
+
+        do {
+            let refreshed = try await task.value
+            if refreshInFlightID == requestID {
+                refreshInFlight = nil
+                refreshInFlightID = nil
+            }
+            return refreshed
+        } catch {
+            if refreshInFlightID == requestID {
+                refreshInFlight = nil
+                refreshInFlightID = nil
+            }
+            throw error
+        }
+    }
+
+    private func refreshAuth(_ auth: StoredAuth, generation: Int) async throws -> StoredAuth {
+        var request = URLRequest(
+            url: projectURL.appending(path: "auth/v1/token").appending(queryItems: [
+                URLQueryItem(name: "grant_type", value: "refresh_token")
+            ])
+        )
         request.httpMethod = "POST"
         request.setValue(publishableKey, forHTTPHeaderField: "apikey")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["refresh_token": auth.refreshToken])
+
         let (data, response) = try await URLSession.shared.data(for: request)
+        guard generation == authGeneration,
+              storedAuth?.refreshToken == auth.refreshToken else {
+            throw AccountError.notSignedIn
+        }
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             signOut()
             throw Self.serverError(data, fallback: "Your session expired. Please sign in again.")
         }
+
         let decoded = try JSONDecoder().decode(AuthResponse.self, from: data)
         let refreshed = StoredAuth(
             accessToken: decoded.access_token,
             refreshToken: decoded.refresh_token,
-            expiresAt: Date().addingTimeInterval(TimeInterval(decoded.expires_in - 60)),
+            expiresAt: Date().addingTimeInterval(TimeInterval(max(0, decoded.expires_in - 60))),
             account: auth.account
         )
-        storedAuth = refreshed
+        guard generation == authGeneration,
+              storedAuth?.refreshToken == auth.refreshToken else {
+            throw AccountError.notSignedIn
+        }
         try Self.writeKeychain(refreshed, service: keychainService)
+        storedAuth = refreshed
         return refreshed
     }
 
