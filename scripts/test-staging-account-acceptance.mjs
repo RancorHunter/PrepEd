@@ -81,6 +81,7 @@ try {
   activeSessionA = sessionA;
 
   const codeB = await register(accounts[1]);
+  const sessionA2 = await signIn(accounts[0]);
   const sessionB = await signIn(accounts[1]);
   activeSessionB = sessionB;
   const key = "preped:fnp:v1:progress:aanpcb-fnp-c";
@@ -97,9 +98,18 @@ try {
     assert.equal(response.status, 200, "Staging progress read failed.");
     return response.json();
   }
-  await Promise.all([merge(sessionA, "STAGING-ACCOUNT-A"), merge(sessionB, "STAGING-ACCOUNT-B")]);
+  await Promise.all([
+    merge(sessionA, "STAGING-DEVICE-A"),
+    merge(sessionA2, "STAGING-DEVICE-B"),
+    merge(sessionB, "STAGING-ACCOUNT-B")
+  ]);
   const ownA = await read(sessionA, sessionA.user.id);
   assert.equal(ownA.length, 1, "Account A did not read its own cloud progress.");
+  assert.deepEqual(
+    ownA[0].payload[key].attempts.map(item => item.questionId).sort(),
+    ["STAGING-DEVICE-A", "STAGING-DEVICE-B"],
+    "Concurrent same-account device writes were not both preserved."
+  );
   assert.deepEqual(await read(sessionB, sessionA.user.id), [], "Cross-account RLS exposed account A progress.");
   assert.equal((await read(sessionB, sessionB.user.id)).length, 1, "Account B did not read its own cloud progress.");
 
