@@ -186,3 +186,6 @@ The full validation log for run 51826145246 was inspected, not inferred from its
 - The FNP reference audit reconciled to every reference in the 1,093-question bank. The current CMC reference-audit record reports 1,167 reference instances across 1,030 questions, 364 normalized URL groups, and zero pending currency-review groups/instances/source records.
 
 These are CI results on `2a20d4f35d9a7208057b4262e7f86d3387004624`; they do not certify independent clinician approval or resolve any human clinical decisions.
+
+
+- FNP reference inventory: **1,285 reference instances**, **783 normalized URL groups**, **316 pre-2022 instances**, zero missing publication years, zero missing URLs, and zero pending currency-review groups/instances. Older references have been assigned objective-specific dispositions; age alone is not treated as obsolescence.
