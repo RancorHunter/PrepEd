@@ -5,7 +5,7 @@ select set_config('request.jwt.claim.sub', '11111111-1111-4111-8111-111111111111
 select * from public.merge_user_progress('{
   "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","correct":true}]},
   "preped:fnp:v1:bookmarks:aanpcb-fnp-c":["q1"],
-  "preped:fnp:v1:bookmarkChanges:aanpcb-fnp-c":{"q1":{"bookmarked":true,"updatedAt":100}},
+  "preped:fnp:v1:bookmarkChanges:aanpcb-fnp-c":{"q1":{"bookmarked":true,"updatedAt":100},"q2":{"bookmarked":true,"updatedAt":"unknown"}},
   "preped:fnp:v1:examHistory:aanpcb-fnp-c":[{"completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":10}],
   "custom":{"left":1},
   "preped:fnp:v1:progress:cmc":{"attempts":[]},
@@ -35,8 +35,8 @@ begin
   if p->'preped:fnp:v1:progress:aanpcb-fnp-c'->'attempts'->0->>'correct' <> 'false' then
     raise exception 'newer attempt value did not win';
   end if;
-  if jsonb_array_length(p->'preped:fnp:v1:bookmarks:aanpcb-fnp-c') <> 0 then
-    raise exception 'bookmark removal tombstone was lost';
+  if p->'preped:fnp:v1:bookmarks:aanpcb-fnp-c' <> '["q2"]'::jsonb then
+    raise exception 'bookmark removal tombstone or malformed timestamp handling failed';
   end if;
   if p->'custom' <> '{"left":1,"right":2}'::jsonb then
     raise exception 'unknown nested object keys were overwritten';
