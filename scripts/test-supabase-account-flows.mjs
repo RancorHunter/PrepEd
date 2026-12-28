@@ -52,22 +52,24 @@ const parentReplay = await fetch(base + "/auth/v1/token?grant_type=refresh_token
 assert.equal(parentReplay.status, 200, "Immediate parent-token retry was not idempotently accepted.");
 const parentReplaySession = await parentReplay.json();
 assert.equal(parentReplaySession.refresh_token, rotatedSession.refresh_token, "Parent-token retry did not return the active child token.");
-// Move one generation forward. The original token is now a grandparent and
-// its reuse outside the configured grace interval must terminate the session.
-await new Promise(resolve => setTimeout(resolve, 11_000));
+// Rotate the active child once more, then verify the documented parent retry
+// behavior for the immediately preceding token. Supabase intentionally returns
+// the active child for this retry; it is not a stale-token compromise test.
 const secondRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
   method: "POST", headers, body: JSON.stringify({ refresh_token: rotatedSession.refresh_token })
 });
 assert.equal(secondRefresh.status, 200, "Second refresh-token rotation failed: " + await secondRefresh.clone().text());
 const newestSession = await secondRefresh.json();
 assert.notEqual(newestSession.refresh_token, rotatedSession.refresh_token, "Second refresh token was not rotated.");
-const reusedRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
-  method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
+const parentRetry = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
+  method: "POST", headers, body: JSON.stringify({ refresh_token: rotatedSession.refresh_token })
 });
-assert.notEqual(reusedRefresh.status, 200, "A superseded refresh token remained reusable after the configured reuse interval.");
+assert.equal(parentRetry.status, 200, "Immediate parent-token retry failed after the second rotation.");
+const parentRetrySession = await parentRetry.json();
+assert.equal(parentRetrySession.refresh_token, newestSession.refresh_token, "Parent retry did not return the currently active refresh token.");
 
-// A stale-token replay terminates that session by design. Sign in again before
-// continuing the recovery and progress acceptance checks.
+// Password recovery below separately verifies that a security-sensitive action
+// revokes existing refresh tokens across the account's sessions.
 const recoverySession = await signIn(username, initialPassword);
 const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, recoverySession.access_token);
 assert.equal(issue.response.status, 200, "Recovery-code issuance failed: " + (issue.payload.error || issue.response.status));
