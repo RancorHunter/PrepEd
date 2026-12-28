@@ -20,7 +20,7 @@ async function isKnownCompromisedPassword(password: string): Promise<boolean> {
   });
   if (!response.ok) throw new Error("Password screening service unavailable");
   const suffix = hash.slice(5);
-  const matches = (await response.text()).split(/\\r?\\n/);
+  const matches = (await response.text()).split(/\r?\n/);
   return matches.some(line => {
     const [candidate, count] = line.trim().split(":");
     return candidate?.toUpperCase() === suffix && Number(count) > 0;
