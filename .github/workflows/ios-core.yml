@@ -244,6 +244,22 @@ jobs:
             sleep 3
             xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-$appearance.png"
           done
+          # Exercise the native layout under Apple's largest accessibility text
+          # category and increased-contrast setting; retain screenshots for review.
+          xcrun simctl ui "$DEVICE_UDID" appearance light
+          xcrun simctl ui "$DEVICE_UDID" content_size accessibility-extra-extra-extra-large
+          xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
+          xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
+          sleep 4
+          xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-accessibility-text.png"
+          xcrun simctl ui "$DEVICE_UDID" increase_contrast enabled
+          xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
+          xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
+          sleep 4
+          xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-accessibility-contrast.png"
+          # Restore simulator UI overrides so later steps are deterministic.
+          xcrun simctl ui "$DEVICE_UDID" content_size large
+          xcrun simctl ui "$DEVICE_UDID" increase_contrast disabled
           width="$(sips -g pixelWidth Resources/AppIcon.png | awk '/pixelWidth/ {print $2}')"
           height="$(sips -g pixelHeight Resources/AppIcon.png | awk '/pixelHeight/ {print $2}')"
           test "$width" = "1024"
@@ -258,5 +274,7 @@ jobs:
             ${{ runner.temp }}/preped-ios-system.png
             ${{ runner.temp }}/preped-ios-light.png
             ${{ runner.temp }}/preped-ios-dark.png
+            ${{ runner.temp }}/preped-ios-accessibility-text.png
+            ${{ runner.temp }}/preped-ios-accessibility-contrast.png
             ios/PrepEd-iOS/Resources/AppIcon.png
           if-no-files-found: ignore
