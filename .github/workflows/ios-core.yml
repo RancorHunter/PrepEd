@@ -1,5 +1,9 @@
 name: PrepEd iOS Core
 
+concurrency:
+  group: preped-ios-core-${{ github.ref }}
+  cancel-in-progress: true
+
 on:
   push:
     branches:
@@ -23,7 +27,6 @@ on:
       - "fnp.html"
       - "tests/sql/**"
       - "data/**"
-      - "data/cmc/**"
       - "docs/**"
       - "scripts/test-atomic-progress-sync.sh"
       - "scripts/test-supabase-account-flows.mjs"
