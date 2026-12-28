@@ -247,3 +247,12 @@ The source register `data/audits/barkley-publisher-source-register.json` now lin
 ## Current release disposition
 
 **Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 609-URL publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
+
+
+### Additional Barkley ACOG/AAN publisher checks (2026-12-28)
+
+ACOG's December 2026 List of Titles confirms the latest review dates for ten question-linked documents: PB200 (2025), CO797 (2025), PB228 (2025), CO518 (2025), CO700 (2025), CO762 (2024), CO823 (2024), PB183 (2024), PB193 (2025), and PB222 (2026). The same list records CO181/Rh D alloimmunization as reaffirmed 2026. These are publisher-status checks only; the associated questions still require claim-by-claim review. The Rh-factor FAQ has no visible date, and the Guideline Central summary should be replaced or supplemented by primary ACOG guidance.
+
+IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
+
+Barkley source register: 36/609 URLs have publisher-status triage; 573 remain pending. AAP 19, ACOG 15, AAN 2. The 393 no-year figure remains citation instances, not unique URLs. Full source and claim alignment plus independent clinical signoff remain release blockers.

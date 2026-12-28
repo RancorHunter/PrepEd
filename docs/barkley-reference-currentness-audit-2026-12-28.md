@@ -156,3 +156,46 @@ AAP states that clinical practice guidelines automatically expire five years aft
 The source register records 22 of 609 URLs as triaged and 587 as pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
 
 No Barkley question text was changed in this expanded publisher triage. No independent pediatric/primary-care clinical signoff has been obtained. The Barkley clinical-content release gate remains open.
+
+
+## Additional publisher-status verification — 2026-12-28
+
+### ACOG publisher index
+
+The ACOG *List of Titles — December 2026* states that ACOG documents are routinely reviewed and that the "reaffirmed date" is the date the document was last reviewed. It confirms current publisher-list status for the following cited guidance:
+
+| Question ID(s) | ACOG document | Publisher-listed last review |
+|---|---|---:|
+| BARKLEY-0380 | Practice Bulletin 200 — Early Pregnancy Loss | 2025 |
+| BARKLEY-0132 | Committee Opinion 797 — Group B Streptococcal Early-Onset Disease | 2025 |
+| BARKLEY-0376 | Practice Bulletin 228 — Symptomatic Uterine Leiomyomas | 2025 |
+| BARKLEY-0511, BARKLEY-0512 | Committee Opinion 518 — Intimate Partner Violence | 2025 |
+| BARKLEY-0129 | Committee Opinion 700 — Methods for Estimating the Due Date | 2025 |
+| BARKLEY-0507 | Committee Opinion 762 — Prepregnancy Counseling | 2024 |
+| BARKLEY-0540 | Committee Opinion 823 — Health Care for Transgender and Gender Diverse Individuals | 2024 |
+| BARKLEY-0138 | Practice Bulletin 183 — Postpartum Hemorrhage | 2024 |
+| BARKLEY-0140 | Practice Bulletin 193 — Tubal Ectopic Pregnancy | 2025 |
+| BARKLEY-0136 | Practice Bulletin 222 — Gestational Hypertension and Preeclampsia | 2026 |
+
+ACOG also lists Committee Opinion 181, Prevention of Rh D Alloimmunization, with a 2026 reaffirmation and an associated Practice Advisory/Clinical Practice Update. The Rh-factor patient FAQ has no visible publication date; the third-party Guideline Central summary should not be the sole clinical authority.
+
+These confirmations close the *publisher-status lookup* for the listed source records only. They do not prove that every claim in the mapped question is supported by the source, that all relevant interim updates have been incorporated, or that the question has passed independent clinician review. All mapped records therefore remain in claim-alignment review.
+
+The ACOG source URL associated with the placenta-previa question was not found in the December 2026 ACOG current-title list; its publisher identity/status remains unresolved. Patient FAQ pages without dated update markers also remain in the source queue.
+
+Primary status evidence:
+- ACOG, *List of Titles — December 2026*: https://dam.acog.org/download/assets/combined%2Blist%2Bof%2Btitles.pdf/65437dc40d0611f19fe8aab38ec00ea2
+- The list defines reaffirmed date as the date the document was last reviewed and identifies the current Committee Opinion and Practice Bulletin entries.
+
+### AAN and joint AAN/IDSA source checks
+
+- The IDSA current guideline index lists the 2020 AAN/ACR/IDSA Lyme disease guideline as **Current**. The guideline itself describes an approximately two-year currency-review schedule. No newer Lyme guideline appeared in the current IDSA index on this check. The BARKLEY-0276 source is therefore marked current per the IDSA publisher index, with question-level recommendation alignment still required.
+- The 2015 AAN/AES adult first-unprovoked-seizure guideline is still directly accessible from the journal/PMC. A secondary AAPP guideline index reports a 2024 reaffirmation, but the official AAN status could not be independently confirmed in this check. BARKLEY-0382 remains held for publisher-status confirmation rather than being declared current.
+
+### Corrected source-organization metadata
+
+Four citation records were reclassified to their actual source publishers rather than the organizations mentioned in the citation text: ADA Standards (BARKLEY-0131), CDC folic-acid guidance (BARKLEY-0130), CPIC G6PD pharmacogenetics guideline (BARKLEY-0485), and USPSTF aspirin recommendation (BARKLEY-0137). This avoids treating every citation variant that mentions ACOG as an ACOG-published source.
+
+### Updated source-register counts
+
+The machine-readable register now records 36 of 609 unique URLs with publisher-status triage and 573 still pending. Organization-tagged triage: AAP 19, ACOG 15, AAN 2. The 393 no-year figure remains a count of citation instances, not unique sources. All triage remains distinct from question-by-question claim alignment and independent clinical signoff.
