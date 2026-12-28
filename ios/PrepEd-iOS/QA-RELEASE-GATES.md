@@ -146,3 +146,20 @@ On 2026-12-28, AACN's official [Certification Exam Administration FAQ](https://w
 ### Remaining unverified gates
 
 No new evidence closes the following gates: production atomic sync migration and client rollout; password recovery and account deletion; enabling leaked-password protection; controlled real-account and multi-device tests; user-selectable System/Light/Dark appearance; full VoiceOver, Dynamic Type, contrast, and iPad audit; physical iPhone acceptance; final icon/launch assets; public privacy/support pages and legal review; and independent clinical review for Barkley, CCRN, and CMC. The source-level documentation and prepared proposals do not count as implementation or acceptance.
+
+
+### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
+
+A direct recount of the 13 source batches on this branch found 553 questions, 756 reference instances, 718 unique citation strings, and 609 unique extracted URLs. Of the 756 reference instances, 393 citation strings contain no four-digit year and 363 do. The 393 figure is a count of citation instances, not unique sources. The previous Barkley audit narrative's 753 reference instances / 715 unique strings is stale and must be reconciled.
+
+Organization text-match counts in the stored citations: AAP 26 instances (10 without a year), AAN 2 (0 without a year), and ACOG 32 (13 without a year). These are not unique-source counts.
+
+Preliminary AAP publisher-policy review found that AAP reviews clinical practice guidelines on a five-year cycle and that guidance may be reaffirmed, revised, or retired after that period. AAP also separates current guidelines from under-review/expired guidance. Specific old AAP citations require current-status evidence:
+- BARKLEY-0166 cites the 2021 well-appearing febrile-infant guideline for a sleepy, poorly feeding infant. The guideline explicitly excludes moderately/severely ill infants and says not to apply its pathway when well appearance is uncertain. This is a citation-to-population mismatch requiring a source specifically addressing ill-appearing febrile neonates and pediatric clinician review.
+- BARKLEY-0167 and BARKLEY-0168 cite the 2013 AOM guideline; formal reaffirmation/current replacement and current treatment claim alignment remain unverified.
+- BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
+- BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
+
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The complete 609-URL publisher verification, ACOG-specific currency review, and qualified independent clinical signoff remain open.
+
+AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
