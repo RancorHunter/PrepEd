@@ -33,7 +33,7 @@ final class StudySessionSnapshotTests: XCTestCase {
 
 
     func testPersistedSnapshotSurvivesStoreRecreationLikeAnAppRestart() throws {
-        let suiteName = "com.preped.tests.session-restart.\\(UUID().uuidString)"
+        let suiteName = "com.preped.tests.session-restart.\(UUID().uuidString)"
         let defaults = try XCTUnwrap(UserDefaults(suiteName: suiteName))
         defer { defaults.removePersistentDomain(forName: suiteName) }
 
@@ -219,7 +219,7 @@ final class StudySessionSnapshotTests: XCTestCase {
         try ["Q1", "Q2"].map { id in
             let json = """
             {
-              "questionId":"\\(id)",
+              "questionId":"\(id)",
               "title":"Fixture",
               "stem":"Fixture stem",
               "options":{"A":"One","B":"Two"},
