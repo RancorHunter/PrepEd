@@ -880,7 +880,7 @@ struct StudySessionView: View {
         submitted = false
         startedAt = nil
         sessionID = nil
-        UserDefaults.standard.removeObject(forKey: activeSessionKey)
+        StudySessionSnapshotStore().clear(forKey: activeSessionKey)
     }
 
     private func persistActiveSession() {
@@ -904,13 +904,11 @@ struct StudySessionView: View {
             startedAt: startedAt,
             savedAt: Date()
         )
-        guard let data = try? JSONEncoder().encode(snapshot) else { return }
-        UserDefaults.standard.set(data, forKey: activeSessionKey)
+        StudySessionSnapshotStore().save(snapshot, forKey: activeSessionKey)
     }
 
     private func restoreActiveSession() {
-        guard let data = UserDefaults.standard.data(forKey: activeSessionKey),
-              let snapshot = try? JSONDecoder().decode(StudySessionSnapshot.self, from: data),
+        guard let snapshot = StudySessionSnapshotStore().load(forKey: activeSessionKey),
               snapshot.isRestorable(
                 certificationID: certification.rawValue,
                 accountID: account.account?.id,
