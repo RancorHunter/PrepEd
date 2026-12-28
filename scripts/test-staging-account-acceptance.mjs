@@ -52,16 +52,25 @@ try {
   });
   assert.equal(rotated.response.status, 200, "Staging refresh-token rotation failed.");
   assert.notEqual(rotated.payload.refresh_token, firstSession.refresh_token, "Refresh token was not rotated.");
-  // Obtain the replay response only after Supabase's refresh-token reuse grace
-  // interval has elapsed. A delay after the request would test the wrong thing.
+  // Supabase permits replay of the immediate parent token and returns the
+  // active child. Advance one more generation, wait beyond the reuse interval,
+  // then replay the original grandparent token to exercise reuse detection.
   await new Promise(resolve => setTimeout(resolve, 11_000));
+  const secondRotation = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: rotated.payload.refresh_token
+  });
+  assert.equal(secondRotation.response.status, 200, "Second staging refresh-token rotation failed.");
+  assert.notEqual(secondRotation.payload.refresh_token, rotated.payload.refresh_token, "Second staging refresh token was not rotated.");
   const replay = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: firstSession.refresh_token
   });
-  assert.notEqual(replay.response.status, 200, "Consumed staging refresh token remained reusable after the configured reuse interval.");
-  activeSessionA = rotated.payload;
+  assert.notEqual(replay.response.status, 200, "A superseded staging refresh token remained reusable after the configured reuse interval.");
 
-  const issued = await post("/functions/v1/issue-recovery-code", { password: accounts[0].password }, rotated.payload.access_token);
+  // A stale-token replay terminates the affected session. Reauthenticate before
+  // continuing the recovery and multi-device acceptance assertions.
+  activeSessionA = await signIn(accounts[0]);
+
+  const issued = await post("/functions/v1/issue-recovery-code", { password: accounts[0].password }, activeSessionA.access_token);
   assert.equal(issued.response.status, 200, "Staging recovery-code rotation failed.");
   assert.match(issued.payload.recoveryCode, /^[A-Za-z0-9_-]{32}$/);
   assert.notEqual(issued.payload.recoveryCode, originalCode, "Recovery code did not rotate.");
