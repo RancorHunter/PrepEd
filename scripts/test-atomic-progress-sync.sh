@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
-: "\${PGPASSWORD:=postgres}"
+: "${PGPASSWORD:=postgres}"
 export PGPASSWORD
-PGHOST="\${PGHOST:-127.0.0.1}" PGPORT="\${PGPORT:-5432}" PGUSER="\${PGUSER:-postgres}" PGDATABASE="\${PGDATABASE:-postgres}"
+PGHOST="${PGHOST:-127.0.0.1}" PGPORT="${PGPORT:-5432}" PGUSER="${PGUSER:-postgres}" PGDATABASE="${PGDATABASE:-postgres}"
 export PGHOST PGPORT PGUSER PGDATABASE
 psql -v ON_ERROR_STOP=1 -f tests/sql/supabase-test-setup.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261228020000_atomic_progress_and_recovery.sql
