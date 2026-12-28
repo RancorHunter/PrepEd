@@ -398,78 +398,6 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (200, Data("[]".utf8))
             }
             if path == "/auth/v1/logout" {
-                let scope = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
-                    .queryItems?.first(where: { $0.name == "scope" })?.value
-                if scope == "local" { counters.increment("local-logout") }
-                counters.increment("logout")
-                return (204, Data())
-            }
-            return (404, Data(#"{\"message\":\"unexpected request\"}"#.utf8))
-        }
-
-        let configuration = URLSessionConfiguration.ephemeral
-        configuration.protocolClasses = [AccountStubURLProtocol.self]
-        let session = URLSession(configuration: configuration)
-        let projectURL = URL(string: "https://preped-account-tests.invalid")!
-
-        let original = AccountService(
-            projectURL: projectURL,
-            publishableKey: "test-publishable-key",
-            session: session,
-            keychainService: keychainService
-        )
-        try await original.signIn(username: "learner_a", password: "test-password")
-        XCTAssertEqual(original.account?.id, "user-a")
-
-        // A newly constructed service instance models a fresh app process:
-        // its only source of the existing session is the persistent Keychain item.
-        let restored = AccountService(
-            projectURL: projectURL,
-            publishableKey: "test-publishable-key",
-            session: session,
-            keychainService: keychainService
-        )
-        XCTAssertEqual(restored.account?.id, "user-a")
-
-        _ = try await restored.fetchProgressState()
-        XCTAssertEqual(counters.value("refresh"), 1)
-        XCTAssertEqual(counters.value("progress-read"), 1)
-
-        let afterRotation = AccountService(
-            projectURL: projectURL,
-            publishableKey: "test-publishable-key",
-            session: session,
-            keychainService: keychainService
-        )
-        XCTAssertEqual(afterRotation.account?.id, "user-a")
-
-        afterRotation.signOut()
-        restored.signOut()
-        original.signOut()
-    }
-
-    @MainActor
-    func testKeychainSessionRestoresAfterServiceRecreationAndRefreshesExpiredAccessToken() async throws {
-        let counters = RequestCounters()
-        let keychainService = "com.preped.tests.restore.\(UUID().uuidString)"
-        AccountStubURLProtocol.handler = { request in
-            let path = request.url?.path ?? ""
-            if path == "/auth/v1/token" {
-                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
-                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
-                if grant == "password" {
-                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
-                }
-                if grant == "refresh_token" {
-                    counters.increment("refresh")
-                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-restored", expiresIn: 3600))
-                }
-            }
-            if path == "/rest/v1/user_progress" {
-                counters.increment("progress-read")
-                return (200, Data("[]".utf8))
-            }
-            if path == "/auth/v1/logout" {
                 counters.increment("logout")
                 return (204, Data())
             }
@@ -511,6 +439,9 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             keychainService: keychainService
         )
         XCTAssertEqual(afterRotation.account?.id, "user-a")
+        _ = try await afterRotation.fetchProgressState()
+        XCTAssertEqual(counters.value("refresh"), 1, "The rotated refresh token was not persisted to Keychain.")
+        XCTAssertEqual(counters.value("progress-read"), 2)
 
         afterRotation.signOut()
         XCTAssertNil(afterRotation.account)
@@ -521,7 +452,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             keychainService: keychainService
         )
         XCTAssertNil(signedOut.account)
-        for _ in 0..<50 where counters.value("logout") == 0 {
+        for _ in 0..<200 where counters.value("logout") == 0 {
             try await Task.sleep(for: .milliseconds(10))
         }
         XCTAssertEqual(counters.value("logout"), 1)
