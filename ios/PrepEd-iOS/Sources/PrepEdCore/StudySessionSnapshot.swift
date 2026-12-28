@@ -93,7 +93,7 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
         accountID expectedAccountID: String?,
         availableQuestions: [PrepQuestion]
     ) -> Bool {
-        let availableIDs = Set(availableQuestions.map(\\.id))
+        let availableIDs = Set(availableQuestions.map(\.id))
         guard availableIDs.count == availableQuestions.count,
               isValid(
                 certificationID: expectedCertificationID,
@@ -108,7 +108,7 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
             guard let question = byID[questionID],
                   let order = optionOrderByQuestion[questionID] else { return false }
             return order.count == question.options.count &&
-                Set(order) == Set(question.options.map(\\.id))
+                Set(order) == Set(question.options.map(\.id))
         }
         let savedAnswersMatchSource = answers.allSatisfy { questionID, optionID in
             byID[questionID]?.options.contains(where: { $0.id == optionID }) == true
