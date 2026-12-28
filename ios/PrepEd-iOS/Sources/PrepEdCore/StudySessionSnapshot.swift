@@ -85,4 +85,47 @@ public struct StudySessionSnapshot: Codable, Equatable, Sendable {
         }
         return true
     }
+
+    /// Validates the decoded snapshot against the currently loaded source bank.
+    /// This is the same gate used after app termination before restoring UI state.
+    public func isRestorable(
+        certificationID expectedCertificationID: String,
+        accountID expectedAccountID: String?,
+        availableQuestions: [PrepQuestion]
+    ) -> Bool {
+        let availableIDs = Set(availableQuestions.map(\\.id))
+        guard availableIDs.count == availableQuestions.count,
+              isValid(
+                certificationID: expectedCertificationID,
+                accountID: expectedAccountID,
+                availableQuestionIDs: availableIDs
+              ) else {
+            return false
+        }
+
+        let byID = Dictionary(uniqueKeysWithValues: availableQuestions.map { ($0.id, $0) })
+        let optionOrdersMatchSource = questionIDs.allSatisfy { questionID in
+            guard let question = byID[questionID],
+                  let order = optionOrderByQuestion[questionID] else { return false }
+            return order.count == question.options.count &&
+                Set(order) == Set(question.options.map(\\.id))
+        }
+        let savedAnswersMatchSource = answers.allSatisfy { questionID, optionID in
+            byID[questionID]?.options.contains(where: { $0.id == optionID }) == true
+        }
+        let selectedAnswerMatchesCurrentQuestion: Bool
+        if let selectedAnswer,
+           questionIDs.indices.contains(currentIndex),
+           let question = byID[questionIDs[currentIndex]] {
+            selectedAnswerMatchesCurrentQuestion = question.options.contains {
+                $0.id == selectedAnswer
+            }
+        } else {
+            selectedAnswerMatchesCurrentQuestion = selectedAnswer == nil
+        }
+
+        return optionOrdersMatchSource &&
+            savedAnswersMatchSource &&
+            selectedAnswerMatchesCurrentQuestion
+    }
 }
