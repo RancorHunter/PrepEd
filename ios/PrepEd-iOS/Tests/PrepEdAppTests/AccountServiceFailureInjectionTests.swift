@@ -3,13 +3,13 @@ import XCTest
 @testable import PrepEdApp
 @testable import PrepEdCore
 
-@MainActor
 final class AccountServiceFailureInjectionTests: XCTestCase {
     override func tearDown() {
         AccountStubURLProtocol.handler = nil
         super.tearDown()
     }
 
+    @MainActor
     func testConcurrentExpiredSessionRequestsShareOneRefreshTokenRotation() async throws {
         let counters = RequestCounters()
         AccountStubURLProtocol.handler = { request in
@@ -46,6 +46,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         service.signOut()
     }
 
+    @MainActor
     func testLateRefreshCannotReplaceAnAccountThatSignedInWhileItWasPending() async throws {
         let counters = RequestCounters()
         AccountStubURLProtocol.handler = { request in
@@ -93,6 +94,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         service.signOut()
     }
 
+    @MainActor
     func testProgressSyncCanRetryAfterAnInterruptedNetworkResponse() async throws {
         let counters = RequestCounters()
         AccountStubURLProtocol.handler = { request in
@@ -103,7 +105,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             if path == "/rest/v1/rpc/merge_user_progress" {
                 let attempt = counters.increment("progress-sync")
                 if attempt == 1 {
-                    return (503, Data(#"{"message":"simulated temporary outage"}"#.utf8))
+                    throw URLError(.networkConnectionLost)
                 }
                 return (200, Data("null".utf8))
             }
@@ -127,6 +129,45 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         service.signOut()
     }
 
+    @MainActor
+    func testTemporaryOfflineRefreshFailurePreservesSessionForNextRequest() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    let attempt = counters.increment("refresh")
+                    if attempt == 1 { throw URLError(.notConnectedToInternet) }
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-rotated", expiresIn: 3600))
+                }
+            }
+            if path == "/rest/v1/user_progress" {
+                return (200, Data("[]".utf8))
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("The first refresh should fail while the simulated device is offline.")
+        } catch {
+            XCTAssertEqual(service.account?.id, "user-a")
+        }
+
+        let state = try await service.fetchProgressState()
+        XCTAssertEqual(state.count, 0)
+        XCTAssertEqual(counters.value("refresh"), 2)
+        service.signOut()
+    }
+
+    @MainActor
     private func makeService() -> AccountService {
         let configuration = URLSessionConfiguration.ephemeral
         configuration.protocolClasses = [AccountStubURLProtocol.self]
@@ -139,7 +180,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         )
     }
 
-    private static func authBody(
+    nonisolated private static func authBody(
         userID: String,
         username: String,
         refreshToken: String,
@@ -178,7 +219,7 @@ private final class RequestCounters: @unchecked Sendable {
 }
 
 private final class AccountStubURLProtocol: URLProtocol {
-    nonisolated(unsafe) static var handler: ((URLRequest) -> (Int, Data))?
+    nonisolated(unsafe) static var handler: ((URLRequest) throws -> (Int, Data))?
 
     override class func canInit(with request: URLRequest) -> Bool { true }
     override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
@@ -188,19 +229,23 @@ private final class AccountStubURLProtocol: URLProtocol {
             client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
             return
         }
-        let (statusCode, data) = handler(request)
-        guard let response = HTTPURLResponse(
-            url: request.url!,
-            statusCode: statusCode,
-            httpVersion: "HTTP/1.1",
-            headerFields: ["Content-Type": "application/json"]
-        ) else {
-            client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
-            return
+        do {
+            let (statusCode, data) = try handler(request)
+            guard let response = HTTPURLResponse(
+                url: request.url!,
+                statusCode: statusCode,
+                httpVersion: "HTTP/1.1",
+                headerFields: ["Content-Type": "application/json"]
+            ) else {
+                client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
+                return
+            }
+            client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
+            client?.urlProtocol(self, didLoad: data)
+            client?.urlProtocolDidFinishLoading(self)
+        } catch {
+            client?.urlProtocol(self, didFailWithError: error)
         }
-        client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
-        client?.urlProtocol(self, didLoad: data)
-        client?.urlProtocolDidFinishLoading(self)
     }
 
     override func stopLoading() {}
