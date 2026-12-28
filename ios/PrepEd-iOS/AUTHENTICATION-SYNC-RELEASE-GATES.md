@@ -172,3 +172,33 @@ On code head `9224af92a73ac26fd4554ec964e88ec59e7e6d09`, run [#52244449648](http
 - macOS 26 simulator build/install/launch and Apple-only URLProtocol tests: **queued**; no simulator result or screenshots exist yet.
 
 The eight Apple-only tests have been source-reviewed and type-checked against a Swift 6 test harness, but they have **not** been executed by the Apple runner. Do not treat them as passed until the macOS job completes.
+
+
+## Isolated Supabase staging deployment — 2026-12-28
+
+An isolated Free-tier project was created after explicit user authorization and a verified $0/month project quote:
+
+- Project: `PrepEd-iOS-Staging`
+- Project ref: `zqkkfekpjgktdcnroqje`
+- Region: `us-east-1`
+- API URL: `https://zqkkfekpjgktdcnroqje.supabase.co`
+- Production project `ljawmtymhkdqgbkudzmi` was not modified.
+
+The staging database now has the three production baseline migrations reconstructed from read-only production catalog inspection, plus the branch's `20261228020000_atomic_progress_and_recovery.sql` migration. The rate-limit HMAC pepper was generated independently in staging; no production data or secret was copied.
+
+The following branch Edge Functions are deployed to staging only: `username-register` v3, `recover-account` v1, `issue-recovery-code` v1, and `delete-account` v1. The username registration and recovery functions include the branch's k-anonymity Pwned Passwords screening helper. JWT verification remains disabled only for public registration/recovery endpoints; authenticated recovery-code issuance and account deletion require JWT verification. Staging CORS allowlists localhost origins rather than the production web origin.
+
+Initial staging checks:
+- `user_progress` exists with RLS enabled and all three owner-scoped policies.
+- Anonymous users cannot read progress or execute the merge/recovery RPCs.
+- Authenticated users can execute `merge_user_progress`.
+- Only `service_role` can execute the private recovery/rate-limit RPCs.
+- Registration rate-limit RPC returned an allowed result for a synthetic staging-only test identifier.
+- Supabase linter reports informational `rls_enabled_no_policy` findings for the private tables. These tables intentionally have no client policies and have no grants to client roles; access is restricted to their narrowly granted security-definer RPCs.
+- Staging security/performance/health checks completed; no critical or warning findings were returned, only the expected informational private-table RLS findings.
+
+Native app builds can target staging without changing the production defaults by setting these process environment variables in the launch environment:
+`PREPED_SUPABASE_URL=https://zqkkfekpjgktdcnroqje.supabase.co`
+`PREPED_SUPABASE_PUBLISHABLE_KEY=<staging publishable key>`
+
+**Still outstanding:** controlled synthetic account registration/sign-in, two-device progress concurrency, recovery-code rotation and one-time recovery, account deletion/cascade, and live native-client acceptance have not yet been executed against staging. The connected management interface can deploy functions and run SQL but does not expose a direct Auth Admin user-creation or arbitrary HTTP POST action, so no credentials or synthetic user records have been fabricated through SQL. Use the native client against the staging URL and a dedicated synthetic account for these acceptance tests. Production remains untouched.
