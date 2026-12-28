@@ -22,8 +22,8 @@ function classify(status) {
 function metaValue(html, names) {
   for (const name of names) {
     const escaped = name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    const match = html.match(new RegExp('<meta[^>]+(?:name|property)=["\\']' + escaped + '["\\'][^>]+content=["\\']([^"\\']+)["\\']', "i"))
-      || html.match(new RegExp('<meta[^>]+content=["\\']([^"\\']+)["\\'][^>]+(?:name|property)=["\\']' + escaped + '["\\']', "i"));
+    const match = html.match(new RegExp(`<meta[^>]+(?:name|property)=["']${escaped}["'][^>]+content=["']([^"']+)["']`, "i"))
+      || html.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]+(?:name|property)=["']${escaped}["']`, "i"));
     if (match?.[1]) return match[1].trim();
   }
   return null;
