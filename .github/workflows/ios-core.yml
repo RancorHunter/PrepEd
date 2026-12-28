@@ -270,7 +270,18 @@ jobs:
         run: |
           test -x "$XTOOL_BIN"
           test -n "$DEVICE_UDID"
-          "$XTOOL_BIN" dev run --simulator
+          xcrun simctl list devices | grep "$DEVICE_UDID" | grep -q "Booted"
+          # Build the simulator slice explicitly, then install to the exact
+          # UDID selected above. This avoids xtool's implicit "booted" target,
+          # which can select a different device on multi-simulator runners.
+          "$XTOOL_BIN" dev build --triple x86_64-apple-ios-simulator
+          APP_PATH="$PWD/xtool/PrepEdApp.app"
+          if [ ! -d "$APP_PATH" ]; then
+            echo "Expected simulator app bundle at $APP_PATH"
+            find "$PWD/xtool" -maxdepth 3 -name "*.app" -print
+            exit 1
+          fi
+          xcrun simctl install "$DEVICE_UDID" "$APP_PATH"
           xcrun simctl get_app_container "$DEVICE_UDID" com.preped.mobile app
       - name: Launch app and capture system, light, and dark appearances
         timeout-minutes: 10
