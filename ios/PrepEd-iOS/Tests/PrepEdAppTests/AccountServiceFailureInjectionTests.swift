@@ -180,6 +180,49 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         service.signOut()
     }
 
+
+    @MainActor
+    func testDefinitiveRefreshRejectionClearsExpiredAccountSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    counters.increment("refresh")
+                    return (401, Data(#"{"message":"invalid refresh token"}"#.utf8))
+                }
+            }
+            if path == "/rest/v1/user_progress" {
+                counters.increment("progress-read")
+                return (200, Data("[]".utf8))
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("A definitive refresh-token rejection must fail the protected request.")
+        } catch {
+            XCTAssertNil(service.account)
+        }
+
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("A cleared session must not retry cloud requests.")
+        } catch {
+            XCTAssertNil(service.account)
+        }
+        XCTAssertEqual(counters.value("refresh"), 1)
+        XCTAssertEqual(counters.value("progress-read"), 0)
+    }
+
     @MainActor
     func testTemporaryOfflineRefreshFailurePreservesSessionForNextRequest() async throws {
         let counters = RequestCounters()
