@@ -2,7 +2,7 @@
 
 **Scope:** read-only review of the 553-question Barkley source bank on `feat/preped-ios-native-foundation`.  
 **Purpose:** quantify missing citation-date metadata and record initial publisher-level findings.  
-**Status:** preliminary triage; not a complete 629-record publisher audit or independent clinical signoff.
+**Status:** preliminary triage; not a complete 632-record publisher audit or independent clinical signoff.
 
 ## Reconciled reference inventory
 
@@ -13,12 +13,12 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Questions | 553 |
 | Questions with at least one reference | 553 |
 | Reference instances | 766 |
-| Unique citation strings | 723 |
-| Publisher source-register URL records | 629 (624 directly cited + 5 supplemental) |
-| Reference instances with a four-digit publication year | 424 |
-| Reference instances without a four-digit publication year | 342 |
+| Unique citation strings | 720 |
+| Publisher source-register URL records | 632 (627 directly cited + 5 supplemental) |
+| Reference instances with a four-digit publication year | 436 |
+| Reference instances without a four-digit publication year | 330 |
 
-**Important distinction:** the 629 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 424 citation instances containing a four-digit year and 342 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 766 reference instances and 723 unique citation strings to 624 directly cited URLs, plus five supplemental publisher-policy/status records (629 total).
+**Important distinction:** the 629 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 424 citation instances containing a four-digit year and 342 without one. The older 393 and 342 figures are stale; the current active-batch recount is 330. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 766 reference instances and 720 unique citation strings to 627 directly cited URLs, plus five supplemental publisher-policy/status records (632 total).
 
 The machine-readable source register currently records 766 reference instances across 629 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 723 unique citation strings, 424 year-bearing citation instances, and 342 without a four-digit year. The source register now reconciles exactly to the active batches: 766 citation instances, 723 unique citation strings, 624 directly cited URLs, and five supplemental publisher-status sources.
 
@@ -89,8 +89,8 @@ Current active sources: https://www.aafp.org/afp/2019/0401/p445 and AAFP FP Esse
 
 ## Work still required
 
-1. Resolve all 393 yearless citation instances into source identities, publication/update dates where applicable, and current publisher status.
-2. Deduplicate and verify all 624 directly cited URLs, recording redirects, dead links, access restrictions, superseded pages, and primary-source status.
+1. Resolve all 330 yearless citation instances into source identities, publication/update dates where applicable, and current publisher status.
+2. Deduplicate and verify all 627 directly cited URLs, recording redirects, dead links, access restrictions, superseded pages, and primary-source status.
 3. Complete AAP and ACOG source-specific review, including every question claim tied to each source.
 4. Review AAN references and any neurology claims against current AAN/AES guidance.
 5. Confirm the latest 766-instance/723-string/624-direct-URL reconciliation against the active batches.
@@ -108,13 +108,13 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 |---|---:|
 | Questions | 553 |
 | Reference instances | 766 |
-| Unique citation strings | 723 |
-| Unique URLs | 624 |
-| Citation instances without a four-digit year in the stored text | 342 |
-| URLs with a non-pending source disposition | 284 |
-| URLs still pending disposition | 345 |
+| Unique citation strings | 720 |
+| Unique URLs | 627 directly cited (632 including supplemental) |
+| Citation instances without a four-digit year in the stored text | 330 |
+| URLs with a non-pending source disposition | 303 |
+| URLs still pending disposition | 329 |
 
-The current register's 284 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 345 records are pending. These status counts are source-register records, not a claim that all 284 have passed clinical claim review.
+The current register's 303 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 329 records are pending. These status counts are source-register records, not a claim that all 284 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 

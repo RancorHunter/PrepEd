@@ -3,7 +3,7 @@
   "branch": "feat/preped-ios-native-foundation",
   "source_question_count": 553,
   "reference_instance_count": 766,
-  "unique_url_count": 628,
+  "unique_url_count": 632,
   "references_without_url": [],
   "status_definitions": {
     "pending": "No direct publisher currency verification has been recorded.",
@@ -6786,17 +6786,18 @@
     {
       "url": "https://www.auajournals.org/doi/10.1097/JU.0000000000005098",
       "question_ids": [
-        "BARKLEY-0122"
+        "BARKLEY-0122",
+        "BARKLEY-0123"
       ],
       "citation_variants": [
         "AUA. Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia Guideline (2026), Part II: Medical Management. https://www.auajournals.org/doi/10.1097/JU.0000000000005098"
       ],
-      "citation_instances": 1,
+      "citation_instances": 2,
       "organization_tags": [
         "AUA"
       ],
-      "stored_citation_has_year": false,
-      "publisher_status": "AUA's 2026 three-part BPH guideline replaces the 2023 version. Part II covers medical management; the updated recommendation offers uroselective alpha blockers including tamsulosin. Question-level claim alignment remains required.",
+      "stored_citation_has_year": true,
+      "publisher_status": "Current AUA 2026 three-part BPH guideline, Part II: Medical Management, replaces the 2023 guideline. Part II supports medical-management claims including alpha-blocker options. BARKLEY-0123 also relies on current FDA labeling for 5-alpha-reductase-inhibitor/PSA interpretation; exact claim alignment remains required.",
       "publication_or_update_date": "2026-05-07; published in Journal of Urology 2026-08-01",
       "checked_at": "2026-12-28",
       "reviewer": "ChatGPT publisher-source audit",
@@ -12047,24 +12048,6 @@
       "supplemental": false
     },
     {
-      "url": "https://www.auajournals.org/doi/10.1097/JU.0000000000005098",
-      "question_ids": [
-        "BARKLEY-0123"
-      ],
-      "citation_instances": 1,
-      "citation_variants": [
-        "AUA. Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia Guideline (2026), Part II: Medical Management. https://www.auajournals.org/doi/10.1097/JU.0000000000005098"
-      ],
-      "organization_tags": [
-        "AUA"
-      ],
-      "publisher_status": "The 2023 AUA BPH guideline has been superseded by the 2026 three-part Management of LUTS Attributed to BPH Guideline. Part II covers medical management and replaces the old 2023 source. BARKLEY-0123's 5-alpha-reductase-inhibitor/PSA interpretation claim also cites current FDA labeling; exact claim alignment still requires review.",
-      "checked_at": "2026-12-28",
-      "reviewer": "ChatGPT publisher-source audit",
-      "disposition": "current_source_claim_alignment_review_required",
-      "publication_or_update_date": "2026-05-07; published 2026-08-01"
-    },
-    {
       "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.04.003",
       "question_ids": [
         "BARKLEY-0128"
@@ -12189,10 +12172,10 @@
     "question_count": 553,
     "reference_instances": 766,
     "unique_citation_strings": 720,
-    "unique_source_urls": 628,
+    "unique_source_urls": 632,
     "citation_instances_without_four_digit_year": 330,
-    "source_urls_with_publisher_triage": 301,
-    "source_urls_still_pending": 327,
+    "source_urls_with_publisher_triage": 303,
+    "source_urls_still_pending": 329,
     "triaged_source_counts_by_organization": {
       "AAO-HNS": 1,
       "CDC": 20,
@@ -12274,7 +12257,7 @@
       "BARKLEY-0180"
     ],
     "independent_clinical_signoff": "not obtained",
-    "notes": "Reconciled all 13 active Barkley batches: 553 questions, 766 reference instances, 721 unique citation strings, 628 directly cited unique URLs plus five supplemental records (633 total). All source citation variants and per-source citation-instance counts reconcile exactly. AUA BPH 2026 guideline replaces 2023; 2025 AUA/SUFU hematuria, 2026 AUA stone, EAU 2026 urolithiasis/paediatric acute-scrotum, AUA cryptorchidism validity confirmation 2025, SUI 2023 amendment, and testicular cancer 2023 amendment are recorded. BARKLEY-0371 taxonomy corrected to renal-genitourinary.",
+    "notes": "Reconciled all 13 active Barkley batches: 553 questions, 766 reference instances, 720 unique citation strings, 627 directly cited unique URLs plus five supplemental records (632 total). The publisher register has one row per unique URL; citation variants and per-source instance counts reconcile to the active batches. Current AUA BPH 2026, 2025 AUA/SUFU hematuria, 2026 AUA stone, EAU 2026 urolithiasis/paediatric acute-scrotum, AUA cryptorchidism validity confirmation 2025, SUI 2023 amendment, and testicular cancer 2023 amendment are recorded. BARKLEY-0371 taxonomy corrected to renal-genitourinary.",
     "publisher_status_update": "Current source count 189; 20 currency-review-required; 58 claim-alignment-review-required; 30 current-source claim-alignment-review-required; 329 pending. BARKLEY-0180 remains held for AAP reaffirmation. No independent clinician signoff obtained.",
     "citation_instances_with_four_digit_year": 436,
     "unique_question_citation_strings": 720,
@@ -12298,7 +12281,7 @@
       "hold_for_publisher_status_confirmation": 1,
       "current_source_partial_claim_support_full_text_review_required": 1,
       "current_source_full_recommendation_review_required": 1,
-      "current_source_claim_alignment_review_required": 30,
+      "current_source_claim_alignment_review_required": 29,
       "replace_with_primary_authority_for_clinical_claims": 2
     },
     "latest_link_check": {
@@ -12322,6 +12305,18 @@
       "note": "NCEA and both ASRM pages independently confirmed live via publisher search. NIA canonical page independently confirmed current via publisher search but automated scanner receives human-verification HTTP 405. USPSTF prostate-screening URL resolves. Access restrictions and transport failures are not classified as dead sources."
     }
   },
-  "unique_citation_string_count": 721,
-  "supplemental_source_count": 5
+  "unique_citation_string_count": 720,
+  "supplemental_source_count": 5,
+  "dispositions": {
+    "pending": 329,
+    "current": 189,
+    "currency_review_required": 20,
+    "claim_alignment_review_required": 58,
+    "access_restricted": 2,
+    "hold_for_publisher_status_confirmation": 1,
+    "current_source_partial_claim_support_full_text_review_required": 1,
+    "current_source_full_recommendation_review_required": 1,
+    "current_source_claim_alignment_review_required": 29,
+    "replace_with_primary_authority_for_clinical_claims": 2
+  }
 }
