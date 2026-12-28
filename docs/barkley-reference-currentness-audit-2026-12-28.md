@@ -114,7 +114,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | URLs with a non-pending source disposition | 78 |
 | URLs still pending disposition | 535 |
 
-The current register's 85 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 535 records are pending. These status counts are source-register records, not a claim that all 78 have passed clinical claim review.
+The current register's 85 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 528 records are pending. These status counts are source-register records, not a claim that all 85 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 613 unique URLs: 528 pending and 85 with non-pending dispositions. The non-pending statuses are: 3 current, 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 613 unique URLs: 528 pending and 85 with non-pending dispositions. The non-pending statuses are: 7 current, 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -227,7 +227,7 @@ GitHub Actions run [#52215554261](https://github.com/RancorHunter/PrepEd/actions
 
 A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. Those sources require independent publisher-page/search verification. The four server errors, three network failures, and one 405 require targeted follow-up; do not label them dead without a second authoritative check. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
-The current register has **613 URL records: 532 pending and 81 with non-pending dispositions**, including seven now marked current. The remaining pending and claim-alignment work is still substantial.
+The current register has **613 URL records: 528 pending and 85 with non-pending dispositions**, including seven now marked current. The remaining pending and claim-alignment work is still substantial.
 
 
 ### AAO ophthalmology sources — currentness and citation correction
