@@ -23,7 +23,15 @@ private struct AuthResponse: Decodable {
     let user: User
 }
 
-private struct RegistrationResponse: Decodable {\n    let recoveryCode: String\n}\n\nprivate struct StoredAuth: Codable {
+private struct RecoveryCodeResponse: Decodable {
+    let recoveryCode: String
+}
+
+private struct RegistrationResponse: Decodable {
+    let recoveryCode: String
+}
+
+private struct StoredAuth: Codable {
     let accessToken: String
     let refreshToken: String
     let expiresAt: Date
@@ -36,7 +44,8 @@ public final class AccountService: ObservableObject {
 
     @Published public private(set) var account: PrepEdAccount?
     @Published public private(set) var isBusy = false
-    @Published public private(set) var lastError: String?\n    @Published public private(set) var recoveryCode: String?
+    @Published public private(set) var lastError: String?
+    @Published public private(set) var recoveryCode: String?
 
     private let projectURL = URL(string: "https://ljawmtymhkdqgbkudzmi.supabase.co")!
     // Publishable client key only. Never embed a Supabase secret/service-role key in iOS.
@@ -119,6 +128,23 @@ public final class AccountService: ObservableObject {
         let registration = try JSONDecoder().decode(RegistrationResponse.self, from: data)
         recoveryCode = registration.recoveryCode
         try await authenticate(email: normalized + "@users.preped.invalid", password: password)
+    }
+
+    public func issueRecoveryCode(currentPassword: String) async throws {
+        let auth = try await validAuth()
+        isBusy = true
+        defer { isBusy = false }
+        var request = URLRequest(url: projectURL.appending(path: "functions/v1/issue-recovery-code"))
+        request.httpMethod = "POST"
+        request.setValue(publishableKey, forHTTPHeaderField: "apikey")
+        request.setValue("Bearer " + auth.accessToken, forHTTPHeaderField: "Authorization")
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONSerialization.data(withJSONObject: ["password": currentPassword])
+        let (data, response) = try await URLSession.shared.data(for: request)
+        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+            throw Self.serverError(data, fallback: "Could not create a recovery code.")
+        }
+        recoveryCode = try JSONDecoder().decode(RecoveryCodeResponse.self, from: data).recoveryCode
     }
 
     public func clearRecoveryCode() {
