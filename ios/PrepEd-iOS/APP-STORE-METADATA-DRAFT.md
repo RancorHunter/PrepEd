@@ -30,12 +30,12 @@ PrepEd is an independent educational product. It is not affiliated with, sponsor
 **Keywords draft:** nursing,certification,FNP,CCRN,CMC,study,practice,exam prep
 
 **Support URL:** REQUIRED — provide and publish a maintained support page before submission.  
-**Privacy Policy URL:** REQUIRED — publish the reviewed policy below at a stable public URL before submission.  
+**Privacy Policy URL:** REQUIRED — publish the reviewed standalone draft in [PRIVACY-POLICY-DRAFT.md](PRIVACY-POLICY-DRAFT.md) at a stable public HTTPS URL before submission.  
 **Marketing URL:** optional; do not invent one.  
 **Screenshots:** REQUIRED — capture genuine current app screens from the approved build; do not create mock functionality or imply unavailable features.  
 **App icon:** an original 1024×1024 icon generator is included at `scripts/generate-app-icon.swift` and is configured through `xtool.yml`; CI must verify the generated PNG in the native build. **Launch experience and screenshots:** still require visual acceptance and genuine screenshots from the accepted build.
 
-## Privacy policy — publication draft
+## Privacy policy — summary and publication blockers\n\nThe full standalone policy draft is maintained in [PRIVACY-POLICY-DRAFT.md](PRIVACY-POLICY-DRAFT.md). Keep this summary aligned with that file; neither is approved for publication.
 
 ### Information handled by PrepEd
 
