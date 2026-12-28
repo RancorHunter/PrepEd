@@ -67,11 +67,11 @@
     "options": [
       {
         "id": "A",
-        "text": "EEG and brain imaging (MRI preferred; urgent CT when indicated), with glucose/electrolyte and toxicology testing guided by the clinical context"
+        "text": "Aortic regurgitation"
       },
       {
         "id": "B",
-        "text": "Aortic regurgitation"
+        "text": "Mitral valve prolapse"
       },
       {
         "id": "C",
@@ -82,37 +82,37 @@
         "text": "Ventricular septal defect"
       }
     ],
-    "correctOptionId": "A",
+    "correctOptionId": "B",
     "rationale": {
-      "correctAnswer": "Evaluation of a first unprovoked seizure in an adult generally includes EEG and brain imaging (MRI is preferred for structural evaluation; urgent CT may be needed in the acute setting). Glucose, electrolytes, pregnancy testing when applicable, toxicology, medication review and other labs are guided by the presentation.",
+      "correctAnswer": "A midsystolic click followed by a late systolic murmur is classic for mitral valve prolapse, in which one or both mitral leaflets billow into the left atrium during systole.",
       "distractors": [
         {
-          "optionId": "B",
-          "whyIncorrect": "A first seizure requires evaluation; EEG and neuroimaging help identify structural causes and estimate recurrence risk. Laboratory testing is tailored to possible acute symptomatic causes."
+          "optionId": "A",
+          "whyIncorrect": "Aortic regurgitation typically produces an early diastolic decrescendo murmur along the left sternal border."
         },
         {
           "optionId": "C",
-          "whyIncorrect": "Produces a diastolic rumble, often with an opening snap."
+          "whyIncorrect": "Mitral stenosis typically produces an opening snap followed by a low-pitched diastolic rumble at the apex."
         },
         {
           "optionId": "D",
-          "whyIncorrect": "Typically produces a holosystolic murmur at the left lower sternal border."
+          "whyIncorrect": "A ventricular septal defect usually produces a holosystolic murmur at the left lower sternal border."
         }
       ]
     },
-    "clinicalPearl": "For a first unprovoked adult seizure, arrange EEG and brain imaging (MRI preferred; CT urgently when indicated). Assess reversible causes such as hypoglycemia, electrolyte disturbance, intoxication/withdrawal, medication effects, pregnancy and infection. Antiseizure medication is individualized based on recurrence risk, EEG/imaging findings and patient preferences—not automatic for every first seizure.",
+    "clinicalPearl": "Echocardiography confirms mitral valve prolapse and assesses mitral regurgitation severity. Many patients are asymptomatic; follow-up and treatment depend on symptoms, ventricular function, and regurgitation. Mitral valve prolapse alone is not an indication for infective-endocarditis antibiotic prophylaxis.",
     "references": [
       "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease: mitral valve prolapse and mitral regurgitation assessment. https://doi.org/10.1161/CIR.0000000000000923"
     ],
     "taxonomy": {
-      "subjectId": "renal-genitourinary",
+      "subjectId": "cardiovascular",
       "subtopic": "Mitral valve prolapse",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "renal-genitourinary"
+        "contentDomain": "cardiovascular"
       }
     },
     "reviewStatus": "draft"
@@ -164,14 +164,14 @@
       "Global Initiative for Chronic Obstructive Lung Disease. 2026 GOLD Report: management of COPD exacerbations, systemic corticosteroids and antibiotic indications. https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf"
     ],
     "taxonomy": {
-      "subjectId": "gastrointestinal-hepatobiliary",
+      "subjectId": "respiratory-infectious",
       "subtopic": "Acute COPD exacerbation treatment",
       "difficulty": "moderate"
     },
     "examMappings": {
       "barkleyPrep": {
         "eligible": true,
-        "contentDomain": "gastrointestinal-hepatobiliary"
+        "contentDomain": "respiratory-infectious"
       }
     },
     "reviewStatus": "draft"
