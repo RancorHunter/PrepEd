@@ -114,7 +114,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | URLs with a non-pending source disposition | 141 |
 | URLs still pending disposition | 478 |
 
-The current register's 145 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 477 records are pending. These status counts are source-register records, not a claim that all 141 have passed clinical claim review.
+The current register's 145 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 477 records are pending. These status counts are source-register records, not a claim that all 145 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 619 URLs: 477 pending and 142 with non-pending dispositions. The non-pending statuses are: 59 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 403 citation instances with a four-digit year and 361 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 619 URLs: 474 pending and 142 with non-pending dispositions. The non-pending statuses are: 62 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 403 citation instances with a four-digit year and 361 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -270,7 +270,7 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 62 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 477 pending.
+Current source dispositions: 62 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 474 pending.
 
 
 ### Additional current-source confirmations from the current 619-record source set
@@ -305,7 +305,7 @@ Fifteen additional CDC records were verified against current official CDC pages 
 - Erythema migrans treatment (BARKLEY-0276): CDC page updated March 27, 2026; prompt treatment without waiting for early serology aligns.
 - Measles clinical overview (BARKLEY-0175): CDC page updated November 20, 2026; classic clinical features and reporting/isolation recommendations align.
 
-The register now has **619 source records: 478 pending and 141 non-pending, including 59 current**. Full claim alignment and clinician signoff remain separate requirements even when a CDC page is current.
+The register now has **619 source records: 474 pending and 145 non-pending, including 62 current**. Full claim alignment and clinician signoff remain separate requirements even when a CDC page is current.
 
 
 - **BARKLEY-0325:** CDC's July 2, 2025 Child and Adolescent Immunization Schedule remains the current posted schedule as of December 2026. CDC's page explains that a March 16, 2026 court order stayed specified 2025 ACIP votes and the January 5, 2026 CDC decision memo; the posted 2025 schedule therefore remains operative on the CDC page. It lists Tdap, MenACWY, and HPV vaccination at ages 11–12.
@@ -330,13 +330,13 @@ The second CDC review batch verified 23 current source records and one source re
 - BARKLEY-0370: CDC prostate-screening page updated September 1, 2026; the 2018 USPSTF final statement is flagged for currency watch because an update is in progress.
 - BARKLEY-0495: CDC scarlet-fever guidance updated February 20, 2026.
 
-Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total)**. Dispositions: **58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 478 pending**.
+Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total)**. Dispositions: **62 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 474 pending**.
 
 
 The official USPSTF prediabetes/type 2 diabetes screening page was also checked directly: its August 24, 2021 final recommendation remains the posted final statement, with no update-in-progress notice on the page. It recommends screening asymptomatic, nonpregnant adults aged 35–70 years with overweight or obesity (Grade B). This source is now marked current; the automated scanner's network error is treated as an access limitation, not a dead link.
 
 
-Two additional current CDC sources are now represented in the register: the pertussis postexposure-prophylaxis page (December 2, 2025), cited by BARKLEY-0062 alongside the PCR and treatment pages, and CDC sickle-cell fever/infection guidance (updated May 14, 2024 and August 7, 2026), cited by BARKLEY-0409. The current disposition total is **58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 478 pending**.
+Two additional current CDC sources are now represented in the register: the pertussis postexposure-prophylaxis page (December 2, 2025), cited by BARKLEY-0062 alongside the PCR and treatment pages, and CDC sickle-cell fever/infection guidance (updated May 14, 2024 and August 7, 2026), cited by BARKLEY-0409. The current disposition total is **62 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 474 pending**.
 
 
 ### Additional content-integrity corrections — 2026-12-28
