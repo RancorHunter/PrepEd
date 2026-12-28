@@ -425,3 +425,18 @@ Only one Supabase project is present in the connected organization; no isolated 
 4. Add automated active-session snapshot restore/rejection tests, including account mismatch, certification mismatch, deleted questions, and invalid option IDs.
 5. Complete manual VoiceOver traversal, largest Dynamic Type, increased contrast, Reduce Motion, Full Keyboard Access, switch control, iPad pointer, rotation, and narrow-device layout acceptance. Simulator screenshots and calculated accent contrast do not replace this matrix.
 6. Complete isolated staging acceptance and controlled test-account acceptance only after explicit authorization. Production migration/Edge Function deployment, Supabase Auth configuration changes, paid upgrades, and release remain blocked.
+
+
+## Native iOS test additions — 2026-12-28
+
+- `AccountService` now accepts an injected `URLSession` for deterministic Apple-platform failure testing. `PrepEdAppTests` covers one-refresh coalescing, delayed refresh after account replacement, sign-out during refresh, transient offline refresh recovery, and progress-sync retry after a transport interruption.
+- `StudySessionSnapshotStore` now owns active-session UserDefaults persistence and is used by the app's save/restore/reset paths. Core tests simulate app-process recreation by writing with one store instance and restoring with another, then validate the current certification, account, question IDs, answer IDs, and option order.
+- Linux core/content and Barkley checks passed on earlier commit `dbcfaec65b65691fd8b6edaf4be5c74d36d0831a`. The account lifecycle job and macOS simulator job had not completed on that run. Latest source head at the time of this update is `05ad00cfc1f64bb64f2e334b5478aa25ccad07ca`; its current-head CI and Apple-only failure-injection tests are still pending.
+- Earlier snapshot-fixture CI failures were caused by incorrectly escaped interpolation in the test JSON fixture; the source was corrected and the subsequent core run passed. Do not treat the failed earlier runs as current-head failures, and do not claim the new Apple-only tests passed before the macOS runner executes them.
+
+## Manual acceptance and authorization — still blocked
+
+1. Simulator screenshots are not a substitute for a real iPhone/iPad. Complete VoiceOver traversal, maximum Dynamic Type, increased contrast, Reduce Motion, Full Keyboard Access, Switch Control, pointer, rotation, and narrow-width checks on Apple devices and record device/OS/evidence.
+2. The connected Supabase organization currently has no isolated staging project. Creating one or enabling a paid branch/project is not authorized; no cloud resource has been created.
+3. Controlled real-account acceptance requires explicit authorization and dedicated test-account credentials or approval to create dedicated synthetic staging accounts. Do not use production users or personal progress.
+4. Production migration/Edge Function deployment, Supabase Auth configuration changes, paid upgrades, merges, and release remain blocked.
