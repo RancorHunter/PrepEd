@@ -219,6 +219,20 @@ jobs:
       - name: Run Apple-platform account and offline-recovery failure-injection tests
         # The test runner owns @main; omit the app entry point only for this test build.
         run: swift test -Xswiftc -DPREPED_TESTING
+      - name: Run XCTest failure-injection suite on the iOS Simulator
+        timeout-minutes: 30
+        run: |
+          set -euo pipefail
+          xcodebuild -list -packagePath .
+          xcodebuild test \
+            -packagePath . \
+            -scheme PrepEdApp-Package \
+            -destination "platform=iOS Simulator,id=$DEVICE_UDID" \
+            -destination-timeout 120 \
+            -parallel-testing-enabled NO \
+            -resultBundlePath "$RUNNER_TEMP/PrepEdApp-iOSSimulator.xcresult" \
+            OTHER_SWIFT_FLAGS="-DPREPED_TESTING" \
+            CODE_SIGNING_ALLOWED=NO
       - name: Install Swift 6.4.4 toolchain required by pinned xtool
         run: |
           curl -fsSL https://download.swift.org/swift-6.4.4-release/xcode/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-osx.pkg -o "$RUNNER_TEMP/swift-6.4.4.pkg"
@@ -360,5 +374,6 @@ jobs:
             ${{ runner.temp }}/preped-ios-accessibility-text.png
             ${{ runner.temp }}/preped-ios-accessibility-contrast.png
             artifacts/preped-ios-review/**
+            ${{ runner.temp }}/PrepEdApp-iOSSimulator.xcresult
             ios/PrepEd-iOS/Resources/AppIcon.png
           if-no-files-found: ignore
