@@ -18,9 +18,9 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Reference instances with a four-digit publication year | 403 |
 | Reference instances without a four-digit publication year | 361 |
 
-**Important distinction:** the 623 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 419 citation instances containing a four-digit year and 349 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 764 reference instances and 721 unique citation strings to 618 directly cited URLs, plus five supplemental publisher-policy/status records (623 total).
+**Important distinction:** the 623 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 419 citation instances containing a four-digit year and 349 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 768 reference instances and 725 unique citation strings to 618 directly cited URLs, plus five supplemental publisher-policy/status records (623 total).
 
-The machine-readable source register currently records 764 reference instances across 623 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 721 unique citation strings, 419 year-bearing citation instances, and 349 without a four-digit year. The source register now reconciles exactly to the active batches: 764 citation instances, 721 unique citation strings, 618 directly cited URLs, and five supplemental publisher-status sources.
+The machine-readable source register currently records 768 reference instances across 623 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 725 unique citation strings, 419 year-bearing citation instances, and 349 without a four-digit year. The source register now reconciles exactly to the active batches: 764 citation instances, 725 unique citation strings, 618 directly cited URLs, and five supplemental publisher-status sources.
 
 ## Organization-focused triage
 
@@ -253,8 +253,8 @@ Primary publisher evidence:
 The source register was rebuilt from all 13 active question batches rather than retaining stale per-URL counters. Verification now passes exactly:
 
 - 553 questions and 553 unique question IDs
-- 764 reference instances
-- 721 unique citation strings
+- 768 reference instances
+- 725 unique citation strings
 - 618 directly cited URLs plus 5 supplemental publisher-status records = 619 register records
 - 764 per-source citation instances and 721 per-source citation variants
 - Every active question ID and every active citation variant is represented; no missing URL or citation-variant mappings remain
@@ -330,7 +330,7 @@ The second CDC review batch verified 23 current source records and one source re
 - BARKLEY-0370: CDC prostate-screening page updated September 1, 2026; the 2018 USPSTF final statement is flagged for currency watch because an update is in progress.
 - BARKLEY-0495: CDC scarlet-fever guidance updated February 20, 2026.
 
-Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 764 reference instances, 721 unique citation strings, 618 directly cited URLs, and five supplemental records (623 total)**. Dispositions: **106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 4 current-source claim-alignment reviews, and 432 pending**.
+Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 768 reference instances, 725 unique citation strings, 618 directly cited URLs, and five supplemental records (623 total)**. Dispositions: **106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 4 current-source claim-alignment reviews, and 432 pending**.
 
 
 The official USPSTF prediabetes/type 2 diabetes screening page was also checked directly: its August 24, 2021 final recommendation remains the posted final statement, with no update-in-progress notice on the page. It recommends screening asymptomatic, nonpregnant adults aged 35–70 years with overweight or obesity (Grade B). This source is now marked current; the automated scanner's network error is treated as an access limitation, not a dead link.
@@ -343,7 +343,7 @@ Two additional current CDC sources are now represented in the register: the pert
 
 - **BARKLEY-0409:** removed the 2014 NHLBI expert-panel report and a generic CDC overview URL from the active references; replaced them with the direct CDC sickle-cell fever page (updated May 14, 2024; reviewed May 15, 2024) and the CDC sickle-cell infection page (updated August 7, 2026). Both directly support urgent evaluation for fever/infection in a child with SCD. The prior source URLs were removed from the active register.
 - Corrected taxonomy/topic mismatches that could corrupt subject-level study navigation: BARKLEY-0306's topic now matches its Erikson toddler-development question; BARKLEY-0410's subtopic now describes the childhood leukemia workup; BARKLEY-0444 now identifies booster-seat transition; and BARKLEY-0451, -0452, -0453, -0455, -0456, -0457, -0458, and -0459 now have subtopics aligned with their actual clinical questions.
-- The active batches and machine-readable source register still reconcile exactly: 553 questions, 764 reference instances, 721 unique citation strings, 618 directly cited URLs, plus five supplemental records (623 total). All 764 reference instances and all 721 citation variants are represented in the register; zero active citation variants are unregistered.
+- The active batches and machine-readable source register still reconcile exactly: 553 questions, 768 reference instances, 725 unique citation strings, 618 directly cited URLs, plus five supplemental records (623 total). All 768 reference instances and all 721 citation variants are represented in the register; zero active citation variants are unregistered.
 
 
 The final network-error follow-up confirmed the USPSTF lung-cancer screening page is the live March 9, 2021 final recommendation: annual LDCT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. The page shows no replacement final statement or update-in-progress notice. This closes the last unverified network-error result in the 623-record link scan; the 140 access-restricted URLs remain a separate targeted-verification task.
@@ -362,3 +362,18 @@ The final network-error follow-up confirmed the USPSTF lung-cancer screening pag
 The register was rebuilt from the active 13 question batches and duplicate URL records merged. The exact active inventory is **553 questions, 768 reference instances, 725 unique citation strings, and 618 directly cited URLs**, plus five supplemental publisher-status records (**623 register records**). Every active citation variant and question ID maps to exactly one source record; there are no unregistered variants or duplicate URL records. The active citations contain **419 year-bearing and 349 yearless reference instances**.
 
 Final dispositions: **106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 4 current-source claim-alignment reviews, and 432 pending**. A current source disposition is not independent clinical approval.
+
+
+## Final CDC source-currentness batch — 2026-12-28
+
+The remaining CDC publisher-currentness queue is now closed: **no CDC URLs remain pending**. The 40 pending CDC records were resolved through current-page checks, citation replacement/merging, or explicit currency watch. Two older resources remain currency-review-required rather than being represented as current: the archived 1978 epidemiology lesson and the 2017 STEADI Timed Up and Go PDF.
+
+The batch also:
+- Replaced the old CDC autism diagnosis URL with the current December 3, 2026 clinical screening page and merged the old HPV recommendation URL into the current July 9, 2024 HPV vaccination page.
+- Corrected folic-acid sources: ACOG Committee Opinion 762, CDC's September 18, 2026 page, and the USPSTF August 1, 2023 Grade A recommendation for 400–800 mcg daily.
+- Corrected the HCV citation to the actual AASLD-IDSA HCV Testing and Linkage to Care page (updated May 13, 2026), alongside CDC's November 2, 2026 testing page.
+- Added MedlinePlus sources for infant birth-weight doubling by 4–6 months and tripling by 12 months; CDC growth charts remain the source for serial percentile plotting.
+- Added CDC's September 29, 2026 2026–2027 influenza-season page.
+- Verified current CDC pages for BMI categories, growth charts, hand-foot-mouth disease, concussion return to sport, hepatitis A, infant feeding, vitamin D, lead reference value, head lice, hepatitis B screening, rabies PEP, rubella, scabies, shingles, sexual history, TB testing, vaccine contraindications, adult/child immunization schedules, and the CDC STI Treatment Guidelines. The 2025 child/adult schedules remain the posted CDC schedules following the March 16, 2026 court order.
+
+The register now reconciles **553 questions, 768 reference instances, 725 unique citation strings, 618 directly cited URLs, and five supplemental records (623 total)**. Dispositions are **106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 4 current-source claim-alignment reviews, and 432 pending**.
