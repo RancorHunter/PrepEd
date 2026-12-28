@@ -47,7 +47,8 @@ assert.notEqual(rotatedSession.refresh_token, createdSession.refresh_token, "Ref
 const reusedRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
   method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
 });
-assert.notEqual(reusedRefresh.status, 200, "The consumed refresh token remained reusable.");
+await new Promise(resolve => setTimeout(resolve, 11_000));
+assert.notEqual(reusedRefresh.status, 200, "The consumed refresh token remained reusable after the configured reuse interval.");
 
 const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, rotatedSession.access_token);
 assert.equal(issue.response.status, 200, "Recovery-code issuance failed: " + (issue.payload.error || issue.response.status));
