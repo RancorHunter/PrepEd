@@ -167,6 +167,7 @@ struct AccountView: View {
         }
         .scrollContentBackground(.hidden)
         .background(PrepEdPalette.background)
+        .listRowBackground(PrepEdPalette.surface)
         .tint(PrepEdPalette.ice)
         .navigationTitle("PrepEd Account")
         #if os(iOS)
