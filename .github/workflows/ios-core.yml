@@ -179,7 +179,7 @@ jobs:
   ios-simulator:
     name: Native app build and iOS Simulator smoke test
     needs: core-tests
-    runs-on: macos-15-intel
+    runs-on: macos-26-intel
     timeout-minutes: 75
     defaults:
       run:
@@ -189,12 +189,12 @@ jobs:
         uses: actions/checkout@v7
       - name: Select supported Intel Xcode and report toolchains
         run: |
-          if [ ! -d /Applications/Xcode_26.3.app ]; then
-            echo "Expected Xcode 26.3 on macos-15-intel."
+          if [ ! -d /Applications/Xcode_26.6.app ]; then
+            echo "Expected Xcode 26.6 on macos-26-intel."
             ls -d /Applications/Xcode*.app || true
             exit 1
           fi
-          sudo xcode-select --switch /Applications/Xcode_26.3.app
+          sudo xcode-select --switch /Applications/Xcode_26.6.app
           xcodebuild -version
           swift --version
       - name: Generate original 1024px app icon asset
