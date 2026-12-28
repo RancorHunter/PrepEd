@@ -148,7 +148,7 @@ The Linux core/content suite passed on commit `dbcfaec65b65691fd8b6edaf4be5c74d3
 
 The native account service now uses an authentication-request generation in addition to the refresh-session generation. A late successful sign-in response cannot overwrite a newer sign-in, sign-out invalidates pending authentication responses, and failed account-switch attempts preserve the existing signed-in account. Recovery-code issuance and account deletion verify the original account/session generation before changing local account state; a response from a previous account cannot overwrite the current account's recovery-code/session state. Registration clears any stale recovery code and validates inputs before superseding an in-flight authentication request.
 
-The Apple-only `PrepEdAppTests` suite now contains eight URLProtocol failure-injection cases:
+The Apple-only `PrepEdAppTests` suite now contains nine URLProtocol failure-injection cases:
 
 1. Concurrent expired-session requests redeem one refresh token only once.
 2. A later sign-in wins if an earlier authentication response arrives last.
@@ -158,6 +158,7 @@ The Apple-only `PrepEdAppTests` suite now contains eight URLProtocol failure-inj
 6. A definitive refresh-token rejection clears the invalid session.
 7. A temporary offline refresh failure preserves the session and permits a later retry.
 8. An interrupted progress-sync request can be retried with the exact same request body.
+9. A successful account switch replaces the active identity and session.
 
 The test protocol runs delayed responses away from URLSession's delegate queue so account-switch and sign-out races are genuinely concurrent rather than serialized behind a blocking test callback.
 
@@ -210,7 +211,7 @@ A dedicated GitHub Actions job, `staging-account-acceptance`, now runs against t
 
 The acceptance script verifies:
 - Public registration and password sign-in for both synthetic accounts.
-- Refresh-token rotation and rejection of the consumed refresh token.
+- Refresh-token rotation; an immediate parent-token retry must return the already-active child token, while replay of a superseded grandparent token after the reuse interval must be rejected and terminate that session.
 - Recovery-code rotation, rejection of the superseded code, successful one-time recovery, and rejection of code reuse.
 - Two independent sessions for one account writing concurrently without losing either progress attempt.
 - Cross-account RLS isolation and independent progress rows.
@@ -219,3 +220,14 @@ The acceptance script verifies:
 The script runs on the next branch workflow push. Its result must be read from the actual job log before marking staging acceptance complete. The existing local Supabase integration has already passed registration, recovery rotation and one-time recovery, password change, two-device concurrent synchronization, cross-account RLS isolation, reauthentication, account deletion, and per-account progress cascade. A separate native failure-injection test now covers a successful account switch in addition to failed/stale switch races.
 
 Still external to hosted CI: physical iPhone acceptance, real-device VoiceOver/Dynamic Type/touch-target review, and any required App Store/TestFlight provisioning. Simulator success is not a substitute for physical-device acceptance.
+
+
+## Current-head acceptance checkpoint — 2026-12-28
+
+- Current branch head: `71446e0260568dd0fba5291e7513f3a63bb7c3b1` on `feat/preped-ios-native-foundation`.
+- Current-head workflow [#52250286894](https://github.com/RancorHunter/PrepEd/actions/runs/52250286894): Swift core/content audit and Barkley publisher audit passed. The local Supabase lifecycle and macOS Simulator jobs are still pending at this checkpoint.
+- Local Supabase lifecycle run [#52249903895](https://github.com/RancorHunter/PrepEd/actions/runs/52249903895) passed the complete synthetic account lifecycle, including the corrected refresh-token chain behavior, recovery, two-session synchronization, RLS isolation, deletion, and progress cascade.
+- Staging acceptance run #52250286894 reached the staging registration endpoint but its second synthetic registration was rate-limited (HTTP 429). This was caused by multiple overlapping CI attempts sharing a source-IP rate-limit window; it is not evidence of an account-flow defect. All synthetic users, progress rows, and recovery-code rows were cleaned up. The staging rate-limit counter table was reset after the older staging jobs completed, and staging acceptance jobs are now serialized by a workflow concurrency group to prevent overlapping attempts.
+- The refresh-token test now follows Supabase's documented rotation-chain semantics: replaying the immediate parent returns the active child (safe retry); after another rotation, replaying the original grandparent token outside the reuse interval is rejected. The rejection invalidates that session, so the test signs in again before continuing recovery and multi-device checks.
+- The macOS simulator job is configured to build, install, and launch the app; capture system, light, dark, largest Dynamic Type, and increased-contrast screenshots; and run the Apple-only nine-case URLProtocol failure-injection suite. These checks are not marked passed until the runner completes and artifacts are inspected.
+- Physical iPhone acceptance remains external. No production database, Auth setting, Edge Function, or account was changed.
