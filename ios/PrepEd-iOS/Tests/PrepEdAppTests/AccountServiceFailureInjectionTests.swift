@@ -64,7 +64,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             guard grant == "password" else {
                 return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
             }
-            let body = (try? JSONSerialization.jsonObject(with: request.httpBody ?? Data())) as? [String: String]
+            let body = Self.requestJSON(request)
             let email = body?["email"] ?? ""
             if email.hasPrefix("learner_a@") {
                 counters.increment("sign-in-a-started")
@@ -104,7 +104,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             guard request.url?.path == "/auth/v1/token" else {
                 return (404, Data(#"{"message":"unexpected request"}"#.utf8))
             }
-            let body = (try? JSONSerialization.jsonObject(with: request.httpBody ?? Data())) as? [String: String]
+            let body = Self.requestJSON(request)
             let email = body?["email"] ?? ""
             if email.hasPrefix("learner_a@") {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
@@ -140,7 +140,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             guard grant == "password" else {
                 return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
             }
-            let body = (try? JSONSerialization.jsonObject(with: request.httpBody ?? Data())) as? [String: String]
+            let body = Self.requestJSON(request)
             let email = body?["email"] ?? ""
             if email.hasPrefix("learner_b@") {
                 counters.increment("rejected-sign-in")
@@ -171,7 +171,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
                     .queryItems?.first(where: { $0.name == "grant_type" })?.value
                 if grant == "password" {
-                    let body = (try? JSONSerialization.jsonObject(with: request.httpBody ?? Data())) as? [String: String]
+                    let body = Self.requestJSON(request)
                     let email = body?["email"] ?? ""
                     if email.hasPrefix("learner_a@") {
                         return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
@@ -266,7 +266,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
             }
             if path == "/rest/v1/rpc/merge_user_progress" {
-                counters.recordBody(request.httpBody ?? Data())
+                counters.recordBody(Self.requestData(request) ?? Data())
                 let attempt = counters.increment("progress-sync")
                 if attempt == 1 {
                     throw URLError(.networkConnectionLost)
@@ -375,6 +375,27 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         XCTAssertEqual(state.count, 0)
         XCTAssertEqual(counters.value("refresh"), 2)
         service.signOut()
+    }
+
+    nonisolated private static func requestJSON(_ request: URLRequest) -> [String: Any]? {
+        guard let data = requestData(request) else { return nil }
+        return (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
+    }
+
+    nonisolated private static func requestData(_ request: URLRequest) -> Data? {
+        if let body = request.httpBody { return body }
+        guard let stream = request.httpBodyStream else { return nil }
+        stream.open()
+        defer { stream.close() }
+        let buffer = UnsafeMutablePointer<UInt8>.allocate(capacity: 4_096)
+        defer { buffer.deallocate() }
+        var data = Data()
+        while true {
+            let count = stream.read(buffer, maxLength: 4_096)
+            guard count > 0 else { break }
+            data.append(buffer, count: count)
+        }
+        return data.isEmpty ? nil : data
     }
 
     @MainActor
