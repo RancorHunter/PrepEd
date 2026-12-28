@@ -64,9 +64,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             guard grant == "password" else {
                 return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
             }
-            let body = Self.requestJSON(request)
-            let email = body?["email"] as? String ?? ""
-            if email.hasPrefix("learner_a@") {
+            let attempt = counters.increment("password-sign-in")
+            if attempt == 1 {
                 counters.increment("sign-in-a-started")
                 Thread.sleep(forTimeInterval: 0.3)
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
@@ -104,16 +103,15 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             guard request.url?.path == "/auth/v1/token" else {
                 return (404, Data(#"{"message":"unexpected request"}"#.utf8))
             }
-            let body = Self.requestJSON(request)
-            let email = body?["email"] as? String ?? ""
-            if email.hasPrefix("learner_a@") {
+            let attempt = counters.increment("password-sign-in")
+            if attempt == 1 {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
             }
-            if email.hasPrefix("learner_b@") {
+            if attempt == 2 {
                 counters.increment("account-b-sign-in")
                 return (200, Self.authBody(userID: "user-b", username: "learner_b", refreshToken: "refresh-b", expiresIn: 3600))
             }
-            return (400, Data(#"{"message":"unknown account"}"#.utf8))
+            return (400, Data(#"{"message":"unexpected sign-in attempt"}"#.utf8))
         }
 
         let service = makeService()
@@ -140,13 +138,15 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             guard grant == "password" else {
                 return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
             }
-            let body = Self.requestJSON(request)
-            let email = body?["email"] as? String ?? ""
-            if email.hasPrefix("learner_b@") {
+            let attempt = counters.increment("password-sign-in")
+            if attempt == 1 {
+                return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            }
+            if attempt == 2 {
                 counters.increment("rejected-sign-in")
                 return (400, Data(#"{"message":"invalid login credentials"}"#.utf8))
             }
-            return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            return (400, Data(#"{"message":"unexpected sign-in attempt"}"#.utf8))
         }
 
         let service = makeService()
@@ -171,9 +171,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
                     .queryItems?.first(where: { $0.name == "grant_type" })?.value
                 if grant == "password" {
-                    let body = Self.requestJSON(request)
-                    let email = body?["email"] as? String ?? ""
-                    if email.hasPrefix("learner_a@") {
+                    let attempt = counters.increment("password-sign-in")
+                    if attempt == 1 {
                         return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
                     }
                     return (200, Self.authBody(userID: "user-b", username: "learner_b", refreshToken: "refresh-b", expiresIn: 3600))
@@ -266,7 +265,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
             }
             if path == "/rest/v1/rpc/merge_user_progress" {
-                counters.recordBody(Self.requestData(request) ?? Data())
+                counters.recordBody(request.httpBody ?? Data())
                 let attempt = counters.increment("progress-sync")
                 if attempt == 1 {
                     throw URLError(.networkConnectionLost)
@@ -377,15 +376,6 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         service.signOut()
     }
 
-    nonisolated private static func requestJSON(_ request: URLRequest) -> [String: Any]? {
-        guard let data = requestData(request) else { return nil }
-        return (try? JSONSerialization.jsonObject(with: data)) as? [String: Any]
-    }
-
-    nonisolated private static func requestData(_ request: URLRequest) -> Data? {
-        request.httpBody
-    }
-
     @MainActor
     private func makeService() -> AccountService {
         let configuration = URLSessionConfiguration.ephemeral
@@ -461,10 +451,7 @@ private final class AccountStubURLProtocol: URLProtocol {
             client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
             return
         }
-        // URLSession may expose an HTTP body as a one-shot stream to custom
-        // URLProtocol instances. Snapshot it before dispatching so the injected
-        // handler can safely inspect request JSON without racing stream lifetime.
-        let request = Self.capturingBody(self.request)
+        let request = self.request
         // Run injected latency off URLSession's delegate queue so another
         // authentication request can complete while a refresh is suspended.
         let reference = WeakProtocolReference(self)
@@ -489,27 +476,6 @@ private final class AccountStubURLProtocol: URLProtocol {
 
     override func stopLoading() {}
 
-    nonisolated private static func capturingBody(_ request: URLRequest) -> URLRequest {
-        var captured = request
-        guard captured.httpBody == nil, let stream = captured.httpBodyStream else {
-            return captured
-        }
-        stream.open()
-        defer { stream.close() }
-        let buffer = UnsafeMutablePointer<UInt8>.allocate(capacity: 4_096)
-        defer { buffer.deallocate() }
-        var data = Data()
-        while true {
-            let count = stream.read(buffer, maxLength: 4_096)
-            guard count > 0 else { break }
-            data.append(buffer, count: count)
-        }
-        if !data.isEmpty {
-            captured.httpBody = data
-            captured.httpBodyStream = nil
-        }
-        return captured
-    }
 }
 
 private final class WeakProtocolReference: @unchecked Sendable {
