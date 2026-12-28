@@ -52,10 +52,12 @@ try {
   });
   assert.equal(rotated.response.status, 200, "Staging refresh-token rotation failed.");
   assert.notEqual(rotated.payload.refresh_token, firstSession.refresh_token, "Refresh token was not rotated.");
+  // Obtain the replay response only after Supabase's refresh-token reuse grace
+  // interval has elapsed. A delay after the request would test the wrong thing.
+  await new Promise(resolve => setTimeout(resolve, 11_000));
   const replay = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: firstSession.refresh_token
   });
-await new Promise(resolve => setTimeout(resolve, 11_000));
   assert.notEqual(replay.response.status, 200, "Consumed staging refresh token remained reusable after the configured reuse interval.");
   activeSessionA = rotated.payload;
 
