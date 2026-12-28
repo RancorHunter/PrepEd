@@ -59,9 +59,25 @@ try {
   });
   assert.equal(parentReplay.response.status, 200, "Immediate parent-token retry was not idempotently accepted.");
   assert.equal(parentReplay.payload.refresh_token, rotated.payload.refresh_token, "Parent-token retry did not return the active child token.");
-  // Supabase documents that the parent of the active refresh token can be
-  // retried to recover a lost response. Verify this safe retry behavior above;
-  // verify actual session revocation after password recovery below.
+  // The immediate parent is a documented safe retry, but after another
+  // rotation the original token is a grandparent. Outside the 10-second reuse
+  // interval it must be rejected and the entire refresh-token family revoked.
+  const secondRotation = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: rotated.payload.refresh_token
+  });
+  assert.equal(secondRotation.response.status, 200, "Second staging refresh-token rotation failed.");
+  await new Promise(resolve => setTimeout(resolve, 15_000));
+  const grandparentReplay = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: firstSession.refresh_token
+  });
+  assert.notEqual(grandparentReplay.response.status, 200, "A superseded grandparent refresh token was accepted outside the reuse interval.");
+  const revokedChildReplay = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: secondRotation.payload.refresh_token
+  });
+  assert.notEqual(revokedChildReplay.response.status, 200, "Grandparent replay did not revoke the active refresh-token family.");
+
+  // Continue with a fresh session after the expected replay-detection revocation.
+  activeSessionA = await signIn(accounts[0]);
   const issued = await post("/functions/v1/issue-recovery-code", { password: accounts[0].password }, activeSessionA.access_token);
   assert.equal(issued.response.status, 200, "Staging recovery-code rotation failed.");
   assert.match(issued.payload.recoveryCode, /^[A-Za-z0-9_-]{32}$/);
@@ -142,7 +158,7 @@ try {
   assert.deepEqual(await deletedRead.json(), [], "Deleted account progress was not cascaded.");
   await deleteAccount(accounts[1], sessionB);
 
-  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, sign-in, refresh-token rotation, local-only sign-out with a second device session preserved, recovery-code rotation, one-time recovery, concurrent two-session progress merge, cross-account RLS isolation, account deletion, and progress cascade.");
+  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, safe parent retry, grandparent replay rejection and session-family revocation, recovery-code rotation and one-time recovery, local-only sign-out with a second device session preserved, concurrent two-session progress merge, cross-account RLS isolation, account deletion, and progress cascade.");
 } catch (error) {
   console.error(error);
   // Best-effort cleanup: a failed replay assertion may have correctly revoked
