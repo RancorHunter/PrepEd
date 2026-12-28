@@ -100,6 +100,7 @@ struct StudySessionView: View {
             if phase == .active {
                 saveProgress()
                 saveBookmarks()
+                saveSessionHistory()
             }
             persistActiveSession()
         }
