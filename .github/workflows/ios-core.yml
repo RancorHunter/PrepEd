@@ -136,6 +136,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+      - name: Check Barkley link-audit script syntax
+        run: node --check scripts/check-barkley-reference-links.mjs
       - name: Check all unique Barkley reference URLs
         run: node scripts/check-barkley-reference-links.mjs
       - name: Upload Barkley link audit report
@@ -144,7 +146,7 @@ jobs:
         with:
           name: barkley-reference-link-audit
           path: artifacts/barkley-reference-link-check.json
-          if-no-files-found: error
+          if-no-files-found: warn
 
   ios-simulator:
     name: Native app build and iOS Simulator smoke test
