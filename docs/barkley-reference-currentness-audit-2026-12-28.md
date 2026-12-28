@@ -18,7 +18,7 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Reference instances with a four-digit publication year | 380 |
 | Reference instances without a four-digit publication year | 381 |
 
-**Important distinction:** the 616 URL records are source-register records, not 616 questions. A fresh direct recount of all 13 active source batches found 380 citation instances containing a four-digit year and 381 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 761 reference instances and 718 unique citation strings to 611 directly cited URLs, plus five supplemental publisher-policy/status records (616 total).
+**Important distinction:** the 616 source records are source-register records, not 616 questions. A fresh direct recount of all 13 active source batches found 380 citation instances containing a four-digit year and 381 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 761 reference instances and 718 unique citation strings to 611 directly cited URLs, plus five supplemental publisher-policy/status records (616 total).
 
 The machine-readable source register currently records 761 reference instances across 616 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 718 unique citation strings, 380 year-bearing citation instances, and 381 without a four-digit year. The source register now reconciles exactly to the active batches: 761 citation instances, 718 unique citation strings, 611 directly cited URLs, and five supplemental publisher-status sources.
 
@@ -111,10 +111,10 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Unique citation strings | 718 |
 | Unique URLs | 609 |
 | Citation instances without a four-digit year in the stored text | 381 |
-| URLs with a non-pending source disposition | 91 |
-| URLs still pending disposition | 525 |
+| URLs with a non-pending source disposition | 95 |
+| URLs still pending disposition | 521 |
 
-The current register's 91 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 525 records are pending. These status counts are source-register records, not a claim that all 91 have passed clinical claim review.
+The current register's 95 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 521 records are pending. These status counts are source-register records, not a claim that all 95 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -153,7 +153,7 @@ AAP states that clinical practice guidelines automatically expire five years aft
 
 ### Release disposition
 
-The source register records 616 URLs: 91 have a non-pending disposition and 525 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
+The source register records 616 URLs: 95 have a non-pending disposition and 521 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
 
 No Barkley question text was changed in this expanded publisher triage. No independent pediatric/primary-care clinical signoff has been obtained. The Barkley clinical-content release gate remains open.
 
@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 616 URLs: 525 pending and 91 with non-pending dispositions. The non-pending statuses are: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 616 URLs: 521 pending and 95 with non-pending dispositions. The non-pending statuses are: 13 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -215,19 +215,19 @@ These are publisher-source and mapped-claim checks, not independent clinician ap
 
 ### Automated URL reachability scan
 
-The earlier GitHub Actions run [#52215554261](https://github.com/RancorHunter/PrepEd/actions/runs/52215554261) checked the pre-reconciliation 613-URL register. Its counts below are historical only; the current register now contains 616 records and a fresh scan is running.
+GitHub Actions run [#52216783017](https://github.com/RancorHunter/PrepEd/actions/runs/52216783017) checked the reconciled 616-record source register. Results:
 
 | Classification | URLs |
 |---|---:|
-| Reachable (HTTP 2xx) | 465 |
+| Reachable (HTTP 2xx) | 468 |
 | Access restricted (HTTP 401/403/407) | 140 |
-| Server error (HTTP 5xx) | 4 |
-| Network error | 3 |
+| Server error (HTTP 5xx) | 1 |
+| Network error | 6 |
 | Other HTTP error (HTTP 405) | 1 |
 
-A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. Those sources require independent publisher-page/search verification. The four server errors, three network failures, and one 405 require targeted follow-up; do not label them dead without a second authoritative check. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
+A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The six network-error pages (NCEA, USPSTF IPV, both ASRM pages, CDC 9-month milestones, and USPSTF colorectal screening) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. One AAO orbital-cellulitis page still returns HTTP 500 and remains unresolved. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
-The current register has **616 URL records: 525 pending and 91 with non-pending dispositions**, including nine marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
+The current register has **616 URL records: 521 pending and 95 with non-pending dispositions**, including 13 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
 
 ### AAO ophthalmology sources — currentness and citation correction
@@ -270,4 +270,14 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 525 pending.
+Current source dispositions: 13 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 521 pending.
+
+
+### Additional current-source confirmations from the 616-URL scan
+
+- **BARKLEY-0001:** the live USPSTF colorectal screening recommendation remains the 2021 statement: screen average-risk adults ages 45–75 and selectively screen ages 76–85. No superseding statement was located.
+- **BARKLEY-0156:** CDC's 9-month milestone page was reviewed December 15, 2026 and includes sitting without support; it cautions that milestone checklists are not substitutes for validated developmental screening.
+- **BARKLEY-0511 / 0516:** USPSTF's June 24, 2025 IPV/caregiver-abuse statement is current. It recommends screening women of reproductive age, including pregnant/postpartum patients, and finds evidence insufficient for routine screening of asymptomatic older/vulnerable adults; this does not preclude evaluation of suspected abuse.
+- **BARKLEY-0516:** NCEA's official resource page was last modified March 25, 2025 and remains a current resource for elder-abuse prevention, response, and reporting.
+
+The scan's only unresolved non-2xx source is the AAO orbital-cellulitis page returning HTTP 500. The 140 access-restricted results still need targeted publisher verification; they are not classified as dead.
