@@ -98,3 +98,61 @@ Publisher source: https://publications.aap.org/pediatrics/article/127/2/389/6518
 7. Have a qualified pediatric/primary-care clinician independently approve any clinical revisions before learner release.
 
 **No question content was changed in this triage.** This document records verified metadata counts and preliminary publisher-policy findings; it does not close the Barkley clinical-content release gate.
+
+
+## Expanded publisher triage — 2026-12-28
+
+The machine-readable source register is now `data/audits/barkley-publisher-source-register.json`. It links each extracted URL to all associated question IDs and citation variants.
+
+| Measure | Result |
+|---|---:|
+| Questions | 553 |
+| Reference instances | 756 |
+| Unique citation strings | 718 |
+| Unique URLs | 609 |
+| Citation instances without a four-digit year in the stored text | 393 |
+| URLs with publisher triage recorded | 22 |
+| URLs still pending direct publisher review | 587 |
+
+The 22 triaged URLs comprise 19 AAP sources and 3 ACOG sources. The 393 no-year count is still a reference-instance count, not a unique-source count. The direct organization text-match counts in the source batches are AAP 26, AAN 2, and ACOG 32 citation instances.
+
+### AAP sources that require replacement or current-status revalidation
+
+AAP states that clinical practice guidelines automatically expire five years after publication unless reaffirmed, revised, or retired. The publisher's five-year review policy also applies to policy statements and clinical reports. The source register records seven AAP references whose five-year date has passed without a reaffirmation located in this triage:
+
+| Question IDs | Source | Five-year review/expiry point | Disposition |
+|---|---|---:|---|
+| BARKLEY-0166 | 2021 well-appearing febrile-infant CPG | Aug 2026 | Expired unless reaffirmed; also population mismatch |
+| BARKLEY-0167, BARKLEY-0168 | 2013 acute otitis media CPG | Mar 2018 | Expired unless reaffirmed |
+| BARKLEY-0171 | 2014 bronchiolitis CPG | Nov 2019 | Expired unless reaffirmed |
+| BARKLEY-0215, BARKLEY-0216 | 2019 ADHD CPG | Oct 2024 | Expired unless reaffirmed |
+| BARKLEY-0348 | 2021 sudden-death-in-the-young policy statement | 2026 | Five-year review due; no reaffirmation located |
+| BARKLEY-0438 | 2011 simple febrile seizure CPG | Feb 2016 | Expired unless reaffirmed |
+| BARKLEY-0501 | 2013 acute bacterial sinusitis CPG | Jul 2018 | Expired unless reaffirmed |
+
+**BARKLEY-0166 remains a priority defect:** the 2021 guideline is explicitly limited to well-appearing infants aged 8–60 days and excludes moderately/severely ill infants; the question describes a sleepy, poorly feeding infant. The cited guideline is not direct support for that presentation, independently of its five-year status. Replace the citation with current guidance specifically addressing ill-appearing febrile neonates and obtain pediatric clinician review.
+
+**BARKLEY-0180 is held:** the AAP developmental-dysplasia-of-the-hip report was last recorded as reaffirmed June 2021. Its next five-year review point was June 2026; a newer reaffirmation was not located. Do not describe it as current until AAP status is confirmed.
+
+### AAP sources with recent publisher status or within the current review cycle
+
+- Child Passenger Safety: publisher page records reaffirmation in February 2025.
+- Evaluation of Suspected Child Physical Abuse: stored citation records reaffirmation in March 2026.
+- Procedures for the Evaluation of the Visual System: publisher page records reaffirmation in February 2022; the next five-year review point is February 2027.
+- Down Syndrome Health Supervision, the 2022 hyperbilirubinemia CPG, and the 2023 obesity CPG remain within their five-year review cycles on this audit date.
+- Faltering Weight: AAP published a new CPG in 2026.
+- Red Book Online: current 2024–2027 edition; verify online chapter updates and errata for every linked claim.
+- Bright Futures and the AAP autism resource are active publisher resources, but each question claim still requires source alignment.
+- The AAP teen one-on-one article is background education, not primary clinical guidance.
+
+### ACOG sources newly verified
+
+- **BARKLEY-0149:** ACOG's December 2025 Clinical Practice Update is a focused update to Practice Bulletin 215 and provides new guidance on sexual-partner therapy for BV recurrence. It is not a substitute for current first-line BV treatment guidance. The exact partner-treatment qualifiers in the question's pearl require full-text review.
+- **BARKLEY-0148:** ACOG published an updated postmenopausal-bleeding Clinical Practice Update in July 2026. A September 2026 perspective describes combined TVUS and endometrial sampling for most initial assessments. The question's exact low-risk exceptions and thresholds still require full-text ACOG verification and clinician review.
+- **BARKLEY-0377:** ACOG Clinical Practice Guideline No. 11, *Diagnosis of Endometriosis*, was published in March 2026 and is current primary guidance for the question's diagnostic-recognition objective.
+
+### Release disposition
+
+The source register records 22 of 609 URLs as triaged and 587 as pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
+
+No Barkley question text was changed in this expanded publisher triage. No independent pediatric/primary-care clinical signoff has been obtained. The Barkley clinical-content release gate remains open.
