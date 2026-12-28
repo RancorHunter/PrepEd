@@ -47,10 +47,11 @@ public final class AccountService: ObservableObject {
     @Published public private(set) var lastError: String?
     @Published public private(set) var recoveryCode: String?
 
-    private let projectURL = URL(string: "https://ljawmtymhkdqgbkudzmi.supabase.co")!
+    private let projectURL: URL
     // Publishable client key only. Never embed a Supabase secret/service-role key in iOS.
-    private let publishableKey = "sb_publishable_j3MOq-JBIIYbl0z3ma_2Lw__bVXG6bh"
-    private let keychainService = "com.preped.ios.account"
+    private let publishableKey: String
+    private let keychainService: String
+    private let session: URLSession
     private var storedAuth: StoredAuth?
     private var progressSyncTail: Task<Void, Never>?
     // Coalesce simultaneous refreshes so rotating refresh tokens are never
@@ -59,7 +60,18 @@ public final class AccountService: ObservableObject {
     private var refreshInFlightID: UUID?
     private var authGeneration = 0
 
-    private init() {
+    // Internal dependency injection keeps production defaults unchanged while
+    // allowing deterministic URLProtocol failure-injection tests on Apple platforms.
+    init(
+        projectURL: URL = URL(string: "https://ljawmtymhkdqgbkudzmi.supabase.co")!,
+        publishableKey: String = "sb_publishable_j3MOq-JBIIYbl0z3ma_2Lw__bVXG6bh",
+        session: URLSession = .shared,
+        keychainService: String = "com.preped.ios.account"
+    ) {
+        self.projectURL = projectURL
+        self.publishableKey = publishableKey
+        self.session = session
+        self.keychainService = keychainService
         storedAuth = Self.readKeychain(service: keychainService)
         account = storedAuth?.account
     }
@@ -91,7 +103,7 @@ public final class AccountService: ObservableObject {
         ])
 
         do {
-            let (data, response) = try await URLSession.shared.data(for: request)
+            let (data, response) = try await session.data(for: request)
             guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
                 throw Self.serverError(data, fallback: "Sign-in failed. Check your username and password.")
             }
@@ -132,7 +144,7 @@ public final class AccountService: ObservableObject {
         request.setValue(publishableKey, forHTTPHeaderField: "apikey")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["username": normalized, "password": password])
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Account registration failed.")
         }
@@ -151,7 +163,7 @@ public final class AccountService: ObservableObject {
         request.setValue("Bearer " + auth.accessToken, forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["password": currentPassword])
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Could not create a recovery code.")
         }
@@ -176,7 +188,7 @@ public final class AccountService: ObservableObject {
         request.httpBody = try JSONSerialization.data(withJSONObject: [
             "username": normalized, "recoveryCode": recoveryCode, "newPassword": newPassword
         ])
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Account recovery failed.")
         }
@@ -192,7 +204,7 @@ public final class AccountService: ObservableObject {
         request.setValue("Bearer " + auth.accessToken, forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["password": currentPassword])
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Account deletion failed.")
         }
@@ -211,12 +223,12 @@ public final class AccountService: ObservableObject {
         refreshInFlight = nil
         refreshInFlightID = nil
         if let token = storedAuth?.accessToken {
-            Task { [projectURL, publishableKey] in
+            Task { [projectURL, publishableKey, session] in
                 var request = URLRequest(url: projectURL.appending(path: "auth/v1/logout"))
                 request.httpMethod = "POST"
                 request.setValue(publishableKey, forHTTPHeaderField: "apikey")
                 request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
-                _ = try? await URLSession.shared.data(for: request)
+                _ = try? await session.data(for: request)
             }
         }
         storedAuth = nil
@@ -239,7 +251,7 @@ public final class AccountService: ObservableObject {
         request.httpMethod = "GET"
         request.setValue(publishableKey, forHTTPHeaderField: "apikey")
         request.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Could not load cloud progress.")
         }
@@ -285,7 +297,7 @@ public final class AccountService: ObservableObject {
         request.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["p_incoming": payload])
-        let (responseData, response) = try await URLSession.shared.data(for: request)
+        let (responseData, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(responseData, fallback: "Could not atomically merge cloud progress.")
         }
@@ -334,7 +346,7 @@ public final class AccountService: ObservableObject {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["refresh_token": auth.refreshToken])
 
-        let (data, response) = try await URLSession.shared.data(for: request)
+        let (data, response) = try await session.data(for: request)
         guard generation == authGeneration,
               storedAuth?.refreshToken == auth.refreshToken else {
             throw AccountError.notSignedIn
