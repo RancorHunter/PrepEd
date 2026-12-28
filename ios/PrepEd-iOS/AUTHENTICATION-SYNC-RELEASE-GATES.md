@@ -202,3 +202,20 @@ Native app builds can target staging without changing the production defaults by
 `PREPED_SUPABASE_PUBLISHABLE_KEY=<staging publishable key>`
 
 **Still outstanding:** controlled synthetic account registration/sign-in, two-device progress concurrency, recovery-code rotation and one-time recovery, account deletion/cascade, and live native-client acceptance have not yet been executed against staging. The connected management interface can deploy functions and run SQL but does not expose a direct Auth Admin user-creation or arbitrary HTTP POST action, so no credentials or synthetic user records have been fabricated through SQL. Use the native client against the staging URL and a dedicated synthetic account for these acceptance tests. Production remains untouched.
+
+
+## Staging acceptance automation (2026-12-28)
+
+A dedicated GitHub Actions job, `staging-account-acceptance`, now runs against the isolated `PrepEd-iOS-Staging` project using only its public publishable key. It creates two random synthetic accounts through the deployed `username-register` endpoint and is designed to remove both through the authenticated `delete-account` endpoint after the assertions complete. No production project, production credentials, or production accounts are used.
+
+The acceptance script verifies:
+- Public registration and password sign-in for both synthetic accounts.
+- Refresh-token rotation and rejection of the consumed refresh token.
+- Recovery-code rotation, rejection of the superseded code, successful one-time recovery, and rejection of code reuse.
+- Two independent sessions for one account writing concurrently without losing either progress attempt.
+- Cross-account RLS isolation and independent progress rows.
+- Account deletion and progress cascade.
+
+The script runs on the next branch workflow push. Its result must be read from the actual job log before marking staging acceptance complete. The existing local Supabase integration has already passed registration, recovery rotation and one-time recovery, password change, two-device concurrent synchronization, cross-account RLS isolation, reauthentication, account deletion, and per-account progress cascade. A separate native failure-injection test now covers a successful account switch in addition to failed/stale switch races.
+
+Still external to hosted CI: physical iPhone acceptance, real-device VoiceOver/Dynamic Type/touch-target review, and any required App Store/TestFlight provisioning. Simulator success is not a substitute for physical-device acceptance.
