@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 763 reference instances and 720 unique citation strings from 553 questions: 613 directly cited URLs plus five supplemental publisher-status records (618 total). It records 503 pending and 113 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 763 reference instances and 720 unique citation strings from 553 questions: 613 directly cited URLs plus five supplemental publisher-status records (618 total). It records 481 pending and 137 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 401 year-bearing and 362 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -280,7 +280,7 @@ AAO states that PPP recommendations are reviewed annually and each remains valid
 
 ### Barkley source-register reconciliation (2026-12-28)
 
-The publisher register has been rebuilt from all 13 active batches. Verified totals: 553 unique questions, 761 reference instances, 718 unique citation strings, 611 directly cited URLs, and five supplemental publisher-status records (616 total). Every active citation variant and question ID maps to the register; per-source instance and variant totals reconcile exactly.
+The publisher register has been rebuilt from all 13 active batches. Verified totals: 553 unique questions, 763 reference instances, 720 unique citation strings, 613 directly cited URLs, and five supplemental publisher-status records (618 total). Every active citation variant and question ID maps to the register; per-source instance and variant totals reconcile exactly.
 
 Reference corrections were made without changing question stems, answer choices, keys, rationales, or clinical pearls. Corrections include the NCI symptom sources for BARKLEY-0112, direct ACR 2023/2024 narratives for BARKLEY-0100 and BARKLEY-0487, CDC archive lesson pages for BARKLEY-0426/0427 and BARKLEY-0532/0533, and canonical ASRM/AAO references for BARKLEY-0359, BARKLEY-0252, BARKLEY-0254, and BARKLEY-0408.
 
