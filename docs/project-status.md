@@ -132,3 +132,42 @@ The separate branch `feat/certification-question-expansion-2026-12` adds 3 origi
 - Release regression follow-up: the AANPCB source verification date, FNP individual-audit approval tally, and CMC cardiovascular subject count assertions were reconciled to the actual source records.
 - Merged-release CI passed on 2026-12-24 (161 unit tests, real-browser regression, and cross-certification/storage-failure smoke checks). Render deployed commit `205f73e8ef833756478946086d0734f950c883de` successfully; a separate post-deployment production-browser smoke run is now being triggered against that live version.
 - Legacy branch retirement: `feat/barkley-prep-foundation` is no longer the Render production source and has been removed from release-workflow push/PR triggers. It remains intact as a historical branch because the connected GitHub API exposes no branch-delete operation; no history was rewritten. `feat/fnp-question-bank-foundation` remains untouched.
+
+
+## Weekly repository audit — 2026-12-28
+
+Audit basis: production-source branch snapshot `Unified-PrepEd-release` at `2a20d4f35d9a7208057b4262e7f86d3387004624`. This audit report is committed on a separate non-production documentation branch; it does not change the production ref.
+
+### Repository and CI state
+
+- Default branch: `main`, head `67db8caa8bc971cc13aaf143d5ab52f5a9f23b63`.
+- Production-source branch: `Unified-PrepEd-release`, head `2a20d4f35d9a7208057b4262e7f86d3387004624`.
+- Latest completed question-bank validation on that exact production-source head: [run 51826145246](https://github.com/RancorHunter/PrepEd/actions/runs/51826145246), conclusion **success**. Its validation job completed all 24 steps successfully, including question/reference/review-inventory/unit checks, FNP and CMC overlap artifact generation, Chromium installation, WCAG 2.1 AA audits, real-browser regression, cross-certification/storage-failure smoke, production-hosted acceptance smoke, live production wait, and production-hosted browser smoke.
+- The latest repository-wide Actions activity is dominated by the separate native iOS workstream. Run [52252754817](https://github.com/RancorHunter/PrepEd/actions/runs/52252754817) on `feat/preped-ios-native-foundation` has successful Barkley publisher-link, Swift/content audit, local Supabase lifecycle, and isolated staging-account jobs. Its native app job failed in Apple-platform account/offline-recovery failure-injection; subsequent xtool build, simulator boot/install, launch, and appearance captures were skipped. This is not a failure of the web-app validation run above. No iOS or xtool files were changed in this audit.
+- A direct browser open of the Render production and preview URLs was unavailable from the current web retrieval environment. The successful production-hosted browser and accessibility steps in run 51826145246 are the available verified hosted evidence; this report does not claim a new independent browser session outside CI.
+
+### Current source inventories
+
+- **FNP-C:** 1,093 unique source questions in the shared FNP master bank.
+- **FNP-BC:** the same 1,093-question master bank, with separate ANCC mapping; it is not a second independently duplicated bank.
+- The 13 FNP category shard counts in `data/fnp/metadata.json` sum to 1,093: CV 129; Respiratory/Infectious 85; Endocrine/Metabolic/Hematology 97; GI/Hepatobiliary 102; WHP/Pediatrics 136; Neurology/Psychiatry 84; MSK/Rheumatology 75; Renal/Genitourinary 84; Dermatology/HEENT 76; Geriatrics/Prevention/Professional/Mixed 42; Advanced Pharmacology 58; Integrated Multisystem 59; Population Health 66.
+- **AACN CMC:** 1,030 source questions. The four source-domain totals in `data/cmc/blueprint.json` are Cardiovascular 207; Non-Cardiovascular 211; Therapeutic Interventions 460; Monitoring/Diagnostics 152. These are bank counts, not AACN scored-item quotas.
+- **Barkley Prep:** 553 source questions in 13 batches; the audit register contains 553 records. Its recorded dispositions are 550 `corrected_and_verified` and 3 `verified_without_changes`. Those are audit-register dispositions, not independent clinician approval.
+
+### Review lifecycle and evidence
+
+- FNP metadata records 1,093 `clinically_reviewed` items, zero queued editorial-review items, and zero `approved_for_release` items. Its allocation status remains `editorial_review_complete_pending_independent_clinical_review_and_release_approval`; all 1,093 remain pending that separate independent clinical review/release approval. The `clinically_reviewed` label must not be interpreted as clinician sign-off.
+- CMC inventory records 1,030 `evidence_based_verified` items and zero items in its generated queue. That status is not reinterpreted here as independent clinician approval.
+- Barkley review dispositions remain exactly as recorded in its 553-row audit register. No review-status or disposition values were changed.
+- FNP has a manual objective-overlap disposition for the currently documented candidate pair; CMC has a manual objective-overlap register that distinguishes complementary clinical decisions from duplicates. The policy remains that similarity candidates are not deleted automatically and exact-stem duplication is a validation failure. No question content or IDs were changed in this audit.
+- FNP-C and FNP-BC retain separate official blueprint files and mappings. CMC bank allocations remain separate from official AACN examination weighting.
+
+### Highest-priority remaining work
+
+1. Resolve the Apple-platform failure-injection failure on the native iOS branch before treating simulator validation as complete; keep that work isolated from this web-app audit and do not change xtool without explicit authorization.
+2. Continue independent clinician review and release approval for the 1,093 FNP questions; do not promote editorial status values.
+3. Complete human adjudication of any newly generated FNP/CMC similarity candidates and maintain the existing question IDs/content unless a documented substantive correction is warranted.
+4. Continue publisher-level currentness and clinical-evidence review, especially source locators not directly confirmed by the source owner.
+5. Repeat hosted web acceptance after any future application changes; the current production-source head has a successful CI-hosted smoke, but this audit did not make a new deployment.
+
+No question records, answer keys, references, mappings, review-status values, production refs, `main`, `feat/fnp-question-bank-foundation`, `rea`, or `xtool` were modified by this audit.
