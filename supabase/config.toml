@@ -12,3 +12,9 @@ additional_redirect_urls = [
 
 [functions.username-register]
 verify_jwt = false
+
+[functions.recover-account]
+verify_jwt = true
+
+[functions.delete-account]
+verify_jwt = true
