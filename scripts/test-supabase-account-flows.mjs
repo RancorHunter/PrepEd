@@ -44,10 +44,13 @@ assert.equal(firstRefresh.status, 200, "Initial refresh-token rotation failed: "
 const rotatedSession = await firstRefresh.json();
 assert.ok(rotatedSession.access_token && rotatedSession.refresh_token, "Refresh response omitted session tokens.");
 assert.notEqual(rotatedSession.refresh_token, createdSession.refresh_token, "Refresh token was not rotated.");
+// Wait before replaying: the HTTP response must be obtained outside Supabase's
+// configured refresh-token reuse grace interval. Waiting after fetch cannot
+// change the already-captured response.
+await new Promise(resolve => setTimeout(resolve, 11_000));
 const reusedRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
   method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
 });
-await new Promise(resolve => setTimeout(resolve, 11_000));
 assert.notEqual(reusedRefresh.status, 200, "The consumed refresh token remained reusable after the configured reuse interval.");
 
 const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, rotatedSession.access_token);
