@@ -383,19 +383,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     nonisolated private static func requestData(_ request: URLRequest) -> Data? {
-        if let body = request.httpBody { return body }
-        guard let stream = request.httpBodyStream else { return nil }
-        stream.open()
-        defer { stream.close() }
-        let buffer = UnsafeMutablePointer<UInt8>.allocate(capacity: 4_096)
-        defer { buffer.deallocate() }
-        var data = Data()
-        while true {
-            let count = stream.read(buffer, maxLength: 4_096)
-            guard count > 0 else { break }
-            data.append(buffer, count: count)
-        }
-        return data.isEmpty ? nil : data
+        request.httpBody
     }
 
     @MainActor
@@ -473,9 +461,12 @@ private final class AccountStubURLProtocol: URLProtocol {
             client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
             return
         }
+        // URLSession may expose an HTTP body as a one-shot stream to custom
+        // URLProtocol instances. Snapshot it before dispatching so the injected
+        // handler can safely inspect request JSON without racing stream lifetime.
+        let request = Self.capturingBody(self.request)
         // Run injected latency off URLSession's delegate queue so another
         // authentication request can complete while a refresh is suspended.
-        let request = self.request
         let reference = WeakProtocolReference(self)
         DispatchQueue.global().async {
             do {
@@ -497,6 +488,28 @@ private final class AccountStubURLProtocol: URLProtocol {
     }
 
     override func stopLoading() {}
+
+    nonisolated private static func capturingBody(_ request: URLRequest) -> URLRequest {
+        var captured = request
+        guard captured.httpBody == nil, let stream = captured.httpBodyStream else {
+            return captured
+        }
+        stream.open()
+        defer { stream.close() }
+        let buffer = UnsafeMutablePointer<UInt8>.allocate(capacity: 4_096)
+        defer { buffer.deallocate() }
+        var data = Data()
+        while true {
+            let count = stream.read(buffer, maxLength: 4_096)
+            guard count > 0 else { break }
+            data.append(buffer, count: count)
+        }
+        if !data.isEmpty {
+            captured.httpBody = data
+            captured.httpBodyStream = nil
+        }
+        return captured
+    }
 }
 
 private final class WeakProtocolReference: @unchecked Sendable {
