@@ -18,7 +18,7 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Reference instances with a four-digit publication year | 380 |
 | Reference instances without a four-digit publication year | 381 |
 
-**Important distinction:** the 618 source records are source-register records, not 616 questions. A fresh direct recount of all 13 active source batches found 380 citation instances containing a four-digit year and 381 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 763 reference instances and 720 unique citation strings to 613 directly cited URLs, plus five supplemental publisher-policy/status records (618 total).
+**Important distinction:** the 618 source records are source-register records, not 616 questions. A fresh direct recount of all 13 active source batches found 401 citation instances containing a four-digit year and 362 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 763 reference instances and 720 unique citation strings to 613 directly cited URLs, plus five supplemental publisher-policy/status records (618 total).
 
 The machine-readable source register currently records 763 reference instances across 618 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 720 unique citation strings, 401 year-bearing citation instances, and 362 without a four-digit year. The source register now reconciles exactly to the active batches: 763 citation instances, 720 unique citation strings, 613 directly cited URLs, and five supplemental publisher-status sources.
 
@@ -305,7 +305,7 @@ Fifteen additional CDC records were verified against current official CDC pages 
 - Erythema migrans treatment (BARKLEY-0276): CDC page updated March 27, 2026; prompt treatment without waiting for early serology aligns.
 - Measles clinical overview (BARKLEY-0175): CDC page updated November 20, 2026; classic clinical features and reporting/isolation recommendations align.
 
-The register now has **616 source records: 505 pending and 111 non-pending, including 29 current**. Full claim alignment and clinician signoff remain separate requirements even when a CDC page is current.
+The register now has **618 source records: 481 pending and 137 non-pending, including 54 current**. Full claim alignment and clinician signoff remain separate requirements even when a CDC page is current.
 
 
 - **BARKLEY-0325:** CDC's July 2, 2025 Child and Adolescent Immunization Schedule remains the current posted schedule as of December 2026. CDC's page explains that a March 16, 2026 court order stayed specified 2025 ACIP votes and the January 5, 2026 CDC decision memo; the posted 2025 schedule therefore remains operative on the CDC page. It lists Tdap, MenACWY, and HPV vaccination at ages 11–12.
