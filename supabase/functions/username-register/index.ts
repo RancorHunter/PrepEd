@@ -45,7 +45,7 @@ async function isKnownCompromisedPassword(password: string): Promise<boolean> {
   });
   if (!response.ok) throw new Error("Password screening service unavailable");
   const suffix = hash.slice(5);
-  const matches = (await response.text()).split(/\\r?\\n/);
+  const matches = (await response.text()).split(/\r?\n/);
   return matches.some(line => {
     const [candidate, count] = line.trim().split(":");
     return candidate?.toUpperCase() === suffix && Number(count) > 0;
@@ -150,7 +150,7 @@ Deno.serve(async (request: Request) => {
     }
     const recoveryBytes = crypto.getRandomValues(new Uint8Array(24));
     const recoveryCode = btoa(String.fromCharCode(...recoveryBytes))
-      .replace(/\\+/g, "-").replace(/\\//g, "_").replace(/=+$/g, "");
+      .replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
     const recoveryDigest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(recoveryCode));
     const recoveryHash = Array.from(new Uint8Array(recoveryDigest))
       .map(value => value.toString(16).padStart(2, "0")).join("");
