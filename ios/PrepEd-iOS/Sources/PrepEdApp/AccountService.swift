@@ -60,6 +60,9 @@ public final class AccountService: ObservableObject {
     }
 
     public func signIn(username: String, password: String) async throws {
+        // A recovery code is a one-time credential. Do not leave a previously
+        // issued code visible when the user starts a new sign-in/account switch.
+        recoveryCode = nil
         let normalized = try Self.normalize(username)
         try await authenticate(email: normalized + "@users.preped.invalid", password: password)
     }
@@ -204,6 +207,8 @@ public final class AccountService: ObservableObject {
         }
         storedAuth = nil
         account = nil
+        recoveryCode = nil
+        lastError = nil
         Self.deleteKeychain(service: keychainService)
     }
 
