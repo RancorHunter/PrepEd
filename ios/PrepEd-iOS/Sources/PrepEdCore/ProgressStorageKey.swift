@@ -39,6 +39,23 @@ public enum ProgressStorageKey {
         "preped.sessionHistory.\(accountID ?? "guest").\(certification.rawValue)"
     }
 
+    public static func clearLocalData(accountID: String) {
+        let prefixes = [
+            "preped.progress.\(accountID).",
+            "preped.bookmarks.\(accountID).",
+            "preped.bookmarkChanges.\(accountID).",
+            "preped.activeSession.\(accountID).",
+            "preped.sessionHistory.\(accountID)."
+        ]
+        let defaults = UserDefaults.standard
+        let keys = defaults.dictionaryRepresentation().keys.filter { key in
+            prefixes.contains { key.hasPrefix($0) }
+        }
+        for key in keys {
+            defaults.removeObject(forKey: key)
+        }
+    }
+
     public static func cloudSessionHistory(certification: Certification) -> String {
         namespace + "examHistory:" + certification.rawValue
     }
