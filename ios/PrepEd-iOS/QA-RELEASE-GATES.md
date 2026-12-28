@@ -163,3 +163,22 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The complete 609-URL publisher verification, ACOG-specific currency review, and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
+
+
+### Native appearance and accessibility implementation work (2026-12-28)
+
+- Added a persisted `System / Light / Dark` appearance selector to the account/settings sheet using `@AppStorage("preped.appearance")`. The preference is device-local and remains independent of account switching.
+- Replaced fixed dark-only app backgrounds and text colors in the certification library and study experience with adaptive platform colors. The ice-blue accent selects a higher-contrast variant in light mode.
+- Removed the root-level forced dark color scheme so System mode follows iOS/macOS appearance.
+- Improved Dynamic Type behavior for the PrepEd title.
+- Added VoiceOver hints for answer selection, answer submission, and mock-exam skip; marked the question title as a heading; identified the countdown as a frequently updating accessibility element; combined progress metrics; and hid the decorative completion icon from accessibility.
+- These are implementation improvements, not a completed accessibility audit. Full VoiceOver navigation, large accessibility text, contrast measurements, iPad layouts, keyboard navigation, and physical-device acceptance remain outstanding.
+
+### Additional release drafts
+
+- `TERMS-OF-USE-DRAFT.md` now contains a full legal-review draft with explicit placeholders for operator identity, contact details, governing law, and other jurisdiction-dependent terms.
+- `APP-STORE-METADATA-DRAFT.md` contains the draft privacy policy, store listing, and publication checklist. Neither legal document is approved or published.
+
+### Current-head verification checkpoint
+
+Development head `c613021a0eae2fac2b3bbf961a43ca09a402b707` has GitHub Actions run [#52199522701](https://github.com/RancorHunter/PrepEd/actions/runs/52199522701) pending. It has not yet produced current-head test or simulator results. Earlier Ubuntu core tests passed on intermediate commit `9c0329c1ecf68f785fd1a1fd66e6d29e6d3e39e0`, but that run's macOS simulator job is still queued and its workflow definition had an incorrect working directory. Do not use it as app-build or simulator acceptance evidence.
