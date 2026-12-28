@@ -398,6 +398,9 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (200, Data("[]".utf8))
             }
             if path == "/auth/v1/logout" {
+                let scope = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "scope" })?.value
+                if scope == "local" { counters.increment("local-logout") }
                 counters.increment("logout")
                 return (204, Data())
             }
