@@ -1,4 +1,5 @@
 // swift-tools-version: 6.1
+import Foundation
 import PackageDescription
 
 var products: [Product] = [
@@ -9,11 +10,19 @@ var targets: [Target] = [
     .target(name: "PrepEdCore")
 ]
 
-// Keep the app product visible to xtool's Linux/WSL host so it can
-// cross-compile the SwiftUI target for iOS. Linux core-test runs do not build
-// this product; Apple-only framework and failure-injection tests stay gated.
-products.append(.library(name: "PrepEdApp", targets: ["PrepEdApp"]))
-targets.append(.target(name: "PrepEdApp", dependencies: ["PrepEdCore"]))
+// Linux core-test jobs must not compile Apple frameworks. xtool cross-compiles
+// the app from Linux/WSL, so expose the app product only when explicitly asked
+// to build through xtool. macOS keeps the app product available by default.
+#if os(Linux)
+let includeAppProduct = ProcessInfo.processInfo.environment["PREPED_XTOOL_BUILD"] == "1"
+#else
+let includeAppProduct = true
+#endif
+
+if includeAppProduct {
+    products.append(.library(name: "PrepEdApp", targets: ["PrepEdApp"]))
+    targets.append(.target(name: "PrepEdApp", dependencies: ["PrepEdCore"]))
+}
 
 #if !os(Linux)
 targets.append(.testTarget(
