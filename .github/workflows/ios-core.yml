@@ -138,6 +138,20 @@ jobs:
             exit 1
           fi
           node scripts/test-supabase-account-flows.mjs
+
+  staging-account-acceptance:
+    name: Isolated Supabase staging account acceptance
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    needs: core-tests
+    steps:
+      - uses: actions/checkout@v7
+      - name: Run real staging registration and account lifecycle acceptance
+        env:
+          PREPED_STAGING_URL: https://zqkkfekpjgktdcnroqje.supabase.co
+          PREPED_STAGING_PUBLISHABLE_KEY: sb_publishable_xlr0xrVlh29AIO3taKim9Q_g_HDgsai
+        run: node scripts/test-staging-account-acceptance.mjs
+
   barkley-reference-link-audit:
     name: Barkley publisher URL reachability and metadata scan
     runs-on: ubuntu-24.04
