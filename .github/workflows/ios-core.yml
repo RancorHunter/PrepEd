@@ -214,9 +214,11 @@ jobs:
             echo "Expected xtool $XTOOL_COMMIT, found $ACTUAL_XTOOL_COMMIT"
             exit 1
           fi
-          (cd "$RUNNER_TEMP/xtool" && swift build -c release)
+          # Debug is sufficient for the CI build tool itself; xtool still builds and
+          # installs the application using the pinned iOS toolchain.
+          (cd "$RUNNER_TEMP/xtool" && swift build -c debug)
           git -C "$RUNNER_TEMP/xtool" rev-parse HEAD
-          XTOOL_BIN="$RUNNER_TEMP/xtool/.build/release/xtool"
+          XTOOL_BIN="$RUNNER_TEMP/xtool/.build/debug/xtool"
           if [ ! -x "$XTOOL_BIN" ]; then
             echo "xtool executable was not produced at $XTOOL_BIN"
             find "$RUNNER_TEMP/xtool/.build" -maxdepth 4 -type f -name xtool -print
