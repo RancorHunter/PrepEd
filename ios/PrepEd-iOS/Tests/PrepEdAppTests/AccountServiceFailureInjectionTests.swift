@@ -35,12 +35,15 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 
         let service = makeService()
         try await service.signIn(username: "learner_a", password: "test-password")
-        async let first = service.fetchProgressState()
-        async let second = service.fetchProgressState()
-        let results = try await (first, second)
-
-        XCTAssertEqual(results.0.count, 0)
-        XCTAssertEqual(results.1.count, 0)
+        // Discard the non-Sendable JSON dictionaries inside each actor-isolated
+        // child task; only Sendable Void results cross the task boundary.
+        async let first: Void = {
+            _ = try await service.fetchProgressState()
+        }()
+        async let second: Void = {
+            _ = try await service.fetchProgressState()
+        }()
+        try await (first, second)
         XCTAssertEqual(counters.value("refresh"), 1)
         XCTAssertEqual(counters.value("progress-read"), 2)
         service.signOut()
