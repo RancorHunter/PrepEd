@@ -210,17 +210,17 @@ These are publisher-source and mapped-claim checks, not independent clinician ap
 
 ### Automated URL reachability scan
 
-GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the earlier 616-record register. Its results below are historical for reachability. The deduplicated 625-record register's reachability scan completed successfully in run [#52222511687](https://github.com/RancorHunter/PrepEd/actions/runs/52222511687); the link-audit job passed and its artifact checked all 625 source URLs.
+GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the earlier 616-record register. Its results below are historical for reachability. The current 625-record register's reachability scan completed successfully in run [#52222941031](https://github.com/RancorHunter/PrepEd/actions/runs/52222941031); the link-audit job passed and its artifact checked all 625 source URLs.
 
 | Classification | URLs |
 |---|---:|
-| Reachable (HTTP 2xx) | 477 |
+| Reachable (HTTP 2xx) | 479 |
 | Access restricted (HTTP 401/403/407) | 141 |
 | Server error (HTTP 5xx) | 0 |
 | Network error | 4 |
 | Other HTTP error (HTTP 405) | 1 |
 
-A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The three network-error pages (NCEA and both ASRM pages) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
+A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The four network-error pages (NCEA, both ASRM pages, and USPSTF colorectal screening) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
 The current register has **625 source records: 413 pending and 212 with non-pending dispositions**, including 122 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
@@ -325,13 +325,13 @@ The second CDC review batch verified 23 current source records and one source re
 - BARKLEY-0370: CDC prostate-screening page updated September 1, 2026; the 2018 USPSTF final statement is flagged for currency watch because an update is in progress.
 - BARKLEY-0495: CDC scarlet-fever guidance updated February 20, 2026.
 
-Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 769 reference instances, 726 unique citation strings, 620 directly cited URLs, and five supplemental records (625 total)**. Dispositions: **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 6 current-source claim-alignment reviews, and 413 pending**.
+Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 769 reference instances, 726 unique citation strings, 620 directly cited URLs, and five supplemental records (625 total)**. Dispositions: **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 413 pending**.
 
 
 The official USPSTF prediabetes/type 2 diabetes screening page was also checked directly: its August 24, 2021 final recommendation remains the posted final statement, with no update-in-progress notice on the page. It recommends screening asymptomatic, nonpregnant adults aged 35–70 years with overweight or obesity (Grade B). This source is now marked current; the automated scanner's network error is treated as an access limitation, not a dead link.
 
 
-Two additional current CDC sources are now represented in the register: the pertussis postexposure-prophylaxis page (December 2, 2025), cited by BARKLEY-0062 alongside the PCR and treatment pages, and CDC sickle-cell fever/infection guidance (updated May 14, 2024 and August 7, 2026), cited by BARKLEY-0409. The current disposition total is **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 6 current-source claim-alignment reviews, and 413 pending**.
+Two additional current CDC sources are now represented in the register: the pertussis postexposure-prophylaxis page (December 2, 2025), cited by BARKLEY-0062 alongside the PCR and treatment pages, and CDC sickle-cell fever/infection guidance (updated May 14, 2024 and August 7, 2026), cited by BARKLEY-0409. The current disposition total is **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 413 pending**.
 
 
 ### Additional content-integrity corrections — 2026-12-28
@@ -379,3 +379,10 @@ The register now reconciles **553 questions, 769 reference instances, 726 unique
 The current active inventory is **553 questions, 769 reference instances, 726 unique citation strings, and 620 directly cited URLs**, plus five supplemental publisher-status records (**625 total**). The register has no duplicate URL records and all active citation variants map to exactly one source record. Current citations contain **420 year-bearing and 349 yearless instances**.
 
 Current dispositions: **122 current, 11 currency-review-required, 58 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 11 current-source claim-alignment reviews, and 413 pending** (212 non-pending, 625 total). These are source-review states, not independent clinical signoff.
+
+
+### Additional question-bank content-integrity corrections — 2026-12-28
+
+A cross-field audit compared question stems, answer options, answer keys, rationales, distractor explanations, clinical pearls, topics, taxonomy, and exam-domain mappings. It repaired material cross-question contamination or mismatches in **23 questions**: BARKLEY-0301, -0302, -0304, -0307, -0351, -0352, -0353, -0401, -0403, -0404, -0405, -0408, -0411, -0420, -0422, -0440, -0446, -0448, -0457, -0481, -0487, -0493, and -0504. Repairs included replacing unrelated clinical pearls, restoring four coherent answer choices for the Piaget and burn-rule questions, correcting the mitral-valve-prolapse answer set, and repairing atopic dermatitis, urticaria, and infant oral-candidiasis explanations. Subject IDs and Barkley content-domain mappings were synchronized.
+
+A fresh structural recount found **553 questions, 553 unique IDs, four unique options per question, three correctly mapped distractor explanations, no subject/domain mismatches, and no structural errors**. This does not constitute clinician approval of the bank.
