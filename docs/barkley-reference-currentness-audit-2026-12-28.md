@@ -2,7 +2,7 @@
 
 **Scope:** read-only review of the 553-question Barkley source bank on `feat/preped-ios-native-foundation`.  
 **Purpose:** quantify missing citation-date metadata and record initial publisher-level findings.  
-**Status:** preliminary triage; not a complete 609-URL publisher audit or independent clinical signoff.
+**Status:** preliminary triage; not a complete 613-URL publisher audit or independent clinical signoff.
 
 ## Reconciled reference inventory
 
@@ -12,15 +12,15 @@ A direct recount of all 13 active Barkley JSON batches found:
 |---|---:|
 | Questions | 553 |
 | Questions with at least one reference | 553 |
-| Reference instances | 756 |
-| Unique citation strings | 718 |
-| Unique extracted URLs | 609 |
-| Reference instances whose citation string contains a four-digit publication year | 363 |
-| Reference instances whose citation string contains no four-digit publication year | 393 |
+| Reference instances | 761 |
+| Unique citation strings | Not independently re-counted in the current register |
+| Unique extracted URLs | 613 |
+| Reference instances with a four-digit publication year | Removed pending a fresh source-batch recount |
+| Reference instances without a four-digit publication year | Removed pending a fresh source-batch recount |
 
-**Important distinction:** 393 is the count of reference *instances* whose stored citation text does not contain a four-digit year. It is not 393 unique sources. The bank has 609 unique extracted URLs. Some yearless citation strings point to dated journal articles; some point to continuously maintained webpages where a publication year may not be the right currency indicator. Each source must be evaluated by source type and publisher status, not by the year regex alone.
+**Important distinction:** the 613 unique URLs are source-register records, not 613 questions. Citation-year metadata is not used as a proxy for currentness; the earlier 393 yearless-instance figure is stale and has been withdrawn pending a fresh recount from the active question batches. Some citations point to dated journal articles; others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status.
 
-The prior content-audit narrative reported 753 reference instances and 715 unique reference strings. The current source-bank recount is 756 instances, 718 unique citation strings, and 609 unique URLs. The audit narrative should be reconciled to this source-derived count before it is reused as a release assertion.
+The machine-readable source register currently records 761 reference instances across 613 unique URLs for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The distinct citation-string count and year-presence counts require regeneration from the current source batches before they are reused as release assertions.
 
 ## Organization-focused triage
 
@@ -110,11 +110,11 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Reference instances | 756 |
 | Unique citation strings | 718 |
 | Unique URLs | 609 |
-| Citation instances without a four-digit year in the stored text | 393 |
-| URLs with publisher triage recorded | 22 |
-| URLs still pending direct publisher review | 587 |
+| Citation instances without a four-digit year in the stored text | Withdrawn pending fresh recount |
+| URLs with a non-pending source disposition | 78 |
+| URLs still pending disposition | 535 |
 
-The 22 triaged URLs comprise 19 AAP sources and 3 ACOG sources. The 393 no-year count is still a reference-instance count, not a unique-source count. The direct organization text-match counts in the source batches are AAP 26, AAN 2, and ACOG 32 citation instances.
+The current register's 78 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 535 records are pending. These status counts are source-register records, not a claim that all 78 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -153,7 +153,7 @@ AAP states that clinical practice guidelines automatically expire five years aft
 
 ### Release disposition
 
-The source register records 22 of 609 URLs as triaged and 587 as pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
+The source register records 613 URLs: 78 have a non-pending disposition and 535 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
 
 No Barkley question text was changed in this expanded publisher triage. No independent pediatric/primary-care clinical signoff has been obtained. The Barkley clinical-content release gate remains open.
 
@@ -198,4 +198,4 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The machine-readable register now records 36 of 609 unique URLs with publisher-status triage and 573 still pending. Organization-tagged triage: AAP 19, ACOG 15, AAN 2. The 393 no-year figure remains a count of citation instances, not unique sources. All triage remains distinct from question-by-question claim alignment and independent clinical signoff.
+The current machine-readable register records 613 unique URLs: 535 pending and 78 with non-pending dispositions. The non-pending statuses are: 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. Citation-year counts have been withdrawn pending a fresh source-batch recount.
