@@ -46,6 +46,41 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         service.signOut()
     }
 
+
+    @MainActor
+    func testFailedAccountSwitchAttemptPreservesExistingSignedInAccount() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            guard request.url?.path == "/auth/v1/token" else {
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+            let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "grant_type" })?.value
+            guard grant == "password" else {
+                return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
+            }
+            let body = (try? JSONSerialization.jsonObject(with: request.httpBody ?? Data())) as? [String: String]
+            let email = body?["email"] ?? ""
+            if email.hasPrefix("learner_b@") {
+                counters.increment("rejected-sign-in")
+                return (400, Data(#"{"message":"invalid login credentials"}"#.utf8))
+            }
+            return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            try await service.signIn(username: "learner_b", password: "wrong-password")
+            XCTFail("Invalid credentials must not complete an account switch.")
+        } catch {
+            XCTAssertEqual(service.account?.id, "user-a")
+        }
+        XCTAssertEqual(counters.value("rejected-sign-in"), 1)
+        XCTAssertEqual(service.account?.id, "user-a")
+        service.signOut()
+    }
+
     @MainActor
     func testLateRefreshCannotReplaceAnAccountThatSignedInWhileItWasPending() async throws {
         let counters = RequestCounters()
