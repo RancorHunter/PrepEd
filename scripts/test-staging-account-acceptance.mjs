@@ -153,6 +153,10 @@ try {
   assert.equal((await read(sessionB, sessionB.user.id)).length, 1, "Account B did not read its own cloud progress.");
 
   await deleteAccount(accounts[0], sessionA2);
+  const deletedAccountRefresh = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: sessionA2.refresh_token
+  });
+  assert.notEqual(deletedAccountRefresh.response.status, 200, "Deleted account refresh token remained valid.");
   const deletedRead = await fetch(base + "/rest/v1/user_progress?user_id=eq." + sessionA.user.id + "&select=user_id", {
     headers: { ...headers, Authorization: "Bearer " + sessionB.access_token }
   });
@@ -160,7 +164,7 @@ try {
   assert.deepEqual(await deletedRead.json(), [], "Deleted account progress was not cascaded.");
   await deleteAccount(accounts[1], sessionB);
 
-  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, safe parent retry, stale grandparent replay rejection with active-session preservation, recovery-code rotation and one-time recovery, local-only sign-out with a second device session preserved, concurrent two-session progress merge, cross-account RLS isolation, account deletion, and progress cascade.");
+  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, safe parent retry, stale grandparent replay rejection with active-session preservation, recovery-code rotation and one-time recovery, local-only sign-out with a second device session preserved, concurrent two-session progress merge, cross-account RLS isolation, account deletion, deleted-session refresh rejection, and progress cascade.");
 } catch (error) {
   console.error(error);
   // Best-effort cleanup: a failed replay assertion may have correctly revoked
