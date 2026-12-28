@@ -257,7 +257,7 @@ public final class AccountService: ObservableObject {
         refreshInFlightID = nil
         if let token = storedAuth?.accessToken {
             Task { [projectURL, publishableKey, session] in
-                var request = URLRequest(url: projectURL.appending(path: "auth/v1/logout"))
+                var request = URLRequest(url: projectURL.appending(path: "auth/v1/logout").appending(queryItems: [URLQueryItem(name: "scope", value: "local")]))
                 request.httpMethod = "POST"
                 request.setValue(publishableKey, forHTTPHeaderField: "apikey")
                 request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization")
