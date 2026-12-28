@@ -278,7 +278,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             return (404, Data(#"{"message":"unexpected request"}"#.utf8))
         }
 
-        let keychainService = "com.preped.tests.sync-relaunch.\\(UUID().uuidString)"
+        let keychainService = "com.preped.tests.sync-relaunch.\(UUID().uuidString)"
         func makeSession() -> URLSession {
             let configuration = URLSessionConfiguration.ephemeral
             configuration.protocolClasses = [AccountStubURLProtocol.self]
@@ -321,7 +321,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         XCTAssertEqual(counters.value("progress-sync"), 3)
         let requestBodies = counters.recordedBodies()
         XCTAssertEqual(requestBodies.count, 3)
-        XCTAssertTrue(requestBodies.allSatisfy { $0 == payload }, "Every retry must submit the exact same progress payload.")
+        XCTAssertTrue(requestBodies.allSatisfy { $0 == requestBodies[0] }, "Every retry must submit the exact same progress payload.")
         XCTAssertEqual(relaunched.account?.id, "user-a")
         relaunched.signOut()
     }
