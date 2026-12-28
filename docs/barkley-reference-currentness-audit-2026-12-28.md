@@ -107,10 +107,10 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Measure | Result |
 |---|---:|
 | Questions | 553 |
-| Reference instances | 756 |
+| Reference instances | 764 |
 | Unique citation strings | 721 |
-| Unique URLs | 609 |
-| Citation instances without a four-digit year in the stored text | 381 |
+| Unique URLs | 614 |
+| Citation instances without a four-digit year in the stored text | 361 |
 | URLs with a non-pending source disposition | 141 |
 | URLs still pending disposition | 478 |
 
@@ -330,7 +330,7 @@ The second CDC review batch verified 23 current source records and one source re
 - BARKLEY-0370: CDC prostate-screening page updated September 1, 2026; the 2018 USPSTF final statement is flagged for currency watch because an update is in progress.
 - BARKLEY-0495: CDC scarlet-fever guidance updated February 20, 2026.
 
-Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total)**. Dispositions: **55 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 480 pending**.
+Additional current publisher records include the 2024 U.S. MEC, 2025 lenacapavir PrEP recommendation, molluscum and mumps pages, three pinworm pages, Tdap pregnancy guidance, and current CDC HIV/PrEP resources. The register now reconciles **553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total)**. Dispositions: **58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 478 pending**.
 
 
 The official USPSTF prediabetes/type 2 diabetes screening page was also checked directly: its August 24, 2021 final recommendation remains the posted final statement, with no update-in-progress notice on the page. It recommends screening asymptomatic, nonpregnant adults aged 35–70 years with overweight or obesity (Grade B). This source is now marked current; the automated scanner's network error is treated as an access limitation, not a dead link.
