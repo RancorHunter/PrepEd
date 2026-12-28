@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 616 URLs: 520 pending and 96 with non-pending dispositions. The non-pending statuses are: 14 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 616 URLs: 520 pending and 96 with non-pending dispositions. The non-pending statuses are: 14 current, 8 currency-review-required, 61 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -284,3 +284,6 @@ The scan's only unresolved non-2xx source is the AAO orbital-cellulitis page ret
 
 
 - **BARKLEY-0501:** the failing AAO clinical-statement URL was replaced with the current AAO EyeWiki *Orbital Cellulitis* article, reviewed August 12, 2026. It directly supports proptosis, painful/restricted eye movements, diplopia, fever, imaging, hospitalization, and urgent specialist evaluation. The question's clinical content was not changed.
+
+
+The AAP 2013 acute bacterial sinusitis guideline cited by BARKLEY-0501 remains listed in the AAP Clinical Practice Guidelines collection and its Key Action Statement 2B supports imaging for suspected orbital complications. No formal reaffirmation date or newer replacement was located in this check; because it is beyond AAP's five-year review cycle, it is now explicitly classified as currency-review-required rather than current.
