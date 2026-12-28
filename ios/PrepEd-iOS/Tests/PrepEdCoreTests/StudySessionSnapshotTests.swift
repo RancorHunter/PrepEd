@@ -31,6 +31,30 @@ final class StudySessionSnapshotTests: XCTestCase {
         )
     }
 
+
+    func testPersistedSnapshotSurvivesStoreRecreationLikeAnAppRestart() throws {
+        let suiteName = "com.preped.tests.session-restart.\\(UUID().uuidString)"
+        let defaults = try XCTUnwrap(UserDefaults(suiteName: suiteName))
+        defer { defaults.removePersistentDomain(forName: suiteName) }
+
+        let original = snapshot()
+        let firstProcessStore = StudySessionSnapshotStore(defaults: defaults)
+        XCTAssertTrue(firstProcessStore.save(original, forKey: "active-session"))
+
+        // A new store instance represents a fresh app process reading persisted defaults.
+        let relaunchedProcessStore = StudySessionSnapshotStore(defaults: defaults)
+        let restored = try XCTUnwrap(relaunchedProcessStore.load(forKey: "active-session"))
+        XCTAssertEqual(restored, original)
+        XCTAssertTrue(restored.isRestorable(
+            certificationID: Certification.fnpC.rawValue,
+            accountID: "user-1",
+            availableQuestions: try fixtureQuestions()
+        ))
+
+        relaunchedProcessStore.clear(forKey: "active-session")
+        XCTAssertNil(firstProcessStore.load(forKey: "active-session"))
+    }
+
     func testSnapshotRoundTripsAndAcceptsMatchingAccountCertificationAndSourceQuestions() throws {
         let original = snapshot()
         let data = try JSONEncoder().encode(original)
