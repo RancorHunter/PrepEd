@@ -63,7 +63,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 
 ## Automated verification status
 
-The application code commit verified by the latest completed core job is `493969d0120dae285a3c85b680217ac383c142b3`. GitHub Actions run [#52191189483](https://github.com/RancorHunter/PrepEd/actions/runs/52191189483) completed the Ubuntu core-test and content-inventory job successfully: **77 Swift tests passed with zero failures**, and the complete source inventory/blueprint-feasibility checks passed. The Apple-platform app-build and iOS Simulator smoke-test job is still queued as of 2026-12-27; current-head macOS compilation and simulator installation/launch are therefore not yet verified. Earlier full simulator run #52183399011 passed, but it predates the active-session and session-history UI changes and is not a substitute for current-head verification.
+The latest completed portable-core and local Auth integration evidence is GitHub Actions run [#52216783017](https://github.com/RancorHunter/PrepEd/actions/runs/52216783017), on app/content commit `a388f9a879f8c3d594ca959471546cd7d493f03d`. It passed **77 Swift tests with zero failures**, content inventory/blueprint checks, Deno Edge Function type checks, PostgreSQL 17 atomic-merge/concurrency/RLS tests, and the local Supabase Auth lifecycle. The native app build and iOS Simulator smoke-test job in that run is queued; a current-head macOS build and simulator install/launch are not yet verified. The recovery-code 4xx-restoration hardening was committed after this run and is awaiting a current-head CI rerun.
 
 This release-gate document is refreshed separately from the app code. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
 
@@ -94,7 +94,7 @@ The native password policy now matches browser and Edge Function validation: at 
 
 Outstanding server/account gates cannot be safely solved with client-only changes:
 - Atomic progress merge, recovery-code issuance/reset, and current-password-confirmed account deletion are implemented in source with PostgreSQL/local Auth integration tests. Their migration and Edge Functions are not deployed to production.
-- Username-only accounts cannot use email reset because their synthetic `users.preped.invalid` addresses are not deliverable. The source branch instead provides single-use 192-bit recovery codes; local Auth lifecycle acceptance is pending.
+- Username-only accounts cannot use email reset because their synthetic `users.preped.invalid` addresses are not deliverable. The source branch instead provides single-use 192-bit recovery codes; the normal local Auth lifecycle passed in run #52216783017. The later recovery-code restoration-on-4xx change awaits CI rerun and staging failure-injection testing.
 - The production project still has only the original `username-register` Edge Function deployed. Production deployment requires explicit approval.
 - Supabase leaked-password protection remains disabled because it is a Pro-plan feature. Registration and recovery use an application-level HIBP range check, which does not clear the native Security Advisor warning.
 
@@ -102,7 +102,7 @@ No production database, Auth settings, Edge Functions, or user records were chan
 
 ## Outstanding release gates
 
-- Latest-head CI completion and review of all test, compile, and simulator logs.
+- Current-head CI rerun after recovery-code failure-path hardening, plus review of all test, compile, and simulator logs.
 - Physical iPhone install, login, study, timed-session, offline, and progress-sync acceptance. No physical device is connected to this environment.
 - Complete the pinned Supabase CLI local Auth lifecycle integration job, then obtain controlled staging/real-account acceptance for registration, token refresh, recovery-code rotation/reuse, password reset, account deletion, and cloud-progress cascade.
 - Production atomic synchronization is implemented in source and has passed PostgreSQL concurrency/RLS tests, but the migration and RPC are not deployed to production. Deploy to staging and verify browser/iOS multi-device conflict behavior before production approval.
@@ -145,7 +145,7 @@ On 2026-12-28, AACN's official [Certification Exam Administration FAQ](https://w
 
 ### Remaining unverified gates
 
-Source implementation now exists for atomic sync, recovery codes, and account deletion, and the PostgreSQL 17 merge/RLS/recovery tests passed on an intermediate head. Remaining gates are: complete local Supabase Auth lifecycle integration; deploy the migration/functions to staging after authorization; controlled staging/real-account and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
+Source implementation now exists for atomic sync, recovery codes, and account deletion. PostgreSQL 17 merge/RLS/recovery tests and the normal local Supabase Auth lifecycle passed in run #52216783017. Remaining gates are: current-head rerun after recovery-code 4xx restoration; deploy the migration/functions to staging after authorization; staging failure-injection, controlled real-account, and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
 
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
@@ -215,7 +215,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Real-account and device testing
 
-- Synthetic local Auth lifecycle testing has been added to CI; live/staging user testing remains outstanding.
+- Synthetic local Auth lifecycle testing passed in CI; live/staging user testing and recovery failure-injection testing remain outstanding.
 - PostgreSQL integration tests pass on the core CI job for the tested intermediate head.
 - The last completed macOS build on commit `8082df3a1696efb43a9ac5008cee4fce60fea450` failed at `StudySessionView.swift:813` because a `Double` mock-exam percentage was assigned to an `Int` session-history field. The source was corrected to round the percentage to an integer. Current-head macOS build and simulator results are pending.
 - No physical iPhone acceptance has been performed.
