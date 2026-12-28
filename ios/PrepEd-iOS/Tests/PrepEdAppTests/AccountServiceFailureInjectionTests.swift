@@ -35,15 +35,16 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 
         let service = makeService()
         try await service.signIn(username: "learner_a", password: "test-password")
-        // Discard the non-Sendable JSON dictionaries inside each actor-isolated
-        // child task; only Sendable Void results cross the task boundary.
-        async let first: Void = {
+        // Keep each result on MainActor and return only Void across task
+        // boundaries; the two tasks still overlap while refresh is suspended.
+        let first = Task { @MainActor in
             _ = try await service.fetchProgressState()
-        }()
-        async let second: Void = {
+        }
+        let second = Task { @MainActor in
             _ = try await service.fetchProgressState()
-        }()
-        try await (first, second)
+        }
+        try await first.value
+        try await second.value
         XCTAssertEqual(counters.value("refresh"), 1)
         XCTAssertEqual(counters.value("progress-read"), 2)
         service.signOut()
