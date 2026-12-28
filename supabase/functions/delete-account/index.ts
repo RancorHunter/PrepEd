@@ -41,7 +41,9 @@ Deno.serve(async request => {
     if (lookupError || !email) return reply(401, { error: "Unable to verify account credentials." }, origin);
     const { data: verified, error: verifyError } = await publicClient.auth.signInWithPassword({ email, password });
     if (verifyError || verified.user?.id !== identity.user.id) return reply(401, { error: "Current password was not accepted." }, origin);
-    const { error: revokeError } = await admin.auth.admin.signOut(identity.user.id, "global");
+    // The Admin signOut endpoint accepts the authenticated user's JWT, not
+    // the Auth user ID. Revoke every refresh-token session before deletion.
+    const { error: revokeError } = await admin.auth.admin.signOut(token, "global");
     if (revokeError) return reply(503, { error: "Could not revoke account sessions. Account was not deleted." }, origin);
     const { error: deleteError } = await admin.auth.admin.deleteUser(identity.user.id);
     if (deleteError) return reply(503, { error: "Account deletion failed. Contact PrepEd support." }, origin);

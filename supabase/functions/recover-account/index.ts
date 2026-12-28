@@ -71,8 +71,22 @@ Deno.serve(async request => {
     if (consumeError || !userId) return reply(400, { error: "Unable to verify recovery details. Check the username and recovery code." }, origin);
     const { error: updateError } = await admin.auth.admin.updateUserById(userId, { password });
     if (updateError) return reply(503, { error: "The recovery code was accepted but the password could not be changed. Contact PrepEd support." }, origin);
-    const { error: revokeError } = await admin.auth.admin.signOut(userId, "global");
-    if (revokeError) return reply(503, { error: "Password was changed, but active sessions could not be revoked. Sign in again and contact PrepEd support if an old session remains active." }, origin);
+
+    // The Admin signOut endpoint requires a user's JWT, not a user ID.
+    // Establish a short-lived session with the new password solely to obtain
+    // a valid JWT, then revoke every refresh-token session for that identity.
+    const apikey = request.headers.get("apikey") || Deno.env.get("SUPABASE_ANON_KEY");
+    if (!apikey) return reply(503, { error: "Password changed. Sign in again; session revocation could not be completed." }, origin);
+    const { data: account, error: accountError } = await admin.auth.admin.getUserById(userId);
+    const email = account?.user?.email;
+    if (accountError || !email) return reply(503, { error: "Password changed. Sign in again; session revocation could not be completed." }, origin);
+    const verifier = createClient(supabaseUrl, apikey, { auth: { autoRefreshToken: false, persistSession: false } });
+    const { data: resetSession, error: signInError } = await verifier.auth.signInWithPassword({ email, password });
+    if (signInError || !resetSession.session?.access_token) {
+      return reply(503, { error: "Password changed. Sign in again; session revocation could not be completed." }, origin);
+    }
+    const { error: revokeError } = await admin.auth.admin.signOut(resetSession.session.access_token, "global");
+    if (revokeError) return reply(503, { error: "Password changed. Sign in again; session revocation could not be completed." }, origin);
     return reply(200, { recovered: true }, origin);
   } catch {
     return reply(400, { error: "Unable to complete account recovery." }, origin);
