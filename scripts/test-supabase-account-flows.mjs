@@ -44,14 +44,16 @@ assert.equal(firstRefresh.status, 200, "Initial refresh-token rotation failed: "
 const rotatedSession = await firstRefresh.json();
 assert.ok(rotatedSession.access_token && rotatedSession.refresh_token, "Refresh response omitted session tokens.");
 assert.notEqual(rotatedSession.refresh_token, createdSession.refresh_token, "Refresh token was not rotated.");
-// Wait before replaying: the HTTP response must be obtained outside Supabase's
-// configured refresh-token reuse grace interval. Waiting after fetch cannot
-// change the already-captured response.
-await new Promise(resolve => setTimeout(resolve, 11_000));
-// Supabase intentionally permits replay of the immediate parent token and
-// returns the active child. Advance one more generation so the original token
-// is no longer the active token's parent, then verify stale-token reuse revokes
-// the session after the documented reuse interval.
+// Supabase permits replay of the immediate parent token and returns the
+// already-active child. Verify that safe retry behavior explicitly.
+const parentReplay = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
+  method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
+});
+assert.equal(parentReplay.status, 200, "Immediate parent-token retry was not idempotently accepted.");
+const parentReplaySession = await parentReplay.json();
+assert.equal(parentReplaySession.refresh_token, rotatedSession.refresh_token, "Parent-token retry did not return the active child token.");
+// Move one generation forward. The original token is now a grandparent and
+// its reuse outside the configured grace interval must terminate the session.
 await new Promise(resolve => setTimeout(resolve, 11_000));
 const secondRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
   method: "POST", headers, body: JSON.stringify({ refresh_token: rotatedSession.refresh_token })
