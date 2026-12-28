@@ -50,9 +50,9 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
 - Mock exams suppress correctness feedback until post-exam review. Simulated pretest items are excluded from scores and progress attempts; unanswered scored questions are recorded at completion.
 - Progress summary with attempts, accuracy, missed questions, and weakest subject.
 - Account/certification-scoped bookmarks with timestamped cloud changes, cross-device merge, and a Bookmarked Questions study mode.
-- Account sign-in and registration through the existing PrepEd Supabase authentication endpoints.
+- Username/password account registration and sign-in; one-time recovery-code enrollment/rotation and password reset; current-password-confirmed account deletion.
 - Keychain-backed credentials and account/certification-scoped local progress.
-- Browser-compatible user_progress payload keys. Same-device cloud writes are serialized; multi-device read/merge/upsert remains non-atomic and requires further validation.
+- Browser-compatible user_progress payload keys. Browser and native clients call a row-locked server-side merge RPC; PostgreSQL integration tests cover concurrent writers, bookmark tombstones, legacy progress, RLS isolation, and account-deletion cascades. The migration and Edge Functions are source-controlled but not deployed to the production Supabase project.
 - Per-source-file disk cache with HTTP cache revalidation and offline fallback after content has been downloaded. Cache storage is best-effort and may be purged by iOS.
 
 Level Up uses difficulty tags that actually exist in each bank. The current Barkley bank has only the moderate tag and CMC has no difficulty tags, so those products currently fall back to mixed eligible practice rather than inventing difficulty levels.
@@ -95,3 +95,10 @@ Outstanding release gates include physical-iPhone acceptance, real-account authe
 - All development changes remain on feat/preped-ios-native-foundation.
 - No production deployment, merge, App Store publication, paid service, or xtool source modification is authorized by this project setup.
 - Simulator and physical-device acceptance are recorded separately; neither may be inferred from a macOS Swift package build.
+
+
+## Account security and sync deployment state
+
+The source branch includes four Supabase Edge Functions: `username-register`, `issue-recovery-code`, `recover-account`, and `delete-account`. Recovery uses a 192-bit random one-time code; only its SHA-256 hash is stored, and users can rotate the code while signed in. Account deletion reauthenticates with the current password, revokes sessions, deletes the Auth identity, and relies on account-owned foreign-key cascades. Password registration and recovery use HIBP Pwned Passwords k-anonymity screening as an application-level mitigation. Supabase's native leaked-password-protection setting remains disabled on the Free plan.
+
+The atomic merge RPC, recovery-code table/functions, and new Edge Functions are not deployed to production. Apply and validate them in an isolated staging environment before any production release. Existing production Supabase data and settings have not been changed.

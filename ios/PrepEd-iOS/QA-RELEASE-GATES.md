@@ -58,7 +58,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 - Testable mock scoring and study-mode selection in PrepEdCore.
 - Progress summary, missed-question review, local bookmarks, account/certification-scoped attempt history, locally persisted active sessions, and completed study/exam history.
 - Keychain-backed authentication through existing PrepEd Supabase endpoints.
-- Browser-compatible cloud progress keys. Same-device cloud writes are serialized and bound to the account that initiated them; the JSON merge logic is unit-tested, but multi-device read/merge/upsert is still non-atomic.
+- Browser-compatible cloud progress keys. Browser and native clients now call a row-locked server-side merge RPC. PostgreSQL 17 integration tests cover concurrent writers, attempts/history, bookmark timestamp merges and removal tombstones, legacy progress, RLS isolation, and recovery-code/account deletion cascades. Production migration and staging deployment remain pending.
 - HTTP cache revalidation and per-file disk fallback for previously downloaded question content. Foregrounding the app retries cloud progress sync.
 
 ## Automated verification status
@@ -182,3 +182,68 @@ AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exa
 ### Current-head verification checkpoint
 
 Development head `c613021a0eae2fac2b3bbf961a43ca09a402b707` has GitHub Actions run [#52199522701](https://github.com/RancorHunter/PrepEd/actions/runs/52199522701) pending. It has not yet produced current-head test or simulator results. Earlier Ubuntu core tests passed on intermediate commit `9c0329c1ecf68f785fd1a1fd66e6d29e6d3e39e0`, but that run's macOS simulator job is still queued and its workflow definition had an incorrect working directory. Do not use it as app-build or simulator acceptance evidence.
+
+
+## Release blocker execution update — 2026-12-28
+
+### Atomic multi-device synchronization
+
+Implemented in source:
+- Added `public.merge_user_progress(jsonb)`, a per-account row-locked merge RPC that serializes concurrent writers and merges attempts, bookmarks, bookmark-change timestamps/tombstones, exam history, sync metadata, active sessions, and legacy progress keys.
+- Browser and native clients call the RPC rather than relying on a client-side read/merge/upsert as the final write.
+- The RPC is security-invoker, derives the account from `auth.uid()`, and is executable only by authenticated users.
+- PostgreSQL 17 CI integration tests cover concurrent writers, cross-account RLS isolation, deletion tombstones, malformed timestamps, recovery-code single use, and foreign-key cascades.
+
+**Not deployed:** the production Supabase database still does not contain this migration. Do not ship the new client against production until the migration is applied to an isolated staging environment, browser/native compatibility is verified, and explicit production approval is received.
+
+### Account recovery and deletion
+
+Implemented in source:
+- Registration generates a 192-bit recovery code; only a SHA-256 hash is stored in a private table. The plaintext code is returned once.
+- Signed-in users can reauthenticate and rotate their recovery code.
+- Signed-out password recovery consumes the code once, applies the password policy and HIBP screening, updates the password, and revokes sessions.
+- Account deletion requires a valid JWT and the current password, revokes sessions, deletes the Auth identity, and clears local account-scoped progress. The existing production `user_progress` foreign key was independently checked and is `ON DELETE CASCADE`.
+- `recover-account` is configured as a public Edge Function because recovery-code verification is its authentication factor; `issue-recovery-code` and `delete-account` require JWTs.
+
+A local Supabase Auth lifecycle integration job is now in CI to create synthetic test accounts, rotate/reuse recovery codes, reset passwords, verify reauthentication, delete the account, and confirm cloud-progress cascade. This is not a production-account test.
+
+**Not deployed:** the production project currently has only the original `username-register` Edge Function deployed. The recovery, deletion, and atomic-sync migration/functions are source-controlled only. No production accounts were created, changed, or deleted.
+
+### Supabase password security
+
+The connected Supabase organization is on the Free plan. Supabase's native leaked-password protection remains disabled and is a Pro-plan feature. No upgrade was made. Registration and password recovery now include a server-side HIBP Pwned Passwords range check that sends only the first five SHA-1 hash characters. This is an application-level mitigation for new/reset passwords, not Supabase's built-in setting and not a retroactive scan of existing passwords.
+
+### Real-account and device testing
+
+- Synthetic local Auth lifecycle testing has been added to CI; live/staging user testing remains outstanding.
+- PostgreSQL integration tests pass on the core CI job for the tested intermediate head.
+- The last completed macOS build on commit `8082df3a1696efb43a9ac5008cee4fce60fea450` failed at `StudySessionView.swift:813` because a `Double` mock-exam percentage was assigned to an `Int` session-history field. The source was corrected to round the percentage to an integer. Current-head macOS build and simulator results are pending.
+- No physical iPhone acceptance has been performed.
+
+### Accessibility and appearance
+
+- System / Light / Dark preference is persisted locally and semantic system colors are used.
+- VoiceOver labels/hints, question heading, timer announcement, bookmark/account touch targets, and Dynamic Type title sizing were improved.
+- Accent contrast calculations are documented in `ACCESSIBILITY-APPEARANCE-AUDIT.md`.
+- Manual VoiceOver, large Dynamic Type, keyboard/switch control, iPad, orientation, reduced-motion, and device contrast acceptance remain open.
+
+### App Store assets and legal
+
+- Added an original 1024×1024 icon generator and wired the PNG into `xtool.yml`/Swift package resources; current-head generation/build verification is pending.
+- Genuine App Store screenshots and final launch-screen visual acceptance remain outstanding.
+- Privacy policy and terms drafts include the new recovery/deletion/HIBP data flows. Legal entity, support contact, retention details, jurisdictional review, and public URLs remain unresolved; neither draft is approved for publication.
+
+### Barkley publisher currentness
+
+The source register `data/audits/barkley-publisher-source-register.json` now links all 609 unique URLs to question IDs. Direct recount: 553 questions, 756 reference instances, 718 unique citation strings, and 393 citation instances without a four-digit year. Publisher triage is recorded for 22 URLs (19 AAP, 3 ACOG); 587 URLs remain pending. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+
+### CCRN Adult and CMC clinical status
+
+- CCRN Adult: 600 question-level review records; 472 retained after editorial review and 128 revised/rechecked. The ledger contains 740 reference instances and 335 unique URLs; the latest tranche directly rechecked 55 reference instances across 47 questions. Independent clinical approval is not obtained.
+- CMC: 1,030 individual audit-register dispositions are marked approved. The blueprint matches AACN's revised test plan effective November 19, 2026 (21% / 21% / 44% / 14%; 90 total, 75 scored, 15 pretest, 120 minutes). Bank domain counts are 207 / 211 / 460 / 152; scored mock allocation is 16 / 16 / 33 / 10. Independent clinical approval is not obtained.
+- AACN's December 10, 2026 FAQ says CCRN Adult and CMC exams remain suspended until further notice; tentative resumption estimates are end of Q1 2027 and end of Q2 2027 respectively, subject to change. CMC uses the new test plan; CCRN Adult's plan is unchanged.
+- A clinician signoff template is available at `docs/clinical-independent-review-signoff-template.md`. AI/editorial audit completion does not replace qualified independent approval.
+
+## Current release disposition
+
+**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 609-URL publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
