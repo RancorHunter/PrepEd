@@ -114,7 +114,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | URLs with a non-pending source disposition | 141 |
 | URLs still pending disposition | 478 |
 
-The current register's 141 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 477 records are pending. These status counts are source-register records, not a claim that all 141 have passed clinical claim review.
+The current register's 145 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 477 records are pending. These status counts are source-register records, not a claim that all 141 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -227,7 +227,7 @@ GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions
 
 A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The three network-error pages (NCEA and the two ASRM pages) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
-The current register has **619 source records: 478 pending and 141 with non-pending dispositions**, including 59 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
+The current register has **619 source records: 474 pending and 145 with non-pending dispositions**, including 59 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
 
 ### AAO ophthalmology sources — currentness and citation correction
@@ -270,7 +270,7 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 477 pending.
+Current source dispositions: 62 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 477 pending.
 
 
 ### Additional current-source confirmations from the current 619-record source set
@@ -347,3 +347,8 @@ Two additional current CDC sources are now represented in the register: the pert
 
 
 The final network-error follow-up confirmed the USPSTF lung-cancer screening page is the live March 9, 2021 final recommendation: annual LDCT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. The page shows no replacement final statement or update-in-progress notice. This closes the last unverified network-error result in the 619-record link scan; the 140 access-restricted URLs remain a separate targeted-verification task.
+
+
+- **BARKLEY-0416:** CDC's RMSF clinical-care page (updated November 18, 2026) confirms doxycycline as presumptive first-line treatment for all ages, and the diagnosis page (updated November 19, 2026) explicitly says not to delay treatment for laboratory results or an initially negative test. The question's topic, taxonomy subject, and Barkley content-domain mapping were corrected to the infectious-disease domain.
+- **BARKLEY-0471 / BARKLEY-0551:** CDC's adult RSV vaccine guidance (updated February 24, 2026) confirms one dose for all adults aged 75+ and adults aged 50–74 at increased risk; no annual repeat is recommended. BARKLEY-0471's truncated topic/subtopic was corrected.
+- Current register dispositions now total **62 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 3 current-source claim-alignment reviews, and 474 pending** (619 records total).
