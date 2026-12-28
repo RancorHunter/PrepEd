@@ -15,7 +15,7 @@ async function isKnownCompromisedPassword(password: string): Promise<boolean> {
   const digest = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(password));
   const hash = Array.from(new Uint8Array(digest)).map(value => value.toString(16).padStart(2, "0")).join("").toUpperCase();
   const response = await fetch("https://api.pwnedpasswords.com/range/" + hash.slice(0, 5), {
-    headers: { "Add-Padding": "true" },
+    headers: { "Add-Padding": "true", "User-Agent": "PrepEd password screening" },
     signal: AbortSignal.timeout(5000)
   });
   if (!response.ok) throw new Error("Password screening service unavailable");
@@ -71,7 +71,8 @@ Deno.serve(async request => {
     if (consumeError || !userId) return reply(400, { error: "Unable to verify recovery details. Check the username and recovery code." }, origin);
     const { error: updateError } = await admin.auth.admin.updateUserById(userId, { password });
     if (updateError) return reply(503, { error: "The recovery code was accepted but the password could not be changed. Contact PrepEd support." }, origin);
-    await admin.auth.admin.signOut(userId, "global");
+    const { error: revokeError } = await admin.auth.admin.signOut(userId, "global");
+    if (revokeError) return reply(503, { error: "Password was changed, but active sessions could not be revoked. Sign in again and contact PrepEd support if an old session remains active." }, origin);
     return reply(200, { recovered: true }, origin);
   } catch {
     return reply(400, { error: "Unable to complete account recovery." }, origin);

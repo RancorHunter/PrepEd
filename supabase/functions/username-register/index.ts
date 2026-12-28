@@ -40,7 +40,7 @@ async function isKnownCompromisedPassword(password: string): Promise<boolean> {
   const digest = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(password));
   const hash = Array.from(new Uint8Array(digest)).map(value => value.toString(16).padStart(2, "0")).join("").toUpperCase();
   const response = await fetch("https://api.pwnedpasswords.com/range/" + hash.slice(0, 5), {
-    headers: { "Add-Padding": "true" },
+    headers: { "Add-Padding": "true", "User-Agent": "PrepEd password screening" },
     signal: AbortSignal.timeout(5000)
   });
   if (!response.ok) throw new Error("Password screening service unavailable");

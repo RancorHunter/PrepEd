@@ -93,7 +93,7 @@ begin
   loop
     v_existing := v_payload -> v_key;
 
-    if v_key like '%:progress:%'
+    if (v_key like '%:progress:%' or v_key = 'preped:fnp:v1:progress')
        and pg_catalog.jsonb_typeof(v_incoming) = 'object' then
       v_merged := coalesce(v_existing, '{}'::jsonb) || v_incoming;
       if pg_catalog.jsonb_typeof(v_existing -> 'attempts') = 'array'
@@ -111,10 +111,10 @@ begin
             ) source.item
             from (
               select old_item.item, 0 as priority
-                from pg_catalog.jsonb_array_elements(coalesce(v_existing -> 'attempts', '[]'::jsonb)) as old_item(item)
+                from pg_catalog.jsonb_array_elements(case when pg_catalog.jsonb_typeof(v_existing -> 'attempts') = 'array' then v_existing -> 'attempts' else '[]'::jsonb end) as old_item(item)
               union all
               select new_item.item, 1 as priority
-                from pg_catalog.jsonb_array_elements(coalesce(v_incoming -> 'attempts', '[]'::jsonb)) as new_item(item)
+                from pg_catalog.jsonb_array_elements(case when pg_catalog.jsonb_typeof(v_incoming -> 'attempts') = 'array' then v_incoming -> 'attempts' else '[]'::jsonb end) as new_item(item)
             ) as source
             order by source.item ->> 'questionId',
               source.item ->> 'attemptedAt',
@@ -132,7 +132,7 @@ begin
         from (
           select distinct bookmark_id
           from (
-            select pg_catalog.jsonb_array_elements_text(coalesce(v_existing, '[]'::jsonb)) as bookmark_id
+            select pg_catalog.jsonb_array_elements_text(case when pg_catalog.jsonb_typeof(v_existing) = 'array' then v_existing else '[]'::jsonb end) as bookmark_id
             union all
             select pg_catalog.jsonb_array_elements_text(v_incoming) as bookmark_id
           ) as all_bookmarks
@@ -147,7 +147,7 @@ begin
           select distinct on (source.question_id) source.question_id, source.change
           from (
             select old_change.key as question_id, old_change.value as change, 0 as priority
-              from pg_catalog.jsonb_each(coalesce(v_existing, '{}'::jsonb)) as old_change
+              from pg_catalog.jsonb_each(case when pg_catalog.jsonb_typeof(v_existing) = 'object' then v_existing else '{}'::jsonb end) as old_change
             union all
             select new_change.key as question_id, new_change.value as change, 1 as priority
               from pg_catalog.jsonb_each(v_incoming) as new_change
@@ -172,7 +172,7 @@ begin
           ) source.item
           from (
             select old_item.item, 0 as priority
-              from pg_catalog.jsonb_array_elements(coalesce(v_existing, '[]'::jsonb)) as old_item(item)
+              from pg_catalog.jsonb_array_elements(case when pg_catalog.jsonb_typeof(v_existing) = 'array' then v_existing else '[]'::jsonb end) as old_item(item)
             union all
             select new_item.item, 1 as priority
               from pg_catalog.jsonb_array_elements(v_incoming) as new_item(item)
@@ -222,7 +222,7 @@ begin
   -- Apply browser storage deletion tombstones only after merging metadata.
   for v_key in
     select item.key
-      from pg_catalog.jsonb_each(coalesce(v_payload -> 'preped:fnp:v1:syncMeta', '{}'::jsonb)) as item
+      from pg_catalog.jsonb_each(case when pg_catalog.jsonb_typeof(v_payload -> 'preped:fnp:v1:syncMeta') = 'object' then v_payload -> 'preped:fnp:v1:syncMeta' else '{}'::jsonb end) as item
      where item.value ->> 'deleted' = 'true'
   loop
     v_payload := v_payload - v_key;
@@ -232,6 +232,7 @@ begin
     select item.key, item.value
       from pg_catalog.jsonb_each(v_payload) as item
      where item.key like '%:bookmarkChanges:%'
+       and pg_catalog.jsonb_typeof(item.value) = 'object'
   loop
     v_bookmark_key := pg_catalog.replace(v_key, ':bookmarkChanges:', ':bookmarks:');
     select coalesce(pg_catalog.jsonb_agg(to_jsonb(ids.question_id) order by ids.question_id), '[]'::jsonb)
@@ -239,7 +240,7 @@ begin
       from (
         select distinct candidate.question_id
         from (
-          select pg_catalog.jsonb_array_elements_text(coalesce(v_payload -> v_bookmark_key, '[]'::jsonb)) as question_id
+          select pg_catalog.jsonb_array_elements_text(case when pg_catalog.jsonb_typeof(v_payload -> v_bookmark_key) = 'array' then v_payload -> v_bookmark_key else '[]'::jsonb end) as question_id
           union all
           select change.key as question_id
             from pg_catalog.jsonb_each(v_changes) as change
