@@ -15,9 +15,11 @@ on:
 permissions:
   contents: read
 
+# Do not cancel an in-flight macOS simulator job when another commit lands.
+# Each pushed head must retain its own verifiable CI result.
 concurrency:
   group: preped-ios-core-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   core-tests:
@@ -48,7 +50,7 @@ jobs:
     runs-on: macos-26
     defaults:
       run:
-        working-directory: ios/PrepEd-iOS
+        working-directory: ios/PrepEd/PrepEd-iOS
     steps:
       - name: Check out source
         uses: actions/checkout@v7
