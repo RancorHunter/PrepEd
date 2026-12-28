@@ -14,7 +14,7 @@
   - `20261222230011_restrict_progress_table_grants`
   - `20261225055558_registration_rate_limit`
 - Production Edge Function inventory contains only `username-register` version 2 (`verify_jwt=false`). Production does **not** yet have `merge_user_progress`, `issue-recovery-code`, `recover-account`, or `delete-account`.
-- Supabase Security Advisor reports `auth_leaked_password_protection` as a warning. The native setting is disabled.
+- Supabase Security Advisor reports auth_leaked_password_protection as a warning. The native setting is disabled on the Free plan; registration and recovery use a custom HIBP Pwned Passwords range check that sends only the first five SHA-1 hash characters.
 - No production schema, Auth setting, Edge Function, or user record was changed in this work.
 
 ## Source-branch implementation — not production deployed
@@ -66,7 +66,7 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 
 - A local Supabase Auth integration test now creates randomized synthetic accounts and exercises registration, recovery-code rotation, one-time reset, old-code rejection, refresh-token revocation, current-password reauthentication, account deletion, and progress cascade.
 - PostgreSQL role/RLS tests use two synthetic identities and confirm one account cannot access another account's progress.
-- The integration job initially failed because of GitHub API rate limiting during Supabase CLI setup and then exposed a missing baseline `user_progress` migration in the source branch. The branch now restores the two already-applied production baseline migration files and explicitly reloads the PostgREST schema cache after local migrations. Supabase CLI 3.8.0 is pinned. The complete local Auth lifecycle passed in run #52217253594.
+- The integration job initially failed because of GitHub API rate limiting during Supabase CLI setup and then exposed a missing baseline `user_progress` migration in the source branch. The branch now restores the two already-applied production baseline migration files and explicitly reloads the PostgREST schema cache after local migrations. Supabase CLI 3.8.0 is pinned. The expanded local Auth lifecycle passed in run #52232103782, including two-device concurrent progress merge, cross-account RLS isolation, account deletion, and per-account progress cascade. A new assertion now verifies that issuing a recovery code preserves the caller's existing session after the temporary password-verification session is revoked.
 - No live production account was created, modified, reset, or deleted. No user credentials were inspected.
 
 ## Remaining authorization and acceptance gates
@@ -77,7 +77,7 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 4. Obtain controlled real-account acceptance using dedicated test accounts; do not use production users or personal progress.
 5. Re-run Supabase Security Advisor. The leaked-password warning remains until the plan supports and the setting is enabled; the Free-plan application-level check is only a mitigation.
 
-**Current disposition:** source implementation, all 77 Swift tests, PostgreSQL concurrency/RLS tests, and the local Supabase Auth lifecycle have passed CI. Production/staging deployment and controlled account acceptance remain unapproved and incomplete. Native leaked-password protection remains unavailable on the current Free plan.
+**Current disposition:** source implementation, all 77 Swift tests, PostgreSQL concurrency/RLS tests, and the local Supabase Auth lifecycle have passed CI. Production/staging deployment and controlled account acceptance remain unapproved and incomplete. Native leaked-password protection remains unavailable on the current Free plan. The custom registration/recovery HIBP screening is now shared and has dedicated fail-closed/k-anonymity unit tests; current-head CI and staging acceptance are pending.
 
 ### Recovery failure-path hardening (2026-12-28)
 
@@ -87,3 +87,10 @@ A consumed recovery code is now restored only when Supabase Auth returns a defin
 ### API-level multi-device and account-isolation test expansion
 
 The local Supabase Auth integration script now signs into the same synthetic account twice (two independent sessions), submits concurrent merge_user_progress requests to the same certification key, and verifies both question attempts survive. It also creates a second account using the same local progress key, verifies the second account cannot read the first account's row under RLS, and confirms deleting the first account leaves the second account and its progress intact. The first run (#52219466451) exposed a test-fixture issue: the second synthetic account used the public registration endpoint and correctly hit its rate limit (HTTP 429). The fixture now uses the local service-role admin endpoint to create only the second test identity; the public registration rate limit is unchanged. The corrected rerun is pending.
+
+
+## Recovery-code session hygiene and breached-password screening
+
+Registration and password recovery use a shared Pwned Passwords range helper. It sends only the first five SHA-1 hash characters with the Add-Padding header; the full password and digest are never transmitted. The helper fails closed for non-success responses, malformed/empty responses, and network failures. Dedicated Deno unit tests now cover compromised-password detection, zero-count suffixes, prefix-only requests, padding, malformed responses, and service failures. The native Supabase leaked-password setting remains disabled because it is not available on the current Free plan; the custom check is the no-upgrade mitigation for new and recovered passwords, not a retroactive scan of existing accounts.
+
+Issuing a recovery code previously created a temporary password-verification Auth session without explicitly revoking it. The source implementation now calls the Admin sign-out API with local scope for that temporary session, preserving the caller's existing device session. The local account-flow integration test verifies the original access token remains valid after recovery-code issuance. These changes await current-head CI and staging acceptance.
