@@ -185,6 +185,7 @@ public final class AccountService: ObservableObject {
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Account deletion failed.")
         }
+        ProgressStorageKey.clearLocalData(accountID: auth.account.id)
         storedAuth = nil
         account = nil
         recoveryCode = nil
