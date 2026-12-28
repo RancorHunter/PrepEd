@@ -8,14 +8,32 @@ import AppKit
 
 enum PrepEdPalette {
     #if os(iOS)
-    static let background = Color(uiColor: .systemBackground)
-    static let surface = Color(uiColor: .secondarySystemBackground)
-    static let primary = Color(uiColor: .label)
-    static let muted = Color(uiColor: .secondaryLabel)
+    // Graphite & Ice Blue: a consistent app identity with accessible light/dark
+    // variants. Dynamic UIColor providers follow the selected SwiftUI scheme.
+    static let background = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.063, green: 0.094, blue: 0.125, alpha: 1)
+            : UIColor(red: 0.953, green: 0.969, blue: 0.980, alpha: 1)
+    })
+    static let surface = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.106, green: 0.157, blue: 0.200, alpha: 1)
+            : UIColor.white
+    })
+    static let primary = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.929, green: 0.957, blue: 0.973, alpha: 1)
+            : UIColor(red: 0.094, green: 0.169, blue: 0.220, alpha: 1)
+    })
+    static let muted = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.659, green: 0.729, blue: 0.776, alpha: 1)
+            : UIColor(red: 0.392, green: 0.475, blue: 0.529, alpha: 1)
+    })
     static let ice = Color(uiColor: UIColor { traits in
         traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.42, green: 0.78, blue: 0.94, alpha: 1)
-            : UIColor(red: 0.04, green: 0.35, blue: 0.52, alpha: 1)
+            ? UIColor(red: 0.486, green: 0.788, blue: 0.937, alpha: 1)
+            : UIColor(red: 0.071, green: 0.400, blue: 0.545, alpha: 1)
     })
     #elseif os(macOS)
     static let background = Color(nsColor: .windowBackgroundColor)
@@ -30,6 +48,7 @@ struct ContentView: View {
     @ObservedObject private var account = AccountService.shared
     @State private var selectedCertification: Certification?
     @State private var showingAccount = false
+    @AppStorage("preped.appearance") private var appearance = "system"
 
     var body: some View {
         NavigationStack {
@@ -65,6 +84,19 @@ struct ContentView: View {
             }
         }
         .tint(PrepEdPalette.ice)
+        .preferredColorScheme(preferredColorScheme)
+    }
+
+    private var preferredColorScheme: ColorScheme? {
+        switch appearance {
+        case "light": .light
+        case "dark": .dark
+        default: nil
+        }
+    }
+
+    private func toggleAppearance() {
+        appearance = appearance == "dark" ? "light" : "dark"
     }
 
     private var header: some View {
@@ -84,6 +116,14 @@ struct ContentView: View {
                 .frame(minWidth: 44, minHeight: 44)
                 .accessibilityLabel("PrepEd account")
                 .accessibilityHint("Opens account settings, recovery, and appearance preferences.")
+                Button(action: toggleAppearance) {
+                    Image(systemName: appearance == "dark" ? "sun.max" : "moon")
+                        .font(.title3)
+                        .foregroundStyle(PrepEdPalette.ice)
+                }
+                .frame(minWidth: 44, minHeight: 44)
+                .accessibilityLabel(appearance == "dark" ? "Switch to light appearance" : "Switch to dark appearance")
+                .accessibilityHint("Changes PrepEd appearance. You can select System in account settings.")
                 Image(systemName: "graduationcap.fill")
                     .font(.title2)
                     .foregroundStyle(PrepEdPalette.ice)
