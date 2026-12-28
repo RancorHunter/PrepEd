@@ -114,7 +114,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | URLs with a non-pending source disposition | 141 |
 | URLs still pending disposition | 478 |
 
-The current register's 145 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 477 records are pending. These status counts are source-register records, not a claim that all 145 have passed clinical claim review.
+The current register's 145 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 474 records are pending. These status counts are source-register records, not a claim that all 145 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -227,7 +227,7 @@ GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions
 
 A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The three network-error pages (NCEA and the two ASRM pages) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
-The current register has **619 source records: 474 pending and 145 with non-pending dispositions**, including 59 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
+The current register has **619 source records: 474 pending and 145 with non-pending dispositions**, including 62 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
 
 ### AAO ophthalmology sources — currentness and citation correction
