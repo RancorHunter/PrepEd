@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 619 records (614 directly cited URLs plus five supplemental); 478 pending and 141 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 619 records (614 directly cited URLs plus five supplemental); 474 pending and 145 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 Run [#52219772231](https://github.com/RancorHunter/PrepEd/actions/runs/52219772231) completed the 619-URL link scan: 475 HTTP 2xx, 140 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501's current AAO EyeWiki link resolves. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 478 pending URLs and 141 non-pending dispositions, including 59 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 478 pending URLs and 145 non-pending dispositions, including 59 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -308,10 +308,10 @@ BARKLEY-0325's CDC child/adolescent immunization schedule is also verified curre
 BARKLEY-0517's outdated FY 2026 ICD-10-CM reference was replaced with the official CMS/NCHS FY 2027 guidelines, updated October 1, 2026 and effective through September 30, 2027. The diagnosis-versus-procedure coding concept remains unchanged.
 
 
-The expanded CDC review added currentness dispositions for 23 additional sources and flagged the USPSTF prostate-screening statement for currency watch because an update is in progress. BARKLEY-0517 now cites the FY 2027 CMS/NCHS ICD-10-CM guidelines. The source register currently reconciles 553 questions, 764 references, 721 citation strings, 614 directly cited URLs, and five supplemental records (619 total); 478 remain pending and 141 have non-pending dispositions.
+The expanded CDC review added currentness dispositions for 23 additional sources and flagged the USPSTF prostate-screening statement for currency watch because an update is in progress. BARKLEY-0517 now cites the FY 2027 CMS/NCHS ICD-10-CM guidelines. The source register currently reconciles 553 questions, 764 references, 721 citation strings, 614 directly cited URLs, and five supplemental records (619 total); 474 remain pending and 141 have non-pending dispositions.
 
 
-BARKLEY-0062's clinical pearl now specifies CDC's 21-day postexposure prophylaxis windows for asymptomatic household contacts and high-risk contacts, and cites the current CDC PEP guidance (updated December 2, 2025). The source register now reconciles 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total): 478 pending, 141 non-pending, including 58 current. All citation variants match the active batches.
+BARKLEY-0062's clinical pearl now specifies CDC's 21-day postexposure prophylaxis windows for asymptomatic household contacts and high-risk contacts, and cites the current CDC PEP guidance (updated December 2, 2025). The source register now reconciles 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total): 478 pending, 141 non-pending, including 62 current. All citation variants match the active batches.
 
 
 BARKLEY-0062's pertussis source set includes the CDC postexposure-prophylaxis page updated December 2, 2025 in addition to the PCR and treatment pages. BARKLEY-0409's CDC sickle-cell fever and infection pages are also confirmed current (updated May 14, 2024 and August 7, 2026).
@@ -321,3 +321,6 @@ BARKLEY-0409's outdated 2014 NHLBI report and generic CDC overview were replaced
 
 
 The 619-record URL scan is now complete. All five automated network-error URLs and the single HTTP 405 page were manually confirmed as live official publisher resources; no 5xx errors remain. The remaining link-audit workload is the 140 access-restricted responses, which are not classified as dead and require targeted publisher verification.
+
+
+BARKLEY-0416's RMSF topic, subject classification, and exam mapping now correctly identify an infectious-disease question rather than neurology; both CDC sources were verified current (November 18 and 19, 2026). BARKLEY-0471's truncated topic/subtopic label was repaired. The CDC adult RSV vaccine page (February 24, 2026) is verified current for both BARKLEY-0471 and BARKLEY-0551. The register now records 619 sources: 474 pending, 145 non-pending, including 62 current.
