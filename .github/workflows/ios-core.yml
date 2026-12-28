@@ -222,6 +222,31 @@ jobs:
       - name: Run Apple-platform account and offline-recovery failure-injection tests
         # The test runner owns @main; omit the app entry point only for this test build.
         run: swift test -Xswiftc -DPREPED_TESTING
+      - name: Boot an available iPhone simulator
+        timeout-minutes: 10
+        run: |
+          DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')"
+          if [ -z "$DEVICE_UDID" ]; then
+            echo "No available iPhone simulator was found."
+            xcrun simctl list devices available
+            exit 1
+          fi
+          SECOND_DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' -v first="$DEVICE_UDID" '/iPhone/ {id=$2; if (id != first && id != "") {print id; exit}}')"
+          if [ -z "$SECOND_DEVICE_UDID" ]; then
+            echo "A second independent iPhone simulator is required for multi-device sync acceptance."
+            xcrun simctl list devices available
+            exit 1
+          fi
+          echo "Selected simulator A: $DEVICE_UDID"
+          echo "Selected simulator B: $SECOND_DEVICE_UDID"
+          for simulator in "$DEVICE_UDID" "$SECOND_DEVICE_UDID"; do
+            if ! xcrun simctl list devices | grep "$simulator" | grep -q "Booted"; then
+              xcrun simctl boot "$simulator"
+            fi
+            xcrun simctl bootstatus "$simulator" -b
+          done
+          echo "DEVICE_UDID=$DEVICE_UDID" >> "$GITHUB_ENV"
+          echo "SECOND_DEVICE_UDID=$SECOND_DEVICE_UDID" >> "$GITHUB_ENV"
       - name: Run XCTest failure-injection suite on the iOS Simulator
         timeout-minutes: 30
         run: |
@@ -267,31 +292,6 @@ jobs:
             exit 1
           fi
           echo "XTOOL_BIN=$XTOOL_BIN" >> "$GITHUB_ENV"
-      - name: Boot an available iPhone simulator
-        timeout-minutes: 10
-        run: |
-          DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')"
-          if [ -z "$DEVICE_UDID" ]; then
-            echo "No available iPhone simulator was found."
-            xcrun simctl list devices available
-            exit 1
-          fi
-          SECOND_DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' -v first="$DEVICE_UDID" '/iPhone/ {id=$2; if (id != first && id != "") {print id; exit}}')"
-          if [ -z "$SECOND_DEVICE_UDID" ]; then
-            echo "A second independent iPhone simulator is required for multi-device sync acceptance."
-            xcrun simctl list devices available
-            exit 1
-          fi
-          echo "Selected simulator A: $DEVICE_UDID"
-          echo "Selected simulator B: $SECOND_DEVICE_UDID"
-          for simulator in "$DEVICE_UDID" "$SECOND_DEVICE_UDID"; do
-            if ! xcrun simctl list devices | grep "$simulator" | grep -q "Booted"; then
-              xcrun simctl boot "$simulator"
-            fi
-            xcrun simctl bootstatus "$simulator" -b
-          done
-          echo "DEVICE_UDID=$DEVICE_UDID" >> "$GITHUB_ENV"
-          echo "SECOND_DEVICE_UDID=$SECOND_DEVICE_UDID" >> "$GITHUB_ENV"
       - name: Build and install the app with pinned xtool
         timeout-minutes: 25
         run: |
