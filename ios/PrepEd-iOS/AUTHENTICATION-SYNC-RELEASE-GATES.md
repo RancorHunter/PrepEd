@@ -142,3 +142,33 @@ The Linux core/content suite passed on commit `dbcfaec65b65691fd8b6edaf4be5c74d3
 - Simulator build/install/launch and system/light/dark screenshots remain unverified until the macOS job runs and uploads artifacts.
 - VoiceOver, Dynamic Type, increased contrast, Reduce Motion, Full Keyboard Access, Switch Control, iPad pointer, rotation, and narrow-device acceptance require hands-on Apple-device testing.
 - No isolated Supabase staging project exists. No staging project was created because this would create another cloud resource and could incur charges. No real account was created or modified.
+
+
+## Current authentication and account-switch failure-path coverage — 2026-12-28
+
+The native account service now uses an authentication-request generation in addition to the refresh-session generation. A late successful sign-in response cannot overwrite a newer sign-in, sign-out invalidates pending authentication responses, and failed account-switch attempts preserve the existing signed-in account. Recovery-code issuance and account deletion verify the original account/session generation before changing local account state; a response from a previous account cannot overwrite the current account's recovery-code/session state. Registration clears any stale recovery code and validates inputs before superseding an in-flight authentication request.
+
+The Apple-only `PrepEdAppTests` suite now contains eight URLProtocol failure-injection cases:
+
+1. Concurrent expired-session requests redeem one refresh token only once.
+2. A later sign-in wins if an earlier authentication response arrives last.
+3. A failed account-switch attempt leaves the original account signed in.
+4. A delayed refresh from account A is rejected after account B signs in.
+5. A delayed refresh cannot restore a session after sign-out.
+6. A definitive refresh-token rejection clears the invalid session.
+7. A temporary offline refresh failure preserves the session and permits a later retry.
+8. An interrupted progress-sync request can be retried with the exact same request body.
+
+The test protocol runs delayed responses away from URLSession's delegate queue so account-switch and sign-out races are genuinely concurrent rather than serialized behind a blocking test callback.
+
+Active-session persistence now uses `StudySessionSnapshotStore` in the app's save, restore, and reset paths. The core suite tests store recreation as a process-restart simulation and rejects stale account/certification IDs, missing questions, removed answer options, and changed option order.
+
+### CI checkpoint
+
+On code head `9224af92a73ac26fd4554ec964e88ec59e7e6d09`, run [#52244449648](https://github.com/RancorHunter/PrepEd/actions/runs/52244449648) reports:
+- Swift core/content suite: **81 tests passed, 0 failures**; inventory, Deno type checks, PostgreSQL 17 concurrency/RLS checks also passed.
+- Barkley publisher URL audit: **passed**.
+- Local Supabase account lifecycle integration: **in progress** at this checkpoint.
+- macOS 26 simulator build/install/launch and Apple-only URLProtocol tests: **queued**; no simulator result or screenshots exist yet.
+
+The eight Apple-only tests have been source-reviewed and type-checked against a Swift 6 test harness, but they have **not** been executed by the Apple runner. Do not treat them as passed until the macOS job completes.

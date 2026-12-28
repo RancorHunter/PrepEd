@@ -440,3 +440,28 @@ Only one Supabase project is present in the connected organization; no isolated 
 2. The connected Supabase organization currently has no isolated staging project. Creating one or enabling a paid branch/project is not authorized; no cloud resource has been created.
 3. Controlled real-account acceptance requires explicit authorization and dedicated test-account credentials or approval to create dedicated synthetic staging accounts. Do not use production users or personal progress.
 4. Production migration/Edge Function deployment, Supabase Auth configuration changes, paid upgrades, merges, and release remain blocked.
+
+
+## Current-head account, offline-sync, and restart coverage — 2026-12-28
+
+The native account implementation now rejects stale authentication responses using a request-generation token. Concurrent sign-ins are last-request-wins; failed sign-in does not replace the current account; sign-out invalidates pending sign-ins and token refreshes. Recovery-code and account-deletion responses verify the originating account/session generation before mutating local state.
+
+Eight Apple-only URLProtocol tests cover refresh coalescing, overlapping sign-ins, failed account switching, stale refresh after account replacement, sign-out during refresh, definitive refresh rejection, temporary offline refresh recovery, and interrupted progress sync. The progress test asserts that the exact same request body is sent on retry after a transport interruption. Delayed test responses execute away from URLSession's delegate queue to preserve true request overlap.
+
+Active-session persistence is now encapsulated in `StudySessionSnapshotStore`; the app uses it for save, restore, and reset. Core tests recreate the store to simulate a fresh process, round-trip the snapshot, and reject account/certification mismatch, removed questions, invalid answer IDs, and changed option order.
+
+### Verified CI checkpoint
+
+Run [#52244449648](https://github.com/RancorHunter/PrepEd/actions/runs/52244449648), on code head `9224af92a73ac26fd4554ec964e88ec59e7e6d09`:
+- Swift core/content: **81 tests passed, 0 failures**; content inventory, Deno Edge Function type checks, and PostgreSQL 17 concurrency/RLS checks passed.
+- Barkley publisher URL audit: **passed**.
+- Local Supabase account lifecycle integration: **in progress**.
+- macOS 26 native app build and iOS Simulator smoke test: **queued**. The Apple-only app tests, simulator installation/launch, and system/light/dark screenshot artifacts are therefore not yet verified.
+
+The Apple-only test source was separately Swift 6 type-checked in an isolated test harness; that is not a substitute for the queued macOS SwiftPM test run.
+
+## Still open
+
+- Real iPhone/iPad VoiceOver traversal and the full accessibility matrix remain manual acceptance tasks. This environment cannot operate the user's physical Apple device.
+- The simulator appearance screenshots are not yet available; even after they are produced, they do not replace manual device acceptance.
+- No isolated Supabase staging project exists. Creating it and using dedicated controlled accounts requires explicit authorization. No production users or progress will be used.
