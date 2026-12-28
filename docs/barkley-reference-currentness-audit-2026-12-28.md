@@ -114,7 +114,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | URLs with a non-pending source disposition | 141 |
 | URLs still pending disposition | 478 |
 
-The current register's 141 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 478 records are pending. These status counts are source-register records, not a claim that all 141 have passed clinical claim review.
+The current register's 141 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 477 records are pending. These status counts are source-register records, not a claim that all 141 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -153,7 +153,7 @@ AAP states that clinical practice guidelines automatically expire five years aft
 
 ### Release disposition
 
-The source register records 619 URLs: 141 have a non-pending disposition and 478 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
+The source register records 619 URLs: 142 have a non-pending disposition and 477 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
 
 No Barkley question text was changed in this expanded publisher triage. No independent pediatric/primary-care clinical signoff has been obtained. The Barkley clinical-content release gate remains open.
 
@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 619 URLs: 478 pending and 141 with non-pending dispositions. The non-pending statuses are: 58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 403 citation instances with a four-digit year and 361 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 619 URLs: 477 pending and 142 with non-pending dispositions. The non-pending statuses are: 59 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 403 citation instances with a four-digit year and 361 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -227,7 +227,7 @@ GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions
 
 A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The three network-error pages (NCEA and the two ASRM pages) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
-The current register has **619 source records: 478 pending and 141 with non-pending dispositions**, including 58 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
+The current register has **619 source records: 478 pending and 141 with non-pending dispositions**, including 59 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
 
 ### AAO ophthalmology sources — currentness and citation correction
@@ -270,7 +270,7 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 478 pending.
+Current source dispositions: 58 current, 9 currency-review-required, 61 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 477 pending.
 
 
 ### Additional current-source confirmations from the current 619-record source set
@@ -305,7 +305,7 @@ Fifteen additional CDC records were verified against current official CDC pages 
 - Erythema migrans treatment (BARKLEY-0276): CDC page updated March 27, 2026; prompt treatment without waiting for early serology aligns.
 - Measles clinical overview (BARKLEY-0175): CDC page updated November 20, 2026; classic clinical features and reporting/isolation recommendations align.
 
-The register now has **619 source records: 478 pending and 141 non-pending, including 58 current**. Full claim alignment and clinician signoff remain separate requirements even when a CDC page is current.
+The register now has **619 source records: 478 pending and 141 non-pending, including 59 current**. Full claim alignment and clinician signoff remain separate requirements even when a CDC page is current.
 
 
 - **BARKLEY-0325:** CDC's July 2, 2025 Child and Adolescent Immunization Schedule remains the current posted schedule as of December 2026. CDC's page explains that a March 16, 2026 court order stayed specified 2025 ACIP votes and the January 5, 2026 CDC decision memo; the posted 2025 schedule therefore remains operative on the CDC page. It lists Tdap, MenACWY, and HPV vaccination at ages 11–12.
@@ -344,3 +344,6 @@ Two additional current CDC sources are now represented in the register: the pert
 - **BARKLEY-0409:** removed the 2014 NHLBI expert-panel report and a generic CDC overview URL from the active references; replaced them with the direct CDC sickle-cell fever page (updated May 14, 2024; reviewed May 15, 2024) and the CDC sickle-cell infection page (updated August 7, 2026). Both directly support urgent evaluation for fever/infection in a child with SCD. The prior source URLs were removed from the active register.
 - Corrected taxonomy/topic mismatches that could corrupt subject-level study navigation: BARKLEY-0306's topic now matches its Erikson toddler-development question; BARKLEY-0410's subtopic now describes the childhood leukemia workup; BARKLEY-0444 now identifies booster-seat transition; and BARKLEY-0451, -0452, -0453, -0455, -0456, -0457, -0458, and -0459 now have subtopics aligned with their actual clinical questions.
 - The active batches and machine-readable source register still reconcile exactly: 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, plus five supplemental records (619 total). All 764 reference instances and all 721 citation variants are represented in the register; zero active citation variants are unregistered.
+
+
+The final network-error follow-up confirmed the USPSTF lung-cancer screening page is the live March 9, 2021 final recommendation: annual LDCT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. The page shows no replacement final statement or update-in-progress notice. This closes the last unverified network-error result in the 619-record link scan; the 140 access-restricted URLs remain a separate targeted-verification task.
