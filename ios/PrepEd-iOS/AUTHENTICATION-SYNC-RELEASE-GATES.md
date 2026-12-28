@@ -42,7 +42,7 @@ The source branch implements a recovery-code model compatible with username-only
 - Signed-out recovery validates the username/code pair, consumes the code once, applies the password policy and Pwned Passwords screening, changes the password, and revokes sessions.
 - The native and browser clients display the code once and instruct the user to store it safely.
 
-The recovery Edge Functions and database migration are not deployed to production. Local Supabase Auth lifecycle integration passed in CI run #52216783017. This is synthetic local acceptance, not live-account or staging acceptance.
+The recovery Edge Functions and database migration are not deployed to production. Local Supabase Auth lifecycle integration passed in CI run #52216783017, before the later 4xx-restoration hardening. A current-head rerun is pending. This is synthetic local acceptance, not live-account or staging acceptance.
 
 ### Account deletion
 
@@ -81,4 +81,4 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 
 ### Recovery failure-path hardening (2026-12-28)
 
-A consumed recovery code is now restored only when Supabase Auth returns a definitive 4xx password-update rejection. For 5xx, timeout, or otherwise ambiguous outcomes, the code is not restored because the password may already have changed; the endpoint returns a support-reconciliation response. This avoids accidentally making a one-time code reusable after an ambiguous commit. The failure-injection cases still need explicit staging validation.
+A consumed recovery code is now restored only when Supabase Auth returns a definitive 4xx password-update rejection. For 5xx, timeout, or otherwise ambiguous outcomes, the code is not restored because the password may already have changed; the endpoint returns a support-reconciliation response. This avoids accidentally making a one-time code reusable after an ambiguous commit. The failure-injection cases still need explicit staging validation. The 4xx-restoration change was committed after run #52216783017; a current-head CI rerun is pending.
