@@ -47,6 +47,52 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
 
+
+    @MainActor
+    func testLatestSignInWinsWhenEarlierAuthenticationResponseArrivesLast() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            guard request.url?.path == "/auth/v1/token" else {
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+            let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                .queryItems?.first(where: { $0.name == "grant_type" })?.value
+            guard grant == "password" else {
+                return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
+            }
+            let body = (try? JSONSerialization.jsonObject(with: request.httpBody ?? Data())) as? [String: String]
+            let email = body?["email"] ?? ""
+            if email.hasPrefix("learner_a@") {
+                counters.increment("sign-in-a-started")
+                Thread.sleep(forTimeInterval: 0.3)
+                return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            }
+            return (200, Self.authBody(userID: "user-b", username: "learner_b", refreshToken: "refresh-b", expiresIn: 3600))
+        }
+
+        let service = makeService()
+        let firstSignIn = Task { @MainActor in
+            do {
+                try await service.signIn(username: "learner_a", password: "test-password")
+                _ = counters.increment("sign-in-a-succeeded")
+            } catch {
+                _ = counters.increment("sign-in-a-rejected")
+            }
+        }
+        for _ in 0..<50 where counters.value("sign-in-a-started") == 0 {
+            try await Task.sleep(for: .milliseconds(10))
+        }
+        XCTAssertEqual(counters.value("sign-in-a-started"), 1)
+
+        try await service.signIn(username: "learner_b", password: "test-password")
+        await firstSignIn.value
+
+        XCTAssertEqual(counters.value("sign-in-a-succeeded"), 0)
+        XCTAssertEqual(counters.value("sign-in-a-rejected"), 1)
+        XCTAssertEqual(service.account?.id, "user-b")
+        service.signOut()
+    }
+
     @MainActor
     func testFailedAccountSwitchAttemptPreservesExistingSignedInAccount() async throws {
         let counters = RequestCounters()
