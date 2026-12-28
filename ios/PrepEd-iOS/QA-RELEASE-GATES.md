@@ -400,3 +400,28 @@ Read-only inspection confirms the sole PrepEd Supabase project is healthy on Pos
 The live `user_progress` table has RLS enabled and owner-matched SELECT/INSERT/UPDATE policies; UPDATE includes both `USING` and `WITH CHECK`. Its Auth-user foreign key cascades on delete. The deployed registration function enforces the rate limit and password length but does not use the development branch's HIBP range-check helper. Security Advisor currently reports leaked-password protection disabled; Supabase documentation states native leaked-password protection is available on Pro and above. The project remains Free; no upgrade or paid resource was created.
 
 Only one Supabase project is present in the connected organization; no isolated staging project exists. No production changes, account changes, or user-data reads were performed. Staging acceptance and production deployment remain explicit-authorization gates.
+
+
+## Native iOS regression status — 2026-12-28
+
+### Automated evidence already present in the source branch
+
+- Core tests include an offline content-cache fallback test: after a successful bank download, a simulated `notConnectedToInternet` response still loads the cached question bank.
+- Storage-key tests verify local progress, bookmarks, bookmark changes, active sessions, and session history remain separated by account and certification.
+- Local Supabase integration covers two sessions on one account, concurrent cloud progress merges, cross-account RLS isolation, recovery-code rotation/reset, and account deletion/cascade.
+- Source-level accessibility review records semantic system colors, explicit high-contrast ice-blue accents, Dynamic Type-friendly text styles, accessible labels/hints, and minimum 44-point targets for key account/bookmark controls.
+
+### Current-head validation
+
+- Current source head at this checkpoint: `a5b8ad43f86b6adeb23c8c6f25f7d930a82c41c2`.
+- GitHub Actions run [#52242109704](https://github.com/RancorHunter/PrepEd/actions/runs/52242109704) was triggered for the preceding code head; its Linux core/content and Barkley jobs were still running at the time of this update. The documentation-only follow-up commit triggers a fresh current-head run. No result is asserted here.
+- Earlier run [#52241677598](https://github.com/RancorHunter/PrepEd/actions/runs/52241677598) passed Swift core/content and Barkley audit jobs on its earlier head, while its `macos-26-intel` simulator job remained queued. That is not simulator acceptance.
+
+### Still open — do not treat as release-ready
+
+1. Obtain a completed macOS simulator build, install, launch, and system/light/dark screenshot artifacts on the current source head.
+2. Add or execute app-level failure injection for simultaneous token refresh, refresh rejection, sign-out during refresh, and account replacement while requests are in flight.
+3. Execute app-level progress-sync interruption/reconnect tests and verify no lost attempts/bookmark tombstones after foreground retry.
+4. Add automated active-session snapshot restore/rejection tests, including account mismatch, certification mismatch, deleted questions, and invalid option IDs.
+5. Complete manual VoiceOver traversal, largest Dynamic Type, increased contrast, Reduce Motion, Full Keyboard Access, switch control, iPad pointer, rotation, and narrow-device layout acceptance. Simulator screenshots and calculated accent contrast do not replace this matrix.
+6. Complete isolated staging acceptance and controlled test-account acceptance only after explicit authorization. Production migration/Edge Function deployment, Supabase Auth configuration changes, paid upgrades, and release remain blocked.
