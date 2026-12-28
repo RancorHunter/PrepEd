@@ -55,7 +55,8 @@ try {
   const replay = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: firstSession.refresh_token
   });
-  assert.notEqual(replay.response.status, 200, "Consumed staging refresh token remained reusable.");
+await new Promise(resolve => setTimeout(resolve, 11_000));
+  assert.notEqual(replay.response.status, 200, "Consumed staging refresh token remained reusable after the configured reuse interval.");
   activeSessionA = rotated.payload;
 
   const issued = await post("/functions/v1/issue-recovery-code", { password: accounts[0].password }, rotated.payload.access_token);
