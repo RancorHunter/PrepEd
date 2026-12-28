@@ -282,8 +282,8 @@ private final class RequestCounters: @unchecked Sendable {
     }
 }
 
-private final class AccountStubURLProtocol: URLProtocol {
-    nonisolated(unsafe) static var handler: ((URLRequest) throws -> (Int, Data))?
+private final class AccountStubURLProtocol: URLProtocol, @unchecked Sendable {
+    nonisolated(unsafe) static var handler: (@Sendable (URLRequest) throws -> (Int, Data))?
 
     override class func canInit(with request: URLRequest) -> Bool { true }
     override class func canonicalRequest(for request: URLRequest) -> URLRequest { request }
@@ -293,22 +293,27 @@ private final class AccountStubURLProtocol: URLProtocol {
             client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
             return
         }
-        do {
-            let (statusCode, data) = try handler(request)
-            guard let response = HTTPURLResponse(
-                url: request.url!,
-                statusCode: statusCode,
-                httpVersion: "HTTP/1.1",
-                headerFields: ["Content-Type": "application/json"]
-            ) else {
-                client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
-                return
+        // Run injected latency off URLSession's delegate queue so another
+        // authentication request can complete while a refresh is suspended.
+        DispatchQueue.global().async { [weak self] in
+            guard let self else { return }
+            do {
+                let (statusCode, data) = try handler(self.request)
+                guard let response = HTTPURLResponse(
+                    url: self.request.url!,
+                    statusCode: statusCode,
+                    httpVersion: "HTTP/1.1",
+                    headerFields: ["Content-Type": "application/json"]
+                ) else {
+                    self.client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
+                    return
+                }
+                self.client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
+                self.client?.urlProtocol(self, didLoad: data)
+                self.client?.urlProtocolDidFinishLoading(self)
+            } catch {
+                self.client?.urlProtocol(self, didFailWithError: error)
             }
-            client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
-            client?.urlProtocol(self, didLoad: data)
-            client?.urlProtocolDidFinishLoading(self)
-        } catch {
-            client?.urlProtocol(self, didFailWithError: error)
         }
     }
 
