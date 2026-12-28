@@ -118,3 +118,27 @@ Implementation commits: `9a8bce71d18df0be49dc2762bbcbdec2b63d50b3` and `c15fa6c2
 - Study attempts, bookmarks, exam history, and active-session snapshots are persisted locally before cloud synchronization. Sync failures surface a pending-sync message; the scene-active lifecycle reissues the local progress, bookmark, and history snapshots when the app returns to the foreground.
 - Active-session snapshots are keyed by account and certification and are validated against the current account, certification, available question IDs, and answer-option IDs before restoration. Invalid or stale snapshots are discarded rather than restored into a different account or changed source bank.
 - Existing coverage includes content-cache offline fallback and account/certification storage-key isolation. Dedicated app-level transport interruption/reconnect and active-session snapshot restart tests remain outstanding; these require the Apple-platform app test harness and simulator execution.
+
+
+## Native failure-injection and restart tests — 2026-12-28
+
+The native `AccountService` now accepts an injected `URLSession` while retaining production defaults. The Apple-only `PrepEdAppTests` target uses a custom `URLProtocol` to exercise:
+
+- Two concurrent requests against an expired session share exactly one refresh-token rotation.
+- A delayed refresh from account A is rejected after account B signs in.
+- A delayed refresh cannot restore credentials after sign-out.
+- A temporary offline refresh failure preserves the stored account session so a later request can retry.
+- A progress RPC interrupted by a simulated network disconnect fails visibly and can be retried without clearing the signed-in session.
+
+Refresh waiters now share the same cleanup path, so any waiter observing a failed refresh can clear the matching in-flight task and allow a later retry. These tests are committed but remain pending execution on the Apple runner.
+
+Active-session persistence has been extracted into `StudySessionSnapshotStore`, which writes/reads account- and certification-scoped snapshots through UserDefaults. The app uses this store on save, restore, and reset. Core tests recreate the store instance to simulate a fresh app process and validate round-trip recovery; they also reject account/certification mismatch, missing source questions, removed answer IDs, and changed option orders.
+
+The Linux core/content suite passed on commit `dbcfaec65b65691fd8b6edaf4be5c74d36d0831a`, including the first set of active-session restore tests. That run's local Supabase lifecycle job was still running and its macOS simulator job remained queued. The latest account-failure test changes are on `05ad00cfc1f64bb64f2e334b5478aa25ccad07ca`; current-head CI has not yet completed. The Apple-only URLProtocol tests have not yet been executed.
+
+## Remaining acceptance limits
+
+- A UserDefaults store recreation test validates durable serialization and the same restore gate used by the app, but it is not a physical process-kill/relaunch test on an iPhone.
+- Simulator build/install/launch and system/light/dark screenshots remain unverified until the macOS job runs and uploads artifacts.
+- VoiceOver, Dynamic Type, increased contrast, Reduce Motion, Full Keyboard Access, Switch Control, iPad pointer, rotation, and narrow-device acceptance require hands-on Apple-device testing.
+- No isolated Supabase staging project exists. No staging project was created because this would create another cloud resource and could incur charges. No real account was created or modified.
