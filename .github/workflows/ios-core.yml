@@ -120,7 +120,7 @@ jobs:
           edge_pid=$!
           cleanup() {
             kill "$edge_pid" 2>/dev/null || true
-            supabase stop --no-backup
+            supabase stop --no-backup || echo "::warning::Supabase CLI returned nonzero during teardown; account-flow assertions already completed and the ephemeral runner will discard remaining containers."
           }
           trap cleanup EXIT
           ready=0
