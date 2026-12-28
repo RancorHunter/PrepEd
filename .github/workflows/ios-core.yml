@@ -130,6 +130,22 @@ jobs:
             exit 1
           fi
           node scripts/test-supabase-account-flows.mjs
+  barkley-reference-link-audit:
+    name: Barkley publisher URL reachability and metadata scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check all unique Barkley reference URLs
+        run: node scripts/check-barkley-reference-links.mjs
+      - name: Upload Barkley link audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: barkley-reference-link-audit
+          path: artifacts/barkley-reference-link-check.json
+          if-no-files-found: error
+
   ios-simulator:
     name: Native app build and iOS Simulator smoke test
     needs: core-tests
