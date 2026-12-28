@@ -12,7 +12,10 @@
     "expired": "Publisher confirms expiry or source is outside its stated validity period without reaffirmation.",
     "dead_link": "URL unavailable or removed; replacement required.",
     "background_only": "Useful context but not current authoritative guidance.",
-    "needs_clinical_review": "Publisher source found but clinical claim alignment needs qualified review."
+    "needs_clinical_review": "Publisher source found but clinical claim alignment needs qualified review.",
+    "expired_by_five_year_policy_unless_reaffirmed": "Publisher policy states automatic expiration after five years unless reaffirmed, revised, or retired; current reaffirmation not found in this triage.",
+    "current_reaffirmed": "Publisher explicitly records a reaffirmation; question-specific claim alignment remains a separate review.",
+    "reaffirmation_due_status_unconfirmed": "Last publisher reaffirmation is at or beyond the next five-year review point; current status not confirmed."
   },
   "sources": [
     {
@@ -3310,11 +3313,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "expired_by_five_year_policy_unless_reaffirmed",
+      "publication_or_update_date": "2021-07-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_or_revalidate_before_release",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article-split/148/1/e2021052044/179969/Sudden-Death-in-the-Young-Information-for-the"
+      ],
+      "publisher_notes": "AAP publisher page for the 2021 policy statement says AAP policy statements automatically expire five years after publication unless reaffirmed, revised, or retired. The five-year date passed in 2026. No reaffirmation located in this triage. Treat the statement as non-current pending direct publisher confirmation and check current AHA/AAP sudden cardiac death guidance."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/127/2/389/65189/Neurodiagnostic-Evaluation-of-the-Child-With-a",
@@ -3329,11 +3336,16 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "expired_by_five_year_policy_unless_reaffirmed",
+      "publication_or_update_date": "2011-02-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_or_revalidate_before_release",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/127/2/389/65189/Neurodiagnostic-Evaluation-of-the-Child-With-a",
+        "https://publications.aap.org/pediatrics/article-pdf/127/2/389/1055210/zpe00211000389.pdf#page=1"
+      ],
+      "publisher_notes": "AAP publisher page identifies February 2011 publication and explicitly states automatic five-year expiration unless reaffirmed, revised, or retired. The five-year date passed in February 2016. No reaffirmation located in this triage. Reassess EEG, laboratory, imaging, and lumbar-puncture claims against current pediatric neurology guidance."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis",
@@ -3349,11 +3361,16 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "expired_by_five_year_policy_unless_reaffirmed",
+      "publication_or_update_date": "2013-03-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_or_revalidate_before_release",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis",
+        "https://publications.aap.org/pediatrics/article-pdf/131/3/e964/1089164/peds_2012-3488.pdf#page=36"
+      ],
+      "publisher_notes": "AAP publisher article identifies March 2013 publication and its PDF states AAP clinical practice guidelines automatically expire after five years unless reaffirmed, revised, or retired. The five-year date passed in March 2018. No reaffirmation located in this triage. Current treatment claims require a newer authoritative source and pediatric clinician review."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/132/1/e262/31443/Clinical-Practice-Guideline-for-the-Diagnosis-and",
@@ -3368,11 +3385,16 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "expired_by_five_year_policy_unless_reaffirmed",
+      "publication_or_update_date": "2013-07-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_or_revalidate_before_release",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/132/1/e262/31443/Clinical-Practice-Guideline-for-the-Diagnosis-and",
+        "https://www.aap.org/en/quality-improvement/clinical-practice-guidelines/"
+      ],
+      "publisher_notes": "AAP publisher page identifies July 2013 publication. AAP clinical practice guidelines automatically expire after five years unless reaffirmed, revised, or retired; the five-year date passed in July 2018. No reaffirmation located in this triage. Verify all diagnosis and antibiotic-duration claims against current guidance."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/134/5/e1474/33258/Clinical-Practice-Guideline-The-Diagnosis",
@@ -3387,11 +3409,16 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "expired_by_five_year_policy_unless_reaffirmed",
+      "publication_or_update_date": "2014-11-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_or_revalidate_before_release",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/134/5/e1474/33258/Clinical-Practice-Guideline-The-Diagnosis",
+        "https://publications.aap.org/pediatrics/article-pdf/134/5/e1474/913834/peds_2014-2742.pdf#page=1"
+      ],
+      "publisher_notes": "AAP publisher article identifies November 2014 publication and the guideline PDF states automatic five-year expiration unless reaffirmed, revised, or retired. The five-year date passed in November 2019. No reaffirmation located in this triage. Oxygen threshold, medication, imaging, and disposition claims need current source verification and clinician review."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/135/5/e1337/33747/The-Evaluation-of-Suspected-Child-Physical-Abuse",
@@ -3407,11 +3434,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_reaffirmed",
+      "publication_or_update_date": "2015-05-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/135/5/e1337/33747/The-Evaluation-of-Suspected-Child-Physical-Abuse"
+      ],
+      "publisher_notes": "Stored citation states the AAP report was reaffirmed March 2026. Confirm the specific claim against the reaffirmed report; do not rely solely on citation status."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/137/1/e20153597/52806/Procedures-for-the-Evaluation-of-the-Visual-System",
@@ -3428,11 +3459,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_reaffirmed_within_review_cycle",
+      "publication_or_update_date": "2016-01-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/137/1/e20153597/52806/Procedures-for-the-Evaluation-of-the-Visual-System"
+      ],
+      "publisher_notes": "AAP publisher page says this clinical report was reaffirmed February 2022. The five-year review point following reaffirmation is February 2027, so it remains within that review cycle on this audit date."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52686/Identification-and-Management-of-Developmental",
@@ -3447,11 +3482,15 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "reaffirmation_due_status_unconfirmed",
+      "publication_or_update_date": "2016-12-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "hold_for_publisher_status_confirmation",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article-split/138/6/e20163107/52541/Evaluation-and-Referral-for-Developmental"
+      ],
+      "publisher_notes": "AAP publisher page says this clinical report was reaffirmed June 2021. The next five-year review point was June 2026; this triage did not locate a later reaffirmation. Hold claims dependent on this report until current publisher status is confirmed."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/142/5/e20182460/38530/Child-Passenger-Safety",
@@ -3468,11 +3507,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_reaffirmed",
+      "publication_or_update_date": "2018-11-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/142/5/e20182460/38530/Child-Passenger-Safety"
+      ],
+      "publisher_notes": "AAP publisher page explicitly states this policy statement was reaffirmed February 2025. Recheck specific restraint recommendations against current manufacturer instructions and state law; publisher status alone does not validate the question's wording."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/81590",
@@ -3489,11 +3532,16 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "expired_by_five_year_policy_unless_reaffirmed",
+      "publication_or_update_date": "2019-10-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_or_revalidate_before_release",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/144/4/e20192528/81572/Clinical-Practice-Guideline-for-the-Diagnosis",
+        "https://publications.aap.org/pediatrics/article-pdf/144/4/e20192528/1078222/peds_20192528.pdf#page=20"
+      ],
+      "publisher_notes": "AAP publisher page identifies October 2019 publication; its guideline PDF states automatic five-year expiration unless reaffirmed, revised, or retired. The five-year date passed in October 2024. No reaffirmation located in this triage. Check for a replacement before using this as current CPG authority."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/Clinical-Practice-Guideline-Evaluation-and",
@@ -3508,11 +3556,16 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "expired_by_five_year_policy_unless_reaffirmed",
+      "publication_or_update_date": "2021-08-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_or_revalidate_before_release",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/Clinical-Practice-Guideline-Evaluation-and",
+        "https://www.aap.org/en/quality-improvement/clinical-practice-guidelines/"
+      ],
+      "publisher_notes": "AAP publisher page states all AAP clinical practice guidelines automatically expire five years after publication unless reaffirmed, revised, or retired. Five-year date passed in August 2026; no reaffirmation located in this triage. Independently, the guideline's population is explicitly well-appearing infants; it excludes moderately/severely ill infants and advises not applying the pathway when appearance is uncertain. BARKLEY-0166 describes a sleepy infant with poor feeding, so the cited guideline is not direct support for the case as written."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents",
@@ -3529,11 +3582,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "within_five_year_review_cycle",
+      "publication_or_update_date": "2022-04-18",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents"
+      ],
+      "publisher_notes": "AAP publisher page identifies the clinical report as published April 18, 2022. It remains within the five-year review cycle through April 2027 absent earlier withdrawal or replacement. No later status notice found in this triage."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188549/Clinical-Practice-Guideline-Revision-Management",
@@ -3548,11 +3605,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "within_five_year_review_cycle",
+      "publication_or_update_date": "2022-08-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188549/Clinical-Practice-Guideline-Revision-Management"
+      ],
+      "publisher_notes": "AAP publisher page identifies the 2022 revised hyperbilirubinemia CPG. It remains within the five-year review cycle through 2027 absent earlier withdrawal or replacement. Verify exact threshold and follow-up claims against the current guideline text."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/151/2/e2022060640/190443/Clinical-Practice-Guideline-for-the-Evaluation-and",
@@ -3567,11 +3628,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "within_five_year_review_cycle",
+      "publication_or_update_date": "2023-02-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/151/2/e2022060640/190443/Clinical-Practice-Guideline-for-the-Evaluation-and"
+      ],
+      "publisher_notes": "AAP publisher page identifies the February 2023 CPG. It remains within the five-year review cycle through February 2028 absent earlier withdrawal or replacement."
     },
     {
       "url": "https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/Clinical-Practice-Guideline-for-Diagnosis-and",
@@ -3586,11 +3651,15 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_new_2026_guideline",
+      "publication_or_update_date": "2026-04-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/Clinical-Practice-Guideline-for-Diagnosis-and"
+      ],
+      "publisher_notes": "AAP publisher page identifies a 2026 clinical practice guideline for faltering weight. Confirm question-specific claims and any errata before learner use."
     },
     {
       "url": "https://publications.aap.org/redbook",
@@ -3607,11 +3676,16 @@
         "AAP"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_2024_2027_edition",
+      "publication_or_update_date": "2024-04-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://publications.aap.org/redbook/",
+        "https://publications.aap.org/redbook/pages/about"
+      ],
+      "publisher_notes": "AAP Red Book Online identifies the 2024–2027 33rd edition and states that online recommendations are updated between print editions. Verify the specific chapter and online updates/errata for each linked claim."
     },
     {
       "url": "https://pubmed.ncbi.nlm.nih.gov/10073197/",
@@ -5051,11 +5125,15 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
+      "publisher_status": "background_only",
       "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "replace_with_primary_authority_for_clinical_claims",
+      "publisher_evidence_urls": [
+        "https://www.aap.org/en/news-room/aap-voices/making-one-on-one-time-with-teen-patients-a-routine-part-of-care.aspx"
+      ],
+      "publisher_notes": "AAP Voices article is educational commentary, not a clinical practice guideline. Do not cite it as primary authority for clinical standard-of-care claims; confirm any question claims against current AAP/ACOG guidance."
     },
     {
       "url": "https://www.aap.org/en/patient-care/autism/",
@@ -5070,11 +5148,15 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
+      "publisher_status": "current_web_resource_claim_review_required",
       "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://www.aap.org/en/patient-care/autism/"
+      ],
+      "publisher_notes": "AAP patient-care autism page is an active resource, but the page is not a substitute for the current diagnostic/evaluation guideline. Verify screening ages, tools, and referral claims against current primary guidance."
     },
     {
       "url": "https://www.aap.org/en/practice-management/bright-futures/",
@@ -5089,11 +5171,15 @@
         "AAP"
       ],
       "stored_citation_has_year": false,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_publisher_resource_claim_review_required",
+      "publication_or_update_date": "2017-01-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://www.aap.org/en/practice-management/bright-futures/bright-futures-materials-and-tools/bright-futures-guidelines-and-pocket-guide"
+      ],
+      "publisher_notes": "AAP's current Bright Futures resource page continues to identify the 4th edition as the official guideline resource. This is a book/periodicity schedule, not an automatically expiring CPG; verify the current periodicity schedule and any interim updates for each question."
     },
     {
       "url": "https://www.aasld.org/practice-guidelines",
