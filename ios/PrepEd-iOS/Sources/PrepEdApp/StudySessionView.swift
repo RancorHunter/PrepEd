@@ -803,9 +803,16 @@ struct StudySessionView: View {
         let incorrect = sessionAttempts.filter { !$0.correct && !$0.unanswered }.count
         let unanswered = sessionAttempts.filter(\.unanswered).count
         let total = mode == .mockExam ? scoredQuestionIDs.count : questions.count
-        let score = mode == .mockExam
-            ? mockExamScore.percent
-            : (answered == 0 ? 0 : Int((Double(correct) / Double(answered) * 100).rounded()))
+        let isMockExam: Bool = (mode == .mockExam)
+        let score: Int
+        if isMockExam {
+            score = mockExamScore.percent
+        } else if answered == 0 {
+            score = 0
+        } else {
+            let accuracy = Double(correct) / Double(answered)
+            score = Int((accuracy * 100).rounded())
+        }
         let formatter = ISO8601DateFormatter()
         formatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
         let completedAt = formatter.string(from: Date())
