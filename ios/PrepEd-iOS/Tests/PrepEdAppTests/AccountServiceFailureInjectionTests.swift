@@ -150,6 +150,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
             }
             if path == "/rest/v1/rpc/merge_user_progress" {
+                counters.recordBody(request.httpBody ?? Data())
                 let attempt = counters.increment("progress-sync")
                 if attempt == 1 {
                     throw URLError(.networkConnectionLost)
@@ -161,7 +162,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 
         let service = makeService()
         try await service.signIn(username: "learner_a", password: "test-password")
-        let payload = Data(#"{"preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[]}}"#.utf8)
+        let payload = Data(#"{"preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"FNP-TEST-001","selectedOptionId":"A","attemptedAt":"2026-12-28T00:00:00Z"}]}}"#.utf8)
 
         do {
             try await service.syncProgressState(payload, expectedAccountID: "user-a")
@@ -172,6 +173,9 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 
         try await service.syncProgressState(payload, expectedAccountID: "user-a")
         XCTAssertEqual(counters.value("progress-sync"), 2)
+        let requestBodies = counters.recordedBodies()
+        XCTAssertEqual(requestBodies.count, 2)
+        XCTAssertEqual(requestBodies[0], requestBodies[1])
         XCTAssertEqual(service.account?.id, "user-a")
         service.signOut()
     }
@@ -249,6 +253,19 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 private final class RequestCounters: @unchecked Sendable {
     private let lock = NSLock()
     private var counts: [String: Int] = [:]
+    private var bodies: [Data] = []
+
+    func recordBody(_ body: Data) {
+        lock.lock()
+        defer { lock.unlock() }
+        bodies.append(body)
+    }
+
+    func recordedBodies() -> [Data] {
+        lock.lock()
+        defer { lock.unlock() }
+        return bodies
+    }
 
     @discardableResult
     func increment(_ key: String) -> Int {
