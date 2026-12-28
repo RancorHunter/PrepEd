@@ -36,7 +36,8 @@ Deno.serve(async request => {
     const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-real-ip")
       || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
     const { data: limitRows, error: limitError } = await admin.rpc("consume_registration_attempt", {
-      p_ip: ip, p_max_attempts: 5, p_window_seconds: 900
+      // Keep account-recovery attempts in their own per-IP bucket; registration has a separate limit.
+      p_ip: "recovery:" + ip, p_max_attempts: 5, p_window_seconds: 900
     });
     if (limitError) return reply(503, { error: "Account recovery is temporarily unavailable." }, origin);
     const limit = Array.isArray(limitRows) ? limitRows[0] : limitRows;
