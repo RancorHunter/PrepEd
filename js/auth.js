@@ -173,9 +173,11 @@ export async function initializeUsernameAuth({
       if(!importStoredState(merged,storageRef))throw new Error("Could not restore saved progress on this device.");
       if(accountChanged)storageRef.setItem(CLOUD_USER_MARKER,syncUser.id);
       if(user?.id!==syncUser.id)return;
-      const {error:saveError}=await client.from("user_progress").upsert({user_id:syncUser.id,payload:merged},{onConflict:"user_id"});
+      const {data:savedRows,error:saveError}=await client.rpc("merge_user_progress",{p_incoming:merged});
       if(saveError)throw saveError;
       if(user?.id!==syncUser.id)return;
+      const savedPayload=Array.isArray(savedRows)?savedRows[0]?.payload:savedRows?.payload;
+      if(savedPayload&&!importStoredState(savedPayload,storageRef))throw new Error("Could not apply the latest merged cloud progress.");
       if(accountChanged){windowRef.location.reload();return;}
       const syncNote=byId("progressSyncNote");
       if(syncNote)syncNote.textContent="Signed in · progress is syncing across devices.";

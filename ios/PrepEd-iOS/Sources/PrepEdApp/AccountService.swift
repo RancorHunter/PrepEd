@@ -185,37 +185,17 @@ public final class AccountService: ObservableObject {
         guard auth.account.id == expectedAccountID else {
             throw AccountError.notSignedIn
         }
-        let url = projectURL.appending(path: "rest/v1/user_progress")
-        var get = URLRequest(url: url.appending(queryItems: [
-            URLQueryItem(name: "select", value: "payload"),
-            URLQueryItem(name: "user_id", value: "eq.\(auth.account.id)")
-        ]))
-        get.setValue(publishableKey, forHTTPHeaderField: "apikey")
-        get.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
-        let (data, getResponse) = try await URLSession.shared.data(for: get)
-        guard let getHTTP = getResponse as? HTTPURLResponse, (200..<300).contains(getHTTP.statusCode) else {
-            throw Self.serverError(data, fallback: "Could not load cloud progress before syncing.")
-        }
-        let rows = try JSONSerialization.jsonObject(with: data) as? [[String: Any]] ?? []
-        let existingPayload = rows.first?["payload"] as? [String: Any] ?? [:]
-        let existingData = try JSONSerialization.data(withJSONObject: existingPayload)
-        let mergedData = try ProgressPayloadMerger.merge(existing: existingData, incoming: incomingProgress)
-        let payload = try JSONSerialization.jsonObject(with: mergedData) as? [String: Any] ?? [:]
-        var post = URLRequest(url: url.appending(queryItems: [
-            URLQueryItem(name: "on_conflict", value: "user_id")
-        ]))
-        post.httpMethod = "POST"
-        post.setValue(publishableKey, forHTTPHeaderField: "apikey")
-        post.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
-        post.setValue("application/json", forHTTPHeaderField: "Content-Type")
-        post.setValue("resolution=merge-duplicates,return=minimal", forHTTPHeaderField: "Prefer")
-        post.httpBody = try JSONSerialization.data(withJSONObject: [
-            "user_id": auth.account.id,
-            "payload": payload
-        ])
-        let (responseData, response) = try await URLSession.shared.data(for: post)
+        let payload = try JSONSerialization.jsonObject(with: incomingProgress) as? [String: Any]
+        guard let payload else { throw ProgressPayloadMergerError.invalidPayload }
+        var request = URLRequest(url: projectURL.appending(path: "rest/v1/rpc/merge_user_progress"))
+        request.httpMethod = "POST"
+        request.setValue(publishableKey, forHTTPHeaderField: "apikey")
+        request.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONSerialization.data(withJSONObject: ["p_incoming": payload])
+        let (responseData, response) = try await URLSession.shared.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-            throw Self.serverError(responseData, fallback: "Could not save cloud progress.")
+            throw Self.serverError(responseData, fallback: "Could not atomically merge cloud progress.")
         }
     }
 
