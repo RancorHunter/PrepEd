@@ -65,7 +65,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
             }
             let body = Self.requestJSON(request)
-            let email = body?["email"] ?? ""
+            let email = body?["email"] as? String ?? ""
             if email.hasPrefix("learner_a@") {
                 counters.increment("sign-in-a-started")
                 Thread.sleep(forTimeInterval: 0.3)
@@ -105,7 +105,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (404, Data(#"{"message":"unexpected request"}"#.utf8))
             }
             let body = Self.requestJSON(request)
-            let email = body?["email"] ?? ""
+            let email = body?["email"] as? String ?? ""
             if email.hasPrefix("learner_a@") {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
             }
@@ -141,7 +141,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (404, Data(#"{"message":"unexpected grant"}"#.utf8))
             }
             let body = Self.requestJSON(request)
-            let email = body?["email"] ?? ""
+            let email = body?["email"] as? String ?? ""
             if email.hasPrefix("learner_b@") {
                 counters.increment("rejected-sign-in")
                 return (400, Data(#"{"message":"invalid login credentials"}"#.utf8))
@@ -172,7 +172,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                     .queryItems?.first(where: { $0.name == "grant_type" })?.value
                 if grant == "password" {
                     let body = Self.requestJSON(request)
-                    let email = body?["email"] ?? ""
+                    let email = body?["email"] as? String ?? ""
                     if email.hasPrefix("learner_a@") {
                         return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
                     }
