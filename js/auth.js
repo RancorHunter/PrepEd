@@ -99,6 +99,7 @@ export async function initializeUsernameAuth({
   const closeButton=byId("authClose"),signOutButton=byId("signOut");
   const recoveryToggle=byId("authRecoveryToggle"),recoveryFields=byId("recoveryFields"),recoverySubmit=byId("recoverySubmit");
   const deleteToggle=byId("deleteAccountToggle"),deleteFields=byId("deleteAccountFields"),deleteConfirm=byId("deleteAccountConfirm");
+  const issueRecoveryToggle=byId("issueRecoveryToggle"),issueRecoveryFields=byId("issueRecoveryFields"),issueRecoverySubmit=byId("issueRecoverySubmit");
   const learnerApp=byId("learnerApp"),authGate=byId("authGate"),gateOpen=byId("authGateOpen"),headerControls=byId("learnerHeaderControls");
   const title=byId("authTitle"),description=byId("authDescription");
   let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false,mode="signin";
@@ -190,6 +191,28 @@ export async function initializeUsernameAuth({
       setMessage("Password reset. Sign in with your new password.","good");
     }catch(error){setMessage(error.message||"Account recovery failed.","error");}
     finally{recoverySubmit.disabled=false;}
+  });
+  issueRecoveryToggle?.addEventListener("click",()=>{
+    if(issueRecoveryFields)issueRecoveryFields.hidden=!(issueRecoveryFields.hidden??true);
+  });
+  issueRecoverySubmit?.addEventListener("click",async()=>{
+    const password=byId("issueRecoveryPassword")?.value||"";
+    if(!password){setMessage("Enter your current password to generate a recovery code.","error");return;}
+    issueRecoverySubmit.disabled=true;
+    try{
+      const {data:sessionData,error:sessionError}=await client.auth.getSession();
+      if(sessionError||!sessionData.session)throw new Error("Sign in again to generate a recovery code.");
+      const response=await fetchRef(config.url+"/functions/v1/issue-recovery-code",{
+        method:"POST",
+        headers:{"Content-Type":"application/json","apikey":config.publishableKey,"Authorization":"Bearer "+sessionData.session.access_token},
+        body:JSON.stringify({password})
+      });
+      const payload=await response.json().catch(()=>({}));
+      if(!response.ok)throw new Error(payload.error||"Could not generate a recovery code.");
+      if(issueRecoveryFields)issueRecoveryFields.hidden=true;
+      setMessage("ACCOUNT RECOVERY CODE — SAVE THIS NOW: "+payload.recoveryCode+" · It will not be shown again.","good");
+    }catch(error){setMessage(error.message||"Could not generate a recovery code.","error");}
+    finally{issueRecoverySubmit.disabled=false;}
   });
   deleteToggle?.addEventListener("click",()=>{
     if(deleteFields)deleteFields.hidden=!(deleteFields.hidden??true);
