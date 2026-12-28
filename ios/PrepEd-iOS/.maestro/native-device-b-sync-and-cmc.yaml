@@ -14,6 +14,11 @@ appId: com.preped.mobile
     timeout: 45000
 - tapOn: "Done"
 - tapOn: "FNP-C"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Start studying"
 - extendedWaitUntil:
     notVisible: "Loading PrepEd content…"
@@ -35,6 +40,11 @@ appId: com.preped.mobile
     direction: DOWN
     timeout: 30000
 - tapOn: "CMC"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Start studying"
 - extendedWaitUntil:
     notVisible: "Loading PrepEd content…"

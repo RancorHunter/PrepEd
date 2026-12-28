@@ -18,6 +18,11 @@ appId: com.preped.mobile
 - tapOn: "I've saved this code"
 - tapOn: "Done"
 - tapOn: "FNP-C"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Start studying"
 - extendedWaitUntil:
     notVisible: "Loading PrepEd content…"
@@ -59,6 +64,11 @@ appId: com.preped.mobile
 - launchApp
 - assertVisible: "YOUR STUDY LIBRARY"
 - tapOn: "FNP-C"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Start studying"
 - extendedWaitUntil:
     notVisible: "Loading PrepEd content…"

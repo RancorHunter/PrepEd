@@ -212,7 +212,8 @@ private struct CertificationOverview: View {
     let certification: Certification
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 18) {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
             Text(certification.shortName)
                 .font(.largeTitle.bold())
                 .foregroundStyle(PrepEdPalette.primary)
@@ -256,14 +257,11 @@ private struct CertificationOverview: View {
             .buttonStyle(.borderedProminent)
             .tint(PrepEdPalette.ice)
 
-            Spacer()
+            }
+            .padding(22)
+            .frame(maxWidth: .infinity, alignment: .leading)
         }
-        .padding(22)
-        .frame(maxWidth: .infinity, alignment: .leading)
         .background(PrepEdPalette.background.ignoresSafeArea())
-        #if os(iOS)
-        
-        #endif
     }
 
     private var contentStageLabel: String {
