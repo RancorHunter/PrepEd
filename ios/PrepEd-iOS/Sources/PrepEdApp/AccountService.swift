@@ -141,6 +141,7 @@ public final class AccountService: ObservableObject {
     }
 
     public func register(username: String, password: String) async throws {
+        recoveryCode = nil
         let normalized = try Self.normalize(username)
         guard AccountPasswordPolicy.isValid(password) else {
             throw AccountError.invalidCredentials("Use at least 10 characters and no more than 72 UTF-8 bytes.")
