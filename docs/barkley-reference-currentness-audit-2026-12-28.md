@@ -14,7 +14,7 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Questions with at least one reference | 553 |
 | Reference instances | 764 |
 | Unique citation strings | 721 |
-| Publisher source-register URL records | 618 (614 directly cited + 5 supplemental) |
+| Publisher source-register URL records | 619 (614 directly cited + 5 supplemental) |
 | Reference instances with a four-digit publication year | 380 |
 | Reference instances without a four-digit publication year | 381 |
 
@@ -93,7 +93,7 @@ Publisher source: https://publications.aap.org/pediatrics/article/127/2/389/6518
 2. Deduplicate and verify all 609 unique URLs, recording redirects, dead links, access restrictions, superseded pages, and primary-source status.
 3. Complete AAP and ACOG source-specific review, including every question claim tied to each source.
 4. Review AAN references and any neurology claims against current AAN/AES guidance.
-5. Confirm the latest 764-instance/721-string/613-direct-URL reconciliation against the active batches.
+5. Confirm the latest 764-instance/721-string/614-direct-URL reconciliation against the active batches.
 6. Record source-by-source dispositions in a machine-readable register, linked to question IDs and claims.
 7. Have a qualified pediatric/primary-care clinician independently approve any clinical revisions before learner release.
 
@@ -108,13 +108,13 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 |---|---:|
 | Questions | 553 |
 | Reference instances | 756 |
-| Unique citation strings | 720 |
+| Unique citation strings | 721 |
 | Unique URLs | 609 |
 | Citation instances without a four-digit year in the stored text | 381 |
 | URLs with a non-pending source disposition | 138 |
 | URLs still pending disposition | 481 |
 
-The current register's 138 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 481 records are pending. These status counts are source-register records, not a claim that all 137 have passed clinical claim review.
+The current register's 138 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 481 records are pending. These status counts are source-register records, not a claim that all 138 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -215,7 +215,7 @@ These are publisher-source and mapped-claim checks, not independent clinician ap
 
 ### Automated URL reachability scan
 
-The previous GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) checked the 619-record register before two additional directly cited CDC URLs were added. Its results below are historical for reachability; the current 619-record URL scan is running.
+GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the earlier 616-record register. Its results below are historical for reachability. The expanded 619-record register is being scanned in run [#52219573927](https://github.com/RancorHunter/PrepEd/actions/runs/52219573927).
 
 | Classification | URLs |
 |---|---:|
@@ -255,7 +255,7 @@ The source register was rebuilt from all 13 active question batches rather than 
 - 553 questions and 553 unique question IDs
 - 764 reference instances
 - 721 unique citation strings
-- 614 directly cited URLs plus 5 supplemental publisher-status records = 618 register records
+- 614 directly cited URLs plus 5 supplemental publisher-status records = 619 register records
 - 764 per-source citation instances and 721 per-source citation variants
 - Every active question ID and every active citation variant is represented; no missing URL or citation-variant mappings remain
 
