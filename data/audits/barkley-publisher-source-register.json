@@ -2,7 +2,7 @@
   "generated_at": "2026-12-28",
   "branch": "feat/preped-ios-native-foundation",
   "source_question_count": 553,
-  "reference_instance_count": 762,
+  "reference_instance_count": 757,
   "unique_url_count": 609,
   "references_without_url": [],
   "status_definitions": {
@@ -10925,10 +10925,10 @@
   "audit_progress": {
     "audit_date": "2026-12-28",
     "question_count": 553,
-    "reference_instances": 762,
-    "unique_citation_strings": 725,
+    "reference_instances": 757,
+    "unique_citation_strings": null,
     "unique_source_urls": 609,
-    "citation_instances_without_four_digit_year": null,
+    "citation_instances_without_four_digit_year": 380,
     "source_urls_with_publisher_triage": 69,
     "source_urls_still_pending": 540,
     "triaged_source_counts_by_organization": {
@@ -10975,7 +10975,20 @@
       "BARKLEY-0180"
     ],
     "independent_clinical_signoff": "not obtained",
-    "notes": "Publisher triage is not a full 609-URL audit and does not replace qualified clinical review. The 393 no-year figure is a reference-instance count, not a unique-source count. Organization citation-instance counts are direct matches in the 13 active batches; unique URL counts are tracked separately. Citation-instance year count is pending a fresh full-bank recount after reference repairs; the previous 393 figure is a pre-repair baseline and must not be treated as current.",
-    "publisher_status_update": "Reference links repaired for multiple question groups; 36 prior publisher checks retained and additional source-status/link records added. Full question-by-question claim alignment and independent clinical signoff remain open."
+    "notes": "Publisher triage is not a full 609-URL audit and does not replace qualified clinical review. The 393 no-year figure is a reference-instance count, not a unique-source count. Organization citation-instance counts are direct matches in the 13 active batches; unique URL counts are tracked separately. Citation-instance year count is pending a fresh full-bank recount after reference repairs; the previous 393 figure is a pre-repair baseline and must not be treated as current. Fresh recount across all 13 active batches after reference repair: 757 reference instances, 380 citation instances without a four-digit year, and 377 with a four-digit year. Unique question citation-string count is intentionally unset; the source-register citation_variants include audit-only publisher evidence and should not be mistaken for question-bank unique citations.",
+    "publisher_status_update": "Reference links repaired for multiple question groups; 36 prior publisher checks retained and additional source-status/link records added. Full question-by-question claim alignment and independent clinical signoff remain open.",
+    "citation_instances_with_four_digit_year": 377,
+    "unique_question_citation_strings": null,
+    "link_check_baseline_before_repairs": {
+      "date": "2026-12-28",
+      "unique_urls": 609,
+      "reachable": 427,
+      "access_restricted": 140,
+      "not_found": 33,
+      "network_error": 4,
+      "server_error": 4,
+      "http_error": 1,
+      "note": "Pre-repair CI link scan; new link-audit workflow reruns after the source replacements."
+    }
   }
 }
