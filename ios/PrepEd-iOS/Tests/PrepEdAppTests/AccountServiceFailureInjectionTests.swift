@@ -257,7 +257,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
-    func testProgressSyncCanRetryAfterAnInterruptedNetworkResponse() async throws {
+    func testProgressSyncSurvivesInterruptedRequestAndServerOutageAcrossServiceRecreation() async throws {
         let counters = RequestCounters()
         AccountStubURLProtocol.handler = { request in
             let path = request.url?.path ?? ""
@@ -270,12 +270,27 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 if attempt == 1 {
                     throw URLError(.networkConnectionLost)
                 }
+                if attempt == 2 {
+                    return (503, Data(#"{"message":"simulated database unavailable"}"#.utf8))
+                }
                 return (200, Data("null".utf8))
             }
             return (404, Data(#"{"message":"unexpected request"}"#.utf8))
         }
 
-        let service = makeService()
+        let keychainService = "com.preped.tests.sync-relaunch.\\(UUID().uuidString)"
+        func makeSession() -> URLSession {
+            let configuration = URLSessionConfiguration.ephemeral
+            configuration.protocolClasses = [AccountStubURLProtocol.self]
+            return URLSession(configuration: configuration)
+        }
+        let projectURL = URL(string: "https://preped-account-tests.invalid")!
+        let service = AccountService(
+            projectURL: projectURL,
+            publishableKey: "test-publishable-key",
+            session: makeSession(),
+            keychainService: keychainService
+        )
         try await service.signIn(username: "learner_a", password: "test-password")
         let payload = Data(#"{"preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"FNP-TEST-001","selectedOptionId":"A","attemptedAt":"2026-12-28T00:00:00Z"}]}}"#.utf8)
 
@@ -286,15 +301,30 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             XCTAssertEqual(service.account?.id, "user-a")
         }
 
-        try await service.syncProgressState(payload, expectedAccountID: "user-a")
-        XCTAssertEqual(counters.value("progress-sync"), 2)
-        let requestBodies = counters.recordedBodies()
-        XCTAssertEqual(requestBodies.count, 2)
-        XCTAssertEqual(requestBodies[0], requestBodies[1])
-        XCTAssertEqual(service.account?.id, "user-a")
-        service.signOut()
-    }
+        // A new service instance models the app process being terminated and relaunched.
+        let relaunched = AccountService(
+            projectURL: projectURL,
+            publishableKey: "test-publishable-key",
+            session: makeSession(),
+            keychainService: keychainService
+        )
+        XCTAssertEqual(relaunched.account?.id, "user-a", "The session must survive relaunch after an interrupted sync.")
 
+        do {
+            try await relaunched.syncProgressState(payload, expectedAccountID: "user-a")
+            XCTFail("A simulated database outage must surface as a failed sync.")
+        } catch {
+            XCTAssertEqual(relaunched.account?.id, "user-a", "A temporary server failure must not erase the local session.")
+        }
+
+        try await relaunched.syncProgressState(payload, expectedAccountID: "user-a")
+        XCTAssertEqual(counters.value("progress-sync"), 3)
+        let requestBodies = counters.recordedBodies()
+        XCTAssertEqual(requestBodies.count, 3)
+        XCTAssertTrue(requestBodies.allSatisfy { $0 == payload }, "Every retry must submit the exact same progress payload.")
+        XCTAssertEqual(relaunched.account?.id, "user-a")
+        relaunched.signOut()
+    }
 
     @MainActor
     func testDefinitiveRefreshRejectionClearsExpiredAccountSession() async throws {
