@@ -19,21 +19,25 @@ on:
   pull_request:
     paths:
       - "ios/PrepEd-iOS/**"
+      - "supabase/**"
+      - "js/auth.js"
+      - "fnp.html"
+      - "tests/sql/**"
+      - "data/audits/**"
+      - "data/cmc/**"
+      - "docs/**"
+      - "scripts/test-atomic-progress-sync.sh"
+      - "scripts/test-supabase-account-flows.mjs"
       - ".github/workflows/ios-core.yml"
 
 permissions:
   contents: read
 
-# Do not cancel an in-flight macOS simulator job when another commit lands.
-# Each pushed head must retain its own verifiable CI result.
-concurrency:
-  group: preped-ios-core-${{ github.ref }}
-  cancel-in-progress: false
-
 jobs:
   core-tests:
     name: Swift core tests and content audit
     runs-on: ubuntu-24.04
+    timeout-minutes: 25
     services:
       postgres:
         image: postgres:17
@@ -87,6 +91,7 @@ jobs:
   supabase-account-integration:
     name: Local Supabase account lifecycle integration
     runs-on: ubuntu-24.04
+    timeout-minutes: 30
     needs: core-tests
     steps:
       - uses: actions/checkout@v7
