@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley stems, options, answer keys, rationales, or clinical pearls were changed in this citation correction; several source references were corrected or updated. The 616-record source register currently has 504 pending records and 112 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley stems, options, answer keys, rationales, or clinical pearls were changed in this citation correction; several source references were corrected or updated. The 616-record source register currently has 503 pending records and 113 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 761 reference instances and 718 unique citation strings from 553 questions: 611 directly cited URLs plus five supplemental publisher-status records (616 total). It records 504 pending and 112 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 761 reference instances and 718 unique citation strings from 553 questions: 611 directly cited URLs plus five supplemental publisher-status records (616 total). It records 503 pending and 113 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 The latest 616-record scan in run #52217632693 completed: 473 HTTP 2xx, 139 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501 now uses the current AAO EyeWiki page and its link resolves. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 520 pending URLs and 96 non-pending dispositions, including 30 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 520 pending URLs and 96 non-pending dispositions, including 31 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -303,3 +303,6 @@ Fifteen additional CDC publisher records were verified and marked current: adult
 
 
 BARKLEY-0325's CDC child/adolescent immunization schedule is also verified current: the July 2, 2025 schedule remains the CDC-posted schedule as of December 2026 because a March 16, 2026 court order stayed specified 2025 ACIP votes and the January 5, 2026 CDC decision memo.
+
+
+BARKLEY-0517's outdated FY 2026 ICD-10-CM reference was replaced with the official CMS/NCHS FY 2027 guidelines, updated October 1, 2026 and effective through September 30, 2027. The diagnosis-versus-procedure coding concept remains unchanged.
