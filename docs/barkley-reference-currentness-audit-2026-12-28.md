@@ -471,3 +471,12 @@ The previous completed 631-URL scan remains 485 HTTP 2xx, 142 access-restricted,
 ## Completed 633-URL link scan — 2026-12-28
 
 The completed link scan in [run #52239601573](https://github.com/RancorHunter/PrepEd/actions/runs/52239601573) checked all **633 source URLs** and reported **487 HTTP 2xx, 142 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405**. The network-error URLs were NCEA and the two ASRM pages; official publisher search independently confirms all three are live. The NIA canonical advance-care-planning page is also confirmed by the publisher's search listing but returns HTTP 405 human-verification to automated requests. The USPSTF prostate-screening URL resolves. These transport outcomes do not mean a source is dead. This scan supersedes the earlier 631-URL scan.
+
+
+## Superseding BPH-source checkpoint — 2026-12-28
+
+BARKLEY-0123's 2023 AUA BPH guideline citation was also superseded and has been replaced with the same official AUA 2026 Part II medical-management source now used by BARKLEY-0122. The AUA 2026 three-part guideline replaces the 2023 edition. The question's specific PSA-suppression claim continues to cite the current FDA/DailyMed finasteride label; clinician claim review remains open.
+
+After this correction, the exact full-bank reconciliation is **553 questions, 766 reference instances, 720 unique citation strings, 628 directly cited URLs, plus five supplemental records (633 total)**. Dispositions: **189 current, 20 currency-review-required, 58 claim-alignment-review-required, 30 current-source/claim-alignment-review-required, two access-restricted, one publisher-status hold, one partial-claim/full-text review, one full-recommendation review, two primary-authority replacements, and 329 pending**. All source citation variants and reference-instance counts match all 13 active batches exactly.
+
+A new link scan including the updated AUA 2026 BPH URL is queued in [run #52239896612](https://github.com/RancorHunter/PrepEd/actions/runs/52239896612). The previous 633-URL scan [#52239601573](https://github.com/RancorHunter/PrepEd/actions/runs/52239601573) reported 487 HTTP 2xx, 142 access-restricted, three network errors (NCEA and both ASRM pages, independently confirmed live), zero HTTP 5xx, and one NIA human-verification HTTP 405.
