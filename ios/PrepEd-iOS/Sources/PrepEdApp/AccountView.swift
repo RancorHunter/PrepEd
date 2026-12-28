@@ -50,6 +50,7 @@ struct AccountView: View {
                         Text("Create a one-time recovery code. You will need your current password to generate it.")
                             .font(.footnote).foregroundStyle(.secondary)
                         SecureField("Current password", text: $issueRecoveryPassword)
+                            .accessibilityLabel("Recovery code current password")
                         Button("Generate recovery code") {
                             Task {
                                 do {
@@ -66,6 +67,7 @@ struct AccountView: View {
                             .font(.footnote)
                             .foregroundStyle(.secondary)
                         SecureField("Current password", text: $deletePassword)
+                            .accessibilityLabel("Delete account current password")
                         Button("Permanently delete account", role: .destructive) {
                             Task {
                                 do {
@@ -140,6 +142,7 @@ struct AccountView: View {
                     Button(creatingAccount ? "Create account" : "Sign in") {
                         Task { await submit() }
                     }
+                    .accessibilityLabel(creatingAccount ? "Create account" : "Sign in to PrepEd")
                     .disabled(account.isBusy || username.isEmpty || password.isEmpty)
                     if account.isBusy { ProgressView() }
                     Button(creatingAccount ? "Already have an account? Sign in" : "New to PrepEd? Create an account") {

@@ -34,10 +34,10 @@ appId: com.preped.mobile
 - tapOn: "Delete account and cloud progress"
 - scrollUntilVisible:
     element:
-      text: "Current password"
+      text: "Delete account current password"
     direction: DOWN
     timeout: 30000
-- tapOn: "Current password"
+- tapOn: "Delete account current password"
 - inputText: "__PASSWORD__"
 - hideKeyboard
 - scrollUntilVisible:
