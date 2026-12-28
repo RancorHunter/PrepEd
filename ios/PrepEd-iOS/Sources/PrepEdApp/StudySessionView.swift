@@ -278,6 +278,7 @@ struct StudySessionView: View {
                 }
                 Text(question.title)
                     .font(.headline).foregroundStyle(PrepEdPalette.ice)
+                    .accessibilityAddTraits(.isHeader)
                 Text(question.stem)
                     .font(.title3.weight(.medium)).foregroundStyle(PrepEdPalette.primary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -322,6 +323,7 @@ struct StudySessionView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 } else {
                     Button("Submit answer") { submit(question) }
+                        .accessibilityHint("Submits your selected answer and shows its explanation.")
                         .buttonStyle(.borderedProminent)
                         .tint(PrepEdPalette.ice)
                         .disabled(selectedAnswer == nil)
@@ -351,6 +353,7 @@ struct StudySessionView: View {
                 }
                 if mode == .mockExam && !submitted {
                     Button("Skip question") { advance() }
+                        .accessibilityHint("Moves to the next mock-exam question without selecting an answer.")
                         .buttonStyle(.bordered)
                         .tint(PrepEdPalette.ice)
                     Text("You can leave an item unanswered and continue. Unanswered scored items receive no credit and are reported separately; simulated pretest items are excluded from scoring.")
@@ -450,6 +453,7 @@ struct StudySessionView: View {
             Text(value).font(.headline.monospacedDigit()).foregroundStyle(PrepEdPalette.primary)
             Text(title).font(.caption2).foregroundStyle(.secondary)
         }
+        .accessibilityElement(children: .combine)
     }
 
     private func toggleBookmark(_ question: PrepQuestion) {
@@ -598,7 +602,7 @@ struct StudySessionView: View {
                 }
             } else {
                 VStack(spacing: 14) {
-                    Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green)
+                    Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green).accessibilityHidden(true)
                     Text("Session complete").font(.title.bold()).foregroundStyle(PrepEdPalette.primary)
                     if selectedMode == .mockExam {
                         Text("\(mockExamScore.correct) correct · \(mockExamScore.incorrect) incorrect · \(mockExamScore.unanswered) unanswered · \(mockExamScore.percent)%")
