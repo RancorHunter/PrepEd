@@ -120,3 +120,29 @@ No production database, Auth settings, Edge Functions, or user records were chan
 - CCRN publisher/evidence review and administration-status refresh before any learner release.
 
 The inventory script is a structural, mapping, and selection-feasibility check. It does not establish clinical correctness, publisher-level source verification, or independent certification release readiness.
+
+
+## Additional execution work (2026-12-28)
+
+### CI workflow reliability
+
+The iOS workflow previously used `cancel-in-progress: true`. Repeated commits to the development branch could cancel an in-flight macOS simulator acceptance job before it produced a result. The workflow now uses `cancel-in-progress: false` so an in-flight simulator job is allowed to finish; GitHub may still replace an older pending run with a newer pending run in the same concurrency group.
+
+Workflow correction commits:
+- `9c0329c1ecf68f785fd1a1fd66e6d29e6d3e39e0` — disable in-flight cancellation.
+- `97cebab4919d03e194d412e70f8f81c759f236f9` — correct the simulator job working directory to `ios/PrepEd-iOS`.
+
+Run #52198698785 tested the earlier workflow commit `9c0329c1...`: Ubuntu package validation, source inventory/blueprint audit, and Swift core tests passed; the macOS simulator job was queued at the last inspection. That run's simulator job uses the intermediate working-directory typo and is not acceptable as simulator evidence. Run #52198841513 for commit `0492cf1a7b6504ce16e98c4fa0c126e1a063b3db` was pending at the last inspection. A successful current-head simulator result has not yet been obtained.
+
+### Prepared documents
+
+- `SYNC-CONCURRENCY-MIGRATION-PROPOSAL.md` documents the atomic per-user RPC contract, merge semantics required for browser/iOS compatibility, client rollout, security controls, staging test matrix, and additive rollback strategy. It is a proposal, not an applied migration or deployed function.
+- `APP-STORE-METADATA-DRAFT.md` contains draft store copy, privacy-policy language, terms preparation notes, and the unresolved publication checklist. It is not legal approval or a published policy.
+
+### AACN exam-administration status recheck
+
+On 2026-12-28, AACN's official [Certification Exam Administration FAQ](https://www.aacn.org/newsroom/certification-exam-administration-faq-2026) continued to state that CCRN Adult and CMC examination administration is suspended until further notice. AACN's current estimate is CCRN Adult toward the end of Q1 2027 and CMC toward the end of Q2 2027, subject to change. Keep both notices visible; do not imply either exam is currently schedulable. Recheck the official FAQ immediately before any learner-facing release.
+
+### Remaining unverified gates
+
+No new evidence closes the following gates: production atomic sync migration and client rollout; password recovery and account deletion; enabling leaked-password protection; controlled real-account and multi-device tests; user-selectable System/Light/Dark appearance; full VoiceOver, Dynamic Type, contrast, and iPad audit; physical iPhone acceptance; final icon/launch assets; public privacy/support pages and legal review; and independent clinical review for Barkley, CCRN, and CMC. The source-level documentation and prepared proposals do not count as implementation or acceptance.
