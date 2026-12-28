@@ -70,6 +70,7 @@ try {
   const replay = await post("/auth/v1/token?grant_type=refresh_token", {
     refresh_token: firstSession.refresh_token
   });
+  assert.notEqual(replay.response.status, 200, "A superseded staging refresh token remained reusable after the configured reuse interval.");
 
   // A stale-token replay terminates the affected session. Reauthenticate before
   // continuing the recovery and multi-device acceptance assertions.
