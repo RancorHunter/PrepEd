@@ -107,7 +107,7 @@ try {
     const result = await post("/rest/v1/rpc/merge_user_progress", {
       p_incoming: { [key]: { attempts: [{ questionId, attemptedAt: new Date().toISOString(), selectedOptionId: "A" }] } }
     }, session.access_token);
-    assert.equal(result.response.status, 200, "Staging progress merge failed: " + await result.response.clone().text());
+    assert.equal(result.response.status, 200, "Staging progress merge failed: " + (result.payload.message || result.payload.error || result.response.status));
   }
   async function read(session, userId) {
     const response = await fetch(base + "/rest/v1/user_progress?user_id=eq." + userId + "&select=user_id,payload", {
