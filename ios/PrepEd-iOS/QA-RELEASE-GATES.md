@@ -93,10 +93,10 @@ Read-only inspection of the connected PrepEd Supabase project confirmed:
 The native password policy now matches browser and Edge Function validation: at least 10 JavaScript-compatible UTF-16 code units and no more than 72 UTF-8 bytes. Unicode boundary regression tests are included.
 
 Outstanding server/account gates cannot be safely solved with client-only changes:
-- Multi-device progress merge still uses a non-atomic read/merge/upsert. A server-side transaction/RPC or normalized conflict-safe write model is required. Production schema changes and deployments are outside the current authorization.
-- Accounts use synthetic `users.preped.invalid` addresses, so email password recovery cannot reach the account owner. A verified recovery channel or secure owner-assisted recovery design is required.
-- Account deletion requires a privileged server-side function to revoke sessions and delete Auth/progress records. No such endpoint is deployed.
-- Leaked-password protection is a Supabase Auth project setting, not a repository code change. It remains disabled and requires an authorized settings change.
+- Atomic progress merge, recovery-code issuance/reset, and current-password-confirmed account deletion are implemented in source with PostgreSQL/local Auth integration tests. Their migration and Edge Functions are not deployed to production.
+- Username-only accounts cannot use email reset because their synthetic `users.preped.invalid` addresses are not deliverable. The source branch instead provides single-use 192-bit recovery codes; local Auth lifecycle acceptance is pending.
+- The production project still has only the original `username-register` Edge Function deployed. Production deployment requires explicit approval.
+- Supabase leaked-password protection remains disabled because it is a Pro-plan feature. Registration and recovery use an application-level HIBP range check, which does not clear the native Security Advisor warning.
 
 No production database, Auth settings, Edge Functions, or user records were changed during this audit. Real-account authentication, refresh, cross-device, recovery, and deletion tests remain unperformed because they require controlled test-account credentials and server endpoints.
 
@@ -104,8 +104,8 @@ No production database, Auth settings, Edge Functions, or user records were chan
 
 - Latest-head CI completion and review of all test, compile, and simulator logs.
 - Physical iPhone install, login, study, timed-session, offline, and progress-sync acceptance. No physical device is connected to this environment.
-- Real Supabase account integration, token-refresh testing, password recovery, and account deletion flows.
-- Multi-device progress conflict handling. The current GET/merge/upsert flow is serialized only within one app process; it is not an atomic server-side merge.
+- Complete the pinned Supabase CLI local Auth lifecycle integration job, then obtain controlled staging/real-account acceptance for registration, token refresh, recovery-code rotation/reuse, password reset, account deletion, and cloud-progress cascade.
+- Production atomic synchronization is implemented in source and has passed PostgreSQL concurrency/RLS tests, but the migration and RPC are not deployed to production. Deploy to staging and verify browser/iOS multi-device conflict behavior before production approval.
 - Local account- and certification-scoped active-session recovery is implemented; simulator regression coverage and physical-device acceptance remain required.
 - Full session/exam history is implemented locally and syncs through the browser-compatible examHistory key; real-account and cross-device acceptance remain required.
 - Bookmark state and timestamped add/remove changes now use browser-compatible cloud keys; multi-device conflict behavior still requires real-account acceptance testing.
@@ -114,8 +114,8 @@ No production database, Auth settings, Edge Functions, or user records were chan
 - App icon, launch assets, privacy policy, legal disclosures, and App Store metadata.
 - FNP count reconciliation is documented and confirmed by the complete source inventory: 1,093 unique IDs.
 - Barkley publisher-level source-currentness review, including undated citations and older AAP/AAN/ACOG guidance, plus final 553-question expansion CI/browser regression. The 553-question individual audit ledger is populated, but the expanded source-currentness/release gate is not closed.
-- CCRN's complete 600-question/120-topic clinical, evidence, and reference audit remains incomplete; maintain internal-preview status.
-- CMC independent clinical/reference audit remains separate from structural eligibility and the source metadata label `evidence_based_verified`.
+- CCRN: all 600 question-level review records and six domain phases are complete; the ledger records 740 reference instances across 335 unique URLs. Independent qualified clinical release approval remains outstanding; maintain internal-preview status.
+- CMC: all 1,030 questions have individual dispositions; the reference audit records 1,169 reference instances, 364 normalized URLs, and zero pending currency-review source groups/instances. Independent qualified clinical release approval remains outstanding.
 - FNP's 1,093-question individual audit register records 1,080 approved and 13 corrected dispositions; corrections and evidence are recorded, but source inventory completion is not a substitute for independent clinical release sign-off.
 - CCRN publisher/evidence review and administration-status refresh before any learner release.
 
@@ -145,7 +145,7 @@ On 2026-12-28, AACN's official [Certification Exam Administration FAQ](https://w
 
 ### Remaining unverified gates
 
-No new evidence closes the following gates: production atomic sync migration and client rollout; password recovery and account deletion; enabling leaked-password protection; controlled real-account and multi-device tests; user-selectable System/Light/Dark appearance; full VoiceOver, Dynamic Type, contrast, and iPad audit; physical iPhone acceptance; final icon/launch assets; public privacy/support pages and legal review; and independent clinical review for Barkley, CCRN, and CMC. The source-level documentation and prepared proposals do not count as implementation or acceptance.
+Source implementation now exists for atomic sync, recovery codes, and account deletion, and the PostgreSQL 17 merge/RLS/recovery tests passed on an intermediate head. Remaining gates are: complete local Supabase Auth lifecycle integration; deploy the migration/functions to staging after authorization; controlled staging/real-account and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
 
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The complete 609-URL publisher verification, ACOG-specific currency review, and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The 609-URL publisher audit now has 36 URLs triaged and 573 pending (AAP 19, ACOG 15, AAN 2). ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -229,13 +229,13 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### App Store assets and legal
 
-- Added an original 1024×1024 icon generator and wired the PNG into `xtool.yml`/Swift package resources; current-head generation/build verification is pending.
+- Added an original 1024×1024 icon generator and wired the PNG into `xtool.yml`. CI generated the icon and uploaded it as an artifact; the current-head native build and visual acceptance are pending.
 - Genuine App Store screenshots and final launch-screen visual acceptance remain outstanding.
 - Privacy policy and terms drafts include the new recovery/deletion/HIBP data flows. Legal entity, support contact, retention details, jurisdictional review, and public URLs remain unresolved; neither draft is approved for publication.
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now links all 609 unique URLs to question IDs. Direct recount: 553 questions, 756 reference instances, 718 unique citation strings, and 393 citation instances without a four-digit year. Publisher triage is recorded for 22 URLs (19 AAP, 3 ACOG); 587 URLs remain pending. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now links all 609 unique URLs to question IDs. Direct recount: 553 questions, 756 reference instances, 718 unique citation strings, and 393 citation instances without a four-digit year. Publisher triage is recorded for 36 URLs (19 AAP, 15 ACOG, 2 AAN); 573 URLs remain pending. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 

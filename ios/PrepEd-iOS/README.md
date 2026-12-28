@@ -87,7 +87,7 @@ This remains a structural and selection-feasibility audit, not a complete clinic
 
 See AUTHENTICATION-SYNC-RELEASE-GATES.md for the verified Supabase security audit and server-side account/synchronization blockers.
 
-Outstanding release gates include physical-iPhone acceptance, real-account authentication and cloud-sync testing, multi-device conflict handling, full VoiceOver/dynamic-type testing, App Store assets/privacy/legal metadata. Local active-session recovery is implemented and awaits device acceptance testing. Bookmark sync now uses the browser-compatible bookmark and bookmark-change keys; real-account, multi-device conflict acceptance remains a release test.
+Outstanding release gates include production migration/Edge Function deployment after approval, successful local Auth lifecycle CI, controlled staging/real-account and multi-device acceptance, physical-iPhone acceptance, full VoiceOver/Dynamic Type/contrast/iPad testing, App Store screenshot/launch visual acceptance, public privacy/support URLs, and legal review. Atomic progress merging, recovery codes, and account deletion are implemented in source; the production Supabase project has not been changed. Bookmark sync uses browser-compatible timestamped add/remove keys.
 
 ## Release boundary
 

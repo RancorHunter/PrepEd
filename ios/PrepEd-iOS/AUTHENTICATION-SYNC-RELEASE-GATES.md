@@ -1,50 +1,80 @@
 # Authentication, account security, and synchronization release gates
 
-**Audit date:** 2026-12-27  
+**Audit date:** 2026-12-28  
 **Supabase project:** PrepEd (`ljawmtymhkdqgbkudzmi`)  
-**Scope:** Read-only project configuration, schema, policy, function, and security-advisor inspection.
+**Scope:** read-only inspection of production Supabase plus source-branch implementation and local CI evidence.
 
-## Verified configuration
+## Production configuration — verified
 
-- Project is `ACTIVE_HEALTHY`.
-- `public.user_progress` is the only table in the exposed `public` schema and has RLS enabled.
-- SELECT, INSERT, and UPDATE policies restrict operations to the authenticated row owner using `auth.uid() = user_id`. UPDATE has both `USING` and `WITH CHECK`.
-- The active Edge Function inventory contains only `username-register`, version 2, with JWT verification disabled because the endpoint performs its own request validation and registration throttling.
-- The custom SQL function inventory contains `consume_registration_attempt(p_ip text, p_max_attempts integer, p_window_seconds integer)` (security definer) and `set_user_progress_updated_at()` (security invoker). No progress-merge, password-recovery, or account-deletion function is present.
-- The registration rate-limit tables in the private schema have RLS enabled and no client policies; this intentionally denies client access.
+- Project status: `ACTIVE_HEALTHY`; PostgreSQL 17.
+- `public.user_progress` has RLS enabled and owner-scoped SELECT/INSERT/UPDATE policies based on `auth.uid() = user_id`.
+- The `user_progress.user_id` foreign key cascades on Auth-user deletion.
+- Production migration history contains only:
+  - `20261222225951_prepped_user_progress_rls`
+  - `20261222230011_restrict_progress_table_grants`
+  - `20261225055558_registration_rate_limit`
+- Production Edge Function inventory contains only `username-register` version 2 (`verify_jwt=false`). Production does **not** yet have `merge_user_progress`, `issue-recovery-code`, `recover-account`, or `delete-account`.
+- Supabase Security Advisor reports `auth_leaked_password_protection` as a warning. The native setting is disabled.
+- No production schema, Auth setting, Edge Function, or user record was changed in this work.
 
-## Resolved in the native development branch
+## Source-branch implementation — not production deployed
 
-- Password minimum validation now counts UTF-16 code units, matching JavaScript's string-length semantics.
-- Password maximum validation remains 72 UTF-8 bytes, matching the browser and Edge Function.
-- Tests cover ASCII boundaries, emoji/Unicode behavior, and the UTF-8 byte limit.
-- Progress remains namespaced by user and certification.
+### Atomic multi-device synchronization
 
-## External/server-side blockers
+The development branch now contains `public.merge_user_progress(jsonb)`:
 
-### Multi-device conflict safety
+- It derives the user exclusively from `auth.uid()`; clients cannot supply another user's ID.
+- It inserts the per-user row if absent, then locks that row `FOR UPDATE` before merging. Concurrent device writes serialize within the database transaction.
+- It preserves browser/native-compatible progress keys and merges attempts, bookmarks, timestamped bookmark changes/removal tombstones, exam history, sync metadata, active sessions, and legacy object keys.
+- It enforces a 1 MiB payload limit and uses security-invoker execution with the authenticated role.
+- Browser and native source clients call the RPC instead of treating client-side read/merge/upsert as the final write.
 
-The browser/iOS architecture still performs a client-side read/merge/upsert against one JSONB row per user. Two devices can read the same version, independently merge, and overwrite one another. The current database has no atomic merge RPC or per-record conflict-safe write model.
+PostgreSQL 17 CI tests passed on intermediate commit `e0ae0ded115c2f29699060c12518386a4adab78a` (workflow run [#52212013317](https://github.com/RancorHunter/PrepEd/actions/runs/52212013317), core job). Coverage includes two concurrent writers, attempt deduplication, bookmark tombstones, malformed timestamps, exam history, legacy keys, cross-account RLS isolation, recovery-code one-time use, and Auth-deletion cascades.
 
-A transaction-backed server-side merge operation or normalized append-only records with uniqueness constraints is required. Implementing and deploying it requires a database migration and application deployment. Those production changes are outside the current authorization and were not attempted.
+**Remaining gate:** the migration has not been applied to a staging or production database. Production migration/function deployment and rollout remain blocked pending explicit approval. The new client must not be released against production before the migration and matching Edge Functions are deployed.
 
 ### Password recovery
 
-Accounts are created with synthetic `users.preped.invalid` addresses. A standard email password-reset flow cannot reach the account owner. A verified recovery channel must be designed before implementing recovery. Do not expose an unauthenticated username-to-account lookup or a privileged reset endpoint without appropriate verification and abuse controls.
+The source branch implements a recovery-code model compatible with username-only accounts that have no deliverable email address:
+
+- Registration creates a cryptographically random 192-bit one-time code; only its SHA-256 hash is stored in a private table.
+- Signed-in users can reauthenticate with their current password and rotate the code.
+- Signed-out recovery validates the username/code pair, consumes the code once, applies the password policy and Pwned Passwords screening, changes the password, and revokes sessions.
+- The native and browser clients display the code once and instruct the user to store it safely.
+
+The recovery Edge Functions and database migration are not deployed to production. Local Auth lifecycle integration is in CI but has not yet produced a successful completed run. This is source implementation, not live-account acceptance.
 
 ### Account deletion
 
-No privileged deletion endpoint is deployed. Deletion must be implemented server-side, revoke or invalidate active sessions, delete Auth records, and rely on the `user_progress.user_id` foreign-key cascade for progress cleanup. A client-side attempt to delete an Auth user is not safe or supported. This requires an approved Edge Function deployment and integration testing.
+The source branch implements a JWT-protected `delete-account` Edge Function that:
+1. Resolves the identity from the validated bearer token; it accepts no user ID from the caller.
+2. Reauthenticates the current password.
+3. Revokes global sessions.
+4. Deletes the Auth identity.
+5. Relies on the verified `user_progress.user_id ON DELETE CASCADE` relationship and recovery-code cascade.
+6. Clears account-scoped local state in the clients.
+
+The function is not deployed to production. Local integration coverage is being completed.
 
 ### Leaked-password protection
 
-Supabase's security advisor reports leaked-password protection disabled. This is a project-level Auth setting, not a code change. Enabling it must be done through an authorized project-settings operation and then tested against the current password policy. No project settings were changed during this read-only audit.
+Supabase's built-in leaked-password protection is a Pro-plan feature, not available on Free. Supabase's current documentation confirms this plan restriction. Registration and account recovery in the source branch use a server-side HaveIBeenPwned Pwned Passwords range check as a free-plan mitigation: only the first five SHA-1 hash characters are sent to the range endpoint.
 
-## Verification limits
+This does **not** clear the Supabase Security Advisor warning, does not replace the built-in Auth control, and does not retroactively scan existing passwords. Do not upgrade the project or incur paid charges without approval. See https://supabase.com/docs/guides/auth/password-security.
 
-- The project configuration, table/policies, custom function inventory, deployed Edge Function inventory, and Supabase security findings were inspected directly.
-- No production rows or user account contents were read.
-- No live account credentials were available for real-account registration/login/token-refresh tests.
-- No database schema, RLS policies, Auth settings, Edge Functions, or production data were modified.
+## Controlled account testing
 
-These are genuine external gates, not completed features. They must remain open until the required server-side work and controlled acceptance tests are authorized and completed.
+- A local Supabase Auth integration test now creates randomized synthetic accounts and exercises registration, recovery-code rotation, one-time reset, old-code rejection, refresh-token revocation, current-password reauthentication, account deletion, and progress cascade.
+- PostgreSQL role/RLS tests use two synthetic identities and confirm one account cannot access another account's progress.
+- The integration job initially failed before test execution because GitHub API rate limiting prevented the setup action from resolving the latest Supabase CLI. The workflow now pins Supabase CLI 3.8.0; its rerun is pending.
+- No live production account was created, modified, reset, or deleted. No user credentials were inspected.
+
+## Remaining authorization and acceptance gates
+
+1. Complete the pinned-CLI local Supabase Auth lifecycle job and resolve any test failures.
+2. Obtain explicit approval before applying the migration or deploying Edge Functions to the production Supabase project.
+3. After approval, deploy to an isolated staging environment first and test browser/iOS compatibility, two-device concurrency, account switching, token refresh, recovery, deletion, and RLS.
+4. Obtain controlled real-account acceptance using dedicated test accounts; do not use production users or personal progress.
+5. Re-run Supabase Security Advisor. The leaked-password warning remains until the plan supports and the setting is enabled; the Free-plan application-level check is only a mitigation.
+
+**Current disposition:** source implementation and PostgreSQL integration tests are in place; production deployment, successful local Auth lifecycle integration, live/staging account acceptance, and native leaked-password protection remain open.
