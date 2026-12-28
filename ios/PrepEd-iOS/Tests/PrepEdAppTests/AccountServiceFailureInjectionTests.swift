@@ -94,6 +94,37 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
+    func testSuccessfulAccountSwitchReplacesTheActiveIdentityAndSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            guard request.url?.path == "/auth/v1/token" else {
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+            let body = (try? JSONSerialization.jsonObject(with: request.httpBody ?? Data())) as? [String: String]
+            let email = body?["email"] ?? ""
+            if email.hasPrefix("learner_a@") {
+                return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
+            }
+            if email.hasPrefix("learner_b@") {
+                counters.increment("account-b-sign-in")
+                return (200, Self.authBody(userID: "user-b", username: "learner_b", refreshToken: "refresh-b", expiresIn: 3600))
+            }
+            return (400, Data(#"{"message":"unknown account"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        XCTAssertEqual(service.account?.id, "user-a")
+
+        try await service.signIn(username: "learner_b", password: "test-password")
+        XCTAssertEqual(counters.value("account-b-sign-in"), 1)
+        XCTAssertEqual(service.account?.id, "user-b")
+        XCTAssertEqual(service.account?.username, "learner_b")
+        service.signOut()
+        XCTAssertNil(service.account)
+    }
+
+    @MainActor
     func testFailedAccountSwitchAttemptPreservesExistingSignedInAccount() async throws {
         let counters = RequestCounters()
         AccountStubURLProtocol.handler = { request in
