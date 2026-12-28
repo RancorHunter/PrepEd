@@ -10793,5 +10793,42 @@
       "reviewer": null,
       "disposition": "pending"
     }
-  ]
+  ],
+  "audit_progress": {
+    "audit_date": "2026-12-28",
+    "question_count": 553,
+    "reference_instances": 756,
+    "unique_citation_strings": 718,
+    "unique_source_urls": 609,
+    "citation_instances_without_four_digit_year": 393,
+    "source_urls_with_publisher_triage": 22,
+    "source_urls_still_pending": 587,
+    "triaged_source_counts_by_organization": {
+      "AAP": 19,
+      "ACOG": 3,
+      "AAN": 0
+    },
+    "citation_instances_by_organization": {
+      "AAP": 26,
+      "AAN": 2,
+      "ACOG": 37
+    },
+    "aap_sources_expired_by_five_year_policy": 7,
+    "aap_question_ids_affected_by_expired_sources": [
+      "BARKLEY-0166",
+      "BARKLEY-0167",
+      "BARKLEY-0168",
+      "BARKLEY-0171",
+      "BARKLEY-0215",
+      "BARKLEY-0216",
+      "BARKLEY-0348",
+      "BARKLEY-0438",
+      "BARKLEY-0501"
+    ],
+    "aap_question_ids_held_for_reaffirmation_status": [
+      "BARKLEY-0180"
+    ],
+    "independent_clinical_signoff": "not obtained",
+    "notes": "Publisher triage is not a full 609-URL audit and does not replace qualified clinical review. The 393 no-year figure is a reference-instance count, not a unique-source count."
+  }
 }
