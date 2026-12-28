@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 The automated link scan in run #52215554261 checked 613 URLs: 465 returned HTTP 2xx, 140 were blocked/restricted (401/403/407), four returned 5xx, three had network errors, and one returned 405. Access-restricted results are not classified as dead links. The eight non-2xx/non-restricted cases need targeted follow-up; link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 532 pending URLs and 81 non-pending dispositions, including three current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 528 pending URLs and 85 non-pending dispositions, including seven current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
