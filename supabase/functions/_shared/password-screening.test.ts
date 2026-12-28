@@ -20,7 +20,7 @@ Deno.test("uses only the five-character SHA-1 prefix and detects a compromised p
   const compromised = await isKnownCompromisedPassword("password", fetchMock);
   assert(compromised, "Known compromised password was not detected.");
   assert(requestedUrl === "https://api.pwnedpasswords.com/range/5BAA6", "Unexpected hash-range request URL.");
-  assert(!requestedUrl.includes("password") && !requestedUrl.includes("5BAA61E4"), "Full password/hash was transmitted.");
+  assert(!requestedUrl.includes("5BAA61E4"), "Full SHA-1 hash was transmitted.");
   assert(requestHeaders.get("Add-Padding") === "true", "Pwned Passwords padding header was omitted.");
   assert(requestHeaders.get("User-Agent") === "PrepEd password screening", "Expected service User-Agent was not sent.");
 });
