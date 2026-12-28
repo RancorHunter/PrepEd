@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 619-record source register currently has 481 pending records and 138 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 619-record source register currently has 478 pending records and 141 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -181,7 +181,7 @@ AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exa
 
 ### Current-head verification checkpoint
 
-The latest backend/core verification run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594) passed 77 Swift tests, content inventory, Deno type checks, PostgreSQL 17 concurrency/RLS tests, and local Supabase Auth lifecycle. The latest completed source/content run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the earlier 616-record source register. The current register contains 619 records after adding pertussis treatment, infant nutrition, and pertussis PEP sources; current-head run [#52219573927](https://github.com/RancorHunter/PrepEd/actions/runs/52219573927) is validating the expanded register and two-device API-level sync tests. The native macOS build and iOS Simulator smoke test are not yet complete on the latest content head. No physical iPhone acceptance has been performed.
+The latest backend/core verification run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594) passed 77 Swift tests, content inventory, Deno type checks, PostgreSQL 17 concurrency/RLS tests, and local Supabase Auth lifecycle. The latest completed source/content run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the earlier 616-record source register. The current register contains 619 records after adding pertussis treatment, infant nutrition, pertussis PEP, and current CDC sickle-cell fever/infection sources; run [#52219772231](https://github.com/RancorHunter/PrepEd/actions/runs/52219772231) completed the 619-URL link scan successfully. Core tests and the API-level two-device account integration are still pending in current-head runs. The native macOS build and iOS Simulator smoke test are not yet complete on the latest content head. No physical iPhone acceptance has been performed.
 
 
 ## Release blocker execution update — 2026-12-28
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 764 reference instances and 721 unique citation strings from 553 questions: 614 directly cited URLs plus five supplemental publisher-status records (619 total). It records 481 pending and 138 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 403 year-bearing and 361 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 764 reference instances and 721 unique citation strings from 553 questions: 614 directly cited URLs plus five supplemental publisher-status records (619 total). It records 478 pending and 141 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 403 year-bearing and 361 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 619 records (614 directly cited URLs plus five supplemental); 481 pending and 138 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 619 records (614 directly cited URLs plus five supplemental); 478 pending and 141 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -265,9 +265,9 @@ Three more source records were verified against official publisher resources and
 - BARKLEY-0378: ASRM 2026 *Fertility Evaluation of Infertile Women*; the 12-month threshold for patients younger than 35 is explicitly supported.
 - BARKLEY-0513: National Institute on Aging advance-care-planning resource; advance-directive and health-care-proxy descriptions align, with state-law caveats.
 
-Run #52217632693 completed a scan of the prior 619-record set: 473 HTTP 2xx, 139 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501's current AAO EyeWiki link resolves. The current 619-record set is being scanned in run [#52219573927](https://github.com/RancorHunter/PrepEd/actions/runs/52219573927). Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
+Run [#52219772231](https://github.com/RancorHunter/PrepEd/actions/runs/52219772231) completed the 619-URL link scan: 475 HTTP 2xx, 140 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501's current AAO EyeWiki link resolves. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 481 pending URLs and 138 non-pending dispositions, including 55 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 478 pending URLs and 141 non-pending dispositions, including 58 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -308,10 +308,13 @@ BARKLEY-0325's CDC child/adolescent immunization schedule is also verified curre
 BARKLEY-0517's outdated FY 2026 ICD-10-CM reference was replaced with the official CMS/NCHS FY 2027 guidelines, updated October 1, 2026 and effective through September 30, 2027. The diagnosis-versus-procedure coding concept remains unchanged.
 
 
-The expanded CDC review added currentness dispositions for 23 additional sources and flagged the USPSTF prostate-screening statement for currency watch because an update is in progress. BARKLEY-0517 now cites the FY 2027 CMS/NCHS ICD-10-CM guidelines. The source register currently reconciles 553 questions, 764 references, 721 citation strings, 614 directly cited URLs, and five supplemental records (619 total); 481 remain pending and 138 have non-pending dispositions.
+The expanded CDC review added currentness dispositions for 23 additional sources and flagged the USPSTF prostate-screening statement for currency watch because an update is in progress. BARKLEY-0517 now cites the FY 2027 CMS/NCHS ICD-10-CM guidelines. The source register currently reconciles 553 questions, 764 references, 721 citation strings, 614 directly cited URLs, and five supplemental records (619 total); 478 remain pending and 141 have non-pending dispositions.
 
 
-BARKLEY-0062's clinical pearl now specifies CDC's 21-day postexposure prophylaxis windows for asymptomatic household contacts and high-risk contacts, and cites the current CDC PEP guidance (updated December 2, 2025). The source register now reconciles 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total): 481 pending, 138 non-pending, including 55 current. All citation variants match the active batches.
+BARKLEY-0062's clinical pearl now specifies CDC's 21-day postexposure prophylaxis windows for asymptomatic household contacts and high-risk contacts, and cites the current CDC PEP guidance (updated December 2, 2025). The source register now reconciles 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total): 478 pending, 141 non-pending, including 58 current. All citation variants match the active batches.
 
 
 BARKLEY-0062's pertussis source set includes the CDC postexposure-prophylaxis page updated December 2, 2025 in addition to the PCR and treatment pages. BARKLEY-0409's CDC sickle-cell fever and infection pages are also confirmed current (updated May 14, 2024 and August 7, 2026).
+
+
+BARKLEY-0409's outdated 2014 NHLBI report and generic CDC overview were replaced with direct CDC fever (reviewed May 15, 2024) and infection (updated August 7, 2026) guidance. The question taxonomy and topic mismatches were also corrected for BARKLEY-0306, -0410, -0444, -0451, -0452, -0453, -0455, -0456, -0457, -0458, and -0459. No answer keys were changed in this metadata repair.
