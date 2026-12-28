@@ -63,7 +63,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 
 ## Automated verification status
 
-The latest completed backend/core verification for the current recovery implementation is GitHub Actions run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594), on code commit `564e100e3d14bead0d157f9b2a2a069797e7f394`. It passed **77 Swift tests with zero failures**, content inventory/blueprint checks, Deno Edge Function type checks, PostgreSQL 17 atomic-merge/concurrency/RLS tests, and the local Supabase Auth lifecycle including the recovery-code 4xx-restoration change. The native app build and iOS Simulator smoke-test job in that run is queued; a current-head macOS build and simulator install/launch are not yet verified. The latest content/source-register update now has 618 records; its current-head scan is pending.
+The latest completed backend/core verification for the current recovery implementation is GitHub Actions run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594), on code commit `564e100e3d14bead0d157f9b2a2a069797e7f394`. It passed **77 Swift tests with zero failures**, content inventory/blueprint checks, Deno Edge Function type checks, PostgreSQL 17 atomic-merge/concurrency/RLS tests, and the local Supabase Auth lifecycle including the recovery-code 4xx-restoration change. The native app build and iOS Simulator smoke-test job in that run is queued; a current-head macOS build and simulator install/launch are not yet verified. The latest content/source-register update now has 618 records; run #52219466451 is testing the expanded current-head bank, source register, and two-device account-flow suite.
 
 This release-gate document is refreshed separately from the app code. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
 
@@ -181,7 +181,7 @@ AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exa
 
 ### Current-head verification checkpoint
 
-The latest backend/core verification run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594) passed 77 Swift tests, content inventory, Deno type checks, PostgreSQL 17 concurrency/RLS tests, and local Supabase Auth lifecycle. The latest completed source/content run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the prior 616-record source register. The current source register now contains 618 records after adding the pertussis-treatment and infant-nutrition URLs; its newest scan is pending. The native macOS build and iOS Simulator smoke test are not yet complete on the latest content head. No physical iPhone acceptance has been performed.
+The latest backend/core verification run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594) passed 77 Swift tests, content inventory, Deno type checks, PostgreSQL 17 concurrency/RLS tests, and local Supabase Auth lifecycle. The latest completed source/content run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) scanned the prior 616-record source register. The current source register now contains 618 records after adding the pertussis-treatment and infant-nutrition URLs; current-head run #52219466451 is validating the expanded register and two-device API-level sync tests. The native macOS build and iOS Simulator smoke test are not yet complete on the latest content head. No physical iPhone acceptance has been performed.
 
 
 ## Release blocker execution update — 2026-12-28
@@ -205,7 +205,7 @@ Implemented in source:
 - Account deletion requires a valid JWT and the current password, revokes sessions, deletes the Auth identity, and clears local account-scoped progress. The existing production `user_progress` foreign key was independently checked and is `ON DELETE CASCADE`.
 - `recover-account` is configured as a public Edge Function because recovery-code verification is its authentication factor; `issue-recovery-code` and `delete-account` require JWTs.
 
-A local Supabase Auth lifecycle integration job passed in run #52217253594, creating synthetic accounts, rotating/reusing recovery codes, resetting passwords, verifying reauthentication, deleting the account, and confirming cloud-progress cascade. This is not a production-account test.
+A local Supabase Auth lifecycle integration job passed in run #52217253594, creating synthetic accounts, rotating/reusing recovery codes, resetting passwords, verifying reauthentication, deleting the account, and confirming cloud-progress cascade. The test was then expanded to exercise two independent sessions concurrently merging progress for one account, plus cross-account RLS isolation and deletion-cascade isolation; that expanded current-head run is in progress as #52219466451. This is not a production-account test.
 
 **Not deployed:** the production project currently has only the original `username-register` Edge Function deployed. The recovery, deletion, and atomic-sync migration/functions are source-controlled only. No production accounts were created, changed, or deleted.
 
