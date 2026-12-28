@@ -282,7 +282,7 @@ private final class RequestCounters: @unchecked Sendable {
     }
 }
 
-private final class AccountStubURLProtocol: URLProtocol, @unchecked Sendable {
+private final class AccountStubURLProtocol: URLProtocol {
     nonisolated(unsafe) static var handler: (@Sendable (URLRequest) throws -> (Int, Data))?
 
     override class func canInit(with request: URLRequest) -> Bool { true }
@@ -295,27 +295,31 @@ private final class AccountStubURLProtocol: URLProtocol, @unchecked Sendable {
         }
         // Run injected latency off URLSession's delegate queue so another
         // authentication request can complete while a refresh is suspended.
-        DispatchQueue.global().async { [weak self] in
-            guard let self else { return }
+        let request = self.request
+        let reference = WeakProtocolReference(self)
+        DispatchQueue.global().async {
             do {
-                let (statusCode, data) = try handler(self.request)
+                let (statusCode, data) = try handler(request)
                 guard let response = HTTPURLResponse(
-                    url: self.request.url!,
+                    url: request.url!,
                     statusCode: statusCode,
                     httpVersion: "HTTP/1.1",
                     headerFields: ["Content-Type": "application/json"]
-                ) else {
-                    self.client?.urlProtocol(self, didFailWithError: URLError(.badServerResponse))
-                    return
-                }
-                self.client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
-                self.client?.urlProtocol(self, didLoad: data)
-                self.client?.urlProtocolDidFinishLoading(self)
+                ), let target = reference.value else { return }
+                target.client?.urlProtocol(target, didReceive: response, cacheStoragePolicy: .notAllowed)
+                target.client?.urlProtocol(target, didLoad: data)
+                target.client?.urlProtocolDidFinishLoading(target)
             } catch {
-                self.client?.urlProtocol(self, didFailWithError: error)
+                guard let target = reference.value else { return }
+                target.client?.urlProtocol(target, didFailWithError: error)
             }
         }
     }
 
     override func stopLoading() {}
+}
+
+private final class WeakProtocolReference: @unchecked Sendable {
+    weak var value: AccountStubURLProtocol?
+    init(_ value: AccountStubURLProtocol) { self.value = value }
 }
