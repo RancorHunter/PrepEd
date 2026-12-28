@@ -291,3 +291,6 @@ The latest publisher checks also confirm: USPSTF colorectal screening remains th
 
 
 BARKLEY-0501's failing AAO orbital-cellulitis statement URL was replaced with the current AAO EyeWiki *Orbital Cellulitis* article, reviewed August 12, 2026. The source directly supports the question's orbital warning signs and emergency evaluation; the question content was not changed.
+
+
+BARKLEY-0501's secondary AAP sinusitis reference is the 2013 CPG. It remains listed in the AAP CPG collection and its Key Action Statement 2B supports imaging for suspected orbital complications, but no formal reaffirmation date was located. It is flagged for publisher-currency confirmation under AAP's five-year review policy; the question's AAO orbital-cellulitis reference now points to the current 2026 EyeWiki article.
