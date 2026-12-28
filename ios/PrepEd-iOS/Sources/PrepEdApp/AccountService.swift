@@ -307,8 +307,8 @@ public final class AccountService: ObservableObject {
         guard let auth = storedAuth else { throw AccountError.notSignedIn }
         if auth.expiresAt > Date() { return auth }
 
-        if let refreshInFlight {
-            return try await refreshInFlight.value
+        if let refreshInFlight, let refreshInFlightID {
+            return try await awaitRefresh(refreshInFlight, requestID: refreshInFlightID)
         }
 
         let requestID = UUID()
@@ -318,7 +318,13 @@ public final class AccountService: ObservableObject {
         }
         refreshInFlight = task
         refreshInFlightID = requestID
+        return try await awaitRefresh(task, requestID: requestID)
+    }
 
+    private func awaitRefresh(
+        _ task: Task<StoredAuth, Error>,
+        requestID: UUID
+    ) async throws -> StoredAuth {
         do {
             let refreshed = try await task.value
             if refreshInFlightID == requestID {
