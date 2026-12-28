@@ -23,7 +23,7 @@ private struct AuthResponse: Decodable {
     let user: User
 }
 
-private struct StoredAuth: Codable {
+private struct RegistrationResponse: Decodable {\n    let recoveryCode: String\n}\n\nprivate struct StoredAuth: Codable {
     let accessToken: String
     let refreshToken: String
     let expiresAt: Date
@@ -36,7 +36,7 @@ public final class AccountService: ObservableObject {
 
     @Published public private(set) var account: PrepEdAccount?
     @Published public private(set) var isBusy = false
-    @Published public private(set) var lastError: String?
+    @Published public private(set) var lastError: String?\n    @Published public private(set) var recoveryCode: String?
 
     private let projectURL = URL(string: "https://ljawmtymhkdqgbkudzmi.supabase.co")!
     // Publishable client key only. Never embed a Supabase secret/service-role key in iOS.
@@ -116,7 +116,53 @@ public final class AccountService: ObservableObject {
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Account registration failed.")
         }
+        let registration = try JSONDecoder().decode(RegistrationResponse.self, from: data)
+        recoveryCode = registration.recoveryCode
         try await authenticate(email: normalized + "@users.preped.invalid", password: password)
+    }
+
+    public func clearRecoveryCode() {
+        recoveryCode = nil
+    }
+
+    public func recoverAccount(username: String, recoveryCode: String, newPassword: String) async throws {
+        let normalized = try Self.normalize(username)
+        guard AccountPasswordPolicy.isValid(newPassword) else {
+            throw AccountError.invalidCredentials("Use at least 10 characters and no more than 72 UTF-8 bytes.")
+        }
+        isBusy = true
+        defer { isBusy = false }
+        var request = URLRequest(url: projectURL.appending(path: "functions/v1/recover-account"))
+        request.httpMethod = "POST"
+        request.setValue(publishableKey, forHTTPHeaderField: "apikey")
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONSerialization.data(withJSONObject: [
+            "username": normalized, "recoveryCode": recoveryCode, "newPassword": newPassword
+        ])
+        let (data, response) = try await URLSession.shared.data(for: request)
+        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+            throw Self.serverError(data, fallback: "Account recovery failed.")
+        }
+    }
+
+    public func deleteAccount(currentPassword: String) async throws {
+        let auth = try await validAuth()
+        isBusy = true
+        defer { isBusy = false }
+        var request = URLRequest(url: projectURL.appending(path: "functions/v1/delete-account"))
+        request.httpMethod = "POST"
+        request.setValue(publishableKey, forHTTPHeaderField: "apikey")
+        request.setValue("Bearer " + auth.accessToken, forHTTPHeaderField: "Authorization")
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.httpBody = try JSONSerialization.data(withJSONObject: ["password": currentPassword])
+        let (data, response) = try await URLSession.shared.data(for: request)
+        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+            throw Self.serverError(data, fallback: "Account deletion failed.")
+        }
+        storedAuth = nil
+        account = nil
+        recoveryCode = nil
+        Self.deleteKeychain(service: keychainService)
     }
 
     public func signOut() {
