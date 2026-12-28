@@ -100,11 +100,17 @@ export async function initializeUsernameAuth({
   const recoveryToggle=byId("authRecoveryToggle"),recoveryFields=byId("recoveryFields"),recoverySubmit=byId("recoverySubmit");
   const deleteToggle=byId("deleteAccountToggle"),deleteFields=byId("deleteAccountFields"),deleteConfirm=byId("deleteAccountConfirm");
   const issueRecoveryToggle=byId("issueRecoveryToggle"),issueRecoveryFields=byId("issueRecoveryFields"),issueRecoverySubmit=byId("issueRecoverySubmit");
+  const recoveryCodeNotice=byId("recoveryCodeNotice"),recoveryCodeValue=byId("recoveryCodeValue"),recoveryCodeDismiss=byId("recoveryCodeDismiss");
   const learnerApp=byId("learnerApp"),authGate=byId("authGate"),gateOpen=byId("authGateOpen"),headerControls=byId("learnerHeaderControls");
   const title=byId("authTitle"),description=byId("authDescription");
   let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false,mode="signin";
 
   const setMessage=(value,kind="")=>{if(message){message.textContent=value;message.className=kind;}};
+  const showRecoveryCode=code=>{
+    if(recoveryCodeValue)recoveryCodeValue.textContent=code||"";
+    if(recoveryCodeNotice)recoveryCodeNotice.hidden=!code;
+  };
+  recoveryCodeDismiss?.addEventListener("click",()=>showRecoveryCode(""));
   const legacyAuthFragment=/(?:^|[&#])type=magiclink(?:&|$)/i.test(windowRef.location?.hash||"") || /(?:^|[&#])(?:access_token|refresh_token)=/i.test(windowRef.location?.hash||"");
   if(legacyAuthFragment){
     windowRef.history?.replaceState(null,documentRef.title,windowRef.location.pathname+windowRef.location.search);
@@ -184,6 +190,8 @@ export async function initializeUsernameAuth({
       const payload=await response.json().catch(()=>({}));
       if(!response.ok)throw new Error(payload.error||"Account recovery failed.");
       if(recoveryFields)recoveryFields.hidden=true;
+      if(byId("recoveryCode"))byId("recoveryCode").value="";
+      if(byId("recoveryNewPassword"))byId("recoveryNewPassword").value="";
       if(byId("authFields"))byId("authFields").hidden=false;
       if(submitButton)submitButton.hidden=false;
       if(modeButton)modeButton.hidden=false;
@@ -210,7 +218,9 @@ export async function initializeUsernameAuth({
       const payload=await response.json().catch(()=>({}));
       if(!response.ok)throw new Error(payload.error||"Could not generate a recovery code.");
       if(issueRecoveryFields)issueRecoveryFields.hidden=true;
-      setMessage("ACCOUNT RECOVERY CODE — SAVE THIS NOW: "+payload.recoveryCode+" · It will not be shown again.","good");
+      if(byId("issueRecoveryPassword"))byId("issueRecoveryPassword").value="";
+      showRecoveryCode(payload.recoveryCode);
+      setMessage("Save the one-time recovery code shown above. It will not be shown again.","good");
     }catch(error){setMessage(error.message||"Could not generate a recovery code.","error");}
     finally{issueRecoverySubmit.disabled=false;}
   });
@@ -232,6 +242,7 @@ export async function initializeUsernameAuth({
       const payload=await response.json().catch(()=>({}));
       if(!response.ok)throw new Error(payload.error||"Account deletion failed.");
       await client.auth.signOut();
+      if(byId("deleteAccountPassword"))byId("deleteAccountPassword").value="";
       showUser(null);
       if(deleteFields)deleteFields.hidden=true;
       setMessage("Your account and cloud progress have been deleted.","good");
@@ -319,6 +330,7 @@ export async function initializeUsernameAuth({
         if(!response.ok)throw new Error(payload.error||"Unable to create this account.");
         recoveryCode=payload.recoveryCode||null;
         if(!recoveryCode)throw new Error("Account created, but a recovery code was not returned. Contact PrepEd support before signing out.");
+      showRecoveryCode(recoveryCode);
       }
       const {data,error}=await client.auth.signInWithPassword({email,password});
       if(error)throw error;
@@ -327,7 +339,7 @@ export async function initializeUsernameAuth({
       dialog?.close();
       if(passwordInput)passwordInput.value="";
       setMessage(recoveryCode
-        ? "ACCOUNT RECOVERY CODE — SAVE THIS NOW: "+recoveryCode+" · It will not be shown again."
+        ? "Save the one-time recovery code shown above. It will not be shown again."
         : "Welcome to PrepEd.","good");
       scheduleSync();
     }catch(error){
