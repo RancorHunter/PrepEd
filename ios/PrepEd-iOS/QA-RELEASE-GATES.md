@@ -150,7 +150,7 @@ Source implementation now exists for atomic sync, recovery codes, and account de
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
 
-A direct recount of the 13 source batches on this branch found 553 questions, 756 reference instances, 718 unique citation strings, and 609 unique extracted URLs. Of the 756 reference instances, 393 citation strings contain no four-digit year and 363 do. The 393 figure is a count of citation instances, not unique sources. The previous Barkley audit narrative's 753 reference instances / 715 unique strings is stale and must be reconciled.
+The current machine-readable source register records 553 questions, 761 reference instances, and 613 unique extracted URLs. Earlier figures of 756 reference instances, 718 citation strings, 609 URLs, and 393 yearless citation instances are stale and withdrawn. Distinct citation-string and year-presence counts must be regenerated from the active source batches before being used as release assertions.
 
 Organization text-match counts in the stored citations: AAP 26 instances (10 without a year), AAN 2 (0 without a year), and ACOG 32 (13 without a year). These are not unique-source counts.
 
@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The 609-URL publisher audit now has 36 URLs triaged and 573 pending (AAP 19, ACOG 15, AAN 2). ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The 613-URL source register currently has 535 pending records and 78 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now links all 609 unique URLs to question IDs. Direct recount: 553 questions, 756 reference instances, 718 unique citation strings, and 393 citation instances without a four-digit year. Publisher triage is recorded for 36 URLs (19 AAP, 15 ACOG, 2 AAN); 573 URLs remain pending. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` links 613 unique URLs to question IDs for 553 questions and 761 reference instances. It records 535 pending URLs and 78 non-pending dispositions; the latter are not all fully verified or clinically approved. Citation-year counts from the prior audit narrative are withdrawn pending a fresh recount. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -246,7 +246,7 @@ The source register `data/audits/barkley-publisher-source-register.json` now lin
 
 ## Current release disposition
 
-**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 609-URL publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
+**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 613-URL publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
 
 
 ### Additional Barkley ACOG/AAN publisher checks (2026-12-28)
@@ -255,4 +255,4 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 36/609 URLs have publisher-status triage; 573 remain pending. AAP 19, ACOG 15, AAN 2. The 393 no-year figure remains citation instances, not unique URLs. Full source and claim alignment plus independent clinical signoff remain release blockers.
+Barkley source register: 613 unique URLs; 535 pending and 78 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
