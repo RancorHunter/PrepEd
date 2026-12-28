@@ -110,7 +110,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Reference instances | 768 |
 | Unique citation strings | 725 |
 | Unique URLs | 618 |
-| Citation instances without a four-digit year in the stored text | 361 |
+| Citation instances without a four-digit year in the stored text | 349 |
 | URLs with a non-pending source disposition | 191 |
 | URLs still pending disposition | 432 |
 
@@ -118,19 +118,14 @@ The current register's 191 non-pending records include publisher-currency, claim
 
 ### AAP sources that require replacement or current-status revalidation
 
-AAP states that clinical practice guidelines automatically expire five years after publication unless reaffirmed, revised, or retired. The publisher's five-year review policy also applies to policy statements and clinical reports. The source register records seven AAP references whose five-year date has passed without a reaffirmation located in this triage:
+AAP states that clinical practice guidelines automatically expire five years after publication unless reaffirmed, revised, or retired. The publisher's five-year review policy also applies to policy statements and clinical reports. The active register has two AAP sources requiring a publisher-status follow-up under the five-year review policy:
 
-| Question IDs | Source | Five-year review/expiry point | Disposition |
-|---|---|---:|---|
-| BARKLEY-0166 | 2021 well-appearing febrile-infant CPG | Aug 2026 | Expired unless reaffirmed; also population mismatch |
-| BARKLEY-0167, BARKLEY-0168 | 2013 acute otitis media CPG | Mar 2018 | Expired unless reaffirmed |
-| BARKLEY-0171 | 2014 bronchiolitis CPG | Nov 2019 | Expired unless reaffirmed |
-| BARKLEY-0215, BARKLEY-0216 | 2019 ADHD CPG | Oct 2024 | Expired unless reaffirmed |
-| BARKLEY-0348 | 2021 sudden-death-in-the-young policy statement | 2026 | Five-year review due; no reaffirmation located |
-| BARKLEY-0438 | 2011 simple febrile seizure CPG | Feb 2016 | Expired unless reaffirmed |
-| BARKLEY-0501 | 2013 acute bacterial sinusitis CPG | Jul 2018 | Expired unless reaffirmed |
+| Question IDs | Source | Publisher status | Disposition |
+|---|---|---|---|
+| BARKLEY-0180 | 2016 developmental dysplasia of the hip CPG, reaffirmed June 2021 | Five-year review point elapsed June 2026; no newer reaffirmation located | Hold pending current AAP status confirmation |
+| BARKLEY-0501 | 2013 acute bacterial sinusitis CPG | Still listed in AAP CPG collection, but no formal reaffirmation date or newer replacement located | Currency review required; retain only with explicit status caveat and claim review |
 
-**BARKLEY-0166 remains a priority defect:** the 2021 guideline is explicitly limited to well-appearing infants aged 8–60 days and excludes moderately/severely ill infants; the question describes a sleepy, poorly feeding infant. The cited guideline is not direct support for that presentation, independently of its five-year status. Replace the citation with current guidance specifically addressing ill-appearing febrile neonates and obtain pediatric clinician review.
+**BARKLEY-0166 remains a priority clinical defect:** the 2021 AAP febrile-infant guideline is limited to well-appearing infants aged 8–60 days and excludes moderately or severely ill infants; the question describes a sleepy, poorly feeding infant. The AAP listing was checked in 2026, but its population scope does not support the question. Replace the citation with current guidance specifically addressing ill-appearing febrile neonates and obtain pediatric clinician review.
 
 **BARKLEY-0180 is held:** the AAP developmental-dysplasia-of-the-hip report was last recorded as reaffirmed June 2021. Its next five-year review point was June 2026; a newer reaffirmation was not located. Do not describe it as current until AAP status is confirmed.
 
