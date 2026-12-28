@@ -48,15 +48,29 @@ assert.notEqual(rotatedSession.refresh_token, createdSession.refresh_token, "Ref
 // configured refresh-token reuse grace interval. Waiting after fetch cannot
 // change the already-captured response.
 await new Promise(resolve => setTimeout(resolve, 11_000));
+// Supabase intentionally permits replay of the immediate parent token and
+// returns the active child. Advance one more generation so the original token
+// is no longer the active token's parent, then verify stale-token reuse revokes
+// the session after the documented reuse interval.
+await new Promise(resolve => setTimeout(resolve, 11_000));
+const secondRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
+  method: "POST", headers, body: JSON.stringify({ refresh_token: rotatedSession.refresh_token })
+});
+assert.equal(secondRefresh.status, 200, "Second refresh-token rotation failed: " + await secondRefresh.clone().text());
+const newestSession = await secondRefresh.json();
+assert.notEqual(newestSession.refresh_token, rotatedSession.refresh_token, "Second refresh token was not rotated.");
 const reusedRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
   method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
 });
-assert.notEqual(reusedRefresh.status, 200, "The consumed refresh token remained reusable after the configured reuse interval.");
+assert.notEqual(reusedRefresh.status, 200, "A superseded refresh token remained reusable after the configured reuse interval.");
 
-const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, rotatedSession.access_token);
+// A stale-token replay terminates that session by design. Sign in again before
+// continuing the recovery and progress acceptance checks.
+const recoverySession = await signIn(username, initialPassword);
+const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, recoverySession.access_token);
 assert.equal(issue.response.status, 200, "Recovery-code issuance failed: " + (issue.payload.error || issue.response.status));
 const preservedSession = await fetch(base + "/auth/v1/user", {
-  headers: { ...headers, Authorization: "Bearer " + rotatedSession.access_token }
+  headers: { ...headers, Authorization: "Bearer " + recoverySession.access_token }
 });
 assert.equal(preservedSession.status, 200, "Issuing a recovery code revoked the user's existing device session.");
 const currentRecoveryCode = issue.payload.recoveryCode;
@@ -74,7 +88,7 @@ const reset = await request("/functions/v1/recover-account", {
 assert.equal(reset.response.status, 200, "Password recovery failed: " + (reset.payload.error || reset.response.status));
 
 const staleRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
-  method: "POST", headers, body: JSON.stringify({ refresh_token: rotatedSession.refresh_token })
+  method: "POST", headers, body: JSON.stringify({ refresh_token: recoverySession.refresh_token })
 });
 assert.notEqual(staleRefresh.status, 200, "Password recovery did not revoke the prior session refresh token.");
 
