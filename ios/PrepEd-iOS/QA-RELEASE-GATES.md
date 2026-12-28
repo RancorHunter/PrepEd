@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 619-record source register currently has 474 pending records and 142 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 619-record source register currently has 474 pending records and 145 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -324,3 +324,6 @@ The 619-record URL scan is now complete. All five automated network-error URLs a
 
 
 BARKLEY-0416's RMSF topic, subject classification, and exam mapping now correctly identify an infectious-disease question rather than neurology; both CDC sources were verified current (November 18 and 19, 2026). BARKLEY-0471's truncated topic/subtopic label was repaired. The CDC adult RSV vaccine page (February 24, 2026) is verified current for both BARKLEY-0471 and BARKLEY-0551. The register now records 619 sources: 474 pending, 145 non-pending, including 62 current.
+
+
+Additional topic-label repairs were applied to BARKLEY-0135, -0345, -0422, -0425, -0432, -0435, -0443, -0449, -0473, -0476, -0479, and -0495 to replace truncated stems-as-titles with concise clinical topics. No answer keys, stems, or references changed.
