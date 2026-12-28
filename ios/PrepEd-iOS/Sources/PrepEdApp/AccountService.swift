@@ -64,8 +64,8 @@ public final class AccountService: ObservableObject {
     // Internal dependency injection keeps production defaults unchanged while
     // allowing deterministic URLProtocol failure-injection tests on Apple platforms.
     init(
-        projectURL: URL = URL(string: "https://ljawmtymhkdqgbkudzmi.supabase.co")!,
-        publishableKey: String = "sb_publishable_j3MOq-JBIIYbl0z3ma_2Lw__bVXG6bh",
+        projectURL: URL = URL(string: ProcessInfo.processInfo.environment["PREPED_SUPABASE_URL"] ?? "https://ljawmtymhkdqgbkudzmi.supabase.co")!,
+        publishableKey: String = ProcessInfo.processInfo.environment["PREPED_SUPABASE_PUBLISHABLE_KEY"] ?? "sb_publishable_j3MOq-JBIIYbl0z3ma_2Lw__bVXG6bh",
         session: URLSession = .shared,
         keychainService: String = "com.preped.ios.account"
     ) {
