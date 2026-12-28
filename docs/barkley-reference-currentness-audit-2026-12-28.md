@@ -449,3 +449,20 @@ The 631-URL scan completed with **485 HTTP 2xx, 142 access-restricted (401/403/4
 After the five AAOS source-status updates, the reconciled source register has **631 records (626 directly cited URLs plus five supplemental records)**. Current dispositions: **190 current; 19 currency-review-required; 58 claim-alignment-review-required; 21 current-source/claim-alignment-review-required; two access-restricted; one publisher-status hold; one partial-claim/full-text review; one full-recommendation review; two primary-authority replacements; and 336 pending**. This is 295 non-pending records, but those dispositions do not constitute clinical approval.
 
 The latest completed 631-URL scan is [run #52239050482](https://github.com/RancorHunter/PrepEd/actions/runs/52239050482): **485 HTTP 2xx, 142 access-restricted, three network errors, zero HTTP 5xx, and one HTTP 405**. NCEA and both ASRM pages were independently confirmed live by publisher search despite scanner network errors. The NIA canonical page is confirmed current by NIA's publisher search result but returns human-verification HTTP 405 to automated requests. The USPSTF prostate-screening URL now resolves. The URL set is unchanged by subsequent disposition-only register updates.
+
+
+## Superseding urology and source-inventory checkpoint — 2026-12-28
+
+The active bank and source register now reconcile to **553 questions, 766 reference instances, 721 unique citation strings, 628 directly cited unique URLs, and five supplemental publisher-status records (633 total)**. All citation variants and per-source reference counts match the active 13 batches exactly; there are no missing/extra citation variants or duplicate URLs.
+
+Current dispositions: **190 current; 20 currency-review-required; 58 claim-alignment-review-required; 29 current-source/claim-alignment-review-required; two access-restricted; one publisher-status hold; one partial-claim/full-text review; one full-recommendation review; two primary-authority replacements; and 329 pending**. This represents 304 non-pending records, not clinical approval. Direct URL subset: 301 triaged and 327 pending; two supplemental records are also pending.
+
+Urology corrections completed:
+- BARKLEY-0120 now cites the AUA 2026 Surgical Management of Kidney and Ureteral Stones guideline and the EAU 2026 Urolithiasis guideline. The EAU 2026 guideline explicitly offers alpha-blockers as an option for distal ureteral stones 5–10 mm.
+- BARKLEY-0121 now cites the AUA/SUFU Microhematuria Guideline amended in 2025, which treats gross hematuria as a high-risk feature and supports cystoscopy plus axial upper-tract imaging for high-risk evaluation.
+- BARKLEY-0122 now cites the AUA 2026 three-part BPH guideline, Part II (medical management), replacing the superseded 2023 edition.
+- BARKLEY-0125 and BARKLEY-0126 now correctly cite the EAU 2026 Paediatric Urology Acute Scrotum chapter rather than misattributing an AUA PDF as EAU guidance. The AUA Acute Scrotum curriculum is retained but placed on currency review because its revision date was not confirmed.
+- BARKLEY-0181, BARKLEY-0284/0285, and BARKLEY-0371 now record AUA publisher status: cryptorchidism validity confirmed 2025; SUI guideline amended 2023; testicular-cancer guideline amended 2023.
+- BARKLEY-0371's topic and exam mapping were corrected from ENT to renal-genitourinary/testicular mass.
+
+The previous completed 631-URL scan remains 485 HTTP 2xx, 142 access-restricted, three network errors, zero HTTP 5xx, and one HTTP 405. A new scan covering all 633 source records is queued in [run #52239601573](https://github.com/RancorHunter/PrepEd/actions/runs/52239601573); its artifact will supersede the 631-URL totals. Link reachability and publisher-currentness do not constitute qualified independent clinical approval.
