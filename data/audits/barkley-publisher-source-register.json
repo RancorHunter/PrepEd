@@ -15,7 +15,10 @@
     "needs_clinical_review": "Publisher source found but clinical claim alignment needs qualified review.",
     "expired_by_five_year_policy_unless_reaffirmed": "Publisher policy states automatic expiration after five years unless reaffirmed, revised, or retired; current reaffirmation not found in this triage.",
     "current_reaffirmed": "Publisher explicitly records a reaffirmation; question-specific claim alignment remains a separate review.",
-    "reaffirmation_due_status_unconfirmed": "Last publisher reaffirmation is at or beyond the next five-year review point; current status not confirmed."
+    "reaffirmation_due_status_unconfirmed": "Last publisher reaffirmation is at or beyond the next five-year review point; current status not confirmed.",
+    "current_2025_acog_focused_update": "ACOG focused practice update published in 2025; only the updated topic/claim is supported, not every claim in the underlying older bulletin.",
+    "current_2026_acog_clinical_practice_update": "ACOG clinical practice update published in 2026; check the exact recommendation and any full-text qualifiers against the question.",
+    "current_2026_acog_clinical_practice_guideline": "ACOG clinical practice guideline published in 2026; claim alignment remains question-specific."
   },
   "sources": [
     {
@@ -3960,11 +3963,16 @@
         "ACOG"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_2025_acog_focused_update",
+      "publication_or_update_date": "2025-12-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "current_source_partial_claim_support_full_text_review_required",
+      "publisher_evidence_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/41100865/",
+        "https://www.cdc.gov/std/treatment-guidelines/BV.htm"
+      ],
+      "publisher_notes": "PubMed publisher record confirms an ACOG Clinical Practice Update published December 2025, a focused update to Practice Bulletin 215 on vaginitis. It provides new guidance on sexual-partner therapy for BV recurrence. It does not replace CDC guidance for standard first-line metronidazole treatment; the question's partner-therapy pearl needs full-text ACOG recommendation verification and qualified clinician review."
     },
     {
       "url": "https://pubmed.ncbi.nlm.nih.gov/41990335/",
@@ -3979,11 +3987,16 @@
         "ACOG"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_2026_acog_clinical_practice_update",
+      "publication_or_update_date": "2026-07-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "current_source_full_recommendation_review_required",
+      "publisher_evidence_urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/41990335/",
+        "https://pubmed.ncbi.nlm.nih.gov/42677969/"
+      ],
+      "publisher_notes": "PubMed publisher record confirms ACOG's July 2026 Clinical Practice Update revising prior guidance on transvaginal ultrasonography for postmenopausal bleeding. A September 2026 perspective describes combined TVUS and endometrial sampling for most patients. The question's main direction to evaluate promptly is supported, but exact low-risk exceptions and wording require review of the full ACOG update and qualified clinician signoff."
     },
     {
       "url": "https://pubmed.ncbi.nlm.nih.gov/42843217/",
@@ -5388,11 +5401,16 @@
         "ACOG"
       ],
       "stored_citation_has_year": true,
-      "publisher_status": "not_verified",
-      "publication_or_update_date": null,
-      "checked_at": null,
-      "reviewer": null,
-      "disposition": "pending"
+      "publisher_status": "current_2026_acog_clinical_practice_guideline",
+      "publication_or_update_date": "2026-03-01",
+      "checked_at": "2026-12-28",
+      "reviewer": "Automated publisher-source triage; not independent clinical review",
+      "disposition": "current_source_claim_alignment_review_required",
+      "publisher_evidence_urls": [
+        "https://www.acog.org/clinical/clinical-guidance/clinical-practice-guideline/articles/2026/03/diagnosis-of-endometriosis",
+        "https://pubmed.ncbi.nlm.nih.gov/41712950/"
+      ],
+      "publisher_notes": "ACOG Clinical Practice Guideline No. 11 was published March 2026. The guideline's stated purpose is evidence-based evaluation and diagnosis of endometriosis in reproductive-aged adults and adolescents. It is current primary guidance for the question's recognition objective; treatment recommendations still require separate claim review."
     },
     {
       "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2012/02/intimate-partner-violence",
