@@ -18,6 +18,7 @@ on:
       - "docs/**"
       - "scripts/test-atomic-progress-sync.sh"
       - "scripts/test-supabase-account-flows.mjs"
+      - "scripts/test-staging-account-acceptance.mjs"
       - ".github/workflows/ios-core.yml"
   pull_request:
     paths:
