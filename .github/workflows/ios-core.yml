@@ -65,8 +65,23 @@ jobs:
           swift-version: "6.2.1"
       - name: Report Swift toolchain
         run: swift --version
-      - name: Validate package manifest
-        run: swift package dump-package
+      - name: Validate portable and xtool package manifests
+        run: |
+          swift package dump-package > /tmp/preped-core-package.json
+          PREPED_XTOOL_BUILD=1 swift package dump-package > /tmp/preped-xtool-package.json
+          python3 - <<'PY'
+          import json
+          with open("/tmp/preped-core-package.json", encoding="utf-8") as stream:
+              core = json.load(stream)
+          with open("/tmp/preped-xtool-package.json", encoding="utf-8") as stream:
+              xtool = json.load(stream)
+          core_products = {item["name"] for item in core["products"]}
+          xtool_products = {item["name"] for item in xtool["products"]}
+          xtool_targets = {item["name"] for item in xtool["targets"]}
+          assert "PrepEdApp" not in core_products, "Linux core-test manifest must not compile Apple app frameworks."
+          assert "PrepEdApp" in xtool_products and "PrepEdApp" in xtool_targets, "xtool mode must expose the native app product and target."
+          print("Portable Linux core manifest and Linux/WSL xtool app manifest validated.")
+          PY
       - name: Audit complete source-bank inventory and mappings
         run: python3 scripts/content_inventory.py
       - name: Check browser authentication module syntax
