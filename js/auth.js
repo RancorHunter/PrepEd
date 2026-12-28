@@ -97,6 +97,8 @@ export async function initializeUsernameAuth({
   const message=byId("authMessage"),submitButton=byId("authSubmit"),modeButton=byId("authModeToggle");
   const signedControls=byId("signedInControls"),signedUsername=byId("signedInUsername");
   const closeButton=byId("authClose"),signOutButton=byId("signOut");
+  const recoveryToggle=byId("authRecoveryToggle"),recoveryFields=byId("recoveryFields"),recoverySubmit=byId("recoverySubmit");
+  const deleteToggle=byId("deleteAccountToggle"),deleteFields=byId("deleteAccountFields"),deleteConfirm=byId("deleteAccountConfirm");
   const learnerApp=byId("learnerApp"),authGate=byId("authGate"),gateOpen=byId("authGateOpen"),headerControls=byId("learnerHeaderControls");
   const title=byId("authTitle"),description=byId("authDescription");
   let client=null,user=null,syncTimer=null,syncInFlight=false,syncPending=false,mode="signin";
@@ -118,6 +120,9 @@ export async function initializeUsernameAuth({
     if(submitButton)submitButton.textContent=mode==="signup"?"Create account":"Sign in";
     if(modeButton)modeButton.textContent=mode==="signup"?"Already have an account? Sign in":"New to PrepEd? Create an account";
     if(passwordInput)passwordInput.autocomplete=mode==="signup"?"new-password":"current-password";
+    if(recoveryToggle)recoveryToggle.hidden=mode!=="signin";
+    if(recoveryFields)recoveryFields.hidden=true;
+    if(byId("authFields"))byId("authFields").hidden=Boolean(user);
     setMessage("");
   };
   const showUser=nextUser=>{
@@ -152,6 +157,63 @@ export async function initializeUsernameAuth({
   const {createClient}=createClientRef?{createClient:createClientRef}:await import("https://esm.sh/@supabase/supabase-js@2.89.0");
   client=createClient(config.url,config.publishableKey,{
     auth:{autoRefreshToken:true,persistSession:true,detectSessionInUrl:false,flowType:"pkce"}
+  });
+
+  recoveryToggle?.addEventListener("click",()=>{
+    const opening=recoveryFields?.hidden??true;
+    if(recoveryFields)recoveryFields.hidden=!opening;
+    if(byId("authFields"))byId("authFields").hidden=opening;
+    if(submitButton)submitButton.hidden=opening;
+    if(modeButton)modeButton.hidden=opening;
+    setMessage("");
+  });
+  recoverySubmit?.addEventListener("click",async()=>{
+    const username=byId("recoveryUsername")?.value||"";
+    const recoveryCode=byId("recoveryCode")?.value||"";
+    const newPassword=byId("recoveryNewPassword")?.value||"";
+    if(newPassword.length<10||new TextEncoder().encode(newPassword).length>72){
+      setMessage("Use at least 10 characters and no more than 72 UTF-8 bytes.","error");return;
+    }
+    recoverySubmit.disabled=true;
+    try{
+      const response=await fetchRef(config.url+"/functions/v1/recover-account",{
+        method:"POST",headers:{"Content-Type":"application/json","apikey":config.publishableKey},
+        body:JSON.stringify({username,recoveryCode,newPassword})
+      });
+      const payload=await response.json().catch(()=>({}));
+      if(!response.ok)throw new Error(payload.error||"Account recovery failed.");
+      if(recoveryFields)recoveryFields.hidden=true;
+      if(byId("authFields"))byId("authFields").hidden=false;
+      if(submitButton)submitButton.hidden=false;
+      if(modeButton)modeButton.hidden=false;
+      if(recoveryToggle)recoveryToggle.hidden=false;
+      setMessage("Password reset. Sign in with your new password.","good");
+    }catch(error){setMessage(error.message||"Account recovery failed.","error");}
+    finally{recoverySubmit.disabled=false;}
+  });
+  deleteToggle?.addEventListener("click",()=>{
+    if(deleteFields)deleteFields.hidden=!(deleteFields.hidden??true);
+  });
+  deleteConfirm?.addEventListener("click",async()=>{
+    const password=byId("deleteAccountPassword")?.value||"";
+    if(!password){setMessage("Enter your current password to confirm account deletion.","error");return;}
+    deleteConfirm.disabled=true;
+    try{
+      const {data:sessionData,error:sessionError}=await client.auth.getSession();
+      if(sessionError||!sessionData.session)throw new Error("Sign in again to delete your account.");
+      const response=await fetchRef(config.url+"/functions/v1/delete-account",{
+        method:"POST",
+        headers:{"Content-Type":"application/json","apikey":config.publishableKey,"Authorization":"Bearer "+sessionData.session.access_token},
+        body:JSON.stringify({password})
+      });
+      const payload=await response.json().catch(()=>({}));
+      if(!response.ok)throw new Error(payload.error||"Account deletion failed.");
+      await client.auth.signOut();
+      showUser(null);
+      if(deleteFields)deleteFields.hidden=true;
+      setMessage("Your account and cloud progress have been deleted.","good");
+    }catch(error){setMessage(error.message||"Account deletion failed.","error");}
+    finally{deleteConfirm.disabled=false;}
   });
 
   async function syncProgress(){
@@ -223,6 +285,7 @@ export async function initializeUsernameAuth({
     setMessage(mode==="signup"?"Creating your account…":"Signing in…");
     try{
       const email=usernameToAuthEmail(username);
+      let recoveryCode=null;
       if(mode==="signup"){
         const response=await fetchRef(config.url+"/functions/v1/username-register",{
           method:"POST",
@@ -231,6 +294,8 @@ export async function initializeUsernameAuth({
         });
         const payload=await response.json().catch(()=>({}));
         if(!response.ok)throw new Error(payload.error||"Unable to create this account.");
+        recoveryCode=payload.recoveryCode||null;
+        if(!recoveryCode)throw new Error("Account created, but a recovery code was not returned. Contact PrepEd support before signing out.");
       }
       const {data,error}=await client.auth.signInWithPassword({email,password});
       if(error)throw error;
@@ -238,7 +303,9 @@ export async function initializeUsernameAuth({
       showUser(data.user);
       dialog?.close();
       if(passwordInput)passwordInput.value="";
-      setMessage("Welcome to PrepEd.","good");
+      setMessage(recoveryCode
+        ? "ACCOUNT RECOVERY CODE — SAVE THIS NOW: "+recoveryCode+" · It will not be shown again."
+        : "Welcome to PrepEd.","good");
       scheduleSync();
     }catch(error){
       setMessage(error.message||"Unable to authenticate. Check your username and password.","error");
