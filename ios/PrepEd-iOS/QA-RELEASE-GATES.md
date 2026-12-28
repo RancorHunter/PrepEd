@@ -150,7 +150,7 @@ Source implementation now exists for atomic sync, recovery codes, and account de
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
 
-The current machine-readable source register records 553 questions, 761 reference instances, and 613 unique extracted URLs. Earlier figures of 756 reference instances, 718 citation strings, 609 URLs, and 393 yearless citation instances are stale and withdrawn. Distinct citation-string and year-presence counts must be regenerated from the active source batches before being used as release assertions.
+The current machine-readable source register records 553 questions, 761 reference instances, and 613 unique extracted URLs. The active source-batch recount confirms 718 unique citation strings, 380 citation instances with a four-digit year, and 381 without one. The canonical publisher register contains 613 normalized URL records; a simple raw-text URL regex finds 610 tokens because parenthesized DOI forms and truncated source strings require normalization. The prior 393 yearless count is stale.
 
 Organization text-match counts in the stored citations: AAP 26 instances (10 without a year), AAN 2 (0 without a year), and ACOG 32 (13 without a year). These are not unique-source counts.
 
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` links 613 unique URLs to question IDs for 553 questions and 761 reference instances. It records 535 pending URLs and 78 non-pending dispositions; the latter are not all fully verified or clinically approved. Citation-year counts from the prior audit narrative are withdrawn pending a fresh recount. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` links 613 unique URLs to question IDs for 553 questions and 761 reference instances. It records 535 pending URLs and 78 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 718 unique citation strings, 380 year-bearing reference instances, and 381 without a four-digit year; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
