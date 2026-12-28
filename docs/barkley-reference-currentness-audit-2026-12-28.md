@@ -466,3 +466,8 @@ Urology corrections completed:
 - BARKLEY-0371's topic and exam mapping were corrected from ENT to renal-genitourinary/testicular mass.
 
 The previous completed 631-URL scan remains 485 HTTP 2xx, 142 access-restricted, three network errors, zero HTTP 5xx, and one HTTP 405. A new scan covering all 633 source records is queued in [run #52239601573](https://github.com/RancorHunter/PrepEd/actions/runs/52239601573); its artifact will supersede the 631-URL totals. Link reachability and publisher-currentness do not constitute qualified independent clinical approval.
+
+
+## Completed 633-URL link scan — 2026-12-28
+
+The completed link scan in [run #52239601573](https://github.com/RancorHunter/PrepEd/actions/runs/52239601573) checked all **633 source URLs** and reported **487 HTTP 2xx, 142 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405**. The network-error URLs were NCEA and the two ASRM pages; official publisher search independently confirms all three are live. The NIA canonical advance-care-planning page is also confirmed by the publisher's search listing but returns HTTP 405 human-verification to automated requests. The USPSTF prostate-screening URL resolves. These transport outcomes do not mean a source is dead. This scan supersedes the earlier 631-URL scan.
