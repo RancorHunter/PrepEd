@@ -76,7 +76,14 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 
         let service = makeService()
         try await service.signIn(username: "learner_a", password: "test-password")
-        let staleRequest = Task { try await service.fetchProgressState() }
+        let staleRequest = Task { @MainActor in
+            do {
+                _ = try await service.fetchProgressState()
+                _ = counters.increment("stale-success")
+            } catch {
+                _ = counters.increment("stale-failure")
+            }
+        }
 
         for _ in 0..<50 where counters.value("refresh") == 0 {
             try await Task.sleep(for: .milliseconds(10))
@@ -84,12 +91,9 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         XCTAssertEqual(counters.value("refresh"), 1)
 
         try await service.signIn(username: "learner_b", password: "test-password")
-        do {
-            _ = try await staleRequest.value
-            XCTFail("A refresh from the previous account must not succeed after account replacement.")
-        } catch {
-            // The old request is intentionally rejected after the auth generation changes.
-        }
+        await staleRequest.value
+        XCTAssertEqual(counters.value("stale-success"), 0)
+        XCTAssertEqual(counters.value("stale-failure"), 1)
         XCTAssertEqual(service.account?.id, "user-b")
         service.signOut()
     }
@@ -117,19 +121,23 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 
         let service = makeService()
         try await service.signIn(username: "learner_a", password: "test-password")
-        let staleRequest = Task { try await service.fetchProgressState() }
+        let staleRequest = Task { @MainActor in
+            do {
+                _ = try await service.fetchProgressState()
+                _ = counters.increment("stale-success")
+            } catch {
+                _ = counters.increment("stale-failure")
+            }
+        }
         for _ in 0..<50 where counters.value("refresh") == 0 {
             try await Task.sleep(for: .milliseconds(10))
         }
         XCTAssertEqual(counters.value("refresh"), 1)
 
         service.signOut()
-        do {
-            _ = try await staleRequest.value
-            XCTFail("A refresh that completes after sign-out must be rejected.")
-        } catch {
-            // Expected: sign-out invalidates the auth generation.
-        }
+        await staleRequest.value
+        XCTAssertEqual(counters.value("stale-success"), 0)
+        XCTAssertEqual(counters.value("stale-failure"), 1)
         XCTAssertNil(service.account)
     }
 
