@@ -111,8 +111,8 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Unique citation strings | 718 |
 | Unique URLs | 609 |
 | Citation instances without a four-digit year in the stored text | 381 |
-| URLs with a non-pending source disposition | 78 |
-| URLs still pending disposition | 535 |
+| URLs with a non-pending source disposition | 91 |
+| URLs still pending disposition | 525 |
 
 The current register's 91 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 525 records are pending. These status counts are source-register records, not a claim that all 91 have passed clinical claim review.
 
@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 616 URLs: 525 pending and 91 with non-pending dispositions. The non-pending statuses are: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 616 URLs: 525 pending and 91 with non-pending dispositions. The non-pending statuses are: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -270,4 +270,4 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 3 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 525 pending.
+Current source dispositions: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 525 pending.
