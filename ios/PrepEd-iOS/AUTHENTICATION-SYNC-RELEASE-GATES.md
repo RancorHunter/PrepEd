@@ -71,7 +71,7 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 
 ## Remaining authorization and acceptance gates
 
-1. Complete the pinned-CLI local Supabase Auth lifecycle job and resolve any test failures.
+1. Obtain explicit authorization for isolated staging deployment and failure-injection tests; the pinned-CLI local Auth lifecycle has passed.
 2. Obtain explicit approval before applying the migration or deploying Edge Functions to the production Supabase project.
 3. After approval, deploy to an isolated staging environment first and test browser/iOS compatibility, two-device concurrency, account switching, token refresh, recovery, deletion, and RLS.
 4. Obtain controlled real-account acceptance using dedicated test accounts; do not use production users or personal progress.
