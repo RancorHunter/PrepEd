@@ -171,3 +171,18 @@ Audit basis: production-source branch snapshot `Unified-PrepEd-release` at `2a20
 5. Repeat hosted web acceptance after any future application changes; the current production-source head has a successful CI-hosted smoke, but this audit did not make a new deployment.
 
 No question records, answer keys, references, mappings, review-status values, production refs, `main`, `feat/fnp-question-bank-foundation`, `rea`, or `xtool` were modified by this audit.
+
+
+### Exact CI audit results on the production-source head
+
+The full validation log for run 51826145246 was inspected, not inferred from its green badge:
+
+- Unit tests: **176 passed, 0 failed**.
+- FNP overlap screen: **1,093 questions; 0 exact-duplicate groups; 1 similarity candidate; that candidate is manually dispositioned as distinct; 0 unresolved**.
+- CMC overlap screen: **1,030 questions; 0 exact-stem pairs; 13 similarity candidates; all 13 manually dispositioned as distinct; 0 unresolved; 0 unmatched manual-review entries**.
+- Real-browser checks explicitly loaded and answered questions for AANPCB FNP-C, ANCC FNP-BC, CMC, and Barkley Prep. Hosted preview smoke also passed for all four and mobile layout.
+- Accessibility logs report zero violations for the unauthenticated account gate, authenticated learner home, active question view, mobile active question view, session results, and subject detail.
+- Production-targeted accessibility and production-hosted browser acceptance steps both completed successfully in the same run.
+- The FNP reference audit reconciled to every reference in the 1,093-question bank. The current CMC reference-audit record reports 1,167 reference instances across 1,030 questions, 364 normalized URL groups, and zero pending currency-review groups/instances/source records.
+
+These are CI results on `2a20d4f35d9a7208057b4262e7f86d3387004624`; they do not certify independent clinician approval or resolve any human clinical decisions.
