@@ -92,6 +92,8 @@ jobs:
         uses: actions/checkout@v7
       - name: Report Apple-platform Swift toolchain
         run: swift --version
+      - name: Generate original 1024px app icon asset
+        run: swift scripts/generate-app-icon.swift
       - name: Build native app target for macOS compile validation
         run: swift build --target PrepEdApp
       - name: Build and launch the native app with xtool on iOS Simulator

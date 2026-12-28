@@ -13,7 +13,7 @@ var targets: [Target] = [
 // portable core and its tests buildable on Linux without compiling the app UI.
 #if !os(Linux)
 products.append(.library(name: "PrepEdApp", targets: ["PrepEdApp"]))
-targets.append(.target(name: "PrepEdApp", dependencies: ["PrepEdCore"]))
+targets.append(.target(name: "PrepEdApp", dependencies: ["PrepEdCore"], resources: [.process("Resources")]))
 #endif
 
 targets.append(
