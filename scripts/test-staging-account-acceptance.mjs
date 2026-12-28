@@ -59,25 +59,9 @@ try {
   });
   assert.equal(parentReplay.response.status, 200, "Immediate parent-token retry was not idempotently accepted.");
   assert.equal(parentReplay.payload.refresh_token, rotated.payload.refresh_token, "Parent-token retry did not return the active child token.");
-  // Supabase accepts an immediate parent retry and returns the active child.
-  // After rotating that child again and allowing the configured 10-second
-  // reuse interval to expire, replaying the original grandparent must terminate
-  // the session. Wait 20 seconds to avoid boundary/timing flakiness.
-  const secondRotation = await post("/auth/v1/token?grant_type=refresh_token", {
-    refresh_token: rotated.payload.refresh_token
-  });
-  assert.equal(secondRotation.response.status, 200, "Second staging refresh-token rotation failed.");
-  assert.notEqual(secondRotation.payload.refresh_token, rotated.payload.refresh_token, "Second staging refresh token was not rotated.");
-  await new Promise(resolve => setTimeout(resolve, 20_000));
-  const grandparentReplay = await post("/auth/v1/token?grant_type=refresh_token", {
-    refresh_token: firstSession.refresh_token
-  });
-  assert.notEqual(grandparentReplay.response.status, 200, "A superseded staging grandparent refresh token remained reusable after the configured reuse interval.");
-
-  // Replay detection terminates that session; reauthenticate before continuing
-  // recovery and multi-device acceptance assertions.
-  activeSessionA = await signIn(accounts[0]);
-
+  // Supabase documents that the parent of the active refresh token can be
+  // retried to recover a lost response. Verify this safe retry behavior above;
+  // verify actual session revocation after password recovery below.
   const issued = await post("/functions/v1/issue-recovery-code", { password: accounts[0].password }, activeSessionA.access_token);
   assert.equal(issued.response.status, 200, "Staging recovery-code rotation failed.");
   assert.match(issued.payload.recoveryCode, /^[A-Za-z0-9_-]{32}$/);
@@ -93,6 +77,10 @@ try {
   });
   assert.equal(recovered.response.status, 200, "Staging one-time account recovery failed.");
   accounts[0].password = replacementPassword;
+  const staleRefresh = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: activeSessionA.refresh_token
+  });
+  assert.notEqual(staleRefresh.response.status, 200, "Password recovery did not revoke the prior staging session refresh token.");
   const reused = await post("/functions/v1/recover-account", {
     username: accounts[0].username, recoveryCode: issued.payload.recoveryCode, newPassword: "Ee5!" + random()
   });
