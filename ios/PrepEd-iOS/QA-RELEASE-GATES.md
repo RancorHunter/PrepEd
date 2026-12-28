@@ -150,7 +150,7 @@ Source implementation now exists for atomic sync, recovery codes, and account de
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
 
-The current machine-readable source register records 553 questions, 761 reference instances, and 613 unique extracted URLs. The active source-batch recount confirms 718 unique citation strings, 380 citation instances with a four-digit year, and 381 without one. The canonical publisher register contains 613 normalized URL records; a simple raw-text URL regex finds 610 tokens because parenthesized DOI forms and truncated source strings require normalization. The prior 393 yearless count is stale.
+The current machine-readable source register records 553 questions, 761 reference instances, 718 unique citation strings, and 611 directly cited URLs. The rebuilt publisher register reconciles every active citation and question ID, and includes five supplemental publisher-status records (616 total). The source-batch recount confirms 380 citation instances with a four-digit year and 381 without one; these metadata counts do not establish currentness.
 
 Organization text-match counts in the stored citations: AAP 26 instances (10 without a year), AAN 2 (0 without a year), and ACOG 32 (13 without a year). These are not unique-source counts.
 
@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; formal reaffirmation/current replacement and current oxygen/management claim alignment remain unverified.
 - BARKLEY-0438 cites the 2011 simple febrile seizure guideline; current active status and present-day claim alignment remain unverified.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley question content was changed in this triage. The 613-URL source register currently has 528 pending records and 85 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. No Barkley stems, options, answer keys, rationales, or clinical pearls were changed in this citation correction; several source references were corrected or updated. The 616-record source register currently has 525 pending records and 91 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` links 613 unique URLs to question IDs for 553 questions and 761 reference instances. It records 535 pending URLs and 78 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 718 unique citation strings, 380 year-bearing reference instances, and 381 without a four-digit year; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 761 reference instances and 718 unique citation strings from 553 questions: 611 directly cited URLs plus five supplemental publisher-status records (616 total). It records 525 pending and 91 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -246,7 +246,7 @@ The source register `data/audits/barkley-publisher-source-register.json` links 6
 
 ## Current release disposition
 
-**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 613-URL publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
+**Not release-ready.** The source-level synchronization/account features and tests are prepared, but production migration/function deployment, staging validation, full current-head iOS simulator acceptance, physical iPhone testing, full Barkley 616-record publisher review, qualified independent clinical signoff for Barkley/CCRN/CMC, and legal/App Store publication details remain open.
 
 
 ### Additional Barkley ACOG/AAN publisher checks (2026-12-28)
@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 613 unique URLs; 528 pending and 85 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 616 records (611 directly cited URLs plus five supplemental); 525 pending and 91 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -265,9 +265,9 @@ Three more source records were verified against official publisher resources and
 - BARKLEY-0378: ASRM 2026 *Fertility Evaluation of Infertile Women*; the 12-month threshold for patients younger than 35 is explicitly supported.
 - BARKLEY-0513: National Institute on Aging advance-care-planning resource; advance-directive and health-care-proxy descriptions align, with state-law caveats.
 
-The automated link scan in run #52215554261 checked 613 URLs: 465 returned HTTP 2xx, 140 were blocked/restricted (401/403/407), four returned 5xx, three had network errors, and one returned 405. Access-restricted results are not classified as dead links. The eight non-2xx/non-restricted cases need targeted follow-up; link reachability is not publisher-currentness or clinical claim approval.
+The automated link scan in run #52215554261 checked the earlier 613-URL register before citation corrections. Its results are historical and do not represent the current 616-record register. A fresh link scan is running against the reconciled source set; access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 528 pending URLs and 85 non-pending dispositions, including seven current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 525 pending URLs and 91 non-pending dispositions, including nine current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -276,3 +276,12 @@ Three AAO source records were also corrected and marked current:
 - BARKLEY-0408 now cites the 2023 Conjunctivitis PPP (publisher page dated February 2024), which includes allergic conjunctivitis.
 
 AAO states that PPP recommendations are reviewed annually and each remains valid for five years unless superseded. The question wording and answer keys were not changed. Source currency is not independent clinical signoff.
+
+
+### Barkley source-register reconciliation (2026-12-28)
+
+The publisher register has been rebuilt from all 13 active batches. Verified totals: 553 unique questions, 761 reference instances, 718 unique citation strings, 611 directly cited URLs, and five supplemental publisher-status records (616 total). Every active citation variant and question ID maps to the register; per-source instance and variant totals reconcile exactly.
+
+Reference corrections were made without changing question stems, answer choices, keys, rationales, or clinical pearls. Corrections include the NCI symptom sources for BARKLEY-0112, direct ACR 2023/2024 narratives for BARKLEY-0100 and BARKLEY-0487, CDC archive lesson pages for BARKLEY-0426/0427 and BARKLEY-0532/0533, and canonical ASRM/AAO references for BARKLEY-0359, BARKLEY-0252, BARKLEY-0254, and BARKLEY-0408.
+
+The two CDC epidemiology sources are archival (updated/reviewed 2011–2012), so they remain flagged for currency review despite their foundational definitions being applicable. The NCI symptom sources support the symptom clusters, while the urgency wording in BARKLEY-0112 remains for clinician claim review.
