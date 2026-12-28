@@ -6,6 +6,11 @@ struct AccountView: View {
     @State private var username = ""
     @State private var password = ""
     @State private var creatingAccount = false
+    @State private var recoveringAccount = false
+    @State private var recoveryCodeInput = ""
+    @State private var newPassword = ""
+    @State private var deletePassword = ""
+    @State private var confirmingDelete = false
     @State private var message: String?
     @AppStorage("preped.appearance") private var appearance = "system"
 
@@ -25,6 +30,82 @@ struct AccountView: View {
                     LabeledContent("Status", value: "Signed in")
                     Button("Sign out", role: .destructive) {
                         account.signOut()
+                    }
+                }
+                if let recoveryCode = account.recoveryCode {
+                    Section("Save your recovery code") {
+                        Text("This code is shown only once. Store it in a password manager. Anyone with this code can reset your password.")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                        Text(recoveryCode)
+                            .font(.system(.body, design: .monospaced))
+                            .textSelection(.enabled)
+                        Button("I've saved this code") {
+                            account.clearRecoveryCode()
+                        }
+                    }
+                }
+                Section("Delete account") {
+                    if confirmingDelete {
+                        Text("This permanently deletes your PrepEd account and cloud progress. Enter your current password to confirm.")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                        SecureField("Current password", text: $deletePassword)
+                        Button("Permanently delete account", role: .destructive) {
+                            Task {
+                                do {
+                                    try await account.deleteAccount(currentPassword: deletePassword)
+                                    deletePassword = ""
+                                    confirmingDelete = false
+                                    message = "Your account and cloud progress have been deleted."
+                                } catch {
+                                    message = error.localizedDescription
+                                }
+                            }
+                        }
+                        .disabled(deletePassword.isEmpty || account.isBusy)
+                        Button("Cancel", role: .cancel) {
+                            confirmingDelete = false
+                            deletePassword = ""
+                        }
+                    } else {
+                        Button("Delete account and cloud progress", role: .destructive) {
+                            confirmingDelete = true
+                        }
+                    }
+                }
+            } else if recoveringAccount {
+                Section("Recover account") {
+                    TextField("Username", text: $username)
+                        #if os(iOS)
+                        .textInputAutocapitalization(.never)
+                        .autocorrectionDisabled()
+                        #endif
+                    SecureField("One-time recovery code", text: $recoveryCodeInput)
+                    SecureField("New password", text: $newPassword)
+                    Button("Reset password") {
+                        Task {
+                            do {
+                                try await account.recoverAccount(
+                                    username: username,
+                                    recoveryCode: recoveryCodeInput,
+                                    newPassword: newPassword
+                                )
+                                recoveringAccount = false
+                                recoveryCodeInput = ""
+                                newPassword = ""
+                                password = ""
+                                message = "Password reset. Sign in with your new password."
+                            } catch {
+                                message = error.localizedDescription
+                            }
+                        }
+                    }
+                    .disabled(account.isBusy || username.isEmpty || recoveryCodeInput.isEmpty || newPassword.isEmpty)
+                    Button("Back to sign in") {
+                        recoveringAccount = false
+                        recoveryCodeInput = ""
+                        newPassword = ""
                     }
                 }
             } else {
@@ -51,6 +132,13 @@ struct AccountView: View {
                         message = nil
                     }
                     .font(.footnote)
+                    if !creatingAccount {
+                        Button("Forgot password? Use recovery code") {
+                            recoveringAccount = true
+                            message = nil
+                        }
+                        .font(.footnote)
+                    }
                 }
                 Section {
                     Text("Your password is sent directly to PrepEd's Supabase authentication service over HTTPS. It is not stored by this app.")
@@ -79,11 +167,13 @@ struct AccountView: View {
         do {
             if creatingAccount {
                 try await account.register(username: username, password: password)
+                password = ""
+                message = "Account created. Save your one-time recovery code below before leaving this screen."
             } else {
                 try await account.signIn(username: username, password: password)
+                password = ""
+                message = "Signed in successfully."
             }
-            password = ""
-            message = "Signed in successfully."
         } catch {
             message = error.localizedDescription
         }
