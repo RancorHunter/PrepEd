@@ -379,7 +379,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     @MainActor
     func testKeychainSessionRestoresAfterServiceRecreationAndRefreshesExpiredAccessToken() async throws {
         let counters = RequestCounters()
-        let keychainService = "com.preped.tests.restore.\\(UUID().uuidString)"
+        let keychainService = "com.preped.tests.restore.\(UUID().uuidString)"
         AccountStubURLProtocol.handler = { request in
             let path = request.url?.path ?? ""
             if path == "/auth/v1/token" {
