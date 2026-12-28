@@ -30,8 +30,16 @@ Deno.serve(async request => {
     const { data: identity, error: identityError } = await client.auth.getUser(bearer);
     if (identityError || !identity.user?.id || !identity.user.email) return reply(401, { error: "Sign in again to create a recovery code." }, origin);
     const { data: verified, error: verifyError } = await client.auth.signInWithPassword({ email: identity.user.email, password });
-    if (verifyError || verified.user?.id !== identity.user.id) return reply(401, { error: "Current password was not accepted." }, origin);
+    if (verifyError || verified.user?.id !== identity.user.id || !verified.session?.access_token) return reply(401, { error: "Current password was not accepted." }, origin);
     const admin = createClient(url, secret, { auth: { autoRefreshToken: false, persistSession: false } });
+    // Password verification creates a short-lived Auth session. Revoke only
+    // that temporary session; preserve the caller's authenticated device
+    // session while rotating the recovery code.
+    const { error: temporarySessionError } = await admin.auth.admin.signOut(
+      verified.session.access_token,
+      "local"
+    );
+    if (temporarySessionError) return reply(503, { error: "Could not safely complete password verification. Try again." }, origin);
     const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-real-ip")
       || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
     const { data: limitRows, error: limitError } = await admin.rpc("consume_registration_attempt", {

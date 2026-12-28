@@ -1,5 +1,6 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2.89.0";
+import { isKnownCompromisedPassword } from "../_shared/password-screening.ts";
 
 const EMAIL_DOMAIN = "users.preped.invalid";
 const allowedOrigins = new Set([
@@ -33,22 +34,6 @@ function json(
       "Cache-Control": "no-store",
       ...extraHeaders
     }
-  });
-}
-
-async function isKnownCompromisedPassword(password: string): Promise<boolean> {
-  const digest = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(password));
-  const hash = Array.from(new Uint8Array(digest)).map(value => value.toString(16).padStart(2, "0")).join("").toUpperCase();
-  const response = await fetch("https://api.pwnedpasswords.com/range/" + hash.slice(0, 5), {
-    headers: { "Add-Padding": "true", "User-Agent": "PrepEd password screening" },
-    signal: AbortSignal.timeout(5000)
-  });
-  if (!response.ok) throw new Error("Password screening service unavailable");
-  const suffix = hash.slice(5);
-  const matches = (await response.text()).split(/\r?\n/);
-  return matches.some(line => {
-    const [candidate, count] = line.trim().split(":");
-    return candidate?.toUpperCase() === suffix && Number(count) > 0;
   });
 }
 

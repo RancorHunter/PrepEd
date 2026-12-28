@@ -82,6 +82,7 @@ jobs:
           deno check --node-modules-dir=auto --no-lock supabase/functions/recover-account/index.ts
           deno check --node-modules-dir=auto --no-lock supabase/functions/issue-recovery-code/index.ts
           deno check --node-modules-dir=auto --no-lock supabase/functions/delete-account/index.ts
+          deno test supabase/functions/_shared/password-screening.test.ts
       - name: Test atomic progress merge and concurrent writers on PostgreSQL 17
         working-directory: ${{ github.workspace }}
         env:

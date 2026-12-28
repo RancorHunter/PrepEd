@@ -1,5 +1,6 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { createClient } from "npm:@supabase/supabase-js@2.89.0";
+import { isKnownCompromisedPassword } from "../_shared/password-screening.ts";
 
 const allowedOrigins = new Set(["https://preped.onrender.com","http://localhost:3000","http://127.0.0.1:3000","http://localhost:4173","http://127.0.0.1:4173","http://localhost:5173","http://127.0.0.1:5173"]);
 const cors = (origin: string | null) => ({
@@ -10,22 +11,6 @@ const cors = (origin: string | null) => ({
 });
 const reply = (status: number, body: Record<string, unknown>, origin: string | null) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors(origin), "Content-Type": "application/json", "Cache-Control": "no-store" } });
-
-async function isKnownCompromisedPassword(password: string): Promise<boolean> {
-  const digest = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(password));
-  const hash = Array.from(new Uint8Array(digest)).map(value => value.toString(16).padStart(2, "0")).join("").toUpperCase();
-  const response = await fetch("https://api.pwnedpasswords.com/range/" + hash.slice(0, 5), {
-    headers: { "Add-Padding": "true", "User-Agent": "PrepEd password screening" },
-    signal: AbortSignal.timeout(5000)
-  });
-  if (!response.ok) throw new Error("Password screening service unavailable");
-  const suffix = hash.slice(5);
-  const matches = (await response.text()).split(/\r?\n/);
-  return matches.some(line => {
-    const [candidate, count] = line.trim().split(":");
-    return candidate?.toUpperCase() === suffix && Number(count) > 0;
-  });
-}
 
 Deno.serve(async request => {
   const origin = request.headers.get("origin");

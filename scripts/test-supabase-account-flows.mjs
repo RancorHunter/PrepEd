@@ -40,6 +40,10 @@ const createdSession = await signIn(username, initialPassword);
 
 const issue = await request("/functions/v1/issue-recovery-code", { password: initialPassword }, createdSession.access_token);
 assert.equal(issue.response.status, 200, "Recovery-code issuance failed: " + (issue.payload.error || issue.response.status));
+const preservedSession = await fetch(base + "/auth/v1/user", {
+  headers: { ...headers, Authorization: "Bearer " + createdSession.access_token }
+});
+assert.equal(preservedSession.status, 200, "Issuing a recovery code revoked the user's existing device session.");
 const currentRecoveryCode = issue.payload.recoveryCode;
 assert.match(currentRecoveryCode, /^[A-Za-z0-9_-]{32}$/);
 assert.notEqual(currentRecoveryCode, firstRecoveryCode, "Recovery-code rotation did not replace the prior code.");
