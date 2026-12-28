@@ -186,7 +186,7 @@ An isolated Free-tier project was created after explicit user authorization and 
 
 The staging database now has the three production baseline migrations reconstructed from read-only production catalog inspection, plus the branch's `20261228020000_atomic_progress_and_recovery.sql` migration. The rate-limit HMAC pepper was generated independently in staging; no production data or secret was copied.
 
-The following branch Edge Functions are deployed to staging only: `username-register` v3, `recover-account` v1, `issue-recovery-code` v1, and `delete-account` v1. The username registration and recovery functions include the branch's k-anonymity Pwned Passwords screening helper. JWT verification remains disabled only for public registration/recovery endpoints; authenticated recovery-code issuance and account deletion require JWT verification. Staging CORS allowlists localhost origins rather than the production web origin.
+The following branch Edge Functions are deployed to staging only: `username-register` v5, `recover-account` v3, `issue-recovery-code` v2, and `delete-account` v3. The username registration and recovery functions include the branch's k-anonymity Pwned Passwords screening helper. JWT verification remains disabled only for public registration/recovery endpoints; authenticated recovery-code issuance and account deletion require JWT verification. Staging CORS allowlists localhost origins rather than the production web origin.
 
 Initial staging checks:
 - `user_progress` exists with RLS enabled and all three owner-scoped policies.
