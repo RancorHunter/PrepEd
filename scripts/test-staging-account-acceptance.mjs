@@ -144,8 +144,18 @@ try {
   console.log("STAGING ACCEPTANCE PASSED: two synthetic registrations, sign-in, refresh-token rotation/replay rejection, recovery-code rotation, one-time recovery, concurrent independent account progress, cross-account RLS isolation, account deletion, and progress cascade.");
 } catch (error) {
   console.error(error);
-  // Best-effort cleanup of any account for which a live session was acquired.
-  if (activeSessionA) { try { await deleteAccount(accounts[0], activeSessionA); } catch {} }
-  if (activeSessionB) { try { await deleteAccount(accounts[1], activeSessionB); } catch {} }
+  // Best-effort cleanup: a failed replay assertion may have correctly revoked
+  // the session held above. Reauthenticate with the current synthetic password
+  // before giving up, so failed acceptance runs do not strand test accounts.
+  for (const [account, session] of [[accounts[0], activeSessionA], [accounts[1], activeSessionB]]) {
+    try {
+      await deleteAccount(account, session ?? await signIn(account));
+    } catch {
+      try {
+        const freshSession = await signIn(account);
+        await deleteAccount(account, freshSession);
+      } catch {}
+    }
+  }
   process.exitCode = 1;
 }
