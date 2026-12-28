@@ -42,7 +42,7 @@ The source branch implements a recovery-code model compatible with username-only
 - Signed-out recovery validates the username/code pair, consumes the code once, applies the password policy and Pwned Passwords screening, changes the password, and revokes sessions.
 - The native and browser clients display the code once and instruct the user to store it safely.
 
-The recovery Edge Functions and database migration are not deployed to production. Local Supabase Auth lifecycle integration passed in CI run #52216783017, including the later 4xx-restoration hardening, in run #52217253594. This is synthetic local acceptance, not live-account or staging acceptance.
+The recovery Edge Functions and database migration are not deployed to production. Local Supabase Auth lifecycle integration, including the later 4xx-restoration hardening, passed in CI run #52217253594. This is synthetic local acceptance, not live-account or staging acceptance.
 
 ### Account deletion
 
@@ -54,7 +54,7 @@ The source branch implements a JWT-protected `delete-account` Edge Function that
 5. Relies on the verified `user_progress.user_id ON DELETE CASCADE` relationship and recovery-code cascade.
 6. Clears account-scoped local state in the clients.
 
-The function is not deployed to production. Local integration coverage passed in CI run #52216783017, including account deletion and progress cascade.
+The function is not deployed to production. Local integration coverage passed in CI run #52217253594, including account deletion and progress cascade.
 
 ### Leaked-password protection
 
@@ -66,7 +66,7 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 
 - A local Supabase Auth integration test now creates randomized synthetic accounts and exercises registration, recovery-code rotation, one-time reset, old-code rejection, refresh-token revocation, current-password reauthentication, account deletion, and progress cascade.
 - PostgreSQL role/RLS tests use two synthetic identities and confirm one account cannot access another account's progress.
-- The integration job initially failed because of GitHub API rate limiting during Supabase CLI setup and then exposed a missing baseline `user_progress` migration in the source branch. The branch now restores the two already-applied production baseline migration files and explicitly reloads the PostgREST schema cache after local migrations. Supabase CLI 3.8.0 is pinned. The complete local Auth lifecycle passed in run #52216783017.
+- The integration job initially failed because of GitHub API rate limiting during Supabase CLI setup and then exposed a missing baseline `user_progress` migration in the source branch. The branch now restores the two already-applied production baseline migration files and explicitly reloads the PostgREST schema cache after local migrations. Supabase CLI 3.8.0 is pinned. The complete local Auth lifecycle passed in run #52217253594.
 - No live production account was created, modified, reset, or deleted. No user credentials were inspected.
 
 ## Remaining authorization and acceptance gates
