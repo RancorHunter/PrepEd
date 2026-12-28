@@ -258,7 +258,9 @@ struct StudySessionView: View {
                         )
                         .font(.caption.weight(.semibold))
                     }
+                    .frame(minWidth: 44, minHeight: 44)
                     .accessibilityLabel(bookmarkedQuestionIDs.contains(question.id) ? "Remove bookmark" : "Bookmark question")
+                    .accessibilityHint("Saves or removes this question from your bookmarked questions.")
                     Text("\(currentIndex + 1) of \(questions.count)")
                         .font(.caption.monospacedDigit()).foregroundStyle(.secondary)
                 }
@@ -272,6 +274,7 @@ struct StudySessionView: View {
                         let remaining = max(0, duration * 60 - elapsed)
                         Text(String(format: "Time remaining %02d:%02d", remaining / 60, remaining % 60))
                             .accessibilityLabel("Time remaining \(remaining / 60) minutes and \(remaining % 60) seconds")
+                            .accessibilityAddTraits(.updatesFrequently)
                             .font(.headline.monospacedDigit())
                             .foregroundStyle(remaining < 60 ? .red : PrepEdPalette.ice)
                     }
@@ -312,6 +315,7 @@ struct StudySessionView: View {
                         .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.optionID ? PrepEdPalette.ice : Color.clear, lineWidth: 1))
                     }
                     .accessibilityLabel("Option \(option.label): \(option.text)")
+                    .accessibilityHint(submitted ? "Answer selection is closed." : "Select this answer option.")
                     .accessibilityAddTraits(selectedAnswer == option.optionID ? .isSelected : [])
                     .buttonStyle(.plain)
                     .disabled(submitted)

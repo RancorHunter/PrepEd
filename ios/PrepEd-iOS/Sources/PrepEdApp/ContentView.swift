@@ -81,7 +81,9 @@ struct ContentView: View {
                         .font(.title2)
                         .foregroundStyle(PrepEdPalette.ice)
                 }
+                .frame(minWidth: 44, minHeight: 44)
                 .accessibilityLabel("PrepEd account")
+                .accessibilityHint("Opens account settings, recovery, and appearance preferences.")
                 Image(systemName: "graduationcap.fill")
                     .font(.title2)
                     .foregroundStyle(PrepEdPalette.ice)
