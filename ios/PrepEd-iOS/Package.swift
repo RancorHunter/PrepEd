@@ -14,6 +14,10 @@ var targets: [Target] = [
 #if !os(Linux)
 products.append(.library(name: "PrepEdApp", targets: ["PrepEdApp"]))
 targets.append(.target(name: "PrepEdApp", dependencies: ["PrepEdCore"]))
+targets.append(.testTarget(
+    name: "PrepEdAppTests",
+    dependencies: ["PrepEdApp", "PrepEdCore"]
+))
 #endif
 
 targets.append(
