@@ -50,7 +50,7 @@ jobs:
     runs-on: macos-26
     defaults:
       run:
-        working-directory: ios/PrepEd/PrepEd-iOS
+        working-directory: ios/PrepEd-iOS
     steps:
       - name: Check out source
         uses: actions/checkout@v7
