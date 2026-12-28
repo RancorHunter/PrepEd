@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 761 reference instances and 718 unique citation strings from 553 questions: 611 directly cited URLs plus five supplemental publisher-status records (616 total). It records 525 pending and 91 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 761 reference instances and 718 unique citation strings from 553 questions: 611 directly cited URLs plus five supplemental publisher-status records (616 total). It records 521 pending and 95 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 380 year-bearing and 381 yearless citation instances; these metadata counts do not establish source currency. Seven AAP references have passed the publisher's five-year expiry/review point without a reaffirmation located in this triage, affecting nine questions; BARKLEY-0180 is held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 616 records (611 directly cited URLs plus five supplemental); 525 pending and 91 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 616 records (611 directly cited URLs plus five supplemental); 521 pending and 95 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -265,9 +265,9 @@ Three more source records were verified against official publisher resources and
 - BARKLEY-0378: ASRM 2026 *Fertility Evaluation of Infertile Women*; the 12-month threshold for patients younger than 35 is explicitly supported.
 - BARKLEY-0513: National Institute on Aging advance-care-planning resource; advance-directive and health-care-proxy descriptions align, with state-law caveats.
 
-The automated link scan in run #52215554261 checked the earlier 613-URL register before citation corrections. Its results are historical and do not represent the current 616-record register. A fresh link scan is running against the reconciled source set; access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
+GitHub Actions run #52216783017 scanned the reconciled 616-record register: 468 HTTP 2xx, 140 access-restricted (401/403/407), six network errors, one HTTP 500, and one HTTP 405. The six network-error pages (NCEA, USPSTF IPV, both ASRM pages, CDC 9-month milestones, and USPSTF colorectal screening) were independently confirmed as live official publisher pages. The NIA 405 page was also confirmed live. The AAO orbital-cellulitis page returning 500 remains unresolved. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 525 pending URLs and 91 non-pending dispositions, including nine current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 521 pending URLs and 95 non-pending dispositions, including 13 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -285,3 +285,6 @@ The publisher register has been rebuilt from all 13 active batches. Verified tot
 Reference corrections were made without changing question stems, answer choices, keys, rationales, or clinical pearls. Corrections include the NCI symptom sources for BARKLEY-0112, direct ACR 2023/2024 narratives for BARKLEY-0100 and BARKLEY-0487, CDC archive lesson pages for BARKLEY-0426/0427 and BARKLEY-0532/0533, and canonical ASRM/AAO references for BARKLEY-0359, BARKLEY-0252, BARKLEY-0254, and BARKLEY-0408.
 
 The two CDC epidemiology sources are archival (updated/reviewed 2011–2012), so they remain flagged for currency review despite their foundational definitions being applicable. The NCI symptom sources support the symptom clusters, while the urgency wording in BARKLEY-0112 remains for clinician claim review.
+
+
+The latest publisher checks also confirm: USPSTF colorectal screening remains the 2021 recommendation (ages 45–75, with selective screening ages 76–85); CDC's 9-month milestone page was reviewed December 15, 2026; the USPSTF IPV/caregiver-abuse statement is dated June 24, 2025; and the NCEA resource page was last modified March 25, 2025. The USPSTF statement distinguishes routine screening of asymptomatic older/vulnerable adults (I statement) from clinical assessment when abuse is suspected.
