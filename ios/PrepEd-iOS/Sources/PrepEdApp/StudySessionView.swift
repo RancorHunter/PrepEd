@@ -810,7 +810,7 @@ struct StudySessionView: View {
         let isMockExam: Bool = (mode == .mockExam)
         let score: Int
         if isMockExam {
-            score = mockExamScore.percent
+            score = Int(mockExamScore.percent.rounded())
         } else if answered == 0 {
             score = 0
         } else {
