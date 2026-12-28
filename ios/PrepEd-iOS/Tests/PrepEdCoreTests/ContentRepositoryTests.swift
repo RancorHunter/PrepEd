@@ -79,6 +79,35 @@ final class ContentRepositoryTests: XCTestCase {
         )
     }
 
+    func testDefaultRepositoryUsesDedicatedBarkleyPracticeBranch() {
+        XCTAssertEqual(
+            ContentRepository().practiceContentBaseURL?.absoluteString,
+            "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/preped-ios-native-foundation"
+        )
+    }
+
+    func testBarkleyLoadsOnlyFromConfiguredPracticeBranch() async throws {
+        let productionURL = URL(string: "https://production-\(UUID().uuidString).test")!
+        let practiceURL = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/preped-ios-native-foundation")!
+        StubURLProtocol.handler = { request in
+            XCTAssertEqual(request.url?.host, practiceURL.host)
+            XCTAssertTrue(request.url?.path.hasPrefix("/RancorHunter/PrepEd/feat/preped-ios-native-foundation/data/barkley/batches/") == true)
+            return (HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: "HTTP/1.1", headerFields: ["Content-Type": "application/json"])!, Data("[]".utf8))
+        }
+        let repository = ContentRepository(
+            baseURL: productionURL,
+            internalPreviewBaseURL: nil,
+            practiceContentBaseURL: practiceURL,
+            session: Self.session()
+        )
+        do {
+            _ = try await repository.loadQuestions(for: .barkley)
+            XCTFail("An empty Barkley source should be rejected after proving the practice host was used.")
+        } catch {
+            XCTAssertTrue(error is ContentRepositoryError)
+        }
+    }
+
     func testCCRNRemainsUnavailableWhenInternalPreviewIsDisabled() async {
         let repository = ContentRepository(
             baseURL: URL(string: "https://production-\(UUID().uuidString).test")!,

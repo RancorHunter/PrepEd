@@ -28,16 +28,19 @@ public enum ContentRepositoryError: Error, LocalizedError, Sendable {
 public struct ContentRepository: Sendable {
     public let baseURL: URL
     public let internalPreviewBaseURL: URL?
+    public let practiceContentBaseURL: URL?
     private let session: URLSession
     private let cache: ContentDiskCache
 
     public init(
         baseURL: URL = URL(string: "https://preped.onrender.com")!,
         internalPreviewBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/aacn-ccrn-adult-foundation"),
+        practiceContentBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/preped-ios-native-foundation"),
         session: URLSession = .shared
     ) {
         self.baseURL = baseURL
         self.internalPreviewBaseURL = internalPreviewBaseURL
+        self.practiceContentBaseURL = practiceContentBaseURL
         self.session = session
         self.cache = .shared
     }
@@ -56,8 +59,12 @@ public struct ContentRepository: Sendable {
             )
         case .barkley:
             isPreview = false
+            guard let practiceContentBaseURL else {
+                throw ContentRepositoryError.certificationNotPublished(certification.shortName)
+            }
             questions = try await fetchBatches(
-                paths: (1...13).map { String(format: "data/barkley/batches/batch-%02d.json", $0) }
+                paths: (1...13).map { String(format: "data/barkley/batches/batch-%02d.json", $0) },
+                from: practiceContentBaseURL
             )
         case .ccrnAdult:
             guard let internalPreviewBaseURL else {
@@ -92,11 +99,11 @@ public struct ContentRepository: Sendable {
         }
     }
 
-    private func fetchBatches(paths: [String]) async throws -> [PrepQuestion] {
+    private func fetchBatches(paths: [String], from sourceBaseURL: URL? = nil) async throws -> [PrepQuestion] {
         try await withThrowingTaskGroup(of: [PrepQuestion].self) { group in
             for path in paths {
                 group.addTask {
-                    let data = try await self.fetchData(path: path)
+                    let data = try await self.fetchData(path: path, from: sourceBaseURL)
                     do {
                         if let questions = try? JSONDecoder().decode([PrepQuestion].self, from: data) {
                             guard !questions.isEmpty else {
@@ -120,8 +127,8 @@ public struct ContentRepository: Sendable {
         }
     }
 
-    private func fetchData(path: String) async throws -> Data {
-        let url = baseURL.appending(path: path)
+    private func fetchData(path: String, from sourceBaseURL: URL? = nil) async throws -> Data {
+        let url = (sourceBaseURL ?? baseURL).appending(path: path)
         var request = URLRequest(url: url)
         // Reuse previously downloaded immutable JSON when offline. URLCache stores
         // each source file independently so a partial batch download can recover.
