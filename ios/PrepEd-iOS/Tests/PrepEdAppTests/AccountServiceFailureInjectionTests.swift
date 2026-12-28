@@ -94,6 +94,45 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         service.signOut()
     }
 
+
+    @MainActor
+    func testSignOutDuringRefreshCannotRestoreTheClearedSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            let path = request.url?.path ?? ""
+            if path == "/auth/v1/token" {
+                let grant = URLComponents(url: request.url!, resolvingAgainstBaseURL: false)?
+                    .queryItems?.first(where: { $0.name == "grant_type" })?.value
+                if grant == "password" {
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 0))
+                }
+                if grant == "refresh_token" {
+                    counters.increment("refresh")
+                    Thread.sleep(forTimeInterval: 0.25)
+                    return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-rotated", expiresIn: 3600))
+                }
+            }
+            return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        let staleRequest = Task { try await service.fetchProgressState() }
+        for _ in 0..<50 where counters.value("refresh") == 0 {
+            try await Task.sleep(for: .milliseconds(10))
+        }
+        XCTAssertEqual(counters.value("refresh"), 1)
+
+        service.signOut()
+        do {
+            _ = try await staleRequest.value
+            XCTFail("A refresh that completes after sign-out must be rejected.")
+        } catch {
+            // Expected: sign-out invalidates the auth generation.
+        }
+        XCTAssertNil(service.account)
+    }
+
     @MainActor
     func testProgressSyncCanRetryAfterAnInterruptedNetworkResponse() async throws {
         let counters = RequestCounters()
