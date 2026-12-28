@@ -116,8 +116,19 @@ assert.deepEqual(
 // completely separate cloud row. Cross-account reads must be filtered by RLS.
 const secondUsername = "ci" + random().slice(0, 18);
 const secondPassword = "Other!" + random() + "Cc7";
-const secondRegistration = await request("/functions/v1/username-register", { username: secondUsername, password: secondPassword });
-assert.equal(secondRegistration.response.status, 201, "Second-account registration failed: " + (secondRegistration.payload.error || secondRegistration.response.status));
+// Use the local service-role admin API for the second fixture so this test does
+// not weaken or trip the public username-registration rate limit.
+const secondAdminCreate = await fetch(base + "/auth/v1/admin/users", {
+  method: "POST",
+  headers: { apikey: serviceKey, Authorization: "Bearer " + serviceKey, "Content-Type": "application/json" },
+  body: JSON.stringify({
+    email: secondUsername + "@users.preped.invalid",
+    password: secondPassword,
+    email_confirm: true,
+    user_metadata: { username: secondUsername }
+  })
+});
+assert([200, 201].includes(secondAdminCreate.status), "Second-account fixture creation failed: " + await secondAdminCreate.clone().text());
 const secondSession = await signIn(secondUsername, secondPassword);
 const secondUserId = secondSession.user.id;
 await mergeProgress(secondSession.access_token, {
