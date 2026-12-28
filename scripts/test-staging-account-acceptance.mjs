@@ -89,7 +89,20 @@ try {
   activeSessionA = sessionA;
 
   const codeB = await register(accounts[1]);
-  const sessionA2 = await signIn(accounts[0]);
+  let sessionA2 = await signIn(accounts[0]);
+  const localLogout = await post("/auth/v1/logout?scope=local", {}, sessionA.access_token);
+  assert([200, 204].includes(localLogout.response.status), "Local sign-out failed: " + localLogout.response.status);
+  const revokedLocalRefresh = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: sessionA.refresh_token
+  });
+  assert.notEqual(revokedLocalRefresh.response.status, 200, "Local sign-out left the current device refresh token valid.");
+  const survivingDeviceRefresh = await post("/auth/v1/token?grant_type=refresh_token", {
+    refresh_token: sessionA2.refresh_token
+  });
+  assert.equal(survivingDeviceRefresh.response.status, 200, "Local sign-out incorrectly revoked another device session.");
+  sessionA2 = { ...sessionA2, ...survivingDeviceRefresh.payload };
+  activeSessionA = sessionA2;
+  const sessionA3 = await signIn(accounts[0]);
   const sessionB = await signIn(accounts[1]);
   activeSessionB = sessionB;
   const key = "preped:fnp:v1:progress:aanpcb-fnp-c";
@@ -107,21 +120,21 @@ try {
     return response.json();
   }
   await Promise.all([
-    merge(sessionA, "STAGING-DEVICE-A"),
-    merge(sessionA2, "STAGING-DEVICE-B"),
+    merge(sessionA2, "STAGING-DEVICE-A"),
+    merge(sessionA3, "STAGING-DEVICE-B"),
     merge(sessionB, "STAGING-ACCOUNT-B")
   ]);
-  const ownA = await read(sessionA, sessionA.user.id);
+  const ownA = await read(sessionA2, sessionA2.user.id);
   assert.equal(ownA.length, 1, "Account A did not read its own cloud progress.");
   assert.deepEqual(
     ownA[0].payload[key].attempts.map(item => item.questionId).sort(),
     ["STAGING-DEVICE-A", "STAGING-DEVICE-B"],
     "Concurrent same-account device writes were not both preserved."
   );
-  assert.deepEqual(await read(sessionB, sessionA.user.id), [], "Cross-account RLS exposed account A progress.");
+  assert.deepEqual(await read(sessionB, sessionA2.user.id), [], "Cross-account RLS exposed account A progress.");
   assert.equal((await read(sessionB, sessionB.user.id)).length, 1, "Account B did not read its own cloud progress.");
 
-  await deleteAccount(accounts[0], sessionA);
+  await deleteAccount(accounts[0], sessionA2);
   const deletedRead = await fetch(base + "/rest/v1/user_progress?user_id=eq." + sessionA.user.id + "&select=user_id", {
     headers: { ...headers, Authorization: "Bearer " + sessionB.access_token }
   });
@@ -129,7 +142,7 @@ try {
   assert.deepEqual(await deletedRead.json(), [], "Deleted account progress was not cascaded.");
   await deleteAccount(accounts[1], sessionB);
 
-  console.log("STAGING ACCEPTANCE PASSED: two synthetic registrations, sign-in, refresh-token rotation and post-recovery session revocation, recovery-code rotation, one-time recovery, concurrent independent account progress, cross-account RLS isolation, account deletion, and progress cascade.");
+  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, sign-in, refresh-token rotation, local-only sign-out with a second device session preserved, recovery-code rotation, one-time recovery, concurrent two-session progress merge, cross-account RLS isolation, account deletion, and progress cascade.");
 } catch (error) {
   console.error(error);
   // Best-effort cleanup: a failed replay assertion may have correctly revoked
