@@ -2,7 +2,7 @@
 
 **Scope:** read-only review of the 553-question Barkley source bank on `feat/preped-ios-native-foundation`.  
 **Purpose:** quantify missing citation-date metadata and record initial publisher-level findings.  
-**Status:** preliminary triage; not a complete 613-URL publisher audit or independent clinical signoff.
+**Status:** preliminary triage; not a complete 616-record publisher audit or independent clinical signoff.
 
 ## Reconciled reference inventory
 
@@ -14,13 +14,13 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Questions with at least one reference | 553 |
 | Reference instances | 761 |
 | Unique citation strings | 718 |
-| Unique extracted URLs | 613 |
+| Publisher source-register URL records | 616 (611 directly cited + 5 supplemental) |
 | Reference instances with a four-digit publication year | 380 |
 | Reference instances without a four-digit publication year | 381 |
 
-**Important distinction:** the 613 unique URLs are source-register records, not 613 questions. A fresh direct recount of all 13 active source batches found 380 citation instances containing a four-digit year and 381 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The canonical source register contains 613 normalized URL records; a simple raw-text URL regex finds 610 tokens because it does not correctly resolve all parenthesized DOI forms and truncated source strings.
+**Important distinction:** the 616 URL records are source-register records, not 616 questions. A fresh direct recount of all 13 active source batches found 380 citation instances containing a four-digit year and 381 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 761 reference instances and 718 unique citation strings to 611 directly cited URLs, plus five supplemental publisher-policy/status records (616 total).
 
-The machine-readable source register currently records 761 reference instances across 613 unique URLs for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 718 unique citation strings, 380 year-bearing citation instances, and 381 without a four-digit year. The source register's 613 normalized URL records are canonical for the publisher audit.
+The machine-readable source register currently records 761 reference instances across 616 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 718 unique citation strings, 380 year-bearing citation instances, and 381 without a four-digit year. The source register now reconciles exactly to the active batches: 761 citation instances, 718 unique citation strings, 611 directly cited URLs, and five supplemental publisher-status sources.
 
 ## Organization-focused triage
 
@@ -114,7 +114,7 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | URLs with a non-pending source disposition | 78 |
 | URLs still pending disposition | 535 |
 
-The current register's 85 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 528 records are pending. These status counts are source-register records, not a claim that all 85 have passed clinical claim review.
+The current register's 91 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 525 records are pending. These status counts are source-register records, not a claim that all 91 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -153,7 +153,7 @@ AAP states that clinical practice guidelines automatically expire five years aft
 
 ### Release disposition
 
-The source register records 613 URLs: 85 have a non-pending disposition and 528 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
+The source register records 616 URLs: 91 have a non-pending disposition and 525 remain pending. Seven AAP sources are expired by the stated five-year policy unless reaffirmation is established, and one additional AAP report is overdue for status confirmation. These are source-currency findings, not automatic proof that every clinical recommendation is wrong; each question must be checked against current guidance and its exact claim.
 
 No Barkley question text was changed in this expanded publisher triage. No independent pediatric/primary-care clinical signoff has been obtained. The Barkley clinical-content release gate remains open.
 
@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 613 unique URLs: 528 pending and 85 with non-pending dispositions. The non-pending statuses are: 7 current, 5 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 616 URLs: 525 pending and 91 with non-pending dispositions. The non-pending statuses are: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 1 current source with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 380 citation instances with a four-digit year and 381 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -215,7 +215,7 @@ These are publisher-source and mapped-claim checks, not independent clinician ap
 
 ### Automated URL reachability scan
 
-GitHub Actions run [#52215554261](https://github.com/RancorHunter/PrepEd/actions/runs/52215554261) checked all 613 source-register URLs. Results:
+The earlier GitHub Actions run [#52215554261](https://github.com/RancorHunter/PrepEd/actions/runs/52215554261) checked the pre-reconciliation 613-URL register. Its counts below are historical only; the current register now contains 616 records and a fresh scan is running.
 
 | Classification | URLs |
 |---|---:|
@@ -227,7 +227,7 @@ GitHub Actions run [#52215554261](https://github.com/RancorHunter/PrepEd/actions
 
 A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. Those sources require independent publisher-page/search verification. The four server errors, three network failures, and one 405 require targeted follow-up; do not label them dead without a second authoritative check. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
-The current register has **613 URL records: 528 pending and 85 with non-pending dispositions**, including seven now marked current. The remaining pending and claim-alignment work is still substantial.
+The current register has **616 URL records: 525 pending and 91 with non-pending dispositions**, including nine marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
 
 ### AAO ophthalmology sources — currentness and citation correction
@@ -246,3 +246,28 @@ Primary publisher evidence:
 - AAO floaters/flashes patient resource: https://www.aao.org/eye-health/diseases/what-are-floaters-flashes
 - AAO cataract PPP July 2025 PDF: https://www.aao.org/Assets/a7c4e054-2b43-4ac9-869a-d858ed48bb21/638876828052630000/cataract-in-the-adult-eye-ppp-7-9-25-pdf
 - AAO conjunctivitis PPP 2023: https://www.aao.org/education/preferred-practice-pattern/conjunctivitis-ppp-2023
+
+
+## Source-register reconciliation and corrected question citations — 2026-12-28
+
+The source register was rebuilt from all 13 active question batches rather than retaining stale per-URL counters. Verification now passes exactly:
+
+- 553 questions and 553 unique question IDs
+- 761 reference instances
+- 718 unique citation strings
+- 611 directly cited URLs plus 5 supplemental publisher-status records = 616 register records
+- 761 per-source citation instances and 718 per-source citation variants
+- Every active question ID and every active citation variant is represented; no missing URL or citation-variant mappings remain
+
+Question stems, options, answer keys, rationales, and clinical pearls were not changed in this citation correction. The following source-reference issues were corrected:
+
+- BARKLEY-0112: removed two mismatched URLs that both pointed to an AGA diverticulitis article; replaced them with NCI pancreatic- and bile-duct-cancer symptom resources. The symptom cluster is supported, but urgency/management wording remains flagged for clinician claim review.
+- BARKLEY-0100: corrected the ACR Left Lower Quadrant Pain link to the 2023 official narrative; the AGA diverticulitis article URL was confirmed to be the correct 2021 article.
+- BARKLEY-0487: corrected the malformed ACR Acute Hip Pain link to the 2024 official narrative.
+- BARKLEY-0426/0427: replaced the non-resolving current CDC path with the official CDC archive page for Lesson 3, Section 2.
+- BARKLEY-0532/0533: replaced a generic CDC course index with the directly relevant Lesson 1, Section 7 study-design page.
+- BARKLEY-0359, BARKLEY-0252, BARKLEY-0254, and BARKLEY-0408: corrected publisher URLs and citation titles to current ASRM/AAO resources as described above.
+
+The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
+
+Current source dispositions: 9 current, 7 currency-review-required, 62 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 3 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 525 pending.
