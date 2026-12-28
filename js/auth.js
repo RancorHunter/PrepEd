@@ -241,7 +241,10 @@ export async function initializeUsernameAuth({
       });
       const payload=await response.json().catch(()=>({}));
       if(!response.ok)throw new Error(payload.error||"Account deletion failed.");
-      await client.auth.signOut();
+      // The server already revoked every session before deleting the Auth user.
+      // Clear the local session without a second network sign-out request.
+      const {error:localSignOutError}=await client.auth.signOut({scope:"local"});
+      if(localSignOutError)console.warn("Local auth cleanup after account deletion:",localSignOutError.message);
       clearStoredState(windowRef.localStorage);
       windowRef.localStorage.removeItem(CLOUD_USER_MARKER);
       if(byId("deleteAccountPassword"))byId("deleteAccountPassword").value="";

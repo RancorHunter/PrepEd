@@ -175,11 +175,23 @@ jobs:
           "$XTOOL_BIN" dev run --simulator
           xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
           sleep 5
-          xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-simulator.png"
-      - name: Upload iOS Simulator smoke-test screenshot
+          xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-system.png"
+          for appearance in light dark; do
+            xcrun simctl ui "$DEVICE_UDID" appearance "$appearance"
+            xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
+            xcrun simctl launch "$DEVICE_UDID" com.preped.mobile -preped.appearance "$appearance"
+            sleep 3
+            xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-$appearance.png"
+          done
+          sips -g pixelWidth -g pixelHeight Resources/AppIcon.png
+      - name: Upload iOS Simulator and App Store asset review artifacts
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: preped-ios-simulator-smoke-test
-          path: ${{ runner.temp }}/preped-ios-simulator.png
+          name: preped-ios-appearance-and-icon-review
+          path: |
+            ${{ runner.temp }}/preped-ios-system.png
+            ${{ runner.temp }}/preped-ios-light.png
+            ${{ runner.temp }}/preped-ios-dark.png
+            ios/PrepEd-iOS/Resources/AppIcon.png
           if-no-files-found: ignore

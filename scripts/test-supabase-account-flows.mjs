@@ -44,10 +44,20 @@ const currentRecoveryCode = issue.payload.recoveryCode;
 assert.match(currentRecoveryCode, /^[A-Za-z0-9_-]{32}$/);
 assert.notEqual(currentRecoveryCode, firstRecoveryCode, "Recovery-code rotation did not replace the prior code.");
 
+const rotatedCodeAttempt = await request("/functions/v1/recover-account", {
+  username, recoveryCode: firstRecoveryCode, newPassword: resetPassword
+});
+assert.equal(rotatedCodeAttempt.response.status, 400, "A recovery code remained valid after rotation.");
+
 const reset = await request("/functions/v1/recover-account", {
   username, recoveryCode: currentRecoveryCode, newPassword: resetPassword
 });
 assert.equal(reset.response.status, 200, "Password recovery failed: " + (reset.payload.error || reset.response.status));
+
+const staleRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
+  method: "POST", headers, body: JSON.stringify({ refresh_token: createdSession.refresh_token })
+});
+assert.notEqual(staleRefresh.status, 200, "Password recovery did not revoke the prior session refresh token.");
 
 const reusedCodeAttempt = await request("/functions/v1/recover-account", {
   username, recoveryCode: currentRecoveryCode, newPassword: initialPassword
