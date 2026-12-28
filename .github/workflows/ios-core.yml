@@ -68,10 +68,10 @@ jobs:
       - name: Type-check Supabase account Edge Functions
         working-directory: ${{ github.workspace }}
         run: |
-          deno check --no-lock supabase/functions/username-register/index.ts
-          deno check --no-lock supabase/functions/recover-account/index.ts
-          deno check --no-lock supabase/functions/issue-recovery-code/index.ts
-          deno check --no-lock supabase/functions/delete-account/index.ts
+          deno check --node-modules-dir=auto --no-lock supabase/functions/username-register/index.ts
+          deno check --node-modules-dir=auto --no-lock supabase/functions/recover-account/index.ts
+          deno check --node-modules-dir=auto --no-lock supabase/functions/issue-recovery-code/index.ts
+          deno check --node-modules-dir=auto --no-lock supabase/functions/delete-account/index.ts
       - name: Test atomic progress merge and concurrent writers on PostgreSQL 17
         working-directory: ${{ github.workspace }}
         env:
