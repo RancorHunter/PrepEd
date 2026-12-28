@@ -49,7 +49,7 @@ The app uses certification-specific progress namespaces so study activity for on
 
 PrepEd uses Supabase for authentication and account-associated progress storage. Certification content is retrieved from PrepEd's configured content host. The CCRN internal-preview source is retrieved from its configured GitHub-hosted source. These services may process network and operational information, such as IP address, request metadata, and security logs, under their own policies.
 
-The current native app source reviewed for this draft does not show an advertising SDK or an analytics SDK. This statement must be rechecked against the final release binary and any subsequently connected services before publication.
+The current native app source reviewed for this draft does not show an advertising SDK or an analytics SDK. During account creation and password recovery, PrepEd also checks candidate passwords against the Have I Been Pwned Pwned Passwords service using its k-anonymity range API. PrepEd hashes the password locally with SHA-1 and sends only the first five hexadecimal hash characters; the full password and full hash are not sent. The service returns matching suffixes and counts for local comparison. The check fails closed if the service is unavailable. This third-party request must be disclosed and rechecked against the deployed implementation before publication. Sources: https://haveibeenpwned.com/API/V3 and https://haveibeenpwned.com/Passwords.
 
 ### Local storage and security
 
@@ -57,7 +57,7 @@ The app stores study data locally to support continued use and session recovery.
 
 ### Choices, account access, and deletion
 
-Account sign-in is optional for local study use. Cloud synchronization requires an account. The current service does not yet provide a verified self-service password-recovery or account-deletion flow. Do not publish this policy as final until account recovery, deletion, retention, and support procedures are implemented and confirmed. Users must be given an effective, documented way to request account/data deletion before release if required by applicable platform rules and law.
+Account sign-in is optional for local study use. Cloud synchronization requires an account. The current development branch now contains one-time recovery-code enrollment and reset flows, plus account deletion requiring the current password. Recovery-code hashes are stored in a private database table; the code itself is displayed once and is not retained by PrepEd. Account deletion revokes sessions, deletes the authentication identity, cascades cloud progress and recovery-code records, and clears account-scoped local progress on the device. These flows are not yet deployed to the production Supabase project or validated against live accounts. Do not publish this policy as final until staging and production behavior, retention, support procedures, and platform requirements have been verified.
 
 ### Children's privacy
 
@@ -111,3 +111,10 @@ Items requiring final confirmation:
 - [ ] Store copy reviewed for factual accuracy and publisher independence.
 
 **Current disposition:** listing and legal content are draft material only. No public policy page, legal approval, App Store Connect submission, final icon, or release screenshot set has been created or claimed.
+
+
+### Security/privacy implementation note (2026-12-28)
+
+The app's registration and recovery Edge Functions now include server-side HIBP Pwned Passwords checks. This is an application-level mitigation. Supabase's native leaked-password-protection dashboard setting is still disabled because Supabase documents it as Pro-plan-and-above; it is not included on Free. The owner has not authorized a paid-plan upgrade. Do not represent the Supabase-native setting as enabled. The custom HIBP flow checks new and reset passwords only; it does not retrospectively scan existing account passwords.
+
+The account recovery, recovery-code issuance, deletion, and atomic progress merge code is committed but not deployed. The privacy policy remains a draft until actual provider configuration, retention, endpoint deployment, and user-flow behavior are verified.
