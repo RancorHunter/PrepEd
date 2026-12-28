@@ -215,17 +215,17 @@ These are publisher-source and mapped-claim checks, not independent clinician ap
 
 ### Automated URL reachability scan
 
-GitHub Actions run [#52216783017](https://github.com/RancorHunter/PrepEd/actions/runs/52216783017) checked the reconciled 616-record source register. Results:
+GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions/runs/52217632693) checked the reconciled 616-record source register after the AAO orbital-cellulitis citation correction. Results:
 
 | Classification | URLs |
 |---|---:|
-| Reachable (HTTP 2xx) | 468 |
-| Access restricted (HTTP 401/403/407) | 140 |
-| Server error (HTTP 5xx) | 1 |
-| Network error | 6 |
+| Reachable (HTTP 2xx) | 473 |
+| Access restricted (HTTP 401/403/407) | 139 |
+| Server error (HTTP 5xx) | 0 |
+| Network error | 3 |
 | Other HTTP error (HTTP 405) | 1 |
 
-A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The six network-error pages (NCEA, USPSTF IPV, both ASRM pages, CDC 9-month milestones, and USPSTF colorectal screening) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. One AAO orbital-cellulitis page still returns HTTP 500 and remains unresolved. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
+A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The three network-error pages (NCEA and the two ASRM pages) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
 The current register has **616 URL records: 521 pending and 95 with non-pending dispositions**, including 14 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
@@ -280,7 +280,7 @@ Current source dispositions: 14 current, 7 currency-review-required, 62 claim-al
 - **BARKLEY-0511 / 0516:** USPSTF's June 24, 2025 IPV/caregiver-abuse statement is current. It recommends screening women of reproductive age, including pregnant/postpartum patients, and finds evidence insufficient for routine screening of asymptomatic older/vulnerable adults; this does not preclude evaluation of suspected abuse.
 - **BARKLEY-0516:** NCEA's official resource page was last modified March 25, 2025 and remains a current resource for elder-abuse prevention, response, and reporting.
 
-The scan's only unresolved non-2xx source is the AAO orbital-cellulitis page returning HTTP 500. The 140 access-restricted results still need targeted publisher verification; they are not classified as dead.
+No server-error URLs remain in this scan. The three network-error pages and one 405 response were independently verified as live publisher resources. The 139 access-restricted results still need targeted publisher verification; they are not classified as dead.
 
 
 - **BARKLEY-0501:** the failing AAO clinical-statement URL was replaced with the current AAO EyeWiki *Orbital Cellulitis* article, reviewed August 12, 2026. It directly supports proptosis, painful/restricted eye movements, diplopia, fever, imaging, hospitalization, and urgent specialist evaluation. The question's clinical content was not changed.
