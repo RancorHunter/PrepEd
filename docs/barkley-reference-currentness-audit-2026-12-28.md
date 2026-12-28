@@ -15,12 +15,12 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Reference instances | 764 |
 | Unique citation strings | 721 |
 | Publisher source-register URL records | 619 (614 directly cited + 5 supplemental) |
-| Reference instances with a four-digit publication year | 380 |
-| Reference instances without a four-digit publication year | 381 |
+| Reference instances with a four-digit publication year | 403 |
+| Reference instances without a four-digit publication year | 361 |
 
 **Important distinction:** the 619 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 403 citation instances containing a four-digit year and 361 without one. The older 393 figure is stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 764 reference instances and 721 unique citation strings to 614 directly cited URLs, plus five supplemental publisher-policy/status records (619 total).
 
-The machine-readable source register currently records 764 reference instances across 619 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 721 unique citation strings, 401 year-bearing citation instances, and 362 without a four-digit year. The source register now reconciles exactly to the active batches: 764 citation instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental publisher-status sources.
+The machine-readable source register currently records 764 reference instances across 619 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 721 unique citation strings, 403 year-bearing citation instances, and 361 without a four-digit year. The source register now reconciles exactly to the active batches: 764 citation instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental publisher-status sources.
 
 ## Organization-focused triage
 
@@ -90,7 +90,7 @@ Publisher source: https://publications.aap.org/pediatrics/article/127/2/389/6518
 ## Work still required
 
 1. Resolve all 393 yearless citation instances into source identities, publication/update dates where applicable, and current publisher status.
-2. Deduplicate and verify all 609 unique URLs, recording redirects, dead links, access restrictions, superseded pages, and primary-source status.
+2. Deduplicate and verify all 614 directly cited URLs, recording redirects, dead links, access restrictions, superseded pages, and primary-source status.
 3. Complete AAP and ACOG source-specific review, including every question claim tied to each source.
 4. Review AAN references and any neurology claims against current AAN/AES guidance.
 5. Confirm the latest 764-instance/721-string/614-direct-URL reconciliation against the active batches.
