@@ -82,3 +82,8 @@ This does **not** clear the Supabase Security Advisor warning, does not replace 
 ### Recovery failure-path hardening (2026-12-28)
 
 A consumed recovery code is now restored only when Supabase Auth returns a definitive 4xx password-update rejection. For 5xx, timeout, or otherwise ambiguous outcomes, the code is not restored because the password may already have changed; the endpoint returns a support-reconciliation response. This avoids accidentally making a one-time code reusable after an ambiguous commit. The failure-injection cases still need explicit staging validation. The 4xx-restoration change was validated by local Supabase Auth lifecycle integration in run #52217253594.
+
+
+### API-level multi-device and account-isolation test expansion
+
+The local Supabase Auth integration script now signs into the same synthetic account twice (two independent sessions), submits concurrent merge_user_progress requests to the same certification key, and verifies both question attempts survive. It also creates a second account using the same local progress key, verifies the second account cannot read the first account's row under RLS, and confirms deleting the first account leaves the second account and its progress intact. This expanded REST/API-level suite is running in current-head CI run #52219466451; it is not yet counted as passed until that job completes.
