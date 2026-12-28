@@ -202,7 +202,8 @@ jobs:
       - name: Build native app target for macOS compile validation
         run: swift build --target PrepEdApp
       - name: Run Apple-platform account and offline-recovery failure-injection tests
-        run: swift test
+        # The test runner owns @main; omit the app entry point only for this test build.
+        run: swift test -Xswiftc -DPREPED_TESTING
       - name: Build pinned xtool
         timeout-minutes: 25
         run: |

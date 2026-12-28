@@ -1,5 +1,8 @@
 import SwiftUI
 
+// SwiftPM's XCTest runner supplies its own @main entry point. Keep the
+// application entry point out of the test build to avoid duplicate _main symbols.
+#if !PREPED_TESTING
 @main
 struct PrepEdApp: App {
     @AppStorage("preped.appearance") private var appearance = "system"
@@ -19,3 +22,4 @@ struct PrepEdApp: App {
         }
     }
 }
+#endif
