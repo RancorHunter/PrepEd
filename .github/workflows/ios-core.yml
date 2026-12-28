@@ -142,6 +142,11 @@ jobs:
 
   staging-account-acceptance:
     name: Isolated Supabase staging account acceptance
+    # Serialize against the staging registration IP rate limit. Concurrent
+    # workflow revisions must not consume the same five-attempt test window.
+    concurrency:
+      group: preped-staging-acceptance-${{ github.ref }}
+      cancel-in-progress: false
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     needs: core-tests
