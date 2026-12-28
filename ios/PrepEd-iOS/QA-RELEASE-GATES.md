@@ -102,9 +102,9 @@ No production database, Auth settings, Edge Functions, or user records were chan
 
 ## Outstanding release gates
 
-- Current-head CI rerun after recovery-code failure-path hardening, plus review of all test, compile, and simulator logs.
+- Current-head macOS native-app build, iOS Simulator installation/launch, and review of all simulator logs.
 - Physical iPhone install, login, study, timed-session, offline, and progress-sync acceptance. No physical device is connected to this environment.
-- Complete the pinned Supabase CLI local Auth lifecycle integration job, then obtain controlled staging/real-account acceptance for registration, token refresh, recovery-code rotation/reuse, password reset, account deletion, and cloud-progress cascade.
+- Obtain controlled staging/real-account acceptance for registration, token refresh, recovery-code rotation/reuse, password reset, account deletion, and cloud-progress cascade.
 - Production atomic synchronization is implemented in source and has passed PostgreSQL concurrency/RLS tests, but the migration and RPC are not deployed to production. Deploy to staging and verify browser/iOS multi-device conflict behavior before production approval.
 - Local account- and certification-scoped active-session recovery is implemented; simulator regression coverage and physical-device acceptance remain required.
 - Full session/exam history is implemented locally and syncs through the browser-compatible examHistory key; real-account and cross-device acceptance remain required.
@@ -145,7 +145,7 @@ On 2026-12-28, AACN's official [Certification Exam Administration FAQ](https://w
 
 ### Remaining unverified gates
 
-Source implementation now exists for atomic sync, recovery codes, and account deletion. PostgreSQL 17 merge/RLS/recovery tests and the normal local Supabase Auth lifecycle passed in run #52216783017. Remaining gates are: current-head rerun after recovery-code 4xx restoration; deploy the migration/functions to staging after authorization; staging failure-injection, controlled real-account, and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
+Source implementation now exists for atomic sync, recovery codes, and account deletion. PostgreSQL 17 merge/RLS/recovery tests and the normal local Supabase Auth lifecycle passed in run #52216783017. Remaining gates are: current-head native-app build and simulator acceptance; deploy the migration/functions to staging after authorization; staging failure-injection, controlled real-account, and multi-device acceptance; native leaked-password protection (unavailable on the current Free plan); full manual VoiceOver/Dynamic Type/contrast/iPad audit; physical iPhone acceptance; App Store screenshot/launch visual acceptance; public privacy/support URLs and legal review; full Barkley source/claim review; and qualified independent clinical approval for Barkley, CCRN, and CMC.
 
 
 ### Barkley reference-count reconciliation and preliminary publisher triage (2026-12-28)
@@ -205,7 +205,7 @@ Implemented in source:
 - Account deletion requires a valid JWT and the current password, revokes sessions, deletes the Auth identity, and clears local account-scoped progress. The existing production `user_progress` foreign key was independently checked and is `ON DELETE CASCADE`.
 - `recover-account` is configured as a public Edge Function because recovery-code verification is its authentication factor; `issue-recovery-code` and `delete-account` require JWTs.
 
-A local Supabase Auth lifecycle integration job is now in CI to create synthetic test accounts, rotate/reuse recovery codes, reset passwords, verify reauthentication, delete the account, and confirm cloud-progress cascade. This is not a production-account test.
+A local Supabase Auth lifecycle integration job passed in run #52217253594, creating synthetic accounts, rotating/reusing recovery codes, resetting passwords, verifying reauthentication, deleting the account, and confirming cloud-progress cascade. This is not a production-account test.
 
 **Not deployed:** the production project currently has only the original `username-register` Edge Function deployed. The recovery, deletion, and atomic-sync migration/functions are source-controlled only. No production accounts were created, changed, or deleted.
 
@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 616 records (611 directly cited URLs plus five supplemental); 521 pending and 95 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 616 records (611 directly cited URLs plus five supplemental); 520 pending and 96 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 GitHub Actions run #52216783017 scanned the reconciled 616-record register: 468 HTTP 2xx, 140 access-restricted (401/403/407), six network errors, one HTTP 500, and one HTTP 405. The six network-error pages (NCEA, USPSTF IPV, both ASRM pages, CDC 9-month milestones, and USPSTF colorectal screening) were independently confirmed as live official publisher pages. The NIA 405 page was also confirmed live. The AAO orbital-cellulitis page returning 500 remains unresolved. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 521 pending URLs and 95 non-pending dispositions, including 14 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 520 pending URLs and 96 non-pending dispositions, including 14 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -294,3 +294,6 @@ BARKLEY-0501's failing AAO orbital-cellulitis statement URL was replaced with th
 
 
 BARKLEY-0501's secondary AAP sinusitis reference is the 2013 CPG. It remains listed in the AAP CPG collection and its Key Action Statement 2B supports imaging for suspected orbital complications, but no formal reaffirmation date was located. It is flagged for publisher-currency confirmation under AAP's five-year review policy; the question's AAO orbital-cellulitis reference now points to the current 2026 EyeWiki article.
+
+
+Standalone privacy-policy and support-page drafts have been added under `ios/PrepEd-iOS/` and linked from the App Store metadata draft. They are not publication-ready: the operator/legal entity, monitored contact addresses, retention periods, provider locations/terms, public HTTPS hosting, and legal review remain required.
