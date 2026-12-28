@@ -418,3 +418,14 @@ BARKLEY-0485's stem was corrected from an unspecified sulfonamide antibiotic to 
 BARKLEY-0381's ACOG CPG #4 remains listed by SMFM as an endorsed partner publication and supports the EPDS/PHQ-9 screening concept, but formal currentness/reaffirmation was not established; it is now explicitly marked currency-review-required rather than pending or current.
 
 The register now contains 631 source records (626 directly cited URLs plus 5 supplemental records). Dispositions: 341 pending, 190 current, 19 currency_review_required, 58 claim_alignment_review_required, 2 access_restricted, 1 hold_for_publisher_status_confirmation, 1 current_source_partial_claim_support_full_text_review_required, 1 current_source_full_recommendation_review_required, 16 current_source_claim_alignment_review_required, 2 replace_with_primary_authority_for_clinical_claims. Publisher-currentness does not constitute qualified clinical approval.
+
+
+## Superseding inventory and link-audit checkpoint — 2026-12-28
+
+A full recount of all 13 active question batches and the rebuilt register after the latest citation corrections confirms **553 questions, 766 reference instances, 723 unique citation strings, and 631 unique source URLs**. The 631 source URLs consist of **626 directly cited URLs plus five supplemental publisher-status records**. All 766 reference instances and all 723 unique citation strings map exactly to the register; no missing or extra citation variants were found. No duplicate source URLs remain.
+
+Current source dispositions are **190 current, 19 currency-review-required, 58 claim-alignment-review-required, 16 current-source claim-alignment-review-required, two access-restricted, one publisher-status hold, one partial-claim/full-text review, one full-recommendation review, two primary-authority replacements, and 341 pending**. Non-pending does not mean independently clinically approved.
+
+The latest automated link scan on the earlier 629-URL register (run [#52234529972](https://github.com/RancorHunter/PrepEd/actions/runs/52234529972)) reported 484 reachable (HTTP 2xx), 140 access-restricted (401/403/407), four network errors, and one HTTP 405. The network-error URLs were NCEA, USPSTF prostate screening, and the two ASRM pages; the NIA advance-care-planning URL returned 405. These outcomes are transport restrictions/errors, not proof that the pages are dead. A new scan on the expanded 631-URL register is running in [#52238816392](https://github.com/RancorHunter/PrepEd/actions/runs/52238816392); its artifact will supersede the 629-URL totals.
+
+This checkpoint supersedes earlier 624-direct/629-total and 345-pending/284-non-pending figures above. Older paragraphs remain as historical audit notes and should not be treated as the current inventory.

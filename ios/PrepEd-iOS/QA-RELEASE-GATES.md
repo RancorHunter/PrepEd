@@ -160,7 +160,7 @@ Preliminary AAP publisher-policy review found that AAP reviews clinical practice
 - BARKLEY-0171 cites the 2014 bronchiolitis guideline; AAP's 2026 subcommittee review reports recommendations unchanged from 2014. Publisher currentness is confirmed; oxygen threshold and management claims still require current evidence and pediatric clinician review.
 - BARKLEY-0438 no longer cites the AAP 2011 guideline; it now cites AAFP's 2019 clinical review and FP Essentials #523. The AAFP review is not a formal guideline, so EEG/lab/imaging claims still require current primary-guidance and pediatric-neurology review.
 
-Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 629-record source register currently has 345 pending records and 284 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
+Evidence and URLs are recorded in `docs/barkley-reference-currentness-audit-2026-12-28.md`. Most Barkley corrections were citation-only. BARKLEY-0164's rationale and clinical pearl were also adjusted to remove an unsupported honey-heating claim and align with the current CDC infant-nutrition page; no stem, options, or answer key changed. The 629-record source register currently has 341 pending records and 290 records with non-pending dispositions across publisher-currency, claim-alignment, hold, access, and replacement categories. ACOG publisher-list checks were expanded; full claim alignment and qualified independent clinical signoff remain open.
 
 AACN's official FAQ rechecked on 2026-12-28 still reports CCRN Adult and CMC exam administration suspended until further notice, with tentative resumption toward the end of Q1 2027 and Q2 2027 respectively, subject to change: https://www.aacn.org/newsroom/certification-exam-administration-faq-2026
 
@@ -235,7 +235,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Barkley publisher currentness
 
-The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 766 reference instances and 723 unique citation strings from 553 questions: 624 directly cited URLs plus five supplemental publisher-status records (629 total). It records 345 pending and 284 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 424 year-bearing and 342 yearless citation instances; these metadata counts do not establish source currency. One AAP source (BARKLEY-0180) is beyond the publisher's five-year review point without a newer reaffirmation located; that question remains held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
+The source register `data/audits/barkley-publisher-source-register.json` now reconciles all 766 reference instances and 723 unique citation strings from 553 questions: 624 directly cited URLs plus five supplemental publisher-status records (629 total). It records 341 pending and 290 non-pending dispositions; the latter are not all fully verified or clinically approved. The source-batch recount confirms 424 year-bearing and 342 yearless citation instances; these metadata counts do not establish source currency. One AAP source (BARKLEY-0180) is beyond the publisher's five-year review point without a newer reaffirmation located; that question remains held for current reaffirmation status. See `docs/barkley-reference-currentness-audit-2026-12-28.md`. No independent pediatric/primary-care clinical signoff has been obtained.
 
 ### CCRN Adult and CMC clinical status
 
@@ -255,7 +255,7 @@ ACOG's December 2026 List of Titles confirms the latest review dates for ten que
 
 IDSA's current guideline index lists the joint AAN/ACR/IDSA 2020 Lyme guideline as current. The AAN/AES 2015 first-seizure guideline is reported as reaffirmed 2024 by a secondary index, but official AAN status remains unconfirmed and the source is held.
 
-Barkley source register: 629 records (624 directly cited URLs plus five supplemental); 345 pending and 284 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
+Barkley source register: 631 records (626 directly cited URLs plus five supplemental); 341 pending and 290 with non-pending dispositions (including currency, claim-alignment, hold, access, and replacement statuses). These dispositions are not independent clinical approval. Full source and claim alignment plus qualified independent clinical signoff remain release blockers.
 
 
 ### Additional Barkley source verification and link audit (2026-12-28)
@@ -267,7 +267,7 @@ Three more source records were verified against official publisher resources and
 
 Run [#52222511687](https://github.com/RancorHunter/PrepEd/actions/runs/52222511687) completed the 625-URL link scan: 480 HTTP 2xx, 141 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error pages (NCEA and both ASRM pages) were independently verified as live official publisher resources; the NIA 405 page was also verified live. BARKLEY-0501's current AAO EyeWiki link resolves. Access-restricted responses are not classified as dead links. Link reachability is not publisher-currentness or clinical claim approval.
 
-The current source register now records 345 pending URLs and 284 non-pending dispositions, including 185 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
+The current source register now records 345 pending URLs and 284 non-pending dispositions, including 190 current sources. Full publisher review and independent pediatric/primary-care signoff remain open.
 
 
 Three AAO source records were also corrected and marked current:
@@ -358,3 +358,6 @@ Two misdirected primary-source links were repaired: BARKLEY-0123 now links to th
 
 
 Additional source work: corrected BARKLEY-0131 to cite ADA Standards of Care—2026 Section 2 recommendation 2.32 and the 2024 ACOG Clinical Practice Update; corrected BARKLEY-0137 to distinguish the USPSTF final recommendation from the joint ACOG/SMFM practice advisory; corrected BARKLEY-0485's nonspecific sulfonamide trigger to dapsone because CPIC classifies dapsone high risk but sulfamethoxazole low-to-no risk; and moved BARKLEY-0381's ACOG mental-health guideline to currency-review-required pending formal reaffirmation/currentness confirmation.
+
+
+The latest complete inventory recount (after current maternal-health/G6PD citation corrections) confirms 553 questions, 766 reference instances, 723 unique citation strings, and 631 unique URLs (626 directly cited plus five supplemental). All citation variants reconcile exactly; no duplicates or missing/extra variants. Dispositions: 190 current, 19 currency-review-required, 58 claim-alignment-review-required, 16 current-source claim-alignment reviews, two access-restricted, one publisher-status hold, one partial-claim/full-text review, one full-recommendation review, two primary-authority replacements, and 341 pending. The current link scan is running in [#52238816392](https://github.com/RancorHunter/PrepEd/actions/runs/52238816392); the previous 629-URL scan in [#52234529972](https://github.com/RancorHunter/PrepEd/actions/runs/52234529972) reported 484 HTTP 2xx, 140 access-restricted, four network errors, and one HTTP 405. These transport classifications do not establish publisher currentness.
