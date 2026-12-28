@@ -76,7 +76,8 @@ const progress = await fetch(base + "/rest/v1/rpc/merge_user_progress", {
   headers: { ...headers, Authorization: "Bearer " + resetSession.access_token },
   body: JSON.stringify({ p_incoming: { "preped:fnp:v1:progress:aanpcb-fnp-c": { attempts: [] } } })
 });
-assert.equal(progress.status, 200, "Could not create test progress before account deletion.");
+const progressError = progress.status === 200 ? "" : await progress.clone().text();
+assert.equal(progress.status, 200, "Could not create test progress before account deletion: " + progressError);
 
 const wrongDelete = await request("/functions/v1/delete-account", { password: initialPassword }, resetSession.access_token);
 assert.equal(wrongDelete.response.status, 401, "Account deletion accepted an incorrect current password.");
