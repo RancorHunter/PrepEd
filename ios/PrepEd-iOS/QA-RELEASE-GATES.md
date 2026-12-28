@@ -330,3 +330,6 @@ Additional topic-label repairs were applied to BARKLEY-0135, -0345, -0422, -0425
 
 
 Final source-register reconciliation after duplicate URL removal: 553 questions; 768 references; 725 unique citation strings; 618 directly cited URLs plus five supplemental records (623 total). All active citation variants are represented exactly once. Dispositions: 106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 1 partial-claim/full-text review, 1 full-recommendation review, 2 primary-authority replacements, 1 current-label hold, 4 current-source claim-alignment reviews, and 432 pending. Independent clinical signoff remains outstanding.
+
+
+The latest content changes also corrected citations for BARKLEY-0130 (ACOG, CDC, and USPSTF folic acid guidance), BARKLEY-0110 (CDC and AASLD-IDSA HCV testing), BARKLEY-0160 (MedlinePlus infant weight-gain milestones), BARKLEY-0159 (current CDC autism screening page), BARKLEY-0414 (current CDC HPV vaccination page), and BARKLEY-0470 (2026–2027 influenza guidance). The current CDC source queue has zero pending URLs; two older CDC resources remain on currency watch.
