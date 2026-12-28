@@ -356,7 +356,7 @@ export async function initializeUsernameAuth({
     clearTimeout(syncTimer);syncPending=false;
     signOutButton.disabled=true;
     try{
-      const {error}=await client.auth.signOut();
+      const {error}=await client.auth.signOut({scope:"local"});
       if(error)throw error;
       showUser(null);setMode("signin");setMessage("You have been signed out.");
       if(typeof dialog?.showModal==="function"&&!dialog.open)dialog.showModal();
