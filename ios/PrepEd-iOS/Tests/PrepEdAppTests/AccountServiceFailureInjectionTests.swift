@@ -118,7 +118,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
 
         do {
             try await service.syncProgressState(payload, expectedAccountID: "user-a")
-            XCTFail("The simulated 503 response must surface as a failed sync.")
+            XCTFail("The simulated transport interruption must surface as a failed sync.")
         } catch {
             XCTAssertEqual(service.account?.id, "user-a")
         }
