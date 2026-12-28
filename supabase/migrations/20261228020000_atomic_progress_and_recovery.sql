@@ -347,3 +347,6 @@ $$;
 
 revoke all on function public.merge_user_progress(jsonb) from public, anon;
 grant execute on function public.merge_user_progress(jsonb) to authenticated;
+
+-- Refresh PostgREST's RPC schema cache after creating the callable functions.
+notify pgrst, 'reload schema';
