@@ -10,6 +10,7 @@ struct AccountView: View {
     @State private var recoveryCodeInput = ""
     @State private var newPassword = ""
     @State private var deletePassword = ""
+    @State private var issueRecoveryPassword = ""
     @State private var confirmingDelete = false
     @State private var message: String?
     @AppStorage("preped.appearance") private var appearance = "system"
@@ -43,6 +44,20 @@ struct AccountView: View {
                         Button("I've saved this code") {
                             account.clearRecoveryCode()
                         }
+                    }
+                } else {
+                    Section("Password recovery") {
+                        Text("Create a one-time recovery code. You will need your current password to generate it.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                        SecureField("Current password", text: $issueRecoveryPassword)
+                        Button("Generate recovery code") {
+                            Task {
+                                do {
+                                    try await account.issueRecoveryCode(currentPassword: issueRecoveryPassword)
+                                    issueRecoveryPassword = ""
+                                } catch { message = error.localizedDescription }
+                            }
+                        }.disabled(issueRecoveryPassword.isEmpty || account.isBusy)
                     }
                 }
                 Section("Delete account") {
