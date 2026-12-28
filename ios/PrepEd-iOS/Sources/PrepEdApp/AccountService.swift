@@ -141,12 +141,12 @@ public final class AccountService: ObservableObject {
     }
 
     public func register(username: String, password: String) async throws {
-        authRequestGeneration += 1
-        let requestGeneration = authRequestGeneration
         let normalized = try Self.normalize(username)
         guard AccountPasswordPolicy.isValid(password) else {
             throw AccountError.invalidCredentials("Use at least 10 characters and no more than 72 UTF-8 bytes.")
         }
+        authRequestGeneration += 1
+        let requestGeneration = authRequestGeneration
         isBusy = true
         defer { isBusy = false }
         var request = URLRequest(url: projectURL.appending(path: "functions/v1/username-register"))
