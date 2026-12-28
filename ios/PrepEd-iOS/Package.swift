@@ -9,11 +9,13 @@ var targets: [Target] = [
     .target(name: "PrepEdCore")
 ]
 
-// SwiftUI, Security, and Combine are Apple-platform frameworks. Keep the
-// portable core and its tests buildable on Linux without compiling the app UI.
-#if !os(Linux)
+// Keep the app product visible to xtool's Linux/WSL host so it can
+// cross-compile the SwiftUI target for iOS. Linux core-test runs do not build
+// this product; Apple-only framework and failure-injection tests stay gated.
 products.append(.library(name: "PrepEdApp", targets: ["PrepEdApp"]))
 targets.append(.target(name: "PrepEdApp", dependencies: ["PrepEdCore"]))
+
+#if !os(Linux)
 targets.append(.testTarget(
     name: "PrepEdAppTests",
     dependencies: ["PrepEdApp", "PrepEdCore"]
