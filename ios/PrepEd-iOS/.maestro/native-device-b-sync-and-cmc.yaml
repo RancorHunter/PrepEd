@@ -1,0 +1,78 @@
+appId: com.preped.mobile
+---
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- tapOn: "PrepEd account"
+- tapOn: "Username"
+- inputText: "__USERNAME__"
+- tapOn: "Password"
+- inputText: "__PASSWORD__"
+- hideKeyboard
+- tapOn: "Sign in"
+- extendedWaitUntil:
+    visible: "Signed in successfully."
+    timeout: 45000
+- tapOn: "Done"
+- tapOn: "FNP-C"
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "YOUR PROGRESS"
+    direction: DOWN
+    timeout: 90000
+- extendedWaitUntil:
+    visible: "Attempts: 1"
+    timeout: 90000
+- stopApp
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- scrollUntilVisible:
+    element:
+      text: "CMC"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "CMC"
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- tapOn: "Question of the Day"
+- extendedWaitUntil:
+    visible: "Submit answer"
+    timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "Option A:.*"
+      isRegex: true
+    direction: DOWN
+    timeout: 30000
+- tapOn:
+    text: "Option A:.*"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Submit answer"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Submit answer"
+- assertVisible:
+    text: "Correct|Incorrect"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Finish session"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Finish session"
+- assertVisible: "Session complete"
+- tapOn: "Return to study modes"
+- scrollUntilVisible:
+    element:
+      text: "YOUR PROGRESS"
+    direction: DOWN
+    timeout: 30000
+- assertVisible: "Attempts: 1"
+- stopApp

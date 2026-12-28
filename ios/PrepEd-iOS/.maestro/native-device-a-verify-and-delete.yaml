@@ -1,0 +1,53 @@
+appId: com.preped.mobile
+---
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- scrollUntilVisible:
+    element:
+      text: "CMC"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "CMC"
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "YOUR PROGRESS"
+    direction: DOWN
+    timeout: 90000
+- extendedWaitUntil:
+    visible: "Attempts: 1"
+    timeout: 90000
+- stopApp
+- launchApp
+- tapOn: "PrepEd account"
+- extendedWaitUntil:
+    visible: "Signed in"
+    timeout: 30000
+- scrollUntilVisible:
+    element:
+      text: "Delete account and cloud progress"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Delete account and cloud progress"
+- scrollUntilVisible:
+    element:
+      text: "Current password"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Current password"
+- inputText: "__PASSWORD__"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      text: "Permanently delete account"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Permanently delete account"
+- scrollUntilVisible:
+    element:
+      text: "Your account and cloud progress have been deleted."
+    direction: DOWN
+    timeout: 45000

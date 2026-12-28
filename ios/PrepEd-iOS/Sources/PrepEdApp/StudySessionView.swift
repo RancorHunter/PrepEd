@@ -460,6 +460,7 @@ struct StudySessionView: View {
             Text(title).font(.caption2).foregroundStyle(.secondary)
         }
         .accessibilityElement(children: .combine)
+        .accessibilityLabel("\(title): \(value)")
     }
 
     private func toggleBookmark(_ question: PrepQuestion) {

@@ -46,6 +46,12 @@ appId: com.preped.mobile
     isRegex: true
 - scrollUntilVisible:
     element:
+      text: "CLINICAL PEARL"
+    direction: DOWN
+    timeout: 30000
+- assertVisible: "REFERENCES"
+- scrollUntilVisible:
+    element:
       text: "Finish session"
     direction: DOWN
     timeout: 30000
@@ -54,6 +60,9 @@ appId: com.preped.mobile
 - assertVisible: "YOUR STUDY LIBRARY"
 - tapOn: "FNP-C"
 - tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
 - scrollUntilVisible:
     element:
       text: "Finish session"
@@ -67,37 +76,5 @@ appId: com.preped.mobile
       text: "YOUR PROGRESS"
     direction: DOWN
     timeout: 30000
+- assertVisible: "Attempts: 1"
 - stopApp
-- launchApp
-- tapOn: "PrepEd account"
-- scrollUntilVisible:
-    element:
-      text: "__USERNAME__"
-    direction: DOWN
-    timeout: 30000
-- assertVisible: "Signed in"
-- scrollUntilVisible:
-    element:
-      text: "Delete account and cloud progress"
-    direction: DOWN
-    timeout: 30000
-- tapOn: "Delete account and cloud progress"
-- scrollUntilVisible:
-    element:
-      text: "Current password"
-    direction: DOWN
-    timeout: 30000
-- tapOn: "Current password"
-- inputText: "__PASSWORD__"
-- hideKeyboard
-- scrollUntilVisible:
-    element:
-      text: "Permanently delete account"
-    direction: DOWN
-    timeout: 30000
-- tapOn: "Permanently delete account"
-- scrollUntilVisible:
-    element:
-      text: "Your account and cloud progress have been deleted."
-    direction: DOWN
-    timeout: 45000
