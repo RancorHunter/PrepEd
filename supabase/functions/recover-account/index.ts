@@ -43,13 +43,6 @@ Deno.serve(async request => {
       || password.length < 10 || new TextEncoder().encode(password).length > 72) {
       return reply(400, { error: "Unable to verify recovery details. Check the username, recovery code, and password requirements." }, origin);
     }
-    let compromised: boolean;
-    try {
-      compromised = await isKnownCompromisedPassword(password);
-    } catch {
-      return reply(503, { error: "Password security screening is temporarily unavailable. Please try again." }, origin);
-    }
-    if (compromised) return reply(400, { error: "Choose a password that has not appeared in known data breaches." }, origin);
     const supabaseUrl = Deno.env.get("SUPABASE_URL");
     const secretKeys = Deno.env.get("SUPABASE_SECRET_KEYS");
     const secret = secretKeys ? JSON.parse(secretKeys)?.default : Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");
@@ -63,6 +56,13 @@ Deno.serve(async request => {
     if (limitError) return reply(503, { error: "Account recovery is temporarily unavailable." }, origin);
     const limit = Array.isArray(limitRows) ? limitRows[0] : limitRows;
     if (!limit?.allowed) return reply(429, { error: "Unable to verify recovery details. Try again later." }, origin);
+    let compromised: boolean;
+    try {
+      compromised = await isKnownCompromisedPassword(password);
+    } catch {
+      return reply(503, { error: "Password security screening is temporarily unavailable. Please try again." }, origin);
+    }
+    if (compromised) return reply(400, { error: "Choose a password that has not appeared in known data breaches." }, origin);
     const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(recoveryCode));
     const hash = Array.from(new Uint8Array(digest)).map(value => value.toString(16).padStart(2, "0")).join("");
     const { data: userId, error: consumeError } = await admin.rpc("consume_account_recovery_code", {
