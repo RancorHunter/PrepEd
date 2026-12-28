@@ -312,3 +312,6 @@ The expanded CDC review added currentness dispositions for 23 additional sources
 
 
 BARKLEY-0062's clinical pearl now specifies CDC's 21-day postexposure prophylaxis windows for asymptomatic household contacts and high-risk contacts, and cites the current CDC PEP guidance (updated December 2, 2025). The source register now reconciles 553 questions, 764 reference instances, 721 unique citation strings, 614 directly cited URLs, and five supplemental records (619 total): 481 pending, 138 non-pending, including 55 current. All citation variants match the active batches.
+
+
+BARKLEY-0062's pertussis source set includes the CDC postexposure-prophylaxis page updated December 2, 2025 in addition to the PCR and treatment pages. BARKLEY-0409's CDC sickle-cell fever and infection pages are also confirmed current (updated May 14, 2024 and August 7, 2026).
