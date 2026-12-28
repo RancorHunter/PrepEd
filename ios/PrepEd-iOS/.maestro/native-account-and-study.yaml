@@ -10,9 +10,11 @@ appId: com.preped.mobile
 - inputText: "__PASSWORD__"
 - hideKeyboard
 - tapOn: "Create account"
-- extendedWaitUntil:
-    visible: "I've saved this code"
-    timeout: 60000
+- scrollUntilVisible:
+    element:
+      text: "I've saved this code"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "I've saved this code"
 - tapOn: "Done"
 - tapOn: "FNP-C"
@@ -52,17 +54,27 @@ appId: com.preped.mobile
 - assertVisible: "YOUR STUDY LIBRARY"
 - tapOn: "FNP-C"
 - tapOn: "Start studying"
-- extendedWaitUntil:
-    visible: "Finish session"
+- scrollUntilVisible:
+    element:
+      text: "Finish session"
+    direction: DOWN
     timeout: 90000
 - tapOn: "Finish session"
 - assertVisible: "Session complete"
 - tapOn: "Return to study modes"
-- assertVisible: "YOUR PROGRESS"
+- scrollUntilVisible:
+    element:
+      text: "YOUR PROGRESS"
+    direction: DOWN
+    timeout: 30000
 - stopApp
 - launchApp
 - tapOn: "PrepEd account"
-- assertVisible: "__USERNAME__"
+- scrollUntilVisible:
+    element:
+      text: "__USERNAME__"
+    direction: DOWN
+    timeout: 30000
 - assertVisible: "Signed in"
 - scrollUntilVisible:
     element:
@@ -84,6 +96,8 @@ appId: com.preped.mobile
     direction: DOWN
     timeout: 30000
 - tapOn: "Permanently delete account"
-- extendedWaitUntil:
-    visible: "Your account and cloud progress have been deleted."
+- scrollUntilVisible:
+    element:
+      text: "Your account and cloud progress have been deleted."
+    direction: DOWN
     timeout: 45000
