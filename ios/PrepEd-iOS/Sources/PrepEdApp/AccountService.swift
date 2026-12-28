@@ -31,7 +31,7 @@ private struct RegistrationResponse: Decodable {
     let recoveryCode: String
 }
 
-private struct StoredAuth: Codable {
+private struct StoredAuth: Codable, Sendable {
     let accessToken: String
     let refreshToken: String
     let expiresAt: Date
