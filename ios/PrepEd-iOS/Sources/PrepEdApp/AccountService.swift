@@ -59,6 +59,7 @@ public final class AccountService: ObservableObject {
     private var refreshInFlight: Task<StoredAuth, Error>?
     private var refreshInFlightID: UUID?
     private var authGeneration = 0
+    private var authRequestGeneration = 0
 
     // Internal dependency injection keeps production defaults unchanged while
     // allowing deterministic URLProtocol failure-injection tests on Apple platforms.
@@ -85,6 +86,8 @@ public final class AccountService: ObservableObject {
     }
 
     private func authenticate(email: String, password: String) async throws {
+        authRequestGeneration += 1
+        let requestGeneration = authRequestGeneration
         isBusy = true
         lastError = nil
         defer { isBusy = false }
@@ -107,6 +110,9 @@ public final class AccountService: ObservableObject {
             guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
                 throw Self.serverError(data, fallback: "Sign-in failed. Check your username and password.")
             }
+            guard requestGeneration == authRequestGeneration else {
+                throw AccountError.accountChanged
+            }
             let decoded = try JSONDecoder().decode(AuthResponse.self, from: data)
             let username = decoded.user.app_metadata?.username
                 ?? decoded.user.user_metadata?.username
@@ -127,12 +133,16 @@ public final class AccountService: ObservableObject {
             account = newAccount
             lastError = nil
         } catch {
-            lastError = error.localizedDescription
+            if requestGeneration == authRequestGeneration {
+                lastError = error.localizedDescription
+            }
             throw error
         }
     }
 
     public func register(username: String, password: String) async throws {
+        authRequestGeneration += 1
+        let requestGeneration = authRequestGeneration
         let normalized = try Self.normalize(username)
         guard AccountPasswordPolicy.isValid(password) else {
             throw AccountError.invalidCredentials("Use at least 10 characters and no more than 72 UTF-8 bytes.")
@@ -148,13 +158,18 @@ public final class AccountService: ObservableObject {
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Account registration failed.")
         }
+        guard requestGeneration == authRequestGeneration else {
+            throw AccountError.accountChanged
+        }
         let registration = try JSONDecoder().decode(RegistrationResponse.self, from: data)
-        recoveryCode = registration.recoveryCode
         try await authenticate(email: normalized + "@users.preped.invalid", password: password)
+        recoveryCode = registration.recoveryCode
     }
 
     public func issueRecoveryCode(currentPassword: String) async throws {
         let auth = try await validAuth()
+        let requestGeneration = authRequestGeneration
+        let generation = authGeneration
         isBusy = true
         defer { isBusy = false }
         var request = URLRequest(url: projectURL.appending(path: "functions/v1/issue-recovery-code"))
@@ -167,7 +182,13 @@ public final class AccountService: ObservableObject {
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Could not create a recovery code.")
         }
-        recoveryCode = try JSONDecoder().decode(RecoveryCodeResponse.self, from: data).recoveryCode
+        let issuedCode = try JSONDecoder().decode(RecoveryCodeResponse.self, from: data).recoveryCode
+        guard requestGeneration == authRequestGeneration,
+              generation == authGeneration,
+              storedAuth?.refreshToken == auth.refreshToken else {
+            throw AccountError.accountChanged
+        }
+        recoveryCode = issuedCode
     }
 
     public func clearRecoveryCode() {
@@ -196,6 +217,8 @@ public final class AccountService: ObservableObject {
 
     public func deleteAccount(currentPassword: String) async throws {
         let auth = try await validAuth()
+        let requestGeneration = authRequestGeneration
+        let generation = authGeneration
         isBusy = true
         defer { isBusy = false }
         var request = URLRequest(url: projectURL.appending(path: "functions/v1/delete-account"))
@@ -209,6 +232,12 @@ public final class AccountService: ObservableObject {
             throw Self.serverError(data, fallback: "Account deletion failed.")
         }
         ProgressStorageKey.clearLocalData(accountID: auth.account.id)
+        guard requestGeneration == authRequestGeneration,
+              generation == authGeneration,
+              storedAuth?.refreshToken == auth.refreshToken else {
+            throw AccountError.accountChanged
+        }
+        authRequestGeneration += 1
         authGeneration += 1
         refreshInFlight = nil
         refreshInFlightID = nil
@@ -219,6 +248,7 @@ public final class AccountService: ObservableObject {
     }
 
     public func signOut() {
+        authRequestGeneration += 1
         authGeneration += 1
         refreshInFlight = nil
         refreshInFlightID = nil
@@ -427,6 +457,7 @@ public final class AccountService: ObservableObject {
 
 public enum AccountError: Error, LocalizedError {
     case notSignedIn
+    case accountChanged
     case invalidCredentials(String)
     case server(String)
     case keychain(OSStatus)
@@ -434,6 +465,7 @@ public enum AccountError: Error, LocalizedError {
     public var errorDescription: String? {
         switch self {
         case .notSignedIn: "Sign in to sync progress."
+        case .accountChanged: "The active account changed while this request was in progress. The current account session was preserved; retry the action if needed."
         case .invalidCredentials(let message), .server(let message): message
         case .keychain(let status): "Secure account storage failed (\(status))."
         }
