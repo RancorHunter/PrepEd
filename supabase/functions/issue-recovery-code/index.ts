@@ -32,6 +32,14 @@ Deno.serve(async request => {
     const { data: verified, error: verifyError } = await client.auth.signInWithPassword({ email: identity.user.email, password });
     if (verifyError || verified.user?.id !== identity.user.id) return reply(401, { error: "Current password was not accepted." }, origin);
     const admin = createClient(url, secret, { auth: { autoRefreshToken: false, persistSession: false } });
+    const ip = request.headers.get("cf-connecting-ip") || request.headers.get("x-real-ip")
+      || request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
+    const { data: limitRows, error: limitError } = await admin.rpc("consume_registration_attempt", {
+      p_ip: ip, p_max_attempts: 5, p_window_seconds: 900
+    });
+    if (limitError) return reply(503, { error: "Recovery-code service is temporarily unavailable." }, origin);
+    const limit = Array.isArray(limitRows) ? limitRows[0] : limitRows;
+    if (!limit?.allowed) return reply(429, { error: "Too many recovery-code requests. Try again later." }, origin);
     const bytes = crypto.getRandomValues(new Uint8Array(24));
     const recoveryCode = btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
     const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(recoveryCode));
