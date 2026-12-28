@@ -198,7 +198,7 @@ Four citation records were reclassified to their actual source publishers rather
 
 ### Updated source-register counts
 
-The current machine-readable register records 623 source records: 432 pending and 191 with non-pending dispositions. The non-pending statuses are: 106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 3 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 419 citation instances with a four-digit year and 349 without one; these counts are metadata triage only, not currency determinations.
+The current machine-readable register records 623 source records: 432 pending and 191 with non-pending dispositions. The non-pending statuses are: 106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 held for publisher-status confirmation, 2 access-restricted, 1 current source with partial claim support/full-text review required, 1 current source with full-recommendation review required, 2 requiring replacement with primary authority for clinical claims, 1 held for current-label verification, and 4 current sources with claim-alignment review required. These dispositions do not constitute independent clinical signoff. The direct source-batch recount found 419 citation instances with a four-digit year and 349 without one; these counts are metadata triage only, not currency determinations.
 
 
 ## Additional publisher verification and link reachability — 2026-12-28
@@ -256,7 +256,7 @@ The source register was rebuilt from all 13 active question batches rather than 
 - 768 reference instances
 - 725 unique citation strings
 - 618 directly cited URLs plus 5 supplemental publisher-status records = 619 register records
-- 764 per-source citation instances and 721 per-source citation variants
+- 768 per-source citation instances and 725 per-source citation variants
 - Every active question ID and every active citation variant is represented; no missing URL or citation-variant mappings remain
 
 Question stems, options, answer keys, rationales, and clinical pearls were not changed in this citation correction. The following source-reference issues were corrected:
@@ -270,7 +270,7 @@ Question stems, options, answer keys, rationales, and clinical pearls were not c
 
 The two CDC study-design/risk references are archived material last updated/reviewed in 2011–2012. They are appropriate foundational epidemiology references but are not current clinical guidelines; they remain explicitly classified for currency review rather than marked current.
 
-Current source dispositions: 106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 5 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 432 pending.
+Current source dispositions: 106 current, 11 currency-review-required, 60 claim-alignment-review-required, 3 publisher-status holds, 2 access-restricted, 6 current-source claim-alignment/full-text/recommendation review items, 2 primary-authority replacements, 1 current-label hold, and 432 pending.
 
 
 ### Additional current-source confirmations from the current 623-record source set
@@ -343,7 +343,7 @@ Two additional current CDC sources are now represented in the register: the pert
 
 - **BARKLEY-0409:** removed the 2014 NHLBI expert-panel report and a generic CDC overview URL from the active references; replaced them with the direct CDC sickle-cell fever page (updated May 14, 2024; reviewed May 15, 2024) and the CDC sickle-cell infection page (updated August 7, 2026). Both directly support urgent evaluation for fever/infection in a child with SCD. The prior source URLs were removed from the active register.
 - Corrected taxonomy/topic mismatches that could corrupt subject-level study navigation: BARKLEY-0306's topic now matches its Erikson toddler-development question; BARKLEY-0410's subtopic now describes the childhood leukemia workup; BARKLEY-0444 now identifies booster-seat transition; and BARKLEY-0451, -0452, -0453, -0455, -0456, -0457, -0458, and -0459 now have subtopics aligned with their actual clinical questions.
-- The active batches and machine-readable source register still reconcile exactly: 553 questions, 768 reference instances, 725 unique citation strings, 618 directly cited URLs, plus five supplemental records (623 total). All 768 reference instances and all 721 citation variants are represented in the register; zero active citation variants are unregistered.
+- The active batches and machine-readable source register still reconcile exactly: 553 questions, 768 reference instances, 725 unique citation strings, 618 directly cited URLs, plus five supplemental records (623 total). All 768 reference instances and all 725 citation variants are represented in the register; zero active citation variants are unregistered.
 
 
 The final network-error follow-up confirmed the USPSTF lung-cancer screening page is the live March 9, 2021 final recommendation: annual LDCT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. The page shows no replacement final statement or update-in-progress notice. This closes the last unverified network-error result in the 623-record link scan; the 141 access-restricted URLs remain a separate targeted-verification task.
