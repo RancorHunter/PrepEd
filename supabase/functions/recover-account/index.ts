@@ -11,6 +11,22 @@ const cors = (origin: string | null) => ({
 const reply = (status: number, body: Record<string, unknown>, origin: string | null) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors(origin), "Content-Type": "application/json", "Cache-Control": "no-store" } });
 
+async function isKnownCompromisedPassword(password: string): Promise<boolean> {
+  const digest = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(password));
+  const hash = Array.from(new Uint8Array(digest)).map(value => value.toString(16).padStart(2, "0")).join("").toUpperCase();
+  const response = await fetch("https://api.pwnedpasswords.com/range/" + hash.slice(0, 5), {
+    headers: { "Add-Padding": "true" },
+    signal: AbortSignal.timeout(5000)
+  });
+  if (!response.ok) throw new Error("Password screening service unavailable");
+  const suffix = hash.slice(5);
+  const matches = (await response.text()).split(/\\r?\\n/);
+  return matches.some(line => {
+    const [candidate, count] = line.trim().split(":");
+    return candidate?.toUpperCase() === suffix && Number(count) > 0;
+  });
+}
+
 Deno.serve(async request => {
   const origin = request.headers.get("origin");
   if (origin && !allowedOrigins.has(origin)) return reply(403, { error: "Origin not allowed." }, origin);
@@ -27,6 +43,13 @@ Deno.serve(async request => {
       || password.length < 10 || new TextEncoder().encode(password).length > 72) {
       return reply(400, { error: "Unable to verify recovery details. Check the username, recovery code, and password requirements." }, origin);
     }
+    let compromised: boolean;
+    try {
+      compromised = await isKnownCompromisedPassword(password);
+    } catch {
+      return reply(503, { error: "Password security screening is temporarily unavailable. Please try again." }, origin);
+    }
+    if (compromised) return reply(400, { error: "Choose a password that has not appeared in known data breaches." }, origin);
     const supabaseUrl = Deno.env.get("SUPABASE_URL");
     const secretKeys = Deno.env.get("SUPABASE_SECRET_KEYS");
     const secret = secretKeys ? JSON.parse(secretKeys)?.default : Deno.env.get("SUPABASE_SERVICE_ROLE_KEY");

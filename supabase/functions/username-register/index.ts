@@ -36,6 +36,22 @@ function json(
   });
 }
 
+async function isKnownCompromisedPassword(password: string): Promise<boolean> {
+  const digest = await crypto.subtle.digest("SHA-1", new TextEncoder().encode(password));
+  const hash = Array.from(new Uint8Array(digest)).map(value => value.toString(16).padStart(2, "0")).join("").toUpperCase();
+  const response = await fetch("https://api.pwnedpasswords.com/range/" + hash.slice(0, 5), {
+    headers: { "Add-Padding": "true" },
+    signal: AbortSignal.timeout(5000)
+  });
+  if (!response.ok) throw new Error("Password screening service unavailable");
+  const suffix = hash.slice(5);
+  const matches = (await response.text()).split(/\\r?\\n/);
+  return matches.some(line => {
+    const [candidate, count] = line.trim().split(":");
+    return candidate?.toUpperCase() === suffix && Number(count) > 0;
+  });
+}
+
 Deno.serve(async (request: Request) => {
   const origin = request.headers.get("origin");
   if (origin && !allowedOrigins.has(origin)) {
@@ -107,6 +123,15 @@ Deno.serve(async (request: Request) => {
     const passwordBytes = new TextEncoder().encode(password).length;
     if (password.length < 10 || passwordBytes > 72) {
       return json(400, { error: "Use at least 10 characters and no more than 72 UTF-8 bytes." }, origin);
+    }
+    let compromised: boolean;
+    try {
+      compromised = await isKnownCompromisedPassword(password);
+    } catch {
+      return json(503, { error: "Password security screening is temporarily unavailable. Please try again." }, origin);
+    }
+    if (compromised) {
+      return json(400, { error: "Choose a password that has not appeared in known data breaches." }, origin);
     }
 
     const { data, error } = await admin.auth.admin.createUser({
