@@ -63,7 +63,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 
 ## Automated verification status
 
-The latest completed portable-core and local Auth integration evidence is GitHub Actions run [#52216783017](https://github.com/RancorHunter/PrepEd/actions/runs/52216783017), on app/content commit `a388f9a879f8c3d594ca959471546cd7d493f03d`. It passed **77 Swift tests with zero failures**, content inventory/blueprint checks, Deno Edge Function type checks, PostgreSQL 17 atomic-merge/concurrency/RLS tests, and the local Supabase Auth lifecycle. The native app build and iOS Simulator smoke-test job in that run is queued; a current-head macOS build and simulator install/launch are not yet verified. The recovery-code 4xx-restoration hardening was committed after this run and is awaiting a current-head CI rerun.
+The latest completed backend/core verification for the current recovery implementation is GitHub Actions run [#52217253594](https://github.com/RancorHunter/PrepEd/actions/runs/52217253594), on code commit `564e100e3d14bead0d157f9b2a2a069797e7f394`. It passed **77 Swift tests with zero failures**, content inventory/blueprint checks, Deno Edge Function type checks, PostgreSQL 17 atomic-merge/concurrency/RLS tests, and the local Supabase Auth lifecycle including the recovery-code 4xx-restoration change. The native app build and iOS Simulator smoke-test job in that run is queued; a current-head macOS build and simulator install/launch are not yet verified. A later content/source-register scan is running on the updated 616-record source set.
 
 This release-gate document is refreshed separately from the app code. The workflow pins the read-only xtool build-tool checkout to d802c719e43fb2d66a7c7879f7dff75bfdd96a27 so builds do not silently change when xtool's main branch advances.
 
@@ -94,7 +94,7 @@ The native password policy now matches browser and Edge Function validation: at 
 
 Outstanding server/account gates cannot be safely solved with client-only changes:
 - Atomic progress merge, recovery-code issuance/reset, and current-password-confirmed account deletion are implemented in source with PostgreSQL/local Auth integration tests. Their migration and Edge Functions are not deployed to production.
-- Username-only accounts cannot use email reset because their synthetic `users.preped.invalid` addresses are not deliverable. The source branch instead provides single-use 192-bit recovery codes; the normal local Auth lifecycle passed in run #52216783017. The later recovery-code restoration-on-4xx change awaits CI rerun and staging failure-injection testing.
+- Username-only accounts cannot use email reset because their synthetic `users.preped.invalid` addresses are not deliverable. The source branch instead provides single-use 192-bit recovery codes; the normal local Auth lifecycle and recovery-code restoration-on-4xx change passed in run #52217253594. Staging failure-injection testing remains outstanding.
 - The production project still has only the original `username-register` Edge Function deployed. Production deployment requires explicit approval.
 - Supabase leaked-password protection remains disabled because it is a Pro-plan feature. Registration and recovery use an application-level HIBP range check, which does not clear the native Security Advisor warning.
 
@@ -215,7 +215,7 @@ The connected Supabase organization is on the Free plan. Supabase's native leake
 
 ### Real-account and device testing
 
-- Synthetic local Auth lifecycle testing passed in CI; live/staging user testing and recovery failure-injection testing remain outstanding.
+- Synthetic local Auth lifecycle testing, including the 4xx recovery-code restoration path, passed in CI; live/staging user testing and ambiguous 5xx/timeout failure-injection testing remain outstanding.
 - PostgreSQL integration tests pass on the core CI job for the tested intermediate head.
 - The last completed macOS build on commit `8082df3a1696efb43a9ac5008cee4fce60fea450` failed at `StudySessionView.swift:813` because a `Double` mock-exam percentage was assigned to an `Int` session-history field. The source was corrected to round the percentage to an integer. Current-head macOS build and simulator results are pending.
 - No physical iPhone acceptance has been performed.
