@@ -18,9 +18,9 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Reference instances with a four-digit publication year | 436 |
 | Reference instances without a four-digit publication year | 330 |
 
-**Important distinction:** the 629 source records are source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 424 citation instances containing a four-digit year and 342 without one. The older 393 and 342 figures are stale; the current active-batch recount is 330. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The rebuilt register reconciles all 766 reference instances and 720 unique citation strings to 627 directly cited URLs, plus five supplemental publisher-policy/status records (632 total).
+**Important distinction:** the 632 source records are publisher-source-register records, not questions (the active bank contains 553 questions). A fresh direct recount of all 13 active source batches found 436 citation instances containing a four-digit year and 330 without one. The older 393 and 342 figures are stale. Year presence is not a proxy for currentness: some yearless citations point to dated journal articles, while others point to continuously maintained publisher pages. Each source must be evaluated by source type and publisher status. The reconciled register contains 627 directly cited URLs plus five supplemental publisher-policy/status records (632 total).
 
-The machine-readable source register currently records 766 reference instances across 629 source records for 553 questions. Its counts supersede the earlier 756-instance / 609-URL narrative. The active source-batch recount confirms 723 unique citation strings, 424 year-bearing citation instances, and 342 without a four-digit year. The source register now reconciles exactly to the active batches: 766 citation instances, 723 unique citation strings, 624 directly cited URLs, and five supplemental publisher-status sources.
+The machine-readable source register now records 766 reference instances across 632 unique source URLs for 553 questions. Its counts supersede earlier 756-instance / 609-URL and 629-record narratives. The active source-batch recount confirms 720 unique citation strings, 436 year-bearing citation instances, and 330 without a four-digit year. The source register reconciles exactly to the active batches: 766 citation instances, 720 unique citation strings, 627 directly cited URLs, and five supplemental publisher-status sources.
 
 ## Organization-focused triage
 
@@ -93,7 +93,7 @@ Current active sources: https://www.aafp.org/afp/2019/0401/p445 and AAFP FP Esse
 2. Deduplicate and verify all 627 directly cited URLs, recording redirects, dead links, access restrictions, superseded pages, and primary-source status.
 3. Complete AAP and ACOG source-specific review, including every question claim tied to each source.
 4. Review AAN references and any neurology claims against current AAN/AES guidance.
-5. Confirm the latest 766-instance/723-string/624-direct-URL reconciliation against the active batches.
+5. Confirm the latest 766-instance/720-string/627-direct-URL reconciliation against the active batches.
 6. Record source-by-source dispositions in a machine-readable register, linked to question IDs and claims.
 7. Have a qualified pediatric/primary-care clinician independently approve any clinical revisions before learner release.
 
@@ -480,3 +480,22 @@ BARKLEY-0123's 2023 AUA BPH guideline citation was also superseded and has been 
 After this correction, the exact full-bank reconciliation is **553 questions, 766 reference instances, 720 unique citation strings, 628 directly cited URLs, plus five supplemental records (633 total)**. Dispositions: **189 current, 20 currency-review-required, 58 claim-alignment-review-required, 30 current-source/claim-alignment-review-required, two access-restricted, one publisher-status hold, one partial-claim/full-text review, one full-recommendation review, two primary-authority replacements, and 329 pending**. All source citation variants and reference-instance counts match all 13 active batches exactly.
 
 A new link scan including the updated AUA 2026 BPH URL is queued in [run #52239896612](https://github.com/RancorHunter/PrepEd/actions/runs/52239896612). The previous 633-URL scan [#52239601573](https://github.com/RancorHunter/PrepEd/actions/runs/52239601573) reported 487 HTTP 2xx, 142 access-restricted, three network errors (NCEA and both ASRM pages, independently confirmed live), zero HTTP 5xx, and one NIA human-verification HTTP 405.
+
+
+## Latest reconciled publisher-source checkpoint — 2026-12-28
+
+This checkpoint supersedes all earlier inventory and link-scan totals in the historical notes above.
+
+- Active bank: **553 questions** across all 13 batches.
+- Reference instances: **766**.
+- Unique citation strings: **720**.
+- Directly cited unique URLs: **627**.
+- Supplemental publisher/status records: **5**.
+- Total unique source URLs: **632**, with one register row per URL and no duplicate URL rows.
+- Citation instances with a four-digit year: **436**; without a four-digit year: **330**.
+- Publisher triage: **303 non-pending dispositions** and **329 pending**. Non-pending does not mean all are clinically cleared; it includes currency-review, claim-alignment, hold, access-restriction, and primary-authority-replacement dispositions.
+- Independent clinician signoff: **not obtained**.
+
+The current automated link scan is GitHub Actions run [#52403598127](https://github.com/RancorHunter/PrepEd/actions/runs/52403598127), commit `438d168c9aa065533e63e4e986a1932ee8db9781`: **486 HTTP 2xx**, **141 access-restricted**, **3 Node fetch errors**, **1 HTTP 405**, and **1 timeout** across 632 URLs. The three fetch-error URLs and the timeout URL were independently opened in a browser; NIA's canonical advance-care-planning page continues to return human-verification HTTP 405 to automated retrieval. The retired NCEA ACL URL has been replaced with the current NCEA USC resource. None of these transport classifications alone proves that a source is dead.
+
+The publisher-source review remains incomplete: **329 sources are pending**, 330 citation instances lack a four-digit year in the stored citation text, and no independent clinician signoff has been obtained. BARKLEY-0180 remains held pending AAP reaffirmation status.

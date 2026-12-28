@@ -12318,5 +12318,42 @@
     "current_source_full_recommendation_review_required": 1,
     "current_source_claim_alignment_review_required": 29,
     "replace_with_primary_authority_for_clinical_claims": 2
+  },
+  "latest_link_check": {
+    "run_id": 52403598127,
+    "head_sha": "438d168c9aa065533e63e4e986a1932ee8db9781",
+    "checked_at": "2026-12-28T22:57:08Z",
+    "unique_urls": 632,
+    "reachable_http_2xx": 486,
+    "access_restricted_401_403_407": 141,
+    "network_error": 3,
+    "http_5xx": 0,
+    "http_405": 1,
+    "timeout": 1,
+    "network_error_urls": [
+      "https://uspstf.ahrq.gov/uspstf/recommendation/osteoporosis-screening",
+      "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/",
+      "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/"
+    ],
+    "http_405_urls": [
+      "https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care"
+    ],
+    "timeout_urls": [
+      "https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+    ],
+    "manual_browser_verification": {
+      "checked_at": "2026-12-28",
+      "browser_accessible": [
+        "https://uspstf.ahrq.gov/uspstf/recommendation/osteoporosis-screening",
+        "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea/",
+        "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/",
+        "https://www.publichealthscotland.scot/about-us/what-we-do-and-how-we-work/public-health-approach-to-prevention/the-three-levels-of-prevention/"
+      ],
+      "human_verification_required": [
+        "https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care"
+      ],
+      "note": "The three Node fetch failures and one timeout were opened successfully in a browser. NIA's canonical page still returns HTTP 405 to automated fetch and is blocked by browser retrieval, but publisher search confirms the canonical page. These are transport/access restrictions, not dead-link determinations."
+    },
+    "note": "Current 632-URL scan. 486 URLs returned HTTP 2xx; 141 were access-restricted (401/403/407); three Node fetch errors and one timeout were independently opened successfully in a browser; NIA's canonical page returns human-verification HTTP 405. The retired NCEA ACL URL was replaced with the current NCEA USC resource. Access restrictions and automated transport failures are not classified as dead sources."
   }
 }
