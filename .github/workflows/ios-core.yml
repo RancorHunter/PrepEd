@@ -10,7 +10,11 @@ on:
       - "js/auth.js"
       - "fnp.html"
       - "tests/sql/**"
+      - "data/audits/**"
+      - "data/cmc/**"
+      - "docs/**"
       - "scripts/test-atomic-progress-sync.sh"
+      - "scripts/test-supabase-account-flows.mjs"
       - ".github/workflows/ios-core.yml"
   pull_request:
     paths:
@@ -80,6 +84,47 @@ jobs:
       - name: Run core unit tests
         run: swift test
 
+  supabase-account-integration:
+    name: Local Supabase account lifecycle integration
+    runs-on: ubuntu-24.04
+    needs: core-tests
+    steps:
+      - uses: actions/checkout@v7
+      - name: Set up Supabase CLI
+        uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Start local Supabase and apply migrations
+        run: |
+          supabase start -x studio,logflare,vector
+          supabase db reset --local
+      - name: Run account lifecycle against local Auth and Edge Functions
+        working-directory: ${{ github.workspace }}
+        run: |
+          set -euo pipefail
+          eval "$(supabase status -o env)"
+          export SUPABASE_URL="$API_URL"
+          export SUPABASE_ANON_KEY="$ANON_KEY"
+          export SUPABASE_SERVICE_ROLE_KEY="$SERVICE_ROLE_KEY"
+          printf 'SUPABASE_URL=%s\nSUPABASE_ANON_KEY=%s\nSUPABASE_SERVICE_ROLE_KEY=%s\n' "$API_URL" "$ANON_KEY" "$SERVICE_ROLE_KEY" > supabase/.env.test
+          supabase functions serve --env-file supabase/.env.test > /tmp/preped-edge-functions.log 2>&1 &
+          edge_pid=$!
+          cleanup() {
+            kill "$edge_pid" 2>/dev/null || true
+            supabase stop --no-backup
+          }
+          trap cleanup EXIT
+          ready=0
+          for attempt in $(seq 1 60); do
+            status=$(curl -s -o /dev/null -w '%{http_code}' "$API_URL/functions/v1/username-register" || true)
+            if [ "$status" = "405" ]; then ready=1; break; fi
+            sleep 2
+          done
+          if [ "$ready" != "1" ]; then
+            cat /tmp/preped-edge-functions.log
+            exit 1
+          fi
+          node scripts/test-supabase-account-flows.mjs
   ios-simulator:
     name: Native app build and iOS Simulator smoke test
     needs: core-tests

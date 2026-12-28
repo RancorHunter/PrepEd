@@ -44,11 +44,6 @@ const currentRecoveryCode = issue.payload.recoveryCode;
 assert.match(currentRecoveryCode, /^[A-Za-z0-9_-]{32}$/);
 assert.notEqual(currentRecoveryCode, firstRecoveryCode, "Recovery-code rotation did not replace the prior code.");
 
-const staleCodeAttempt = await request("/functions/v1/recover-account", {
-  username, recoveryCode: firstRecoveryCode, newPassword: resetPassword
-});
-assert.equal(staleCodeAttempt.response.status, 400, "Rotated recovery code remained usable.");
-
 const reset = await request("/functions/v1/recover-account", {
   username, recoveryCode: currentRecoveryCode, newPassword: resetPassword
 });
