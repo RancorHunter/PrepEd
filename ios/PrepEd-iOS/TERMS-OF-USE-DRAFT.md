@@ -38,7 +38,7 @@ Some features may be used locally without an account. Account-based synchronizat
 
 You are responsible for activity performed through your account, except to the extent applicable law provides otherwise. The operator may require additional verification before assisting with account recovery or deletion.
 
-The current account system may not provide self-service password recovery or account deletion at launch. The operator must publish an effective support-based process and implement any required in-app deletion capability before release, consistent with applicable law and platform rules. Do not publish this draft until the actual recovery and deletion procedures are confirmed.
+The development branch includes one-time recovery-code enrollment and reset, plus in-app account deletion requiring the current password. Recovery codes are bearer credentials displayed once; users are responsible for storing them securely. The source code has not yet been deployed to the production authentication service or validated against live accounts. The operator must verify deployment, deletion of all account-owned data, support handling for lost recovery codes, and compliance with applicable law and platform rules before publication.
 
 ## 6. Permitted use and restrictions
 
