@@ -14,7 +14,7 @@ A direct recount of all 13 active Barkley JSON batches found:
 | Questions with at least one reference | 553 |
 | Reference instances | 769 |
 | Unique citation strings | 726 |
-| Publisher source-register URL records | 623 (620 directly cited + 5 supplemental) |
+| Publisher source-register URL records | 625 (620 directly cited + 5 supplemental) |
 | Reference instances with a four-digit publication year | 420 |
 | Reference instances without a four-digit publication year | 349 |
 
@@ -107,14 +107,14 @@ The machine-readable source register is now `data/audits/barkley-publisher-sourc
 | Measure | Result |
 |---|---:|
 | Questions | 553 |
-| Reference instances | 768 |
-| Unique citation strings | 725 |
+| Reference instances | 769 |
+| Unique citation strings | 726 |
 | Unique URLs | 620 |
 | Citation instances without a four-digit year in the stored text | 349 |
 | URLs with a non-pending source disposition | 212 |
 | URLs still pending disposition | 413 |
 
-The current register's 212 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 413 records are pending. These status counts are source-register records, not a claim that all 191 have passed clinical claim review.
+The current register's 212 non-pending records include publisher-currency, claim-alignment, hold, access, and primary-authority replacement dispositions. The remaining 413 records are pending. These status counts are source-register records, not a claim that all 212 have passed clinical claim review.
 
 ### AAP sources that require replacement or current-status revalidation
 
@@ -220,7 +220,7 @@ GitHub Actions run [#52217632693](https://github.com/RancorHunter/PrepEd/actions
 | Network error | 4 |
 | Other HTTP error (HTTP 405) | 1 |
 
-A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The three network-error pages (NCEA, both ASRM pages, and USPSTF HIV screening) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
+A 401/403 response is not evidence that a source is dead; publisher bot protection, authentication, and anti-scraping controls can prevent automated retrieval. The three network-error pages (NCEA and both ASRM pages) were independently confirmed as live official publisher pages. The NIA page returning 405 was also confirmed live. No HTTP 5xx errors remain; the AAO orbital-cellulitis URL correction resolved the prior 500. The scan records URL reachability and page metadata only; it does not establish guideline currency or clinical claim alignment.
 
 The current register has **625 source records: 413 pending and 212 with non-pending dispositions**, including 122 marked current. The source register reconciles exactly to the active question batches; the remaining work is publisher review, claim alignment, and qualified clinical signoff. The remaining pending and claim-alignment work is still substantial.
 
@@ -251,7 +251,7 @@ The source register was rebuilt from all 13 active question batches rather than 
 - 769 reference instances
 - 726 unique citation strings
 - 620 directly cited URLs plus 5 supplemental publisher-status records = 625 register records
-- 768 per-source citation instances and 725 per-source citation variants
+- 769 per-source citation instances and 726 per-source citation variants
 - Every active question ID and every active citation variant is represented; no missing URL or citation-variant mappings remain
 
 Question stems, options, answer keys, rationales, and clinical pearls were not changed in this citation correction. The following source-reference issues were corrected:
@@ -275,7 +275,7 @@ Current source dispositions: 122 current, 11 currency-review-required, 58 claim-
 - **BARKLEY-0511 / 0516:** USPSTF's June 24, 2025 IPV/caregiver-abuse statement is current. It recommends screening women of reproductive age, including pregnant/postpartum patients, and finds evidence insufficient for routine screening of asymptomatic older/vulnerable adults; this does not preclude evaluation of suspected abuse.
 - **BARKLEY-0516:** NCEA's official resource page was last modified March 25, 2025 and remains a current resource for elder-abuse prevention, response, and reporting.
 
-No server-error URLs remain in this scan. The three network-error pages (NCEA, both ASRM pages, and USPSTF HIV screening) and one 405 response (NIA) were independently verified as live publisher resources. The 141 access-restricted results still need targeted publisher verification; they are not classified as dead.
+No server-error URLs remain in this scan. The three network-error pages (NCEA and both ASRM pages) and one 405 response (NIA) were independently verified as live publisher resources. The 141 access-restricted results still need targeted publisher verification; they are not classified as dead.
 
 
 - **BARKLEY-0501:** the failing AAO clinical-statement URL was replaced with the current AAO EyeWiki *Orbital Cellulitis* article, reviewed August 12, 2026. It directly supports proptosis, painful/restricted eye movements, diplopia, fever, imaging, hospitalization, and urgent specialist evaluation. The question's clinical content was not changed.
