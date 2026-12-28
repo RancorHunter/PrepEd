@@ -219,6 +219,15 @@ begin
     end if;
   end loop;
 
+  -- Apply browser storage deletion tombstones only after merging metadata.
+  for v_key in
+    select item.key
+      from pg_catalog.jsonb_each(coalesce(v_payload -> 'preped:fnp:v1:syncMeta', '{}'::jsonb)) as item
+     where item.value ->> 'deleted' = 'true'
+  loop
+    v_payload := v_payload - v_key;
+  end loop;
+
   for v_key, v_changes in
     select item.key, item.value
       from pg_catalog.jsonb_each(v_payload) as item

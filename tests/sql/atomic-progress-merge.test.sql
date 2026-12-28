@@ -7,7 +7,9 @@ select * from public.merge_user_progress('{
   "preped:fnp:v1:bookmarks:aanpcb-fnp-c":["q1"],
   "preped:fnp:v1:bookmarkChanges:aanpcb-fnp-c":{"q1":{"bookmarked":true,"updatedAt":100}},
   "preped:fnp:v1:examHistory:aanpcb-fnp-c":[{"completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":10}],
-  "custom":{"left":1}
+  "custom":{"left":1},
+  "preped:fnp:v1:progress:cmc":{"attempts":[]},
+  "preped:fnp:v1:syncMeta":{"preped:fnp:v1:progress:cmc":{"deleted":true,"updatedAt":300}}
 }'::jsonb);
 
 -- Same attempt identity is deduplicated and the newer incoming record wins.
@@ -38,6 +40,9 @@ begin
   end if;
   if p->'custom' <> '{"left":1,"right":2}'::jsonb then
     raise exception 'unknown nested object keys were overwritten';
+  end if;
+  if p ? 'preped:fnp:v1:progress:cmc' then
+    raise exception 'browser deletion tombstone did not remove the stale key';
   end if;
   if jsonb_array_length(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') <> 1 then
     raise exception 'exam history was not retained';
