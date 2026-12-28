@@ -173,6 +173,8 @@ jobs:
         run: swift scripts/generate-app-icon.swift
       - name: Build native app target for macOS compile validation
         run: swift build --target PrepEdApp
+      - name: Run Apple-platform account and offline-recovery failure-injection tests
+        run: swift test
       - name: Build pinned xtool
         timeout-minutes: 25
         run: |
