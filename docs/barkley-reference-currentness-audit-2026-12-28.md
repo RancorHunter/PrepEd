@@ -432,3 +432,13 @@ This checkpoint supersedes earlier 624-direct/629-total and 345-pending/284-non-
 
 
 The 631-URL scan in run [#52238854618](https://github.com/RancorHunter/PrepEd/actions/runs/52238854618) completed with 485 HTTP 2xx, 142 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405. The three network-error URLs were NCEA and both ASRM pages; publisher search independently confirmed all three are live. The USPSTF prostate-screening URL now resolves. The sole HTTP 405 was the older NIA advance-care-planning URL; BARKLEY-0513 has now been updated to NIA's current canonical *Advance Care Planning: Advance Directives for Health Care* URL. A new scan is required to verify the corrected URL. The access-restricted responses are not classified as dead links.
+
+
+## AAOS current-guideline catalogue verification — 2026-12-28
+
+Five previously pending AAOS source records were verified against the AAOS clinical-practice-guideline catalogue, which continues to list them as current: acute isolated meniscal pathology (published June 10, 2024), ACL injuries (August 22, 2022), carpal tunnel syndrome (May 17, 2024), hip fractures in older adults (December 3, 2021), and rotator cuff injuries (August 18, 2025). Their register disposition is **current source / claim alignment still required**. This does not close the question-level clinical claim gate; the specific exam maneuvers and diagnostic statements still need claim-by-claim evidence review and clinician approval.
+
+
+## Current automated link scan — run #52239050482
+
+The 631-URL scan completed with **485 HTTP 2xx, 142 access-restricted (401/403/407), three network errors, zero HTTP 5xx, and one HTTP 405**. The network errors were NCEA and the two ASRM pages; official publisher search independently confirmed all three are live. The NIA canonical advance-care-planning page is manually confirmed by the publisher's search result but continues to return HTTP 405 to the automated scanner's request. Treat this as a publisher-side bot/human-verification restriction, not as a dead link. The USPSTF prostate-screening URL now resolves. The access-restricted and network-error classes are not evidence that a source is dead.

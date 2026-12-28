@@ -364,3 +364,8 @@ The latest complete inventory recount (after current maternal-health/G6PD citati
 
 
 Latest 631-URL scan [#52238854618](https://github.com/RancorHunter/PrepEd/actions/runs/52238854618): 485 HTTP 2xx, 142 access-restricted, three network errors (NCEA and two ASRM pages, all independently confirmed live), zero HTTP 5xx, and one HTTP 405. The USPSTF prostate-screening URL now resolves. The 405 was the older NIA advance-care-planning URL; BARKLEY-0513 has been corrected to the current NIA canonical Advance Care Planning: Advance Directives for Health Care URL. A rerun will verify it.
+
+
+AAOS publisher-currentness verification moved five sources out of pending: acute meniscal pathology (2024), ACL injuries (2022), carpal tunnel syndrome (2024), hip fractures in older adults (2021), and rotator cuff injuries (2025). All remain listed in AAOS's current CPG catalogue. Their dispositions are current-source/claim-alignment-review-required; no claim-level clinical approval is implied.
+
+Latest link scan [#52239050482](https://github.com/RancorHunter/PrepEd/actions/runs/52239050482) confirms 631 URLs: 485 HTTP 2xx, 142 access-restricted, three network errors (NCEA and both ASRM pages, each independently confirmed live), zero HTTP 5xx, and one HTTP 405. The 405 is NIA's current canonical advance-care-planning page, which is independently confirmed by the publisher search listing but presents a human-verification response to automated scanning. The USPSTF prostate-screening URL now resolves. A 405/403/network classification is not proof of a dead source.
