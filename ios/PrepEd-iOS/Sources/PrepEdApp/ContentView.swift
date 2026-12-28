@@ -214,49 +214,48 @@ private struct CertificationOverview: View {
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
-            Text(certification.shortName)
-                .font(.largeTitle.bold())
-                .foregroundStyle(PrepEdPalette.primary)
-            Text(certification.name)
-                .font(.headline)
-                .foregroundStyle(PrepEdPalette.muted)
-
-            Label(contentStageLabel, systemImage: contentStageIcon)
-            .font(.subheadline)
-            .foregroundStyle(PrepEdPalette.ice)
-
-            Text("Practice with the certification's existing PrepEd content. Study history is isolated by certification and account; signed-in attempts sync through PrepEd, and bookmarks sync through PrepEd when signed in.")
-                .font(.body)
-                .foregroundStyle(PrepEdPalette.muted)
-
-            if let notice = certification.administrationStatusNotice {
-                VStack(alignment: .leading, spacing: 8) {
-                    Label("Exam administration suspended", systemImage: "exclamationmark.triangle.fill")
-                        .font(.headline)
-                        .foregroundStyle(.orange)
-                    Text(notice)
-                        .font(.footnote)
-                        .foregroundStyle(PrepEdPalette.muted)
-                    if let url = certification.administrationStatusURL {
-                        Link("AACN administration FAQ", destination: url)
-                            .font(.footnote.weight(.semibold))
-                    }
-                }
-                .padding(14)
-                .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
-            }
-
-            NavigationLink {
-                StudySessionView(certification: certification)
-            } label: {
-                Label("Start studying", systemImage: "play.fill")
+                Text(certification.shortName)
+                    .font(.largeTitle.bold())
+                    .foregroundStyle(PrepEdPalette.primary)
+                Text(certification.name)
                     .font(.headline)
-                    .frame(maxWidth: .infinity)
-                    .padding(.vertical, 14)
-            }
-            .buttonStyle(.borderedProminent)
-            .tint(PrepEdPalette.ice)
+                    .foregroundStyle(PrepEdPalette.muted)
 
+                Label(contentStageLabel, systemImage: contentStageIcon)
+                    .font(.subheadline)
+                    .foregroundStyle(PrepEdPalette.ice)
+
+                Text("Practice with the certification's existing PrepEd content. Study history is isolated by certification and account; signed-in attempts sync through PrepEd, and bookmarks sync through PrepEd when signed in.")
+                    .font(.body)
+                    .foregroundStyle(PrepEdPalette.muted)
+
+                if let notice = certification.administrationStatusNotice {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("Exam administration suspended", systemImage: "exclamationmark.triangle.fill")
+                            .font(.headline)
+                            .foregroundStyle(.orange)
+                        Text(notice)
+                            .font(.footnote)
+                            .foregroundStyle(PrepEdPalette.muted)
+                        if let url = certification.administrationStatusURL {
+                            Link("AACN administration FAQ", destination: url)
+                                .font(.footnote.weight(.semibold))
+                        }
+                    }
+                    .padding(14)
+                    .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
+                }
+
+                NavigationLink {
+                    StudySessionView(certification: certification)
+                } label: {
+                    Label("Start studying", systemImage: "play.fill")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 14)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(PrepEdPalette.ice)
             }
             .padding(22)
             .frame(maxWidth: .infinity, alignment: .leading)
