@@ -308,7 +308,7 @@ struct StudySessionView: View {
                         .padding(13)
                         .frame(maxWidth: .infinity, alignment: .leading)
                         .background(PrepEdPalette.surface.opacity(selectedAnswer == option.optionID ? 1 : 0.72), in: RoundedRectangle(cornerRadius: 12))
-                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.optionID ? PrepEdPalette.ice : Color.clear, lineWidth: 1))
+                        .overlay(RoundedRectangle(cornerRadius: 12).stroke(selectedAnswer == option.optionID ? ColorPrepEdPalette.ice : Color.clear, lineWidth: 1))
                     }
                     .accessibilityLabel("Option \(option.label): \(option.text)")
                     .accessibilityAddTraits(selectedAnswer == option.optionID ? .isSelected : [])

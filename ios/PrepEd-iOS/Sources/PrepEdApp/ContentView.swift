@@ -1,10 +1,5 @@
 import SwiftUI
 import PrepEdCore
-#if os(iOS)
-import UIKit
-#elseif os(macOS)
-import AppKit
-#endif
 
 enum PrepEdPalette {
     #if os(iOS)

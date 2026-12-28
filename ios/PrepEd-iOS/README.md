@@ -36,6 +36,7 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
 ## Implemented native experience
 
 - Certification library and certification overview.
+- Persistent System / Light / Dark appearance preference, stored locally and available from account settings; native screen colors adapt to the selected color scheme.
 - Question presentation with per-session answer-option shuffling while retaining original answer IDs.
 - Correct-answer rationale, explanations for distractors, clinical pearls, and references.
 - Ten study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Bookmarked Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz.

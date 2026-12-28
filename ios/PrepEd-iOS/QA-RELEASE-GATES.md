@@ -110,7 +110,7 @@ No production database, Auth settings, Edge Functions, or user records were chan
 - Full session/exam history is implemented locally and syncs through the browser-compatible examHistory key; real-account and cross-device acceptance remain required.
 - Bookmark state and timestamped add/remove changes now use browser-compatible cloud keys; multi-device conflict behavior still requires real-account acceptance testing.
 - Full VoiceOver, Dynamic Type, contrast, and iPad layout audit.
-- User-controlled light/dark appearance preference; the current native UI uses the dark graphite/ice-blue palette.
+- System / Light / Dark appearance preference is implemented and persisted locally. Full visual contrast, Dynamic Type, and layout acceptance across all three schemes remains outstanding.
 - App icon, launch assets, privacy policy, legal disclosures, and App Store metadata.
 - FNP count reconciliation is documented and confirmed by the complete source inventory: 1,093 unique IDs.
 - Barkley publisher-level source-currentness review, including undated citations and older AAP/AAN/ACOG guidance, plus final 553-question expansion CI/browser regression. The 553-question individual audit ledger is populated, but the expanded source-currentness/release gate is not closed.
