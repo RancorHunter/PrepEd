@@ -56,27 +56,27 @@ Publisher source: https://publications.aap.org/pediatrics/article/148/2/e2021052
 
 ### BARKLEY-0167 and BARKLEY-0168 — acute otitis media
 
-Both questions cite the AAP/AAFP 2013 acute otitis media clinical practice guideline. The source page identifies it as a March 2013 guideline. Under the AAP five-year policy, it requires a documented reaffirmation/revision or a current replacement before being described as an active AAP guideline in 2026. The current bank claims high-dose amoxicillin first line and amoxicillin-clavulanate after recent amoxicillin exposure; those claims need direct current-source confirmation and pediatric clinician review.
+Both questions cite the AAP/AAFP 2013 acute otitis media clinical practice guideline. The AAP Clinical Practice Guidelines collection still lists it as current when checked December 28, 2026, and the 2024–2027 AAP Red Book continues to reference it. The publisher-currentness gate is therefore satisfied by the current AAP listing; the high-dose amoxicillin first-line and amoxicillin-clavulanate-after-recent-amoxicillin claims still require direct current-source confirmation and pediatric clinician review.
 
-**Disposition:** source-currentness gate open. Do not infer that the recommendations are clinically wrong solely because the guideline is old; replace or supplement the citation with a currently maintained authoritative source and recheck every treatment qualifier.
+**Disposition:** publisher-currentness confirmed by AAP's current CPG listing; clinical claim-alignment gate remains open. Do not infer that the recommendations are clinically wrong solely because the guideline is old; recheck every treatment qualifier against current pediatric sources.
 
 Publisher source: https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis
 
 ### BARKLEY-0171 — bronchiolitis
 
-The question cites the AAP 2014 bronchiolitis guideline. The publisher page confirms publication in November 2014. The AAP five-year review policy means the citation requires evidence of formal reaffirmation/revision or a current replacement. The question's oxygen threshold and non-routine medication/imaging statements require claim-by-claim current evidence review; do not rely on the 2014 document alone as proof of currentness.
+The question cites the AAP 2014 bronchiolitis guideline. AAP's 2026 subcommittee review reports that the bronchiolitis recommendations remain unchanged from the 2014 guideline, so publisher status is current. The question's oxygen threshold and non-routine medication/imaging statements still require claim-by-claim current evidence review.
 
-**Disposition:** source-currentness gate open. Verify each claim against current authoritative guidance and have a qualified pediatric clinician review the oxygenation/disposition wording.
+**Disposition:** publisher-currentness confirmed by AAP's 2026 review; clinical claim-alignment gate remains open. Verify each claim against current authoritative guidance and have a qualified pediatric clinician review the oxygenation/disposition wording.
 
 Publisher source: https://publications.aap.org/pediatrics/article/134/5/e1474/7449
 
 ### BARKLEY-0438 — simple febrile seizure
 
-The stored citation points to the AAP 2011 guideline for neurodiagnostic evaluation after a simple febrile seizure. The article itself states that AAP clinical practice guidelines automatically expire five years after publication unless reaffirmed, revised, or retired. No current reaffirmation/revision was established in this preliminary search.
+The former AAP 2011 neurodiagnostic guideline citation is no longer present in the active question bank. BARKLEY-0438 now cites an AAFP 2019 clinical review and AAFP FP Essentials #523. The AAFP 2019 review is accessible but is not a formal guideline; the clinical claims still require pediatric-neurology review and the source-currentness gate remains open until the AAFP primary material is checked.
 
-**Disposition:** treat the 2011 guideline's active status as unverified and the source-currentness gate as open. Reassess the question's specific EEG, laboratory, and imaging claims against current pediatric neurology guidance and obtain qualified reviewer confirmation.
+**Disposition:** retired AAP 2011 citation removed; current AAFP sources are in place, but the question's EEG, laboratory, and imaging claims still require current primary-guidance review and qualified reviewer confirmation.
 
-Publisher source: https://publications.aap.org/pediatrics/article/127/2/389/65189/Febrile-Seizures-Guideline-for-the-Neurodiagnostic
+Current active sources: https://www.aafp.org/afp/2019/0401/p445 and AAFP FP Essentials #523
 
 ## Verification evidence consulted
 
@@ -85,7 +85,7 @@ Publisher source: https://publications.aap.org/pediatrics/article/127/2/389/6518
 - AAP 2021 febrile-infant guideline: explicitly limited to well-appearing infants aged 8–60 days; ill-appearing infants are excluded.
 - AAP 2013 acute otitis media guideline: publisher page confirms March 2013 publication.
 - AAP 2014 bronchiolitis guideline: publisher page confirms November 2014 publication.
-- AAP 2011 simple febrile seizure guideline: publisher text states automatic five-year expiration unless reaffirmed, revised, or retired.
+- AAP 2011 simple febrile seizure guideline: removed from the active bank; replaced by AAFP 2019 review and AAFP FP Essentials #523, both still subject to claim-level review.
 
 ## Work still required
 
@@ -137,7 +137,7 @@ AAP states that clinical practice guidelines automatically expire five years aft
 - Down Syndrome Health Supervision, the 2022 hyperbilirubinemia CPG, and the 2023 obesity CPG remain within their five-year review cycles on this audit date.
 - Faltering Weight: AAP published a new CPG in 2026.
 - Red Book Online: current 2024–2027 edition; verify online chapter updates and errata for every linked claim.
-- Bright Futures and the AAP autism resource are active publisher resources, but each question claim still requires source alignment.
+- Bright Futures Guidelines, 4th Edition (2017), remains the current edition listed by AAP as of December 2026; the AAP autism web resource is also current. Both remain subject to question-level claim alignment.
 - The AAP teen one-on-one article is background education, not primary clinical guidance.
 
 ### ACOG sources newly verified
