@@ -236,6 +236,7 @@ jobs:
       - name: Validate native iOS privacy manifest
         run: |
           plutil -lint Resources/PrivacyInfo.xcprivacy
+          grep -Fx '  - Resources/PrivacyInfo.xcprivacy' xtool.yml
           python3 - <<'PY'
           import plistlib
           from pathlib import Path
