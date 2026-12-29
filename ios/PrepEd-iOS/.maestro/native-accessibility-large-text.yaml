@@ -33,5 +33,22 @@ appId: com.preped.mobile
       text: "Submit answer"
     direction: DOWN
     timeout: 30000
-- assertVisible: "Submit answer"
+- tapOn: "Submit answer"
+- assertVisible:
+    text: "Correct|Incorrect"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "CLINICAL PEARL"
+    direction: DOWN
+    timeout: 30000
+- assertVisible: "REFERENCES"
+- scrollUntilVisible:
+    element:
+      text: "Finish session"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Finish session"
+- assertVisible: "Session complete"
+- tapOn: "Return to study modes"
 - stopApp
