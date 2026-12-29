@@ -412,7 +412,16 @@ jobs:
           maestro test --device "$DEVICE_UDID" "$RUNNER_TEMP/native-account-and-study.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
           maestro test --device "$DEVICE_UDID" ".maestro/native-certification-bank-smoke.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-certification-banks.log"
           maestro test --device "$DEVICE_UDID" ".maestro/native-barkley-mock-exam.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-barkley-mock-exam.log"
+          # Run the accessibility flow with the actual largest Dynamic Type size and increased contrast.
+          xcrun simctl ui "$DEVICE_UDID" content_size accessibility-extra-extra-extra-large
+          xcrun simctl ui "$DEVICE_UDID" increase_contrast enabled
+          xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
+          xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
           maestro test --device "$DEVICE_UDID" ".maestro/native-accessibility-large-text.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-accessibility-large-text.log"
+          xcrun simctl ui "$DEVICE_UDID" content_size large
+          xcrun simctl ui "$DEVICE_UDID" increase_contrast disabled
+          xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
+          xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
           maestro test --device "$DEVICE_UDID" ".maestro/native-mock-exam.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-mock-exam.log"
           sed \
             -e "s/__USERNAME__/$PREPED_UI_TEST_USERNAME/g" \
