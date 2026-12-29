@@ -265,7 +265,6 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
             }
             if path == "/rest/v1/rpc/merge_user_progress" {
-                counters.recordBody(RequestBodyReader.data(from: request))
                 let attempt = counters.increment("progress-sync")
                 if attempt == 1 {
                     throw URLError(.networkConnectionLost)
@@ -286,12 +285,17 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             return URLSession(configuration: configuration)
         }
         let projectURL = URL(string: "https://preped-account-tests.invalid")!
+        let requestObserver: (URLRequest) -> Void = { request in
+            guard request.url?.path == "/rest/v1/rpc/merge_user_progress" else { return }
+            counters.recordBody(request.httpBody ?? Data())
+        }
         let service = AccountService(
             projectURL: projectURL,
             publishableKey: "test-publishable-key",
             session: makeSession(),
             keychainService: keychainService,
-            sessionStore: sessionStore
+            sessionStore: sessionStore,
+            requestObserver: requestObserver
         )
         try await service.signIn(username: "learner_a", password: "test-password")
         let payload = Data(#"{"preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"FNP-TEST-001","selectedOptionId":"A","attemptedAt":"2026-12-28T00:00:00Z"}]}}"#.utf8)
@@ -309,7 +313,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             publishableKey: "test-publishable-key",
             session: makeSession(),
             keychainService: keychainService,
-            sessionStore: sessionStore
+            sessionStore: sessionStore,
+            requestObserver: requestObserver
         )
         XCTAssertEqual(relaunched.account?.id, "user-a", "The session must survive relaunch after an interrupted sync.")
 
@@ -324,6 +329,9 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         XCTAssertEqual(counters.value("progress-sync"), 3)
         let requestBodies = counters.recordedBodies()
         XCTAssertEqual(requestBodies.count, 3)
+        XCTAssertFalse(requestBodies[0].isEmpty, "The test must capture the actual outgoing progress body.")
+        let envelope = try XCTUnwrap(JSONSerialization.jsonObject(with: requestBodies[0]) as? [String: Any])
+        XCTAssertNotNil(envelope["p_incoming"])
         XCTAssertTrue(requestBodies.allSatisfy { $0 == requestBodies[0] }, "Every retry must submit the exact same progress payload.")
         XCTAssertEqual(relaunched.account?.id, "user-a")
         relaunched.signOut()
@@ -522,14 +530,17 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 ))
             case "/functions/v1/issue-recovery-code":
                 XCTAssertEqual(request.value(forHTTPHeaderField: "Authorization"), "Bearer access-user-a")
-                counters.recordBody(RequestBodyReader.data(from: request))
                 return (200, Data(#"{"recoveryCode":"ABCDEFGHIJKLMNOPQRSTUVWXYZ123456"}"#.utf8))
             default:
                 return (404, Data(#"{"message":"unexpected request"}"#.utf8))
             }
         }
 
-        let service = makeService()
+        let service = makeService(requestObserver: { request in
+            guard request.url?.path == "/functions/v1/issue-recovery-code" else { return }
+            XCTAssertEqual(request.value(forHTTPHeaderField: "Authorization"), "Bearer access-user-a")
+            counters.recordBody(request.httpBody ?? Data())
+        })
         try await service.signIn(username: "learner_a", password: "test-password")
         try await service.issueRecoveryCode(currentPassword: "test-password")
 
@@ -549,11 +560,14 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (404, Data(#"{"message":"unexpected request"}"#.utf8))
             }
             XCTAssertNil(request.value(forHTTPHeaderField: "Authorization"))
-            counters.recordBody(RequestBodyReader.data(from: request))
             return (200, Data(#"{"success":true}"#.utf8))
         }
 
-        let service = makeService()
+        let service = makeService(requestObserver: { request in
+            guard request.url?.path == "/functions/v1/recover-account" else { return }
+            XCTAssertNil(request.value(forHTTPHeaderField: "Authorization"))
+            counters.recordBody(request.httpBody ?? Data())
+        })
         let recoveryCode = String(repeating: "A", count: 32)
         try await service.recoverAccount(
             username: " Learner_A ",
@@ -570,7 +584,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
-    private func makeService() -> AccountService {
+    private func makeService(requestObserver: ((URLRequest) -> Void)? = nil) -> AccountService {
         let configuration = URLSessionConfiguration.ephemeral
         configuration.protocolClasses = [AccountStubURLProtocol.self]
         let session = URLSession(configuration: configuration)
@@ -622,38 +636,6 @@ private final class TestAccountSessionStore: AccountSessionStore, @unchecked Sen
         lock.lock()
         defer { lock.unlock() }
         value = nil
-    }
-}
-
-private enum RequestBodyReader {
-    static func data(from request: URLRequest) -> Data {
-        if let body = request.httpBody {
-            return body
-        }
-        guard let stream = request.httpBodyStream else {
-            return Data()
-        }
-
-        stream.open()
-        defer { stream.close() }
-        var data = Data()
-        var buffer = [UInt8](repeating: 0, count: 4_096)
-        // URLSession may vend an input stream whose hasBytesAvailable flag
-        // is false until the first read. Read until EOF instead of treating
-        // that advisory flag as proof that the body is empty.
-        while true {
-            let count = buffer.withUnsafeMutableBufferPointer { buffer in
-                stream.read(buffer.baseAddress!, maxLength: buffer.count)
-            }
-            if count == 0 {
-                break
-            }
-            guard count > 0 else {
-                return Data()
-            }
-            data.append(contentsOf: buffer.prefix(count))
-        }
-        return data
     }
 }
 
