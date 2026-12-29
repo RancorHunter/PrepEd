@@ -21,6 +21,11 @@ final class StudyModeSelectionTests: XCTestCase {
         XCTAssertFalse(StudyMode.learnerModes.contains(.bookmarkedQuestions))
     }
 
+    func testMockExamUsesOneHundredQuestionsAndOneHundredMinutes() {
+        XCTAssertEqual(StudyMode.mockExam.itemLimit, 100)
+        XCTAssertEqual(StudyMode.mockExam.durationMinutes, 100)
+    }
+
     func testQuickTenAndTimedQuizRespectTheirLimits() throws {
         let questions = try fixtures(25)
         let quick = try StudyModeSelector.select(mode: .quick10, questions: questions, certification: .fnpC)
