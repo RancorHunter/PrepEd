@@ -45,6 +45,9 @@ public final class AccountService: ObservableObject {
     private let publishableKey: String
     private let sessionStore: any AccountSessionStore
     private let session: URLSession
+    // Test-only observer captures the prepared request before URLSession may
+    // convert its body into a one-shot stream for URLProtocol.
+    private let requestObserver: ((URLRequest) -> Void)?
     private var storedAuth: StoredAuth?
     private var progressSyncTail: Task<Void, Never>?
     // Coalesce simultaneous refreshes so rotating refresh tokens are never
@@ -63,11 +66,13 @@ public final class AccountService: ObservableObject {
         publishableKey: String = ProcessInfo.processInfo.environment["PREPED_SUPABASE_PUBLISHABLE_KEY"] ?? "sb_publishable_xlr0xrVlh29AIO3taKim9Q_g_HDgsai",
         session: URLSession = .shared,
         keychainService: String = "com.preped.ios.account",
-        sessionStore: (any AccountSessionStore)? = nil
+        sessionStore: (any AccountSessionStore)? = nil,
+        requestObserver: ((URLRequest) -> Void)? = nil
     ) {
         self.projectURL = projectURL
         self.publishableKey = publishableKey
         self.session = session
+        self.requestObserver = requestObserver
         self.sessionStore = sessionStore ?? KeychainAccountSessionStore(service: keychainService)
         storedAuth = self.sessionStore.read()
         account = storedAuth?.account
@@ -175,6 +180,7 @@ public final class AccountService: ObservableObject {
         request.setValue("Bearer " + auth.accessToken, forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["password": currentPassword])
+        requestObserver?(request)
         let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Could not create a recovery code.")
@@ -206,6 +212,7 @@ public final class AccountService: ObservableObject {
         request.httpBody = try JSONSerialization.data(withJSONObject: [
             "username": normalized, "recoveryCode": recoveryCode, "newPassword": newPassword
         ])
+        requestObserver?(request)
         let (data, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(data, fallback: "Account recovery failed.")
@@ -324,6 +331,7 @@ public final class AccountService: ObservableObject {
         request.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["p_incoming": payload])
+        requestObserver?(request)
         let (responseData, response) = try await session.data(for: request)
         guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
             throw Self.serverError(responseData, fallback: "Could not atomically merge cloud progress.")
