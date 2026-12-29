@@ -349,12 +349,30 @@ jobs:
           xcrun simctl bootstatus "$SECOND_DEVICE_UDID" -b
           echo "SECOND_DEVICE_UDID=$SECOND_DEVICE_UDID" >> "$GITHUB_ENV"
       - name: Boot iPad simulator for universal-layout acceptance
-        timeout-minutes: 10
+        timeout-minutes: 20
         run: |
-          # Some current iPad simulator names include parentheses (for
-          # example, "iPad Pro (M5)"). Extract the 36-character UDID rather
-          # than assuming it is the first parenthesized field.
-          IPAD_DEVICE_UDID="$(xcrun simctl list devices available | grep -m1 'iPad' | grep -Eo '[A-F0-9-]{36}')"
+          # Parse simctl's structured device inventory. Device names such as
+          # "iPad Pro (M5)" contain parentheses, so text-field extraction can
+          # accidentally pass a model label instead of a simulator UDID.
+          IPAD_DEVICE_UDID="$(python3 - <<'PY'
+          import json
+          import subprocess
+
+          inventory = json.loads(subprocess.check_output(
+              ["xcrun", "simctl", "list", "devices", "available", "-j"],
+              text=True,
+          ))
+          devices = [
+              device
+              for runtime_devices in inventory["devices"].values()
+              for device in runtime_devices
+              if device.get("isAvailable") and device.get("name", "").startswith("iPad")
+          ]
+          devices.sort(key=lambda device: (device.get("state") != "Booted", device.get("name", "")))
+          if devices:
+              print(devices[0]["udid"])
+          PY
+          )"
           if [ -z "$IPAD_DEVICE_UDID" ]; then
             echo "No available iPad simulator was found on the Apple runner."
             xcrun simctl list devices available
