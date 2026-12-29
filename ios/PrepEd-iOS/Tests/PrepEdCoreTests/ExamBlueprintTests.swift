@@ -158,7 +158,7 @@ final class ExamBlueprintTests: XCTestCase {
         let questions = try subjects.enumerated().flatMap { index, subject in
             try (0..<(index + 4)).map { questionIndex in
                 try question(
-                    id: "BARKLEY-\\(index)-\\(questionIndex)",
+                    id: "BARKLEY-\(index)-\(questionIndex)",
                     domain: subject,
                     age: nil,
                     mapping: "barkleyPrep",
