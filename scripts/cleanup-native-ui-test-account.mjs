@@ -8,14 +8,28 @@ assert.ok(base && anonKey && username && password, "Staging cleanup configuratio
 
 const headers = { apikey: anonKey, "Content-Type": "application/json" };
 async function post(path, body, token) {
-  const response = await fetch(base + path, {
-    method: "POST",
-    headers: { ...headers, ...(token ? { Authorization: "Bearer " + token } : {}) },
-    body: JSON.stringify(body),
-    signal: AbortSignal.timeout(15000)
-  });
-  const payload = await response.json().catch(() => ({}));
-  return { response, payload };
+  let lastError;
+  for (let attempt = 1; attempt <= 4; attempt += 1) {
+    try {
+      const response = await fetch(base + path, {
+        method: "POST",
+        headers: { ...headers, ...(token ? { Authorization: "Bearer " + token } : {}) },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(15000)
+      });
+      const payload = await response.json().catch(() => ({}));
+      if ((response.status === 429 || response.status >= 500) && attempt < 4) {
+        await new Promise(resolve => setTimeout(resolve, 1000 * attempt));
+        continue;
+      }
+      return { response, payload };
+    } catch (error) {
+      lastError = error;
+      if (attempt === 4) break;
+      await new Promise(resolve => setTimeout(resolve, 1000 * attempt));
+    }
+  }
+  throw lastError ?? new Error("Staging cleanup request failed after retries.");
 }
 
 const session = await post("/auth/v1/token?grant_type=password", {
