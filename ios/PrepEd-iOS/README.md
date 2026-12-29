@@ -37,6 +37,7 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
 
 - Certification library and certification overview.
 - Persistent System / Light / Dark appearance preference, stored locally and available from account settings; native screen colors adapt to the selected color scheme.
+- Apple privacy manifest (`Resources/PrivacyInfo.xcprivacy`) declares app-linked account identifiers, study interactions, authentication credentials, no tracking, and the app-only UserDefaults required-reason API (`CA92.1`). CI validates the manifest and verifies it is present in both the simulator app bundle and unsigned device IPA.
 - Question presentation with per-session answer-option shuffling while retaining original answer IDs.
 - Correct-answer rationale, explanations for distractors, clinical pearls, and references.
 - Nine learner-facing study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz. Saved questions are reviewed through a separate Review bookmarks utility.
