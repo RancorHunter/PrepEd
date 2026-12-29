@@ -198,7 +198,9 @@ jobs:
       group: preped-ios-simulator-${{ github.ref }}
       cancel-in-progress: false
     runs-on: macos-26-intel
-    timeout-minutes: 120
+    # The cold xtool build plus simulator, UI, and unsigned IPA gates can
+    # exceed two hours when every bounded step needs its full allowance.
+    timeout-minutes: 210
     defaults:
       run:
         working-directory: ios/PrepEd-iOS
