@@ -132,15 +132,23 @@ try {
   const sessionB = await signIn(accounts[1]);
   activeSessionB = sessionB;
   const key = "preped:fnp:v1:progress:aanpcb-fnp-c";
-  async function merge(session, questionId) {
-    const result = await post("/rest/v1/rpc/merge_user_progress", {
-      p_incoming: { [key]: { attempts: [{ questionId, attemptedAt: new Date().toISOString(), selectedOptionId: "A" }] } }
-    }, session.access_token);
+  const historyKey = "preped:fnp:v1:examHistory:aanpcb-fnp-c";
+  const sharedCompletionTime = "2026-12-28T00:02:00.000Z";
+  const deviceHistory = [
+    { id: "STAGING-SESSION-A", completedAt: sharedCompletionTime, mode: "Mock Exam", total: 100, correct: 80 },
+    { id: "STAGING-SESSION-B", completedAt: sharedCompletionTime, mode: "Mock Exam", total: 100, correct: 79 }
+  ];
+  async function merge(session, questionId, examHistory = null) {
+    const p_incoming = {
+      [key]: { attempts: [{ questionId, attemptedAt: new Date().toISOString(), selectedOptionId: "A" }] }
+    };
+    if (examHistory) p_incoming[historyKey] = examHistory;
+    const result = await post("/rest/v1/rpc/merge_user_progress", { p_incoming }, session.access_token);
     assert.equal(result.response.status, 200, "Staging progress merge failed: " + (result.payload.message || result.payload.error || result.response.status));
   }
   await Promise.all([
-    merge(sessionA2, "STAGING-DEVICE-A"),
-    merge(sessionA3, "STAGING-DEVICE-B"),
+    merge(sessionA2, "STAGING-DEVICE-A", deviceHistory),
+    merge(sessionA3, "STAGING-DEVICE-B", deviceHistory),
     merge(sessionB, "STAGING-ACCOUNT-B")
   ]);
   const ownA = await readProgress(sessionA2, sessionA2.user.id);
@@ -149,6 +157,11 @@ try {
     ownA[0].payload[key].attempts.map(item => item.questionId).sort(),
     ["STAGING-DEVICE-A", "STAGING-DEVICE-B"],
     "Concurrent same-account device writes were not both preserved."
+  );
+  assert.deepEqual(
+    ownA[0].payload[historyKey].map(item => item.id).sort(),
+    ["STAGING-SESSION-A", "STAGING-SESSION-B"],
+    "Concurrent same-time exam sessions with different stable IDs were collapsed."
   );
   assert.deepEqual(
     await readProgress(recoveryRevokedSession, sessionA2.user.id),
@@ -184,7 +197,7 @@ try {
   assert.deepEqual(await deletedRead.json(), [], "Deleted account progress was not cascaded.");
   await deleteAccount(accounts[1], sessionB);
 
-  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, refresh rotation/replay handling, recovery-code rotation and one-time recovery, revoked-access-JWT denial after recovery and local sign-out, surviving second-device access, concurrent progress merge, cross-account RLS isolation, account deletion, and progress cascade.");
+  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, refresh rotation/replay handling, recovery-code rotation and one-time recovery, revoked-access-JWT denial after recovery and local sign-out, surviving second-device access, concurrent progress and stable exam-history merge, cross-account RLS isolation, account deletion, and progress cascade.");
 } catch (error) {
   console.error(error);
   // Best-effort cleanup: a failed replay assertion may have correctly revoked
