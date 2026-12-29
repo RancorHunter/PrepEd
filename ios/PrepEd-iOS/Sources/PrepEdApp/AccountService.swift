@@ -182,7 +182,14 @@ public final class AccountService: ObservableObject {
         request.httpBody = try JSONSerialization.data(withJSONObject: ["password": currentPassword])
         requestObserver?(request)
         let (data, response) = try await session.data(for: request)
-        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+        guard let http = response as? HTTPURLResponse else {
+            throw AccountError.server("The authentication server returned an invalid response.")
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            invalidateSessionIfUnauthorized(
+                response, auth: auth,
+                requestGeneration: requestGeneration, generation: generation
+            )
             throw Self.serverError(data, fallback: "Could not create a recovery code.")
         }
         let issuedCode = try JSONDecoder().decode(RecoveryCodeResponse.self, from: data).recoveryCode
@@ -232,7 +239,14 @@ public final class AccountService: ObservableObject {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.httpBody = try JSONSerialization.data(withJSONObject: ["password": currentPassword])
         let (data, response) = try await session.data(for: request)
-        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+        guard let http = response as? HTTPURLResponse else {
+            throw AccountError.server("The authentication server returned an invalid response.")
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            invalidateSessionIfUnauthorized(
+                response, auth: auth,
+                requestGeneration: requestGeneration, generation: generation
+            )
             throw Self.serverError(data, fallback: "Account deletion failed.")
         }
         ProgressStorageKey.clearLocalData(accountID: auth.account.id)
@@ -276,6 +290,8 @@ public final class AccountService: ObservableObject {
     /// progress row. Row-level security enforces ownership on the server.
     public func fetchProgressState() async throws -> [String: Any] {
         let auth = try await validAuth()
+        let requestGeneration = authRequestGeneration
+        let generation = authGeneration
         var components = URLComponents(url: projectURL.appending(path: "rest/v1/user_progress"), resolvingAgainstBaseURL: false)!
         components.queryItems = [
             URLQueryItem(name: "select", value: "payload"),
@@ -286,7 +302,14 @@ public final class AccountService: ObservableObject {
         request.setValue(publishableKey, forHTTPHeaderField: "apikey")
         request.setValue("Bearer \(auth.accessToken)", forHTTPHeaderField: "Authorization")
         let (data, response) = try await session.data(for: request)
-        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+        guard let http = response as? HTTPURLResponse else {
+            throw AccountError.server("The progress server returned an invalid response.")
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            invalidateSessionIfUnauthorized(
+                response, auth: auth,
+                requestGeneration: requestGeneration, generation: generation
+            )
             throw Self.serverError(data, fallback: "Could not load cloud progress.")
         }
         let rows = (try? JSONSerialization.jsonObject(with: data)) as? [[String: Any]]
@@ -323,6 +346,8 @@ public final class AccountService: ObservableObject {
         guard auth.account.id == expectedAccountID else {
             throw AccountError.notSignedIn
         }
+        let requestGeneration = authRequestGeneration
+        let generation = authGeneration
         let payload = try JSONSerialization.jsonObject(with: incomingProgress) as? [String: Any]
         guard let payload else { throw ProgressPayloadMergerError.invalidPayload }
         var request = URLRequest(url: projectURL.appending(path: "rest/v1/rpc/merge_user_progress"))
@@ -333,9 +358,35 @@ public final class AccountService: ObservableObject {
         request.httpBody = try JSONSerialization.data(withJSONObject: ["p_incoming": payload])
         requestObserver?(request)
         let (responseData, response) = try await session.data(for: request)
-        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
+        guard let http = response as? HTTPURLResponse else {
+            throw AccountError.server("The progress server returned an invalid response.")
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            invalidateSessionIfUnauthorized(
+                response, auth: auth,
+                requestGeneration: requestGeneration, generation: generation
+            )
             throw Self.serverError(responseData, fallback: "Could not atomically merge cloud progress.")
         }
+    }
+
+    /// A revoked/expired JWT can be rejected before its local expiry timestamp.
+    /// Clear only the same session that made the request; never sign out an account
+    /// that replaced it while the request was in flight.
+    private func invalidateSessionIfUnauthorized(
+        _ response: URLResponse,
+        auth: StoredAuth,
+        requestGeneration: Int,
+        generation: Int
+    ) {
+        guard let http = response as? HTTPURLResponse,
+              http.statusCode == 401,
+              requestGeneration == authRequestGeneration,
+              generation == authGeneration,
+              storedAuth?.refreshToken == auth.refreshToken else {
+            return
+        }
+        signOut()
     }
 
     private func validAuth() async throws -> StoredAuth {
