@@ -23,6 +23,11 @@ appId: com.preped.mobile
 - extendedWaitUntil:
     notVisible: "Loading PrepEd content…"
     timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "Question of the Day"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Question of the Day"
 - extendedWaitUntil:
     visible: "Submit answer"
