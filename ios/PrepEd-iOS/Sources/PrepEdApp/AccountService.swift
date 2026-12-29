@@ -390,9 +390,17 @@ public final class AccountService: ObservableObject {
               storedAuth?.refreshToken == auth.refreshToken else {
             throw AccountError.notSignedIn
         }
-        guard let http = response as? HTTPURLResponse, (200..<300).contains(http.statusCode) else {
-            signOut()
-            throw Self.serverError(data, fallback: "Your session expired. Please sign in again.")
+        guard let http = response as? HTTPURLResponse else {
+            throw AccountError.invalidResponse
+        }
+        guard (200..<300).contains(http.statusCode) else {
+            // Supabase rejects an invalid or revoked refresh token with a
+            // definitive 400/401. Preserve the stored session for transient
+            // server, rate-limit, and gateway failures so the next request can retry.
+            if http.statusCode == 400 || http.statusCode == 401 {
+                signOut()
+            }
+            throw Self.serverError(data, fallback: "Your session could not be refreshed. Please try again.")
         }
 
         let decoded = try JSONDecoder().decode(AuthResponse.self, from: data)

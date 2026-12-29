@@ -369,7 +369,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
-    func testTemporaryOfflineRefreshFailurePreservesSessionForNextRequest() async throws {
+    func testTemporaryNetworkAndServerFailuresPreserveSessionForNextRequest() async throws {
         let counters = RequestCounters()
         AccountStubURLProtocol.handler = { request in
             let path = request.url?.path ?? ""
@@ -381,7 +381,10 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 }
                 if grant == "refresh_token" {
                     let attempt = counters.increment("refresh")
-                    if attempt == 1 { throw URLError(.notConnectedToInternet) }
+                    if attempt == 1 {
+                        return (503, Data(#"{"message":"temporary auth service outage"}"#.utf8))
+                    }
+                    if attempt == 2 { throw URLError(.notConnectedToInternet) }
                     return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a-rotated", expiresIn: 3600))
                 }
             }
@@ -395,14 +398,21 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         try await service.signIn(username: "learner_a", password: "test-password")
         do {
             _ = try await service.fetchProgressState()
-            XCTFail("The first refresh should fail while the simulated device is offline.")
+            XCTFail("A temporary HTTP 503 must fail the current request.")
         } catch {
-            XCTAssertEqual(service.account?.id, "user-a")
+            XCTAssertEqual(service.account?.id, "user-a", "A transient server failure must not erase the signed-in account.")
+        }
+
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("A network interruption must fail the current request.")
+        } catch {
+            XCTAssertEqual(service.account?.id, "user-a", "An offline refresh must preserve the stored session.")
         }
 
         let state = try await service.fetchProgressState()
         XCTAssertEqual(state.count, 0)
-        XCTAssertEqual(counters.value("refresh"), 2)
+        XCTAssertEqual(counters.value("refresh"), 3)
         service.signOut()
     }
 
