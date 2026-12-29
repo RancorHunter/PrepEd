@@ -593,7 +593,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             publishableKey: "test-publishable-key",
             session: session,
             keychainService: "com.preped.tests.\(UUID().uuidString)",
-            sessionStore: TestAccountSessionStore()
+            sessionStore: TestAccountSessionStore(),
+            requestObserver: requestObserver
         )
     }
 
