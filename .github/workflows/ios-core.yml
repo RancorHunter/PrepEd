@@ -231,6 +231,23 @@ jobs:
           "$SWIFT_FORMAT" --version
           "$SWIFT_FORMAT" lint --configuration .swift-format --recursive Sources Tests || echo "::warning::Swift formatting findings are advisory until the existing source and test files are normalized."
           ruby -e 'require "yaml"; ARGV.each { |f| YAML.load_file(f, aliases: true); puts "valid YAML: #{f}" }' "$GITHUB_WORKSPACE/.github/workflows/ios-core.yml" .maestro/*.yaml
+      - name: Validate native iOS privacy manifest
+        run: |
+          plutil -lint Resources/PrivacyInfo.xcprivacy
+          python3 - <<'PY'
+          import plistlib
+          from pathlib import Path
+          manifest = plistlib.loads(Path("Resources/PrivacyInfo.xcprivacy").read_bytes())
+          assert manifest["NSPrivacyTracking"] is False
+          assert manifest["NSPrivacyTrackingDomains"] == []
+          reasons = {
+              entry["NSPrivacyAccessedAPIType"]: entry["NSPrivacyAccessedAPITypeReasons"]
+              for entry in manifest["NSPrivacyAccessedAPITypes"]
+          }
+          assert reasons.get("NSPrivacyAccessedAPICategoryUserDefaults") == ["CA92.1"]
+          assert len(manifest["NSPrivacyCollectedDataTypes"]) == 3
+          print("Privacy manifest plist, collection declarations, and UserDefaults required reason validated.")
+          PY
       - name: Generate original 1024px app icon asset
         run: swift scripts/generate-app-icon.swift
       - name: Run Apple-platform account and offline-recovery failure-injection tests
@@ -360,6 +377,8 @@ jobs:
             find "$PWD/xtool" -maxdepth 3 -name "*.app" -print
             exit 1
           fi
+          test -s "$APP_PATH/PrivacyInfo.xcprivacy"
+          plutil -lint "$APP_PATH/PrivacyInfo.xcprivacy"
           xcrun simctl install "$DEVICE_UDID" "$APP_PATH"
           xcrun simctl install "$SECOND_DEVICE_UDID" "$APP_PATH"
           xcrun simctl install "$IPAD_DEVICE_UDID" "$APP_PATH"
@@ -449,6 +468,12 @@ jobs:
           "$XTOOL_BIN" dev build --configuration release --triple arm64-apple-ios --ipa
           IPA_PATH="$PWD/xtool/PrepEdApp.ipa"
           test -s "$IPA_PATH"
+          IPA_REVIEW_DIR="$(mktemp -d)"
+          unzip -q "$IPA_PATH" -d "$IPA_REVIEW_DIR"
+          IPA_PRIVACY_MANIFEST="$(find "$IPA_REVIEW_DIR/Payload" -path "*/PrivacyInfo.xcprivacy" -type f -print -quit)"
+          test -n "$IPA_PRIVACY_MANIFEST"
+          plutil -lint "$IPA_PRIVACY_MANIFEST"
+          rm -rf "$IPA_REVIEW_DIR"
           mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
           shasum -a 256 "$IPA_PATH" | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/unsigned-device-ipa.sha256"
       - name: Upload unsigned physical-device IPA for owner signing
