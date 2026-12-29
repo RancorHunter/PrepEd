@@ -295,8 +295,9 @@ jobs:
             -derivedDataPath "$RUNNER_TEMP/preped-ios-derived" \
             CODE_SIGNING_ALLOWED=NO
       - name: Install Swift 6.4.4 toolchain required by pinned xtool
+        timeout-minutes: 10
         run: |
-          curl -fsSL https://download.swift.org/swift-6.4.4-release/xcode/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-osx.pkg -o "$RUNNER_TEMP/swift-6.4.4.pkg"
+          curl -fsSL --connect-timeout 30 --max-time 600 --retry 3 --retry-all-errors https://download.swift.org/swift-6.4.4-release/xcode/swift-6.4.4-RELEASE/swift-6.4.4-RELEASE-osx.pkg -o "$RUNNER_TEMP/swift-6.4.4.pkg"
           installer -pkg "$RUNNER_TEMP/swift-6.4.4.pkg" -target CurrentUserHomeDirectory
           TOOLCHAIN_PATH="$HOME/Library/Developer/Toolchains/swift-6.4.4-RELEASE.xctoolchain"
           test -d "$TOOLCHAIN_PATH"
