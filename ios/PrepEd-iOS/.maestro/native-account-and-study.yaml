@@ -30,6 +30,11 @@ appId: com.preped.mobile
 - assertVisible: "Review bookmarks"
 - assertVisible: "0 saved questions"
 - assertNotVisible: "Bookmarked Questions"
+- scrollUntilVisible:
+    element:
+      text: "Question of the Day"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Question of the Day"
 - extendedWaitUntil:
     visible: "Submit answer"
