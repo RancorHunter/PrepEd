@@ -231,3 +231,19 @@ Still external to hosted CI: physical iPhone acceptance, real-device VoiceOver/D
 - The refresh-token test now follows Supabase's documented rotation-chain semantics: replaying the immediate parent returns the active child (safe retry); after another rotation, replaying the original grandparent token outside the reuse interval is rejected. The rejection invalidates that session, so the test signs in again before continuing recovery and multi-device checks.
 - The macOS simulator job is configured to build, install, and launch the app; capture system, light, dark, largest Dynamic Type, and increased-contrast screenshots; and run the Apple-only nine-case URLProtocol failure-injection suite. These checks are not marked passed until the runner completes and artifacts are inspected.
 - Physical iPhone acceptance remains external. No production database, Auth setting, Edge Function, or account was changed.
+
+
+## Latest isolated staging acceptance — 2026-12-29
+
+GitHub Actions run [#598](https://github.com/RancorHunter/PrepEd/actions/runs/52434334777) completed the isolated `PrepEd-iOS-Staging` API acceptance job successfully using the staging publishable key and two randomized synthetic accounts. The job log reported successful:
+- Username registration and password sign-in through the deployed staging registration endpoint.
+- Refresh-token rotation, safe immediate-parent retry, and rejection of superseded-token replay.
+- Recovery-code rotation, rejection of the old code, one-time password recovery, and rejection of recovery-code reuse.
+- Revocation of previously issued access JWTs after password recovery and local sign-out.
+- Concurrent progress writes from two sessions for one account, with both attempts preserved.
+- Cross-account RLS isolation and independent account progress.
+- Account deletion, refresh-token rejection, and progress cascade.
+
+The script deletes both synthetic accounts through the staging account-deletion endpoint after successful assertions. This is API-level staging acceptance, not a native iOS UI test and not a production test. No production account, schema, Auth setting, or Edge Function was changed.
+
+**Current disposition:** local Supabase lifecycle and isolated staging synthetic-account API acceptance have passed. Native simulator UI acceptance, including the two-device Maestro flow and recovery-form interaction, remains pending on the macOS workflow. Production migration/Edge Function deployment remains blocked pending separate approval. The Free-plan built-in leaked-password-protection setting remains unavailable; staging registration/recovery uses the application-level HIBP range check.

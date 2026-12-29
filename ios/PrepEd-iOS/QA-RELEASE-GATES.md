@@ -475,3 +475,13 @@ The Apple-only test source was separately Swift 6 type-checked in an isolated te
 - Workflow run [#599](https://github.com/RancorHunter/PrepEd/actions/runs/52448349494) targets the current branch head containing the nine-mode correction. It was pending when this checkpoint was recorded; no result is claimed.
 - The 83-test result belongs to commit `31a1e3bb29853fee6a5f89c17a96e73cee8064c7`, not the current head. Current-head verification remains required.
 - No production merge, deployment, migration, paid upgrade, or xtool source modification has been performed.
+
+
+## Latest development checkpoint — 2026-12-29 (continued)
+
+- Development branch head at this checkpoint: `cc370b300cf25810ffe3e1197831bbe9bc5d4fac`.
+- Nine learner-facing study modes remain separate from the bookmark-review utility. Maestro coverage now asserts the bookmark utility is separate and runs the large-text/contrast flow with the actual accessibility simulator overrides enabled.
+- Completed code hardening adds timed-session expiry metadata to completed history and adds native client tests for recovery-code issuance/session preservation and account-recovery request construction. A dedicated Maestro flow checks the recovery form and return-to-sign-in path.
+- Run [#598](https://github.com/RancorHunter/PrepEd/actions/runs/52434334777) on earlier commit `31a1e3bb29853fee6a5f89c17a96e73cee8064c7`: core/content **83 tests passed**; local Supabase lifecycle, isolated staging synthetic-account acceptance, and Barkley publisher URL scan passed. The primary iPhone simulator boot succeeded. Its simulator XCTest step was still running at the time of this checkpoint; no result is claimed for that step.
+- Earlier run [#597](https://github.com/RancorHunter/PrepEd/actions/runs/52434247079) on Xcode 26.6 passed **83 core tests, 10 Apple app tests, simulator XCTest, and Xcode static analysis**. Its xtool build timed out at the 25-minute step limit while compiling the large dependency graph (1,579 of 1,680 reported build units). The workflow now prefers the verified Xcode 26.6 simulator toolchain, caches the pinned xtool `.build` directory, allows 45 minutes for a cold xtool build, and allows 120 minutes for the complete macOS job.
+- Current-head CI is pending after the workflow/cache changes. No merge, production deployment, production migration, paid upgrade, or xtool source modification has been performed.

@@ -39,7 +39,7 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
 - Persistent System / Light / Dark appearance preference, stored locally and available from account settings; native screen colors adapt to the selected color scheme.
 - Question presentation with per-session answer-option shuffling while retaining original answer IDs.
 - Correct-answer rationale, explanations for distractors, clinical pearls, and references.
-- Ten study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Bookmarked Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz.
+- Nine learner-facing study modes: Question of the Day, Quick 10, Timed Quiz, Missed Questions, Weakest Subject, Build Your Own, Level Up, Mock Exam, and Concept Quiz. Saved questions are reviewed through a separate Review bookmarks utility.
 - Subject and concept filters, configurable custom session length, and timed-session expiry.
 - Blueprint-driven mock exams:
   - FNP-C: 150 total / 135 scored / 15 simulated pretest / 180 minutes, including domain and age-group marginals.
@@ -49,7 +49,7 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
   - Barkley: separate 100-question proportional mock exam.
 - Mock exams suppress correctness feedback until post-exam review. Simulated pretest items are excluded from scores and progress attempts; unanswered scored questions are recorded at completion.
 - Progress summary with attempts, accuracy, missed questions, and weakest subject.
-- Account/certification-scoped bookmarks with timestamped cloud changes, cross-device merge, and a Bookmarked Questions study mode.
+- Account/certification-scoped bookmarks with timestamped cloud changes, cross-device merge, and a separate Review bookmarks utility.
 - Username/password account registration and sign-in; one-time recovery-code enrollment/rotation and password reset; current-password-confirmed account deletion.
 - Keychain-backed credentials and account/certification-scoped local progress.
 - Browser-compatible user_progress payload keys. Browser and native clients call a row-locked server-side merge RPC; PostgreSQL integration tests cover concurrent writers, bookmark tombstones, legacy progress, RLS isolation, and account-deletion cascades. The migration and Edge Functions are source-controlled but not deployed to the production Supabase project.
@@ -59,7 +59,7 @@ Level Up uses difficulty tags that actually exist in each bank. The current Bark
 
 ## Build and test
 
-Requirements: macOS, Xcode with iOS Simulator SDKs, Swift 6.2+, and the authorized RancorHunter/xtool repository.
+Requirements: macOS, Xcode 26.6 with iOS Simulator SDKs, and the authorized RancorHunter/xtool repository. The CI workflow installs pinned Swift 6.4.4 for xtool; app/core tests use Xcode's bundled Swift toolchain.
 
 From ios/PrepEd-iOS:
 - swift package dump-package
@@ -75,7 +75,7 @@ To build, install, and launch on an iOS Simulator:
 - xtool dev run --simulator
 - xcrun simctl launch SIMULATOR-UDID com.preped.mobile
 
-The CI workflow runs the Swift core tests and source/blueprint feasibility audit on Ubuntu, then builds the native app target and runs the xtool install/launch smoke test on an iOS Simulator on macOS. It pins the separate RancorHunter/xtool checkout to the documented commit. It uploads a simulator screenshot artifact. A successful simulator smoke test is not physical-device acceptance.
+The CI workflow runs core/content and backend lifecycle checks on Ubuntu, then runs Apple-platform tests, iOS Simulator XCTest, Xcode static analysis, a pinned xtool build, two-iPhone and iPad simulator installation, system/light/dark and accessibility screenshots, Maestro UI acceptance, and an unsigned physical-device IPA build on macOS. It pins the separate RancorHunter/xtool checkout. Simulator and unsigned IPA outputs do not replace physical-device signing and acceptance.
 
 A physical iPhone run still requires a connected device and xtool's device-signing setup. No Apple credentials are stored in this repository or CI.
 
@@ -87,7 +87,7 @@ This remains a structural and selection-feasibility audit, not a complete clinic
 
 See AUTHENTICATION-SYNC-RELEASE-GATES.md for the verified Supabase security audit and server-side account/synchronization blockers.
 
-Outstanding release gates include production migration/Edge Function deployment after approval, successful local Auth lifecycle CI, controlled staging/real-account and multi-device acceptance, physical-iPhone acceptance, full VoiceOver/Dynamic Type/contrast/iPad testing, App Store screenshot/launch visual acceptance, public privacy/support URLs, and legal review. Atomic progress merging, recovery codes, and account deletion are implemented in source; the production Supabase project has not been changed. Bookmark sync uses browser-compatible timestamped add/remove keys.
+Outstanding release gates include production migration/Edge Function deployment after separate approval; current-head CI and simulator acceptance; native two-device UI acceptance; physical-iPhone signing and acceptance; manual VoiceOver, Full Keyboard Access, Switch Control, Reduce Motion, pointer, rotation, and device-layout acceptance; App Store visual review; public privacy/support URLs; and legal review. Local Auth lifecycle and isolated staging synthetic-account API acceptance passed in run #598; those results do not establish native UI or production acceptance. Atomic progress merging, recovery codes, and account deletion are implemented in source; the production Supabase project has not been changed. Bookmark sync uses browser-compatible timestamped add/remove keys.
 
 ## Release boundary
 
