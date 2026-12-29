@@ -37,6 +37,14 @@ appId: com.preped.mobile
     direction: DOWN
     timeout: 30000
 - assertVisible: "REFERENCES"
+- scrollUntilVisible:
+    element:
+      text: "Finish session"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Finish session"
+- assertVisible: "Session complete"
+- tapOn: "Return to study modes"
 - stopApp
 - launchApp
 - tapOn: "Barkley"
@@ -75,6 +83,14 @@ appId: com.preped.mobile
     direction: DOWN
     timeout: 30000
 - assertVisible: "REFERENCES"
+- scrollUntilVisible:
+    element:
+      text: "Finish session"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Finish session"
+- assertVisible: "Session complete"
+- tapOn: "Return to study modes"
 - stopApp
 - launchApp
 - tapOn: "CCRN Adult"
@@ -114,4 +130,12 @@ appId: com.preped.mobile
     direction: DOWN
     timeout: 30000
 - assertVisible: "REFERENCES"
+- scrollUntilVisible:
+    element:
+      text: "Finish session"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Finish session"
+- assertVisible: "Session complete"
+- tapOn: "Return to study modes"
 - stopApp
