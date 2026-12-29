@@ -1,0 +1,14 @@
+appId: com.preped.mobile
+---
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- tapOn: "PrepEd account"
+- assertVisible: "Forgot password? Use recovery code"
+- tapOn: "Forgot password? Use recovery code"
+- assertVisible: "Recover account"
+- assertVisible: "One-time recovery code"
+- assertVisible: "New password"
+- assertVisible: "Reset password"
+- tapOn: "Back to sign in"
+- assertVisible: "Sign in"
+- stopApp
