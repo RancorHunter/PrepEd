@@ -72,17 +72,17 @@ final class ContentRepositoryTests: XCTestCase {
         XCTAssertEqual(questions.map(\.id), ["CCRN-TEST-001"])
     }
 
-    func testDefaultRepositoryUsesDedicatedCCRNPreviewBranch() {
+    func testDefaultRepositoryPinsDedicatedCCRNPreviewRevision() {
         XCTAssertEqual(
             ContentRepository().internalPreviewBaseURL?.absoluteString,
-            "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/aacn-ccrn-adult-foundation"
+            "https://raw.githubusercontent.com/RancorHunter/PrepEd/9d3c1d3bf394eef73fd5fd526025c0c87c17af72"
         )
     }
 
-    func testDefaultRepositoryUsesDedicatedBarkleyPracticeBranch() {
+    func testDefaultRepositoryPinsDedicatedBarkleyPracticeRevision() {
         XCTAssertEqual(
             ContentRepository().practiceContentBaseURL?.absoluteString,
-            "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/preped-ios-native-foundation"
+            "https://raw.githubusercontent.com/RancorHunter/PrepEd/788c7dafbe4983881b2e00b95d44c0e789d5d4bd"
         )
     }
 
