@@ -94,6 +94,7 @@ const oldPasswordAttempt = await fetch(base + "/auth/v1/token?grant_type=passwor
 assert.notEqual(oldPasswordAttempt.status, 200, "Old password remained valid after reset.");
 const resetSession = await signIn(username, resetPassword);
 const userId = resetSession.user.id;
+const recoveryRevokedSession = recoverySession;
 const progressKey = "preped:fnp:v1:progress:aanpcb-fnp-c";
 
 async function mergeProgress(accessToken, incoming) {
@@ -135,6 +136,11 @@ assert.deepEqual(
   ["SYNC-DEVICE-A", "SYNC-DEVICE-B"],
   "Concurrent device writes did not preserve both question attempts."
 );
+assert.deepEqual(
+  await readProgress(recoveryRevokedSession.access_token, userId),
+  [],
+  "Password recovery left an already-issued access JWT able to read account progress."
+);
 
 // A second account uses the same local-storage key name but must have a
 // completely separate cloud row. Cross-account reads must be filtered by RLS.
@@ -167,10 +173,27 @@ assert.deepEqual(
   ["ACCOUNT-TWO-ONLY"]
 );
 
-const wrongDelete = await request("/functions/v1/delete-account", { password: initialPassword }, resetSession.access_token);
+const localLogout = await request("/auth/v1/logout?scope=local", {}, resetSession.access_token);
+assert([200, 204].includes(localLogout.response.status), "Local sign-out failed.");
+assert.deepEqual(
+  await readProgress(resetSession.access_token, userId),
+  [],
+  "Local sign-out left an already-issued access JWT able to read account progress."
+);
+assert.equal(
+  (await readProgress(secondDeviceSession.access_token, userId)).length,
+  1,
+  "Local sign-out incorrectly blocked the still-active second device."
+);
+const revokedRefresh = await fetch(base + "/auth/v1/token?grant_type=refresh_token", {
+  method: "POST", headers, body: JSON.stringify({ refresh_token: resetSession.refresh_token })
+});
+assert.notEqual(revokedRefresh.status, 200, "Local sign-out left the prior refresh token valid.");
+
+const wrongDelete = await request("/functions/v1/delete-account", { password: initialPassword }, secondDeviceSession.access_token);
 assert.equal(wrongDelete.response.status, 401, "Account deletion accepted an incorrect current password.");
 
-const deletion = await request("/functions/v1/delete-account", { password: resetPassword }, resetSession.access_token);
+const deletion = await request("/functions/v1/delete-account", { password: resetPassword }, secondDeviceSession.access_token);
 assert.equal(deletion.response.status, 200, "Account deletion failed: " + (deletion.payload.error || deletion.response.status));
 assert.equal(deletion.payload.deleted, true);
 

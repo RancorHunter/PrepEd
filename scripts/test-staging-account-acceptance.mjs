@@ -37,6 +37,13 @@ async function register(account) {
   assert.match(result.payload.recoveryCode, /^[A-Za-z0-9_-]{32}$/);
   return result.payload.recoveryCode;
 }
+async function readProgress(session, userId) {
+  const response = await fetch(base + "/rest/v1/user_progress?user_id=eq." + userId + "&select=user_id,payload", {
+    headers: { ...headers, Authorization: "Bearer " + session.access_token }
+  });
+  assert.equal(response.status, 200, "Staging progress read failed.");
+  return response.json();
+}
 async function deleteAccount(account, session) {
   const result = await post("/functions/v1/delete-account", { password: account.password }, session.access_token);
   assert.equal(result.response.status, 200, "Staging account deletion failed: " + (result.payload.error || result.response.status));
@@ -90,6 +97,7 @@ try {
   assert.equal(oldCode.response.status, 400, "Superseded recovery code remained valid.");
 
   const replacementPassword = "Dd6!" + random();
+  const recoveryRevokedSession = activeSessionA;
   const recovered = await post("/functions/v1/recover-account", {
     username: accounts[0].username, recoveryCode: issued.payload.recoveryCode, newPassword: replacementPassword
   });
@@ -130,13 +138,6 @@ try {
     }, session.access_token);
     assert.equal(result.response.status, 200, "Staging progress merge failed: " + (result.payload.message || result.payload.error || result.response.status));
   }
-  async function read(session, userId) {
-    const response = await fetch(base + "/rest/v1/user_progress?user_id=eq." + userId + "&select=user_id,payload", {
-      headers: { ...headers, Authorization: "Bearer " + session.access_token }
-    });
-    assert.equal(response.status, 200, "Staging progress read failed.");
-    return response.json();
-  }
   await Promise.all([
     merge(sessionA2, "STAGING-DEVICE-A"),
     merge(sessionA3, "STAGING-DEVICE-B"),
@@ -149,6 +150,16 @@ try {
     ["STAGING-DEVICE-A", "STAGING-DEVICE-B"],
     "Concurrent same-account device writes were not both preserved."
   );
+  assert.deepEqual(
+    await readProgress(recoveryRevokedSession, sessionA2.user.id),
+    [],
+    "Password recovery left an already-issued access JWT able to read account progress."
+  );
+  assert.deepEqual(
+    await readProgress(sessionA, sessionA2.user.id),
+    [],
+    "Local sign-out left an already-issued access JWT able to read account progress."
+  );
   assert.deepEqual(await read(sessionB, sessionA2.user.id), [], "Cross-account RLS exposed account A progress.");
   assert.equal((await read(sessionB, sessionB.user.id)).length, 1, "Account B did not read its own cloud progress.");
 
@@ -157,6 +168,11 @@ try {
     refresh_token: sessionA2.refresh_token
   });
   assert.notEqual(deletedAccountRefresh.response.status, 200, "Deleted account refresh token remained valid.");
+  assert.deepEqual(
+    await readProgress(sessionA2, sessionA2.user.id),
+    [],
+    "Account deletion left an already-issued access JWT able to read progress."
+  );
   const deletedRead = await fetch(base + "/rest/v1/user_progress?user_id=eq." + sessionA.user.id + "&select=user_id", {
     headers: { ...headers, Authorization: "Bearer " + sessionB.access_token }
   });
