@@ -578,6 +578,7 @@ jobs:
               -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \
               ".maestro/$flow" > "$output"
           done
+          maestro --device "${DEVICE_UDID}" test ".maestro/native-appearance-persistence.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-appearance-persistence.log"
           maestro --device "${DEVICE_UDID}" test ".maestro/native-account-recovery-form.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-account-recovery-form.log"
           maestro --device "${DEVICE_UDID}" test "$RUNNER_TEMP/native-account-and-study.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
           maestro --device "${DEVICE_UDID}" test ".maestro/native-certification-bank-smoke.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-certification-banks.log"
