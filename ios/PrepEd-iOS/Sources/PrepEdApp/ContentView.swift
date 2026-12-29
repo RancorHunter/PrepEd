@@ -63,6 +63,7 @@ enum PrepEdPalette {
 }
 
 struct ContentView: View {
+    @Environment(\.dynamicTypeSize) private var dynamicTypeSize
     @ObservedObject private var account = AccountService.shared
     @State private var selectedCertification: Certification?
     @State private var showingAccount = false
@@ -149,9 +150,176 @@ struct ContentView: View {
             .accessibilityHint("Changes PrepEd appearance. You can select System in account settings.")
 
             Image(systemName: "graduationcap.fill")
-                .font(.system(size: 22))
+                .font(.title2)
                 .foregroundStyle(PrepEdPalette.ice)
                 .frame(minWidth: 44, minHeight: 44)
                 .accessibilityHidden(true)
         }
-    }}
+    }
+
+    private var header: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            if dynamicTypeSize.isAccessibilitySize {
+                VStack(alignment: .leading, spacing: 8) {
+                    brandTitle
+                    HStack {
+                        Spacer(minLength: 0)
+                        headerActions
+                    }
+                }
+            } else {
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 12) {
+                        brandTitle
+                        Spacer(minLength: 4)
+                        headerActions
+                    }
+
+                    VStack(alignment: .leading, spacing: 8) {
+                        brandTitle
+                        HStack {
+                            Spacer(minLength: 0)
+                            headerActions
+                        }
+                    }
+                }
+            }
+
+            Text("Prepare with purpose.")
+                .font(.title3.weight(.semibold))
+                .foregroundStyle(PrepEdPalette.primary)
+
+            Text("Choose a certification to continue your study plan.")
+                .font(.subheadline)
+                .foregroundStyle(PrepEdPalette.muted)
+        }
+        .padding(.bottom, 4)
+    }
+}
+
+private struct CertificationCard: View {
+    let certification: Certification
+    let action: () -> Void
+
+    var body: some View {
+        Button(action: action) {
+            HStack(spacing: 14) {
+                RoundedRectangle(cornerRadius: 13)
+                    .fill(PrepEdPalette.ice.opacity(0.13))
+                    .frame(width: 48, height: 48)
+                    .overlay {
+                        Image(systemName: iconName)
+                            .font(.title3.weight(.semibold))
+                            .foregroundStyle(PrepEdPalette.ice)
+                    }
+                    .accessibilityHidden(true)
+
+                VStack(alignment: .leading, spacing: 5) {
+                    Text(certification.shortName)
+                        .font(.headline)
+                        .foregroundStyle(PrepEdPalette.primary)
+                    Text(certification.name)
+                        .font(.caption)
+                        .foregroundStyle(PrepEdPalette.muted)
+                        .multilineTextAlignment(.leading)
+                }
+
+                Spacer(minLength: 4)
+
+                Image(systemName: "chevron.right")
+                    .font(.caption.weight(.bold))
+                    .foregroundStyle(PrepEdPalette.ice)
+                    .accessibilityHidden(true)
+            }
+            .padding(16)
+            .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 18))
+            .overlay {
+                RoundedRectangle(cornerRadius: 18)
+                    .stroke(PrepEdPalette.ice.opacity(0.13), lineWidth: 1)
+            }
+            .contentShape(RoundedRectangle(cornerRadius: 18))
+        }
+        .buttonStyle(.plain)
+        .accessibilityHint("Opens the \(certification.shortName) study area")
+    }
+
+    private var iconName: String {
+        switch certification {
+        case .fnpC, .fnpBC: "stethoscope"
+        case .ccrnAdult, .cmc: "heart.text.square"
+        case .barkley: "book.closed"
+        }
+    }
+}
+
+private struct CertificationOverview: View {
+    let certification: Certification
+
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 18) {
+                Text(certification.shortName)
+                    .font(.largeTitle.bold())
+                    .foregroundStyle(PrepEdPalette.primary)
+                Text(certification.name)
+                    .font(.headline)
+                    .foregroundStyle(PrepEdPalette.muted)
+
+                Label(contentStageLabel, systemImage: contentStageIcon)
+                    .font(.subheadline)
+                    .foregroundStyle(PrepEdPalette.ice)
+
+                Text("Practice with the certification's existing PrepEd content. Study history is isolated by certification and account; signed-in attempts sync through PrepEd, and bookmarks sync through PrepEd when signed in.")
+                    .font(.body)
+                    .foregroundStyle(PrepEdPalette.muted)
+
+                if let notice = certification.administrationStatusNotice {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Label("Exam administration suspended", systemImage: "exclamationmark.triangle.fill")
+                            .font(.headline)
+                            .foregroundStyle(PrepEdPalette.warning)
+                        Text(notice)
+                            .font(.footnote)
+                            .foregroundStyle(PrepEdPalette.muted)
+                        if let url = certification.administrationStatusURL {
+                            Link("AACN administration FAQ", destination: url)
+                                .font(.footnote.weight(.semibold))
+                        }
+                    }
+                    .padding(14)
+                    .background(PrepEdPalette.warning.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
+                }
+
+                NavigationLink {
+                    StudySessionView(certification: certification)
+                } label: {
+                    Label("Start studying", systemImage: "play.fill")
+                        .font(.headline)
+                        .frame(maxWidth: .infinity)
+                        .padding(.vertical, 14)
+                }
+                .buttonStyle(.borderedProminent)
+                .tint(PrepEdPalette.ice)
+            }
+            .padding(22)
+            .frame(maxWidth: .infinity, alignment: .leading)
+        }
+        .background(PrepEdPalette.background.ignoresSafeArea())
+    }
+
+    private var contentStageLabel: String {
+        switch certification.contentStage {
+        case .standardSession: "Production content source identified"
+        case .draftPractice: "Draft practice content — currently marked draft"
+        case .internalPreview: "Internal preview content — not approved for learner release"
+        }
+    }
+
+    private var contentStageIcon: String {
+        switch certification.contentStage {
+        case .standardSession: "checkmark.circle"
+        case .draftPractice: "doc.text"
+        case .internalPreview: "lock.shield"
+        }
+    }
+}
