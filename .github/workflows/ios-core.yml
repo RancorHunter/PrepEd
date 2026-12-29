@@ -511,6 +511,7 @@ jobs:
           if-no-files-found: error
       - name: Clean up synthetic native UI account
         if: always()
+        timeout-minutes: 2
         env:
           PREPED_STAGING_URL: https://zqkkfekpjgktdcnroqje.supabase.co
           PREPED_STAGING_PUBLISHABLE_KEY: sb_publishable_xlr0xrVlh29AIO3taKim9Q_g_HDgsai
