@@ -167,14 +167,14 @@ final class ExamBlueprintTests: XCTestCase {
             }
         }
         let result = try MockExamBuilder.buildBarkleyProportional(
-            questions: questions, totalItems: 60, durationMinutes: 60
+            questions: questions, totalItems: 100, durationMinutes: 100
         )
         let selectedBySubject = Dictionary(grouping: result.orderedQuestions, by: { $0.subjectID ?? "" })
         let actualAllocations = subjects.map { selectedBySubject[$0]?.count ?? 0 }
-        XCTAssertEqual(actualAllocations, [1, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 7])
-        XCTAssertEqual(result.totalItems, 60)
-        XCTAssertEqual(result.scoredQuestionIDs.count, 60)
-        XCTAssertEqual(result.durationMinutes, 60)
+        XCTAssertEqual(actualAllocations, [2, 3, 4, 4, 5, 5, 6, 7, 7, 8, 9, 9, 10, 10, 11])
+        XCTAssertEqual(result.totalItems, 100)
+        XCTAssertEqual(result.scoredQuestionIDs.count, 100)
+        XCTAssertEqual(result.durationMinutes, 100)
     }
 
     func testANCCSelectionUsesCertificationSpecificContentDomain() throws {
