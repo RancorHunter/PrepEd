@@ -573,10 +573,10 @@ jobs:
               try VNImageRequestHandler(url: url).perform([request])
               let recognized = (request.results ?? []).compactMap { $0.topCandidates(1).first?.string }
               guard recognized.contains(where: { $0.localizedCaseInsensitiveContains("PrepEd") }) else {
-                  fputs("Screenshot did not contain the PrepEd interface: \\(name)\\n", stderr)
+                  fputs("Screenshot did not contain the PrepEd interface: \(name)\n", stderr)
                   exit(1)
               }
-              print("Verified visible PrepEd interface in \\(name)")
+              print("Verified visible PrepEd interface in \(name)")
           }
           SWIFT
       - name: Set up Java 17 for Maestro CLI
