@@ -391,7 +391,7 @@ public final class AccountService: ObservableObject {
             throw AccountError.notSignedIn
         }
         guard let http = response as? HTTPURLResponse else {
-            throw AccountError.invalidResponse
+            throw AccountError.server("The authentication server returned an invalid response.")
         }
         guard (200..<300).contains(http.statusCode) else {
             // Supabase rejects an invalid or revoked refresh token with a
