@@ -1024,7 +1024,7 @@ struct StudySessionView: View {
                 let remote = try JSONDecoder().decode([StudyAttempt].self, from: data)
                 var merged = Dictionary<String, StudyAttempt>()
                 for attempt in attempts + remote {
-                    let key = [attempt.questionId, attempt.attemptedAt, attempt.selectedOptionId ?? ""].joined(separator: "|")
+                    let key = [attempt.sessionID ?? "", attempt.questionId, attempt.attemptedAt, attempt.selectedOptionId ?? ""].joined(separator: "|")
                     merged[key] = attempt
                 }
                 attempts = merged.values.sorted { $0.attemptedAt < $1.attemptedAt }
