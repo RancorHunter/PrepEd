@@ -318,6 +318,21 @@ jobs:
           fi
           xcrun simctl bootstatus "$SECOND_DEVICE_UDID" -b
           echo "SECOND_DEVICE_UDID=$SECOND_DEVICE_UDID" >> "$GITHUB_ENV"
+      - name: Boot iPad simulator for universal-layout acceptance
+        timeout-minutes: 10
+        run: |
+          IPAD_DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' '/iPad/ {print $2; exit}')"
+          if [ -z "$IPAD_DEVICE_UDID" ]; then
+            echo "No available iPad simulator was found on the Apple runner."
+            xcrun simctl list devices available
+            exit 1
+          fi
+          echo "Selected iPad simulator: $IPAD_DEVICE_UDID"
+          if ! xcrun simctl list devices | grep "$IPAD_DEVICE_UDID" | grep -q "Booted"; then
+            xcrun simctl boot "$IPAD_DEVICE_UDID"
+          fi
+          xcrun simctl bootstatus "$IPAD_DEVICE_UDID" -b
+          echo "IPAD_DEVICE_UDID=$IPAD_DEVICE_UDID" >> "$GITHUB_ENV"
       - name: Build and install the app with pinned xtool
         timeout-minutes: 25
         run: |
@@ -325,6 +340,7 @@ jobs:
           test -n "$DEVICE_UDID"
           xcrun simctl list devices | grep "$DEVICE_UDID" | grep -q "Booted"
           xcrun simctl list devices | grep "$SECOND_DEVICE_UDID" | grep -q "Booted"
+          xcrun simctl list devices | grep "$IPAD_DEVICE_UDID" | grep -q "Booted"
           # Build the simulator slice explicitly, then install to the exact
           # UDID selected above. This avoids xtool's implicit "booted" target,
           # which can select a different device on multi-simulator runners.
@@ -337,14 +353,18 @@ jobs:
           fi
           xcrun simctl install "$DEVICE_UDID" "$APP_PATH"
           xcrun simctl install "$SECOND_DEVICE_UDID" "$APP_PATH"
+          xcrun simctl install "$IPAD_DEVICE_UDID" "$APP_PATH"
           xcrun simctl get_app_container "$DEVICE_UDID" com.preped.mobile app
           xcrun simctl get_app_container "$SECOND_DEVICE_UDID" com.preped.mobile app
+          xcrun simctl get_app_container "$IPAD_DEVICE_UDID" com.preped.mobile app
       - name: Launch app and capture system, light, and dark appearances
         timeout-minutes: 10
         run: |
           xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
+          xcrun simctl launch "$IPAD_DEVICE_UDID" com.preped.mobile
           sleep 5
           xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-system.png"
+          xcrun simctl io "$IPAD_DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ipad-system.png"
           for appearance in light dark; do
             xcrun simctl ui "$DEVICE_UDID" appearance "$appearance"
             xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
@@ -391,6 +411,12 @@ jobs:
               ".maestro/$flow" > "$output"
           done
           maestro test --device "$DEVICE_UDID" "$RUNNER_TEMP/native-account-and-study.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
+          maestro test --device "$DEVICE_UDID" ".maestro/native-accessibility-large-text.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-accessibility-large-text.log"
+          sed \
+            -e "s/__USERNAME__/$PREPED_UI_TEST_USERNAME/g" \
+            -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \
+            ".maestro/native-ipad-layout.yaml" > "$RUNNER_TEMP/native-ipad-layout.yaml"
+          maestro test --device "$IPAD_DEVICE_UDID" "$RUNNER_TEMP/native-ipad-layout.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-ipad-layout.log"
           maestro test --device "$SECOND_DEVICE_UDID" "$RUNNER_TEMP/native-device-b-sync-and-cmc.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-b.log"
           maestro test --device "$DEVICE_UDID" "$RUNNER_TEMP/native-device-a-verify-and-delete.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a-return.log"
       - name: Clean up synthetic native UI account
@@ -411,6 +437,9 @@ jobs:
           if [ -n "${SECOND_DEVICE_UDID:-}" ]; then
             xcrun simctl spawn "$SECOND_DEVICE_UDID" log show --last 10m --style compact --predicate 'process == "PrepEdApp"' > "$GITHUB_WORKSPACE/artifacts/preped-ios-review/simulator-b-app.log" || true
           fi
+          if [ -n "${IPAD_DEVICE_UDID:-}" ]; then
+            xcrun simctl spawn "$IPAD_DEVICE_UDID" log show --last 10m --style compact --predicate 'process == "PrepEdApp"' > "$GITHUB_WORKSPACE/artifacts/preped-ios-review/simulator-ipad-app.log" || true
+          fi
       - name: Upload iOS Simulator and App Store asset review artifacts
         if: always()
         uses: actions/upload-artifact@v4
@@ -422,6 +451,7 @@ jobs:
             ${{ runner.temp }}/preped-ios-dark.png
             ${{ runner.temp }}/preped-ios-accessibility-text.png
             ${{ runner.temp }}/preped-ios-accessibility-contrast.png
+            ${{ runner.temp }}/preped-ipad-system.png
             artifacts/preped-ios-review/**
             ${{ runner.temp }}/PrepEdApp-iOSSimulator.xcresult
             ios/PrepEd-iOS/Resources/AppIcon.png
