@@ -164,7 +164,7 @@ struct StudySessionView: View {
                 if let notice = certification.administrationStatusNotice {
                     VStack(alignment: .leading, spacing: 5) {
                         Text(notice)
-                            .font(.footnote).foregroundStyle(.orange)
+                            .font(.footnote).foregroundStyle(PrepEdPalette.warning)
                         if let url = certification.administrationStatusURL {
                             Link("AACN administration update", destination: url)
                                 .font(.footnote)
@@ -172,7 +172,7 @@ struct StudySessionView: View {
                     }
                     .padding(12)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 10))
+                    .background(PrepEdPalette.warning.opacity(0.08), in: RoundedRectangle(cornerRadius: 10))
                 }
 
                 if !attempts.isEmpty || !bookmarkedQuestionIDs.isEmpty {
@@ -220,7 +220,7 @@ struct StudySessionView: View {
                 }
                 if loading { ProgressView("Loading PrepEd content…").tint(PrepEdPalette.ice).foregroundStyle(PrepEdPalette.primary) }
                 if let errorMessage {
-                    Text(errorMessage).font(.footnote).foregroundStyle(.red)
+                    Text(errorMessage).font(.footnote).foregroundStyle(PrepEdPalette.urgent)
                 }
             }
             .padding(20)
@@ -277,7 +277,7 @@ struct StudySessionView: View {
                             .accessibilityLabel("Time remaining \(remaining / 60) minutes and \(remaining % 60) seconds")
                             .accessibilityAddTraits(.updatesFrequently)
                             .font(.headline.monospacedDigit())
-                            .foregroundStyle(remaining < 60 ? .red : PrepEdPalette.ice)
+                            .foregroundStyle(remaining < 60 ? PrepEdPalette.urgent : PrepEdPalette.ice)
                     }
                 }
                 Text(question.title)
@@ -287,7 +287,7 @@ struct StudySessionView: View {
                     .font(.title3.weight(.medium)).foregroundStyle(PrepEdPalette.primary)
                     .fixedSize(horizontal: false, vertical: true)
                 if let errorMessage {
-                    Text(errorMessage).font(.footnote).foregroundStyle(.orange)
+                    Text(errorMessage).font(.footnote).foregroundStyle(PrepEdPalette.warning)
                 }
 
                 ForEach(displayedOptions(for: question)) { option in
@@ -410,7 +410,7 @@ struct StudySessionView: View {
                                             }
                                             Spacer()
                                             Text(attempt.unanswered ? "Unanswered" : (attempt.correct ? "Correct" : "Incorrect"))
-                                                .font(.caption).foregroundStyle(attempt.unanswered ? Color.gray : (attempt.correct ? Color.green : Color.orange))
+                                                .font(.caption).foregroundStyle(attempt.unanswered ? PrepEdPalette.muted : (attempt.correct ? PrepEdPalette.success : PrepEdPalette.warning))
                                         }
                                     }
                                 }
@@ -517,8 +517,8 @@ struct StudySessionView: View {
     private func optionFill(_ optionID: String, question: PrepQuestion, mode: StudyMode) -> Color {
         if mode == .mockExam { return selectedAnswer == optionID ? PrepEdPalette.ice : .gray.opacity(0.35) }
         guard submitted else { return selectedAnswer == optionID ? PrepEdPalette.ice : .gray.opacity(0.35) }
-        if optionID == question.correctOptionID { return .green }
-        if optionID == selectedAnswer { return .orange }
+        if optionID == question.correctOptionID { return PrepEdPalette.success }
+        if optionID == selectedAnswer { return PrepEdPalette.warning }
         return .gray.opacity(0.35)
     }
 
@@ -527,7 +527,7 @@ struct StudySessionView: View {
             Label(selectedAnswer == question.correctOptionID ? "Correct" : "Incorrect",
                   systemImage: selectedAnswer == question.correctOptionID ? "checkmark.circle.fill" : "xmark.circle.fill")
                 .font(.headline)
-                .foregroundStyle(selectedAnswer == question.correctOptionID ? .green : .orange)
+                .foregroundStyle(selectedAnswer == question.correctOptionID ? PrepEdPalette.success : PrepEdPalette.warning)
             Text(question.rationale.correctAnswer)
                 .foregroundStyle(PrepEdPalette.primary)
             ForEach(question.rationale.distractors, id: \.optionID) { item in
@@ -580,7 +580,7 @@ struct StudySessionView: View {
                                 Text("Your answer: \(answers[question.id].map { displayLabel(for: $0, question: question) } ?? "Unanswered")")
                                     .font(.subheadline).foregroundStyle(.secondary)
                                 Text("Correct answer: \(displayLabel(for: question.correctOptionID, question: question))")
-                                    .font(.subheadline.bold()).foregroundStyle(.green)
+                                    .font(.subheadline.bold()).foregroundStyle(PrepEdPalette.success)
                                 Text(question.rationale.correctAnswer).foregroundStyle(PrepEdPalette.primary)
                                 ForEach(question.rationale.distractors, id: \.optionID) { item in
                                     Text("Option \(displayLabel(for: item.optionID, question: question)): \(item.explanation)")
@@ -609,7 +609,7 @@ struct StudySessionView: View {
                 }
             } else {
                 VStack(spacing: 14) {
-                    Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(.green).accessibilityHidden(true)
+                    Image(systemName: "checkmark.seal.fill").font(.system(size: 46)).foregroundStyle(PrepEdPalette.success).accessibilityHidden(true)
                     Text("Session complete").font(.title.bold()).foregroundStyle(PrepEdPalette.primary)
                     if selectedMode == .mockExam {
                         Text("\(mockExamScore.correct) correct · \(mockExamScore.incorrect) incorrect · \(mockExamScore.unanswered) unanswered · \(mockExamScore.percent)%")

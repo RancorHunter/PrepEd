@@ -28,12 +28,27 @@ enum PrepEdPalette {
     static let muted = Color(uiColor: UIColor { traits in
         traits.userInterfaceStyle == .dark
             ? UIColor(red: 0.659, green: 0.729, blue: 0.776, alpha: 1)
-            : UIColor(red: 0.392, green: 0.475, blue: 0.529, alpha: 1)
+            : UIColor(red: 0.370, green: 0.450, blue: 0.500, alpha: 1)
     })
     static let ice = Color(uiColor: UIColor { traits in
         traits.userInterfaceStyle == .dark
             ? UIColor(red: 0.486, green: 0.788, blue: 0.937, alpha: 1)
             : UIColor(red: 0.071, green: 0.400, blue: 0.545, alpha: 1)
+    })
+    static let success = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.475, green: 0.839, blue: 0.604, alpha: 1)
+            : UIColor(red: 0.090, green: 0.420, blue: 0.227, alpha: 1)
+    })
+    static let warning = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 1.000, green: 0.769, blue: 0.420, alpha: 1)
+            : UIColor(red: 0.541, green: 0.294, blue: 0.000, alpha: 1)
+    })
+    static let urgent = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 1.000, green: 0.482, blue: 0.447, alpha: 1)
+            : UIColor(red: 0.706, green: 0.137, blue: 0.094, alpha: 1)
     })
     #elseif os(macOS)
     static let background = Color(nsColor: .windowBackgroundColor)
@@ -41,6 +56,9 @@ enum PrepEdPalette {
     static let primary = Color.primary
     static let muted = Color.secondary
     static let ice = Color.accentColor
+    static let success = Color.green
+    static let warning = Color.orange
+    static let urgent = Color.red
     #endif
 }
 
@@ -233,7 +251,7 @@ private struct CertificationOverview: View {
                     VStack(alignment: .leading, spacing: 8) {
                         Label("Exam administration suspended", systemImage: "exclamationmark.triangle.fill")
                             .font(.headline)
-                            .foregroundStyle(.orange)
+                            .foregroundStyle(PrepEdPalette.warning)
                         Text(notice)
                             .font(.footnote)
                             .foregroundStyle(PrepEdPalette.muted)
@@ -243,7 +261,7 @@ private struct CertificationOverview: View {
                         }
                     }
                     .padding(14)
-                    .background(Color.orange.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
+                    .background(PrepEdPalette.warning.opacity(0.08), in: RoundedRectangle(cornerRadius: 12))
                 }
 
                 NavigationLink {
