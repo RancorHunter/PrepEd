@@ -22,6 +22,7 @@ public enum ProgressPayloadMerger {
 
     private static func identity(of attempt: [String: Any]) -> String {
         [
+            attempt["sessionID"] as? String ?? "",
             attempt["questionId"] as? String ?? "",
             attempt["attemptedAt"] as? String ?? "",
             attempt["selectedOptionId"] as? String ?? ""
@@ -35,7 +36,10 @@ public enum ProgressPayloadMerger {
         let leftID = lhs["questionId"] as? String ?? ""
         let rightID = rhs["questionId"] as? String ?? ""
         if leftID != rightID { return leftID < rightID }
-        return (lhs["selectedOptionId"] as? String ?? "") < (rhs["selectedOptionId"] as? String ?? "")
+        let leftOption = lhs["selectedOptionId"] as? String ?? ""
+        let rightOption = rhs["selectedOptionId"] as? String ?? ""
+        if leftOption != rightOption { return leftOption < rightOption }
+        return (lhs["sessionID"] as? String ?? "") < (rhs["sessionID"] as? String ?? "")
     }
 
     /// Merges browser-compatible per-certification progress keys without discarding
