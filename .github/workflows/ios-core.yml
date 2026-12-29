@@ -309,7 +309,6 @@ jobs:
             find "$HOME/xtool/.build" -maxdepth 4 -type f -name xtool -print
             exit 1
           fi
-          "$XTOOL_BIN" --version
           echo "XTOOL_BIN=$XTOOL_BIN" >> "$GITHUB_ENV"
       - name: Boot second iPhone simulator for cross-device sync acceptance
         timeout-minutes: 10
