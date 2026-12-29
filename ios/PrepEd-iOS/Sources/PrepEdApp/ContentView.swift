@@ -117,35 +117,61 @@ struct ContentView: View {
         appearance = appearance == "dark" ? "light" : "dark"
     }
 
-    private var header: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            HStack {
-                Text("PrepEd")
-                    .font(.system(.largeTitle, design: .rounded, weight: .bold))
-                    .foregroundStyle(PrepEdPalette.primary)
-                Spacer()
-                Button {
-                    showingAccount = true
-                } label: {
-                    Image(systemName: account.account == nil ? "person.crop.circle" : "person.crop.circle.fill")
-                        .font(.title2)
-                        .foregroundStyle(PrepEdPalette.ice)
-                }
-                .frame(minWidth: 44, minHeight: 44)
-                .accessibilityLabel("PrepEd account")
-                .accessibilityHint("Opens account settings, recovery, and appearance preferences.")
-                Button(action: toggleAppearance) {
-                    Image(systemName: appearance == "dark" ? "sun.max" : "moon")
-                        .font(.title3)
-                        .foregroundStyle(PrepEdPalette.ice)
-                }
-                .frame(minWidth: 44, minHeight: 44)
-                .accessibilityLabel(appearance == "dark" ? "Switch to light appearance" : "Switch to dark appearance")
-                .accessibilityHint("Changes PrepEd appearance. You can select System in account settings.")
-                Image(systemName: "graduationcap.fill")
+    private var brandTitle: some View {
+        Text("PrepEd")
+            .font(.system(.largeTitle, design: .rounded, weight: .bold))
+            .foregroundStyle(PrepEdPalette.primary)
+            .lineLimit(1)
+            .fixedSize(horizontal: true, vertical: false)
+            .accessibilityAddTraits(.isHeader)
+    }
+
+    private var headerActions: some View {
+        HStack(spacing: 8) {
+            Button {
+                showingAccount = true
+            } label: {
+                Image(systemName: account.account == nil ? "person.crop.circle" : "person.crop.circle.fill")
                     .font(.title2)
                     .foregroundStyle(PrepEdPalette.ice)
-                    .accessibilityHidden(true)
+            }
+            .frame(minWidth: 44, minHeight: 44)
+            .accessibilityLabel("PrepEd account")
+            .accessibilityHint("Opens account settings, recovery, and appearance preferences.")
+
+            Button(action: toggleAppearance) {
+                Image(systemName: appearance == "dark" ? "sun.max" : "moon")
+                    .font(.title3)
+                    .foregroundStyle(PrepEdPalette.ice)
+            }
+            .frame(minWidth: 44, minHeight: 44)
+            .accessibilityLabel(appearance == "dark" ? "Switch to light appearance" : "Switch to dark appearance")
+            .accessibilityHint("Changes PrepEd appearance. You can select System in account settings.")
+
+            Image(systemName: "graduationcap.fill")
+                .font(.title2)
+                .foregroundStyle(PrepEdPalette.ice)
+                .frame(minWidth: 44, minHeight: 44)
+                .accessibilityHidden(true)
+        }
+    }
+
+    private var header: some View {
+        VStack(alignment: .leading, spacing: 10) {
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 12) {
+                    brandTitle
+                    Spacer(minLength: 4)
+                    headerActions
+                }
+
+                VStack(alignment: .leading, spacing: 8) {
+                    brandTitle
+                    HStack {
+                        Spacer(minLength: 0)
+                        headerActions
+                    }
+                }
             }
 
             Text("Prepare with purpose.")
@@ -185,9 +211,6 @@ private struct CertificationCard: View {
                         .font(.caption)
                         .foregroundStyle(PrepEdPalette.muted)
                         .multilineTextAlignment(.leading)
-                    Text(stageLabel)
-                        .font(.caption2)
-                        .foregroundStyle(PrepEdPalette.muted)
                 }
 
                 Spacer(minLength: 4)
@@ -207,14 +230,6 @@ private struct CertificationCard: View {
         }
         .buttonStyle(.plain)
         .accessibilityHint("Opens the \(certification.shortName) study area")
-    }
-
-    private var stageLabel: String {
-        switch certification.contentStage {
-        case .standardSession: "Standard-session source"
-        case .draftPractice: "Draft practice content"
-        case .internalPreview: "Internal preview"
-        }
     }
 
     private var iconName: String {
