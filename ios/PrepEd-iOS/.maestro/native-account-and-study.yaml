@@ -27,6 +27,9 @@ appId: com.preped.mobile
 - extendedWaitUntil:
     notVisible: "Loading PrepEd content…"
     timeout: 90000
+- assertVisible: "Review bookmarks"
+- assertVisible: "0 saved questions"
+- assertNotVisible: "Bookmarked Questions"
 - tapOn: "Question of the Day"
 - extendedWaitUntil:
     visible: "Submit answer"

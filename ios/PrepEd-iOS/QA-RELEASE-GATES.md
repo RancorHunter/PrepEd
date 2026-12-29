@@ -49,7 +49,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 ## Native behavior implemented
 
 - SwiftUI application, certification library, and certification-specific content loading.
-- Nine learner-facing study modes, with saved/bookmarked questions presented as a separate review utility (ten selector cases exist internally).
+- Nine learner-facing study modes, with saved/bookmarked questions presented as a separate review utility (ten selector cases exist internally). The native account-and-study Maestro flow asserts the separate bookmark entry, empty count, and absence of a tenth grid mode.
 - Per-session answer-option shuffling while preserving original option IDs for scoring and progress records.
 - Correct rationale, distractor explanations, clinical pearls, and references.
 - Subject and concept filtering, custom session size, and timed quiz expiry.
