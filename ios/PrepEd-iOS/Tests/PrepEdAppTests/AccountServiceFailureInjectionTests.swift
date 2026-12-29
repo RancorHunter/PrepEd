@@ -428,6 +428,72 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
+    func testUnauthorizedCloudProgressReadClearsOnlyTheMatchingLocalSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            switch request.url?.path {
+            case "/auth/v1/token":
+                return (200, Self.authBody(
+                    userID: "user-a", username: "learner_a",
+                    refreshToken: "refresh-a", expiresIn: 3600
+                ))
+            case "/rest/v1/user_progress":
+                counters.increment("progress-read")
+                return (401, Data(#"{"message":"JWT session revoked"}"#.utf8))
+            case "/auth/v1/logout":
+                counters.increment("logout")
+                return (204, Data())
+            default:
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            _ = try await service.fetchProgressState()
+            XCTFail("A revoked access token must not leave the app appearing signed in.")
+        } catch {
+            XCTAssertNil(service.account)
+        }
+        XCTAssertEqual(counters.value("progress-read"), 1)
+        XCTAssertNil(service.account)
+    }
+
+    @MainActor
+    func testUnauthorizedProgressMergeClearsOnlyTheMatchingLocalSession() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            switch request.url?.path {
+            case "/auth/v1/token":
+                return (200, Self.authBody(
+                    userID: "user-a", username: "learner_a",
+                    refreshToken: "refresh-a", expiresIn: 3600
+                ))
+            case "/rest/v1/rpc/merge_user_progress":
+                counters.increment("progress-merge")
+                return (401, Data(#"{"message":"JWT session revoked"}"#.utf8))
+            case "/auth/v1/logout":
+                counters.increment("logout")
+                return (204, Data())
+            default:
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        do {
+            try await service.syncProgressState(Data("{}".utf8), expectedAccountID: "user-a")
+            XCTFail("A revoked access token must reject the cloud progress merge.")
+        } catch {
+            XCTAssertNil(service.account)
+        }
+        XCTAssertEqual(counters.value("progress-merge"), 1)
+        XCTAssertNil(service.account)
+    }
+
+    @MainActor
     func testSessionStoreRestoresAfterServiceRecreationAndRefreshesExpiredAccessToken() async throws {
         let counters = RequestCounters()
         let keychainService = "com.preped.tests.restore.\(UUID().uuidString)"
