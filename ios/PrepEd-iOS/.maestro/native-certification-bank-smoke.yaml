@@ -1,0 +1,117 @@
+appId: com.preped.mobile
+---
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- tapOn: "FNP-BC"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- tapOn: "Question of the Day"
+- extendedWaitUntil:
+    visible: "Submit answer"
+    timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "Option A:.*"
+      isRegex: true
+    direction: DOWN
+    timeout: 30000
+- tapOn:
+    text: "Option A:.*"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Submit answer"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Submit answer"
+- scrollUntilVisible:
+    element:
+      text: "CLINICAL PEARL"
+    direction: DOWN
+    timeout: 30000
+- assertVisible: "REFERENCES"
+- stopApp
+- launchApp
+- tapOn: "Barkley"
+- assertVisible: "Draft practice content — currently marked draft"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- tapOn: "Question of the Day"
+- extendedWaitUntil:
+    visible: "Submit answer"
+    timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "Option A:.*"
+      isRegex: true
+    direction: DOWN
+    timeout: 30000
+- tapOn:
+    text: "Option A:.*"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Submit answer"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Submit answer"
+- scrollUntilVisible:
+    element:
+      text: "CLINICAL PEARL"
+    direction: DOWN
+    timeout: 30000
+- assertVisible: "REFERENCES"
+- stopApp
+- launchApp
+- tapOn: "CCRN Adult"
+- assertVisible: "Internal preview content — not approved for learner release"
+- assertVisible: "Exam administration suspended"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- tapOn: "Question of the Day"
+- extendedWaitUntil:
+    visible: "Submit answer"
+    timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "Option A:.*"
+      isRegex: true
+    direction: DOWN
+    timeout: 30000
+- tapOn:
+    text: "Option A:.*"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Submit answer"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Submit answer"
+- scrollUntilVisible:
+    element:
+      text: "CLINICAL PEARL"
+    direction: DOWN
+    timeout: 30000
+- assertVisible: "REFERENCES"
+- stopApp

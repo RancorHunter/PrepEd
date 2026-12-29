@@ -279,6 +279,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         }
 
         let keychainService = "com.preped.tests.sync-relaunch.\(UUID().uuidString)"
+        let sessionStore = TestAccountSessionStore()
         func makeSession() -> URLSession {
             let configuration = URLSessionConfiguration.ephemeral
             configuration.protocolClasses = [AccountStubURLProtocol.self]
@@ -289,7 +290,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             projectURL: projectURL,
             publishableKey: "test-publishable-key",
             session: makeSession(),
-            keychainService: keychainService
+            keychainService: keychainService,
+            sessionStore: sessionStore
         )
         try await service.signIn(username: "learner_a", password: "test-password")
         let payload = Data(#"{"preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"FNP-TEST-001","selectedOptionId":"A","attemptedAt":"2026-12-28T00:00:00Z"}]}}"#.utf8)
@@ -306,7 +308,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             projectURL: projectURL,
             publishableKey: "test-publishable-key",
             session: makeSession(),
-            keychainService: keychainService
+            keychainService: keychainService,
+            sessionStore: sessionStore
         )
         XCTAssertEqual(relaunched.account?.id, "user-a", "The session must survive relaunch after an interrupted sync.")
 
@@ -417,9 +420,10 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
-    func testKeychainSessionRestoresAfterServiceRecreationAndRefreshesExpiredAccessToken() async throws {
+    func testSessionStoreRestoresAfterServiceRecreationAndRefreshesExpiredAccessToken() async throws {
         let counters = RequestCounters()
         let keychainService = "com.preped.tests.restore.\(UUID().uuidString)"
+        let sessionStore = TestAccountSessionStore()
         AccountStubURLProtocol.handler = { request in
             let path = request.url?.path ?? ""
             if path == "/auth/v1/token" {
@@ -456,7 +460,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             projectURL: projectURL,
             publishableKey: "test-publishable-key",
             session: session,
-            keychainService: keychainService
+            keychainService: keychainService,
+            sessionStore: sessionStore
         )
         try await original.signIn(username: "learner_a", password: "test-password")
         XCTAssertEqual(original.account?.id, "user-a")
@@ -467,7 +472,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             projectURL: projectURL,
             publishableKey: "test-publishable-key",
             session: session,
-            keychainService: keychainService
+            keychainService: keychainService,
+            sessionStore: sessionStore
         )
         XCTAssertEqual(restored.account?.id, "user-a")
 
@@ -479,7 +485,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             projectURL: projectURL,
             publishableKey: "test-publishable-key",
             session: session,
-            keychainService: keychainService
+            keychainService: keychainService,
+            sessionStore: sessionStore
         )
         XCTAssertEqual(afterRotation.account?.id, "user-a")
         _ = try await afterRotation.fetchProgressState()
@@ -492,7 +499,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             projectURL: projectURL,
             publishableKey: "test-publishable-key",
             session: session,
-            keychainService: keychainService
+            keychainService: keychainService,
+            sessionStore: sessionStore
         )
         XCTAssertNil(signedOut.account)
         for _ in 0..<200 where counters.value("logout") == 0 {
@@ -511,7 +519,8 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             projectURL: URL(string: "https://preped-account-tests.invalid")!,
             publishableKey: "test-publishable-key",
             session: session,
-            keychainService: "com.preped.tests.\(UUID().uuidString)"
+            keychainService: "com.preped.tests.\(UUID().uuidString)",
+            sessionStore: TestAccountSessionStore()
         )
     }
 
@@ -531,6 +540,29 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
             ]
         ]
         return (try? JSONSerialization.data(withJSONObject: body)) ?? Data()
+    }
+}
+
+private final class TestAccountSessionStore: AccountSessionStore, @unchecked Sendable {
+    private let lock = NSLock()
+    private var value: StoredAuth?
+
+    func read() -> StoredAuth? {
+        lock.lock()
+        defer { lock.unlock() }
+        return value
+    }
+
+    func write(_ value: StoredAuth) throws {
+        lock.lock()
+        defer { lock.unlock() }
+        self.value = value
+    }
+
+    func delete() {
+        lock.lock()
+        defer { lock.unlock() }
+        value = nil
     }
 }
 

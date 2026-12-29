@@ -31,13 +31,6 @@ private struct RegistrationResponse: Decodable {
     let recoveryCode: String
 }
 
-private struct StoredAuth: Codable, Sendable {
-    let accessToken: String
-    let refreshToken: String
-    let expiresAt: Date
-    let account: PrepEdAccount
-}
-
 @MainActor
 public final class AccountService: ObservableObject {
     public static let shared = AccountService()
@@ -50,7 +43,7 @@ public final class AccountService: ObservableObject {
     private let projectURL: URL
     // Publishable client key only. Never embed a Supabase secret/service-role key in iOS.
     private let publishableKey: String
-    private let keychainService: String
+    private let sessionStore: any AccountSessionStore
     private let session: URLSession
     private var storedAuth: StoredAuth?
     private var progressSyncTail: Task<Void, Never>?
@@ -69,13 +62,14 @@ public final class AccountService: ObservableObject {
         projectURL: URL = URL(string: ProcessInfo.processInfo.environment["PREPED_SUPABASE_URL"] ?? "https://zqkkfekpjgktdcnroqje.supabase.co")!,
         publishableKey: String = ProcessInfo.processInfo.environment["PREPED_SUPABASE_PUBLISHABLE_KEY"] ?? "sb_publishable_xlr0xrVlh29AIO3taKim9Q_g_HDgsai",
         session: URLSession = .shared,
-        keychainService: String = "com.preped.ios.account"
+        keychainService: String = "com.preped.ios.account",
+        sessionStore: (any AccountSessionStore)? = nil
     ) {
         self.projectURL = projectURL
         self.publishableKey = publishableKey
         self.session = session
-        self.keychainService = keychainService
-        storedAuth = Self.readKeychain(service: keychainService)
+        self.sessionStore = sessionStore ?? KeychainAccountSessionStore(service: keychainService)
+        storedAuth = self.sessionStore.read()
         account = storedAuth?.account
     }
 
@@ -127,7 +121,7 @@ public final class AccountService: ObservableObject {
                 expiresAt: Date().addingTimeInterval(TimeInterval(max(0, decoded.expires_in - 60))),
                 account: newAccount
             )
-            try Self.writeKeychain(newAuth, service: keychainService)
+            try sessionStore.write(newAuth)
             authGeneration += 1
             refreshInFlight = nil
             refreshInFlightID = nil
@@ -247,7 +241,7 @@ public final class AccountService: ObservableObject {
         storedAuth = nil
         account = nil
         recoveryCode = nil
-        Self.deleteKeychain(service: keychainService)
+        sessionStore.delete()
     }
 
     public func signOut() {
@@ -268,7 +262,7 @@ public final class AccountService: ObservableObject {
         account = nil
         recoveryCode = nil
         lastError = nil
-        Self.deleteKeychain(service: keychainService)
+        sessionStore.delete()
     }
 
     /// Fetches only the signed-in user's certification slice from the shared
@@ -414,7 +408,7 @@ public final class AccountService: ObservableObject {
               storedAuth?.refreshToken == auth.refreshToken else {
             throw AccountError.notSignedIn
         }
-        try Self.writeKeychain(refreshed, service: keychainService)
+        try sessionStore.write(refreshed)
         storedAuth = refreshed
         return refreshed
     }
@@ -433,37 +427,7 @@ public final class AccountService: ObservableObject {
         return .server(message)
     }
 
-    private static func readKeychain(service: String) -> StoredAuth? {
-        let query: [String: Any] = [
-            kSecClass as String: kSecClassGenericPassword,
-            kSecAttrService as String: service,
-            kSecReturnData as String: true,
-            kSecMatchLimit as String: kSecMatchLimitOne
-        ]
-        var result: CFTypeRef?
-        guard SecItemCopyMatching(query as CFDictionary, &result) == errSecSuccess,
-              let data = result as? Data else { return nil }
-        return try? JSONDecoder().decode(StoredAuth.self, from: data)
-    }
 
-    private static func writeKeychain(_ value: StoredAuth, service: String) throws {
-        let data = try JSONEncoder().encode(value)
-        let query: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: service]
-        let attributes: [String: Any] = [kSecValueData as String: data, kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]
-        let status = SecItemUpdate(query as CFDictionary, attributes as CFDictionary)
-        if status == errSecItemNotFound {
-            var insert = query
-            attributes.forEach { insert[$0.key] = $0.value }
-            let addStatus = SecItemAdd(insert as CFDictionary, nil)
-            guard addStatus == errSecSuccess else { throw AccountError.keychain(addStatus) }
-        } else if status != errSecSuccess {
-            throw AccountError.keychain(status)
-        }
-    }
-
-    private static func deleteKeychain(service: String) {
-        SecItemDelete([kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: service] as CFDictionary)
-    }
 }
 
 public enum AccountError: Error, LocalizedError {

@@ -2,7 +2,7 @@ name: PrepEd iOS Core
 
 concurrency:
   group: preped-ios-core-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 on:
   push:
@@ -393,7 +393,7 @@ jobs:
           test "$height" = "1024"
           echo "Verified App Store icon: ${width}x${height}"
       - name: Run native UI acceptance in iOS Simulator
-        timeout-minutes: 20
+        timeout-minutes: 30
         env:
           PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
           PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
@@ -410,6 +410,8 @@ jobs:
               ".maestro/$flow" > "$output"
           done
           maestro test --device "$DEVICE_UDID" "$RUNNER_TEMP/native-account-and-study.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
+          maestro test --device "$DEVICE_UDID" ".maestro/native-certification-bank-smoke.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-certification-banks.log"
+          maestro test --device "$DEVICE_UDID" ".maestro/native-barkley-mock-exam.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-barkley-mock-exam.log"
           maestro test --device "$DEVICE_UDID" ".maestro/native-accessibility-large-text.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-accessibility-large-text.log"
           maestro test --device "$DEVICE_UDID" ".maestro/native-mock-exam.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-mock-exam.log"
           sed \
@@ -419,6 +421,24 @@ jobs:
           maestro test --device "$IPAD_DEVICE_UDID" "$RUNNER_TEMP/native-ipad-layout.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-ipad-layout.log"
           maestro test --device "$SECOND_DEVICE_UDID" "$RUNNER_TEMP/native-device-b-sync-and-cmc.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-b.log"
           maestro test --device "$DEVICE_UDID" "$RUNNER_TEMP/native-device-a-verify-and-delete.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a-return.log"
+      - name: Build release IPA for physical iPhone (unsigned)
+        timeout-minutes: 30
+        run: |
+          set -euo pipefail
+          test -x "$XTOOL_BIN"
+          "$XTOOL_BIN" dev build --configuration release --triple arm64-apple-ios --ipa
+          IPA_PATH="$PWD/xtool/PrepEdApp.ipa"
+          test -s "$IPA_PATH"
+          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
+          shasum -a 256 "$IPA_PATH" | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/unsigned-device-ipa.sha256"
+      - name: Upload unsigned physical-device IPA for owner signing
+        uses: actions/upload-artifact@v4
+        with:
+          name: preped-ios-device-unsigned-ipa
+          path: |
+            xtool/PrepEdApp.ipa
+            artifacts/preped-ios-review/unsigned-device-ipa.sha256
+          if-no-files-found: error
       - name: Clean up synthetic native UI account
         if: always()
         env:
