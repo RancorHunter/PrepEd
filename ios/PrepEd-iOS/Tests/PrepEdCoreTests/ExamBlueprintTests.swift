@@ -146,7 +146,7 @@ final class ExamBlueprintTests: XCTestCase {
         XCTAssertEqual(result.scoredQuestionIDs.count, 2)
     }
 
-    func testBarkleyUsesProportionalSubjectAllocation() throws {
+    func testBarkleyUsesBankProportionalSubjectAllocation() throws {
         let subjects = [
             "cardiovascular", "dermatology", "endocrine-metabolic", "eyes-ears-nose-throat",
             "gastrointestinal-hepatobiliary", "general-primary-care", "hematology-immunology",
@@ -154,16 +154,27 @@ final class ExamBlueprintTests: XCTestCase {
             "preventive-health", "professional-role-evidence", "renal-genitourinary",
             "respiratory-infectious", "womens-health-pregnancy"
         ]
-        let questions = try subjects.enumerated().map { index, subject in
-            try question(id: "BARKLEY-\(index)", domain: subject, age: nil,
-                         mapping: "barkleyPrep", subjectID: subject)
+        // Deliberately uneven bank sizes make an equal-per-subject allocation fail.
+        let questions = try subjects.enumerated().flatMap { index, subject in
+            try (0..<(index + 4)).map { questionIndex in
+                try question(
+                    id: "BARKLEY-\\(index)-\\(questionIndex)",
+                    domain: subject,
+                    age: nil,
+                    mapping: "barkleyPrep",
+                    subjectID: subject
+                )
+            }
         }
         let result = try MockExamBuilder.buildBarkleyProportional(
-            questions: questions, totalItems: 15, durationMinutes: 15
+            questions: questions, totalItems: 60, durationMinutes: 60
         )
-        XCTAssertEqual(result.totalItems, 15)
-        XCTAssertEqual(result.scoredQuestionIDs.count, 15)
-        XCTAssertEqual(result.durationMinutes, 15)
+        let selectedBySubject = Dictionary(grouping: result.orderedQuestions, by: { $0.subjectID ?? "" })
+        let actualAllocations = subjects.map { selectedBySubject[$0]?.count ?? 0 }
+        XCTAssertEqual(actualAllocations, [1, 2, 2, 3, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 7])
+        XCTAssertEqual(result.totalItems, 60)
+        XCTAssertEqual(result.scoredQuestionIDs.count, 60)
+        XCTAssertEqual(result.durationMinutes, 60)
     }
 
     func testANCCSelectionUsesCertificationSpecificContentDomain() throws {
