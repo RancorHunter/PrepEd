@@ -1,0 +1,14 @@
+appId: com.preped.mobile
+---
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- assertVisible: "Switch to dark appearance"
+- tapOn: "Switch to dark appearance"
+- assertVisible: "Switch to light appearance"
+- stopApp
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- assertVisible: "Switch to light appearance"
+- tapOn: "Switch to light appearance"
+- assertVisible: "Switch to dark appearance"
+- stopApp
