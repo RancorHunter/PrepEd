@@ -198,7 +198,7 @@ jobs:
       group: preped-ios-simulator-${{ github.ref }}
       cancel-in-progress: false
     runs-on: macos-26-intel
-    timeout-minutes: 75
+    timeout-minutes: 120
     defaults:
       run:
         working-directory: ios/PrepEd-iOS
@@ -281,26 +281,35 @@ jobs:
           echo "TOOLCHAINS=$TOOLCHAIN_ID" >> "$GITHUB_ENV"
           xcrun --toolchain "$TOOLCHAIN_ID" swift --version
 
-      - name: Build pinned xtool
-        timeout-minutes: 25
+      - name: Check out pinned xtool source
         run: |
-          git clone --depth 1 https://github.com/RancorHunter/xtool.git "$RUNNER_TEMP/xtool"
           XTOOL_COMMIT="d802c719e43fb2d66a7c7879f7dff75bfdd96a27"
-          ACTUAL_XTOOL_COMMIT="$(git -C "$RUNNER_TEMP/xtool" rev-parse HEAD)"
+          git clone --depth 1 https://github.com/RancorHunter/xtool.git "$HOME/xtool"
+          ACTUAL_XTOOL_COMMIT="$(git -C "$HOME/xtool" rev-parse HEAD)"
           if [ "$ACTUAL_XTOOL_COMMIT" != "$XTOOL_COMMIT" ]; then
             echo "Expected xtool $XTOOL_COMMIT, found $ACTUAL_XTOOL_COMMIT"
             exit 1
           fi
-          # Debug is sufficient for the CI build tool itself; xtool still builds and
-          # installs the application using the pinned iOS toolchain.
-          (cd "$RUNNER_TEMP/xtool" && swift build -c debug)
-          git -C "$RUNNER_TEMP/xtool" rev-parse HEAD
-          XTOOL_BIN="$RUNNER_TEMP/xtool/.build/debug/xtool"
+          echo "Pinned xtool source: $ACTUAL_XTOOL_COMMIT"
+      - name: Restore pinned xtool SwiftPM build cache
+        uses: actions/cache@v4
+        with:
+          path: ~/xtool/.build
+          key: macos-26-intel-xcode-27.0-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
+      - name: Build pinned xtool
+        timeout-minutes: 45
+        run: |
+          XTOOL_BIN="$HOME/xtool/.build/debug/xtool"
+          # The first uncached build compiles a large SwiftPM dependency graph.
+          # Keep enough time for that cold build; later runs reuse the pinned cache.
+          (cd "$HOME/xtool" && swift build -c debug)
+          git -C "$HOME/xtool" rev-parse HEAD
           if [ ! -x "$XTOOL_BIN" ]; then
             echo "xtool executable was not produced at $XTOOL_BIN"
-            find "$RUNNER_TEMP/xtool/.build" -maxdepth 4 -type f -name xtool -print
+            find "$HOME/xtool/.build" -maxdepth 4 -type f -name xtool -print
             exit 1
           fi
+          "$XTOOL_BIN" --version
           echo "XTOOL_BIN=$XTOOL_BIN" >> "$GITHUB_ENV"
       - name: Boot second iPhone simulator for cross-device sync acceptance
         timeout-minutes: 10
