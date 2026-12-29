@@ -128,7 +128,7 @@ await Promise.all([
     [progressKey]: { attempts: [{ questionId: "SYNC-DEVICE-B", attemptedAt: "2026-12-28T03:30:01.000Z", selectedOptionId: "B" }] }
   })
 ]);
-const mergedProgress = await readProgress(resetSession.access_token, userId);
+const mergedProgress = await readProgress(secondDeviceSession.access_token, userId);
 assert.equal(mergedProgress.length, 1, "The first account did not receive its own progress row.");
 const mergedAttempts = mergedProgress[0].payload[progressKey].attempts;
 assert.deepEqual(
