@@ -511,6 +511,65 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
+    func testRecoveryCodeIssuanceUsesCurrentSessionAndKeepsAccountSignedIn() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            switch request.url?.path {
+            case "/auth/v1/token":
+                return (200, Self.authBody(
+                    userID: "user-a", username: "learner_a",
+                    refreshToken: "refresh-a", expiresIn: 3600
+                ))
+            case "/functions/v1/issue-recovery-code":
+                XCTAssertEqual(request.value(forHTTPHeaderField: "Authorization"), "Bearer access-user-a")
+                counters.recordBody(request.httpBody ?? Data())
+                return (200, Data(#"{"recoveryCode":"ABCDEFGHIJKLMNOPQRSTUVWXYZ123456"}"#.utf8))
+            default:
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+        }
+
+        let service = makeService()
+        try await service.signIn(username: "learner_a", password: "test-password")
+        try await service.issueRecoveryCode(currentPassword: "test-password")
+
+        XCTAssertEqual(service.account?.id, "user-a")
+        XCTAssertEqual(service.recoveryCode, "ABCDEFGHIJKLMNOPQRSTUVWXYZ123456")
+        let body = try XCTUnwrap(counters.recordedBodies().first)
+        let payload = try XCTUnwrap(JSONSerialization.jsonObject(with: body) as? [String: String])
+        XCTAssertEqual(payload["password"], "test-password")
+        service.signOut()
+    }
+
+    @MainActor
+    func testAccountRecoverySubmitsNormalizedUsernameAndOneTimeCodeWithoutSigningIn() async throws {
+        let counters = RequestCounters()
+        AccountStubURLProtocol.handler = { request in
+            guard request.url?.path == "/functions/v1/recover-account" else {
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+            XCTAssertNil(request.value(forHTTPHeaderField: "Authorization"))
+            counters.recordBody(request.httpBody ?? Data())
+            return (200, Data(#"{"success":true}"#.utf8))
+        }
+
+        let service = makeService()
+        let recoveryCode = String(repeating: "A", count: 32)
+        try await service.recoverAccount(
+            username: " Learner_A ",
+            recoveryCode: recoveryCode,
+            newPassword: "NewPassword!2026"
+        )
+
+        XCTAssertNil(service.account, "Password recovery must not silently create an authenticated app session.")
+        let body = try XCTUnwrap(counters.recordedBodies().first)
+        let payload = try XCTUnwrap(JSONSerialization.jsonObject(with: body) as? [String: String])
+        XCTAssertEqual(payload["username"], "learner_a")
+        XCTAssertEqual(payload["recoveryCode"], recoveryCode)
+        XCTAssertEqual(payload["newPassword"], "NewPassword!2026")
+    }
+
+    @MainActor
     private func makeService() -> AccountService {
         let configuration = URLSessionConfiguration.ephemeral
         configuration.protocolClasses = [AccountStubURLProtocol.self]
