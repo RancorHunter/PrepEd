@@ -50,6 +50,11 @@ appId: com.preped.mobile
           direction: DOWN
           timeout: 30000
       - tapOn: "Next question"
+      - scrollUntilVisible:
+          element:
+            text: "Time remaining .*"
+          direction: UP
+          timeout: 30000
 - assertVisible: "100 of 100"
 - scrollUntilVisible:
     element:
