@@ -91,6 +91,9 @@ jobs:
       - name: Check browser authentication module syntax
         working-directory: ${{ github.workspace }}
         run: node --input-type=module --check < js/auth.js
+      - name: Check native UI cleanup script syntax
+        working-directory: ${{ github.workspace }}
+        run: node --check scripts/cleanup-native-ui-test-account.mjs
       - name: Set up Deno for Supabase Edge Function checks
         uses: denoland/setup-deno@v2
         with:
