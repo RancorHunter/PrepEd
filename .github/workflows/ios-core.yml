@@ -259,7 +259,7 @@ jobs:
       - name: Boot primary iPhone simulator for Apple XCTest
         timeout-minutes: 10
         run: |
-          DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' '/iPhone/ {print $2; exit}')"
+          DEVICE_UDID="$(xcrun simctl list devices available | grep -m1 'iPhone' | grep -Eo '[A-F0-9-]{36}')"
           if [ -z "$DEVICE_UDID" ]; then
             echo "No available iPhone simulator was found."
             xcrun simctl list devices available
@@ -335,7 +335,7 @@ jobs:
       - name: Boot second iPhone simulator for cross-device sync acceptance
         timeout-minutes: 10
         run: |
-          SECOND_DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' -v first="$DEVICE_UDID" '/iPhone/ {id=$2; if (id != first && id != "") {print id; exit}}')"
+          SECOND_DEVICE_UDID="$(xcrun simctl list devices available | grep 'iPhone' | grep -Eo '[A-F0-9-]{36}' | grep -v -F "$DEVICE_UDID" | head -n 1)"
           if [ -z "$SECOND_DEVICE_UDID" ]; then
             echo "A second independent iPhone simulator is required for multi-device sync acceptance."
             xcrun simctl list devices available
@@ -350,7 +350,10 @@ jobs:
       - name: Boot iPad simulator for universal-layout acceptance
         timeout-minutes: 10
         run: |
-          IPAD_DEVICE_UDID="$(xcrun simctl list devices available | awk -F '[()]' '/iPad/ {print $2; exit}')"
+          # Some current iPad simulator names include parentheses (for
+          # example, "iPad Pro (M5)"). Extract the 36-character UDID rather
+          # than assuming it is the first parenthesized field.
+          IPAD_DEVICE_UDID="$(xcrun simctl list devices available | grep -m1 'iPad' | grep -Eo '[A-F0-9-]{36}')"
           if [ -z "$IPAD_DEVICE_UDID" ]; then
             echo "No available iPad simulator was found on the Apple runner."
             xcrun simctl list devices available
@@ -495,20 +498,46 @@ jobs:
           PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
           PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
         run: node ../../scripts/cleanup-native-ui-test-account.mjs
-      - name: Capture native simulator application logs
+      - name: Capture native simulator application logs (best effort)
         if: always()
-        timeout-minutes: 3
+        timeout-minutes: 2
         run: |
-          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
-          if [ -n "${DEVICE_UDID:-}" ]; then
-            xcrun simctl spawn "$DEVICE_UDID" log show --last 10m --style compact --predicate 'process == "PrepEdApp"' > "$GITHUB_WORKSPACE/artifacts/preped-ios-review/simulator-a-app.log" || true
-          fi
-          if [ -n "${SECOND_DEVICE_UDID:-}" ]; then
-            xcrun simctl spawn "$SECOND_DEVICE_UDID" log show --last 10m --style compact --predicate 'process == "PrepEdApp"' > "$GITHUB_WORKSPACE/artifacts/preped-ios-review/simulator-b-app.log" || true
-          fi
-          if [ -n "${IPAD_DEVICE_UDID:-}" ]; then
-            xcrun simctl spawn "$IPAD_DEVICE_UDID" log show --last 10m --style compact --predicate 'process == "PrepEdApp"' > "$GITHUB_WORKSPACE/artifacts/preped-ios-review/simulator-ipad-app.log" || true
-          fi
+          python3 - <<'PY'
+          import os
+          import subprocess
+          from pathlib import Path
+
+          output = Path(os.environ["GITHUB_WORKSPACE"]) / "artifacts/preped-ios-review"
+          output.mkdir(parents=True, exist_ok=True)
+          devices = [
+              ("DEVICE_UDID", "simulator-a-app.log"),
+              ("SECOND_DEVICE_UDID", "simulator-b-app.log"),
+              ("IPAD_DEVICE_UDID", "simulator-ipad-app.log"),
+          ]
+          for variable, filename in devices:
+              device = os.environ.get(variable)
+              if not device:
+                  continue
+              destination = output / filename
+              with destination.open("w", encoding="utf-8") as stream:
+                  try:
+                      result = subprocess.run(
+                          [
+                              "xcrun", "simctl", "spawn", device, "log", "show",
+                              "--last", "2m", "--style", "compact",
+                              "--predicate", 'process == "PrepEdApp"',
+                          ],
+                          stdout=stream,
+                          stderr=subprocess.STDOUT,
+                          timeout=20,
+                          check=False,
+                          text=True,
+                      )
+                      if result.returncode:
+                          stream.write(f"\nlog capture exited with status {result.returncode}\n")
+                  except subprocess.TimeoutExpired:
+                      stream.write("\nlog capture timed out; this best-effort diagnostic does not affect acceptance\n")
+          PY
       - name: Upload iOS Simulator and App Store asset review artifacts
         if: always()
         timeout-minutes: 5
