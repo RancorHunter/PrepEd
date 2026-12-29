@@ -54,11 +54,13 @@ public enum ProgressPayloadMerger {
                 let existingHistory = result[key] as? [[String: Any]] ?? []
                 var byIdentity: [String: [String: Any]] = [:]
                 for record in existingHistory + incomingHistory {
-                    let identity = [
+                    let legacyIdentity = [
                         record["completedAt"] as? String ?? "",
                         record["mode"] as? String ?? "",
                         String((record["total"] as? NSNumber)?.intValue ?? 0)
                     ].joined(separator: "|")
+                    let identity = (record["id"] as? String).flatMap { $0.isEmpty ? nil : $0 }
+                        ?? legacyIdentity
                     byIdentity[identity] = record
                 }
                 result[key] = byIdentity.values.sorted {
