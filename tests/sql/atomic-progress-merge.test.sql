@@ -3,7 +3,7 @@ set role authenticated;
 select set_config('request.jwt.claim.sub', '11111111-1111-4111-8111-111111111111', false);
 
 select * from public.merge_user_progress('{
-  "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","correct":true}]},
+  "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","sessionID":"study-a","correct":true}]},
   "preped:fnp:v1:bookmarks:aanpcb-fnp-c":["q1"],
   "preped:fnp:v1:bookmarkChanges:aanpcb-fnp-c":{"q1":{"bookmarked":true,"updatedAt":100},"q2":{"bookmarked":true,"updatedAt":"unknown"}},
   "preped:fnp:v1:examHistory:aanpcb-fnp-c":[
@@ -18,7 +18,10 @@ select * from public.merge_user_progress('{
 
 -- Same attempt identity is deduplicated and the newer incoming record wins.
 select * from public.merge_user_progress('{
-  "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","correct":false}]},
+  "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[
+    {"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","sessionID":"study-a","correct":false},
+    {"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","sessionID":"study-b","correct":true}
+  ]},
   "preped:fnp:v1:examHistory:aanpcb-fnp-c":[
     {"id":"session-a","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":81}
   ],
@@ -36,11 +39,18 @@ declare p jsonb;
 begin
   select payload into p from public.user_progress
    where user_id = '11111111-1111-4111-8111-111111111111';
-  if jsonb_array_length(p->'preped:fnp:v1:progress:aanpcb-fnp-c'->'attempts') <> 1 then
-    raise exception 'attempt deduplication failed';
+  if jsonb_array_length(p->'preped:fnp:v1:progress:aanpcb-fnp-c'->'attempts') <> 2 then
+    raise exception 'same-session deduplication or cross-session attempt preservation failed';
   end if;
-  if p->'preped:fnp:v1:progress:aanpcb-fnp-c'->'attempts'->0->>'correct' <> 'false' then
-    raise exception 'newer attempt value did not win';
+  if (select item ->> 'correct'
+        from jsonb_array_elements(p->'preped:fnp:v1:progress:aanpcb-fnp-c'->'attempts') as item
+       where item ->> 'sessionID' = 'study-a') <> 'false' then
+    raise exception 'newer same-session attempt value did not win';
+  end if;
+  if (select item ->> 'correct'
+        from jsonb_array_elements(p->'preped:fnp:v1:progress:aanpcb-fnp-c'->'attempts') as item
+       where item ->> 'sessionID' = 'study-b') <> 'true' then
+    raise exception 'distinct-session attempt was not preserved';
   end if;
   if p->'preped:fnp:v1:bookmarks:aanpcb-fnp-c' <> '["q2"]'::jsonb then
     raise exception 'bookmark removal tombstone or malformed timestamp handling failed';
