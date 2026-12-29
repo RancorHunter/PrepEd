@@ -68,12 +68,14 @@ final class ProgressPayloadMergerTests: XCTestCase {
         let existing: [String: Any] = [
             key: [
                 ["completedAt": "2026-12-27T10:00:00.000Z", "mode": "Quick 10", "total": 10, "correct": 8],
-                ["completedAt": "2026-12-27T11:00:00.000Z", "mode": "Mock Exam", "total": 150, "correct": 120]
+                ["id": "session-a", "completedAt": "2026-12-27T11:00:00.000Z", "mode": "Mock Exam", "total": 150, "correct": 120],
+                ["id": "session-b", "completedAt": "2026-12-27T11:00:00.000Z", "mode": "Mock Exam", "total": 150, "correct": 119]
             ]
         ]
         let incoming: [String: Any] = [
             key: [
                 ["completedAt": "2026-12-27T10:00:00.000Z", "mode": "Quick 10", "total": 10, "correct": 8],
+                ["id": "session-a", "completedAt": "2026-12-27T11:00:00.000Z", "mode": "Mock Exam", "total": 150, "correct": 121],
                 ["completedAt": "2026-12-27T12:00:00.000Z", "mode": "Timed Quiz", "total": 20, "correct": 17]
             ]
         ]
@@ -83,8 +85,10 @@ final class ProgressPayloadMergerTests: XCTestCase {
         )
         let result = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
         let history = try XCTUnwrap(result[key] as? [[String: Any]])
-        XCTAssertEqual(history.count, 3)
+        XCTAssertEqual(history.count, 4)
         XCTAssertEqual(history.first?["mode"] as? String, "Timed Quiz")
+        XCTAssertEqual(history.first { $0["id"] as? String == "session-a" }?["correct"] as? Int, 121)
+        XCTAssertEqual(history.first { $0["id"] as? String == "session-b" }?["correct"] as? Int, 119)
     }
 
     func testBookmarkMergeUsesLatestChangesAndPreservesUnchangedBookmarks() throws {
