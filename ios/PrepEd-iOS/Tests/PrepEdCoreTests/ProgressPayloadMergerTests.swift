@@ -63,6 +63,47 @@ final class ProgressPayloadMergerTests: XCTestCase {
         XCTAssertEqual(attempts.first { $0["questionId"] as? String == "Q2" }?["correct"] as? Bool, false)
     }
 
+    func testAttemptMergePreservesSameQuestionAndTimestampAcrossDistinctSessions() throws {
+        let key = ProgressStorageKey.cloudProgress(certification: .fnpC)
+        let existing: [String: Any] = [
+            key: [
+                "attempts": [
+                    ["questionId": "Q1", "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "sessionID": "session-a", "correct": true]
+                ]
+            ]
+        ]
+        let incoming: [String: Any] = [
+            key: [
+                "attempts": [
+                    ["questionId": "Q1", "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "sessionID": "session-a", "correct": false],
+                    ["questionId": "Q1", "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "sessionID": "session-b", "correct": true]
+                ]
+            ]
+        ]
+        let data = try ProgressPayloadMerger.merge(
+            existing: JSONSerialization.data(withJSONObject: existing),
+            incoming: JSONSerialization.data(withJSONObject: incoming)
+        )
+        let result = try XCTUnwrap(JSONSerialization.jsonObject(with: data) as? [String: Any])
+        let progress = try XCTUnwrap(result[key] as? [String: Any])
+        let attempts = try XCTUnwrap(progress["attempts"] as? [[String: Any]])
+        XCTAssertEqual(attempts.count, 2)
+        XCTAssertEqual(attempts.first { $0["sessionID"] as? String == "session-a" }?["correct"] as? Bool, false)
+        XCTAssertEqual(attempts.first { $0["sessionID"] as? String == "session-b" }?["correct"] as? Bool, true)
+    }
+
+    func testAttemptLookupPreservesRepeatedQuestionAcrossSessionIDs() {
+        let payload: [String: Any] = [
+            ProgressStorageKey.cloudProgress(certification: .fnpC): [
+                "attempts": [
+                    ["questionId": "Q1", "examId": Certification.fnpC.rawValue, "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "sessionID": "session-a"],
+                    ["questionId": "Q1", "examId": Certification.fnpC.rawValue, "attemptedAt": "2026-12-01T10:00:00Z", "selectedOptionId": "A", "sessionID": "session-b"]
+                ]
+            ]
+        ]
+        XCTAssertEqual(ProgressPayloadMerger.attempts(for: .fnpC, in: payload).count, 2)
+    }
+
     func testExamHistoryMergePreservesDistinctSessionsAndDeduplicatesMatchingBrowserRecords() throws {
         let key = ProgressStorageKey.cloudSessionHistory(certification: .fnpC)
         let existing: [String: Any] = [
