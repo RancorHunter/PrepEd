@@ -197,7 +197,7 @@ jobs:
     concurrency:
       group: preped-ios-simulator-${{ github.ref }}
       cancel-in-progress: true
-    runs-on: macos-26
+    runs-on: macos-26-intel
     timeout-minutes: 75
     defaults:
       run:
@@ -343,7 +343,7 @@ jobs:
           # Build the simulator slice explicitly, then install to the exact
           # UDID selected above. This avoids xtool's implicit "booted" target,
           # which can select a different device on multi-simulator runners.
-          "$XTOOL_BIN" dev build --triple arm64-apple-ios-simulator
+          "$XTOOL_BIN" dev build --triple x86_64-apple-ios-simulator
           APP_PATH="$PWD/xtool/PrepEdApp.app"
           if [ ! -d "$APP_PATH" ]; then
             echo "Expected simulator app bundle at $APP_PATH"
