@@ -7,13 +7,15 @@ const urls = [...new Set(register.sources.map(source => source.url).filter(Boole
 const concurrency = 12;
 const timeoutMs = 12_000;
 const maxBytes = 256 * 1024;
+const maxAttempts = 3;
+const retryDelayMs = 500;
 const results = new Array(urls.length);
 let nextIndex = 0;
 
 function classify(status) {
   if (status >= 200 && status < 300) return "reachable";
   if (status === 404 || status === 410) return "not_found";
-  if (status === 401 || status === 403 || status === 407) return "access_restricted";
+  if (status === 401 || status === 403 || status === 405 || status === 407) return "access_restricted";
   if (status === 429) return "rate_limited";
   if (status >= 500) return "server_error";
   return "http_error";
@@ -95,11 +97,24 @@ async function inspect(url) {
   }
 }
 
+async function inspectWithRetries(url) {
+  let result;
+  for (let attempt = 1; attempt <= maxAttempts; attempt += 1) {
+    result = await inspect(url);
+    result.attempts = attempt;
+    if (!["network_error", "timeout", "rate_limited", "server_error"].includes(result.classification) || attempt === maxAttempts) {
+      return result;
+    }
+    await new Promise(resolve => setTimeout(resolve, retryDelayMs * attempt));
+  }
+  return result;
+}
+
 async function worker() {
   while (true) {
     const index = nextIndex++;
     if (index >= urls.length) return;
-    results[index] = await inspect(urls[index]);
+    results[index] = await inspectWithRetries(urls[index]);
   }
 }
 
@@ -114,6 +129,8 @@ const report = {
   uniqueUrlsChecked: urls.length,
   concurrency,
   timeoutMs,
+  maxAttempts,
+  retryDelayMs,
   classificationCounts: counts,
   results
 };
