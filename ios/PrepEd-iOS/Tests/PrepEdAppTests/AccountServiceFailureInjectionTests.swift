@@ -265,7 +265,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (200, Self.authBody(userID: "user-a", username: "learner_a", refreshToken: "refresh-a", expiresIn: 3600))
             }
             if path == "/rest/v1/rpc/merge_user_progress" {
-                counters.recordBody(request.httpBody ?? Data())
+                counters.recordBody(RequestBodyReader.data(from: request))
                 let attempt = counters.increment("progress-sync")
                 if attempt == 1 {
                     throw URLError(.networkConnectionLost)
@@ -522,7 +522,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 ))
             case "/functions/v1/issue-recovery-code":
                 XCTAssertEqual(request.value(forHTTPHeaderField: "Authorization"), "Bearer access-user-a")
-                counters.recordBody(request.httpBody ?? Data())
+                counters.recordBody(RequestBodyReader.data(from: request))
                 return (200, Data(#"{"recoveryCode":"ABCDEFGHIJKLMNOPQRSTUVWXYZ123456"}"#.utf8))
             default:
                 return (404, Data(#"{"message":"unexpected request"}"#.utf8))
@@ -549,7 +549,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
                 return (404, Data(#"{"message":"unexpected request"}"#.utf8))
             }
             XCTAssertNil(request.value(forHTTPHeaderField: "Authorization"))
-            counters.recordBody(request.httpBody ?? Data())
+            counters.recordBody(RequestBodyReader.data(from: request))
             return (200, Data(#"{"success":true}"#.utf8))
         }
 
@@ -622,6 +622,32 @@ private final class TestAccountSessionStore: AccountSessionStore, @unchecked Sen
         lock.lock()
         defer { lock.unlock() }
         value = nil
+    }
+}
+
+private enum RequestBodyReader {
+    static func data(from request: URLRequest) -> Data {
+        if let body = request.httpBody {
+            return body
+        }
+        guard let stream = request.httpBodyStream else {
+            return Data()
+        }
+
+        stream.open()
+        defer { stream.close() }
+        var data = Data()
+        var buffer = [UInt8](repeating: 0, count: 4_096)
+        while stream.hasBytesAvailable {
+            let count = buffer.withUnsafeMutableBufferPointer { buffer in
+                stream.read(buffer.baseAddress!, maxLength: buffer.count)
+            }
+            if count <= 0 {
+                break
+            }
+            data.append(contentsOf: buffer.prefix(count))
+        }
+        return data
     }
 }
 
