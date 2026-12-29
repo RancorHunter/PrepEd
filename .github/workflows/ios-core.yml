@@ -322,7 +322,7 @@ jobs:
           key: macos-26-intel-xcode-26.6-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
       - name: Build pinned xtool
         id: build-xtool
-        timeout-minutes: 45
+        timeout-minutes: 60
         run: |
           XTOOL_BIN="$HOME/xtool/.build/debug/xtool"
           # The first uncached build compiles a large SwiftPM dependency graph.
