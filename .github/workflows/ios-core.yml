@@ -20,6 +20,7 @@ on:
       - "scripts/test-supabase-account-flows.mjs"
       - "scripts/test-staging-account-acceptance.mjs"
       - ".github/workflows/ios-core.yml"
+  workflow_dispatch:
   pull_request:
     paths:
       - "ios/PrepEd-iOS/**"
