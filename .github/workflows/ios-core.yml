@@ -234,6 +234,12 @@ jobs:
           "$SWIFT_FORMAT" --version
           "$SWIFT_FORMAT" lint --configuration .swift-format --recursive Sources Tests || echo "::warning::Swift formatting findings are advisory until the existing source and test files are normalized."
           ruby -e 'require "yaml"; ARGV.each { |f| YAML.load_file(f, aliases: true); puts "valid YAML: #{f}" }' "$GITHUB_WORKSPACE/.github/workflows/ios-core.yml" .maestro/*.yaml
+      - name: Reject unsupported Maestro selector properties
+        run: |
+          if grep -R -n 'isRegex:' .maestro; then
+            echo "Maestro text selectors are regex-based by default; isRegex is not a supported selector property."
+            exit 1
+          fi
       - name: Validate native iOS privacy manifest
         run: |
           plutil -lint Resources/PrivacyInfo.xcprivacy
