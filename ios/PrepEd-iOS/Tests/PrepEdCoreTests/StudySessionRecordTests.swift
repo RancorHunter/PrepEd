@@ -36,6 +36,28 @@ final class StudySessionRecordTests: XCTestCase {
         XCTAssertEqual(records[0].id, "2026-12-27T10:00:00.000Z|Quick 10|10")
     }
 
+    func testTimedSessionExpiryFlagIsPreservedInHistory() throws {
+        let record = StudySessionRecord(
+            id: "expired-session",
+            certificationID: Certification.fnpC.rawValue,
+            mode: StudyMode.timedQuiz.rawValue,
+            startedAt: "2026-12-29T10:00:00.000Z",
+            completedAt: "2026-12-29T10:20:00.000Z",
+            total: 20,
+            answered: 12,
+            correct: 9,
+            incorrect: 3,
+            unanswered: 8,
+            scorePercent: 45,
+            durationSeconds: 1200,
+            durationMinutes: 20,
+            timeExpired: true
+        )
+        let data = try JSONEncoder().encode(record)
+        let restored = try JSONDecoder().decode(StudySessionRecord.self, from: data)
+        XCTAssertEqual(restored.timeExpired, true)
+    }
+
     func testBrowserExamHistoryFieldsMapToNativeHistorySummary() throws {
         let data = Data(#"[{"certificationId":"aanpcb-fnp-c","mode":"Mock Exam","total":135,"correct":110,"incorrect":20,"percent":85,"isMockExam":true,"examTotalItems":150,"scoredItems":135,"simulatedPretestItems":15,"durationMinutes":180,"timeExpired":false,"startedAt":"2026-12-27T08:00:00.000Z","completedAt":"2026-12-27T11:00:00.000Z"}]"#.utf8)
         let record = try XCTUnwrap(JSONDecoder().decode([StudySessionRecord].self, from: data).first)

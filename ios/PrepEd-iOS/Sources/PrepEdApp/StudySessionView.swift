@@ -122,7 +122,7 @@ struct StudySessionView: View {
             } else {
                 recordUnansweredQuestions()
             }
-            recordSessionCompletion()
+            recordSessionCompletion(timeExpired: true)
             persistActiveSession()
         }
         
@@ -825,7 +825,7 @@ struct StudySessionView: View {
         persistActiveSession()
     }
 
-    private func recordSessionCompletion() {
+    private func recordSessionCompletion(timeExpired: Bool = false) {
         guard let sessionID, let startedAt, let mode = selectedMode,
               !sessionHistory.contains(where: { $0.id == sessionID }) else { return }
         let sessionAttempts = attempts.filter { $0.sessionID == sessionID }
@@ -865,7 +865,7 @@ struct StudySessionView: View {
             scoredItems: mode == .mockExam ? scoredQuestionIDs.count : nil,
             simulatedPretestItems: mode == .mockExam ? max(0, questions.count - scoredQuestionIDs.count) : nil,
             durationMinutes: activeDurationMinutes,
-            timeExpired: nil
+            timeExpired: activeDurationMinutes == nil ? nil : timeExpired
         )
         sessionHistory.insert(record, at: 0)
         saveSessionHistory()
