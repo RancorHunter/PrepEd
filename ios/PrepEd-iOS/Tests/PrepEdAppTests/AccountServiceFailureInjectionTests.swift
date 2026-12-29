@@ -638,12 +638,18 @@ private enum RequestBodyReader {
         defer { stream.close() }
         var data = Data()
         var buffer = [UInt8](repeating: 0, count: 4_096)
-        while stream.hasBytesAvailable {
+        // URLSession may vend an input stream whose hasBytesAvailable flag
+        // is false until the first read. Read until EOF instead of treating
+        // that advisory flag as proof that the body is empty.
+        while true {
             let count = buffer.withUnsafeMutableBufferPointer { buffer in
                 stream.read(buffer.baseAddress!, maxLength: buffer.count)
             }
-            if count <= 0 {
+            if count == 0 {
                 break
+            }
+            guard count > 0 else {
+                return Data()
             }
             data.append(contentsOf: buffer.prefix(count))
         }
