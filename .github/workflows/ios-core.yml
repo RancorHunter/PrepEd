@@ -267,7 +267,6 @@ jobs:
         timeout-minutes: 15
         run: |
           xcodebuild analyze \
-            -packagePath . \
             -scheme PrepEdApp-Package \
             -destination "platform=iOS Simulator,id=$DEVICE_UDID" \
             -derivedDataPath "$RUNNER_TEMP/preped-ios-derived" \
@@ -412,6 +411,7 @@ jobs:
           done
           maestro test --device "$DEVICE_UDID" "$RUNNER_TEMP/native-account-and-study.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
           maestro test --device "$DEVICE_UDID" ".maestro/native-accessibility-large-text.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-accessibility-large-text.log"
+          maestro test --device "$DEVICE_UDID" ".maestro/native-mock-exam.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-mock-exam.log"
           sed \
             -e "s/__USERNAME__/$PREPED_UI_TEST_USERNAME/g" \
             -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \

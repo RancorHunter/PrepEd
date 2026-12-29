@@ -1,0 +1,39 @@
+appId: com.preped.mobile
+---
+- launchApp
+- assertVisible: "YOUR STUDY LIBRARY"
+- tapOn: "FNP-C"
+- scrollUntilVisible:
+    element:
+      text: "Start studying"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Start studying"
+- extendedWaitUntil:
+    notVisible: "Loading PrepEd content…"
+    timeout: 90000
+- tapOn: "Mock Exam"
+- extendedWaitUntil:
+    visible:
+      text: "Time remaining [0-9]{2,3}:[0-9]{2}"
+      isRegex: true
+    timeout: 90000
+- assertVisible: "1 of 100"
+- scrollUntilVisible:
+    element:
+      text: "Option A:.*"
+      isRegex: true
+    direction: DOWN
+    timeout: 30000
+- tapOn:
+    text: "Option A:.*"
+    isRegex: true
+- scrollUntilVisible:
+    element:
+      text: "Submit answer"
+    direction: DOWN
+    timeout: 30000
+- tapOn: "Submit answer"
+- assertVisible: "Answer recorded. Correct answers and rationales will be available after the exam."
+- assertVisible: "Skip question"
+- stopApp
