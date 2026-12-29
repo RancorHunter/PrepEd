@@ -342,15 +342,40 @@ jobs:
           path: ~/xtool/.build
           key: macos-26-intel-xcode-26.6-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
       - name: Boot second iPhone simulator for cross-device sync acceptance
-        timeout-minutes: 10
+        timeout-minutes: 20
         run: |
-          SECOND_DEVICE_UDID="$(xcrun simctl list devices available | grep 'iPhone' | grep -Eo '[A-F0-9-]{36}' | grep -v -F "$DEVICE_UDID" | head -n 1)"
+          SECOND_DEVICE_UDID="$(python3 - <<'PY'
+          import json
+          import os
+          import subprocess
+
+          primary = os.environ["DEVICE_UDID"]
+          inventory = json.loads(subprocess.check_output(
+              ["xcrun", "simctl", "list", "devices", "available", "-j"],
+              text=True,
+          ))
+          devices = [
+              device
+              for runtime_devices in inventory.get("devices", {}).values()
+              for device in runtime_devices
+              if device.get("name", "").startswith("iPhone")
+              and device.get("udid") != primary
+          ]
+          devices.sort(key=lambda device: (
+              device.get("state") != "Booted",
+              device.get("name", ""),
+          ))
+          if devices:
+              selected = devices[0]
+              print(selected["udid"])
+              print(f"Selected secondary simulator: {selected['name']} state={selected.get('state')}", file=__import__("sys").stderr)
+          PY
+          )"
           if [ -z "$SECOND_DEVICE_UDID" ]; then
             echo "A second independent iPhone simulator is required for multi-device sync acceptance."
             xcrun simctl list devices available
             exit 1
           fi
-          echo "Selected secondary simulator: $SECOND_DEVICE_UDID"
           if ! xcrun simctl list devices | grep "$SECOND_DEVICE_UDID" | grep -q "Booted"; then
             xcrun simctl boot "$SECOND_DEVICE_UDID"
           fi
