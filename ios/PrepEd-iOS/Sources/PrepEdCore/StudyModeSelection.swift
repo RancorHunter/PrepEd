@@ -12,6 +12,10 @@ public enum StudyMode: String, CaseIterable, Identifiable, Sendable {
     case mockExam = "Mock Exam"
     case conceptQuiz = "Concept Quiz"
 
+    public static var learnerModes: [StudyMode] {
+        allCases.filter { $0 != .bookmarkedQuestions }
+    }
+
     public var id: String { rawValue }
 
     public var itemLimit: Int {

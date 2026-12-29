@@ -199,7 +199,27 @@ struct StudySessionView: View {
                 .padding(14)
                 .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 12))
 
-                ForEach(StudyMode.allCases) { mode in
+                Button {
+                    Task { await begin(.bookmarkedQuestions) }
+                } label: {
+                    HStack(spacing: 14) {
+                        VStack(alignment: .leading, spacing: 5) {
+                            Text("Review bookmarks").font(.headline)
+                            Text("\(bookmarkedQuestionIDs.count) saved questions")
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
+                        Spacer()
+                        Image(systemName: "chevron.right")
+                    }
+                    .foregroundStyle(PrepEdPalette.primary)
+                    .padding(16)
+                    .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 15))
+                }
+                .buttonStyle(.plain)
+                .accessibilityHint("Opens only questions bookmarked for this certification.")
+                .disabled(loading || bookmarkedQuestionIDs.isEmpty)
+
+                ForEach(StudyMode.learnerModes) { mode in
                     Button {
                         Task { await begin(mode) }
                     } label: {
@@ -216,7 +236,7 @@ struct StudySessionView: View {
                         .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 15))
                     }
                     .buttonStyle(.plain)
-                    .disabled(loading || (mode == .missedQuestions && incorrectIDs.isEmpty) || (mode == .bookmarkedQuestions && bookmarkedQuestionIDs.isEmpty))
+                    .disabled(loading || (mode == .missedQuestions && incorrectIDs.isEmpty))
                 }
                 if loading { ProgressView("Loading PrepEd content…").tint(PrepEdPalette.ice).foregroundStyle(PrepEdPalette.primary) }
                 if let errorMessage {

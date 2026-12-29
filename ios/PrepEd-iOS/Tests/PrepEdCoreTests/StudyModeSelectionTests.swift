@@ -16,6 +16,11 @@ final class StudyModeSelectionTests: XCTestCase {
         XCTAssertEqual(first.questions.count, 1)
     }
 
+    func testLearnerModeGridContainsNineModesAndKeepsBookmarksSeparate() {
+        XCTAssertEqual(StudyMode.learnerModes.count, 9)
+        XCTAssertFalse(StudyMode.learnerModes.contains(.bookmarkedQuestions))
+    }
+
     func testQuickTenAndTimedQuizRespectTheirLimits() throws {
         let questions = try fixtures(25)
         let quick = try StudyModeSelector.select(mode: .quick10, questions: questions, certification: .fnpC)
