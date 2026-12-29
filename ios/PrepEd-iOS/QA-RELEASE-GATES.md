@@ -486,3 +486,25 @@ The Apple-only test source was separately Swift 6 type-checked in an isolated te
 - Run [#598](https://github.com/RancorHunter/PrepEd/actions/runs/52434334777) on earlier commit `31a1e3bb29853fee6a5f89c17a96e73cee8064c7`: core/content **83 tests passed**; local Supabase lifecycle, isolated staging synthetic-account acceptance, and Barkley publisher URL scan passed. The primary iPhone simulator boot succeeded. Its simulator XCTest step was still running at the time of this checkpoint; no result is claimed for that step.
 - Earlier run [#597](https://github.com/RancorHunter/PrepEd/actions/runs/52434247079) on Xcode 26.6 passed **83 core tests, 10 Apple app tests, simulator XCTest, and Xcode static analysis**. Its xtool build timed out at the 25-minute step limit while compiling the large dependency graph (1,579 of 1,680 reported build units). The workflow now prefers the verified Xcode 26.6 simulator toolchain, caches the pinned xtool `.build` directory, allows 45 minutes for a cold xtool build, and allows 120 minutes for the complete macOS job.
 - Current-head CI is pending after the workflow/cache changes. No merge, production deployment, production migration, paid upgrade, or xtool source modification has been performed.
+
+
+
+## Native iOS CI failure analysis — 2026-12-29 (latest)
+
+Run [#598](https://github.com/RancorHunter/PrepEd/actions/runs/52434334777), attempt 2, completed with a macOS simulator-job failure on older source commit `31a1e3bb29853fee6a5f89c17a96e73cee8064c7`. The failure is isolated to the optional iPad simulator boot step: the older workflow parsed a model label (`M5`) as a device identifier, and `simctl` rejected it. Because the step was not configured as best-effort in that run's workflow revision, the subsequent app build/install, app launch, Maestro UI acceptance, and unsigned IPA steps were skipped.
+
+Verified results from that run:
+- Apple-platform SwiftPM failure-injection suite: **93 tests passed, 0 failures**.
+- iOS Simulator XCTest failure-injection suite: **93 tests passed, 0 failures**.
+- Xcode static analysis: **passed**.
+- Pinned xtool build: **passed**.
+- Secondary iPhone simulator boot: **passed**.
+- Ubuntu core/content, local Supabase account lifecycle, isolated staging account acceptance, and Barkley publisher URL scan jobs: **passed**.
+- Primary iPhone simulator boot: **passed**.
+- iPad simulator boot: **failed** due to the invalid `M5` identifier; this is a workflow device-selection defect, not an app compile or test failure.
+- Native app install/launch, UI flows, appearance screenshots, and unsigned device IPA: **not run** because the iPad step stopped the job.
+- Best-effort simulator log capture hit its step timeout. The uploaded artifact contains the App Store icon and XCTest result bundle, but no appearance screenshots or IPA. The captured app logs contain no useful app diagnostics.
+
+The current branch head `6a8a3a4d6270520c33841fc7ce89850d34b7ade0` includes the corrective workflow revision: iPad selection reads the structured `simctl ... -j` inventory and passes the simulator UDID, the optional iPad boot is `continue-on-error`, and simulator log collection uses bounded per-device subprocess timeouts. The earlier pending run [#609](https://github.com/RancorHunter/PrepEd/actions/runs/52449855190) was cancelled and provides no current-head evidence.
+
+**Required next verification:** run the full workflow on the current branch head and confirm that the corrected optional iPad step no longer blocks primary iPhone build/install/launch, Maestro acceptance, screenshot capture, and unsigned IPA generation. Until that run completes, current-head CI and native UI acceptance remain unverified. Physical-device signing/installation and manual accessibility acceptance still require the owner's Apple account and hardware.
