@@ -196,7 +196,7 @@ jobs:
     needs: core-tests
     concurrency:
       group: preped-ios-simulator-${{ github.ref }}
-      cancel-in-progress: true
+      cancel-in-progress: false
     runs-on: macos-26-intel
     timeout-minutes: 75
     defaults:
