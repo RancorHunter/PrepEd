@@ -520,7 +520,8 @@ jobs:
         run: node ../../scripts/cleanup-native-ui-test-account.mjs
       - name: Capture native simulator application logs (best effort)
         if: always()
-        timeout-minutes: 2
+        continue-on-error: true
+        timeout-minutes: 4
         run: |
           python3 - <<'PY'
           import os
