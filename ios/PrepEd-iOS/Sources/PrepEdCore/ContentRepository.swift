@@ -34,8 +34,8 @@ public struct ContentRepository: Sendable {
 
     public init(
         baseURL: URL = URL(string: "https://preped.onrender.com")!,
-        internalPreviewBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/aacn-ccrn-adult-foundation"),
-        practiceContentBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/feat/preped-ios-native-foundation"),
+        internalPreviewBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/9d3c1d3bf394eef73fd5fd526025c0c87c17af72"),
+        practiceContentBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/788c7dafbe4983881b2e00b95d44c0e789d5d4bd"),
         session: URLSession = .shared
     ) {
         self.baseURL = baseURL
