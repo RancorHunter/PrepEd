@@ -1,8 +1,8 @@
 name: PrepEd iOS Core
 
 concurrency:
-  group: preped-ios-core-${{ github.ref }}-${{ github.sha }}
-  cancel-in-progress: false
+  group: preped-ios-core-${{ github.ref }}
+  cancel-in-progress: true
 
 on:
   push:
@@ -429,6 +429,7 @@ jobs:
         run: node ../../scripts/cleanup-native-ui-test-account.mjs
       - name: Capture native simulator application logs
         if: always()
+        timeout-minutes: 3
         run: |
           mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
           if [ -n "${DEVICE_UDID:-}" ]; then
@@ -442,6 +443,7 @@ jobs:
           fi
       - name: Upload iOS Simulator and App Store asset review artifacts
         if: always()
+        timeout-minutes: 5
         uses: actions/upload-artifact@v4
         with:
           name: preped-ios-appearance-and-icon-review
