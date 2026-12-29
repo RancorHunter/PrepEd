@@ -6,7 +6,11 @@ select * from public.merge_user_progress('{
   "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","correct":true}]},
   "preped:fnp:v1:bookmarks:aanpcb-fnp-c":["q1"],
   "preped:fnp:v1:bookmarkChanges:aanpcb-fnp-c":{"q1":{"bookmarked":true,"updatedAt":100},"q2":{"bookmarked":true,"updatedAt":"unknown"}},
-  "preped:fnp:v1:examHistory:aanpcb-fnp-c":[{"completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":10}],
+  "preped:fnp:v1:examHistory:aanpcb-fnp-c":[
+    {"completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":10},
+    {"id":"session-a","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":80},
+    {"id":"session-b","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":79}
+  ],
   "custom":{"left":1},
   "preped:fnp:v1:progress:cmc":{"attempts":[]},
   "preped:fnp:v1:syncMeta":{"preped:fnp:v1:progress:cmc":{"deleted":true,"updatedAt":300}}
@@ -15,6 +19,9 @@ select * from public.merge_user_progress('{
 -- Same attempt identity is deduplicated and the newer incoming record wins.
 select * from public.merge_user_progress('{
   "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[{"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","correct":false}]},
+  "preped:fnp:v1:examHistory:aanpcb-fnp-c":[
+    {"id":"session-a","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":81}
+  ],
   "custom":{"right":2}
 }'::jsonb);
 
@@ -44,8 +51,13 @@ begin
   if p ? 'preped:fnp:v1:progress:cmc' then
     raise exception 'browser deletion tombstone did not remove the stale key';
   end if;
-  if jsonb_array_length(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') <> 1 then
-    raise exception 'exam history was not retained';
+  if jsonb_array_length(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') <> 3 then
+    raise exception 'exam history identity merge lost distinct sessions';
+  end if;
+  if (select item ->> 'correct'
+        from jsonb_array_elements(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') as item
+       where item ->> 'id' = 'session-a') <> '81' then
+    raise exception 'same-session incoming exam history did not win';
   end if;
 end $$;
 
