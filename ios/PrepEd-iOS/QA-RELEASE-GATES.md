@@ -49,6 +49,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 ## Native behavior implemented
 
 - SwiftUI application, certification library, and certification-specific content loading.
+- Apple privacy manifest declares the account identifiers, study interactions, and authentication credentials processed for app functionality; tracking is disabled. The UserDefaults required-reason API is declared as `CA92.1`. CI validates the property list and confirms the manifest is packaged in simulator and physical-device builds. App Store Connect privacy answers still require owner review against the final deployed services and privacy policy before submission.
 - Nine learner-facing study modes, with saved/bookmarked questions presented as a separate review utility (ten selector cases exist internally). The native account-and-study Maestro flow asserts the separate bookmark entry, empty count, and absence of a tenth grid mode.
 - Per-session answer-option shuffling while preserving original option IDs for scoring and progress records.
 - Correct rationale, distractor explanations, clinical pearls, and references.
