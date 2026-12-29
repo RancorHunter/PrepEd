@@ -1,7 +1,7 @@
 name: PrepEd iOS Core
 
 concurrency:
-  group: preped-ios-core-v3-${{ github.ref }}
+  group: preped-ios-core-v4-${{ github.ref }}
   cancel-in-progress: false
 
 on:
@@ -196,7 +196,7 @@ jobs:
     name: Native app build and iOS Simulator smoke test
     needs: core-tests
     concurrency:
-      group: preped-ios-simulator-v3-${{ github.ref }}
+      group: preped-ios-simulator-v4-${{ github.ref }}
       cancel-in-progress: false
     runs-on: macos-26-intel
     # The cold xtool build plus simulator, UI, and unsigned IPA gates can
@@ -485,7 +485,8 @@ jobs:
             echo "All simulator targets were available." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Build and install the app with pinned xtool
-        timeout-minutes: 25
+        # A full first app build can exceed the old 25-minute allowance after xtool itself is compiled.
+        timeout-minutes: 45
         run: |
           test -x "$XTOOL_BIN"
           test -n "$DEVICE_UDID"
