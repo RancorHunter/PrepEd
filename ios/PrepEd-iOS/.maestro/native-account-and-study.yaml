@@ -42,12 +42,10 @@ appId: com.preped.mobile
 - scrollUntilVisible:
     element:
       text: "Option A:.*"
-      isRegex: true
     direction: DOWN
     timeout: 30000
 - tapOn:
     text: "Option A:.*"
-    isRegex: true
 - scrollUntilVisible:
     element:
       text: "Submit answer"
@@ -56,7 +54,6 @@ appId: com.preped.mobile
 - tapOn: "Submit answer"
 - assertVisible:
     text: "Correct|Incorrect"
-    isRegex: true
 - scrollUntilVisible:
     element:
       text: "CLINICAL PEARL"
