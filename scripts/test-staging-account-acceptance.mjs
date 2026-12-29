@@ -160,6 +160,10 @@ try {
     [],
     "Local sign-out left an already-issued access JWT able to read account progress."
   );
+  const revokedDeviceWrite = await post("/rest/v1/rpc/merge_user_progress", {
+    p_incoming: { [key]: { attempts: [{ questionId: "REVOKED-DEVICE", attemptedAt: new Date().toISOString(), selectedOptionId: "B" }] } }
+  }, sessionA.access_token);
+  assert.notEqual(revokedDeviceWrite.response.status, 200, "Local sign-out left an already-issued access JWT able to write account progress.");
   assert.deepEqual(await readProgress(sessionB, sessionA2.user.id), [], "Cross-account RLS exposed account A progress.");
   assert.equal((await readProgress(sessionB, sessionB.user.id)).length, 1, "Account B did not read its own cloud progress.");
 

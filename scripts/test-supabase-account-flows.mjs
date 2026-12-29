@@ -141,6 +141,12 @@ assert.deepEqual(
   [],
   "Password recovery left an already-issued access JWT able to read account progress."
 );
+const recoveryRevokedWrite = await fetch(base + "/rest/v1/rpc/merge_user_progress", {
+  method: "POST",
+  headers: { ...headers, Authorization: "Bearer " + recoveryRevokedSession.access_token },
+  body: JSON.stringify({ p_incoming: { [progressKey]: { attempts: [{ questionId: "REVOKED-RECOVERY", attemptedAt: new Date().toISOString(), selectedOptionId: "A" }] } } })
+});
+assert.notEqual(recoveryRevokedWrite.status, 200, "Password recovery left an already-issued access JWT able to write account progress.");
 
 // A second account uses the same local-storage key name but must have a
 // completely separate cloud row. Cross-account reads must be filtered by RLS.
@@ -180,6 +186,12 @@ assert.deepEqual(
   [],
   "Local sign-out left an already-issued access JWT able to read account progress."
 );
+const localRevokedWrite = await fetch(base + "/rest/v1/rpc/merge_user_progress", {
+  method: "POST",
+  headers: { ...headers, Authorization: "Bearer " + resetSession.access_token },
+  body: JSON.stringify({ p_incoming: { [progressKey]: { attempts: [{ questionId: "REVOKED-LOCAL", attemptedAt: new Date().toISOString(), selectedOptionId: "B" }] } } })
+});
+assert.notEqual(localRevokedWrite.status, 200, "Local sign-out left an already-issued access JWT able to write account progress.");
 assert.equal(
   (await readProgress(secondDeviceSession.access_token, userId)).length,
   1,
