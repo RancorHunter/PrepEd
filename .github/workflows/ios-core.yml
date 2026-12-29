@@ -227,7 +227,7 @@ jobs:
         run: |
           SWIFT_FORMAT="$(xcrun --find swift-format)"
           "$SWIFT_FORMAT" --version
-          "$SWIFT_FORMAT" lint --strict --recursive Sources Tests
+          "$SWIFT_FORMAT" lint --strict --configuration .swift-format --recursive Sources Tests
           ruby -e 'require "yaml"; ARGV.each { |f| YAML.load_file(f, aliases: true); puts "valid YAML: #{f}" }' "$GITHUB_WORKSPACE/.github/workflows/ios-core.yml" .maestro/*.yaml
       - name: Generate original 1024px app icon asset
         run: swift scripts/generate-app-icon.swift
