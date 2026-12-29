@@ -30,10 +30,16 @@ appId: com.preped.mobile
     isRegex: true
 - scrollUntilVisible:
     element:
+      text: "Skip question"
+    direction: DOWN
+    timeout: 30000
+- assertVisible: "Skip question"
+- scrollUntilVisible:
+    element:
       text: "Submit answer"
     direction: DOWN
     timeout: 30000
 - tapOn: "Submit answer"
 - assertVisible: "Answer recorded. Correct answers and rationales will be available after the exam."
-- assertVisible: "Skip question"
+- assertNotVisible: "Skip question"
 - stopApp
