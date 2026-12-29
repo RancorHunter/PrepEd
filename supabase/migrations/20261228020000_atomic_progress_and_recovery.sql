@@ -219,26 +219,31 @@ begin
       )
         into v_array
         from (
-          select distinct on (
-            source.item ->> 'completedAt',
-            source.item ->> 'mode',
-            coalesce(source.item ->> 'total', '0')
-          ) source.item
+          select distinct on (source.identity) source.item
             from (
-              select old_item.item, 0 as priority
-                from pg_catalog.jsonb_array_elements(
-                  case when pg_catalog.jsonb_typeof(v_existing) = 'array'
-                    then v_existing else '[]'::jsonb end
-                ) as old_item(item)
-              union all
-              select new_item.item, 1 as priority
-                from pg_catalog.jsonb_array_elements(v_incoming) as new_item(item)
+              select combined.item,
+                     combined.priority,
+                     coalesce(
+                       nullif(combined.item ->> 'id', ''),
+                       pg_catalog.concat_ws(
+                         '|',
+                         coalesce(combined.item ->> 'completedAt', ''),
+                         coalesce(combined.item ->> 'mode', ''),
+                         coalesce(combined.item ->> 'total', '0')
+                       )
+                     ) as identity
+                from (
+                  select old_item.item, 0 as priority
+                    from pg_catalog.jsonb_array_elements(
+                      case when pg_catalog.jsonb_typeof(v_existing) = 'array'
+                        then v_existing else '[]'::jsonb end
+                    ) as old_item(item)
+                  union all
+                  select new_item.item, 1 as priority
+                    from pg_catalog.jsonb_array_elements(v_incoming) as new_item(item)
+                ) as combined
             ) as source
-           order by
-             source.item ->> 'completedAt',
-             source.item ->> 'mode',
-             coalesce(source.item ->> 'total', '0'),
-             source.priority desc
+           order by source.identity, source.priority desc
         ) as dedup;
       v_payload := pg_catalog.jsonb_set(v_payload, array[v_key], v_array, true);
 
