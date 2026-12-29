@@ -20,7 +20,7 @@ appId: com.preped.mobile
 - tapOn: "Mock Exam"
 - extendedWaitUntil:
     visible:
-      text: "Time remaining 9[0-9]:[0-5][0-9]"
+      text: "Time remaining (100:00|9[0-9]:[0-5][0-9])"
     timeout: 90000
 - assertVisible: "1 of 100"
 # Complete the first 99 questions and assert that no rationale is exposed
@@ -78,6 +78,16 @@ appId: com.preped.mobile
 - tapOn: "Review answers and rationales"
 - assertVisible: "Mock exam review"
 - assertVisible: "Correct answer:.*"
+- scrollUntilVisible:
+    element:
+      text: "Clinical pearl:.*"
+    direction: DOWN
+    timeout: 30000
 - assertVisible: "Clinical pearl:.*"
+- scrollUntilVisible:
+    element:
+      text: "Return to study modes"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Return to study modes"
 - stopApp
