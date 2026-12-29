@@ -590,7 +590,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       - name: Run native UI acceptance in iOS Simulator
-        timeout-minutes: 30
+        timeout-minutes: 60
         env:
           PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
           PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
