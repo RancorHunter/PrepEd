@@ -315,11 +315,13 @@ jobs:
           fi
           echo "Pinned xtool source: $ACTUAL_XTOOL_COMMIT"
       - name: Restore pinned xtool SwiftPM build cache
+        id: xtool-cache
         uses: actions/cache@v4
         with:
           path: ~/xtool/.build
           key: macos-26-intel-xcode-26.6-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
       - name: Build pinned xtool
+        id: build-xtool
         timeout-minutes: 45
         run: |
           XTOOL_BIN="$HOME/xtool/.build/debug/xtool"
@@ -333,6 +335,12 @@ jobs:
             exit 1
           fi
           echo "XTOOL_BIN=$XTOOL_BIN" >> "$GITHUB_ENV"
+      - name: Save pinned xtool SwiftPM build cache after successful build
+        if: steps.build-xtool.outcome == 'success' && steps.xtool-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: ~/xtool/.build
+          key: macos-26-intel-xcode-26.6-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
       - name: Boot second iPhone simulator for cross-device sync acceptance
         timeout-minutes: 10
         run: |
