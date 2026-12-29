@@ -143,7 +143,7 @@ try {
     merge(sessionA3, "STAGING-DEVICE-B"),
     merge(sessionB, "STAGING-ACCOUNT-B")
   ]);
-  const ownA = await read(sessionA2, sessionA2.user.id);
+  const ownA = await readProgress(sessionA2, sessionA2.user.id);
   assert.equal(ownA.length, 1, "Account A did not read its own cloud progress.");
   assert.deepEqual(
     ownA[0].payload[key].attempts.map(item => item.questionId).sort(),
@@ -160,8 +160,8 @@ try {
     [],
     "Local sign-out left an already-issued access JWT able to read account progress."
   );
-  assert.deepEqual(await read(sessionB, sessionA2.user.id), [], "Cross-account RLS exposed account A progress.");
-  assert.equal((await read(sessionB, sessionB.user.id)).length, 1, "Account B did not read its own cloud progress.");
+  assert.deepEqual(await readProgress(sessionB, sessionA2.user.id), [], "Cross-account RLS exposed account A progress.");
+  assert.equal((await readProgress(sessionB, sessionB.user.id)).length, 1, "Account B did not read its own cloud progress.");
 
   await deleteAccount(accounts[0], sessionA2);
   const deletedAccountRefresh = await post("/auth/v1/token?grant_type=refresh_token", {
@@ -180,7 +180,7 @@ try {
   assert.deepEqual(await deletedRead.json(), [], "Deleted account progress was not cascaded.");
   await deleteAccount(accounts[1], sessionB);
 
-  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, safe parent retry, stale grandparent replay rejection with active-session preservation, recovery-code rotation and one-time recovery, local-only sign-out with a second device session preserved, concurrent two-session progress merge, cross-account RLS isolation, account deletion, deleted-session refresh rejection, and progress cascade.");
+  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, refresh rotation/replay handling, recovery-code rotation and one-time recovery, revoked-access-JWT denial after recovery and local sign-out, surviving second-device access, concurrent progress merge, cross-account RLS isolation, account deletion, and progress cascade.");
 } catch (error) {
   console.error(error);
   // Best-effort cleanup: a failed replay assertion may have correctly revoked
