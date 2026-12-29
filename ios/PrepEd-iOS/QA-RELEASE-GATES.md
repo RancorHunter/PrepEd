@@ -49,7 +49,7 @@ Level Up selects only difficulty values present in the selected bank. Barkley th
 ## Native behavior implemented
 
 - SwiftUI application, certification library, and certification-specific content loading.
-- Ten implemented study modes, including saved/bookmarked questions.
+- Nine learner-facing study modes, with saved/bookmarked questions presented as a separate review utility (ten selector cases exist internally).
 - Per-session answer-option shuffling while preserving original option IDs for scoring and progress records.
 - Correct rationale, distractor explanations, clinical pearls, and references.
 - Subject and concept filtering, custom session size, and timed quiz expiry.
@@ -465,3 +465,13 @@ The Apple-only test source was separately Swift 6 type-checked in an isolated te
 - Real iPhone/iPad VoiceOver traversal and the full accessibility matrix remain manual acceptance tasks. This environment cannot operate the user's physical Apple device.
 - The simulator appearance screenshots are not yet available; even after they are produced, they do not replace manual device acceptance.
 - No isolated Supabase staging project exists. Creating it and using dedicated controlled accounts requires explicit authorization. No production users or progress will be used.
+
+
+## Latest development checkpoint — 2026-12-29
+
+- Current development branch head: `884cb74f03e91aba92a568e01586ba1cbc55237c`.
+- The learner-facing study-mode grid now exposes nine modes; bookmark review is a separate utility. A regression test enforces this separation.
+- Workflow run [#598](https://github.com/RancorHunter/PrepEd/actions/runs/52434334777) is executing on the immediately preceding commit. Its portable core/content job passed **83 Swift tests with zero failures**; local Supabase lifecycle, isolated staging-account acceptance, and Barkley publisher URL scan jobs passed. The macOS job has passed lint, app-icon generation, and Apple-platform failure-injection setup/tests, and is currently booting the primary iPhone simulator. Simulator XCTest, Xcode analysis, xtool build, install/launch, UI acceptance, and IPA steps have not yet completed.
+- Workflow run [#599](https://github.com/RancorHunter/PrepEd/actions/runs/52448349494) targets the current branch head containing the nine-mode correction. It was pending when this checkpoint was recorded; no result is claimed.
+- The 83-test result belongs to commit `31a1e3bb29853fee6a5f89c17a96e73cee8064c7`, not the current head. Current-head verification remains required.
+- No production merge, deployment, migration, paid upgrade, or xtool source modification has been performed.
