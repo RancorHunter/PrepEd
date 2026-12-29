@@ -520,7 +520,8 @@ jobs:
           for appearance in light dark; do
             xcrun simctl ui "$DEVICE_UDID" appearance "$appearance"
             xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
-            xcrun simctl launch "$DEVICE_UDID" com.preped.mobile -preped.appearance "$appearance"
+            # Let the app follow the simulator's system appearance.
+            xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
             sleep 3
             xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-$appearance.png"
           done
