@@ -11,7 +11,8 @@ async function post(path, body, token) {
   const response = await fetch(base + path, {
     method: "POST",
     headers: { ...headers, ...(token ? { Authorization: "Bearer " + token } : {}) },
-    body: JSON.stringify(body)
+    body: JSON.stringify(body),
+    signal: AbortSignal.timeout(15000)
   });
   const payload = await response.json().catch(() => ({}));
   return { response, payload };
