@@ -929,6 +929,10 @@ struct StudySessionView: View {
     }
 
     private func restoreActiveSession() {
+        // A failed/offline content load is not evidence that a saved session is
+        // invalid. Keep its snapshot until the authoritative question source is
+        // available so a later foreground retry can restore it safely.
+        guard !sourceQuestions.isEmpty else { return }
         guard let snapshot = StudySessionSnapshotStore().load(forKey: activeSessionKey),
               snapshot.isRestorable(
                 certificationID: certification.rawValue,
