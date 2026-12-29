@@ -551,7 +551,11 @@ jobs:
           PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
         run: |
           set -euo pipefail
-          HOMEBREW_NO_AUTO_UPDATE=1 brew install maestro
+          java -version
+          curl -fsSL "https://get.maestro.mobile.dev" | bash
+          export PATH="$HOME/.maestro/bin:$PATH"
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+          test -x "$HOME/.maestro/bin/maestro"
           maestro --version
           mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
           for flow in native-account-and-study.yaml native-device-b-sync-and-cmc.yaml native-device-a-verify-and-delete.yaml; do
