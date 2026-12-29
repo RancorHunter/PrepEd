@@ -150,7 +150,7 @@ struct ContentView: View {
             .accessibilityHint("Changes PrepEd appearance. You can select System in account settings.")
 
             Image(systemName: "graduationcap.fill")
-                .font(.title2)
+                .font(.system(size: 22))
                 .foregroundStyle(PrepEdPalette.ice)
                 .frame(minWidth: 44, minHeight: 44)
                 .accessibilityHidden(true)
