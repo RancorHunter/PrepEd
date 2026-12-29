@@ -208,7 +208,9 @@ jobs:
       - name: Select supported Xcode and report toolchains
         run: |
           XCODE_APP=""
-          for candidate in /Applications/Xcode_27.0.app /Applications/Xcode_26.6.app /Applications/Xcode.app; do
+          # Xcode 26.6 is the last runner toolchain with a fully verified
+          # iOS Simulator XCTest pass for this package; prefer it over newer images.
+          for candidate in /Applications/Xcode_26.6.app /Applications/Xcode_27.0.app /Applications/Xcode.app; do
             if [ -d "$candidate" ]; then
               XCODE_APP="$candidate"
               break
@@ -295,7 +297,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: ~/xtool/.build
-          key: macos-26-intel-xcode-27.0-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
+          key: macos-26-intel-xcode-26.6-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
       - name: Build pinned xtool
         timeout-minutes: 45
         run: |
