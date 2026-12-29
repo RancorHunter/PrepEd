@@ -266,7 +266,7 @@ jobs:
       - name: Run Xcode static analysis on the iOS Simulator target
         timeout-minutes: 15
         run: |
-          xcodebuild analyze \
+          xcodebuild -workspace . \
             -scheme PrepEdApp-Package \
             -destination "platform=iOS Simulator,id=$DEVICE_UDID" \
             -derivedDataPath "$RUNNER_TEMP/preped-ios-derived" \
