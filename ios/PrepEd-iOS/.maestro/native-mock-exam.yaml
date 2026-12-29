@@ -12,6 +12,11 @@ appId: com.preped.mobile
 - extendedWaitUntil:
     notVisible: "Loading PrepEd content…"
     timeout: 90000
+- scrollUntilVisible:
+    element:
+      text: "Mock Exam"
+    direction: DOWN
+    timeout: 30000
 - tapOn: "Mock Exam"
 - extendedWaitUntil:
     visible:
