@@ -196,7 +196,7 @@ jobs:
     name: Native app build and iOS Simulator smoke test
     needs: core-tests
     concurrency:
-      group: preped-ios-simulator-${{ github.ref }}
+      group: preped-ios-simulator-v2-${{ github.ref }}
       cancel-in-progress: false
     runs-on: macos-26-intel
     # The cold xtool build plus simulator, UI, and unsigned IPA gates can
