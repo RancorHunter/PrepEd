@@ -8,6 +8,7 @@ psql -v ON_ERROR_STOP=1 -f tests/sql/supabase-test-setup.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261228071119_atomic_progress_and_recovery.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261228071336_align_private_grants_and_progress_trigger.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261229074108_stable_exam_history_merge_identity.sql
+psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261229181500_preserve_distinct_study_session_attempts.sql
 psql -v ON_ERROR_STOP=1 -f tests/sql/atomic-progress-merge.test.sql
 
 # Two independent sessions merge different fields into the same JSON object.
