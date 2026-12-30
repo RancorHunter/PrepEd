@@ -27,3 +27,12 @@ The target simulation follows the NCCPA structure above. Practice results are ra
 ## Release gate
 
 Standard sessions may load only questions marked `independently_clinically_verified` or `approved_for_release`. Editorial/evidence review alone is not represented as independent clinician sign-off.
+
+
+## Expanded topic taxonomy and coverage tracking
+
+- `topic-inventory.json` defines an expanded working taxonomy of **89 topic clusters** across all 15 official medical-content categories. Each cluster includes condition/concept examples, task mappings, pediatric/surgical relevance, priority, a provisional coverage target, and linked question IDs.
+- `topic-coverage-matrix.json` is the first-pass, mechanically generated crosswalk to the current question bank. At its creation, 72 clusters had no mapped questions, 16 had one mapped question, and one had multiple mapped questions. None are considered complete based solely on these counts.
+- The taxonomy expands NCCPA's category and illustrative topic-area structure. It is **not** an official or exhaustive NCCPA disease list. NCCPA explicitly says its examples are indicative and that an individual exam cannot include every topic. See the [official blueprint](https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf) and [NCCPA blueprint page](https://www.nccpa.net/become-certified/pance-blueprint/).
+- Reference fields currently identify the official blueprint as the taxonomy source. Condition-specific clinical references, currentness checks, and PA subject-matter review remain outstanding; the inventory does not claim those have been completed.
+- A test now checks inventory/matrix structure, unique topic IDs, all 15 medical categories, matrix consistency, and that linked question IDs exist in the bank.
