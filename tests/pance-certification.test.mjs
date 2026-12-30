@@ -48,6 +48,11 @@ test("PANCE progress filtering is isolated from other certifications",()=>{
   assert.equal(filterQuestions([q],{examId:"cmc",reviewStatuses:["independently_clinically_verified"]}).length,0);
   assert.equal(examMapping(q,"pance").eligible,true);
 });
+test("PANCE JSON schema is valid and defines the required fields",async()=>{
+  const schema=JSON.parse(await readFile(new URL("../data/pance/schema/question.schema.json",import.meta.url),"utf8"));
+  assert.ok(schema.required.includes("provenance"));
+  assert.ok(schema.properties.examMappings.properties.pance);
+});
 test("PANCE official blueprint allocations total 300 items in both dimensions",async()=>{
   const blueprint=JSON.parse(await readFile(new URL("../data/pance/blueprint.json",import.meta.url),"utf8"));
   assert.equal(blueprint.medicalContent.domains.reduce((s,x)=>s+x.examItems,0),300);
