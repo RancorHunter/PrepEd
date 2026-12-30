@@ -18,7 +18,7 @@ else{
   if(validCertifications.includes(savedCertification))examSelect.value=savedCertification;
 }
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
-const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null, reviewMode:false, panceBreakRemaining:2700, panceNextIndex:null, panceBreakTimerId:null };
+const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null, reviewMode:false, panceBreakRemaining:2700, panceNextIndex:null, panceBreakTimerId:null, panceTutorial:false };
 const letters = ["A","B","C","D"];
 const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSession:" + examId + (scope==="default"?"":":"+scope);
 const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
@@ -48,6 +48,7 @@ function showHome(){
   homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
   $("subjectDetail").hidden=true;
   $("panceBreak").hidden=true;
+  $("panceTutorial").hidden=true;
   $("questionArea").classList.remove("active");
   $("results").classList.remove("show");
   examSelect.disabled=false;
@@ -56,7 +57,7 @@ function returnToHome(){
   stopTimer();if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}
   state.session=[];state.sessionScope="default";state.index=0;state.responses={};
   state.selected=null;state.submitted=false;state.mock=null;state.mode="";
-  state.selectedSubject=null;state.reviewMode=false;
+  state.selectedSubject=null;state.reviewMode=false;state.panceTutorial=false;
   showHome();
   window.scrollTo(0,0);
 }
@@ -101,7 +102,7 @@ function pool(filters={}){
 }
 
 function saveActiveSession(){
-  if(!state.session.length||(!$("questionArea").classList.contains("active")&&$("panceBreak").hidden)||$("results").classList.contains("show"))return;
+  if(!state.session.length||(!$("questionArea").classList.contains("active")&&$("panceBreak").hidden&&$("panceTutorial").hidden)||$("results").classList.contains("show"))return;
   try{
     const scope=state.sessionScope||"default";
     writeStored(activeSessionKey(state.examId,scope).replace("preped:fnp:v1:",""),{
@@ -109,7 +110,7 @@ function saveActiveSession(){
       session:state.session.map(item=>({questionId:item.question.questionId,scoring:item.scoring})),
       responses:state.responses,selected:state.selected,submitted:state.submitted,
       optionOrder:state.optionOrder,timerSeconds:state.timerSeconds,
-      timed:state.timerId!==null,panceBreakRemaining:state.panceBreakRemaining,panceNextIndex:state.panceNextIndex,panceInBreak:!$("panceBreak").hidden,mock:state.mock?{
+      timed:state.timerId!==null,panceBreakRemaining:state.panceBreakRemaining,panceNextIndex:state.panceNextIndex,panceInBreak:!$("panceBreak").hidden,panceTutorial:state.panceTutorial,mock:state.mock?{
         totalItems:state.mock.totalItems,scoredItems:state.mock.scoredItems,
         simulatedPretestItems:state.mock.simulatedPretestItems,durationMinutes:state.mock.durationMinutes
       }:null
@@ -146,14 +147,23 @@ function restoreActiveSession(scope="default"){
   $("questionArea").classList.add("active");$("results").classList.remove("show");$("exitSession").hidden=false;$("exitSession").textContent=state.sessionScope?.startsWith("section:")?"← Back to subject":"← Back to study";examSelect.disabled=true;
   renderQuestion();
   state.panceBreakRemaining=Number.isFinite(saved.panceBreakRemaining)?saved.panceBreakRemaining:2700;state.panceNextIndex=Number.isInteger(saved.panceNextIndex)?saved.panceNextIndex:null;
-  if(saved.panceInBreak&&state.examId==="pance")showPanceBreak(state.panceNextIndex);else if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
+  if(saved.panceTutorial&&state.examId==="pance"){state.panceTutorial=true;$("questionArea").classList.remove("active");$("panceTutorial").hidden=false;startTimer(Number(saved.timerSeconds)||15*60);}else if(saved.panceInBreak&&state.examId==="pance")showPanceBreak(state.panceNextIndex);else if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
   notice("Interrupted session restored. You can continue where you left off.","good");
   return true;
 }
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
+function showPanceTutorial(){
+  state.panceTutorial=true;state.panceNextIndex=0;
+  $("questionArea").classList.remove("active");$("panceBreak").hidden=true;$("panceTutorial").hidden=false;
+  startTimer(15*60);saveActiveSession();
+}
+function beginPanceBlock(){
+  state.panceTutorial=false;$("panceTutorial").hidden=true;state.index=0;state.panceNextIndex=null;
+  renderQuestion();$("questionArea").classList.add("active");startTimer(60*60);saveActiveSession();
+}
 function showPanceBreak(nextIndex){
   if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}
-  stopTimer();state.panceNextIndex=nextIndex;
+  stopTimer();state.panceTutorial=false;$("panceTutorial").hidden=true;state.panceNextIndex=nextIndex;
   $("questionArea").classList.remove("active");$("panceBreak").hidden=false;
   const render=()=>{const m=String(Math.floor(state.panceBreakRemaining/60)).padStart(2,"0"),s=String(state.panceBreakRemaining%60).padStart(2,"0");$("panceBreakTimer").textContent=m+":"+s;saveActiveSession();};
   render();
@@ -166,12 +176,12 @@ function resumePanceBlock(){
   if(state.panceNextIndex===null||state.panceNextIndex>=state.session.length){finishSession(false);return;}
   state.index=state.panceNextIndex;state.panceNextIndex=null;renderQuestion();$("questionArea").classList.add("active");startTimer(60*60);saveActiveSession();
 }
-function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();if(state.examId==="pance"&&state.mock?.certificationId==="pance"){const next=(Math.floor(state.index/60)+1)*60;if(next>=state.session.length)finishSession(true);else showPanceBreak(next);}else finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
+function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();if(state.examId==="pance"&&state.mock?.certificationId==="pance"){if(state.panceTutorial){beginPanceBlock();return;}const next=(Math.floor(state.index/60)+1)*60;if(next>=state.session.length)finishSession(true);else showPanceBreak(next);}else finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
 function start(mode, questions, mock=null, timed=false, sessionScope="default") {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
   stopTimer(); homeElements().forEach(id=>$(id)?.classList.add("view-hidden")); $("subjectDetail").hidden=true; examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.reviewMode=false; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); $("exitSession").hidden=false;$("exitSession").textContent=sessionScope.startsWith("section:")?"← Back to subject":"← Back to study"; renderQuestion();
-  if(timed){if(mock?.certificationId==="pance"){state.panceBreakRemaining=45*60;state.panceNextIndex=null;startTimer(60*60);}else startTimer(mock ? Number(mock.durationMinutes || state.blueprints[state.examId]?.exam?.durationMinutes || 15) * 60 : 15 * 60);}
+  if(timed){if(mock?.certificationId==="pance"){state.panceBreakRemaining=45*60;state.panceNextIndex=0;showPanceTutorial();}else startTimer(mock ? Number(mock.durationMinutes || state.blueprints[state.examId]?.exam?.durationMinutes || 15) * 60 : 15 * 60);}
   saveActiveSession();
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
 }
@@ -281,7 +291,7 @@ function nextQuestion(){
 function startMockReview(){if(!state.mock)return;state.reviewMode=true;state.index=0;homeElements().forEach(id=>$(id)?.classList.add("view-hidden"));$("results").classList.remove("show");$("questionArea").classList.add("active");$("exitSession").hidden=true;$("bookmark").hidden=true;renderQuestion();$("questionArea").scrollIntoView({behavior:"smooth",block:"start"});}
 function finishMockReview(){state.reviewMode=false;$("questionArea").classList.remove("active");$("results").classList.add("show");$("bookmark").hidden=false;$("results").scrollIntoView({behavior:"smooth",block:"start"});}
 function finishSession(timeExpired=false){
-  stopTimer();if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}$("panceBreak").hidden=true;examSelect.disabled=false;clearActiveSession();
+  stopTimer();if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}$("panceBreak").hidden=true;$("panceTutorial").hidden=true;state.panceTutorial=false;examSelect.disabled=false;clearActiveSession();
   for(const item of state.session){if(item.scoring==="simulated-pretest")continue;const answered=Object.hasOwn(state.responses,item.question.questionId);if(!state.mock&&answered)continue;try{recordAttempt(item.question,answered?state.responses[item.question.questionId]:null,{examId:state.examId});}catch(error){notice("A session response could not be saved: "+error.message,"error");}}
   const items=state.session.map(x=>x.question);
   const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
@@ -350,6 +360,7 @@ $("startSubject").addEventListener("click",()=>{const subject=state.selectedSubj
 $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("click",nextQuestion);
 $("previous").addEventListener("click",()=>{if(state.index>0&&!(state.examId==="pance"&&state.mock?.certificationId==="pance"&&state.index%60===0)){state.index--;renderQuestion();}});
 $("panceContinue").addEventListener("click",resumePanceBlock);
+$("panceStartBlock").addEventListener("click",beginPanceBlock);
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds(state.examId).includes(question.questionId);try{setBookmarked(question.questionId,on,{examId:state.examId});$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
 $("reviewMockExam").addEventListener("click",startMockReview);
