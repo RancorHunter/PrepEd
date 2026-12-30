@@ -68,6 +68,63 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
         self.timeExpired = timeExpired
     }
 
+    /// Merges session summaries by stable identity without allowing stale or
+    /// incomplete cloud copies to overwrite richer local history.
+    public static func merging(
+        local: [StudySessionRecord],
+        remote: [StudySessionRecord]
+    ) -> [StudySessionRecord] {
+        var merged: [String: StudySessionRecord] = [:]
+        for record in local + remote {
+            if let existing = merged[record.id] {
+                merged[record.id] = preferred(existing, record)
+            } else {
+                merged[record.id] = record
+            }
+        }
+        return merged.values.sorted {
+            if $0.completedAt == $1.completedAt {
+                return $0.id < $1.id
+            }
+            return $0.completedAt > $1.completedAt
+        }
+    }
+
+    private static func preferred(
+        _ existing: StudySessionRecord,
+        _ candidate: StudySessionRecord
+    ) -> StudySessionRecord {
+        if existing.completedAt != candidate.completedAt {
+            return candidate.completedAt > existing.completedAt ? candidate : existing
+        }
+
+        let existingCoverage = existing.answered + existing.unanswered
+        let candidateCoverage = candidate.answered + candidate.unanswered
+        if existingCoverage != candidateCoverage {
+            return candidateCoverage > existingCoverage ? candidate : existing
+        }
+
+        let existingMetadata = [
+            existing.certificationID,
+            existing.isMockExam.map(String.init),
+            existing.examTotalItems.map(String.init),
+            existing.scoredItems.map(String.init),
+            existing.simulatedPretestItems.map(String.init),
+            existing.durationMinutes.map(String.init),
+            existing.timeExpired.map(String.init)
+        ].compactMap { $0 }.count
+        let candidateMetadata = [
+            candidate.certificationID,
+            candidate.isMockExam.map(String.init),
+            candidate.examTotalItems.map(String.init),
+            candidate.scoredItems.map(String.init),
+            candidate.simulatedPretestItems.map(String.init),
+            candidate.durationMinutes.map(String.init),
+            candidate.timeExpired.map(String.init)
+        ].compactMap { $0 }.count
+        return candidateMetadata > existingMetadata ? candidate : existing
+    }
+
     public func encode(to encoder: Encoder) throws {
         var container = encoder.container(keyedBy: CodingKeys.self)
         try container.encode(id, forKey: .id)
