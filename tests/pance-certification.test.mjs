@@ -148,3 +148,18 @@ test("PANCE expanded topic taxonomy and first-pass coverage matrix are internall
   }
   assert.match(inventory.taxonomyDisclaimer,/not an NCCPA-endorsed exhaustive list/);
 });
+
+test("PANCE topic coverage matrix maps every bank item once and allocates exactly 1,200 targets",async()=>{
+  const matrix=JSON.parse(await readFile(new URL("../data/pance/topic-coverage-matrix.json",import.meta.url),"utf8"));
+  const bank=JSON.parse(await readFile(new URL("../data/pance/questions.json",import.meta.url),"utf8"));
+  const mapped=matrix.topics.flatMap(topic=>topic.associatedQuestionIds||[]);
+  assert.equal(matrix.targetQuestionCount,1200);
+  assert.equal(matrix.expectedCoverageTotal,1200);
+  assert.equal(matrix.topics.reduce((sum,topic)=>sum+topic.expectedQuestionCoverage,0),1200);
+  assert.equal(new Set(mapped).size,bank.length);
+  assert.deepEqual([...mapped].sort(),bank.map(question=>question.questionId).sort());
+  assert.equal(matrix.topics.filter(topic=>topic.questionCount===0).length,matrix.topicsWithNoQuestions);
+  assert.equal(matrix.topics.filter(topic=>topic.questionCount===1).length,matrix.topicsWithOneQuestion);
+  assert.equal(matrix.topics.filter(topic=>topic.questionCount>1).length,matrix.topicsWithMultipleQuestions);
+  assert.ok(matrix.topics.every(topic=>topic.reviewStatus==="requires_PA_subject_matter_review"));
+});
