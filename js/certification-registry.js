@@ -1,7 +1,21 @@
 import { loadCmcQuestionBank } from "./cmc-question-adapter.js";
 import { loadBarkleyQuestionBank } from "./barkley-question-adapter.js";
+import { loadPanceQuestionBank } from "./pance-question-adapter.js";
 
 export const CERTIFICATIONS = Object.freeze({
+  "pance": Object.freeze({
+    id: "pance",
+    productId: "pance",
+    name: "Physician Assistant National Certifying Examination (PANCE)",
+    shortName: "PANCE",
+    route: "./fnp.html?certification=pance",
+    blueprintPath: "./data/pance/blueprint.json",
+    bankPath: "./data/pance/questions.json",
+    bankFormat: "pance-native",
+    releaseStatuses: ["independently_clinically_verified", "approved_for_release"],
+    previewStatuses: ["draft", "evidence_reviewed_pending_independent_clinical_review", "independently_clinically_verified", "approved_for_release"],
+    loadQuestionBank: loadPanceQuestionBank
+  }),
   "aanpcb-fnp-c": Object.freeze({
     id: "aanpcb-fnp-c",
     productId: "preped-fnp",

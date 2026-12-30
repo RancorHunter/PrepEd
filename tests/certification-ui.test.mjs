@@ -2,12 +2,13 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-test("the shared certification selector exposes all four separate PrepEd options",async()=>{
+test("the shared certification selector exposes all five separate PrepEd options",async()=>{
   const html=await readFile(new URL("../fnp.html",import.meta.url),"utf8");
   assert.match(html,/<option value="aanpcb-fnp-c">AANPCB FNP-C<\/option>/);
   assert.match(html,/<option value="ancc-fnp-bc">ANCC FNP-BC<\/option>/);
   assert.match(html,/<option value="barkley-prep">Barkley Prep<\/option>/);
   assert.match(html,/<option value="cmc">AACN CMC<\/option>/);
+  assert.match(html,/<option value="pance">PANCE<\/option>/);
   const modes=[...html.matchAll(/data-mode="([^"]+)"/g)].map(match=>match[1]);
   assert.deepEqual(modes,["daily","quick","timed","missed","weakest","custom","level","mock","concept"]);
   assert.match(html,/id="reviewBookmarks"/);
@@ -47,4 +48,16 @@ test("the shared runtime loads Barkley separately and scopes learner state",asyn
 test("the application root opens the shared certification experience",async()=>{
   const root=await readFile(new URL("../index.html",import.meta.url),"utf8");
   assert.match(root,/location\.replace\("\.\/fnp\.html"\)/);
+});
+
+test("PANCE mock exam exposes tutorial and shared-break controls",async()=>{
+  const html=await readFile(new URL("../fnp.html",import.meta.url),"utf8");
+  const app=await readFile(new URL("../js/fnp-app.js",import.meta.url),"utf8");
+  assert.match(html,/id="panceTutorial"/);
+  assert.match(html,/id="panceStartBlock"/);
+  assert.match(html,/id="panceBreak"/);
+  assert.match(html,/id="panceContinue"/);
+  assert.match(app,/startTimer\(15\*60\)/);
+  assert.match(app,/startTimer\(60\*60\)/);
+  assert.match(app,/45\*60/);
 });

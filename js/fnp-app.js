@@ -1,6 +1,6 @@
 import { filterQuestions, shuffle, scoreAttempt, mappingKeyForCertification } from "./question-engine.js";
 import { getCertification, listCertifications } from "./certification-registry.js";
-import { buildMockExam, buildProportionalMockExam, scoreMockExam } from "./exam-engine.js";
+import { buildMockExam, buildProportionalMockExam, buildPanceMockExam, scoreMockExam } from "./exam-engine.js";
 import { getBookmarkedQuestionIds, getProgressSummary, recordAttempt, setBookmarked, recordSessionResult, getExamHistory } from "./progress.js";
 import { readStored, writeStored, removeStored } from "./storage.js";
 import { getBarkleySubjectCategories } from "./barkley-subjects.js";
@@ -18,14 +18,22 @@ else{
   if(validCertifications.includes(savedCertification))examSelect.value=savedCertification;
 }
 const statusesFor = examId => { const config=getCertification(examId); return previewDrafts ? config.previewStatuses : config.releaseStatuses; };
-const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null, reviewMode:false };
+const state = { metadata:null, blueprints:{}, banks:{}, questions:[], examId:examSelect.value, session:[], index:0, responses:{}, selected:null, submitted:false, timerSeconds:0, timerId:null, mode:"", mock:null, optionDisplay:new Map(), optionOrder:{}, startedAt:null, selectedSubject:null, reviewMode:false, panceBreakRemaining:2700, panceNextIndex:null, panceBreakTimerId:null, panceTutorial:false };
 const letters = ["A","B","C","D"];
 const activeSessionKey = (examId,scope="default") => "preped:fnp:v1:activeSession:" + examId + (scope==="default"?"":":"+scope);
 const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScope:" + examId;
 let loadError = null;
 const subjectProgressNodes = new Map();
 
-function notice(message, kind="") { if(kind==="error") console.error(message); }
+function notice(message, kind="") {
+  const node=$("appNotice");
+  if(node){node.textContent=message;node.dataset.kind=kind;node.hidden=false;node.setAttribute("role",kind==="error"?"alert":"status");}
+  if(kind==="error")console.error(message);
+}
+function clearNotice(){
+  const node=$("appNotice");
+  if(node){node.textContent="";node.hidden=true;node.dataset.kind="";node.setAttribute("role","status");}
+}
 function escapeText(value) { return String(value ?? ""); }
 async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
 async function loadBank() {
@@ -43,19 +51,21 @@ async function loadBank() {
     populateSubjectBrowser();updateMetrics();renderProgress();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 }
-function homeElements(){return ["homeHero","homeMetrics","homeModes","builderSection","progressPanel","subjectBrowser"];}
+function homeElements(){return ["homeHero","homeMetrics","homeModes","appNotice","builderSection","progressPanel","subjectBrowser"];}
 function showHome(){
   homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
   $("subjectDetail").hidden=true;
+  $("panceBreak").hidden=true;
+  $("panceTutorial").hidden=true;
   $("questionArea").classList.remove("active");
   $("results").classList.remove("show");
   examSelect.disabled=false;
 }
 function returnToHome(){
-  stopTimer();
+  stopTimer();if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}
   state.session=[];state.sessionScope="default";state.index=0;state.responses={};
   state.selected=null;state.submitted=false;state.mock=null;state.mode="";
-  state.selectedSubject=null;state.reviewMode=false;
+  state.selectedSubject=null;state.reviewMode=false;state.panceTutorial=false;
   showHome();
   window.scrollTo(0,0);
 }
@@ -75,8 +85,8 @@ function showSubjectDetail(subject){
 function populateSubjectBrowser(){
   const container=$("categories");container.replaceChildren();subjectProgressNodes.clear();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
-  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
-  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
+  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep",isPance=state.examId==="pance";
+  const categories=isPance?state.blueprints.pance.medicalContent.domains.map(domain=>({id:domain.id,label:domain.label})):isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   categories.forEach(category=>{
     const row=document.createElement("button");row.type="button";row.className="cat";row.dataset.subjectId=category.id;
     row.setAttribute("aria-label","Open "+category.label+" subject");
@@ -100,7 +110,7 @@ function pool(filters={}){
 }
 
 function saveActiveSession(){
-  if(!state.session.length||!$("questionArea").classList.contains("active")||$("results").classList.contains("show"))return;
+  if(!state.session.length||(!$("questionArea").classList.contains("active")&&$("panceBreak").hidden&&$("panceTutorial").hidden)||$("results").classList.contains("show"))return;
   try{
     const scope=state.sessionScope||"default";
     writeStored(activeSessionKey(state.examId,scope).replace("preped:fnp:v1:",""),{
@@ -108,7 +118,7 @@ function saveActiveSession(){
       session:state.session.map(item=>({questionId:item.question.questionId,scoring:item.scoring})),
       responses:state.responses,selected:state.selected,submitted:state.submitted,
       optionOrder:state.optionOrder,timerSeconds:state.timerSeconds,
-      timed:state.timerId!==null,mock:state.mock?{
+      timed:state.timerId!==null,panceBreakRemaining:state.panceBreakRemaining,panceNextIndex:state.panceNextIndex,panceInBreak:!$("panceBreak").hidden,panceTutorial:state.panceTutorial,mock:state.mock?{
         totalItems:state.mock.totalItems,scoredItems:state.mock.scoredItems,
         simulatedPretestItems:state.mock.simulatedPretestItems,durationMinutes:state.mock.durationMinutes
       }:null
@@ -144,17 +154,42 @@ function restoreActiveSession(scope="default"){
   $("subjectDetail").hidden=true;
   $("questionArea").classList.add("active");$("results").classList.remove("show");$("exitSession").hidden=false;$("exitSession").textContent=state.sessionScope?.startsWith("section:")?"← Back to subject":"← Back to study";examSelect.disabled=true;
   renderQuestion();
-  if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
+  state.panceBreakRemaining=Number.isFinite(saved.panceBreakRemaining)?saved.panceBreakRemaining:2700;state.panceNextIndex=Number.isInteger(saved.panceNextIndex)?saved.panceNextIndex:null;
+  if(saved.panceTutorial&&state.examId==="pance"){state.panceTutorial=true;$("questionArea").classList.remove("active");$("panceTutorial").hidden=false;startTimer(Number(saved.timerSeconds)||15*60);}else if(saved.panceInBreak&&state.examId==="pance")showPanceBreak(state.panceNextIndex);else if(saved.timed&&Number(saved.timerSeconds)>0)startTimer(Number(saved.timerSeconds));
   notice("Interrupted session restored. You can continue where you left off.","good");
   return true;
 }
 function stopTimer(){ if(state.timerId){clearInterval(state.timerId);state.timerId=null;} state.timerSeconds=0; $("timer").textContent=""; }
-function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.timerSeconds<=0){stopTimer();finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
+function showPanceTutorial(){
+  state.panceTutorial=true;state.panceNextIndex=0;
+  $("questionArea").classList.remove("active");$("panceBreak").hidden=true;$("panceTutorial").hidden=false;
+  startTimer(15*60);saveActiveSession();
+}
+function beginPanceBlock(){
+  state.panceTutorial=false;$("panceTutorial").hidden=true;state.index=0;state.panceNextIndex=null;
+  renderQuestion();$("questionArea").classList.add("active");startTimer(60*60);saveActiveSession();
+}
+function showPanceBreak(nextIndex){
+  if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}
+  stopTimer();state.panceTutorial=false;$("panceTutorial").hidden=true;state.panceNextIndex=nextIndex;
+  $("questionArea").classList.remove("active");$("panceBreak").hidden=false;
+  const render=()=>{const m=String(Math.floor(state.panceBreakRemaining/60)).padStart(2,"0"),s=String(state.panceBreakRemaining%60).padStart(2,"0");$("panceBreakTimer").textContent=m+":"+s;saveActiveSession();};
+  render();
+  if(state.panceBreakRemaining<=0){resumePanceBlock();return;}
+  state.panceBreakTimerId=setInterval(()=>{state.panceBreakRemaining=Math.max(0,state.panceBreakRemaining-1);render();if(state.panceBreakRemaining===0)resumePanceBlock();},1000);
+}
+function resumePanceBlock(){
+  if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}
+  $("panceBreak").hidden=true;
+  if(state.panceNextIndex===null||state.panceNextIndex>=state.session.length){finishSession(false);return;}
+  state.index=state.panceNextIndex;state.panceNextIndex=null;renderQuestion();$("questionArea").classList.add("active");startTimer(60*60);saveActiveSession();
+}
+function startTimer(seconds){ stopTimer(); state.timerSeconds=seconds; const tick=()=>{const m=String(Math.floor(state.timerSeconds/60)).padStart(2,"0"),s=String(state.timerSeconds%60).padStart(2,"0");$("timer").textContent="Time "+m+":"+s;if(state.panceTutorial)$("panceTutorialTimer").textContent=m+":"+s;if(state.timerSeconds<=0){stopTimer();if(state.examId==="pance"&&state.mock?.certificationId==="pance"){if(state.panceTutorial){beginPanceBlock();return;}const next=(Math.floor(state.index/60)+1)*60;if(next>=state.session.length)finishSession(true);else showPanceBreak(next);}else finishSession(true);}else state.timerSeconds--;saveActiveSession();};tick();state.timerId=setInterval(tick,1000);saveActiveSession(); }
 function start(mode, questions, mock=null, timed=false, sessionScope="default") {
   if(!questions.length){notice("No eligible questions were found for this mode. Try another mode or check the selected certification and review status.","error");return;}
   stopTimer(); homeElements().forEach(id=>$(id)?.classList.add("view-hidden")); $("subjectDetail").hidden=true; examSelect.disabled=true; state.mode=mode; state.sessionScope=sessionScope; state.session=questions; state.mock=mock; state.reviewMode=false; state.index=0; state.startedAt=new Date().toISOString(); state.responses={}; state.selected=null; state.submitted=false; state.optionOrder={};
   $("results").classList.remove("show"); $("questionArea").classList.add("active"); $("exitSession").hidden=false;$("exitSession").textContent=sessionScope.startsWith("section:")?"← Back to subject":"← Back to study"; renderQuestion();
-  if(timed) startTimer(mock ? Number(mock.durationMinutes || state.blueprints[state.examId]?.exam?.durationMinutes || 15) * 60 : 15 * 60);
+  if(timed){if(mock?.certificationId==="pance"){state.panceBreakRemaining=45*60;state.panceNextIndex=0;showPanceTutorial();}else startTimer(mock ? Number(mock.durationMinutes || state.blueprints[state.examId]?.exam?.durationMinutes || 15) * 60 : 15 * 60);}
   saveActiveSession();
   $("questionArea").scrollIntoView({behavior:"smooth",block:"start"});
 }
@@ -181,6 +216,7 @@ function startMode(mode) {
     start("Level Up · "+(found.length?target:"mixed practice"),q(shuffle(progressionPool).slice(0,10)));return;
   }
   if(mode==="mock"){
+    if(state.examId==="pance"){try{const mock=buildPanceMockExam(state.questions,state.blueprints.pance,{reviewStatuses:statusesFor("pance")});start("PANCE Mock Exam · 300 Questions",mock.items,mock,true);}catch(error){notice(error.message+(error.shortage?" · "+JSON.stringify(error.shortage):error.shortages?" · "+JSON.stringify(error.shortages):error.crossCategoryShortages?" · "+JSON.stringify(error.crossCategoryShortages):""),"error");}return;}
     if(state.examId==="barkley-prep"){try{const mock=buildProportionalMockExam(available,barkleySubjectCategories(),{totalItems:100});start("Mock Exam · 100 Questions",mock.items,mock,true);}catch(error){notice(error.message,"error");}return;}
     try{const mock=buildMockExam(state.questions,state.blueprints[state.examId],{examId:state.examId,reviewStatuses:statusesFor(state.examId)});start("Mock Exam",mock.items,mock,true);}
     catch(error){notice(error.message+(error.shortages?" · "+JSON.stringify(error.shortages):error.shortage?" · "+JSON.stringify(error.shortage):""),"error");}
@@ -197,9 +233,9 @@ function startMode(mode) {
 }
 function renderQuestion(){
   const item=state.session[state.index]; if(!item)return;
-  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||Object.hasOwn(state.responses,question.questionId);
+  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||(Object.hasOwn(state.responses,question.questionId)&&!(state.examId==="pance"&&state.mock?.certificationId==="pance"));
   $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
-  $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
+  $("qMeta").textContent=(state.examId==="pance"&&state.mock?.certificationId==="pance"?"Block "+(Math.floor(state.index/60)+1)+" · Question "+(state.index%60+1)+"/60 · ":"")+question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
   $("stem").textContent=question.stem;$("stem").dataset.questionId=question.questionId; $("stem").dataset.questionId=question.questionId; $("options").replaceChildren(); state.optionDisplay=new Map();
   let order=state.optionOrder[question.questionId];
@@ -211,11 +247,11 @@ function renderQuestion(){
     button.textContent=label+". "+option.text;
     if(state.selected===option.id)button.classList.add("selected");
     if(state.submitted){button.disabled=true;if(!state.mock||state.reviewMode){if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}}
-    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
+    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;if(state.examId==="pance"&&state.mock?.certificationId==="pance")state.responses[question.questionId]=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds(state.examId).includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
-  $("previous").disabled=state.index===0;$("submit").hidden=state.reviewMode||state.submitted;$("next").hidden=false;
+  $("previous").disabled=state.index===0||(state.examId==="pance"&&state.mock?.certificationId==="pance"&&state.index%60===0);$("submit").hidden=state.reviewMode||state.submitted||(state.examId==="pance"&&state.mock?.certificationId==="pance");$("next").hidden=false;
   $("next").textContent=state.reviewMode?(state.index===state.session.length-1?"Finish review":"Next review"):(state.index===state.session.length-1?"Finish session":state.submitted?"Next":"Skip");
   $("feedback").classList.toggle("show",(!state.mock||state.reviewMode)&&state.submitted);
   if((!state.mock||state.reviewMode)&&state.submitted)renderFeedback(question,state.selected);
@@ -253,17 +289,23 @@ function submitAnswer(){
   if(!state.mock&&item.scoring!=="simulated-pretest"){try{recordAttempt(question,state.selected,{examId:state.examId});}catch(error){notice("Your answer could not be saved: "+error.message,"error");}}
   renderQuestion();if(!state.mock){updateMetrics();renderProgress();}
 }
-function nextQuestion(){if(state.reviewMode){if(state.index<state.session.length-1){state.index++;renderQuestion();}else finishMockReview();return;}if(state.index<state.session.length-1){state.index++;renderQuestion();return;}finishSession(false);}
+function nextQuestion(){
+  if(state.reviewMode){if(state.index<state.session.length-1){state.index++;renderQuestion();}else finishMockReview();return;}
+  if(state.examId==="pance"&&state.mock?.certificationId==="pance"&&(state.index+1)%60===0){
+    if(state.index===state.session.length-1)finishSession(false);else showPanceBreak(state.index+1);return;
+  }
+  if(state.index<state.session.length-1){state.index++;renderQuestion();return;}finishSession(false);
+}
 function startMockReview(){if(!state.mock)return;state.reviewMode=true;state.index=0;homeElements().forEach(id=>$(id)?.classList.add("view-hidden"));$("results").classList.remove("show");$("questionArea").classList.add("active");$("exitSession").hidden=true;$("bookmark").hidden=true;renderQuestion();$("questionArea").scrollIntoView({behavior:"smooth",block:"start"});}
 function finishMockReview(){state.reviewMode=false;$("questionArea").classList.remove("active");$("results").classList.add("show");$("bookmark").hidden=false;$("results").scrollIntoView({behavior:"smooth",block:"start"});}
 function finishSession(timeExpired=false){
-  stopTimer();examSelect.disabled=false;clearActiveSession();
+  stopTimer();if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}$("panceBreak").hidden=true;$("panceTutorial").hidden=true;state.panceTutorial=false;examSelect.disabled=false;clearActiveSession();
   for(const item of state.session){if(item.scoring==="simulated-pretest")continue;const answered=Object.hasOwn(state.responses,item.question.questionId);if(!state.mock&&answered)continue;try{recordAttempt(item.question,answered?state.responses[item.question.questionId]:null,{examId:state.examId});}catch(error){notice("A session response could not be saved: "+error.message,"error");}}
   const items=state.session.map(x=>x.question);
   const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
   try{recordSessionResult(state.examId,{mode:state.mode,total:score.total,correct:score.correct,incorrect:score.incorrect,percent:score.percent,isMockExam:Boolean(state.mock),examTotalItems:state.mock?.totalItems??null,scoredItems:state.mock?.scoredItems??null,simulatedPretestItems:state.mock?.simulatedPretestItems??0,durationMinutes:state.mock?.durationMinutes??null,timeExpired,startedAt:state.startedAt});}catch(error){notice("Session finished, but exam history could not be saved: "+error.message,"error");}
   $("questionArea").classList.remove("active");$("results").classList.add("show");
-  const label=state.mock?" scored questions (simulated pretest excluded)":" questions";
+  const label=state.mock?(state.examId==="pance"?" questions":" scored questions (simulated pretest excluded)"):" questions";
   $("resultTitle").textContent=timeExpired?"Time expired":"Session complete";
   $("resultSummary").textContent=score.correct+" correct · "+score.incorrect+" incorrect or unanswered · "+score.percent+"% across "+score.total+label+".";
   $("reviewMissed").hidden=!getProgressSummary({examId:state.examId}).missedQuestionIds.length;
@@ -272,9 +314,11 @@ function finishSession(timeExpired=false){
 }
 function renderSubjectProgress(){
   const summary=getProgressSummary({examId:state.examId});
-  const categories=state.examId==="cmc"
-    ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
-    : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
+  const categories=state.examId==="pance"
+    ? (state.blueprints.pance?.medicalContent?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+    : state.examId==="cmc"
+      ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+      : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
   for(const category of categories){
     const counter=subjectProgressNodes.get(category.id);
     if(!counter)continue;
@@ -319,16 +363,18 @@ $("buildCustom").addEventListener("click",()=>{
 });
 $("buildConcept").addEventListener("click",()=>startMode("concept"));
 $("backToSubjects").addEventListener("click",()=>{state.selectedSubject=null;showHome();});
-$("exitSession").addEventListener("click",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}if(state.sessionScope?.startsWith("section:")&&state.selectedSubject)showSubjectDetail(state.selectedSubject);else showHome();});
+$("exitSession").addEventListener("click",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}if(state.sessionScope?.startsWith("section:")&&state.selectedSubject)showSubjectDetail(state.selectedSubject);else showHome();});
 $("startSubject").addEventListener("click",()=>{const subject=state.selectedSubject;if(!subject)return;const questions=pool({subjectIds:[subject.id]});if(!questions.length){notice("No questions are currently available for "+subject.label+".","error");return;}const scope="section:"+subject.id;if(restoreActiveSession(scope))return;start(subject.label+" · Section Review",shuffle(questions).map(question=>({question,scoring:"scored"})),null,false,scope);});
 $("submit").addEventListener("click",submitAnswer);$("next").addEventListener("click",nextQuestion);
-$("previous").addEventListener("click",()=>{if(state.index>0){state.index--;renderQuestion();}});
+$("previous").addEventListener("click",()=>{if(state.index>0&&!(state.examId==="pance"&&state.mock?.certificationId==="pance"&&state.index%60===0)){state.index--;renderQuestion();}});
+$("panceContinue").addEventListener("click",resumePanceBlock);
+$("panceStartBlock").addEventListener("click",beginPanceBlock);
 $("bookmark").addEventListener("click",()=>{const question=state.session[state.index]?.question;if(!question)return;const on=!getBookmarkedQuestionIds(state.examId).includes(question.questionId);try{setBookmarked(question.questionId,on,{examId:state.examId});$("bookmark").textContent=on?"★ Bookmarked":"☆ Bookmark";renderProgress();}catch(error){notice(error.message,"error");}});
 $("reviewMissed").addEventListener("click",()=>{ $("results").classList.remove("show");startMode("missed");});
 $("reviewMockExam").addEventListener("click",startMockReview);
 $("reviewBookmarks").addEventListener("click",()=>startMode("bookmarks"));
 $("newSession").addEventListener("click",()=>{clearActiveSession();stopTimer();state.session=[];$("results").classList.remove("show");$("questionArea").classList.remove("active");if(state.sessionScope?.startsWith("section:")&&state.selectedSubject)showSubjectDetail(state.selectedSubject);else showHome();window.scrollTo({top:0,behavior:"smooth"});});
-window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}});
+window.addEventListener("beforeunload",()=>{saveActiveSession();if(state.timerId){clearInterval(state.timerId);state.timerId=null;}if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}});
 async function initialize(){await loadBank();}
 initialize();
 let activeAuthUserId=null;

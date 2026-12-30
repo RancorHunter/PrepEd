@@ -3,12 +3,13 @@ import { chromium } from "playwright";
 
 const baseUrl = (process.env.PREPED_URL || "https://preped-integration-preview.onrender.com").replace(/\/$/, "");
 const browser = await chromium.launch({ headless: true });
-const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
+const page = await browser.newPage({ viewport: { width: 1465, height: 900 } });
 const pageErrors = [];
 page.on("pageerror", error => pageErrors.push(error.message));
 
 const expectedFnp = ["Cardiovascular","Respiratory and Infectious Disease","Endocrine, Metabolic, and Hematology","Gastrointestinal and Hepatobiliary","Women's Health, Pregnancy, and Pediatrics","Neurology and Psychiatry","Musculoskeletal and Rheumatology","Renal and Genitourinary","Dermatology and HEENT","Geriatrics, Prevention, Professional Practice, and Mixed Cases","Advanced Pharmacology and Medication Safety","Integrated Multisystem Cases","Population Health, Screening, and Prevention"];
 const expectedCmc = ["I. Cardiovascular Conditions","II. Non-Cardiovascular Conditions","III. Therapeutic Interventions","IV. Monitoring and Diagnostics"];
+const expectedPance = ["Cardiovascular System","Dermatologic System","Endocrine System","Eyes, Ears, Nose, and Throat","Gastrointestinal System/Nutrition","Genitourinary System","Hematologic System","Infectious Diseases","Musculoskeletal System","Neurologic System","Psychiatry/Behavioral Science","Pulmonary System","Renal System","Reproductive System","Professional Practice"];
 
 async function exposeLearnerForUnauthenticatedRegression(target) {
   await target.waitForFunction(() => {
@@ -39,8 +40,8 @@ async function waitForBankCount(expected) {
 async function subjectNames() {
   return page.locator("#categories .cat span").allTextContents();
 }
-async function verifySubjectNavigation(certification, expectedCount) {
-  await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
+async function verifySubjectNavigation(certification, expectedCount, previewDrafts=false) {
+  await page.goto(baseUrl + "/fnp.html?" + (previewDrafts ? "preview=drafts&" : "") + "certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
   assert.equal(await page.locator("#contentPlanTitle").count(), 0, certification + " has no legacy content-plan panel");
   assert.equal(await page.locator("#presetTests").count(), 0, certification + " has no inherited focused-test catalog");
@@ -81,8 +82,8 @@ async function verifySubjectNavigation(certification, expectedCount) {
   await page.evaluate(() => localStorage.clear()); // prevent the next certification smoke case from auto-restoring this test session
 }
 
-async function verifyQuickQuestion(certification, expectedCount) {
-  await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
+async function verifyQuickQuestion(certification, expectedCount, previewDrafts=false) {
+  await page.goto(baseUrl + "/fnp.html?" + (previewDrafts ? "preview=drafts&" : "") + "certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
   await page.locator('[data-mode="quick"]').click();
   await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
@@ -128,15 +129,34 @@ try {
   const barkleySubjects = await subjectNames();
   assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
 
+  // PANCE drafts are deliberately excluded from standard learner sessions.
+  await page.locator("#examSelect").selectOption("pance");
+  await waitForBankCount(0);
+  assert.deepEqual(await subjectNames(), expectedPance, "PANCE displays all 15 blueprint categories");
+  const releasePanceCounts = await page.locator("#categories .subject-progress").allTextContents();
+  assert.equal(releasePanceCounts.length, 15);
+  assert.ok(releasePanceCounts.every(value => value === "0/0"), "unapproved PANCE drafts are excluded from standard sessions");
+
   await verifySubjectNavigation("aanpcb-fnp-c", 1093);
   await verifySubjectNavigation("ancc-fnp-bc", 1093);
   await verifySubjectNavigation("cmc", 1030);
   await verifySubjectNavigation("barkley-prep", 553);
+  await verifySubjectNavigation("pance", 46, true);
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1093);
   await verifyQuickQuestion("ancc-fnp-bc", 1093);
   await verifyQuickQuestion("cmc", 1030);
   await verifyQuickQuestion("barkley-prep", 553);
+  await verifyQuickQuestion("pance", 46, true);
+
+  // PANCE mock sampling fails closed until 300 questions have PANCE-approved review status.
+  await page.evaluate(() => localStorage.clear());
+  await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=pance", { waitUntil: "domcontentloaded" });
+  await waitForBankCount(46);
+  await page.locator('[data-mode="mock"]').click();
+  await page.locator("#appNotice[role='alert']").waitFor({ state: "visible", timeout: 15000 });
+  assert.match(await page.locator("#appNotice").textContent(), /PANCE requires at least 300 eligible questions; 46 are currently eligible/);
+  assert.equal(await page.locator("#questionArea.active").count(), 0, "PANCE does not start an undersized mock exam");
 
 
   // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
