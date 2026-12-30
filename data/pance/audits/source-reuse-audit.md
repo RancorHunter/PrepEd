@@ -28,9 +28,9 @@ Any modified source item receives a new PANCE ID and a `rewritten` provenance re
 ## Current disposition
 
 - PANCE items reused unchanged: **0**
-- PANCE items rewritten from another bank: **13** (FNP-C `FNP-CV-0001` plus 12 additional FNP-C items adapted with new PANCE stems and classifications)
+- PANCE items rewritten from another bank: **18** (13 FNP-C, 5 AACN CMC) (FNP-C `FNP-CV-0001` plus 12 additional FNP-C items adapted with new PANCE stems and classifications)
 - Original PANCE questions in bank: **17**
-- PANCE items awaiting independent clinical sign-off: **30**
+- PANCE items awaiting independent clinical sign-off: **35**
 - PANCE-specific release approvals: **0**
 
 The initial source-bank inventory is not the completed item-level reuse audit. The initial set of 13 rewrites is based on FNP-C source items with APPROVED individual audit dispositions and references, whose source individual-audit disposition is APPROVED and whose 2025 AHA/ACC guideline reference is marked verified. The question was rewritten for PA-level decision-making, assigned a new PANCE ID, and explicitly remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
@@ -57,3 +57,17 @@ The following 13 FNP-C records have individual source audit disposition APPROVED
 | FNP-IMS-0001 | PANCE-ID-0005 | sepsis recognition and escalation | APPROVED | Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (2026) |
 
 These records are not eligible for standard PANCE sessions until independent PA-scope review is completed and the PANCE-specific status is explicitly advanced.
+
+## CMC-to-PANCE adaptation ledger
+
+Five cardiovascular clinical-decision items were selected from the individually audited CMC bank. The source audit marked each APPROVED and each source record is evidence_based_verified. The PANCE stems and distractor explanations were rewritten to remove nursing-role framing and assess PA-level diagnosis or intervention. This is not independent PANCE clinical approval.
+
+| Source CMC ID | New PANCE ID | Source topic | Source audit / evidence status | Evidence references |
+|---|---|---|---|---|
+| CMC-0001 | PANCE-CV-0003 | Acute coronary syndrome | APPROVED / evidence_based_verified | 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (2025) |
+| CMC-0003 | PANCE-CV-0004 | Cardiac tamponade | APPROVED / evidence_based_verified | 2025 ESC Guidelines for the Management of Myocarditis and Pericarditis (2025) |
+| CMC-0005 | PANCE-CV-0005 | Dysrhythmias | APPROVED / evidence_based_verified | 2025 AHA Guidelines for CPR and ECC (2025); 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation (2023) |
+| CMC-0007 | PANCE-CV-0006 | Aortic dissection | APPROVED / evidence_based_verified | 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease (2022) |
+| CMC-0008 | PANCE-CV-0007 | Cardiogenic shock | APPROVED / evidence_based_verified | 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (2025) |
+
+All five PANCE adaptations remain pending independent PA-scope review.
