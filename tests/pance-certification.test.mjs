@@ -1,0 +1,61 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { validatePanceQuestion, normalizePanceQuestion, loadPanceQuestionBank } from "../js/pance-question-adapter.js";
+import { CERTIFICATIONS, getCertification } from "../js/certification-registry.js";
+import { filterQuestions, examMapping } from "../js/question-engine.js";
+
+const sample={
+  schemaVersion:"1.0.0",questionId:"PANCE-CV-0001",
+  stem:"A 62-year-old presents with crushing chest pain and diaphoresis. ECG demonstrates ST-segment elevation in leads II, III, and aVF. Which action is the most appropriate immediate management?",
+  options:[{id:"A",text:"Activate emergency reperfusion pathway and obtain right-sided leads"},{id:"B",text:"Schedule outpatient exercise stress testing"},{id:"C",text:"Administer a beta blocker and discharge"},{id:"D",text:"Wait for serial troponin results before escalation"}],
+  correctOptionId:"A",
+  rationale:{correctAnswer:"The presentation is consistent with acute inferior STEMI and requires immediate reperfusion-system activation. Right-sided leads assess for right ventricular involvement and influence hemodynamic management.",distractors:[{optionId:"B",whyIncorrect:"Outpatient stress testing is inappropriate in an acute STEMI requiring emergency reperfusion assessment."},{optionId:"C",whyIncorrect:"Discharge is unsafe in an acute coronary occlusion; treatment and disposition require emergency care."},{optionId:"D",whyIncorrect:"Reperfusion decisions must not be delayed while waiting for serial biomarkers when diagnostic ECG criteria are present."}]},
+  clinicalPearl:"Do not delay STEMI reperfusion activation while waiting for cardiac biomarkers.",
+  references:[{title:"2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",organization:"ACC/AHA",year:2025,url:"https://doi.org/10.1016/j.jacc.2024.11.009"}],
+  taxonomy:{subjectId:"cardiovascular",subtopic:"ST-elevation myocardial infarction",difficulty:"moderate",pediatric:false,generalSurgery:false},
+  examMappings:{pance:{eligible:true,clinicalTask:"clinical-intervention"}},
+  reviewStatus:"evidence_reviewed_pending_independent_clinical_review",
+  provenance:{disposition:"original",reviewNotes:"Illustrative test fixture only; not learner-bank content."}
+};
+
+test("PANCE is a separate certification and has its own loader",()=>{
+  assert.ok(CERTIFICATIONS.pance);
+  assert.equal(getCertification("pance").bankFormat,"pance-native");
+  assert.equal(getCertification("pance").productId,"pance");
+  assert.equal(typeof getCertification("pance").loadQuestionBank,"function");
+});
+test("PANCE question validation enforces structure and clinical task mapping",()=>{
+  assert.equal(validatePanceQuestion(sample),sample);
+  const normalized=normalizePanceQuestion(sample);
+  assert.equal(normalized.certificationId,"pance");
+  assert.equal(normalized.examMappings.pance.contentDomain,"cardiovascular");
+  assert.equal(normalized.examMappings.pance.clinicalTask,"clinical-intervention");
+});
+test("PANCE Professional Practice is standalone, not mapped to a medical task",()=>{
+  const pp={...sample,questionId:"PANCE-PP-0001",taxonomy:{...sample.taxonomy,subjectId:"professional-practice"},examMappings:{pance:{eligible:true,clinicalTask:"professional-practice"}}};
+  assert.equal(validatePanceQuestion(pp),pp);
+  assert.throws(()=>validatePanceQuestion({...pp,examMappings:{pance:{eligible:true,clinicalTask:"most-likely-diagnosis"}}}),/standalone/);
+});
+test("PANCE rejects missing distractor explanations, pediatric/surgical tags, and provenance",()=>{
+  assert.throws(()=>validatePanceQuestion({...sample,rationale:{...sample.rationale,distractors:[]}}),/explain each incorrect/);
+  assert.throws(()=>validatePanceQuestion({...sample,taxonomy:{...sample.taxonomy,pediatric:undefined}}),/boolean tags/);
+  assert.throws(()=>validatePanceQuestion({...sample,provenance:{disposition:"reused"}}),/source provenance/);
+});
+test("PANCE progress filtering is isolated from other certifications",()=>{
+  const q=normalizePanceQuestion({...sample,reviewStatus:"independently_clinically_verified"});
+  assert.equal(filterQuestions([q],{examId:"pance",reviewStatuses:["independently_clinically_verified"]}).length,1);
+  assert.equal(filterQuestions([q],{examId:"cmc",reviewStatuses:["independently_clinically_verified"]}).length,0);
+  assert.equal(examMapping(q,"pance").eligible,true);
+});
+test("PANCE official blueprint allocations total 300 items in both dimensions",async()=>{
+  const blueprint=JSON.parse(await readFile(new URL("../data/pance/blueprint.json",import.meta.url),"utf8"));
+  assert.equal(blueprint.medicalContent.domains.reduce((s,x)=>s+x.examItems,0),300);
+  assert.equal(blueprint.clinicalTasks.domains.reduce((s,x)=>s+x.examItems,0),300);
+  assert.equal(blueprint.exam.blocks*blueprint.exam.itemsPerBlock,300);
+  assert.equal(blueprint.exam.blocks*blueprint.exam.minutesPerBlock,300);
+});
+test("PANCE loader can read its isolated empty bank without touching other certification banks",async()=>{
+  const loaded=await loadPanceQuestionBank({fetchImpl:async()=>({ok:true,json:async()=>[]})});
+  assert.deepEqual(loaded,[]);
+});
