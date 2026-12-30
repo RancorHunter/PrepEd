@@ -120,17 +120,20 @@ struct AccountView: View {
                         .textInputAutocapitalization(.never)
                         .autocorrectionDisabled()
                         .textContentType(.username)
+                        .accessibilityIdentifier("account.username")
                     #else
                     TextField("Username", text: $username)
                     #endif
                     SecureField("Password", text: $password)
                         #if os(iOS)
                         .textContentType(creatingAccount ? .newPassword : .password)
+                        .accessibilityIdentifier("account.password")
                         #endif
                     Button(creatingAccount ? "Create account" : "Sign in") {
                         Task { await submit() }
                     }
                     .accessibilityLabel(creatingAccount ? "Create account" : "Sign in to PrepEd")
+                    .accessibilityIdentifier("account.submit")
                     .disabled(account.isBusy || username.isEmpty || password.isEmpty)
                     if account.isBusy { ProgressView() }
                     Button(creatingAccount ? "Already have an account? Sign in" : "New to PrepEd? Create an account") {
