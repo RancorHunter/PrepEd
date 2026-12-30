@@ -1,11 +1,11 @@
 # PANCE reference inventory and currency audit
 
-Audit date: 2026-12-30. Complete metadata inventory for 36 current draft questions (37 reference instances). This is **not** a completed URL, source-passage, or currentness verification.
+Audit date: 2026-12-30. Complete metadata inventory for 46 current draft questions (49 reference instances). This is **not** a completed URL, source-passage, or currentness verification.
 
-- Draft questions: 36
-- Reference instances: 37
-- References dated 2022 or later: 32
-- References dated before 2022: 5
+- Draft questions: 46
+- Reference instances: 49
+- References dated 2022 or later: 42
+- References dated before 2022: 7
 - Missing title, organization, year, or URL: 0
 
 ## Complete question-to-reference inventory
@@ -49,6 +49,18 @@ Audit date: 2026-12-30. Complete metadata inventory for 36 current draft questio
 | PANCE-CV-0006 | American College of Cardiology / American Heart Association | 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease | 2022 | https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106 |
 | PANCE-CV-0007 | American College of Cardiology / American Heart Association and partner societies | 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes | 2025 | https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009 |
 | PANCE-ID-0006 | Centers for Disease Control and Prevention | Child and Adolescent Immunization Schedule Notes: Human Papillomavirus Vaccination | 2025 | https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html |
+| PANCE-EENT-0002 | Agency for Healthcare Research and Quality | Acute Otitis Media – Clinician Guide | 2026 | https://www.ahrq.gov/sites/default/files/wysiwyg/antibiotic-use/telemedicine/otitis-media-children-clinician-guide.pdf |
+| PANCE-EENT-0002 | AAP | The Diagnosis and Management of Acute Otitis Media | 2013 | https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis |
+| PANCE-GU-0002 | AUA | Microhematuria: AUA/SUFU Guideline | 2025 | https://www.auanet.org/guidelines-and-quality/guidelines/microhematuria |
+| PANCE-GU-0003 | AUA | Kidney Stones: Diagnosis and Management | 2025 | https://www.auanet.org/guidelines-and-quality/guidelines/kidney-stones |
+| PANCE-NEURO-0004 | AAFP | Evaluation After a First Seizure in Adults | 2022 | https://www.aafp.org/pubs/afp/issues/2022/0500/p507.html |
+| PANCE-PSY-0002 | APA | Practice Guideline for the Treatment of Patients With Bipolar Disorder | 2024 | https://psychiatryonline.org/guidelines |
+| PANCE-REPRO-0002 | ACOG | Gestational Hypertension and Preeclampsia | 2020 | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia |
+| PANCE-REPRO-0002 | American College of Obstetricians and Gynecologists | Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin No. 222 (2025 Interim Update) | 2025 | https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia |
+| PANCE-REPRO-0003 | CDC | U.S. Medical Eligibility Criteria for Contraceptive Use | 2024 | https://www.cdc.gov/contraception/hcp/usmec/index.html |
+| PANCE-ENDO-0004 | American Academy of Pediatrics | Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity | 2023 | https://doi.org/10.1542/peds.2022-060640 |
+| PANCE-ID-0007 | Centers for Disease Control and Prevention | Child and Adolescent Immunization Schedule Notes: Meningococcal Vaccination | 2025 | https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html |
+| PANCE-REPRO-0004 | American Society for Reproductive Medicine | Recommendations From the 2023 International Evidence-Based Guideline for the Assessment and Management of Polycystic Ovary Syndrome | 2023 | https://www.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polycystic-ovary-syndrome-2023/ |
 
 ## Currency review priorities
 
@@ -60,4 +72,4 @@ Audit date: 2026-12-30. Complete metadata inventory for 36 current draft questio
 
 ## Current disposition
 
-No reference is marked PANCE-verified solely because it appears in this inventory. All 36 questions remain pending independent clinical review, and no question is approved for standard learner sessions.
+No reference is marked PANCE-verified solely because it appears in this inventory. All 46 questions remain pending independent clinical review, and no question is approved for standard learner sessions.
