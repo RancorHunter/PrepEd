@@ -11,9 +11,9 @@ enum StudyAttemptMerger {
         for (priority, attempt) in local.map({ (0, $0) }) + remote.map({ (1, $0) }) {
             let key: String
             if let sessionID = attempt.sessionID, !sessionID.isEmpty {
-                key = "session|\\(sessionID)|\\(attempt.questionId)"
+                key = "session|\(sessionID)|\(attempt.questionId)"
             } else {
-                key = "legacy|\\(attempt.questionId)|\\(attempt.attemptedAt)|\\(attempt.selectedOptionId ?? "")"
+                key = "legacy|\(attempt.questionId)|\(attempt.attemptedAt)|\(attempt.selectedOptionId ?? "")"
             }
             if let existing = merged[key] {
                 if attempt.attemptedAt > existing.attempt.attemptedAt
@@ -24,7 +24,7 @@ enum StudyAttemptMerger {
                 merged[key] = (attempt, priority)
             }
         }
-        return merged.values.map(\\.attempt).sorted {
+        return merged.values.map(\.attempt).sorted {
             if $0.attemptedAt == $1.attemptedAt {
                 return ($0.sessionID ?? "") < ($1.sessionID ?? "")
             }
