@@ -1,0 +1,1763 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 1,
+  "batchSize": 50,
+  "questionIdRange": [
+    "PANCE-0001",
+    "PANCE-0050"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "draft_pending_evidence_audit_and_independent_clinician_review",
+  "questions": [
+    {
+      "id": "PANCE-0001",
+      "domain": "Cardiovascular",
+      "subcategory": "ACS—initial evaluation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 58-year-old has 40 minutes of crushing chest pressure and diaphoresis. Which test should be obtained and interpreted first?",
+      "options": {
+        "A": "12-lead ECG within 10 minutes",
+        "B": "Serial troponin before ECG",
+        "C": "Outpatient stress test",
+        "D": "Chest CT before ECG"
+      },
+      "correctAnswer": "A",
+      "rationale": "Immediate ECG identifies STEMI and guides reperfusion; obtain high-sensitivity troponin promptly as well.",
+      "distractorRationales": {
+        "B": "Serial troponin before ECG is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Outpatient stress test is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Chest CT before ECG is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "In suspected ACS, ECG should be acquired and interpreted within 10 minutes.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0002",
+      "domain": "Cardiovascular",
+      "subcategory": "ACS—antiplatelet therapy",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with confirmed ACS has no aspirin allergy or active bleeding. Which immediate medication is indicated?",
+      "options": {
+        "A": "Chewable aspirin",
+        "B": "Warfarin",
+        "C": "Rivaroxaban alone",
+        "D": "Routine aspirin omission"
+      },
+      "correctAnswer": "A",
+      "rationale": "Aspirin is foundational acute antiplatelet therapy in ACS unless contraindicated; further antiplatelet strategy depends on presentation and intervention.",
+      "distractorRationales": {
+        "B": "Warfarin is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Rivaroxaban alone is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Routine aspirin omission is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Do not delay aspirin in ACS when no contraindication exists.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0003",
+      "domain": "Cardiovascular",
+      "subcategory": "Acute decompensated HFrEF",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with HFrEF has severe dyspnea, hypoxemia, crackles, elevated JVP, and BP 168/94. Which treatment addresses congestion?",
+      "options": {
+        "A": "IV loop diuretic with respiratory support as needed",
+        "B": "Rapid IV fluid bolus",
+        "C": "Stop diuretics and observe",
+        "D": "Immediate beta-blocker escalation"
+      },
+      "correctAnswer": "A",
+      "rationale": "IV loop diuresis treats volume overload; oxygen or noninvasive ventilation is added based on respiratory status.",
+      "distractorRationales": {
+        "B": "Rapid IV fluid bolus is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Stop diuretics and observe is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Immediate beta-blocker escalation is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Treat congestion while assessing perfusion and precipitating causes.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0004",
+      "domain": "Cardiovascular",
+      "subcategory": "Unstable atrial fibrillation",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with AF has BP 76/44, chest discomfort, and altered mentation. What is the immediate intervention?",
+      "options": {
+        "A": "Synchronized electrical cardioversion",
+        "B": "Oral beta blocker and discharge",
+        "C": "Wait for spontaneous conversion",
+        "D": "Elective outpatient ablation"
+      },
+      "correctAnswer": "A",
+      "rationale": "Hemodynamic instability attributable to AF requires immediate synchronized cardioversion.",
+      "distractorRationales": {
+        "B": "Oral beta blocker and discharge is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Wait for spontaneous conversion is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Elective outpatient ablation is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Unstable tachyarrhythmia with a pulse requires synchronized cardioversion.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0005",
+      "domain": "Cardiovascular",
+      "subcategory": "Pheochromocytoma",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 29-year-old has resistant hypertension, episodic headache, palpitations, diaphoresis, and pallor. What diagnosis is most likely?",
+      "options": {
+        "A": "Pheochromocytoma",
+        "B": "Essential hypertension",
+        "C": "Primary hyperaldosteronism",
+        "D": "Coarctation of the aorta"
+      },
+      "correctAnswer": "A",
+      "rationale": "Paroxysmal adrenergic spells with hypertension suggest pheochromocytoma; evaluate with plasma free or urinary fractionated metanephrines.",
+      "distractorRationales": {
+        "B": "Essential hypertension is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Primary hyperaldosteronism is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Coarctation of the aorta is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Avoid isolated beta blockade before alpha blockade when treating pheochromocytoma.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0006",
+      "domain": "Pulmonary",
+      "subcategory": "Asthma controller",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 24-year-old has recurrent asthma symptoms and uses albuterol alone. Which treatment principle is appropriate?",
+      "options": {
+        "A": "Use an inhaled corticosteroid-containing regimen",
+        "B": "Continue SABA-only indefinitely",
+        "C": "Chronic oral prednisone first-line",
+        "D": "LABA monotherapy"
+      },
+      "correctAnswer": "A",
+      "rationale": "GINA recommends ICS-containing treatment; SABA-only treatment leaves airway inflammation untreated and increases exacerbation risk.",
+      "distractorRationales": {
+        "B": "Continue SABA-only indefinitely is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Chronic oral prednisone first-line is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "LABA monotherapy is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Asthma treatment should include inhaled corticosteroid exposure.",
+      "references": [
+        {
+          "organization": "GINA",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0007",
+      "domain": "Pulmonary",
+      "subcategory": "COPD exacerbation",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A COPD patient has increased dyspnea, sputum volume, and purulence without pneumonia. Which treatment is appropriate?",
+      "options": {
+        "A": "Short-acting bronchodilators, systemic corticosteroid, and indicated antibiotics",
+        "B": "Antibiotics are never indicated",
+        "C": "ICS alone",
+        "D": "Long-term oxygen for every exacerbation"
+      },
+      "correctAnswer": "A",
+      "rationale": "Bronchodilators and a short systemic steroid course are standard; antibiotics are appropriate with purulent sputum plus other cardinal symptoms or ventilatory support need.",
+      "distractorRationales": {
+        "B": "Antibiotics are never indicated is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "ICS alone is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Long-term oxygen for every exacerbation is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Assess gas exchange and severity; use antibiotics selectively.",
+      "references": [
+        {
+          "organization": "GINA",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0008",
+      "domain": "Pulmonary",
+      "subcategory": "Pulmonary embolism",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has pleuritic pain, tachycardia, unilateral leg swelling, and high clinical probability of PE. Renal function is normal. Which test?",
+      "options": {
+        "A": "CT pulmonary angiography",
+        "B": "D-dimer alone to exclude PE",
+        "C": "Spirometry",
+        "D": "Exercise stress test"
+      },
+      "correctAnswer": "A",
+      "rationale": "With high pretest probability, proceed to definitive imaging rather than relying on D-dimer to exclude PE.",
+      "distractorRationales": {
+        "B": "D-dimer alone to exclude PE is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Spirometry is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Exercise stress test is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Use validated pretest probability to choose D-dimer versus imaging.",
+      "references": [
+        {
+          "organization": "GINA",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0009",
+      "domain": "Pulmonary",
+      "subcategory": "Severe community-acquired pneumonia",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An older adult with pneumonia has confusion, RR 32, BP 86/54, and lobar infiltrate. What is the best disposition?",
+      "options": {
+        "A": "Urgent hospital admission and sepsis assessment",
+        "B": "Outpatient oral therapy",
+        "C": "Wait for sputum culture before treatment",
+        "D": "Treat as uncomplicated bronchitis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Hypotension, tachypnea, and confusion indicate severe illness and possible sepsis requiring inpatient management and prompt therapy.",
+      "distractorRationales": {
+        "B": "Outpatient oral therapy is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Wait for sputum culture before treatment is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Treat as uncomplicated bronchitis is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Clinical instability overrides a reassuring score.",
+      "references": [
+        {
+          "organization": "GINA",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0010",
+      "domain": "Pulmonary",
+      "subcategory": "Tension pneumothorax",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "After trauma, a patient develops severe distress, hypotension, unilateral absent breath sounds, and neck-vein distention. What is the immediate action?",
+      "options": {
+        "A": "Immediate pleural decompression followed by chest tube",
+        "B": "Wait for chest radiograph",
+        "C": "Give diuretics",
+        "D": "Bronchoscopy first"
+      },
+      "correctAnswer": "A",
+      "rationale": "Tension pneumothorax is a clinical diagnosis; decompress immediately without waiting for imaging.",
+      "distractorRationales": {
+        "B": "Wait for chest radiograph is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Give diuretics is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Bronchoscopy first is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Do not wait for imaging when tension physiology is present.",
+      "references": [
+        {
+          "organization": "GINA",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0011",
+      "domain": "GI/nutrition",
+      "subcategory": "Acute pancreatitis diagnosis",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has severe epigastric pain radiating to the back and lipase five times the upper limit of normal. What is most likely?",
+      "options": {
+        "A": "Acute pancreatitis",
+        "B": "Peptic ulcer disease",
+        "C": "Acute cholecystitis",
+        "D": "Irritable bowel syndrome"
+      },
+      "correctAnswer": "A",
+      "rationale": "Typical pain plus lipase greater than three times the upper limit meets two diagnostic criteria for acute pancreatitis.",
+      "distractorRationales": {
+        "B": "Peptic ulcer disease is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Acute cholecystitis is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Irritable bowel syndrome is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Two of three criteria establish diagnosis: characteristic pain, enzymes ≥3× ULN, or imaging.",
+      "references": [
+        {
+          "organization": "ACG",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Acute Pancreatitis",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0012",
+      "domain": "GI/nutrition",
+      "subcategory": "Mild acute pancreatitis management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A stable patient with mild pancreatitis can tolerate oral intake. Which management is preferred?",
+      "options": {
+        "A": "Early oral feeding as tolerated and goal-directed isotonic fluids",
+        "B": "NPO until lipase normalizes",
+        "C": "Prophylactic broad-spectrum antibiotics",
+        "D": "Urgent ERCP for every patient"
+      },
+      "correctAnswer": "A",
+      "rationale": "Early feeding is preferred in mild pancreatitis; fluids should be individualized and reassessed to avoid overload.",
+      "distractorRationales": {
+        "B": "NPO until lipase normalizes is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Prophylactic broad-spectrum antibiotics is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Urgent ERCP for every patient is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Do not prolong fasting solely to normalize lipase.",
+      "references": [
+        {
+          "organization": "ACG",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Acute Pancreatitis",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0013",
+      "domain": "GI/nutrition",
+      "subcategory": "Upper GI hemorrhage",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with hematemesis is tachycardic, hypotensive, and cool. What is the first priority?",
+      "options": {
+        "A": "Airway/hemodynamic assessment, large-bore IV access, and resuscitation",
+        "B": "Immediate outpatient endoscopy",
+        "C": "Oral iron",
+        "D": "NSAIDs for pain"
+      },
+      "correctAnswer": "A",
+      "rationale": "Stabilization precedes diagnostic endoscopy; establish access, type and cross, and resuscitate appropriately.",
+      "distractorRationales": {
+        "B": "Immediate outpatient endoscopy is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Oral iron is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "NSAIDs for pain is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "In GI hemorrhage, stabilize before endoscopy.",
+      "references": [
+        {
+          "organization": "ACG",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Acute Pancreatitis",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0014",
+      "domain": "GI/nutrition",
+      "subcategory": "Appendicitis",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A young adult has periumbilical pain migrating to the RLQ, anorexia, fever, and focal tenderness. What is most likely?",
+      "options": {
+        "A": "Acute appendicitis",
+        "B": "Diverticulitis",
+        "C": "Pancreatitis",
+        "D": "Biliary colic"
+      },
+      "correctAnswer": "A",
+      "rationale": "Migration to RLQ with anorexia, fever, and focal tenderness is classic for appendicitis.",
+      "distractorRationales": {
+        "B": "Diverticulitis is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Pancreatitis is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Biliary colic is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Consider pregnancy testing and appropriate imaging in patients with pregnancy potential.",
+      "references": [
+        {
+          "organization": "ACG",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Acute Pancreatitis",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0015",
+      "domain": "GI/nutrition",
+      "subcategory": "Celiac disease testing",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with chronic diarrhea and iron-deficiency anemia continues eating gluten. Which initial serology is preferred?",
+      "options": {
+        "A": "IgA tissue transglutaminase with total IgA",
+        "B": "Stool culture alone",
+        "C": "Serum amylase",
+        "D": "Anti-mitochondrial antibody"
+      },
+      "correctAnswer": "A",
+      "rationale": "IgA anti-tTG is preferred screening; total IgA detects deficiency that may cause a false-negative result.",
+      "distractorRationales": {
+        "B": "Stool culture alone is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Serum amylase is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Anti-mitochondrial antibody is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Do not begin a gluten-free diet before diagnostic testing.",
+      "references": [
+        {
+          "organization": "ACG",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Acute Pancreatitis",
+          "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0016",
+      "domain": "Musculoskeletal",
+      "subcategory": "Acute gout flare",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with known gout has acute podagra and adequate renal function without GI contraindications. Which is appropriate?",
+      "options": {
+        "A": "NSAID therapy",
+        "B": "Allopurinol as sole acute analgesic",
+        "C": "Probenecid for immediate relief",
+        "D": "Routine antibiotics"
+      },
+      "correctAnswer": "A",
+      "rationale": "NSAIDs, colchicine, or glucocorticoids are acute flare options selected by comorbidity; urate-lowering therapy is a separate long-term strategy.",
+      "distractorRationales": {
+        "B": "Allopurinol as sole acute analgesic is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Probenecid for immediate relief is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Routine antibiotics is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Choose flare therapy based on renal function, anticoagulation, and GI risk.",
+      "references": [
+        {
+          "organization": "ACR",
+          "publicationDate": "2022",
+          "title": "Guideline for the Management of Gout",
+          "url": "https://rheumatology.org/gout-guideline"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0017",
+      "domain": "Musculoskeletal",
+      "subcategory": "Septic arthritis",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A febrile patient has an acutely swollen, exquisitely painful knee and limited passive ROM. Which diagnostic procedure is essential?",
+      "options": {
+        "A": "Urgent arthrocentesis for cell count, Gram stain, and culture",
+        "B": "Serum uric acid alone",
+        "C": "MRI before aspiration in all cases",
+        "D": "Physical therapy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Synovial fluid analysis is essential; obtain cultures before antibiotics when this does not delay urgent treatment.",
+      "distractorRationales": {
+        "B": "Serum uric acid alone is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "MRI before aspiration in all cases is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Physical therapy is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "A hot joint must be evaluated for septic arthritis even if gout is suspected.",
+      "references": [
+        {
+          "organization": "ACR",
+          "publicationDate": "2022",
+          "title": "Guideline for the Management of Gout",
+          "url": "https://rheumatology.org/gout-guideline"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0018",
+      "domain": "Musculoskeletal",
+      "subcategory": "Knee osteoarthritis",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An older adult with knee OA and obesity asks for first-line long-term management. Which intervention is foundational?",
+      "options": {
+        "A": "Exercise, strengthening, and weight reduction",
+        "B": "Long-term systemic steroids",
+        "C": "Routine opioids",
+        "D": "Prolonged immobilization"
+      },
+      "correctAnswer": "A",
+      "rationale": "Exercise and weight loss improve pain and function and are foundational OA care.",
+      "distractorRationales": {
+        "B": "Long-term systemic steroids is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Routine opioids is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Prolonged immobilization is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Core OA treatment includes exercise, self-management, and weight reduction when appropriate.",
+      "references": [
+        {
+          "organization": "ACR",
+          "publicationDate": "2022",
+          "title": "Guideline for the Management of Gout",
+          "url": "https://rheumatology.org/gout-guideline"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0019",
+      "domain": "Musculoskeletal",
+      "subcategory": "Acute compartment syndrome",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "After tibial fracture, a patient has escalating pain despite opioids and pain with passive toe stretch; pulses remain palpable. What is likely?",
+      "options": {
+        "A": "Acute compartment syndrome",
+        "B": "DVT",
+        "C": "Cellulitis",
+        "D": "Uncomplicated strain"
+      },
+      "correctAnswer": "A",
+      "rationale": "Pain out of proportion and pain with passive stretch are early warning signs; palpable pulses do not exclude compartment syndrome.",
+      "distractorRationales": {
+        "B": "DVT is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Cellulitis is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Uncomplicated strain is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Do not wait for pulselessness; obtain urgent surgical evaluation.",
+      "references": [
+        {
+          "organization": "ACR",
+          "publicationDate": "2022",
+          "title": "Guideline for the Management of Gout",
+          "url": "https://rheumatology.org/gout-guideline"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0020",
+      "domain": "Musculoskeletal",
+      "subcategory": "Cauda equina syndrome",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with back pain develops saddle anesthesia, urinary retention, and bilateral leg weakness. What is next?",
+      "options": {
+        "A": "Emergency MRI and immediate surgical consultation",
+        "B": "Routine physical therapy",
+        "C": "NSAIDs and 6-week follow-up",
+        "D": "Plain radiographs only"
+      },
+      "correctAnswer": "A",
+      "rationale": "These red flags indicate cauda equina syndrome requiring emergent MRI and decompression evaluation.",
+      "distractorRationales": {
+        "B": "Routine physical therapy is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "NSAIDs and 6-week follow-up is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Plain radiographs only is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "New bladder dysfunction or saddle anesthesia with back pain is an emergency.",
+      "references": [
+        {
+          "organization": "ACR",
+          "publicationDate": "2022",
+          "title": "Guideline for the Management of Gout",
+          "url": "https://rheumatology.org/gout-guideline"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0021",
+      "domain": "Infectious diseases",
+      "subcategory": "GAS pharyngitis in child",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 9-year-old has fever, exudative tonsils, tender anterior nodes, and no cough. RADT is negative. What next?",
+      "options": {
+        "A": "Throat culture confirmation",
+        "B": "Empiric antibiotics without testing",
+        "C": "Heterophile antibody test",
+        "D": "No further testing"
+      },
+      "correctAnswer": "A",
+      "rationale": "In symptomatic children aged 3 years or older, a negative rapid antigen test generally needs backup throat culture.",
+      "distractorRationales": {
+        "B": "Empiric antibiotics without testing is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Heterophile antibody test is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "No further testing is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "A negative rapid antigen test in children generally requires culture confirmation.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "Current online guidance",
+          "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0022",
+      "domain": "Infectious diseases",
+      "subcategory": "Influenza in high-risk adult",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An older adult with chronic lung disease tests positive for influenza 36 hours after symptom onset. What is appropriate?",
+      "options": {
+        "A": "Start antiviral treatment promptly",
+        "B": "Withhold because symptoms began over 24 hours ago",
+        "C": "Routine antibiotics",
+        "D": "Aspirin for fever"
+      },
+      "correctAnswer": "A",
+      "rationale": "High-risk patients should receive antiviral treatment promptly; do not withhold solely because presentation is beyond 48 hours in severe/high-risk illness.",
+      "distractorRationales": {
+        "B": "Withhold because symptoms began over 24 hours ago is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Routine antibiotics is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Aspirin for fever is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Treat high-risk influenza promptly even with later presentation.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "Current online guidance",
+          "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0023",
+      "domain": "Infectious diseases",
+      "subcategory": "Nonpurulent cellulitis",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A healthy adult has uncomplicated nonpurulent cellulitis without abscess or MRSA risk. Which oral empiric agent is reasonable?",
+      "options": {
+        "A": "Cephalexin",
+        "B": "TMP-SMX mandatory for every case",
+        "C": "Fluconazole",
+        "D": "Acyclovir"
+      },
+      "correctAnswer": "A",
+      "rationale": "Nonpurulent cellulitis is commonly streptococcal; a beta-lactam such as cephalexin is appropriate.",
+      "distractorRationales": {
+        "B": "TMP-SMX mandatory for every case is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Fluconazole is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Acyclovir is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Differentiate nonpurulent cellulitis from purulent abscess when selecting coverage.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "Current online guidance",
+          "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0024",
+      "domain": "Infectious diseases",
+      "subcategory": "HIV screening",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An asymptomatic 26-year-old has never had HIV testing. What should be offered?",
+      "options": {
+        "A": "Routine HIV screening",
+        "B": "Test only if symptoms develop",
+        "C": "Screen only after age 65",
+        "D": "CD4 count as screening test"
+      },
+      "correctAnswer": "A",
+      "rationale": "USPSTF recommends screening adolescents and adults aged 15–65, with testing outside this range when risk is increased.",
+      "distractorRationales": {
+        "B": "Test only if symptoms develop is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Screen only after age 65 is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "CD4 count as screening test is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Routine screening detects asymptomatic infection and enables treatment and prevention.",
+      "references": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "Continuously updated",
+          "title": "A and B Recommendations",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0025",
+      "domain": "Infectious diseases",
+      "subcategory": "Suspected meningococcal disease",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A college student has fever, headache, neck stiffness, petechiae, and hypotension. What is the immediate approach?",
+      "options": {
+        "A": "Droplet precautions and urgent empiric IV antibiotics",
+        "B": "Wait for LP before antibiotics despite shock",
+        "C": "Outpatient oral antibiotics",
+        "D": "Corticosteroids alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "Suspected invasive meningococcal disease with shock requires urgent antimicrobial therapy; do not delay for LP in an unstable patient.",
+      "distractorRationales": {
+        "B": "Wait for LP before antibiotics despite shock is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Outpatient oral antibiotics is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Corticosteroids alone is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Obtain cultures first only when doing so does not delay treatment.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "Current online guidance",
+          "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0026",
+      "domain": "Neurologic",
+      "subcategory": "Acute stroke imaging",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient develops sudden aphasia and unilateral weakness 45 minutes ago. What is the initial brain imaging?",
+      "options": {
+        "A": "Noncontrast head CT",
+        "B": "MRI with contrast first",
+        "C": "Carotid ultrasound",
+        "D": "Lumbar puncture"
+      },
+      "correctAnswer": "A",
+      "rationale": "Noncontrast CT rapidly excludes intracranial hemorrhage and is the initial imaging in suspected acute stroke.",
+      "distractorRationales": {
+        "B": "MRI with contrast first is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Carotid ultrasound is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Lumbar puncture is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Record last-known-well time and activate the stroke pathway immediately.",
+      "references": [
+        {
+          "organization": "AHA/ASA",
+          "publicationDate": "2019; update check required",
+          "title": "Guidelines for Early Management of Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000211"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0027",
+      "domain": "Neurologic",
+      "subcategory": "Subarachnoid hemorrhage",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient develops an abrupt maximal-at-onset worst-ever headache with vomiting and neck stiffness. What must be urgently excluded?",
+      "options": {
+        "A": "Subarachnoid hemorrhage",
+        "B": "Tension headache",
+        "C": "Medication-overuse headache",
+        "D": "Trigeminal neuralgia"
+      },
+      "correctAnswer": "A",
+      "rationale": "Thunderclap headache with meningeal symptoms is concerning for SAH and requires emergency evaluation.",
+      "distractorRationales": {
+        "B": "Tension headache is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Medication-overuse headache is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Trigeminal neuralgia is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "A normal neurologic examination does not exclude SAH.",
+      "references": [
+        {
+          "organization": "AHA/ASA",
+          "publicationDate": "2019; update check required",
+          "title": "Guidelines for Early Management of Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000211"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0028",
+      "domain": "Neurologic",
+      "subcategory": "Acute migraine therapy",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with episodic moderate-to-severe migraine has no vascular disease or pregnancy. Which acute treatment is appropriate?",
+      "options": {
+        "A": "A triptan such as sumatriptan",
+        "B": "Daily opioid therapy",
+        "C": "Topiramate as the only acute abortive",
+        "D": "Antibiotics"
+      },
+      "correctAnswer": "A",
+      "rationale": "Triptans are effective acute migraine-specific treatment in appropriate patients.",
+      "distractorRationales": {
+        "B": "Daily opioid therapy is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Topiramate as the only acute abortive is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Antibiotics is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Avoid triptans in significant ischemic vascular disease or uncontrolled hypertension.",
+      "references": [
+        {
+          "organization": "AHA/ASA",
+          "publicationDate": "2019; update check required",
+          "title": "Guidelines for Early Management of Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000211"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0029",
+      "domain": "Neurologic",
+      "subcategory": "Parkinson disease",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An older adult has asymmetric resting tremor, bradykinesia, cogwheel rigidity, and reduced arm swing. What is likely?",
+      "options": {
+        "A": "Parkinson disease",
+        "B": "Essential tremor",
+        "C": "Huntington disease",
+        "D": "Myasthenia gravis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Bradykinesia with resting tremor/rigidity and asymmetric onset supports Parkinson disease.",
+      "distractorRationales": {
+        "B": "Essential tremor is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Huntington disease is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Myasthenia gravis is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Bradykinesia is required for the clinical diagnosis of parkinsonism.",
+      "references": [
+        {
+          "organization": "AHA/ASA",
+          "publicationDate": "2019; update check required",
+          "title": "Guidelines for Early Management of Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000211"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0030",
+      "domain": "Neurologic",
+      "subcategory": "Simple febrile seizure",
+      "clinicalTask": "clinical_intervention",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A healthy 20-month-old has a generalized 3-minute seizure with fever, then returns to baseline. No focal findings or meningismus. What is appropriate?",
+      "options": {
+        "A": "Evaluate fever source and reassure; no routine EEG or neuroimaging",
+        "B": "Chronic antiseizure medication",
+        "C": "Emergent MRI for every case",
+        "D": "Diagnose epilepsy"
+      },
+      "correctAnswer": "A",
+      "rationale": "A simple febrile seizure is generalized, brief, and occurs once in 24 hours in a neurologically healthy child aged 6–60 months; routine EEG/imaging and chronic medication are not indicated.",
+      "distractorRationales": {
+        "B": "Chronic antiseizure medication is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Emergent MRI for every case is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Diagnose epilepsy is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Assess for meningitis or complex features; simple febrile seizures usually have an excellent prognosis.",
+      "references": [
+        {
+          "organization": "AAP",
+          "publicationDate": "2013; current status check required",
+          "title": "Diagnosis and Management of Acute Otitis Media",
+          "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0031",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Major depressive disorder",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has 6 weeks of depressed mood, anhedonia, insomnia, guilt, poor concentration, and functional impairment, with no mania. What is likely?",
+      "options": {
+        "A": "Major depressive disorder",
+        "B": "Bipolar I disorder",
+        "C": "Adjustment disorder with brief symptoms",
+        "D": "Schizophrenia"
+      },
+      "correctAnswer": "A",
+      "rationale": "At least five depressive symptoms including depressed mood or anhedonia for at least 2 weeks with impairment support MDD after excluding mania and other causes.",
+      "distractorRationales": {
+        "B": "Bipolar I disorder is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Adjustment disorder with brief symptoms is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Schizophrenia is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Assess suicide risk and screen for past mania before antidepressant monotherapy.",
+      "references": [
+        {
+          "organization": "VA/DoD",
+          "publicationDate": "2022",
+          "title": "Clinical Practice Guideline for Major Depressive Disorder",
+          "url": "https://www.healthquality.va.gov/guidelines/MH/mdd/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0032",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "High acute suicide risk",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A depressed patient reports a specific suicide plan, intent, and access to the means. What is safest?",
+      "options": {
+        "A": "Immediate emergency psychiatric evaluation and continuous safety precautions",
+        "B": "Routine follow-up in a month",
+        "C": "Crisis card and leave patient alone",
+        "D": "SSRI and discharge without safety plan"
+      },
+      "correctAnswer": "A",
+      "rationale": "Plan, intent, and access indicate high acute risk requiring immediate evaluation and a supervised safe setting.",
+      "distractorRationales": {
+        "B": "Routine follow-up in a month is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Crisis card and leave patient alone is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "SSRI and discharge without safety plan is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Do not leave a high-risk patient alone; address access to lethal means.",
+      "references": [
+        {
+          "organization": "VA/DoD",
+          "publicationDate": "2022",
+          "title": "Clinical Practice Guideline for Major Depressive Disorder",
+          "url": "https://www.healthquality.va.gov/guidelines/MH/mdd/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0033",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Manic episode",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has 8 days of elevated mood, decreased need for sleep, pressured speech, grandiosity, and risky spending with marked impairment. What is likely?",
+      "options": {
+        "A": "Manic episode of bipolar I disorder",
+        "B": "Hypomania",
+        "C": "Persistent depressive disorder",
+        "D": "Generalized anxiety disorder"
+      },
+      "correctAnswer": "A",
+      "rationale": "A manic episode lasts at least 1 week (or any duration if hospitalization is required), causes marked impairment, and establishes bipolar I disorder.",
+      "distractorRationales": {
+        "B": "Hypomania is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Persistent depressive disorder is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Generalized anxiety disorder is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Screen for mania before prescribing antidepressant monotherapy.",
+      "references": [
+        {
+          "organization": "VA/DoD",
+          "publicationDate": "2022",
+          "title": "Clinical Practice Guideline for Major Depressive Disorder",
+          "url": "https://www.healthquality.va.gov/guidelines/MH/mdd/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0034",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Panic attack",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has recurrent abrupt episodes of intense fear with palpitations, dyspnea, trembling, and fear of dying, peaking within minutes. Medical causes are assessed. What is likely?",
+      "options": {
+        "A": "Panic attacks",
+        "B": "Delirium",
+        "C": "Obsessive-compulsive disorder",
+        "D": "Somatic symptom disorder"
+      },
+      "correctAnswer": "A",
+      "rationale": "Abrupt surges of fear with autonomic symptoms peaking within minutes are panic attacks; panic disorder also requires persistent concern or maladaptive behavior.",
+      "distractorRationales": {
+        "B": "Delirium is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Obsessive-compulsive disorder is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Somatic symptom disorder is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Exclude cardiopulmonary, endocrine, and substance causes when indicated.",
+      "references": [
+        {
+          "organization": "VA/DoD",
+          "publicationDate": "2022",
+          "title": "Clinical Practice Guideline for Major Depressive Disorder",
+          "url": "https://www.healthquality.va.gov/guidelines/MH/mdd/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0035",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Severe alcohol withdrawal",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A heavy daily drinker stopped 2 days ago and has tremor, diaphoresis, tachycardia, agitation, and hallucinations. First-line treatment?",
+      "options": {
+        "A": "Benzodiazepines with monitored supportive care",
+        "B": "Haloperidol monotherapy",
+        "C": "Disulfiram immediately",
+        "D": "Unmonitored outpatient detox"
+      },
+      "correctAnswer": "A",
+      "rationale": "Benzodiazepines treat withdrawal and prevent seizures/delirium tremens; severe symptoms require monitored care and supportive management.",
+      "distractorRationales": {
+        "B": "Haloperidol monotherapy is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Disulfiram immediately is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Unmonitored outpatient detox is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Give thiamine when deficiency risk exists; do not delay emergency withdrawal care.",
+      "references": [
+        {
+          "organization": "VA/DoD",
+          "publicationDate": "2022",
+          "title": "Clinical Practice Guideline for Major Depressive Disorder",
+          "url": "https://www.healthquality.va.gov/guidelines/MH/mdd/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0036",
+      "domain": "Renal",
+      "subcategory": "Prerenal acute kidney injury",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An older adult with vomiting has BUN 48, creatinine 2.0 from 0.9, concentrated urine, and FENa 0.4%. Most likely cause?",
+      "options": {
+        "A": "Prerenal azotemia from volume depletion",
+        "B": "Acute tubular necrosis",
+        "C": "Postrenal obstruction",
+        "D": "Glomerulonephritis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Volume depletion with concentrated urine and low FENa supports prerenal AKI, though indices have limitations in diuretic use and other settings.",
+      "distractorRationales": {
+        "B": "Acute tubular necrosis is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Postrenal obstruction is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Glomerulonephritis is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Assess volume status, medications, and obstruction; interpret urine indices in context.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0037",
+      "domain": "Renal",
+      "subcategory": "CKD definition",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has eGFR 52 on measurements 4 months apart. Which interpretation is correct?",
+      "options": {
+        "A": "CKD G3a if persistent for at least 3 months",
+        "B": "Normal with no follow-up",
+        "C": "Acute kidney injury by definition",
+        "D": "End-stage kidney disease"
+      },
+      "correctAnswer": "A",
+      "rationale": "CKD requires kidney abnormalities lasting at least 3 months; eGFR 45–59 is G3a.",
+      "distractorRationales": {
+        "B": "Normal with no follow-up is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Acute kidney injury by definition is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "End-stage kidney disease is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Classify CKD by cause, GFR category, and albuminuria category.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0038",
+      "domain": "Renal",
+      "subcategory": "Severe hyperkalemia",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with renal failure has K 7.1 and peaked T waves with QRS widening. Which medication first stabilizes myocardium?",
+      "options": {
+        "A": "IV calcium gluconate",
+        "B": "Oral potassium",
+        "C": "Potassium-binding resin as sole immediate therapy",
+        "D": "Furosemide alone"
+      },
+      "correctAnswer": "A",
+      "rationale": "IV calcium rapidly stabilizes cardiac membranes; it does not lower potassium, so shifting and removal therapies must follow.",
+      "distractorRationales": {
+        "B": "Oral potassium is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Potassium-binding resin as sole immediate therapy is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Furosemide alone is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Treat ECG-toxic hyperkalemia immediately with IV calcium and potassium-lowering measures.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0039",
+      "domain": "Renal",
+      "subcategory": "Ureteral stone imaging",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A nonpregnant adult has acute flank pain radiating to the groin and microscopic hematuria. Most sensitive imaging?",
+      "options": {
+        "A": "Noncontrast CT abdomen/pelvis",
+        "B": "Contrast CT as preferred stone study",
+        "C": "KUB alone in all patients",
+        "D": "Renal biopsy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Noncontrast CT is highly sensitive for ureteral calculi and identifies size, location, and alternative diagnoses.",
+      "distractorRationales": {
+        "B": "Contrast CT as preferred stone study is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "KUB alone in all patients is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Renal biopsy is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Use ultrasound when radiation avoidance is important, particularly in pregnancy.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0040",
+      "domain": "Renal",
+      "subcategory": "Nephrotic syndrome",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has generalized edema, 4+ proteinuria, albumin 2.1 g/dL, and hyperlipidemia. What syndrome?",
+      "options": {
+        "A": "Nephrotic syndrome",
+        "B": "Nephritic syndrome",
+        "C": "Acute cystitis",
+        "D": "Renal tubular acidosis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Heavy proteinuria with hypoalbuminemia, edema, and hyperlipidemia is characteristic of nephrotic syndrome.",
+      "distractorRationales": {
+        "B": "Nephritic syndrome is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Acute cystitis is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Renal tubular acidosis is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Nephrotic syndrome increases thrombotic and infection risk.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0041",
+      "domain": "Reproductive",
+      "subcategory": "Ruptured ectopic pregnancy",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with 7 weeks amenorrhea has unilateral pelvic pain, spotting, positive pregnancy test, and hypotension. Priority?",
+      "options": {
+        "A": "Resuscitation and urgent gynecologic surgical evaluation",
+        "B": "Routine prenatal follow-up",
+        "C": "Outpatient methotrexate without assessment",
+        "D": "Reassurance"
+      },
+      "correctAnswer": "A",
+      "rationale": "Pain, bleeding, pregnancy, and hemodynamic instability indicate ruptured ectopic pregnancy until proven otherwise.",
+      "distractorRationales": {
+        "B": "Routine prenatal follow-up is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Outpatient methotrexate without assessment is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Reassurance is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Consider ectopic pregnancy in reproductive-age patients with abdominal pain or bleeding.",
+      "references": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2020; reaffirmation check required",
+          "title": "Gestational Hypertension and Preeclampsia",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0042",
+      "domain": "Reproductive",
+      "subcategory": "Preeclampsia with severe features",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "At 34 weeks, a pregnant patient has repeated BP 168/112, severe headache, and visual scotomata. Diagnosis?",
+      "options": {
+        "A": "Preeclampsia with severe features",
+        "B": "Gestational hypertension without severe features",
+        "C": "Chronic hypertension only",
+        "D": "Normal pregnancy change"
+      },
+      "correctAnswer": "A",
+      "rationale": "Severe-range BP and neurologic symptoms after 20 weeks support preeclampsia with severe features, even without proteinuria when qualifying end-organ findings exist.",
+      "distractorRationales": {
+        "B": "Gestational hypertension without severe features is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Chronic hypertension only is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Normal pregnancy change is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Severe hypertension in pregnancy requires urgent treatment and maternal-fetal assessment.",
+      "references": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2020; reaffirmation check required",
+          "title": "Gestational Hypertension and Preeclampsia",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0043",
+      "domain": "Reproductive",
+      "subcategory": "Cervical screening",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 27-year-old average-risk patient with a cervix asks about screening. Which USPSTF strategy applies?",
+      "options": {
+        "A": "Cytology every 3 years for ages 21–29",
+        "B": "Annual Pap testing",
+        "C": "No screening until age 30",
+        "D": "Annual HPV testing for all ages 21–29"
+      },
+      "correctAnswer": "A",
+      "rationale": "USPSTF recommends cytology every 3 years for ages 21–29; intervals and modalities change with age and guideline updates.",
+      "distractorRationales": {
+        "B": "Annual Pap testing is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "No screening until age 30 is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Annual HPV testing for all ages 21–29 is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Do not apply average-risk intervals to prior CIN2+, immunocompromise, or cervical cancer.",
+      "references": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "Continuously updated",
+          "title": "A and B Recommendations",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0044",
+      "domain": "Reproductive",
+      "subcategory": "Postpartum hemorrhage—atony",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "Immediately after vaginal delivery, a patient has heavy bleeding and a boggy uterus. First-line action?",
+      "options": {
+        "A": "Uterine massage and oxytocin while activating hemorrhage response",
+        "B": "Observe for 2 hours",
+        "C": "Magnesium sulfate",
+        "D": "Endometrial biopsy"
+      },
+      "correctAnswer": "A",
+      "rationale": "Uterine atony is the most common cause of postpartum hemorrhage; massage and oxytocin are first-line while resuscitation proceeds.",
+      "distractorRationales": {
+        "B": "Observe for 2 hours is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Magnesium sulfate is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Endometrial biopsy is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Use the 4 Ts—Tone, Trauma, Tissue, Thrombin—to evaluate hemorrhage.",
+      "references": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2020; reaffirmation check required",
+          "title": "Gestational Hypertension and Preeclampsia",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0045",
+      "domain": "Reproductive",
+      "subcategory": "Testicular torsion",
+      "clinicalTask": "clinical_intervention",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 15-year-old has sudden severe unilateral testicular pain, nausea, high-riding testis, and absent cremasteric reflex. Next step?",
+      "options": {
+        "A": "Immediate urologic consultation for surgical exploration",
+        "B": "Ultrasound tomorrow",
+        "C": "Antibiotics and discharge",
+        "D": "Reassurance"
+      },
+      "correctAnswer": "A",
+      "rationale": "The presentation is classic for torsion; surgical exploration is time-sensitive and imaging must not delay care when suspicion is high.",
+      "distractorRationales": {
+        "B": "Ultrasound tomorrow is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Antibiotics and discharge is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Reassurance is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Treat suspected torsion as a surgical emergency.",
+      "references": [
+        {
+          "organization": "AAP",
+          "publicationDate": "2013; current status check required",
+          "title": "Diagnosis and Management of Acute Otitis Media",
+          "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis"
+        }
+      ],
+      "pediatric": true,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0046",
+      "domain": "Dermatologic",
+      "subcategory": "Suspicious pigmented lesion",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A changing pigmented lesion is asymmetric with irregular borders, color variation, and 9-mm diameter. Preferred diagnostic procedure?",
+      "options": {
+        "A": "Excisional biopsy with narrow margins when feasible",
+        "B": "Superficial shave without depth assessment",
+        "C": "Observe for one year",
+        "D": "Topical corticosteroid"
+      },
+      "correctAnswer": "A",
+      "rationale": "Biopsy should permit accurate Breslow depth assessment; complete excisional biopsy with narrow margins is preferred when feasible.",
+      "distractorRationales": {
+        "B": "Superficial shave without depth assessment is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Observe for one year is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Topical corticosteroid is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Biopsy evolving suspicious lesions promptly.",
+      "references": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "Continuously updated",
+          "title": "A and B Recommendations",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0047",
+      "domain": "Dermatologic",
+      "subcategory": "Herpes zoster",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An older adult develops burning pain followed by unilateral grouped vesicles in a thoracic dermatome that do not cross midline. Diagnosis?",
+      "options": {
+        "A": "Herpes zoster",
+        "B": "Impetigo",
+        "C": "Allergic contact dermatitis",
+        "D": "Scabies"
+      },
+      "correctAnswer": "A",
+      "rationale": "A painful unilateral dermatomal vesicular eruption is classic for zoster.",
+      "distractorRationales": {
+        "B": "Impetigo is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Allergic contact dermatitis is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Scabies is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Start antiviral therapy early; assess ocular or neurologic involvement urgently.",
+      "references": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "Continuously updated",
+          "title": "A and B Recommendations",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0048",
+      "domain": "Dermatologic",
+      "subcategory": "Atopic dermatitis",
+      "clinicalTask": "clinical_intervention",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 4-year-old has chronic pruritic flexural plaques without infection. Foundation of treatment?",
+      "options": {
+        "A": "Regular emollients and site-appropriate topical corticosteroids for flares",
+        "B": "Routine systemic antibiotics",
+        "C": "High-potency steroid over entire body indefinitely",
+        "D": "Avoid bathing and moisturizers"
+      },
+      "correctAnswer": "A",
+      "rationale": "Barrier repair with emollients and topical anti-inflammatory treatment during flares is foundational; potency and duration must fit age and site.",
+      "distractorRationales": {
+        "B": "Routine systemic antibiotics is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "High-potency steroid over entire body indefinitely is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Avoid bathing and moisturizers is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Use low-potency steroids on face/flexures and tailor treatment to severity.",
+      "references": [
+        {
+          "organization": "AAP",
+          "publicationDate": "2013; current status check required",
+          "title": "Diagnosis and Management of Acute Otitis Media",
+          "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0049",
+      "domain": "Dermatologic",
+      "subcategory": "Acute urticaria",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An adult has itchy wheals without airway symptoms, hypotension, or angioedema. First-line symptomatic therapy?",
+      "options": {
+        "A": "Second-generation H1 antihistamine",
+        "B": "Systemic antibiotics",
+        "C": "Topical antifungal",
+        "D": "Epinephrine for every uncomplicated case"
+      },
+      "correctAnswer": "A",
+      "rationale": "Second-generation H1 antihistamines are first-line for uncomplicated acute urticaria.",
+      "distractorRationales": {
+        "B": "Systemic antibiotics is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Topical antifungal is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Epinephrine for every uncomplicated case is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Airway compromise or hypotension indicates anaphylaxis and changes management.",
+      "references": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "Continuously updated",
+          "title": "A and B Recommendations",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation-topics/uspstf-a-and-b-recommendations"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0050",
+      "domain": "Dermatologic",
+      "subcategory": "Necrotizing soft tissue infection",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A diabetic patient has rapidly progressive limb pain out of proportion, fever, bullae, discoloration, and crepitus. Priority?",
+      "options": {
+        "A": "Immediate surgical exploration/debridement and broad-spectrum IV antibiotics",
+        "B": "Wait for MRI before consultation",
+        "C": "Oral cephalexin and discharge",
+        "D": "Topical wound care"
+      },
+      "correctAnswer": "A",
+      "rationale": "Necrotizing infection is a surgical emergency requiring urgent debridement, broad-spectrum antibiotics, and resuscitation.",
+      "distractorRationales": {
+        "B": "Wait for MRI before consultation is incorrect because it does not best address the clinical presentation or immediate priority.",
+        "C": "Oral cephalexin and discharge is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
+        "D": "Topical wound care is incorrect because it is inconsistent with the key clinical findings."
+      },
+      "clinicalPearl": "Pain out of proportion and rapid progression are red flags.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "Current online guidance",
+          "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "complete_draft",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ]
+}
