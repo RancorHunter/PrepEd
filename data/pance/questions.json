@@ -2503,5 +2503,729 @@
       "sourceQuestionId": "BARKLEY-0017",
       "reviewNotes": "Adapted from an individually audited Barkley item with source disposition corrected_and_verified. The original Barkley record remains draft; CDC schedule reference is recorded here as the authoritative current source. This is not independent PANCE/PA clinical approval; verify all dosing conditions and scope before release."
     }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-EENT-0002",
+    "stem": "A 4-year-old has acute ear pain and fever. Otoscopy demonstrates a bulging tympanic membrane with middle-ear effusion. Which diagnosis best explains the findings?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute otitis media"
+      },
+      {
+        "id": "B",
+        "text": "Otitis externa"
+      },
+      {
+        "id": "C",
+        "text": "Chronic suppurative otitis media"
+      },
+      {
+        "id": "D",
+        "text": "Allergic rhinitis"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Acute otalgia with a bulging tympanic membrane and middle-ear effusion supports acute otitis media. Management depends on age, severity, laterality, and ability to ensure follow-up.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Otitis externa involves the external canal and often causes tragal tenderness."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chronic suppurative otitis media is associated with persistent perforation and drainage."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Allergic rhinitis does not cause a bulging tympanic membrane with acute otalgia and effusion."
+        }
+      ]
+    },
+    "clinicalPearl": "A bulging tympanic membrane with middle-ear effusion is a key finding supporting acute otitis media.",
+    "references": [
+      {
+        "title": "Acute Otitis Media – Clinician Guide",
+        "organization": "Agency for Healthcare Research and Quality",
+        "url": "https://www.ahrq.gov/sites/default/files/wysiwyg/antibiotic-use/telemedicine/otitis-media-children-clinician-guide.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      },
+      {
+        "title": "The Diagnosis and Management of Acute Otitis Media",
+        "organization": "AAP",
+        "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis",
+        "year": 2013,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "eent",
+      "subtopic": "Acute otitis media in a child",
+      "difficulty": "moderate",
+      "pediatric": true,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "most-likely-diagnosis"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-DH-0010",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-GU-0002",
+    "stem": "A 58-year-old has persistent microscopic hematuria confirmed on repeat urinalysis. The patient has no dysuria, fever, or flank pain. Which approach is most appropriate for the next step in evaluation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Risk-stratify for genitourinary malignancy and renal disease, then arrange guideline-directed evaluation"
+      },
+      {
+        "id": "B",
+        "text": "Treat empirically for UTI despite no symptoms or evidence of infection"
+      },
+      {
+        "id": "C",
+        "text": "Reassure that microscopic hematuria is always benign"
+      },
+      {
+        "id": "D",
+        "text": "Order urine cytology as the only test for every patient"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Persistent microscopic hematuria should be evaluated using risk stratification that considers age, smoking, degree and persistence of hematuria, and other risk factors. Evaluation may include cystoscopy and upper-tract imaging based on risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics are not indicated without evidence of infection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Persistent hematuria is not universally benign and can indicate renal or urologic disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Urine cytology alone is not a complete evaluation and is not routinely required for every patient."
+        }
+      ]
+    },
+    "clinicalPearl": "Evaluate persistent microscopic hematuria with risk-based assessment rather than empiric antibiotics or reassurance alone.",
+    "references": [
+      {
+        "title": "Microhematuria: AUA/SUFU Guideline",
+        "organization": "AUA",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/microhematuria",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "genitourinary",
+      "subtopic": "Persistent microscopic hematuria evaluation",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "diagnostic-laboratory-studies"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-RGU-0007",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-GU-0003",
+    "stem": "A 45-year-old develops severe colicky flank pain radiating toward the groin with microscopic hematuria. The patient is afebrile and hemodynamically stable. Which diagnosis is most likely?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ureteral nephrolithiasis"
+      },
+      {
+        "id": "B",
+        "text": "Acute pyelonephritis"
+      },
+      {
+        "id": "C",
+        "text": "Uncomplicated cystitis"
+      },
+      {
+        "id": "D",
+        "text": "Benign prostatic hyperplasia"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Severe colicky flank pain radiating toward the groin with hematuria is characteristic of ureteral stone disease. Assess for obstruction, infection, renal impairment, and uncontrolled pain.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Pyelonephritis more often includes fever, systemic illness, and costovertebral angle tenderness rather than classic colicky radiation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Cystitis causes lower urinary symptoms rather than severe colicky flank pain."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "BPH causes lower urinary tract symptoms and does not explain acute colicky flank pain."
+        }
+      ]
+    },
+    "clinicalPearl": "Colicky flank pain radiating to the groin with hematuria suggests ureteral stone; fever or obstruction with infection requires urgent escalation.",
+    "references": [
+      {
+        "title": "Kidney Stones: Diagnosis and Management",
+        "organization": "AUA",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/kidney-stones",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "genitourinary",
+      "subtopic": "Ureteral nephrolithiasis",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "most-likely-diagnosis"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-RGU-0009",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-NEURO-0004",
+    "stem": "A 27-year-old experiences a first witnessed generalized tonic-clonic seizure and has returned to baseline. There is no known seizure disorder. Which evaluation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reassure and no further evaluation is needed"
+      },
+      {
+        "id": "B",
+        "text": "Arrange prompt medical evaluation to identify provoking causes and assess need for EEG and neuroimaging"
+      },
+      {
+        "id": "C",
+        "text": "Start lifelong antiseizure medication without assessment"
+      },
+      {
+        "id": "D",
+        "text": "Diagnose psychogenic nonepileptic seizure based only on age"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "A first seizure requires evaluation for acute provoking causes, medication or substance exposures, metabolic abnormalities, and structural brain disease. EEG and brain imaging are considered based on clinical context; treatment decisions are individualized after recurrence-risk assessment.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A first seizure requires evaluation even when the patient returns to baseline."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Lifelong therapy is not automatic after a first seizure; assess recurrence risk and cause."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Psychogenic nonepileptic seizures cannot be diagnosed from age alone and require appropriate evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "After a first seizure, assess for provoking factors and structural causes; individualize antiseizure treatment based on recurrence risk.",
+    "references": [
+      {
+        "title": "Evaluation After a First Seizure in Adults",
+        "organization": "AAFP",
+        "url": "https://www.aafp.org/pubs/afp/issues/2022/0500/p507.html",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurologic",
+      "subtopic": "First unprovoked seizure evaluation",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "diagnostic-laboratory-studies"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-NP-0008",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-PSY-0002",
+    "stem": "A 31-year-old requests an SSRI for depression. On further history, the patient describes previous episodes of markedly decreased need for sleep, elevated energy, rapid speech, and impulsive spending lasting several days. What is the most appropriate next step before initiating antidepressant monotherapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Assess for bipolar spectrum disorder before starting antidepressant monotherapy"
+      },
+      {
+        "id": "B",
+        "text": "Start an SSRI immediately without further history"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose generalized anxiety disorder"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe a stimulant for low energy"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A history of episodic decreased need for sleep, elevated energy, pressured speech, and risky behavior raises concern for hypomania or mania. Assess for bipolar disorder before antidepressant monotherapy, which may precipitate mood destabilization in some patients.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antidepressant monotherapy without assessing possible bipolar disorder may worsen mood instability."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "The history suggests possible mood elevation, not simply generalized anxiety."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Stimulants can worsen mood activation and are not appropriate without diagnostic assessment."
+        }
+      ]
+    },
+    "clinicalPearl": "Screen for prior mania or hypomania before initiating antidepressant monotherapy for depressive symptoms.",
+    "references": [
+      {
+        "title": "Practice Guideline for the Treatment of Patients With Bipolar Disorder",
+        "organization": "APA",
+        "url": "https://psychiatryonline.org/guidelines",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "psychiatry-behavioral-science",
+      "subtopic": "Bipolar disorder assessment before antidepressant monotherapy",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "history-physical-exam"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-NP-0018",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-REPRO-0002",
+    "stem": "A 30-year-old at 34 weeks' gestation reports a persistent severe headache and visual spots. Blood pressure is 166/112 mm Hg. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Recommend rest at home and recheck next week"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate obstetric emergency evaluation for preeclampsia with severe features"
+      },
+      {
+        "id": "C",
+        "text": "Start an ACE inhibitor and discharge"
+      },
+      {
+        "id": "D",
+        "text": "Reassure that headache is common late in pregnancy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Severe-range blood pressure with neurologic symptoms after 20 weeks' gestation is concerning for preeclampsia with severe features and requires immediate obstetric evaluation and management.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Home observation risks maternal stroke, seizure, and fetal complications."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "ACE inhibitors are contraindicated in pregnancy and outpatient initiation is inappropriate in this emergency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Severe headache and visual symptoms with severe hypertension are red flags, not routine pregnancy discomfort."
+        }
+      ]
+    },
+    "clinicalPearl": "Severe hypertension in pregnancy with headache or visual symptoms is an obstetric emergency.",
+    "references": [
+      {
+        "title": "Gestational Hypertension and Preeclampsia",
+        "organization": "ACOG",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia",
+        "year": 2020,
+        "accessedOn": "2026-12-09"
+      },
+      {
+        "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin No. 222 (2025 Interim Update)",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia",
+        "year": 2025,
+        "accessedOn": "2026-12-21"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "reproductive",
+      "subtopic": "Preeclampsia with severe features",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-WHP-0003",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-REPRO-0003",
+    "stem": "A 19-year-old with migraine accompanied by visual aura requests contraception. Which contraceptive method should generally be avoided because of increased ischemic stroke risk?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Copper IUD"
+      },
+      {
+        "id": "B",
+        "text": "Levonorgestrel IUD"
+      },
+      {
+        "id": "C",
+        "text": "Combined estrogen-progestin contraceptive"
+      },
+      {
+        "id": "D",
+        "text": "Progestin-only pill"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "Combined hormonal contraceptives are contraindicated in migraine with aura because estrogen exposure increases ischemic stroke risk; non-estrogen options can be discussed.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Copper IUDs contain no estrogen."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Levonorgestrel IUDs contain no estrogen."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Progestin-only pills do not carry the same estrogen-related contraindication."
+        }
+      ]
+    },
+    "clinicalPearl": "Migraine with aura is a contraindication to combined hormonal contraception; offer non-estrogen alternatives.",
+    "references": [
+      {
+        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "reproductive",
+      "subtopic": "Contraceptive selection with migraine aura",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-WHP-0007",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ENDO-0004",
+    "stem": "A 9-year-old has a BMI at the 98th percentile. The family is ready to begin treatment and asks which intervention should form the foundation of care. What should the clinician recommend?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A restrictive 800-kcal diet without monitoring"
+      },
+      {
+        "id": "B",
+        "text": "Medication as the sole intervention"
+      },
+      {
+        "id": "C",
+        "text": "Wait until adulthood before initiating treatment"
+      },
+      {
+        "id": "D",
+        "text": "Family-based, multicomponent intensive health behavior and lifestyle treatment; the most effective programs provide at least 26 contact hours over 3 to 12 months"
+      }
+    ],
+    "correctOptionId": "D",
+    "rationale": {
+      "correctAnswer": "The AAP recommends intensive health behavior and lifestyle treatment as the foundation of pediatric obesity care. The most effective programs are family-based, multicomponent, and provide at least 26 hours of face-to-face treatment over 3 to 12 months. Additional therapies may be considered according to age, indications, risks, benefits, and patient circumstances.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Highly restrictive diets without appropriate supervision can be harmful and are not the recommended foundation of care."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "Medication is not a substitute for intensive health behavior and lifestyle treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Obesity is a chronic disease that should be addressed during childhood rather than deferred."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer family-based, multicomponent intensive health behavior and lifestyle treatment; the strongest programs provide at least 26 contact hours over 3 to 12 months.",
+    "references": [
+      {
+        "title": "Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity",
+        "organization": "American Academy of Pediatrics",
+        "url": "https://doi.org/10.1542/peds.2022-060640",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine",
+      "subtopic": "Pediatric obesity first-line management",
+      "difficulty": "moderate",
+      "pediatric": true,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "health-maintenance-prevention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-WHP-0035",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ID-0007",
+    "stem": "A healthy 16-year-old received one dose of meningococcal ACWY vaccine at age 11 and has no high-risk conditions. Which vaccine is recommended now?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No further meningococcal vaccination is needed until adulthood"
+      },
+      {
+        "id": "B",
+        "text": "Give the routine meningococcal ACWY booster now"
+      },
+      {
+        "id": "C",
+        "text": "Repeat the primary series with two doses 8 weeks apart"
+      },
+      {
+        "id": "D",
+        "text": "Give meningococcal B vaccine instead of the ACWY booster"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The CDC recommends a routine MenACWY dose at age 11 to 12 years and a booster at age 16 years. The booster maintains protection during the period of increased meningococcal disease risk in late adolescence.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "A booster at age 16 is recommended after the routine 11- to 12-year dose."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A two-dose primary series is not required for a healthy adolescent who received the routine dose at age 11."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "MenB vaccination is a separate shared clinical decision for ages 16 to 23; it does not replace the routine MenACWY booster."
+        }
+      ]
+    },
+    "clinicalPearl": "Give the routine MenACWY booster at age 16 after the first dose at age 11 to 12; MenB vaccination is a separate shared clinical decision.",
+    "references": [
+      {
+        "title": "Child and Adolescent Immunization Schedule Notes: Meningococcal Vaccination",
+        "organization": "Centers for Disease Control and Prevention",
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "infectious-diseases",
+      "subtopic": "Routine adolescent meningococcal ACWY booster",
+      "difficulty": "moderate",
+      "pediatric": true,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "health-maintenance-prevention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-WHP-0037",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-REPRO-0004",
+    "stem": "A 16-year-old, four years after menarche, reports cycles every 50 to 60 days and persistent hirsutism. Laboratory testing shows elevated free testosterone. Which approach best supports a diagnosis of polycystic ovary syndrome in this adolescent?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Diagnose PCOS from polycystic ovarian morphology on ultrasound alone"
+      },
+      {
+        "id": "B",
+        "text": "Require both persistent menstrual irregularity and clinical or biochemical hyperandrogenism after excluding other causes; do not use ultrasound or AMH alone to diagnose PCOS in adolescents"
+      },
+      {
+        "id": "C",
+        "text": "Diagnose PCOS from obesity alone"
+      },
+      {
+        "id": "D",
+        "text": "Wait until age 21 because PCOS cannot be assessed during adolescence"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "The 2023 international guideline recommends that adolescent PCOS diagnosis requires both persistent menstrual irregularity, defined according to time since menarche, and clinical or biochemical hyperandrogenism after exclusion of mimicking disorders. Pelvic ultrasound morphology and anti-Müllerian hormone should not be used to diagnose PCOS in adolescents because of poor specificity during this developmental period.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Polycystic ovarian morphology on ultrasound is not recommended as a diagnostic criterion in adolescents."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Obesity alone is not diagnostic; both menstrual irregularity and hyperandrogenism are required."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "PCOS can be assessed in adolescents using age-appropriate criteria; evaluation should not automatically be deferred."
+        }
+      ]
+    },
+    "clinicalPearl": "In adolescents, diagnose PCOS only when both persistent menstrual irregularity and hyperandrogenism are present after excluding mimics; do not rely on ultrasound or AMH.",
+    "references": [
+      {
+        "title": "Recommendations From the 2023 International Evidence-Based Guideline for the Assessment and Management of Polycystic Ovary Syndrome",
+        "organization": "American Society for Reproductive Medicine",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/recommendations-from-the-2023-international-evidence-based-guideline-for-the-assessment-and-management-of-polycystic-ovary-syndrome-2023/",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "reproductive",
+      "subtopic": "Adolescent polycystic ovary syndrome diagnosis",
+      "difficulty": "hard",
+      "pediatric": true,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "most-likely-diagnosis"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-WHP-0044",
+      "reviewNotes": "Adapted from an individually APPROVED FNP-C source record with at least one reference dated 2022 or later. Stem and PANCE taxonomy were adapted for entry-level PA assessment. Source audit does not equal PANCE-specific approval; independent clinical review remains required."
+    }
   }
 ]
