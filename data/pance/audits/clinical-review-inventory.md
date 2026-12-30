@@ -33,6 +33,6 @@ No item is eligible for standard learner sessions until it reaches `independentl
 - Clinical task: all eight categories represented at least once.
 - Pediatric tag: 2 questions.
 - General-surgery tag: 2 questions.
-- Bank minimum: 600 unique items for two non-overlapping 300-item mock forms; the minimum may increase if topic coverage or variety requires it.
+- Project bank target: 1,200 unique items for four non-overlapping 300-item mock forms; the final bank may exceed this target if topic coverage or variety requires it.
 
 These are early coverage indicators, not adequate release coverage. Pediatric and surgical representation are far below the final bank's required absolute counts and will need expansion.
