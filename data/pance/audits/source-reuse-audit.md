@@ -28,9 +28,9 @@ Any modified source item receives a new PANCE ID and a `rewritten` provenance re
 ## Current disposition
 
 - PANCE items reused unchanged: **0**
-- PANCE items rewritten from another bank: **18** (13 FNP-C and 5 AACN CMC adaptations)
+- PANCE items rewritten from another bank: **19** (13 FNP-C, 5 AACN CMC, 1 Barkley adaptation)
 - Original PANCE questions in bank: **17**
-- PANCE items awaiting independent clinical sign-off: **35**
+- PANCE items awaiting independent clinical sign-off: **36**
 - PANCE-specific release approvals: **0**
 
 The initial source-bank inventory is not the completed item-level reuse audit. The 18 source adaptations are drawn from FNP-C and AACN CMC records with APPROVED individual source-audit dispositions. The CMC sources also carry `evidence_based_verified` status in their original bank. These source dispositions are not independent PANCE clinical approval. Each adaptation has a new PANCE ID and remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
@@ -75,3 +75,22 @@ All five PANCE adaptations remain pending independent PA-scope review.
 ## Expanded taxonomy status — 2026-12-30
 
 An expanded working taxonomy and first-pass topic coverage matrix were added at `data/pance/topic-inventory.json` and `data/pance/topic-coverage-matrix.json`. The 89 clusters span all 15 medical categories. The initial matrix mechanically maps the 35 current PANCE questions: 72 clusters have no mapped question, 16 have one, and one has multiple. This does not constitute adequate coverage. These additions are planning and traceability infrastructure, not a completed item-level suitability audit of the four source banks. No source bank was modified.
+
+
+## Barkley-to-PANCE adaptation ledger
+
+One pediatric prevention item was selected from the individually audited Barkley bank. The source audit disposition is `corrected_and_verified`; the source record itself remains marked draft in the source bank. The PANCE adaptation uses the current CDC child/adolescent immunization schedule reference and remains pending PANCE-specific clinical review.
+
+| Source Barkley ID | New PANCE ID | Topic | Source audit | PANCE disposition |
+|---|---|---|---|---|
+| BARKLEY-0017 | PANCE-ID-0006 | HPV vaccine dosing for an adolescent who started before age 15 | corrected_and_verified | Rewritten; pediatric tag; health-maintenance/prevention task; independent PA review pending |
+
+### Barkley candidate exclusions from the initial screen
+
+- BARKLEY-0002 lung cancer screening overlaps the FNP-C lung cancer screening item FNP-RI-0051.
+- BARKLEY-0006 abdominal aortic aneurysm screening overlaps FNP-PH-0009.
+- BARKLEY-0008 routine HIV screening overlaps FNP-PH-0012.
+- BARKLEY-0015 pneumococcal vaccination overlaps FNP-PH-0005 and FNP-RI-1020.
+- BARKLEY-0017 was retained as a single HPV two-dose schedule item; the FNP-C HPV item FNP-WHP-1010 addresses initiation at age 15 or older and was not also selected. The two age-start schedules are complementary but must not be duplicated without distinct learning objectives.
+
+These are item-level overlap screens, not final PANCE clinical approvals. Source certification banks remain unchanged.
