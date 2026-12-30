@@ -599,6 +599,19 @@ jobs:
           echo "PREPED_UI_TEST_PASSWORD=$PREPED_UI_TEST_PASSWORD" >> "$GITHUB_ENV"
           curl -fsSL "https://get.maestro.mobile.dev" | bash
           export PATH="$HOME/.maestro/bin:$PATH"
+          capture_maestro_debug_on_failure() {
+            local status="$?"
+            if [ "$status" -ne 0 ]; then
+              local source="$HOME/.maestro/tests"
+              local target="$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-debug"
+              mkdir -p "$target"
+              if [ -d "$source" ]; then
+                cp -R "$source"/. "$target"/ || true
+              fi
+              echo "::notice::Copied Maestro screenshots and UI hierarchies for the failed native acceptance flow."
+            fi
+          }
+          trap capture_maestro_debug_on_failure EXIT
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
           test -x "$HOME/.maestro/bin/maestro"
           maestro --version
