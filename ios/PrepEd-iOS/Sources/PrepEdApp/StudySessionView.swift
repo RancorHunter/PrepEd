@@ -414,16 +414,18 @@ struct StudySessionView: View {
     }
 
     private var progressSummaryCard: some View {
-        let answeredAttempts = attempts.filter { !$0.unanswered }
-        let correct = answeredAttempts.filter { $0.correct }.count
-        let accuracy = answeredAttempts.isEmpty ? 0 : Int((Double(correct) / Double(answeredAttempts.count) * 100).rounded())
+        let latestAnsweredAttempts = StudyProgressIndex.latestAnsweredAttempts(attempts)
+        let correct = latestAnsweredAttempts.values.filter(\.correct).count
+        let accuracy = latestAnsweredAttempts.isEmpty
+            ? 0
+            : Int((Double(correct) / Double(latestAnsweredAttempts.count) * 100).rounded())
         let weakest = subjectPerformance
             .filter { $0.value.attempts > 0 }
             .min { $0.value.accuracy < $1.value.accuracy }
         return VStack(alignment: .leading, spacing: 12) {
             Text("YOUR PROGRESS").font(.caption.bold()).tracking(1).foregroundStyle(PrepEdPalette.ice)
             HStack(spacing: 0) {
-                progressMetric("Attempts", value: "\(attempts.count)")
+                progressMetric("Completed", value: "\(completedIDs.count)/\(sourceQuestions.count)")
                 Spacer()
                 progressMetric("Accuracy", value: "\(accuracy)%")
                 Spacer()
@@ -757,11 +759,6 @@ struct StudySessionView: View {
         unanswered: Bool
     ) {
         let isCorrect = selectedAnswer == question.correctOptionID
-        completedIDs.insert(question.id)
-        if !unanswered {
-            if isCorrect { incorrectIDs.remove(question.id) }
-            else { incorrectIDs.insert(question.id) }
-        }
 
         let mappingKey: String
         switch certification {
@@ -789,13 +786,7 @@ struct StudySessionView: View {
             mode: selectedMode?.rawValue
         ))
 
-        if !unanswered {
-            let subject = question.subjectID ?? "uncategorized"
-            var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
-            performance.attempts += 1
-            if !isCorrect { performance.incorrect += 1 }
-            subjectPerformance[subject] = performance
-        }
+        rebuildProgressIndexes()
     }
 
     private func recordMockExamAttempts() {
@@ -1075,19 +1066,17 @@ struct StudySessionView: View {
     }
 
     private func rebuildProgressIndexes() {
-        completedIDs = Set(attempts.map(\.questionId))
-        incorrectIDs = []
+        let latestByQuestion = StudyProgressIndex.latestAnsweredAttempts(attempts)
+        completedIDs = Set(latestByQuestion.keys)
+        incorrectIDs = Set(latestByQuestion.values.filter { !$0.correct }.map(\.questionId))
         subjectPerformance = [:]
-        var latestByQuestion: [String: StudyAttempt] = [:]
-        for attempt in attempts where !attempt.unanswered {
-            latestByQuestion[attempt.questionId] = attempt
+        for attempt in latestByQuestion.values {
             guard let subject = attempt.subjectId else { continue }
             var performance = subjectPerformance[subject] ?? SubjectPerformance(attempts: 0, incorrect: 0)
             performance.attempts += 1
             if !attempt.correct { performance.incorrect += 1 }
             subjectPerformance[subject] = performance
         }
-        incorrectIDs = Set(latestByQuestion.values.filter { !$0.correct }.map(\.questionId))
     }
 
     private func persistLocalProgress() {
@@ -1153,7 +1142,31 @@ private struct LocalProgress: Codable {
     }
 }
 
-private struct StudyAttempt: Codable {
+/// Derives question-level progress from the attempt log. Repeated attempts
+/// update the question's current result without inflating unique completion,
+/// accuracy, or weakest-subject calculations. Unanswered items do not count as
+/// completed and do not erase an earlier answered result.
+enum StudyProgressIndex {
+    static func latestAnsweredAttempts(_ attempts: [StudyAttempt]) -> [String: StudyAttempt] {
+        let ordered = attempts.sorted {
+            if $0.attemptedAt != $1.attemptedAt { return $0.attemptedAt < $1.attemptedAt }
+            if ($0.sessionID ?? "") != ($1.sessionID ?? "") {
+                return ($0.sessionID ?? "") < ($1.sessionID ?? "")
+            }
+            if ($0.selectedOptionId ?? "") != ($1.selectedOptionId ?? "") {
+                return ($0.selectedOptionId ?? "") < ($1.selectedOptionId ?? "")
+            }
+            return $0.questionId < $1.questionId
+        }
+        var latest: [String: StudyAttempt] = [:]
+        for attempt in ordered where !attempt.unanswered {
+            latest[attempt.questionId] = attempt
+        }
+        return latest
+    }
+}
+
+struct StudyAttempt: Codable {
     let questionId: String
     let certificationId: String
     let examId: String
@@ -1172,7 +1185,7 @@ private struct BookmarkChange: Codable {
     let updatedAt: Double
 }
 
-private struct SubjectPerformance: Codable {
+struct SubjectPerformance: Codable {
     var attempts: Int
     var incorrect: Int
 
