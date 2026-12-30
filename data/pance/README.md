@@ -14,7 +14,7 @@ The official structure is 300 items in five 60-item blocks, 60 minutes per block
 
 ## Content status
 
-This branch currently contains the verified blueprint and initial certification registration only. The bank currently contains one rewritten, provenance-linked question (`PANCE-CV-0001`) and is not complete, independently clinically reviewed, or release-approved. It is excluded from standard learner sessions. The initial minimum planning threshold is 600 unique items, sufficient for two non-overlapping 300-question simulations; this is not a cap and must increase if blueprint topic coverage or variety requires it. PANCE question records use new PANCE IDs and provenance metadata; source certification records remain unchanged.
+This branch currently contains the verified blueprint and initial certification registration only. The bank currently contains 15 draft questions: one rewritten, provenance-linked question (`PANCE-CV-0001`) and 14 original questions spanning the remaining 14 categories and is not complete, independently clinically reviewed, or release-approved. It is excluded from standard learner sessions. The initial minimum planning threshold is 600 unique items, sufficient for two non-overlapping 300-question simulations; this is not a cap and must increase if blueprint topic coverage or variety requires it. PANCE question records use new PANCE IDs and provenance metadata; source certification records remain unchanged.
 
 ## Reuse policy
 
