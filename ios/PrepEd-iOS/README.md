@@ -49,11 +49,11 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
   - CMC: 90 total / 75 scored / 15 simulated pretest / 120 minutes, using AACN's updated test plan effective November 19, 2026 (21% / 21% / 44% / 14%).
   - Barkley: separate 100-question proportional mock exam.
 - Mock exams suppress correctness feedback until post-exam review. Simulated pretest items are excluded from scores and progress attempts; unanswered scored questions are recorded at completion.
-- Progress summary with attempts, accuracy, missed questions, and weakest subject.
+- Progress summary with unique completed-question count over the active certification bank, latest answered-result accuracy, unique missed questions, saved questions, and weakest subject.
 - Account/certification-scoped bookmarks with timestamped cloud changes, cross-device merge, and a separate Review bookmarks utility.
 - Username/password account registration and sign-in; one-time recovery-code enrollment/rotation and password reset; current-password-confirmed account deletion.
 - Keychain-backed credentials and account/certification-scoped local progress.
-- Browser-compatible user_progress payload keys. Browser and native clients call a row-locked server-side merge RPC; PostgreSQL integration tests cover concurrent writers, bookmark tombstones, legacy progress, RLS isolation, and account-deletion cascades. Native exam history merges by stable session UUID, preserving distinct same-time sessions while retaining legacy browser composite-key compatibility. The migration and Edge Functions are source-controlled but not deployed to the production Supabase project.
+- Browser-compatible user_progress payload keys. Browser and native clients call a row-locked server-side merge RPC; PostgreSQL integration tests cover concurrent writers, bookmark tombstones, legacy progress, RLS isolation, and account-deletion cascades. Native exam history merges by stable session UUID, preserves distinct same-time sessions, and prefers newer/more-complete summaries over stale device copies while retaining legacy browser composite-key compatibility. The latest history-merge migration is applied only to isolated staging; production remains unchanged.
 - Per-source-file disk cache with HTTP cache revalidation and offline fallback after content has been downloaded. Cache storage is best-effort and may be purged by iOS.
 
 Level Up uses difficulty tags that actually exist in each bank. The current Barkley bank has only the moderate tag and CMC has no difficulty tags, so those products currently fall back to mixed eligible practice rather than inventing difficulty levels.
