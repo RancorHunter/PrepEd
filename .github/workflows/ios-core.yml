@@ -523,45 +523,96 @@ jobs:
       - name: Launch app and capture system, light, and dark appearances
         timeout-minutes: 10
         run: |
-          xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
-          sleep 5
-          xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-system.png"
-          if [ -n "${IPAD_DEVICE_UDID:-}" ] && xcrun simctl list devices | grep "$IPAD_DEVICE_UDID" | grep -q "Booted"; then
-            xcrun simctl launch "$IPAD_DEVICE_UDID" com.preped.mobile
-            xcrun simctl io "$IPAD_DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ipad-system.png"
-          else
-            echo "::warning::Skipped iPad screenshot because no iPad simulator booted."
-          fi
-          for appearance in light dark; do
-            xcrun simctl ui "$DEVICE_UDID" appearance "$appearance"
-            xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
-            # Let the app follow the simulator's system appearance.
-            xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
-            sleep 8
-            xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-$appearance.png"
-          done
-          # Exercise the native layout under Apple's largest accessibility text
-          # category and increased-contrast setting; retain screenshots for review.
-          xcrun simctl ui "$DEVICE_UDID" appearance light
-          xcrun simctl ui "$DEVICE_UDID" content_size accessibility-extra-extra-extra-large
-          xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
-          xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
-          sleep 4
-          xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-accessibility-text.png"
-          xcrun simctl ui "$DEVICE_UDID" increase_contrast enabled
-          xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
-          xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
-          sleep 4
-          xcrun simctl io "$DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ios-accessibility-contrast.png"
-          # Restore simulator UI overrides so later steps are deterministic.
-          xcrun simctl ui "$DEVICE_UDID" content_size large
-          xcrun simctl ui "$DEVICE_UDID" increase_contrast disabled
+          set -euo pipefail
+          # Keep the app running while changing simulator appearance and accessibility
+          # settings. Terminating/relaunching on hosted simulators intermittently left
+          # a blank white frame and stalled simctl; each command now has a hard timeout.
+          python3 - "$DEVICE_UDID" "${IPAD_DEVICE_UDID:-}" "$RUNNER_TEMP" <<'PY'
+          import subprocess
+          import sys
+          import time
+          from pathlib import Path
+
+          primary, ipad, output = sys.argv[1:]
+          output = Path(output)
+
+          def simctl(args, *, timeout=90, optional=False):
+              command = ["xcrun", "simctl", *args]
+              print("+ " + " ".join(command), flush=True)
+              try:
+                  result = subprocess.run(
+                      command, capture_output=True, text=True, timeout=timeout, check=False
+                  )
+              except subprocess.TimeoutExpired:
+                  message = f"simctl command timed out after {timeout}s: {' '.join(args)}"
+                  if optional:
+                      print(f"::warning::{message}", flush=True)
+                      return False
+                  raise RuntimeError(message)
+              if result.stdout:
+                  print(result.stdout, end="", flush=True)
+              if result.stderr:
+                  print(result.stderr, end="", file=sys.stderr, flush=True)
+              if result.returncode:
+                  message = f"simctl exited {result.returncode}: {' '.join(args)}"
+                  if optional:
+                      print(f"::warning::{message}", flush=True)
+                      return False
+                  raise RuntimeError(message)
+              return True
+
+          try:
+              print("Launching PrepEd on primary iPhone.", flush=True)
+              simctl(["launch", primary, "com.preped.mobile"])
+              time.sleep(8)
+              simctl(["io", primary, "screenshot", str(output / "preped-ios-system.png")])
+
+              if ipad:
+                  print("Capturing iPad system appearance (best effort).", flush=True)
+                  if simctl(["launch", ipad, "com.preped.mobile"], optional=True):
+                      time.sleep(5)
+                      simctl(
+                          ["io", ipad, "screenshot", str(output / "preped-ipad-system.png")],
+                          optional=True,
+                      )
+
+              for appearance in ("light", "dark"):
+                  print(f"Capturing {appearance} appearance.", flush=True)
+                  simctl(["ui", primary, "appearance", appearance])
+                  time.sleep(8)
+                  simctl([
+                      "io", primary, "screenshot",
+                      str(output / f"preped-ios-{appearance}.png"),
+                  ])
+
+              print("Capturing largest Dynamic Type appearance.", flush=True)
+              simctl(["ui", primary, "appearance", "light"])
+              simctl(["ui", primary, "content_size", "accessibility-extra-extra-extra-large"])
+              time.sleep(5)
+              simctl([
+                  "io", primary, "screenshot",
+                  str(output / "preped-ios-accessibility-text.png"),
+              ])
+
+              print("Capturing increased-contrast appearance.", flush=True)
+              simctl(["ui", primary, "increase_contrast", "enabled"])
+              time.sleep(5)
+              simctl([
+                  "io", primary, "screenshot",
+                  str(output / "preped-ios-accessibility-contrast.png"),
+              ])
+          finally:
+              # Leave later Maestro flows in a deterministic default simulator state.
+              simctl(["ui", primary, "appearance", "light"], optional=True)
+              simctl(["ui", primary, "content_size", "large"], optional=True)
+              simctl(["ui", primary, "increase_contrast", "disabled"], optional=True)
+          PY
           width="$(sips -g pixelWidth Resources/AppIcon.png | awk '/pixelWidth/ {print $2}')"
           height="$(sips -g pixelHeight Resources/AppIcon.png | awk '/pixelHeight/ {print $2}')"
           test "$width" = "1024"
           test "$height" = "1024"
           echo "Verified App Store icon: ${width}x${height}"
-          # Fail closed if any appearance capture is a blank launch/splash frame.
+          # Fail closed if any primary appearance capture is a blank launch/splash frame.
           swift - "$RUNNER_TEMP" <<'SWIFT'
           import Foundation
           import Vision
@@ -581,9 +632,9 @@ jobs:
               try VNImageRequestHandler(url: url).perform([request])
               let recognized = (request.results ?? []).compactMap { $0.topCandidates(1).first?.string }
               guard recognized.contains(where: { $0.localizedCaseInsensitiveContains("PrepEd") }) else {
-                  fatalError("Screenshot did not contain the PrepEd interface: \(name)")
+                  fatalError("Screenshot did not contain the PrepEd interface: \\(name)")
               }
-              print("Verified visible PrepEd interface in \(name)")
+              print("Verified visible PrepEd interface in \\(name)")
           }
           SWIFT
       - name: Set up Java 17 for Maestro CLI
