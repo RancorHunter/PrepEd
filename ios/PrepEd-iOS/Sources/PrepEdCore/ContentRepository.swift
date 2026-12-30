@@ -194,11 +194,13 @@ actor ContentDiskCache {
             withIntermediateDirectories: true
         )
         // The content is reproducible from PrepEd's published source; keep it
-        // persistent for offline use but exclude it from device backups.
+        // persistent for offline use but exclude it from Apple-device backups.
+        #if os(iOS) || os(macOS)
         var values = URLResourceValues()
         values.isExcludedFromBackup = true
         var cacheDirectory = self.directory
         try? cacheDirectory.setResourceValues(values)
+        #endif
     }
 
     func load(for url: URL) -> Data? {
