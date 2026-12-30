@@ -15,6 +15,7 @@ Audit date: 2026-12-30. This is an initial source inventory for the 18 current d
 | PANCE-MS-0001 | SANJO native-joint septic arthritis guideline | 2023 | Current international guideline identified. |
 | PANCE-NEURO-0001 | AHA/ASA aneurysmal subarachnoid hemorrhage guideline | 2023 | Current guideline identified. |
 | PANCE-NEURO-0002 | AHA TIA emergency-department scientific statement | 2023 | Current scientific statement identified. |
+| PANCE-NEURO-0002 | AHA TIA emergency-department scientific statement | 2023 | Current scientific statement identified. |
 | PANCE-PSY-0001 | VA/DoD suicide-risk clinical practice guideline | 2024 | Current guideline identified; risk disposition must be reviewed against local law and practice. |
 | PANCE-PULM-0001 | GOLD COPD report | 2025 | Current strategy report identified. |
 
@@ -24,8 +25,10 @@ Audit date: 2026-12-30. This is an initial source inventory for the 18 current d
 |---|---|---:|---|
 | PANCE-GI-0002 | USPSTF colorectal cancer screening recommendation | 2021 | Check for a superseding recommendation before release. |
 | PANCE-GU-0001 | RACS acute scrotal pain/testicular torsion guideline | 2022 | International surgical guidance; confirm alignment with current US urologic practice. |
+| PANCE-GI-0002 | USPSTF colorectal cancer screening recommendation | 2021 | Check for a superseding recommendation before release. |
 | PANCE-HEM-0001 | AGA gastrointestinal evaluation of iron deficiency anemia | 2020 | Confirm no superseding AGA guideline or technical review before release. |
 | PANCE-RENAL-0001 | KDIGO hyperkalemia conference report | 2020 | Consensus report; confirm against current local emergency protocols. |
+| PANCE-RENAL-0002 | KDIGO glomerular disease guideline | 2021 | Check for updates and ensure the question remains at appropriate entry-level depth. |
 | PANCE-RENAL-0002 | KDIGO glomerular disease guideline | 2021 | Check for updates and ensure the question remains at appropriate entry-level depth. |
 | PANCE-REPRO-0001 | ACOG tubal ectopic pregnancy practice bulletin | 2018 | Older guideline; verify current status and any replacement before release. |
 | PANCE-PP-0001 | AMA Code of Medical Ethics, informed consent | 2024 | Ethics guidance identified; review against applicable state law and PA practice requirements. |
