@@ -1,10 +1,8 @@
--- Prefer the richer same-timestamp exam-history record without treating unanswered as additional completeness.
 -- Preserve separate native question attempts across sessions while making a
 -- repeated write for the same session/question idempotent after app recovery.
 -- Preserve native study-session UUIDs during multi-device exam-history merges.
 -- Prefer the newest and most complete version when the same session is uploaded by multiple devices.
--- When timestamps tie, compare answered-question counts (not answered + unanswered,
--- which is normally the fixed exam total) before metadata and incoming-source priority.
+-- When timestamps tie, compare answered-question counts, not answered + unanswered (the fixed exam total).
 -- Older browser history records without an id retain their legacy composite identity.
 
 create or replace function public.merge_user_progress(p_incoming jsonb)
