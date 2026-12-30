@@ -4,7 +4,7 @@ Checkpoint date: 2026-12-30
 Authorized branch: `feat/pance-certification-foundation`
 Base: `Unified-PrepEd-release`
 Draft PR: https://github.com/RancorHunter/PrepEd/pull/23
-Current branch head before this checkpoint update: pending
+Current branch head at last recorded commit: `4a22ad39ddd4014bf65c18c18c333a495b993183` (verify latest head after subsequent documentation commits)
 User-set bank target: **1,200 unique questions** (four non-overlapping 300-item forms); not a cap.
 
 ## Boundaries
@@ -21,6 +21,10 @@ Continue only on `feat/pance-certification-foundation`. Do not modify `main`, `f
 - Implemented the PANCE tutorial, five timed blocks, block locking, shared break countdown, within-block navigation, response persistence, and post-exam review.
 - Added a static-build fix: `scripts/build-static.mjs` now copies `data/pance` into `dist`; a test asserts that PANCE assets are packaged. This fixed the earlier accessibility-test timeout because the app loads every registered certification blueprint before rendering the bank count.
 - Added source reuse, reference, clinical-review, inventory, mock-exam, and FNP/Barkley overlap audit reports.
+- Added `data/pance/topic-inventory.json`: 89 expanded topic clusters spanning all 15 official medical categories, with specific condition/concept examples, clinical task mappings, pediatric/surgical flags, priority, provisional question targets, review state, and question links.
+- Added `data/pance/topic-coverage-matrix.json`: first-pass question-to-topic crosswalk. At generation, 72/89 clusters had no mapped questions, 16 had one, and one had multiple; no cluster is complete merely from a mention.
+- Added automated consistency test for topic inventory IDs, category coverage, matrix totals, and valid question references.
+- Updated PANCE README to distinguish the expanded working taxonomy from the official NCCPA blueprint and to state that topic-specific reference verification and PA review remain outstanding.
 
 ## Current PANCE bank
 
@@ -79,16 +83,17 @@ The 13 FNP sources have individual source audit disposition APPROVED. The five C
 
 ## Remaining work
 
-1. Refresh Actions and verify a successful run matching the latest branch SHA, including the updated 35-question test assertions.
-2. Continue item-level PANCE suitability audits across all FNP, Barkley, CMC, and CCRN source records. Expand the source-to-PANCE inclusion/exclusion ledger; do not infer PA suitability from source audit status.
-3. Expand to at least 1,200 unique questions, with clinically meaningful topic coverage, difficulty mix, 12–15% pediatric and 8–10% general surgery. Avoid near-duplicate learning objectives.
-4. Add additional original questions with authoritative, dated references and full correct/distractor explanations and clinical pearls.
-5. Complete PANCE-specific clinical accuracy, answer-key, distractor, reference support, URL, currency, and duplicate reviews. All current items need independent PA/physician review before release.
-6. Generate and verify final domain/task distributions, source reuse/exclusion totals, reference currency, pediatric/surgical counts, and difficulty distribution.
-7. Run a real 300-item mock from independently approved questions; verify all five blocks, timers, tutorial, shared breaks, answer persistence, block lock, scoring, and review.
-8. Complete PANCE desktop/mobile, light/dark, accessibility, certification switching, and persistence acceptance.
-9. Keep PR #23 draft. Do not merge or deploy.
+1. Refresh Actions and verify a successful run matching the latest branch SHA, including the topic inventory/matrix test.
+2. Expand the taxonomy beyond the current 89 clusters where blueprint detail and PA review identify gaps; attach individually verified, current clinical references and refine expected coverage targets.
+3. Continue item-level PANCE suitability audits across all FNP, Barkley, CMC, and CCRN source records. Expand the source-to-PANCE inclusion/exclusion ledger; do not infer PA suitability from source audit status.
+4. Expand to at least 1,200 unique questions, with clinically meaningful topic coverage, difficulty mix, 12–15% pediatric and 8–10% general surgery. Avoid near-duplicate learning objectives.
+5. Add additional original questions with authoritative, dated references and full correct/distractor explanations and clinical pearls.
+6. Complete PANCE-specific clinical accuracy, answer-key, distractor, reference support, URL, currency, and duplicate reviews. All current items need independent PA/physician review before release.
+7. Generate and verify final domain/task distributions, source reuse/exclusion totals, reference currency, pediatric/surgical counts, and difficulty distribution.
+8. Run a real 300-item mock from independently approved questions; verify all five blocks, timers, tutorial, shared breaks, answer persistence, block lock, scoring, and review.
+9. Complete PANCE desktop/mobile, light/dark, accessibility, certification switching, and persistence acceptance.
+10. Keep PR #23 draft. Do not merge or deploy.
 
 ## Current release disposition
 
-**Not complete.** The PANCE bank is 35/1,200; zero PANCE-specific independent clinical approvals; no real full-length PANCE mock can be generated; and latest-head CI for the 35-question bank remains to be verified.
+**Not complete.** The PANCE bank is 35/1,200; the working taxonomy has 89 clusters but 72 currently map to no question; zero PANCE-specific independent clinical approvals; no real full-length PANCE mock can be generated; item-level audits of all source banks are incomplete; and the new taxonomy test needs a green CI run on the latest head.
