@@ -49,3 +49,15 @@ test("the application root opens the shared certification experience",async()=>{
   const root=await readFile(new URL("../index.html",import.meta.url),"utf8");
   assert.match(root,/location\.replace\("\.\/fnp\.html"\)/);
 });
+
+test("PANCE mock exam exposes tutorial and shared-break controls",async()=>{
+  const html=await readFile(new URL("../fnp.html",import.meta.url),"utf8");
+  const app=await readFile(new URL("../js/fnp-app.js",import.meta.url),"utf8");
+  assert.match(html,/id="panceTutorial"/);
+  assert.match(html,/id="panceStartBlock"/);
+  assert.match(html,/id="panceBreak"/);
+  assert.match(html,/id="panceContinue"/);
+  assert.match(app,/startTimer\(15\*60\)/);
+  assert.match(app,/startTimer\(60\*60\)/);
+  assert.match(app,/45\*60/);
+});
