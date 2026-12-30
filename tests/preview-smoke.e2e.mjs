@@ -40,8 +40,8 @@ async function waitForBankCount(expected) {
 async function subjectNames() {
   return page.locator("#categories .cat span").allTextContents();
 }
-async function verifySubjectNavigation(certification, expectedCount) {
-  await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
+async function verifySubjectNavigation(certification, expectedCount, previewDrafts=false) {
+  await page.goto(baseUrl + "/fnp.html?" + (previewDrafts ? "preview=drafts&" : "") + "certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
   assert.equal(await page.locator("#contentPlanTitle").count(), 0, certification + " has no legacy content-plan panel");
   assert.equal(await page.locator("#presetTests").count(), 0, certification + " has no inherited focused-test catalog");
@@ -82,8 +82,8 @@ async function verifySubjectNavigation(certification, expectedCount) {
   await page.evaluate(() => localStorage.clear()); // prevent the next certification smoke case from auto-restoring this test session
 }
 
-async function verifyQuickQuestion(certification, expectedCount) {
-  await page.goto(baseUrl + "/fnp.html?certification=" + certification, { waitUntil: "domcontentloaded" });
+async function verifyQuickQuestion(certification, expectedCount, previewDrafts=false) {
+  await page.goto(baseUrl + "/fnp.html?" + (previewDrafts ? "preview=drafts&" : "") + "certification=" + certification, { waitUntil: "domcontentloaded" });
   await waitForBankCount(expectedCount);
   await page.locator('[data-mode="quick"]').click();
   await page.locator("#questionArea.active").waitFor({ timeout: 30000 });
@@ -129,10 +129,19 @@ try {
   const barkleySubjects = await subjectNames();
   assert.equal(barkleySubjects.length, 15, "Barkley exposes all 15 subjects without count ratios");
 
+  // PANCE drafts are deliberately excluded from standard learner sessions.
+  await page.locator("#examSelect").selectOption("pance");
+  await waitForBankCount(0);
+  assert.deepEqual(await subjectNames(), expectedPance, "PANCE displays all 15 blueprint categories");
+  const releasePanceCounts = await page.locator("#categories .subject-progress").allTextContents();
+  assert.equal(releasePanceCounts.length, 15);
+  assert.ok(releasePanceCounts.every(value => value === "0/0"), "unapproved PANCE drafts are excluded from standard sessions");
+
   await verifySubjectNavigation("aanpcb-fnp-c", 1093);
   await verifySubjectNavigation("ancc-fnp-bc", 1093);
   await verifySubjectNavigation("cmc", 1030);
-  await verifySubjectNavigation("barkley-prep", 553);\n  await verifySubjectNavigation("pance", 35, true);
+  await verifySubjectNavigation("barkley-prep", 553);
+  await verifySubjectNavigation("pance", 35, true);
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1093);
   await verifyQuickQuestion("ancc-fnp-bc", 1093);
