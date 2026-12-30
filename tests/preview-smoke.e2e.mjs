@@ -9,6 +9,7 @@ page.on("pageerror", error => pageErrors.push(error.message));
 
 const expectedFnp = ["Cardiovascular","Respiratory and Infectious Disease","Endocrine, Metabolic, and Hematology","Gastrointestinal and Hepatobiliary","Women's Health, Pregnancy, and Pediatrics","Neurology and Psychiatry","Musculoskeletal and Rheumatology","Renal and Genitourinary","Dermatology and HEENT","Geriatrics, Prevention, Professional Practice, and Mixed Cases","Advanced Pharmacology and Medication Safety","Integrated Multisystem Cases","Population Health, Screening, and Prevention"];
 const expectedCmc = ["I. Cardiovascular Conditions","II. Non-Cardiovascular Conditions","III. Therapeutic Interventions","IV. Monitoring and Diagnostics"];
+const expectedPance = ["Cardiovascular System","Dermatologic System","Endocrine System","Eyes, Ears, Nose, and Throat","Gastrointestinal System/Nutrition","Genitourinary System","Hematologic System","Infectious Diseases","Musculoskeletal System","Neurologic System","Psychiatry/Behavioral Science","Pulmonary System","Renal System","Reproductive System","Professional Practice"];
 
 async function exposeLearnerForUnauthenticatedRegression(target) {
   await target.waitForFunction(() => {
@@ -131,12 +132,21 @@ try {
   await verifySubjectNavigation("aanpcb-fnp-c", 1093);
   await verifySubjectNavigation("ancc-fnp-bc", 1093);
   await verifySubjectNavigation("cmc", 1030);
-  await verifySubjectNavigation("barkley-prep", 553);
+  await verifySubjectNavigation("barkley-prep", 553);\n  await verifySubjectNavigation("pance", 35, true);
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1093);
   await verifyQuickQuestion("ancc-fnp-bc", 1093);
   await verifyQuickQuestion("cmc", 1030);
   await verifyQuickQuestion("barkley-prep", 553);
+  await verifyQuickQuestion("pance", 35, true);
+
+  // PANCE mock sampling fails closed until 300 questions have PANCE-approved review status.
+  await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=pance", { waitUntil: "domcontentloaded" });
+  await waitForBankCount(35);
+  await page.locator('[data-mode="mock"]').click();
+  await page.locator("#appNotice[role='alert']").waitFor({ state: "visible", timeout: 15000 });
+  assert.match(await page.locator("#appNotice").textContent(), /PANCE requires at least 300 eligible questions; 35 are currently eligible/);
+  assert.equal(await page.locator("#questionArea.active").count(), 0, "PANCE does not start an undersized mock exam");
 
 
   // Verify Graphite & Ice Blue dark mode toggles and persists across reloads.
