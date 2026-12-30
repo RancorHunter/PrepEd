@@ -1,12 +1,12 @@
 # PANCE clinical review inventory
 
-As of 2026-12-30, the PANCE bank contains 30 unique questions.
+As of 2026-12-30, the PANCE bank contains 35 unique questions.
 
 | Disposition | Count |
 |---|---:|
-| Rewritten from FNP-C | 13 |
+| Rewritten from FNP-C and AACN CMC | 18 |
 | Original PANCE drafts | 17 |
-| Evidence-reviewed, awaiting independent clinical review | 30 |
+| Evidence-reviewed, awaiting independent clinical review | 35 |
 | Independently clinically verified | 0 |
 | Approved for release | 0 |
 
