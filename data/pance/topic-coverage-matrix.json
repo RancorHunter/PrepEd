@@ -5,12 +5,12 @@
     "questionBank": "data/pance/questions.json"
   },
   "generatedAt": "2026-12-30",
-  "questionCount": 36,
+  "questionCount": 46,
   "topicCount": 89,
-  "topicsWithNoQuestions": 60,
-  "topicsWithOneQuestion": 23,
-  "topicsWithMultipleQuestions": 6,
-  "questionMappingCount": 36,
+  "topicsWithNoQuestions": 52,
+  "topicsWithOneQuestion": 30,
+  "topicsWithMultipleQuestions": 7,
+  "questionMappingCount": 46,
   "policy": "This is an explicit first-pass editorial mapping of each existing PANCE question to its primary topic cluster. One question mention is never sufficient for topic completion. Multiple items remain limited until distinct clinical presentations/tasks and references are reviewed. This is a mechanical coverage map, not a clinical coverage audit.",
   "topics": [
     {
@@ -213,9 +213,11 @@
       "medicalCategory": "endocrine",
       "topic": "Metabolic syndrome, obesity, and lipid-endocrine overlap",
       "expectedQuestionCoverage": 12,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-ENDO-0004"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -248,9 +250,11 @@
       "medicalCategory": "eent",
       "topic": "Ear and vestibular disorders",
       "expectedQuestionCoverage": 12,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-EENT-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -423,9 +427,11 @@
       "medicalCategory": "genitourinary",
       "topic": "Urolithiasis, obstruction, and structural abnormalities",
       "expectedQuestionCoverage": 10,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-GU-0003"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -434,9 +440,11 @@
       "medicalCategory": "genitourinary",
       "topic": "Bladder, penile, and urethral disorders",
       "expectedQuestionCoverage": 9,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-GU-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -541,10 +549,11 @@
       "expectedQuestionCoverage": 14,
       "associatedQuestionIds": [
         "PANCE-ID-0004",
-        "PANCE-ID-0006"
+        "PANCE-ID-0006",
+        "PANCE-ID-0007"
       ],
-      "questionCount": 2,
-      "coverageStatus": "single_question_insufficient",
+      "questionCount": 3,
+      "coverageStatus": "multiple_questions_needs_review",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -685,10 +694,11 @@
       "topic": "Seizures, epilepsy, and altered mental status",
       "expectedQuestionCoverage": 14,
       "associatedQuestionIds": [
-        "PANCE-NEURO-0003"
+        "PANCE-NEURO-0003",
+        "PANCE-NEURO-0004"
       ],
-      "questionCount": 1,
-      "coverageStatus": "single_question_insufficient",
+      "questionCount": 2,
+      "coverageStatus": "multiple_questions_needs_review",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -730,9 +740,11 @@
       "medicalCategory": "psychiatry-behavioral-science",
       "topic": "Mood and anxiety disorders",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-PSY-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -939,9 +951,11 @@
       "medicalCategory": "reproductive",
       "topic": "Obstetric emergencies and intrapartum care",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-REPRO-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -950,9 +964,11 @@
       "medicalCategory": "reproductive",
       "topic": "Menstrual, ovarian, and uterine disorders",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-REPRO-0004"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -983,9 +999,11 @@
       "medicalCategory": "reproductive",
       "topic": "Contraception, infertility, and menopause",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-REPRO-0003"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
