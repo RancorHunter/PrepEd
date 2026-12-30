@@ -632,10 +632,17 @@ jobs:
               request.recognitionLevel = .accurate
               try VNImageRequestHandler(url: url).perform([request])
               let recognized = (request.results ?? []).compactMap { $0.topCandidates(1).first?.string }
-              guard recognized.contains(where: { $0.localizedCaseInsensitiveContains("PrepEd") }) else {
-                  fatalError("Screenshot did not contain the PrepEd interface: \(name)")
+              let visibleText = recognized.joined(separator: " ").lowercased()
+              // Validate actual home-screen content, not only the stylized brand
+              // wordmark, which Vision can misread in rounded display typography.
+              let hasLibraryHeading = visibleText.contains("your study library")
+              let hasHomeTagline = visibleText.contains("prepare with purpose")
+              guard hasLibraryHeading && hasHomeTagline else {
+                  fatalError(
+                      "Screenshot did not contain the PrepEd home interface: \\(name). OCR: \\(recognized)"
+                  )
               }
-              print("Verified visible PrepEd interface in \(name)")
+              print("Verified PrepEd home interface in \\(name): \\(recognized)")
           }
           SWIFT
       - name: Set up Java 17 for Maestro CLI
