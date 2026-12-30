@@ -1,7 +1,7 @@
 name: PrepEd iOS Core
 
 concurrency:
-  group: preped-ios-core-v8-${{ github.ref }}
+  group: preped-ios-core-v9-${{ github.ref }}
   cancel-in-progress: true
 
 on:
@@ -204,7 +204,7 @@ jobs:
     name: Native app build and iOS Simulator smoke test
     needs: core-tests
     concurrency:
-      group: preped-ios-simulator-v8-${{ github.ref }}
+      group: preped-ios-simulator-v9-${{ github.ref }}
       cancel-in-progress: true
     runs-on: macos-26-intel
     # Keep the complete native simulator, Maestro, and unsigned IPA gates
@@ -511,6 +511,11 @@ jobs:
           fi
           test -s "$APP_PATH/PrivacyInfo.xcprivacy"
           plutil -lint "$APP_PATH/PrivacyInfo.xcprivacy"
+          plutil -lint "$APP_PATH/Info.plist"
+          DISPLAY_NAME=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleDisplayName' "$APP_PATH/Info.plist")
+          BUNDLE_ID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$APP_PATH/Info.plist")
+          test "$DISPLAY_NAME" = "PrepEd"
+          test "$BUNDLE_ID" = "com.preped.mobile"
           xcrun simctl install "$DEVICE_UDID" "$APP_PATH"
           xcrun simctl get_app_container "$DEVICE_UDID" com.preped.mobile app
           if [ -n "${SECOND_DEVICE_UDID:-}" ] && xcrun simctl list devices | grep "$SECOND_DEVICE_UDID" | grep -q "Booted"; then
