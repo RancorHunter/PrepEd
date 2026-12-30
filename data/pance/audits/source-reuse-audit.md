@@ -28,17 +28,17 @@ Any modified source item receives a new PANCE ID and a `rewritten` provenance re
 ## Current disposition
 
 - PANCE items reused unchanged: **0**
-- PANCE items rewritten from another bank: **19** (13 FNP-C, 5 AACN CMC, 1 Barkley adaptation)
+- PANCE items rewritten from another bank: **29** (23 FNP-C, 5 AACN CMC, 1 Barkley adaptation)
 - Original PANCE questions in bank: **17**
-- PANCE items awaiting independent clinical sign-off: **36**
+- PANCE items awaiting independent clinical sign-off: **46**
 - PANCE-specific release approvals: **0**
 
-The initial source-bank inventory is not the completed item-level reuse audit. The 19 source adaptations comprise 13 FNP-C, five AACN CMC, and one Barkley item. The 13 FNP-C and five CMC sources have APPROVED individual source-audit dispositions; the CMC sources also carry `evidence_based_verified` status in their original bank. The Barkley source has `corrected_and_verified` disposition, but its source record remains marked draft. These source dispositions are not independent PANCE clinical approval. Each adaptation has a new PANCE ID and remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
+The initial source-bank inventory is not the completed item-level reuse audit. The 29 source adaptations comprise 23 FNP-C, five AACN CMC, and one Barkley item. The 13 FNP-C and five CMC sources have APPROVED individual source-audit dispositions; the CMC sources also carry `evidence_based_verified` status in their original bank. The Barkley source has `corrected_and_verified` disposition, but its source record remains marked draft. These source dispositions are not independent PANCE clinical approval. Each adaptation has a new PANCE ID and remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
 
 
 ## PANCE source-to-target adaptation ledger
 
-The following 13 FNP-C records have individual source audit disposition APPROVED. Each received a new PANCE ID; 12 stems were reworded for the PANCE assessment context. Their PANCE review status remains pending independent clinical review. Source approval is not PANCE approval.
+The following 23 FNP-C records have individual source audit disposition APPROVED. Each received a new PANCE ID and a PANCE-specific stem or taxonomy adaptation. Their PANCE review status remains pending independent clinical review. Source approval is not PANCE approval.
 
 | Source FNP ID | New PANCE ID | Source learning objective | Source audit | Evidence references |
 |---|---|---|---|---|
@@ -94,3 +94,19 @@ One pediatric prevention item was selected from the individually audited Barkley
 - BARKLEY-0017 was retained as a single HPV two-dose schedule item; the FNP-C HPV item FNP-WHP-1010 addresses initiation at age 15 or older and was not also selected. The two age-start schedules are complementary but must not be duplicated without distinct learning objectives.
 
 These are item-level overlap screens, not final PANCE clinical approvals. Source certification banks remain unchanged.
+
+
+## Additional FNP-C adaptations added in this continuation
+
+| Source FNP ID | New PANCE ID | Source learning objective | Source audit | Evidence references |
+|---|---|---|---|---|
+| FNP-DH-0010 | PANCE-EENT-0002 | A bulging tympanic membrane with middle-ear effusion is a key finding supporting acute otitis media | APPROVED | Acute Otitis Media – Clinician Guide (2026); The Diagnosis and Management of Acute Otitis Media (2013) |
+| FNP-RGU-0007 | PANCE-GU-0002 | microscopic hematuria evaluation | APPROVED | Microhematuria: AUA/SUFU Guideline (2025) |
+| FNP-RGU-0009 | PANCE-GU-0003 | nephrolithiasis urgent evaluation | APPROVED | Kidney Stones: Diagnosis and Management (2025) |
+| FNP-NP-0008 | PANCE-NEURO-0004 | first unprovoked seizure evaluation | APPROVED | Evaluation After a First Seizure in Adults (2022) |
+| FNP-NP-0018 | PANCE-PSY-0002 | bipolar disorder screening before antidepressant | APPROVED | Practice Guideline for the Treatment of Patients With Bipolar Disorder (2024) |
+| FNP-WHP-0003 | PANCE-REPRO-0002 | preeclampsia with severe features | APPROVED | Gestational Hypertension and Preeclampsia (2020); Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin No. 222 (2025 Interim Update) (2025) |
+| FNP-WHP-0007 | PANCE-REPRO-0003 | contraception with migraine aura | APPROVED | U.S. Medical Eligibility Criteria for Contraceptive Use (2024) |
+| FNP-WHP-0035 | PANCE-ENDO-0004 | intensive lifestyle treatment for pediatric obesity | APPROVED | Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity (2023) |
+| FNP-WHP-0037 | PANCE-ID-0007 | meningococcal ACWY booster at age 16 | APPROVED | Child and Adolescent Immunization Schedule Notes: Meningococcal Vaccination (2025) |
+| FNP-WHP-0044 | PANCE-REPRO-0004 | adolescent PCOS diagnostic criteria | APPROVED | Recommendations From the 2023 International Evidence-Based Guideline for the Assessment and Management of Polycystic Ovary Syndrome (2023) |
