@@ -35,7 +35,8 @@ final class ContentDiskCacheTests: XCTestCase {
 
         await cache.store(Data("downloaded payload".utf8), for: source)
 
-        XCTAssertNil(await cache.load(for: source))
+        let cached = await cache.load(for: source)
+        XCTAssertNil(cached)
     }
 
     func testDifferentSourceURLsDoNotShareCachedAssets() async throws {
