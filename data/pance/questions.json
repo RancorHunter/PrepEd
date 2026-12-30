@@ -1157,5 +1157,73 @@
       "disposition": "original",
       "reviewNotes": "Original PANCE draft; evidence reference attached; requires independent PANCE/PA clinical sign-off before standard-session release."
     }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-NEURO-0002",
+    "stem": "A 70-year-old with atrial fibrillation who is not taking anticoagulation develops abrupt right facial and arm weakness with difficulty speaking. The symptoms resolve completely after 18 minutes. There is no persistent neurologic deficit on examination. Which diagnosis best explains this episode?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Transient ischemic attack."
+      },
+      {
+        "id": "B",
+        "text": "Bell palsy."
+      },
+      {
+        "id": "C",
+        "text": "Migraine with typical visual aura."
+      },
+      {
+        "id": "D",
+        "text": "Peripheral vestibular neuritis."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Abrupt focal neurologic dysfunction in a vascular distribution that resolves completely is consistent with a transient ischemic attack. Atrial fibrillation without anticoagulation increases the risk of cardioembolic cerebral ischemia. A normal examination after symptom resolution does not remove the need for urgent cerebrovascular evaluation and secondary prevention.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Bell palsy causes isolated peripheral facial weakness and does not explain transient arm weakness and aphasia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Migraine aura more often includes positive or spreading symptoms and does not fit this abrupt focal motor and language deficit in a patient with atrial fibrillation."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Vestibular neuritis causes sustained vertigo and imbalance, not transient unilateral weakness and aphasia."
+        }
+      ]
+    },
+    "clinicalPearl": "Transient focal neurologic deficits are a cerebrovascular emergency; symptom resolution does not eliminate the need for urgent TIA evaluation.",
+    "references": [
+      {
+        "title": "Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement",
+        "organization": "American Heart Association",
+        "year": 2023,
+        "url": "https://doi.org/10.1161/STR.0000000000000418"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurologic",
+      "subtopic": "Transient ischemic attack",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "most-likely-diagnosis"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence reference attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
   }
 ]
