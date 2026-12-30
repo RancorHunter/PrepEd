@@ -33,7 +33,7 @@ Any modified source item receives a new PANCE ID and a `rewritten` provenance re
 - PANCE items awaiting independent clinical sign-off: **36**
 - PANCE-specific release approvals: **0**
 
-The initial source-bank inventory is not the completed item-level reuse audit. The 18 source adaptations are drawn from FNP-C and AACN CMC records with APPROVED individual source-audit dispositions. The CMC sources also carry `evidence_based_verified` status in their original bank. These source dispositions are not independent PANCE clinical approval. Each adaptation has a new PANCE ID and remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
+The initial source-bank inventory is not the completed item-level reuse audit. The 19 source adaptations comprise 13 FNP-C, five AACN CMC, and one Barkley item. The 13 FNP-C and five CMC sources have APPROVED individual source-audit dispositions; the CMC sources also carry `evidence_based_verified` status in their original bank. The Barkley source has `corrected_and_verified` disposition, but its source record remains marked draft. These source dispositions are not independent PANCE clinical approval. Each adaptation has a new PANCE ID and remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
 
 
 ## PANCE source-to-target adaptation ledger
@@ -74,7 +74,7 @@ All five PANCE adaptations remain pending independent PA-scope review.
 
 ## Expanded taxonomy status — 2026-12-30
 
-An expanded working taxonomy and first-pass topic coverage matrix were added at `data/pance/topic-inventory.json` and `data/pance/topic-coverage-matrix.json`. The 89 clusters span all 15 medical categories. The initial matrix mechanically maps the 35 current PANCE questions: 72 clusters have no mapped question, 16 have one, and one has multiple. This does not constitute adequate coverage. These additions are planning and traceability infrastructure, not a completed item-level suitability audit of the four source banks. No source bank was modified.
+An expanded working taxonomy and first-pass topic coverage matrix were added at `data/pance/topic-inventory.json` and `data/pance/topic-coverage-matrix.json`. The 89 clusters span all 15 medical categories. The initial matrix mechanically maps all 36 current PANCE questions exactly once: 60 clusters have no mapped question, 23 have one, and six have multiple. This does not constitute adequate coverage. These additions are planning and traceability infrastructure, not a completed item-level suitability audit of the four source banks. No source bank was modified.
 
 
 ## Barkley-to-PANCE adaptation ledger
