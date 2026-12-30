@@ -1,7 +1,7 @@
 {
   "title": "FNP individual question-level content audit — reconciled closeout register",
-  "branch": "Unified-PrepEd-release",
-  "sourceCommit": "fca114dc1eb612eebc5d4832923a9e28c6efe5f3",
+  "branch": "feat/preped-ios-native-foundation",
+  "sourceCommit": "119ec75e27e6d1ed87f36572f558a58bdd1cfc33",
   "sourceQuestionCount": 1093,
   "priorReviewSource": "docs/clinical-review-log.md",
   "currentReferenceAudit": "data/fnp/reference-audit-current.json",
@@ -26,7 +26,11 @@
     "referenceInstances": 1285,
     "uniqueReferenceUrls": 783,
     "pre2022ReferenceInstances": 316,
-    "pendingReferenceCurrencyReviewInstances": 0
+    "pendingReferenceCurrencyReviewInstances": 0,
+    "pendingIndependentClinicalReview": 2,
+    "approvedAfterExpandedReview": 102,
+    "currentEligibleForAANPCBFNPC": 1091,
+    "currentEligibleForANCCFNPBC": 1091
   },
   "notes": [
     "The inherited reviewStatus field was not accepted as proof of content review. Prior review was reconciled by exact current question content against the historical individual review log.",
@@ -35064,5 +35068,6 @@
       "formatting": "COMPLETE",
       "outstandingIssues": []
     }
-  ]
+  ],
+  "sourceStatusReconciledOn": "2026-12-30"
 }

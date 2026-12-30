@@ -1,20 +1,20 @@
 # PrepEd native source inventory reconciliation
 
-**Verified source branch:** `Unified-PrepEd-release`  
-**Source commit recorded by the current FNP inventory:** `fca114dc1eb612eebc5d4832923a9e28c6efe5f3`  
-**Native inventory verification:** GitHub Actions run #191, job “Swift core tests and content audit”
+**Verified source branch:** `feat/preped-ios-native-foundation`  
+**Immutable native content source commit:** `119ec75e27e6d1ed87f36572f558a58bdd1cfc33`  
+**FNP audit register:** `data/audits/fnp-individual-audit-register-v2.json` (reconciled 2026-12-30)
 
 ## Current complete source inventory
 
 | Certification | Complete source records | Current native eligibility |
 |---|---:|---:|
-| AANPCB FNP-C | 1,093 | 1,093 |
-| ANCC FNP-BC | 1,093 | 1,093 |
+| AANPCB FNP-C | 1,093 | 1,091 |
+| ANCC FNP-BC | 1,093 | 1,091 |
 | Barkley Prep | 553 | 553 draft-practice items |
 | AACN CMC | 1,030 | 1,030 mapped eligible (source metadata: `evidence_based_verified`) |
 | AACN CCRN Adult | 600 | 600 internal-preview items |
 
-FNP-C and FNP-BC share the same 1,093 source questions but have separate mapping and progress namespaces. CCRN remains an internal preview and is not included in production publishing. These counts are source inventory and adapter eligibility results, not claims of independent certification approval. In particular, CMC's `evidence_based_verified` source label does not replace an independent clinical/reference audit.
+FNP-C and FNP-BC share the same 1,093 source questions but have separate mapping and progress namespaces. Two items (FNP-DH-0994 and FNP-DH-0995) are held for independent clinical review and explicit release approval, leaving 1,091 eligible questions for each FNP certification. CCRN remains an internal preview and is not included in production publishing. These counts are source inventory and adapter eligibility results, not claims of independent certification approval. In particular, CMC's `evidence_based_verified` source label does not replace an independent clinical/reference audit.
 
 ## FNP historical count reconciliation
 
@@ -45,11 +45,11 @@ Therefore, the difference between the historical 1,104 pre-dedup count and the c
 
 The current native content-inventory workflow reports:
 
-- FNP shared source: 1,093 unique source records; 1,093 FNP-C eligible; 1,093 FNP-BC eligible.
-- FNP-C mock exam: all 135 scored domain/age marginal slots feasible; 958-item residual pool for 15 simulated pretest items.
-- FNP-BC mock exam: all published domain quotas feasible; 943-item residual pool for 25 simulated pretest items.
+- FNP shared source: 1,093 unique source records; 1,091 FNP-C eligible; 1,091 FNP-BC eligible; 2 items held for independent clinical review.
+- FNP-C mock exam: all 135 scored domain/age marginal slots feasible; 956-item residual pool for 15 simulated pretest items.
+- FNP-BC mock exam: all published domain quotas feasible; 941-item residual pool for 25 simulated pretest items.
 - Barkley: 553 records across 13 batch files; all 15 subject pools represented and 100-question proportional allocation feasible.
 - CMC: 1,030 records across 23 source files; all mapped eligible; current November 19, 2026 test-plan quotas and required topic matches pass.
 - CCRN Adult: 600 records; all 600 available only under the internal-preview adapter; production publishing remains excluded.
 
-The structural inventory verifies source counts, unique IDs, decoding, eligibility, and mock-exam selection feasibility. It does not establish independent clinical sign-off, publisher-level reference verification, or public-release approval. Those remain separate content-quality gates.
+The structural inventory verifies source counts, unique IDs, decoding, eligibility, audit-register parity, and mock-exam selection feasibility. It does not establish independent clinical sign-off, publisher-level reference verification, or public-release approval. Those remain separate content-quality gates.

@@ -15,21 +15,21 @@ A native SwiftUI iOS application maintained independently from the browser app. 
 
 | Product | Source and eligibility boundary | Current source count |
 |---|---|---:|
-| AANPCB FNP-C | Shared FNP bank; AANPCB mapping and clinical review status | 1,093 |
-| ANCC FNP-BC | Same source bank; independent ANCC mapping and progress namespace | 1,093 |
+| AANPCB FNP-C | Shared FNP bank; AANPCB mapping and clinical review status | 1,093 source / 1,091 eligible |
+| ANCC FNP-BC | Same source bank; independent ANCC mapping and progress namespace | 1,093 source / 1,091 eligible |
 | Barkley Prep | Separate batch bank; draft-practice stage and browser-compatible draft eligibility | 553 |
 | AACN CMC | Separate batch bank; evidence-based review status | 1,030 |
 | AACN CCRN Adult | Dedicated feature-branch bank; internal preview only | 600 |
 
 FNP-C and FNP-BC share source questions but retain separate certification IDs, mappings, blueprint selection, and progress namespaces. Barkley and CMC remain separate products.
 
-FNP-C, FNP-BC, Barkley, and CMC content is fetched from the current PrepEd Render static-content host. The native app reads CCRN from the dedicated feat/aacn-ccrn-adult-foundation branch on GitHub because CCRN preview content is not published to the production static site. CCRN is visibly marked as internal preview and is not a learner-release bank.
+FNP-C/ANCC FNP-BC and CMC content is fetched from immutable native-development source commit `119ec75e27e6d1ed87f36572f558a58bdd1cfc33`; Barkley practice content is pinned to `788c7dafbe4983881b2e00b95d44c0e789d5d4bd`; CCRN preview content is pinned to `9d3c1d3bf394eef73fd5fd526025c0c87c17af72`. This keeps native content independent of browser production deployments. CCRN is visibly marked as internal preview and is not a learner-release bank.
 
 The native library distinguishes standard-session sources, Barkley draft-practice content, and CCRN internal-preview content. Barkley remains available for practice but is labeled as draft content rather than as a production-reviewed source.
 
 The CI workflow pins the separate xtool build-tool checkout to commit d802c719e43fb2d66a7c7879f7dff75bfdd96a27; the xtool repository itself remains unchanged.
 
-The current FNP source count is 1,093. The historical 1,104-record master was reduced by archiving 20 confirmed duplicate records (1,084), then two later active WHP records brought the reconciled bank to 1,086. Seven subsequent original additions brought the canonical source to 1,093. The 11-record difference from the historical pre-dedup count is therefore explained by the duplicate-removal and later-addition history, not an unresolved inventory gap. See CONTENT-INVENTORY-RECONCILIATION.md for the record-level provenance.
+The current FNP source count is 1,093, with 1,091 questions eligible for each certification. FNP-DH-0994 and FNP-DH-0995 remain in the source inventory but are excluded from both certification pools pending independent clinical review and explicit release approval. The historical 1,104-record master was reduced by archiving 20 confirmed duplicate records (1,084), then two later active WHP records brought the reconciled bank to 1,086. Seven subsequent original additions brought the canonical source to 1,093. The 11-record difference from the historical pre-dedup count is therefore explained by the duplicate-removal and later-addition history, not an unresolved inventory gap. See CONTENT-INVENTORY-RECONCILIATION.md for the record-level provenance.
 
 AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC exam administration remain suspended until further notice. AACN anticipates CCRN Adult resumption toward the end of Q1 2027 and CMC toward the end of Q2 2027; both timelines are subject to change. The app displays the applicable warning for each product and must not represent either exam as currently schedulable.
 
@@ -82,7 +82,7 @@ A physical iPhone run still requires a connected device and xtool's device-signi
 
 ## Content and release QA
 
-scripts/content_inventory.py validates IDs, answer structure, rationale and reference coverage, eligibility mappings, blueprint domain quotas, FNP-C domain/age feasibility, Barkley proportional allocation, and scored/pretest pool sufficiency against the checked-in banks.
+scripts/content_inventory.py validates IDs, answer structure, rationale and reference coverage, item-level FNP audit-register parity, release eligibility versus audit disposition, blueprint domain quotas, FNP-C domain/age feasibility, Barkley proportional allocation, and scored/pretest pool sufficiency against the checked-in banks.
 
 This remains a structural and selection-feasibility audit, not a complete clinical correctness review, publisher-level verification, or independent release approval.
 
