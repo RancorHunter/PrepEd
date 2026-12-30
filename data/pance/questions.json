@@ -1225,5 +1225,857 @@
       "disposition": "original",
       "reviewNotes": "Original PANCE draft; evidence reference attached; requires independent PANCE/PA clinical sign-off before standard-session release."
     }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-CV-0002",
+    "stem": "A 67-year-old with symptomatic heart failure and an ejection fraction of 30% takes an ACE inhibitor, an evidence-based beta blocker, and a mineralocorticoid receptor antagonist. The patient does not have diabetes. Which additional medication class reduces heart-failure hospitalization and cardiovascular mortality?",
+    "options": [
+      {
+        "id": "A",
+        "text": "SGLT2 inhibitor"
+      },
+      {
+        "id": "B",
+        "text": "Dihydropyridine calcium-channel blocker"
+      },
+      {
+        "id": "C",
+        "text": "Class IC antiarrhythmic"
+      },
+      {
+        "id": "D",
+        "text": "Thiazolidinedione"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "SGLT2 inhibitors are recommended for symptomatic chronic HFrEF to reduce heart-failure hospitalization and cardiovascular mortality regardless of diabetes status.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A dihydropyridine calcium-channel blocker does not provide the disease-modifying HFrEF benefit described."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Class IC antiarrhythmics are not foundational HFrEF therapy and may be harmful in structural heart disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Thiazolidinediones can cause fluid retention and worsen heart failure."
+        }
+      ]
+    },
+    "clinicalPearl": "SGLT2 inhibitor benefit in HFrEF is independent of whether the patient has type 2 diabetes.",
+    "references": [
+      {
+        "title": "2022 AHA/ACC/HFSA Heart Failure Guideline",
+        "organization": "AHA/ACC/HFSA",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2021.12.012",
+        "year": 2022,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "HFrEF guideline-directed pharmacotherapy",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-CV-0004",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-PULM-0002",
+    "stem": "A 28-year-old with asthma uses a short-acting beta agonist several times each week and awakens with symptoms twice monthly. Which long-term treatment principle is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Continue SABA-only treatment"
+      },
+      {
+        "id": "B",
+        "text": "Use an inhaled corticosteroid-containing controller strategy"
+      },
+      {
+        "id": "C",
+        "text": "Begin indefinite oral prednisone"
+      },
+      {
+        "id": "D",
+        "text": "Use a long-acting beta agonist alone"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "GINA recommends ICS-containing treatment for adults and adolescents with asthma; SABA-only treatment is not recommended because it leaves airway inflammation untreated.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "SABA-only therapy is not recommended as the sole asthma strategy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Chronic oral corticosteroids carry substantial toxicity and are reserved for selected severe disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "LABA monotherapy in asthma is unsafe; LABA must be paired with an inhaled corticosteroid."
+        }
+      ]
+    },
+    "clinicalPearl": "Asthma treatment should include inhaled corticosteroid exposure; do not use LABA monotherapy.",
+    "references": [
+      {
+        "title": "Global Strategy for Asthma Management and Prevention",
+        "organization": "Global Initiative for Asthma",
+        "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf",
+        "year": 2026,
+        "accessedOn": "2026-12-13"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "pulmonary",
+      "subtopic": "Asthma controller therapy",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-RI-0001",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ENDO-0002",
+    "stem": "A 19-year-old with type 1 diabetes presents with vomiting, abdominal pain, deep rapid respirations, dehydration, and fruity breath. Point-of-care glucose is 465 mg/dL. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Give a correction dose of insulin and send home"
+      },
+      {
+        "id": "B",
+        "text": "Arrange emergency department evaluation for suspected diabetic ketoacidosis"
+      },
+      {
+        "id": "C",
+        "text": "Recommend oral fluids and repeat glucose next week"
+      },
+      {
+        "id": "D",
+        "text": "Start metformin as outpatient monotherapy"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Hyperglycemia with dehydration, gastrointestinal symptoms, and Kussmaul respirations suggests diabetic ketoacidosis, a medical emergency requiring hospital evaluation, fluids, insulin, and electrolyte monitoring.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient correction insulin alone is unsafe when DKA is suspected."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Oral fluids and delayed follow-up are inadequate for a potentially life-threatening metabolic emergency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Metformin does not treat DKA and is not a substitute for insulin in type 1 diabetes."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspect DKA when hyperglycemia accompanies dehydration, abdominal symptoms, and Kussmaul respirations; arrange emergency care.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "ADA and partner organizations",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine",
+      "subtopic": "Diabetic ketoacidosis recognition and initial management",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-EMH-0003",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-GI-0003",
+    "stem": "A 37-year-old completes treatment for Helicobacter pylori infection and reports symptom improvement. Which follow-up is recommended to confirm eradication?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No testing if symptoms resolve"
+      },
+      {
+        "id": "B",
+        "text": "Urea breath test or stool antigen at least four weeks after antibiotics, with appropriate PPI washout"
+      },
+      {
+        "id": "C",
+        "text": "Repeat serology one week after therapy"
+      },
+      {
+        "id": "D",
+        "text": "Upper endoscopy in every treated patient"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Eradication should be confirmed with urea breath, stool antigen, or biopsy-based testing at least four weeks after antibiotics. PPIs are generally held for two weeks before testing to reduce false-negative results.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Symptom resolution does not reliably prove eradication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serology may remain positive after cure and is not suitable for test of cure."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Endoscopy is not required in every patient solely to confirm eradication."
+        }
+      ]
+    },
+    "clinicalPearl": "Confirm H. pylori eradication with an active-infection test timed after antibiotics and PPI washout.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+        "organization": "American College of Gastroenterology",
+        "url": "https://gi.org/journals-publications/ebgi/schoenfeld_sep2024/",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-nutrition",
+      "subtopic": "H pylori eradication confirmation",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "diagnostic-laboratory-studies"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-GI-0002",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-GI-0004",
+    "stem": "A 58-year-old with cirrhosis develops new confusion and asterixis. Which precipitant should be actively sought while treating suspected hepatic encephalopathy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Constipation, infection, GI bleeding, dehydration, or medication effects"
+      },
+      {
+        "id": "B",
+        "text": "An isolated mildly elevated LDL cholesterol"
+      },
+      {
+        "id": "C",
+        "text": "Remote appendectomy"
+      },
+      {
+        "id": "D",
+        "text": "A stable benign skin nevus"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hepatic encephalopathy is a clinical diagnosis in cirrhosis; identify and correct precipitants such as infection, GI bleeding, constipation, dehydration, electrolyte disturbance, renal dysfunction, and sedating medications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A mildly elevated LDL cholesterol is not a common reversible precipitant of acute hepatic encephalopathy."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A remote appendectomy does not ordinarily precipitate acute hepatic encephalopathy."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A stable benign skin nevus has no physiologic relationship to hepatic encephalopathy and is not a precipitating factor."
+        }
+      ]
+    },
+    "clinicalPearl": "Search for and correct precipitating factors whenever hepatic encephalopathy is suspected.",
+    "references": [
+      {
+        "title": "ACG Clinical Guideline: Hepatic Encephalopathy",
+        "organization": "American College of Gastroenterology",
+        "url": "https://doi.org/10.14309/AJG.0000000000003899",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-nutrition",
+      "subtopic": "Hepatic encephalopathy precipitant assessment",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "history-physical-exam"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-GI-0005",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ID-0002",
+    "stem": "A 7-year-old has fever, sore throat, tender anterior cervical nodes, and tonsillar exudates without cough. What is the best next step before prescribing antibiotics?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform rapid antigen testing or throat culture for group A streptococcus"
+      },
+      {
+        "id": "B",
+        "text": "Diagnose GAS from symptoms alone in every child"
+      },
+      {
+        "id": "C",
+        "text": "Prescribe an antiviral"
+      },
+      {
+        "id": "D",
+        "text": "Order chest CT"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Clinical features can raise suspicion for GAS pharyngitis, but children require microbiologic testing; a negative rapid antigen test should generally be backed up with culture.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Symptoms alone are not sufficiently specific to establish GAS in children."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Antibiotics should target confirmed GAS, not presumed viral disease."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Chest imaging is not indicated for isolated pharyngitis without lower respiratory findings."
+        }
+      ]
+    },
+    "clinicalPearl": "In children, confirm suspected GAS pharyngitis with testing; back up a negative rapid antigen test with culture when indicated.",
+    "references": [
+      {
+        "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html",
+        "year": 2025,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "infectious-diseases",
+      "subtopic": "Group A streptococcal pharyngitis in a child",
+      "difficulty": "moderate",
+      "pediatric": true,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "diagnostic-laboratory-studies"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-WHP-0004",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-NEURO-0003",
+    "stem": "An 80-year-old hospitalized patient becomes acutely inattentive and disoriented over several hours. Family reports normal cognition the previous day. Alertness fluctuates and the patient has a new fever. Which interpretation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Typical gradual progression of Alzheimer disease"
+      },
+      {
+        "id": "B",
+        "text": "Delirium requiring prompt evaluation for an underlying acute cause"
+      },
+      {
+        "id": "C",
+        "text": "Normal aging"
+      },
+      {
+        "id": "D",
+        "text": "A primary psychiatric disorder until proven otherwise"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Acute onset, fluctuating attention, and altered awareness are characteristic of delirium. Fever suggests a possible precipitating illness such as infection; evaluate medical, medication, and metabolic causes. NICE recommends the 4AT to assess suspected delirium in hospital and long-term-care settings.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Alzheimer disease usually has an insidious progressive course, not abrupt fluctuating inattention."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Acute inattention is not a normal consequence of aging."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "A medical cause must be sought in acute confusion, particularly with fever."
+        }
+      ]
+    },
+    "clinicalPearl": "An acute change in attention or awareness is delirium until evaluated; in hospital or long-term care, use the 4AT and search for precipitating causes.",
+    "references": [
+      {
+        "title": "Delirium: prevention, diagnosis and management in hospital and long-term care (CG103; updated January 2023)",
+        "organization": "National Institute for Health and Care Excellence",
+        "url": "https://www.nice.org.uk/guidance/cg103",
+        "year": 2023,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurologic",
+      "subtopic": "Delirium recognition and evaluation",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "most-likely-diagnosis"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-NP-0002",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-MS-0002",
+    "stem": "A 46-year-old with acute low back pain now reports urinary retention, saddle anesthesia, and progressive bilateral leg weakness. What is the most appropriate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat with NSAIDs and routine physical therapy"
+      },
+      {
+        "id": "B",
+        "text": "Arrange immediate emergency evaluation and urgent MRI for suspected cauda equina syndrome"
+      },
+      {
+        "id": "C",
+        "text": "Order outpatient lumbar radiographs and review in four weeks"
+      },
+      {
+        "id": "D",
+        "text": "Recommend bed rest for two weeks"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Urinary retention, saddle anesthesia, and progressive bilateral weakness are red flags for cauda equina syndrome, requiring emergency evaluation and urgent MRI with surgical consultation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Routine conservative care can delay treatment of a neurologic emergency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Plain radiographs cannot adequately assess cauda equina compression and outpatient delay is unsafe."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prolonged bed rest does not treat neural compression and delays definitive evaluation."
+        }
+      ]
+    },
+    "clinicalPearl": "Back pain with saddle anesthesia or new bladder dysfunction is a spinal emergency until proven otherwise.",
+    "references": [
+      {
+        "title": "Cauda Equina Syndrome",
+        "organization": "National Institute of Neurological Disorders and Stroke",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/cauda-equina-syndrome",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal",
+      "subtopic": "Cauda equina syndrome red flags",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-MSK-0002",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ID-0003",
+    "stem": "A 32-year-old develops an expanding erythematous lesion larger than 5 cm after a tick bite in an endemic area. It is not particularly itchy or painful. What is the most appropriate interpretation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erythema migrans; diagnose clinically when typical and treat without waiting for serology"
+      },
+      {
+        "id": "B",
+        "text": "Allergic contact dermatitis requiring topical antihistamine only"
+      },
+      {
+        "id": "C",
+        "text": "Cellulitis requiring incision and drainage"
+      },
+      {
+        "id": "D",
+        "text": "A benign nevus requiring no action"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A typical erythema migrans lesion in an appropriate epidemiologic setting is a clinical diagnosis; early serology can be negative, so treatment should not be delayed for testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "This lesion pattern is more consistent with erythema migrans than itchy contact dermatitis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "There is no fluctuance or abscess to drain."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "An expanding rash after tick exposure is not a stable nevus."
+        }
+      ]
+    },
+    "clinicalPearl": "A typical erythema migrans lesion is diagnosed clinically; early serology may be falsely negative.",
+    "references": [
+      {
+        "title": "Clinical Testing and Diagnosis for Lyme Disease",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/lyme/hcp/diagnosis-testing/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "infectious-diseases",
+      "subtopic": "Erythema migrans clinical diagnosis",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "most-likely-diagnosis"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-DH-0003",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ID-0004",
+    "stem": "A 55-year-old has a painful unilateral vesicular rash in a thoracic band that began yesterday. What treatment should be considered?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start an oral antiviral promptly, ideally within 72 hours, after assessing contraindications"
+      },
+      {
+        "id": "B",
+        "text": "Use topical antibiotic alone"
+      },
+      {
+        "id": "C",
+        "text": "Wait until all lesions crust before treating"
+      },
+      {
+        "id": "D",
+        "text": "Prescribe systemic corticosteroid alone"
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Antiviral therapy for herpes zoster is most effective when started within 72 hours of rash onset and is generally recommended for older adults, severe disease, or patients at risk of complications.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Topical antibiotics do not treat varicella-zoster virus replication."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting forfeits the period of greatest antiviral benefit."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Corticosteroid monotherapy does not treat the viral infection."
+        }
+      ]
+    },
+    "clinicalPearl": "Start antiviral treatment early in appropriate patients with herpes zoster.",
+    "references": [
+      {
+        "title": "Clinical Overview of Shingles",
+        "organization": "CDC",
+        "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html",
+        "year": 2024,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "infectious-diseases",
+      "subtopic": "Acute herpes zoster antiviral therapy",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-DH-0008",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ENDO-0003",
+    "stem": "A 62-year-old with type 2 diabetes takes metformin and has an eGFR of 45 mL/min/1.73 m². The patient is scheduled for an iodinated-contrast CT. According to current FDA labeling, what is the safest medication plan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increase metformin on the day of imaging"
+      },
+      {
+        "id": "B",
+        "text": "Continue metformin without reassessment because the eGFR is above 30"
+      },
+      {
+        "id": "C",
+        "text": "Hold metformin at or before contrast administration, recheck eGFR after 48 hours, and restart only if renal function is stable"
+      },
+      {
+        "id": "D",
+        "text": "Permanently discontinue metformin after any contrast exposure"
+      }
+    ],
+    "correctOptionId": "C",
+    "rationale": {
+      "correctAnswer": "FDA-approved metformin labeling advises discontinuing metformin at or before iodinated contrast imaging in patients with eGFR 30 to 60 mL/min/1.73 m², then reassessing renal function after 48 hours and restarting if renal function is stable.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Increasing metformin during contrast exposure would be unsafe and is not recommended."
+        },
+        {
+          "optionId": "B",
+          "whyIncorrect": "The eGFR of 45 falls within the FDA labeling range for temporary interruption with iodinated contrast."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Metformin does not need to be permanently discontinued if renal function is stable after the procedure."
+        }
+      ]
+    },
+    "clinicalPearl": "For patients with eGFR 30–60, FDA labeling advises holding metformin for iodinated contrast and reassessing renal function at 48 hours.",
+    "references": [
+      {
+        "title": "Metformin Hydrochloride Prescribing Information",
+        "organization": "U.S. National Library of Medicine, DailyMed",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ed6e6f87-ddd7-4c9d-a263-47154d3a9478",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine",
+      "subtopic": "Metformin and iodinated contrast safety",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-APM-0003",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ID-0005",
+    "stem": "A 70-year-old with diabetes and CKD presents with fever, confusion, blood pressure 86/52 mm Hg, heart rate 124/min, and a suspected urinary infection. What is the most appropriate immediate action?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Prescribe oral antibiotics and arrange follow-up tomorrow"
+      },
+      {
+        "id": "B",
+        "text": "Activate emergency transfer for suspected sepsis with shock and urgent hospital resuscitation"
+      },
+      {
+        "id": "C",
+        "text": "Wait for urine culture before initiating treatment"
+      },
+      {
+        "id": "D",
+        "text": "Treat the confusion as baseline dementia"
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "Hypotension, tachycardia, altered mental status, and suspected infection indicate possible sepsis with shock. The patient requires immediate emergency transfer for rapid assessment, cultures when feasible, antimicrobial therapy, and hemodynamic resuscitation.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Outpatient oral therapy is unsafe in a patient with shock physiology."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Waiting for culture results delays time-sensitive sepsis treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Acute confusion in this context may reflect organ dysfunction and must not be assumed to be baseline dementia."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected infection plus hypotension and altered mentation is a medical emergency; activate emergency care.",
+    "references": [
+      {
+        "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+        "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+        "url": "https://doi.org/10.1097/CCM.0000000000007075",
+        "year": 2026,
+        "accessedOn": "2026-12-09"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "infectious-diseases",
+      "subtopic": "Sepsis with hypotension and altered mental status",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "aanpcb-fnp-c",
+      "sourceQuestionId": "FNP-IMS-0001",
+      "reviewNotes": "Adapted from a source item with an individual APPROVED audit disposition and an attached source reference. This reuse screen is not an independent PANCE/PA clinical review; verify PA scope, keyed answer, distractors, cited guidance, and blueprint fit before release."
+    }
   }
 ]
