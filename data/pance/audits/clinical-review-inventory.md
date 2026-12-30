@@ -4,9 +4,9 @@ As of 2026-12-30, the PANCE bank contains 30 unique questions.
 
 | Disposition | Count |
 |---|---:|
-| Rewritten from FNP-C | 1 |
+| Rewritten from FNP-C | 13 |
 | Original PANCE drafts | 17 |
-| Evidence-reviewed, awaiting independent clinical review | 18 |
+| Evidence-reviewed, awaiting independent clinical review | 30 |
 | Independently clinically verified | 0 |
 | Approved for release | 0 |
 
