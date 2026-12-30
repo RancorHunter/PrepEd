@@ -351,6 +351,55 @@ def main():
     fnp_paths, fnp = collect("data/fnp/questions.json")
     fnp_count = validate_ids("FNP shared bank", fnp)
     validate_question_structure("FNP shared bank", fnp)
+
+    # Reconcile the live FNP source against the current item-level audit register.
+    fnp_audit = read_json(ROOT / "data/audits/fnp-individual-audit-register-v2.json")
+    audit_records = fnp_audit.get("records", [])
+    source_ids = {q.get("questionId") or q.get("id") for q in fnp}
+    audit_ids = [item.get("questionId") for item in audit_records]
+    if len(audit_ids) != len(set(audit_ids)) or set(audit_ids) != source_ids:
+        raise AssertionError("FNP source IDs and current item-level audit register are not a one-to-one match")
+    audit_dispositions = Counter(item.get("disposition") for item in audit_records)
+    if dict(audit_dispositions) != fnp_audit.get("statusSummary"):
+        raise AssertionError(
+            f"FNP audit disposition summary mismatch: records={dict(audit_dispositions)}, "
+            f"summary={fnp_audit.get('statusSummary')}"
+        )
+    question_by_id = {q.get("questionId") or q.get("id"): q for q in fnp}
+    for item in audit_records:
+        question = question_by_id[item["questionId"]]
+        release_status = question.get("reviewStatus") in {"clinically_reviewed", "approved_for_release"}
+        mappings = question.get("examMappings", {})
+        mapped_for_exam = any(
+            mappings.get(key, {}).get("eligible") is True
+            for key in ("aanpcbFnpC", "anccFnpBc")
+        )
+        if item.get("disposition") == "FURTHER_REVIEW_REQUIRED":
+            if release_status or mapped_for_exam:
+                raise AssertionError(
+                    f"FNP question {item['questionId']} is pending review but remains release-eligible"
+                )
+        elif item.get("disposition") in {"APPROVED", "CORRECTED"}:
+            if not release_status:
+                raise AssertionError(
+                    f"FNP question {item['questionId']} is audited as approved but its source status is not release-eligible"
+                )
+        else:
+            raise AssertionError(
+                f"FNP question {item['questionId']} has an unsupported audit disposition: {item.get('disposition')}"
+            )
+
+    prior_fnp_audit = read_json(ROOT / "data/audits/fnp-individual-audit-register.json")
+    prior_ids = {item.get("questionId") for item in prior_fnp_audit.get("records", [])}
+    added_since_prior_audit = source_ids - prior_ids
+    report.append((
+        "FNP audit reconciliation",
+        2,
+        fnp_count,
+        f"prior register={len(prior_ids)}; additions reconciled={len(added_since_prior_audit)}; "
+        f"approved={audit_dispositions['APPROVED']}; corrected={audit_dispositions['CORRECTED']}; "
+        f"held for independent review={audit_dispositions['FURTHER_REVIEW_REQUIRED']}"
+    ))
     fnpc = eligible_count(fnp, lambda q:
         q.get("examMappings", {}).get("aanpcbFnpC", {}).get("eligible") is True
         and q.get("reviewStatus") in {"clinically_reviewed", "approved_for_release"})
