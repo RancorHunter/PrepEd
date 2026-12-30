@@ -94,6 +94,8 @@ test("PANCE mock sampler satisfies both blueprint dimensions and cross-category 
   const mock=buildPanceMockExam(questions,blueprint,{random:()=>0.37});
   assert.equal(mock.items.length,300);
   assert.equal(mock.blocks.length,5);
+  assert.equal(mock.tutorialMinutes,15);
+  assert.equal(mock.breakMinutesTotal,45);
   assert.deepEqual(mock.blocks.map(x=>x.itemCount),[60,60,60,60,60]);
   assert.ok(mock.medicalContentDistribution.every(x=>x.actual===x.target));
   assert.ok(mock.clinicalTaskDistribution.every(x=>x.actual===x.target));
