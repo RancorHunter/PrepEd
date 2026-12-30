@@ -135,6 +135,8 @@ test("PANCE expanded topic taxonomy and first-pass coverage matrix are internall
   assert.equal(inventory.topics.length,inventory.topicCount);
   assert.equal(new Set(inventory.topics.map(x=>x.topicId)).size,inventory.topics.length);
   assert.equal(new Set(inventory.officialMedicalCategoryWeights.map(x=>x.id)).size,15);
+  assert.ok(inventory.officialMedicalCategoryWeights.every(category=>category.officialNccpaTopicAreas.length>0));
+  assert.equal(inventory.officialTopicAreaCount,164);
   assert.equal(matrix.topics.length,inventory.topics.length);
   assert.equal(matrix.questionCount,bank.length);
   assert.equal(matrix.topicsWithNoQuestions+matrix.topicsWithOneQuestion+matrix.topicsWithMultipleQuestions,matrix.topics.length);
