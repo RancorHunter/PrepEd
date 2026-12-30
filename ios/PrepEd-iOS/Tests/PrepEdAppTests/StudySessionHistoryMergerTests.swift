@@ -35,7 +35,7 @@ final class StudySessionHistoryMergerTests: XCTestCase {
     }
 
     func testMergeRetainsLegacyBrowserCompositeIdentity() throws {
-        let data = Data(#"[{"completedAt":"2026-12-27T10:00:00.000Z","mode":"Quick 10","total":10}] "#.utf8)
+        let data = Data(#"[{"completedAt":"2026-12-27T10:00:00.000Z","mode":"Quick 10","total":10}]"#.utf8)
         let legacy = try XCTUnwrap(JSONDecoder().decode([StudySessionRecord].self, from: data).first)
 
         let merged = StudySessionHistoryMerger.merge(local: [legacy], remote: [legacy])
