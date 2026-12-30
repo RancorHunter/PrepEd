@@ -357,142 +357,9 @@ jobs:
         with:
           path: ~/xtool/.build
           key: macos-26-intel-xcode-26.6-swift-6.4.4-xtool-d802c719e43fb2d66a7c7879f7dff75bfdd96a27-v1
-      - name: Boot second iPhone simulator for cross-device sync acceptance
-        timeout-minutes: 20
-        continue-on-error: true
+      - name: Defer secondary simulator boot until primary UI acceptance
         run: |
-          SECOND_DEVICE_UDID="$(python3 - <<'PY'
-          import json
-          import os
-          import subprocess
-          import sys
-
-          primary = os.environ["DEVICE_UDID"]
-          inventory = json.loads(subprocess.check_output(
-              ["xcrun", "simctl", "list", "devices", "available", "-j"],
-              text=True,
-              timeout=30,
-          ))
-          devices = [
-              device
-              for runtime_devices in inventory.get("devices", {}).values()
-              for device in runtime_devices
-              if device.get("name", "").startswith("iPhone")
-              and device.get("udid") != primary
-          ]
-          devices.sort(key=lambda device: (
-              device.get("state") != "Booted",
-              device.get("name", ""),
-          ))
-          if devices:
-              selected = devices[0]
-              print(selected["udid"])
-              print(f"Selected secondary simulator: {selected['name']} state={selected.get('state')}", file=sys.stderr)
-          PY
-          )"
-          if [ -z "$SECOND_DEVICE_UDID" ]; then
-            echo "No secondary iPhone simulator was available; primary-device acceptance will continue."
-            exit 1
-          fi
-          python3 - "$SECOND_DEVICE_UDID" <<'PY'
-          import json
-          import subprocess
-          import sys
-
-          udid = sys.argv[1]
-          inventory = json.loads(subprocess.check_output(
-              ["xcrun", "simctl", "list", "devices", "available", "-j"],
-              text=True,
-              timeout=30,
-          ))
-          devices = [
-              device
-              for runtime_devices in inventory.get("devices", {}).values()
-              for device in runtime_devices
-              if device.get("udid") == udid
-          ]
-          if not devices:
-              raise SystemExit("Selected secondary iPhone is no longer available.")
-          if devices[0].get("state") != "Booted":
-              subprocess.run(["xcrun", "simctl", "boot", udid], check=True, timeout=120)
-          subprocess.run(["xcrun", "simctl", "bootstatus", udid, "-b"], check=True, timeout=360)
-          PY
-          echo "SECOND_DEVICE_UDID=$SECOND_DEVICE_UDID" >> "$GITHUB_ENV"
-      - name: Boot iPad simulator for universal-layout acceptance
-        timeout-minutes: 20
-        continue-on-error: true
-        run: |
-          # simctl can take over a minute to enumerate devices while another
-          # simulator is booting. Use one inventory call and a generous timeout.
-          IPAD_SELECTION="$(python3 - <<'PY'
-          import json
-          import subprocess
-          import sys
-
-          inventory = json.loads(subprocess.check_output(
-              ["xcrun", "simctl", "list", "devices", "available", "-j"],
-              text=True,
-              timeout=180,
-          ))
-          devices = [
-              device
-              for runtime_devices in inventory.get("devices", {}).values()
-              for device in runtime_devices
-              if device.get("name", "").startswith("iPad")
-          ]
-          devices.sort(key=lambda device: (
-              device.get("state") != "Booted",
-              device.get("name", ""),
-          ))
-          if devices:
-              selected = devices[0]
-              print(f"{selected['udid']}|{selected.get('state', 'Shutdown')}")
-              print(
-                  f"Selected iPad simulator: {selected['name']} state={selected.get('state')}",
-                  file=sys.stderr,
-              )
-          PY
-          )"
-          if [ -z "$IPAD_SELECTION" ]; then
-            echo "No available iPad simulator was found on the Apple runner."
-            xcrun simctl list devices available
-            exit 1
-          fi
-          IFS='|' read -r IPAD_DEVICE_UDID IPAD_DEVICE_STATE <<< "$IPAD_SELECTION"
-          echo "Selected iPad simulator: $IPAD_DEVICE_UDID ($IPAD_DEVICE_STATE)"
-          python3 - "$IPAD_DEVICE_UDID" "$IPAD_DEVICE_STATE" <<'PY'
-          import subprocess
-          import sys
-
-          udid, state = sys.argv[1:]
-          if state != "Booted":
-              subprocess.run(
-                  ["xcrun", "simctl", "boot", udid],
-                  check=True,
-                  timeout=180,
-              )
-          subprocess.run(
-              ["xcrun", "simctl", "bootstatus", udid, "-b"],
-              check=True,
-              timeout=600,
-          )
-          PY
-          echo "IPAD_DEVICE_UDID=$IPAD_DEVICE_UDID" >> "$GITHUB_ENV"
-      - name: Record optional simulator matrix availability
-        if: always()
-        run: |
-          gaps=""
-          if [ -z "${SECOND_DEVICE_UDID:-}" ]; then gaps="$gaps second-iPhone"; fi
-          if [ -z "${IPAD_DEVICE_UDID:-}" ]; then gaps="$gaps iPad"; fi
-          if [ -n "$gaps" ]; then
-            echo "SIMULATOR_MATRIX_GAPS=$gaps" >> "$GITHUB_ENV"
-            echo "::warning::Simulator matrix gaps:$gaps. Primary iPhone build and acceptance will continue."
-            echo "## Simulator matrix gaps" >> "$GITHUB_STEP_SUMMARY"
-            echo "- Unavailable simulator targets:$gaps. Their device-specific UI checks were skipped." >> "$GITHUB_STEP_SUMMARY"
-          else
-            echo "SIMULATOR_MATRIX_GAPS=" >> "$GITHUB_ENV"
-            echo "All simulator targets were available." >> "$GITHUB_STEP_SUMMARY"
-          fi
+          echo "Secondary iPhone and iPad simulators are booted sequentially after primary UI acceptance to avoid exhausting hosted macOS simulator services."
       - name: Build and install the app with pinned xtool
         # A full first app build can exceed the old 25-minute allowance after xtool itself is compiled.
         timeout-minutes: 45
@@ -663,7 +530,7 @@ jobs:
           java-version: "17"
       - name: Run native UI acceptance in iOS Simulator
         id: native-ui-acceptance
-        timeout-minutes: 60
+        timeout-minutes: 120
         env:
           PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
           PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
@@ -671,7 +538,7 @@ jobs:
           # Hosted macOS runners can take several minutes to initialize Apple's
           # XCTest-based Maestro driver after simulator boot. Maestro measures
           # this value in milliseconds; the default is too short for this runner.
-          MAESTRO_DRIVER_STARTUP_TIMEOUT: "300000"
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: "600000"
           MAESTRO_CLI_NO_ANALYTICS: "true"
         run: |
           set -euo pipefail
@@ -704,21 +571,94 @@ jobs:
           xcrun simctl terminate "$DEVICE_UDID" com.preped.mobile || true
           xcrun simctl launch "$DEVICE_UDID" com.preped.mobile
           maestro --device "${DEVICE_UDID}" test ".maestro/native-mock-exam.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-mock-exam.log"
+      - name: Run sequential second-iPhone and iPad UI acceptance
+        id: extended-simulator-acceptance
+        timeout-minutes: 120
+        env:
+          PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
+          PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
+          MAESTRO_DRIVER_STARTUP_TIMEOUT: "600000"
+          MAESTRO_CLI_NO_ANALYTICS: "true"
+        run: |
+          set -euo pipefail
+          export PATH="$HOME/.maestro/bin:$PATH"
+          APP_PATH="$PWD/xtool/PrepEdApp.app"
+          test -d "$APP_PATH"
+          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
+          sed \
+            -e "s/__USERNAME__/$PREPED_UI_TEST_USERNAME/g" \
+            -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \
+            ".maestro/native-device-b-sync-and-cmc.yaml" > "$RUNNER_TEMP/native-device-b-sync-and-cmc.yaml"
+          sed \
+            -e "s/__USERNAME__/$PREPED_UI_TEST_USERNAME/g" \
+            -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \
+            ".maestro/native-device-a-verify-and-delete.yaml" > "$RUNNER_TEMP/native-device-a-verify-and-delete.yaml"
           sed \
             -e "s/__USERNAME__/$PREPED_UI_TEST_USERNAME/g" \
             -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \
             ".maestro/native-ipad-layout.yaml" > "$RUNNER_TEMP/native-ipad-layout.yaml"
-          if [ -n "${IPAD_DEVICE_UDID:-}" ] && xcrun simctl list devices | grep "$IPAD_DEVICE_UDID" | grep -q "Booted"; then
-            maestro --device "${IPAD_DEVICE_UDID}" test "$RUNNER_TEMP/native-ipad-layout.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-ipad-layout.log"
-          else
-            echo "Skipped iPad layout acceptance: no iPad simulator booted." | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-ipad-layout.log"
-          fi
-          if [ -n "${SECOND_DEVICE_UDID:-}" ] && xcrun simctl list devices | grep "$SECOND_DEVICE_UDID" | grep -q "Booted"; then
-            maestro --device "${SECOND_DEVICE_UDID}" test "$RUNNER_TEMP/native-device-b-sync-and-cmc.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-b.log"
-            maestro --device "${DEVICE_UDID}" test "$RUNNER_TEMP/native-device-a-verify-and-delete.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a-return.log"
-          else
-            echo "Skipped two-device UI acceptance: no second iPhone simulator booted." | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-b.log"
-          fi
+          read -r SECOND_DEVICE_UDID IPAD_DEVICE_UDID < <(python3 - "$DEVICE_UDID" <<'PY'
+          import json
+          import subprocess
+          import sys
+
+          primary = sys.argv[1]
+          inventory = json.loads(subprocess.check_output(
+              ["xcrun", "simctl", "list", "devices", "available", "-j"],
+              text=True,
+              timeout=240,
+          ))
+          devices = [
+              device
+              for runtime_devices in inventory.get("devices", {}).values()
+              for device in runtime_devices
+          ]
+          iphones = sorted(
+              (device for device in devices
+               if device.get("name", "").startswith("iPhone")
+               and device.get("udid") != primary),
+              key=lambda device: device.get("name", ""),
+          )
+          ipads = sorted(
+              (device for device in devices
+               if device.get("name", "").startswith("iPad")),
+              key=lambda device: device.get("name", ""),
+          )
+          if not iphones:
+              raise SystemExit("No secondary iPhone simulator is installed.")
+          if not ipads:
+              raise SystemExit("No iPad simulator is installed.")
+          print(iphones[0]["udid"], ipads[0]["udid"])
+          PY
+          )
+          echo "Secondary iPhone: $SECOND_DEVICE_UDID"
+          echo "iPad: $IPAD_DEVICE_UDID"
+          boot_one() {
+            local device="$1"
+            xcrun simctl boot "$device"
+            xcrun simctl bootstatus "$device" -b
+            xcrun simctl install "$device" "$APP_PATH"
+            xcrun simctl get_app_container "$device" com.preped.mobile app
+          }
+          shutdown_one() {
+            local device="$1"
+            xcrun simctl shutdown "$device" || true
+          }
+
+          # Run one simulator at a time. Multiple concurrently booted Apple
+          # simulators exhausted CoreSimulator services and prevented Maestro
+          # from installing its XCTest driver on the previous workflow run.
+          shutdown_one "$DEVICE_UDID"
+          boot_one "$SECOND_DEVICE_UDID"
+          maestro --device "$SECOND_DEVICE_UDID" test "$RUNNER_TEMP/native-device-b-sync-and-cmc.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-b.log"
+
+          shutdown_one "$SECOND_DEVICE_UDID"
+          boot_one "$IPAD_DEVICE_UDID"
+          maestro --device "$IPAD_DEVICE_UDID" test "$RUNNER_TEMP/native-ipad-layout.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-ipad-layout.log"
+
+          shutdown_one "$IPAD_DEVICE_UDID"
+          boot_one "$DEVICE_UDID"
+          maestro --device "$DEVICE_UDID" test "$RUNNER_TEMP/native-device-a-verify-and-delete.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a-return.log"
       - name: Build release IPA for physical iPhone (unsigned)
         timeout-minutes: 30
         run: |
