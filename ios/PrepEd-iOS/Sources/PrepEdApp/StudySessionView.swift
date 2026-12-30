@@ -1,9 +1,6 @@
 import SwiftUI
 import PrepEdCore
 
-/// Merges local and cloud session history by stable session identity.
-/// Legacy browser records retain their decoded composite ID, while native
-/// records use UUIDs so same-time sessions are never collapsed.
 /// Idempotent attempt merging for app-session recovery. A question appears at
 /// most once in a selected session; a repeated write for the same session/question
 /// replaces the older copy, while separate sessions remain separate attempts.
@@ -36,6 +33,9 @@ enum StudyAttemptMerger {
     }
 }
 
+/// Merges local and cloud session history by stable session identity.
+/// Legacy browser records retain their decoded composite ID, while native
+/// records use UUIDs so same-time sessions are never collapsed.
 enum StudySessionHistoryMerger {
     static func merge(
         local: [StudySessionRecord],
