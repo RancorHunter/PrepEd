@@ -74,7 +74,7 @@ All five PANCE adaptations remain pending independent PA-scope review.
 
 ## Expanded taxonomy status — 2026-12-30
 
-An expanded working taxonomy and first-pass topic coverage matrix were added at `data/pance/topic-inventory.json` and `data/pance/topic-coverage-matrix.json`. The 89 clusters span all 15 medical categories. The initial matrix mechanically maps all 36 current PANCE questions exactly once: 60 clusters have no mapped question, 23 have one, and six have multiple. This does not constitute adequate coverage. These additions are planning and traceability infrastructure, not a completed item-level suitability audit of the four source banks. No source bank was modified.
+An expanded working taxonomy and first-pass topic coverage matrix were added at `data/pance/topic-inventory.json` and `data/pance/topic-coverage-matrix.json`. The 89 clusters span all 15 medical categories. The initial matrix mechanically maps all 46 current PANCE questions exactly once: 52 clusters have no mapped question, 30 have one, and seven have multiple. This does not constitute adequate coverage. These additions are planning and traceability infrastructure, not a completed item-level suitability audit of the four source banks. No source bank was modified.
 
 
 ## Barkley-to-PANCE adaptation ledger
