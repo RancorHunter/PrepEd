@@ -402,11 +402,11 @@ struct StudySessionView: View {
     }
 
     private var progressSummaryCard: some View {
-        let latestAnsweredAttempts = StudyProgressIndex.latestAnsweredAttempts(attempts)
-        let correct = latestAnsweredAttempts.values.filter(\.correct).count
-        let accuracy = latestAnsweredAttempts.isEmpty
+        let completedCount = completedIDs.count
+        let correct = completedCount - incorrectIDs.count
+        let accuracy = completedCount == 0
             ? 0
-            : Int((Double(correct) / Double(latestAnsweredAttempts.count) * 100).rounded())
+            : Int((Double(correct) / Double(completedCount) * 100).rounded())
         let weakest = subjectPerformance
             .filter { $0.value.attempts > 0 }
             .min { $0.value.accuracy < $1.value.accuracy }
