@@ -585,7 +585,6 @@ jobs:
         timeout-minutes: 120
         env:
           PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
-          PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
           MAESTRO_VERSION: "2.14.0"
           # Hosted macOS runners can take several minutes to initialize Apple's
           # XCTest-based Maestro driver after simulator boot. Maestro measures
@@ -594,6 +593,10 @@ jobs:
           MAESTRO_CLI_NO_ANALYTICS: "true"
         run: |
           set -euo pipefail
+          # Use a fresh high-entropy password so password-breach screening cannot
+          # reject a predictable CI fixture. Reuse it for the second-device flow.
+          PREPED_UI_TEST_PASSWORD="Aa9!$(openssl rand -hex 18)PrepEd"
+          echo "PREPED_UI_TEST_PASSWORD=$PREPED_UI_TEST_PASSWORD" >> "$GITHUB_ENV"
           curl -fsSL "https://get.maestro.mobile.dev" | bash
           export PATH="$HOME/.maestro/bin:$PATH"
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
