@@ -9,19 +9,7 @@ enum StudySessionHistoryMerger {
         local: [StudySessionRecord],
         remote: [StudySessionRecord]
     ) -> [StudySessionRecord] {
-        var merged: [String: StudySessionRecord] = [:]
-        for record in local {
-            merged[record.id] = record
-        }
-        for record in remote {
-            merged[record.id] = record
-        }
-        return merged.values.sorted {
-            if $0.completedAt == $1.completedAt {
-                return $0.id < $1.id
-            }
-            return $0.completedAt > $1.completedAt
-        }
+        StudySessionRecord.merging(local: local, remote: remote)
     }
 }
 
