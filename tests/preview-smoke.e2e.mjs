@@ -3,7 +3,7 @@ import { chromium } from "playwright";
 
 const baseUrl = (process.env.PREPED_URL || "https://preped-integration-preview.onrender.com").replace(/\/$/, "");
 const browser = await chromium.launch({ headless: true });
-const page = await browser.newPage({ viewport: { width: 1365, height: 900 } });
+const page = await browser.newPage({ viewport: { width: 1465, height: 900 } });
 const pageErrors = [];
 page.on("pageerror", error => pageErrors.push(error.message));
 
@@ -141,21 +141,21 @@ try {
   await verifySubjectNavigation("ancc-fnp-bc", 1093);
   await verifySubjectNavigation("cmc", 1030);
   await verifySubjectNavigation("barkley-prep", 553);
-  await verifySubjectNavigation("pance", 36, true);
+  await verifySubjectNavigation("pance", 46, true);
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1093);
   await verifyQuickQuestion("ancc-fnp-bc", 1093);
   await verifyQuickQuestion("cmc", 1030);
   await verifyQuickQuestion("barkley-prep", 553);
-  await verifyQuickQuestion("pance", 36, true);
+  await verifyQuickQuestion("pance", 46, true);
 
   // PANCE mock sampling fails closed until 300 questions have PANCE-approved review status.
   await page.evaluate(() => localStorage.clear());
   await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=pance", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(36);
+  await waitForBankCount(46);
   await page.locator('[data-mode="mock"]').click();
   await page.locator("#appNotice[role='alert']").waitFor({ state: "visible", timeout: 15000 });
-  assert.match(await page.locator("#appNotice").textContent(), /PANCE requires at least 300 eligible questions; 36 are currently eligible/);
+  assert.match(await page.locator("#appNotice").textContent(), /PANCE requires at least 300 eligible questions; 46 are currently eligible/);
   assert.equal(await page.locator("#questionArea.active").count(), 0, "PANCE does not start an undersized mock exam");
 
 
