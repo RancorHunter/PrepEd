@@ -273,7 +273,7 @@ jobs:
         # The test runner owns @main; omit the app entry point only for this test build.
         run: swift test -Xswiftc -DPREPED_TESTING
       - name: Boot primary iPhone simulator for Apple XCTest
-        timeout-minutes: 10
+        timeout-minutes: 15
         run: |
           DEVICE_UDID="$(xcrun simctl list devices available | grep -m1 'iPhone' | grep -Eo '[A-F0-9-]{36}')"
           if [ -z "$DEVICE_UDID" ]; then
@@ -353,6 +353,32 @@ jobs:
             exit 1
           fi
           echo "XTOOL_BIN=$XTOOL_BIN" >> "$GITHUB_ENV"
+      # Produce the owner-signable device IPA before simulator UI flows.
+      # A later UI-test failure must not prevent the installation artifact from being available.
+      - name: Build release IPA for physical iPhone (unsigned)
+        timeout-minutes: 30
+        run: |
+          set -euo pipefail
+          test -x "$XTOOL_BIN"
+          "$XTOOL_BIN" dev build --configuration release --triple arm64-apple-ios --ipa
+          IPA_PATH="$PWD/xtool/PrepEdApp.ipa"
+          test -s "$IPA_PATH"
+          IPA_REVIEW_DIR="$(mktemp -d)"
+          unzip -q "$IPA_PATH" -d "$IPA_REVIEW_DIR"
+          IPA_PRIVACY_MANIFEST="$(find "$IPA_REVIEW_DIR/Payload" -path "*/PrivacyInfo.xcprivacy" -type f -print -quit)"
+          test -n "$IPA_PRIVACY_MANIFEST"
+          plutil -lint "$IPA_PRIVACY_MANIFEST"
+          rm -rf "$IPA_REVIEW_DIR"
+          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
+          shasum -a 256 "$IPA_PATH" | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/unsigned-device-ipa.sha256"
+      - name: Upload unsigned physical-device IPA for owner signing
+        uses: actions/upload-artifact@v4
+        with:
+          name: preped-ios-device-unsigned-ipa
+          path: |
+            xtool/PrepEdApp.ipa
+            artifacts/preped-ios-review/unsigned-device-ipa.sha256
+          if-no-files-found: error
       - name: Save pinned xtool SwiftPM build cache after successful build
         if: steps.build-xtool.outcome == 'success' && steps.xtool-cache.outputs.cache-hit != 'true'
         uses: actions/cache/save@v4
@@ -637,11 +663,16 @@ jobs:
               -e "s/__PASSWORD__/$PREPED_UI_TEST_PASSWORD/g" \
               ".maestro/$flow" > "$output"
           done
-          maestro --device "${DEVICE_UDID}" test ".maestro/native-appearance-persistence.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-appearance-persistence.log"
-          maestro --device "${DEVICE_UDID}" test ".maestro/native-account-recovery-form.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-account-recovery-form.log"
-          maestro --device "${DEVICE_UDID}" test "$RUNNER_TEMP/native-account-and-study.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
-          maestro --device "${DEVICE_UDID}" test ".maestro/native-certification-bank-smoke.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-certification-banks.log"
-          maestro --device "${DEVICE_UDID}" test ".maestro/native-barkley-mock-exam.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-barkley-mock-exam.log"
+          echo "Starting appearance persistence flow." | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-appearance-persistence.log"
+          maestro --device "${DEVICE_UDID}" test ".maestro/native-appearance-persistence.yaml" 2>&1 | tee -a "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-appearance-persistence.log"
+          echo "Starting account recovery form flow." | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-account-recovery-form.log"
+          maestro --device "${DEVICE_UDID}" test ".maestro/native-account-recovery-form.yaml" 2>&1 | tee -a "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-account-recovery-form.log"
+          echo "Starting account registration, study, and relaunch flow." | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
+          maestro --device "${DEVICE_UDID}" test "$RUNNER_TEMP/native-account-and-study.yaml" 2>&1 | tee -a "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a.log"
+          echo "Starting certification bank smoke flow." | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-certification-banks.log"
+          maestro --device "${DEVICE_UDID}" test ".maestro/native-certification-bank-smoke.yaml" 2>&1 | tee -a "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-certification-banks.log"
+          echo "Starting Barkley mock exam flow." | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-barkley-mock-exam.log"
+          maestro --device "${DEVICE_UDID}" test ".maestro/native-barkley-mock-exam.yaml" 2>&1 | tee -a "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-barkley-mock-exam.log"
           # Run the accessibility flow with the actual largest Dynamic Type size and increased contrast.
           xcrun simctl ui "$DEVICE_UDID" content_size accessibility-extra-extra-extra-large
           xcrun simctl ui "$DEVICE_UDID" increase_contrast enabled
@@ -760,30 +791,6 @@ jobs:
           shutdown_one "$IPAD_DEVICE_UDID"
           boot_one "$DEVICE_UDID"
           maestro --device "$DEVICE_UDID" test "$RUNNER_TEMP/native-device-a-verify-and-delete.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-device-a-return.log"
-      - name: Build release IPA for physical iPhone (unsigned)
-        timeout-minutes: 30
-        run: |
-          set -euo pipefail
-          test -x "$XTOOL_BIN"
-          "$XTOOL_BIN" dev build --configuration release --triple arm64-apple-ios --ipa
-          IPA_PATH="$PWD/xtool/PrepEdApp.ipa"
-          test -s "$IPA_PATH"
-          IPA_REVIEW_DIR="$(mktemp -d)"
-          unzip -q "$IPA_PATH" -d "$IPA_REVIEW_DIR"
-          IPA_PRIVACY_MANIFEST="$(find "$IPA_REVIEW_DIR/Payload" -path "*/PrivacyInfo.xcprivacy" -type f -print -quit)"
-          test -n "$IPA_PRIVACY_MANIFEST"
-          plutil -lint "$IPA_PRIVACY_MANIFEST"
-          rm -rf "$IPA_REVIEW_DIR"
-          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
-          shasum -a 256 "$IPA_PATH" | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/unsigned-device-ipa.sha256"
-      - name: Upload unsigned physical-device IPA for owner signing
-        uses: actions/upload-artifact@v4
-        with:
-          name: preped-ios-device-unsigned-ipa
-          path: |
-            xtool/PrepEdApp.ipa
-            artifacts/preped-ios-review/unsigned-device-ipa.sha256
-          if-no-files-found: error
       - name: Clean up synthetic native UI account
         if: always() && steps.native-ui-acceptance.outcome != 'skipped'
         timeout-minutes: 2

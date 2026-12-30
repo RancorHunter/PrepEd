@@ -11,7 +11,7 @@ psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261229074108_stable_exam_histor
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230004354_study_attempt_session_identity.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230012207_stale_safe_exam_history_merge.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230014626_idempotent_session_question_attempts.sql
-psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230154000_prefer_answered_exam_history_tiebreak.sql
+psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230154209_prefer_answered_exam_history_tiebreak.sql
 psql -v ON_ERROR_STOP=1 -f tests/sql/atomic-progress-merge.test.sql
 psql -v ON_ERROR_STOP=1 -f tests/sql/session-attempt-idempotency.test.sql
 

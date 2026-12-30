@@ -14,8 +14,10 @@ appId: com.preped.mobile
 - hideKeyboard
 - tapOn:
     id: "account.submit"
-- extendedWaitUntil:
-    visible: "Save your recovery code"
+- scrollUntilVisible:
+    element:
+      text: "I've saved this code"
+    direction: DOWN
     timeout: 90000
 - assertVisible: "Save your recovery code"
 - assertVisible: "I've saved this code"

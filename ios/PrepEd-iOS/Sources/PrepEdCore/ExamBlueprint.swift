@@ -65,8 +65,8 @@ public struct ExamBlueprint: Equatable, Sendable {
                     .init(id: "professional-caring-and-ethical-practice", scoredItems: 25)
                 ])
         case .cmc:
-            // CMC blueprint domain weights are bank allocations. Their published
-            // percentages yield 16/16/33/10 when applied to 75 scored exam items.
+            // The current AACN CMC test-plan weights (21/21/44/14%) become
+            // 16/16/33/10 scored items when proportionally allocated across 75 items.
             return ExamBlueprint(certification: certification, totalItems: 90, scoredItems: 75,
                 pretestItems: 15, durationMinutes: 120, domains: [
                     .init(id: "cardiovascular-conditions", scoredItems: 16),
