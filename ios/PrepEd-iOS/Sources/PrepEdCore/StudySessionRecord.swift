@@ -98,10 +98,10 @@ public struct StudySessionRecord: Codable, Equatable, Identifiable, Sendable {
             return candidate.completedAt > existing.completedAt ? candidate : existing
         }
 
-        let existingCoverage = existing.answered + existing.unanswered
-        let candidateCoverage = candidate.answered + candidate.unanswered
-        if existingCoverage != candidateCoverage {
-            return candidateCoverage > existingCoverage ? candidate : existing
+        // answered + unanswered is normally the fixed exam total, so it
+        // cannot distinguish a richer record from a stale partial copy.
+        if existing.answered != candidate.answered {
+            return candidate.answered > existing.answered ? candidate : existing
         }
 
         let existingMetadata = [

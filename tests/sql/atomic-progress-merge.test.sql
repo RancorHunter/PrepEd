@@ -9,7 +9,9 @@ select * from public.merge_user_progress('{
   "preped:fnp:v1:examHistory:aanpcb-fnp-c":[
     {"completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":10},
     {"id":"session-a","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":80},
-    {"id":"session-b","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":79}
+    {"id":"session-b","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":79},
+    {"id":"session-c","completedAt":"2026-12-28T00:04:00Z","mode":"mock","total":10,"answered":10,"correct":8,"incorrect":2,"unanswered":0},
+    {"id":"session-d","completedAt":"2026-12-28T00:05:00Z","mode":"mock","total":10,"answered":2,"correct":1,"incorrect":1,"unanswered":8}
   ],
   "custom":{"left":1},
   "preped:fnp:v1:progress:cmc":{"attempts":[]},
@@ -24,7 +26,9 @@ select * from public.merge_user_progress('{
   ]},
   "preped:fnp:v1:examHistory:aanpcb-fnp-c":[
     {"id":"session-a","completedAt":"2026-12-28T00:03:00Z","mode":"mock","total":100,"correct":81},
-    {"id":"session-a","completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":100,"correct":99}
+    {"id":"session-a","completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":100,"correct":99},
+    {"id":"session-c","completedAt":"2026-12-28T00:04:00Z","mode":"mock","total":10,"answered":2,"correct":1,"incorrect":1,"unanswered":8},
+    {"id":"session-d","completedAt":"2026-12-28T00:05:00Z","mode":"mock","total":10,"answered":10,"correct":9,"incorrect":1,"unanswered":0}
   ],
   "custom":{"right":2}
 }'::jsonb);
@@ -62,13 +66,23 @@ begin
   if p ? 'preped:fnp:v1:progress:cmc' then
     raise exception 'browser deletion tombstone did not remove the stale key';
   end if;
-  if jsonb_array_length(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') <> 3 then
+  if jsonb_array_length(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') <> 5 then
     raise exception 'exam history identity merge lost distinct sessions';
   end if;
   if (select item ->> 'correct'
         from jsonb_array_elements(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') as item
        where item ->> 'id' = 'session-a') <> '81' then
     raise exception 'same-session incoming exam history did not win';
+  end if;
+  if (select item ->> 'correct'
+        from jsonb_array_elements(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') as item
+       where item ->> 'id' = 'session-c') <> '8' then
+    raise exception 'same-time stale session copy regressed the more complete local history';
+  end if;
+  if (select item ->> 'correct'
+        from jsonb_array_elements(p->'preped:fnp:v1:examHistory:aanpcb-fnp-c') as item
+       where item ->> 'id' = 'session-d') <> '9' then
+    raise exception 'same-time more complete incoming session history was not preferred';
   end if;
 end $$;
 

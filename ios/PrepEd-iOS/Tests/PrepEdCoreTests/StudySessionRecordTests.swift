@@ -102,15 +102,21 @@ final class StudySessionRecordTests: XCTestCase {
 
         let local = [
             record(id: "session-a", answered: 10, correct: 8),
-            record(id: "session-b", answered: 9, correct: 7)
+            record(id: "session-b", answered: 9, correct: 7),
+            record(id: "session-c", answered: 2, correct: 1)
         ]
-        let staleRemote = record(id: "session-a", answered: 0, correct: 0)
+        let remote = [
+            record(id: "session-a", answered: 0, correct: 0),
+            record(id: "session-c", answered: 10, correct: 9)
+        ]
 
-        let merged = StudySessionRecord.merging(local: local, remote: [staleRemote])
+        let merged = StudySessionRecord.merging(local: local, remote: remote)
 
-        XCTAssertEqual(merged.count, 2)
+        XCTAssertEqual(merged.count, 3)
         XCTAssertEqual(merged.first { $0.id == "session-a" }?.answered, 10)
         XCTAssertEqual(merged.first { $0.id == "session-a" }?.correct, 8)
+        XCTAssertEqual(merged.first { $0.id == "session-c" }?.answered, 10)
+        XCTAssertEqual(merged.first { $0.id == "session-c" }?.correct, 9)
     }
 
     func testHistoryMergePrefersLaterCompletionForTheSameSessionID() {
