@@ -332,6 +332,8 @@ jobs:
           echo "Pinned xtool source: $ACTUAL_XTOOL_COMMIT"
       - name: Restore pinned xtool SwiftPM build cache
         id: xtool-cache
+        timeout-minutes: 5
+        continue-on-error: true
         uses: actions/cache@v4
         with:
           path: ~/xtool/.build

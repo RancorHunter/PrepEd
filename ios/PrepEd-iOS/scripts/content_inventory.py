@@ -352,6 +352,38 @@ def main():
     fnp_count = validate_ids("FNP shared bank", fnp)
     validate_question_structure("FNP shared bank", fnp)
 
+    # Keep the machine-readable FNP schema and summary aligned with actual
+    # source status values; stale metadata can overstate release eligibility.
+    fnp_status_counts = Counter(q.get("reviewStatus") for q in fnp)
+    if None in fnp_status_counts:
+        raise AssertionError("FNP source contains questions without a reviewStatus")
+    fnp_schema = read_json(ROOT / "data/fnp/schema/question.schema.json")
+    schema_statuses = set(fnp_schema.get("properties", {}).get("reviewStatus", {}).get("enum", []))
+    metadata = read_json(ROOT / "data/fnp/metadata.json")
+    metadata_statuses = set(metadata.get("reviewStatuses", []))
+    actual_statuses = set(fnp_status_counts)
+    if not actual_statuses.issubset(schema_statuses):
+        raise AssertionError(f"FNP review statuses missing from JSON schema: {sorted(actual_statuses - schema_statuses)}")
+    if not actual_statuses.issubset(metadata_statuses):
+        raise AssertionError(f"FNP review statuses missing from metadata: {sorted(actual_statuses - metadata_statuses)}")
+    summary = metadata.get("reviewSummary", {})
+    expected_summary = {
+        "totalQuestions": fnp_count,
+        "clinicallyReviewed": fnp_status_counts["clinically_reviewed"],
+        "pendingClinicalReview": fnp_status_counts["pending_clinical_review"],
+        "draft": fnp_status_counts["draft"],
+        "draftNeedsEvidenceBasedVerification": fnp_status_counts["draft_needs_evidence_based_verification"],
+        "needsRevision": fnp_status_counts["needs_revision"],
+        "approvedForRelease": fnp_status_counts["approved_for_release"],
+    }
+    mismatched_summary = {
+        key: {"metadata": summary.get(key, 0), "source": value}
+        for key, value in expected_summary.items()
+        if summary.get(key, 0) != value
+    }
+    if mismatched_summary:
+        raise AssertionError(f"FNP metadata review summary does not match source records: {mismatched_summary}")
+
     # Reconcile the live FNP source against the current item-level audit register.
     fnp_audit = read_json(ROOT / "data/audits/fnp-individual-audit-register-v2.json")
     audit_records = fnp_audit.get("records", [])
