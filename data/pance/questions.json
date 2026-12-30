@@ -2433,5 +2433,75 @@
       "sourceQuestionId": "CMC-0008",
       "reviewNotes": "Rewritten from an individually APPROVED, evidence_based_verified CMC source item. Nursing framing removed and PA diagnostic/management task emphasized. This source audit is not PANCE-specific clinical approval; independent PA-scope, key, distractor, reference, and blueprint review remains required."
     }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ID-0006",
+    "stem": "An immunocompetent 12-year-old received the first dose of human papillomavirus (HPV) vaccine at age 11 and a second dose 7 months later. Which recommendation is correct?",
+    "options": [
+      {
+        "id": "A",
+        "text": "The series is complete because the first dose was given before age 15 and the doses were separated by at least 5 months."
+      },
+      {
+        "id": "B",
+        "text": "A third dose is required for every adolescent, regardless of age at initiation."
+      },
+      {
+        "id": "C",
+        "text": "The first dose must be repeated because the second dose was given more than 6 months later."
+      },
+      {
+        "id": "D",
+        "text": "Obtain post-vaccination HPV antibody titers before deciding whether another dose is needed."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For an immunocompetent person who starts the HPV vaccine series at age 9–14 years, two doses are recommended. The usual interval is 6–12 months, and the minimum valid interval is 5 months. This patient started before the 15th birthday and received the second dose 7 months later, so the series is complete.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Three doses are recommended when the series begins at age 15 years or older, and for immunocompromised persons. They are not required for every adolescent."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A 7-month interval is within the recommended 6–12-month interval. A dose given too late does not require restarting the series."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Routine post-vaccination serologic testing is not recommended to determine whether additional HPV vaccine doses are needed."
+        }
+      ]
+    },
+    "clinicalPearl": "Use a 2-dose HPV series when vaccination begins at ages 9–14 in an immunocompetent patient, with doses 6–12 months apart and at least 5 months between doses. Use 3 doses if initiation is at age 15 or older or the patient is immunocompromised.",
+    "references": [
+      {
+        "title": "Child and Adolescent Immunization Schedule Notes: Human Papillomavirus Vaccination",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2025,
+        "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "infectious-diseases",
+      "subtopic": "HPV vaccination schedule in adolescents",
+      "difficulty": "easy",
+      "pediatric": true,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "health-maintenance-prevention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "barkley-prep",
+      "sourceQuestionId": "BARKLEY-0017",
+      "reviewNotes": "Adapted from an individually audited Barkley item with source disposition corrected_and_verified. The original Barkley record remains draft; CDC schedule reference is recorded here as the authoritative current source. This is not independent PANCE/PA clinical approval; verify all dosing conditions and scope before release."
+    }
   }
 ]
