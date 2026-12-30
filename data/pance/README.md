@@ -1,0 +1,29 @@
+# PrepEd PANCE
+
+Independent PANCE certification implementation.
+
+## Governing blueprint
+
+The governing specification is the NCCPA Content Blueprint effective January 2025. Medical content and clinical tasks are separate blueprint dimensions. Professional Practice is its own 6% category and is not additionally classified into the other task categories. Pediatric and general-surgery percentages are overlapping tags.
+
+- Official blueprint: https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf
+- Blueprint landing page: https://www.nccpa.net/become-certified/pance-blueprint/
+- Official test-day structure: https://www.nccpa.net/become-certified/test-day/
+
+The official structure is 300 items in five 60-item blocks, 60 minutes per block, 45 total break minutes, and a 15-minute tutorial.
+
+## Content status
+
+This branch currently contains the verified blueprint and initial certification registration only. The question bank is not yet complete, independently clinically reviewed, or release-approved. Do not expose unreviewed content in standard learner sessions. PANCE question records will use new PANCE IDs and provenance metadata; source certification records remain unchanged.
+
+## Reuse policy
+
+FNP, Barkley, CCRN Adult, and AACN CMC items are candidates only. Every candidate requires PANCE relevance, PA-scope, accuracy, rationale, distractor, source currency, and blueprint review. Nursing-scope questions must not be copied unchanged. Any adaptation receives a new PANCE ID and retains source provenance.
+
+## Mock examination
+
+The target simulation follows the NCCPA structure above. Practice results are raw PrepEd performance, not an official NCCPA scaled score. Each block locks on exit or timeout in simulation mode; explanations are withheld until completion. Practice mode may show immediate explanations.
+
+## Release gate
+
+Standard sessions may load only questions marked `independently_clinically_verified` or `approved_for_release`. Editorial/evidence review alone is not represented as independent clinician sign-off.
