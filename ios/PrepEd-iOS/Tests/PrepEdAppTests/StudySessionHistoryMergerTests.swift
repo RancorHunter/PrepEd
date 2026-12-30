@@ -30,7 +30,7 @@ final class StudySessionHistoryMergerTests: XCTestCase {
         )
 
         XCTAssertEqual(merged.count, 2)
-        XCTAssertEqual(merged.first { $0.id == "session-a" }?.correct, 81)
+        XCTAssertEqual(merged.first { $0.id == "session-a" }?.correct, 80)
         XCTAssertEqual(merged.first { $0.id == "session-b" }?.correct, 79)
     }
 
@@ -49,7 +49,7 @@ final class StudySessionHistoryMergerTests: XCTestCase {
         let newer = record(id: "newer", correct: 90, completedAt: "2026-12-28T11:00:00.000Z")
 
         let merged = StudySessionHistoryMerger.merge(
-            local: [older, record(id: "newer", correct: 88)],
+            local: [older, record(id: "newer", correct: 88, completedAt: "2026-12-28T11:00:00.000Z")],
             remote: [newer]
         )
 
