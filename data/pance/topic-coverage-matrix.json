@@ -1,0 +1,1030 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedFrom": {
+    "topicInventory": "data/pance/topic-inventory.json",
+    "questionBank": "data/pance/questions.json"
+  },
+  "generatedAt": "2026-12-30",
+  "questionCount": 35,
+  "topicCount": 89,
+  "topicsWithNoQuestions": 72,
+  "topicsWithOneQuestion": 16,
+  "topicsWithMultipleQuestions": 1,
+  "policy": "One question mention is never sufficient for topic completion. Multiple items remain limited until distinct clinical presentations/tasks and references are reviewed. This is a mechanical first-pass map, not a clinical coverage audit.",
+  "topics": [
+    {
+      "topicId": "PANCE-CARDI-001",
+      "medicalCategory": "cardiovascular",
+      "topic": "Ischemic heart disease and acute coronary syndromes",
+      "expectedQuestionCoverage": 22,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-CARDI-002",
+      "medicalCategory": "cardiovascular",
+      "topic": "Heart failure and cardiomyopathy",
+      "expectedQuestionCoverage": 22,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-CARDI-003",
+      "medicalCategory": "cardiovascular",
+      "topic": "Dysrhythmias and conduction disease",
+      "expectedQuestionCoverage": 22,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-CARDI-004",
+      "medicalCategory": "cardiovascular",
+      "topic": "Hypertension, hypotension, and shock",
+      "expectedQuestionCoverage": 22,
+      "associatedQuestionIds": [
+        "PANCE-CV-0007"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-CARDI-005",
+      "medicalCategory": "cardiovascular",
+      "topic": "Valvular, congenital, and inflammatory heart disease",
+      "expectedQuestionCoverage": 22,
+      "associatedQuestionIds": [
+        "PANCE-CV-0004"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-CARDI-006",
+      "medicalCategory": "cardiovascular",
+      "topic": "Vascular and lipid disorders",
+      "expectedQuestionCoverage": 22,
+      "associatedQuestionIds": [
+        "PANCE-CV-0006"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-DERMA-001",
+      "medicalCategory": "dermatologic",
+      "topic": "Acneiform, follicular, and inflammatory eruptions",
+      "expectedQuestionCoverage": 8,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-DERMA-002",
+      "medicalCategory": "dermatologic",
+      "topic": "Papulosquamous and eczematous disorders",
+      "expectedQuestionCoverage": 8,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-DERMA-003",
+      "medicalCategory": "dermatologic",
+      "topic": "Vesiculobullous and severe drug reactions",
+      "expectedQuestionCoverage": 8,
+      "associatedQuestionIds": [
+        "PANCE-DERM-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-DERMA-004",
+      "medicalCategory": "dermatologic",
+      "topic": "Cutaneous infections and infestations",
+      "expectedQuestionCoverage": 8,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-DERMA-005",
+      "medicalCategory": "dermatologic",
+      "topic": "Skin neoplasms and premalignant lesions",
+      "expectedQuestionCoverage": 8,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-DERMA-006",
+      "medicalCategory": "dermatologic",
+      "topic": "Hair, nail, pigment, vascular, and wound disorders",
+      "expectedQuestionCoverage": 8,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-ENDOC-001",
+      "medicalCategory": "endocrine",
+      "topic": "Diabetes mellitus and acute glycemic emergencies",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [
+        "PANCE-ENDO-0001",
+        "PANCE-ENDO-0002"
+      ],
+      "questionCount": 2,
+      "coverageStatus": "limited_multiple_questions_requires_scenario_audit",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-ENDOC-002",
+      "medicalCategory": "endocrine",
+      "topic": "Thyroid disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-ENDOC-003",
+      "medicalCategory": "endocrine",
+      "topic": "Adrenal and pituitary disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-ENDOC-004",
+      "medicalCategory": "endocrine",
+      "topic": "Calcium, parathyroid, and bone-mineral disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-ENDOC-005",
+      "medicalCategory": "endocrine",
+      "topic": "Metabolic syndrome, obesity, and lipid-endocrine overlap",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-ENDOC-006",
+      "medicalCategory": "endocrine",
+      "topic": "Endocrine neoplasia and reproductive endocrine disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-EENT-001",
+      "medicalCategory": "eent",
+      "topic": "Eye emergencies and visual disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [
+        "PANCE-EENT-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-EENT-002",
+      "medicalCategory": "eent",
+      "topic": "Ear and vestibular disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-EENT-003",
+      "medicalCategory": "eent",
+      "topic": "Nasal, sinus, and allergic disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-EENT-004",
+      "medicalCategory": "eent",
+      "topic": "Oropharyngeal, laryngeal, and salivary disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-EENT-005",
+      "medicalCategory": "eent",
+      "topic": "Eye, ear, nose, and throat trauma and foreign bodies",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-EENT-006",
+      "medicalCategory": "eent",
+      "topic": "Head and neck neoplasms and congenital disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-001",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Esophageal and gastric disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-002",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Gastrointestinal bleeding and acute abdomen",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-003",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Intestinal, inflammatory, and malabsorptive disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-004",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Hepatic disorders and portal hypertension",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-005",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Biliary and pancreatic disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-006",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Colorectal, anorectal, and hernia disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-007",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Diarrhea, constipation, toxic ingestion, and foreign bodies",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GASTR-008",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "topic": "Nutrition, obesity, and pediatric GI presentations",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GENIT-001",
+      "medicalCategory": "genitourinary",
+      "topic": "Prostate and lower urinary tract disorders",
+      "expectedQuestionCoverage": 10,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GENIT-002",
+      "medicalCategory": "genitourinary",
+      "topic": "Scrotal and testicular emergencies",
+      "expectedQuestionCoverage": 10,
+      "associatedQuestionIds": [
+        "PANCE-GU-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GENIT-003",
+      "medicalCategory": "genitourinary",
+      "topic": "Urolithiasis, obstruction, and structural abnormalities",
+      "expectedQuestionCoverage": 10,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GENIT-004",
+      "medicalCategory": "genitourinary",
+      "topic": "Bladder, penile, and urethral disorders",
+      "expectedQuestionCoverage": 10,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-GENIT-005",
+      "medicalCategory": "genitourinary",
+      "topic": "Male reproductive infections and sexual health",
+      "expectedQuestionCoverage": 10,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-HEMAT-001",
+      "medicalCategory": "hematologic",
+      "topic": "Anemia and red-cell disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [
+        "PANCE-HEM-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-HEMAT-002",
+      "medicalCategory": "hematologic",
+      "topic": "Coagulation and thrombotic disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-HEMAT-003",
+      "medicalCategory": "hematologic",
+      "topic": "White-cell, platelet, and marrow disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-HEMAT-004",
+      "medicalCategory": "hematologic",
+      "topic": "Hematologic malignancies",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-HEMAT-005",
+      "medicalCategory": "hematologic",
+      "topic": "Transfusion medicine and immunohematology",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-INFEC-001",
+      "medicalCategory": "infectious-diseases",
+      "topic": "Sepsis, bacteremia, and systemic infection",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-INFEC-002",
+      "medicalCategory": "infectious-diseases",
+      "topic": "Bacterial infections by site",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-INFEC-003",
+      "medicalCategory": "infectious-diseases",
+      "topic": "Viral infections and vaccine-preventable disease",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-INFEC-004",
+      "medicalCategory": "infectious-diseases",
+      "topic": "Spirochetal and vector-borne infections",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-INFEC-005",
+      "medicalCategory": "infectious-diseases",
+      "topic": "Fungal, mycobacterial, and opportunistic infections",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-INFEC-006",
+      "medicalCategory": "infectious-diseases",
+      "topic": "Parasitic, travel-related, and perinatal infections",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-MUSCU-001",
+      "medicalCategory": "musculoskeletal",
+      "topic": "Degenerative and inflammatory joint disease",
+      "expectedQuestionCoverage": 16,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-MUSCU-002",
+      "medicalCategory": "musculoskeletal",
+      "topic": "Acute injuries, fractures, and dislocations",
+      "expectedQuestionCoverage": 16,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-MUSCU-003",
+      "medicalCategory": "musculoskeletal",
+      "topic": "Spinal disorders and back pain",
+      "expectedQuestionCoverage": 16,
+      "associatedQuestionIds": [
+        "PANCE-MS-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-MUSCU-004",
+      "medicalCategory": "musculoskeletal",
+      "topic": "Bone, joint, and soft-tissue infection",
+      "expectedQuestionCoverage": 16,
+      "associatedQuestionIds": [
+        "PANCE-MS-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-MUSCU-005",
+      "medicalCategory": "musculoskeletal",
+      "topic": "Sports, overuse, and regional extremity disorders",
+      "expectedQuestionCoverage": 16,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-MUSCU-006",
+      "medicalCategory": "musculoskeletal",
+      "topic": "Rheumatologic, metabolic bone, and limb-threatening conditions",
+      "expectedQuestionCoverage": 16,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-NEURO-001",
+      "medicalCategory": "neurologic",
+      "topic": "Cerebrovascular disease and intracranial emergencies",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [
+        "PANCE-NEURO-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-NEURO-002",
+      "medicalCategory": "neurologic",
+      "topic": "Headache and facial pain syndromes",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-NEURO-003",
+      "medicalCategory": "neurologic",
+      "topic": "Seizures, epilepsy, and altered mental status",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [
+        "PANCE-NEURO-0003"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-NEURO-004",
+      "medicalCategory": "neurologic",
+      "topic": "Neurodegenerative and movement disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-NEURO-005",
+      "medicalCategory": "neurologic",
+      "topic": "Peripheral nerve, neuromuscular, and spinal cord disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-NEURO-006",
+      "medicalCategory": "neurologic",
+      "topic": "CNS infections, trauma, and neoplasms",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PSYCH-001",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "topic": "Mood and anxiety disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PSYCH-002",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "topic": "Psychosis, trauma, and stressor-related disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PSYCH-003",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "topic": "Substance use and addictive disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PSYCH-004",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "topic": "Neurodevelopmental, disruptive, and behavioral disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PSYCH-005",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "topic": "Eating, sleep, somatic, and obsessive-compulsive disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PSYCH-006",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "topic": "Safety, capacity, abuse, and suicide risk",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PULMO-001",
+      "medicalCategory": "pulmonary",
+      "topic": "Obstructive airway disease",
+      "expectedQuestionCoverage": 18,
+      "associatedQuestionIds": [
+        "PANCE-PULM-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PULMO-002",
+      "medicalCategory": "pulmonary",
+      "topic": "Pneumonia and respiratory infections",
+      "expectedQuestionCoverage": 18,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PULMO-003",
+      "medicalCategory": "pulmonary",
+      "topic": "Pulmonary vascular and pleural disease",
+      "expectedQuestionCoverage": 18,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PULMO-004",
+      "medicalCategory": "pulmonary",
+      "topic": "Respiratory failure and diffuse parenchymal disease",
+      "expectedQuestionCoverage": 18,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PULMO-005",
+      "medicalCategory": "pulmonary",
+      "topic": "Sleep-disordered breathing and hypoventilation",
+      "expectedQuestionCoverage": 18,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PULMO-006",
+      "medicalCategory": "pulmonary",
+      "topic": "Thoracic neoplasms, congenital disease, and airway emergencies",
+      "expectedQuestionCoverage": 18,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-RENAL-001",
+      "medicalCategory": "renal",
+      "topic": "Acute kidney injury and chronic kidney disease",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-RENAL-002",
+      "medicalCategory": "renal",
+      "topic": "Glomerular and tubular disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [
+        "PANCE-RENAL-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-RENAL-003",
+      "medicalCategory": "renal",
+      "topic": "Electrolyte and acid-base disorders",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [
+        "PANCE-RENAL-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-RENAL-004",
+      "medicalCategory": "renal",
+      "topic": "Urinary infection, obstruction, and structural disease",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-RENAL-005",
+      "medicalCategory": "renal",
+      "topic": "Nephrolithiasis, dialysis, and renal replacement care",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-REPRO-001",
+      "medicalCategory": "reproductive",
+      "topic": "Pregnancy assessment and common complications",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [
+        "PANCE-REPRO-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-REPRO-002",
+      "medicalCategory": "reproductive",
+      "topic": "Obstetric emergencies and intrapartum care",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-REPRO-003",
+      "medicalCategory": "reproductive",
+      "topic": "Menstrual, ovarian, and uterine disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-REPRO-004",
+      "medicalCategory": "reproductive",
+      "topic": "Cervical, vaginal, and vulvar disorders",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-REPRO-005",
+      "medicalCategory": "reproductive",
+      "topic": "Breast disorders and reproductive neoplasms",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-REPRO-006",
+      "medicalCategory": "reproductive",
+      "topic": "Contraception, infertility, and menopause",
+      "expectedQuestionCoverage": 14,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PROFE-001",
+      "medicalCategory": "professional-practice",
+      "topic": "Ethics, consent, capacity, and confidentiality",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [
+        "PANCE-PP-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PROFE-002",
+      "medicalCategory": "professional-practice",
+      "topic": "PA role, scope, supervision, and team practice",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PROFE-003",
+      "medicalCategory": "professional-practice",
+      "topic": "Patient safety, quality, and risk management",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PROFE-004",
+      "medicalCategory": "professional-practice",
+      "topic": "Documentation, coding, and healthcare systems",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PROFE-005",
+      "medicalCategory": "professional-practice",
+      "topic": "Public health, law, and professional responsibilities",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    },
+    {
+      "topicId": "PANCE-PROFE-006",
+      "medicalCategory": "professional-practice",
+      "topic": "End-of-life care, communication, and cultural humility",
+      "expectedQuestionCoverage": 12,
+      "associatedQuestionIds": [],
+      "questionCount": 0,
+      "coverageStatus": "no_questions",
+      "reviewStatus": "requires_PA_subject_matter_review",
+      "referenceStatus": "candidate_sources_not_individually_verified"
+    }
+  ]
+}
