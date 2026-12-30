@@ -133,6 +133,7 @@ try {
   activeSessionB = sessionB;
   const key = "preped:fnp:v1:progress:aanpcb-fnp-c";
   const historyKey = "preped:fnp:v1:examHistory:aanpcb-fnp-c";
+  const attemptIdempotencyKey = "preped:fnp:v1:progress:attempt-idempotency-staging";
   const sharedCompletionTime = "2026-12-28T00:02:00.000Z";
   const deviceHistory = [
     { id: "STAGING-SESSION-A", completedAt: sharedCompletionTime, mode: "Mock Exam", total: 100, correct: 80 },
@@ -151,6 +152,37 @@ try {
     merge(sessionA3, "STAGING-DEVICE-B", deviceHistory),
     merge(sessionB, "STAGING-ACCOUNT-B")
   ]);
+  const recoveredAttemptBase = {
+    questionId: "STAGING-SESSION-QUESTION",
+    sessionID: "STAGING-RECOVERED-SESSION",
+    attemptedAt: "2026-12-29T12:00:00.000Z",
+    selectedOptionId: "A",
+    correct: false
+  };
+  const recoveredAttemptFirst = await post("/rest/v1/rpc/merge_user_progress", {
+    p_incoming: {
+      [attemptIdempotencyKey]: {
+        attempts: [
+          recoveredAttemptBase,
+          { ...recoveredAttemptBase, sessionID: "STAGING-OTHER-SESSION", selectedOptionId: "C", correct: true }
+        ]
+      }
+    }
+  }, sessionA2.access_token);
+  assert.equal(recoveredAttemptFirst.response.status, 200, "Initial session-scoped attempt merge failed.");
+  const recoveredAttemptRetry = await post("/rest/v1/rpc/merge_user_progress", {
+    p_incoming: {
+      [attemptIdempotencyKey]: {
+        attempts: [{
+          ...recoveredAttemptBase,
+          attemptedAt: "2026-12-29T12:00:01.000Z",
+          selectedOptionId: "B",
+          correct: true
+        }]
+      }
+    }
+  }, sessionA3.access_token);
+  assert.equal(recoveredAttemptRetry.response.status, 200, "Recovered session-scoped attempt retry failed.");
   const ownA = await readProgress(sessionA2, sessionA2.user.id);
   assert.equal(ownA.length, 1, "Account A did not read its own cloud progress.");
   assert.deepEqual(
@@ -162,6 +194,18 @@ try {
     ownA[0].payload[historyKey].map(item => item.id).sort(),
     ["STAGING-SESSION-A", "STAGING-SESSION-B"],
     "Concurrent same-time exam sessions with different stable IDs were collapsed."
+  );
+  const recoveredAttempts = ownA[0].payload[attemptIdempotencyKey].attempts;
+  assert.equal(recoveredAttempts.length, 2, "A recovered write duplicated an existing session/question attempt.");
+  assert.equal(
+    recoveredAttempts.find(item => item.sessionID === "STAGING-RECOVERED-SESSION")?.selectedOptionId,
+    "B",
+    "The newer recovered answer did not replace the earlier session/question attempt."
+  );
+  assert.equal(
+    recoveredAttempts.find(item => item.sessionID === "STAGING-OTHER-SESSION")?.selectedOptionId,
+    "C",
+    "A separate session's attempt was lost during idempotent merge."
   );
   assert.deepEqual(
     await readProgress(recoveryRevokedSession, sessionA2.user.id),
@@ -197,7 +241,7 @@ try {
   assert.deepEqual(await deletedRead.json(), [], "Deleted account progress was not cascaded.");
   await deleteAccount(accounts[1], sessionB);
 
-  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, refresh rotation/replay handling, recovery-code rotation and one-time recovery, revoked-access-JWT denial after recovery and local sign-out, surviving second-device access, concurrent progress and stable exam-history merge, cross-account RLS isolation, account deletion, and progress cascade.");
+  console.log("STAGING ACCEPTANCE PASSED: synthetic registration, refresh rotation/replay handling, recovery-code rotation and one-time recovery, revoked-access-JWT denial after recovery and local sign-out, surviving second-device access, concurrent progress, idempotent session/question attempt recovery, stable exam-history merge, cross-account RLS isolation, account deletion, and progress cascade.");
 } catch (error) {
   console.error(error);
   // Best-effort cleanup: a failed replay assertion may have correctly revoked
