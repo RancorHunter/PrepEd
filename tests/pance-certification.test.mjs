@@ -110,11 +110,11 @@ test("PANCE mock sampler fails closed when the approved bank is undersized",asyn
 
 test("the authored PANCE bank contains a provenance-linked rewrite and validated original category drafts",async()=>{
   const bank=JSON.parse(await readFile(new URL("../data/pance/questions.json",import.meta.url),"utf8"));
-  assert.equal(bank.length,18);
+  assert.equal(bank.length,30);
   bank.forEach(question=>assert.equal(validatePanceQuestion(question),question));
   const loaded=await loadPanceQuestionBank({fetchImpl:async()=>({ok:true,json:async()=>bank})});
-  assert.equal(loaded.length,18);
-  assert.equal(new Set(loaded.map(question=>question.questionId)).size,18);
+  assert.equal(loaded.length,30);
+  assert.equal(new Set(loaded.map(question=>question.questionId)).size,30);
   assert.equal(bank[0].questionId,"PANCE-CV-0001");
   assert.equal(validatePanceQuestion(bank[0]),bank[0]);
   assert.equal(bank[0].provenance.disposition,"rewritten");
