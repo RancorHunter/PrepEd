@@ -300,8 +300,7 @@ jobs:
             -parallel-testing-enabled NO \
             -resultBundlePath "$RUNNER_TEMP/PrepEdApp-iOSSimulator.xcresult" \
             OTHER_SWIFT_FLAGS="-DPREPED_TESTING" \
-            CODE_SIGNING_ALLOWED=YES \
-            CODE_SIGN_IDENTITY="-"
+            CODE_SIGNING_ALLOWED=NO
       - name: Run Xcode static analysis on the iOS Simulator target
         timeout-minutes: 15
         run: |
