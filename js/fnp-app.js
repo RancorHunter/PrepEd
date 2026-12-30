@@ -47,12 +47,13 @@ function homeElements(){return ["homeHero","homeMetrics","homeModes","builderSec
 function showHome(){
   homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
   $("subjectDetail").hidden=true;
+  $("panceBreak").hidden=true;
   $("questionArea").classList.remove("active");
   $("results").classList.remove("show");
   examSelect.disabled=false;
 }
 function returnToHome(){
-  stopTimer();
+  stopTimer();if(state.panceBreakTimerId){clearInterval(state.panceBreakTimerId);state.panceBreakTimerId=null;}
   state.session=[];state.sessionScope="default";state.index=0;state.responses={};
   state.selected=null;state.submitted=false;state.mock=null;state.mode="";
   state.selectedSubject=null;state.reviewMode=false;
@@ -216,7 +217,7 @@ function renderQuestion(){
   const item=state.session[state.index]; if(!item)return;
   const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||(Object.hasOwn(state.responses,question.questionId)&&!(state.examId==="pance"&&state.mock?.certificationId==="pance"));
   $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
-  $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
+  $("qMeta").textContent=(state.examId==="pance"&&state.mock?.certificationId==="pance"?"Block "+(Math.floor(state.index/60)+1)+" · Question "+(state.index%60+1)+"/60 · ":"")+question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
   $("stem").textContent=question.stem;$("stem").dataset.questionId=question.questionId; $("stem").dataset.questionId=question.questionId; $("options").replaceChildren(); state.optionDisplay=new Map();
   let order=state.optionOrder[question.questionId];
@@ -295,9 +296,11 @@ function finishSession(timeExpired=false){
 }
 function renderSubjectProgress(){
   const summary=getProgressSummary({examId:state.examId});
-  const categories=state.examId==="cmc"
-    ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
-    : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
+  const categories=state.examId==="pance"
+    ? (state.blueprints.pance?.medicalContent?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+    : state.examId==="cmc"
+      ? (state.blueprints.cmc?.domains||[]).map(domain=>({id:domain.id,label:domain.label}))
+      : state.examId==="barkley-prep" ? barkleySubjectCategories() : (state.metadata?.categories||[]);
   for(const category of categories){
     const counter=subjectProgressNodes.get(category.id);
     if(!counter)continue;
