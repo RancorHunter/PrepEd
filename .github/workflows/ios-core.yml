@@ -435,16 +435,17 @@ jobs:
               return True
 
           try:
-              print("Launching PrepEd on primary iPhone.", flush=True)
-              # Force a fresh foreground launch instead of accepting a stale process.
-              simctl(["launch", "--terminate-running-process", primary, "com.preped.mobile"])
-              time.sleep(8)
-              # A successful simctl launch returns the app PID. Do not use
-              # ps -A inside iOS: the simulator's restricted ps utility can
-              # return exit 2 even while UIKit has launched the application.
-              # The screenshot OCR gate below verifies the rendered home UI.
-              print("PrepEd launch command returned successfully; capturing the foreground interface.", flush=True)
-              simctl(["io", primary, "screenshot", str(output / "preped-ios-system.png")])
+              def relaunch_and_capture(filename):
+                  # Simulator accessibility and appearance overrides are applied
+                  # reliably at process launch. Relaunch after each setting rather
+                  # than accepting a screenshot from a stale UIKit trait collection.
+                  simctl(["launch", "--terminate-running-process", primary, "com.preped.mobile"])
+                  time.sleep(8)
+                  simctl(["io", primary, "screenshot", str(output / filename)])
+
+              print("Capturing system appearance on the light-configured simulator.", flush=True)
+              simctl(["ui", primary, "appearance", "light"])
+              relaunch_and_capture("preped-ios-system.png")
 
               if ipad:
                   print("Capturing iPad system appearance (best effort).", flush=True)
@@ -456,30 +457,18 @@ jobs:
                       )
 
               for appearance in ("light", "dark"):
-                  print(f"Capturing {appearance} appearance.", flush=True)
+                  print(f"Capturing {appearance} appearance after a fresh app launch.", flush=True)
                   simctl(["ui", primary, "appearance", appearance])
-                  time.sleep(8)
-                  simctl([
-                      "io", primary, "screenshot",
-                      str(output / f"preped-ios-{appearance}.png"),
-                  ])
+                  relaunch_and_capture(f"preped-ios-{appearance}.png")
 
-              print("Capturing largest Dynamic Type appearance.", flush=True)
+              print("Capturing largest Dynamic Type appearance after a fresh app launch.", flush=True)
               simctl(["ui", primary, "appearance", "light"])
               simctl(["ui", primary, "content_size", "accessibility-extra-extra-extra-large"])
-              time.sleep(5)
-              simctl([
-                  "io", primary, "screenshot",
-                  str(output / "preped-ios-accessibility-text.png"),
-              ])
+              relaunch_and_capture("preped-ios-accessibility-text.png")
 
-              print("Capturing increased-contrast appearance.", flush=True)
+              print("Capturing increased-contrast appearance after a fresh app launch.", flush=True)
               simctl(["ui", primary, "increase_contrast", "enabled"])
-              time.sleep(5)
-              simctl([
-                  "io", primary, "screenshot",
-                  str(output / "preped-ios-accessibility-contrast.png"),
-              ])
+              relaunch_and_capture("preped-ios-accessibility-contrast.png")
           finally:
               # Leave later Maestro flows in a deterministic default simulator state.
               simctl(["ui", primary, "appearance", "light"], optional=True)
@@ -494,6 +483,8 @@ jobs:
           # Fail closed if any primary appearance capture is a blank launch/splash frame.
           swift - "$RUNNER_TEMP" <<'SWIFT'
           import Foundation
+          import ImageIO
+          import CoreGraphics
           import Vision
 
           let root = URL(fileURLWithPath: CommandLine.arguments[1], isDirectory: true)
@@ -504,6 +495,65 @@ jobs:
               "preped-ios-accessibility-text.png",
               "preped-ios-accessibility-contrast.png",
           ]
+
+          func pixels(_ name: String) throws -> (bytes: [UInt8], width: Int, height: Int) {
+              let url = root.appendingPathComponent(name) as CFURL
+              guard let source = CGImageSourceCreateWithURL(url, nil),
+                    let image = CGImageSourceCreateImageAtIndex(source, 0, nil),
+                    let context = CGContext(
+                      data: nil,
+                      width: image.width,
+                      height: image.height,
+                      bitsPerComponent: 8,
+                      bytesPerRow: image.width * 4,
+                      space: CGColorSpaceCreateDeviceRGB(),
+                      bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue
+                    ),
+                    let data = context.data else {
+                  throw NSError(domain: "PrepEdScreenshotAudit", code: 1)
+              }
+              context.draw(image, in: CGRect(x: 0, y: 0, width: image.width, height: image.height))
+              let buffer = data.assumingMemoryBound(to: UInt8.self)
+              return (
+                  Array(UnsafeBufferPointer(start: buffer, count: image.width * image.height * 4)),
+                  image.width,
+                  image.height
+              )
+          }
+
+          func changedPixelRatio(_ first: String, _ second: String) throws -> Double {
+              let a = try pixels(first)
+              let b = try pixels(second)
+              guard a.width == b.width && a.height == b.height else {
+                  throw NSError(domain: "PrepEdScreenshotAudit", code: 2)
+              }
+              var changed = 0
+              let total = a.width * a.height
+              for pixel in 0..<total {
+                  let offset = pixel * 4
+                  if (0..<3).contains(where: { abs(Int(a.bytes[offset + $0]) - Int(b.bytes[offset + $0])) > 12 }) {
+                      changed += 1
+                  }
+              }
+              return Double(changed) / Double(total)
+          }
+
+          let lightDarkDifference = try changedPixelRatio("preped-ios-light.png", "preped-ios-dark.png")
+          guard lightDarkDifference > 0.05 else {
+              fatalError("Light/dark screenshots are effectively identical (changed pixels: \\(lightDarkDifference)).")
+          }
+          let dynamicTypeDifference = try changedPixelRatio("preped-ios-light.png", "preped-ios-accessibility-text.png")
+          guard dynamicTypeDifference > 0.01 else {
+              fatalError("Largest Dynamic Type screenshot did not materially change the UI (changed pixels: \\(dynamicTypeDifference)).")
+          }
+          let contrastDifference = try changedPixelRatio("preped-ios-light.png", "preped-ios-accessibility-contrast.png")
+          guard contrastDifference > 0.01 else {
+              fatalError("Increased-contrast screenshot did not materially change the UI (changed pixels: \\(contrastDifference)).")
+          }
+          print("Verified light/dark screenshot difference: \\(lightDarkDifference)")
+          print("Verified Dynamic Type screenshot difference: \\(dynamicTypeDifference)")
+          print("Verified increased-contrast screenshot difference: \\(contrastDifference)")
+
           for name in names {
               let url = root.appendingPathComponent(name)
               let request = VNRecognizeTextRequest()
