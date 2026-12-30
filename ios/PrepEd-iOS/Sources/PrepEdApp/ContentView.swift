@@ -8,48 +8,78 @@ import AppKit
 
 enum PrepEdPalette {
     #if os(iOS)
-    // Graphite & Ice Blue: a consistent app identity with accessible light/dark
-    // variants. Dynamic UIColor providers follow the selected SwiftUI scheme.
-    static let background = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.063, green: 0.094, blue: 0.125, alpha: 1)
-            : UIColor(red: 0.953, green: 0.969, blue: 0.980, alpha: 1)
-    })
-    static let surface = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.106, green: 0.157, blue: 0.200, alpha: 1)
-            : UIColor.white
-    })
-    static let primary = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.929, green: 0.957, blue: 0.973, alpha: 1)
-            : UIColor(red: 0.094, green: 0.169, blue: 0.220, alpha: 1)
-    })
-    static let muted = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.659, green: 0.729, blue: 0.776, alpha: 1)
-            : UIColor(red: 0.370, green: 0.450, blue: 0.500, alpha: 1)
-    })
-    static let ice = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.486, green: 0.788, blue: 0.937, alpha: 1)
-            : UIColor(red: 0.071, green: 0.400, blue: 0.545, alpha: 1)
-    })
-    static let success = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 0.475, green: 0.839, blue: 0.604, alpha: 1)
-            : UIColor(red: 0.090, green: 0.420, blue: 0.227, alpha: 1)
-    })
-    static let warning = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 1.000, green: 0.769, blue: 0.420, alpha: 1)
-            : UIColor(red: 0.541, green: 0.294, blue: 0.000, alpha: 1)
-    })
-    static let urgent = Color(uiColor: UIColor { traits in
-        traits.userInterfaceStyle == .dark
-            ? UIColor(red: 1.000, green: 0.482, blue: 0.447, alpha: 1)
-            : UIColor(red: 0.706, green: 0.137, blue: 0.094, alpha: 1)
-    })
+    // Graphite & Ice Blue follows both the selected color scheme and the
+    // system's increased-contrast accessibility setting.
+    private static func dynamicColor(
+        light: UIColor,
+        dark: UIColor,
+        highContrastLight: UIColor,
+        highContrastDark: UIColor
+    ) -> Color {
+        Color(uiColor: UIColor { traits in
+            let isDark = traits.userInterfaceStyle == .dark
+            let isHighContrast = traits.accessibilityContrast == .high
+            if isHighContrast {
+                return isDark ? highContrastDark : highContrastLight
+            }
+            return isDark ? dark : light
+        })
+    }
+
+    static let background = dynamicColor(
+        light: UIColor(red: 0.953, green: 0.969, blue: 0.980, alpha: 1),
+        dark: UIColor(red: 0.063, green: 0.094, blue: 0.125, alpha: 1),
+        highContrastLight: UIColor(red: 0.953, green: 0.969, blue: 0.980, alpha: 1),
+        highContrastDark: UIColor(red: 0.040, green: 0.063, blue: 0.086, alpha: 1)
+    )
+    static let surface = dynamicColor(
+        light: .white,
+        dark: UIColor(red: 0.106, green: 0.157, blue: 0.200, alpha: 1),
+        highContrastLight: .white,
+        highContrastDark: UIColor(red: 0.063, green: 0.094, blue: 0.125, alpha: 1)
+    )
+    static let primary = dynamicColor(
+        light: UIColor(red: 0.094, green: 0.169, blue: 0.220, alpha: 1),
+        dark: UIColor(red: 0.929, green: 0.957, blue: 0.973, alpha: 1),
+        highContrastLight: UIColor(red: 0.051, green: 0.102, blue: 0.137, alpha: 1),
+        highContrastDark: .white
+    )
+    static let muted = dynamicColor(
+        light: UIColor(red: 0.370, green: 0.450, blue: 0.500, alpha: 1),
+        dark: UIColor(red: 0.659, green: 0.729, blue: 0.776, alpha: 1),
+        highContrastLight: UIColor(red: 0.220, green: 0.306, blue: 0.357, alpha: 1),
+        highContrastDark: UIColor(red: 0.835, green: 0.890, blue: 0.925, alpha: 1)
+    )
+    static let ice = dynamicColor(
+        light: UIColor(red: 0.071, green: 0.400, blue: 0.545, alpha: 1),
+        dark: UIColor(red: 0.486, green: 0.788, blue: 0.937, alpha: 1),
+        highContrastLight: UIColor(red: 0.024, green: 0.290, blue: 0.416, alpha: 1),
+        highContrastDark: UIColor(red: 0.643, green: 0.890, blue: 1.000, alpha: 1)
+    )
+    static let border = dynamicColor(
+        light: UIColor(red: 0.850, green: 0.902, blue: 0.929, alpha: 1),
+        dark: UIColor(red: 0.180, green: 0.275, blue: 0.337, alpha: 1),
+        highContrastLight: UIColor(red: 0.071, green: 0.400, blue: 0.545, alpha: 1),
+        highContrastDark: UIColor(red: 0.486, green: 0.788, blue: 0.937, alpha: 1)
+    )
+    static let success = dynamicColor(
+        light: UIColor(red: 0.090, green: 0.420, blue: 0.227, alpha: 1),
+        dark: UIColor(red: 0.475, green: 0.839, blue: 0.604, alpha: 1),
+        highContrastLight: UIColor(red: 0.055, green: 0.310, blue: 0.157, alpha: 1),
+        highContrastDark: UIColor(red: 0.580, green: 0.925, blue: 0.690, alpha: 1)
+    )
+    static let warning = dynamicColor(
+        light: UIColor(red: 0.541, green: 0.294, blue: 0.000, alpha: 1),
+        dark: UIColor(red: 1.000, green: 0.769, blue: 0.420, alpha: 1),
+        highContrastLight: UIColor(red: 0.392, green: 0.196, blue: 0.000, alpha: 1),
+        highContrastDark: UIColor(red: 1.000, green: 0.843, blue: 0.573, alpha: 1)
+    )
+    static let urgent = dynamicColor(
+        light: UIColor(red: 0.706, green: 0.137, blue: 0.094, alpha: 1),
+        dark: UIColor(red: 1.000, green: 0.482, blue: 0.447, alpha: 1),
+        highContrastLight: UIColor(red: 0.522, green: 0.082, blue: 0.055, alpha: 1),
+        highContrastDark: UIColor(red: 1.000, green: 0.620, blue: 0.580, alpha: 1)
+    )
     #elseif os(macOS)
     static let background = Color(nsColor: .windowBackgroundColor)
     static let surface = Color(nsColor: .controlBackgroundColor)
@@ -235,7 +265,7 @@ private struct CertificationCard: View {
             .background(PrepEdPalette.surface, in: RoundedRectangle(cornerRadius: 18))
             .overlay {
                 RoundedRectangle(cornerRadius: 18)
-                    .stroke(PrepEdPalette.ice.opacity(0.13), lineWidth: 1)
+                    .stroke(PrepEdPalette.border, lineWidth: 1)
             }
             .contentShape(RoundedRectangle(cornerRadius: 18))
         }
