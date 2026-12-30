@@ -91,7 +91,9 @@ final class StudyProgressIndexTests: XCTestCase {
         )
 
         XCTAssertTrue(timestamp.contains("."))
-        XCTAssertNotNil(ISO8601DateFormatter().date(from: timestamp))
+        let parser = ISO8601DateFormatter()
+        parser.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        XCTAssertNotNil(parser.date(from: timestamp))
     }
 
 }
