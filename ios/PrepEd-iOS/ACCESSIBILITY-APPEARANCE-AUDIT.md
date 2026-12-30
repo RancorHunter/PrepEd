@@ -1,14 +1,15 @@
 # Native iOS accessibility and appearance audit
 
-**Date:** 2026-12-28  
-**Status:** implementation review complete; device/manual acceptance remains open.
+**Date:** 2026-12-30  
+**Status:** dynamic appearance and increased-contrast implementation updated; simulator screenshot validation is automated; physical-device/manual acceptance remains open.
 
 ## Implemented
 
 - Persisted System / Light / Dark selection using device-local `@AppStorage`; the setting is independent of account and certification namespaces.
-- Removed the root forced-dark appearance and replaced fixed dark backgrounds/text with semantic system background, secondary background, label, and secondary-label colors.
-- Selected contrasting ice-blue accents for light and dark appearances.
+- Removed the root forced-dark appearance. Graphite & Ice Blue uses dynamic UIKit trait providers for light, dark, and increased-contrast variants, including backgrounds, surfaces, primary/muted text, accents, status colors, and card borders.
+- Added explicit high-contrast colors for light and dark appearance; standard and high-contrast text/accent colors are measured against the actual app background.
 - Kept standard SwiftUI text styles for content so Dynamic Type can scale them. The remaining fixed-size 46-point completion icon is decorative and hidden from accessibility.
+- The CI screenshot gate now relaunches the app after each simulator appearance/content-size/contrast change, checks that light and dark screenshots differ, and verifies material Dynamic Type and increased-contrast changes. The prior run's first screenshots were identical because the app was not relaunched after trait changes.
 - Added accessible account-button label, hint, and a 44×44-point minimum target.
 - Added a 44×44-point minimum target and descriptive hint to the bookmark action.
 - Added question-option labels and selection hints; selected options expose the selected trait.
@@ -20,14 +21,22 @@
 
 The custom accent RGB values were evaluated using the WCAG relative-luminance contrast formula:
 
-| Appearance | Foreground accent | Reference background | Calculated ratio |
+| Appearance | Foreground | Reference background | Calculated ratio |
 |---|---|---|---:|
-| Light | #0A5985 | #FFFFFF | 7.55:1 |
-| Light | #0A5985 | #F2F2F7 | 6.77:1 |
-| Dark | #6BC7F0 | #1C1C1E | 8.96:1 |
-| Dark | #6BC7F0 | #2C2C2E | 7.34:1 |
+| Light | Accent #12668B | Background #F3F7FA | 5.91:1 |
+| Light | Accent #12668B | Surface #FFFFFF | 6.37:1 |
+| Light | Muted text #5E7380 | Background #F3F7FA | 4.60:1 |
+| Light | Primary text #182B38 | Background #F3F7FA | 13.52:1 |
+| Dark | Accent #7CC9EF | Background #101820 | 9.76:1 |
+| Dark | Accent #7CC9EF | Surface #1B2833 | 8.20:1 |
+| Dark | Muted text #A8BAC6 | Background #101820 | 8.95:1 |
+| Dark | Primary text #EDF4F8 | Background #101820 | 16.10:1 |
+| High-contrast light | Accent #064A6A | Background #F3F7FA | 8.88:1 |
+| High-contrast light | Muted text #384E5B | Background #F3F7FA | 8.09:1 |
+| High-contrast dark | Accent #A4E3FF | Background #0A1016 | 13.66:1 |
+| High-contrast dark | Muted text #D5E3EC | Background #0A1016 | 14.59:1 |
 
-These calculations cover the explicit accent colors against representative system surfaces. They do **not** establish contrast compliance for every semantic color, overlay, disabled state, image, or runtime surface. Full screenshot-based contrast validation remains required.
+These calculations use the RGB values in PrepEdPalette and WCAG relative luminance. They cover the listed text/accent pairs only; they do **not** establish contrast compliance for every overlay, disabled state, image, or runtime surface. The screenshot gate checks actual rendered differences, but full contrast compliance still requires visual review.
 
 ## Manual acceptance still required
 
