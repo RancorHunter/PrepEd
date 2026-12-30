@@ -567,11 +567,20 @@ jobs:
               # Force a fresh foreground launch instead of accepting a stale process.
               simctl(["launch", "--terminate-running-process", primary, "com.preped.mobile"])
               time.sleep(8)
-              process_list = subprocess.run(
+              process_table = subprocess.run(
+                  ["xcrun", "simctl", "spawn", primary, "ps", "-A"],
+                  capture_output=True, text=True, timeout=30, check=False,
+              )
+              launchd_jobs = subprocess.run(
                   ["xcrun", "simctl", "spawn", primary, "launchctl", "list"],
                   capture_output=True, text=True, timeout=30, check=False,
               )
-              if process_list.returncode != 0 or "com.preped.mobile" not in process_list.stdout:
+              app_process_alive = (
+                  process_table.returncode == 0
+                  and any("PrepEdApp" in line or "com.preped.mobile" in line
+                          for line in process_table.stdout.splitlines())
+              )
+              if not app_process_alive:
                   report_roots = [
                       Path.home() / "Library/Logs/DiagnosticReports",
                       Path.home() / "Library/Developer/CoreSimulator/Devices" / primary / "data/Library/Logs/CrashReporter",
@@ -592,9 +601,9 @@ jobs:
                           report_text.append(f"Could not read {report}: {error}")
                   raise RuntimeError(
                       "PrepEd did not remain running after launch. "
-                      f"launchctl exit={process_list.returncode}; "
-                      f"matching process={('com.preped.mobile' in process_list.stdout)}; "
-                      f"reports={report_text}"
+                      f"ps exit={process_table.returncode}; ps output={process_table.stdout[-12000:]}; "
+                      f"launchctl exit={launchd_jobs.returncode}; "
+                      f"launchctl output={launchd_jobs.stdout[-12000:]}; reports={report_text}"
                   )
               simctl(["io", primary, "screenshot", str(output / "preped-ios-system.png")])
 
