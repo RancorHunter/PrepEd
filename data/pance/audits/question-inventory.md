@@ -2,11 +2,11 @@
 
 Generated from `data/pance/questions.json` on 2026-12-30.
 
-- Total unique question records: **30**
-- Rewritten source questions: **13**
+- Total unique question records: **35**
+- Rewritten source questions: **18**
 - Original PANCE questions: **17**
 - Unchanged reused questions: **0**
-- Pending independent clinical review: **30**
+- Pending independent clinical review: **35**
 - Independently clinically verified: **0**
 - Approved for release: **0**
 - Pediatric tag: **3**
@@ -16,7 +16,7 @@ Generated from `data/pance/questions.json` on 2026-12-30.
 
 | NCCPA medical content category | Current items |
 |---|---:|
-| Cardiovascular | 2 |
+| Cardiovascular | 7 |
 | Dermatologic | 1 |
 | Endocrine | 3 |
 | EENT | 1 |
@@ -38,9 +38,9 @@ Generated from `data/pance/questions.json` on 2026-12-30.
 |---|---:|
 | History Taking and Physical Examination | 2 |
 | Diagnostic and Laboratory Studies | 5 |
-| Formulating Most Likely Diagnosis | 3 |
+| Formulating Most Likely Diagnosis | 7 |
 | Health Maintenance, Education, and Prevention | 1 |
-| Clinical Intervention | 10 |
+| Clinical Intervention | 11 |
 | Pharmaceutical Therapeutics | 7 |
 | Foundational Scientific Concepts | 1 |
 | Professional Practice | 1 |
