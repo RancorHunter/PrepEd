@@ -30,3 +30,10 @@ The blueprint's medical-content and task weights govern allocation. Pediatric an
 
 ## Batch status
 No PANCE question batches existed in the inspected repository at branch creation. Batch 001 must not be marked complete until exactly 50 questions pass the defined validation checks.
+
+## Current production inventory (2026-12-30)
+- Batch 001: 50 original draft items committed at `content/pance/batches/batch-001.json`.
+- Batch 001 QA disposition: `NOT_ACCEPTED_FOR_RELEASE`; 50 drafts, 0 evidence-verified, 0 release-approved.
+- The QA report is `content/pance/reports/batch-001-qa.json`.
+- Structural validation confirms exactly 50 unique IDs and required top-level fields. Clinical claim verification, individualized distractor rationales, full duplicate screening, and independent clinician review remain outstanding.
+- No item is represented as independently clinician-reviewed or release-approved.
