@@ -2,14 +2,14 @@
 
 Generated from `data/pance/questions.json` on 2026-12-30.
 
-- Total unique question records: **36**
-- Rewritten source questions: **19**
+- Total unique question records: **46**
+- Rewritten source questions: **29**
 - Original PANCE questions: **17**
 - Unchanged reused questions: **0**
-- Pending independent clinical review: **36**
+- Pending independent clinical review: **46**
 - Independently clinically verified: **0**
 - Approved for release: **0**
-- Pediatric tag: **4**
+- Pediatric tag: **8**
 - General-surgery tag: **2**
 
 ## Medical content distribution
