@@ -4036,5 +4036,10 @@
       "associatedQuestionIds": []
     }
   ],
-  "officialTopicAreaCount": 164
+  "officialTopicAreaCount": 164,
+  "tagSemantics": {
+    "pediatricRelevance": "Indicates that a pediatric presentation or pediatric-specific condition belongs in the study cluster; it does not mean every question on the topic should carry the pediatric tag. Only questions whose patient scenario is pediatric count toward the 12–15% exam overlay.",
+    "generalSurgeryRelevance": "Indicates that surgical disease, procedure, perioperative management, or surgical disposition is part of the topic cluster; only questions that actually test a general-surgery topic count toward the 8–10% overlay.",
+    "specialPopulationTags": "Planning prompts for question authors, not assertions that every condition in the cluster applies to every listed population."
+  }
 }
