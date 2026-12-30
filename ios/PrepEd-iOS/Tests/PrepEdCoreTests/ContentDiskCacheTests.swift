@@ -23,6 +23,21 @@ final class ContentDiskCacheTests: XCTestCase {
         XCTAssertEqual(restored, source)
     }
 
+    func testUnavailableCacheStorageFailsClosedWithoutReturningPartialData() async {
+        // /dev/null is a file, not a directory. It deterministically simulates
+        // an unavailable/full cache volume on Linux and Apple simulator hosts.
+        let directory = URL(
+            fileURLWithPath: "/dev/null/preped-cache-\(UUID().uuidString)",
+            isDirectory: true
+        )
+        let cache = ContentDiskCache(directory: directory)
+        let source = URL(string: "https://content.example.test/questions.json")!
+
+        await cache.store(Data("downloaded payload".utf8), for: source)
+
+        XCTAssertNil(await cache.load(for: source))
+    }
+
     func testDifferentSourceURLsDoNotShareCachedAssets() async throws {
         let directory = FileManager.default.temporaryDirectory
             .appendingPathComponent("PrepEdContentCacheTests-\(UUID().uuidString)", isDirectory: true)
