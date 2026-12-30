@@ -297,7 +297,7 @@ function finishSession(timeExpired=false){
   const score=state.mock?scoreMockExam(state.mock,state.responses):scoreAttempt(items,state.responses);
   try{recordSessionResult(state.examId,{mode:state.mode,total:score.total,correct:score.correct,incorrect:score.incorrect,percent:score.percent,isMockExam:Boolean(state.mock),examTotalItems:state.mock?.totalItems??null,scoredItems:state.mock?.scoredItems??null,simulatedPretestItems:state.mock?.simulatedPretestItems??0,durationMinutes:state.mock?.durationMinutes??null,timeExpired,startedAt:state.startedAt});}catch(error){notice("Session finished, but exam history could not be saved: "+error.message,"error");}
   $("questionArea").classList.remove("active");$("results").classList.add("show");
-  const label=state.mock?" scored questions (simulated pretest excluded)":" questions";
+  const label=state.mock?(state.examId==="pance"?" questions":" scored questions (simulated pretest excluded)"):" questions";
   $("resultTitle").textContent=timeExpired?"Time expired":"Session complete";
   $("resultSummary").textContent=score.correct+" correct · "+score.incorrect+" incorrect or unanswered · "+score.percent+"% across "+score.total+label+".";
   $("reviewMissed").hidden=!getProgressSummary({examId:state.examId}).missedQuestionIds.length;
