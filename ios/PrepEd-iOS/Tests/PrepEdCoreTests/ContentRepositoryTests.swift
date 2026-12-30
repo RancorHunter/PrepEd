@@ -124,6 +124,33 @@ final class ContentRepositoryTests: XCTestCase {
         }
     }
 
+    func testFNPQuestionsAwaitingIndependentReviewAreExcludedFromBothCertifications() async throws {
+        let baseURL = URL(string: "https://fnp-review-gate-\(UUID().uuidString).test")!
+        let approved = fnpQuestion(id: "FNP-ELIGIBLE-001")
+        let pending = fnpQuestion(
+            id: "FNP-PENDING-001",
+            reviewStatus: "draft_needs_evidence_based_verification",
+            aanpcbEligible: false,
+            anccEligible: false
+        )
+        StubURLProtocol.handler = { request in
+            XCTAssertEqual(request.url?.path, "/data/fnp/questions.json")
+            return (self.response(for: request), Data("[\(approved),\(pending)]".utf8))
+        }
+
+        let repository = ContentRepository(
+            baseURL: baseURL,
+            internalPreviewBaseURL: nil,
+            session: Self.session()
+        )
+
+        let fnpC = try await repository.loadQuestions(for: .fnpC)
+        let fnpBC = try await repository.loadQuestions(for: .fnpBC)
+
+        XCTAssertEqual(fnpC.map(\.id), ["FNP-ELIGIBLE-001"])
+        XCTAssertEqual(fnpBC.map(\.id), ["FNP-ELIGIBLE-001"])
+    }
+
     func testDuplicateQuestionIDsAreRejected() async {
         let baseURL = URL(string: "https://duplicate-\(UUID().uuidString).test")!
         let question = fnpQuestion(id: "FNP-DUPLICATE")
@@ -156,7 +183,12 @@ final class ContentRepositoryTests: XCTestCase {
         )!
     }
 
-    private func fnpQuestion(id: String) -> String {
+    private func fnpQuestion(
+        id: String,
+        reviewStatus: String = "clinically_reviewed",
+        aanpcbEligible: Bool = true,
+        anccEligible: Bool = true
+    ) -> String {
         """
         {
           "questionId":"\(id)",
@@ -165,8 +197,11 @@ final class ContentRepositoryTests: XCTestCase {
           "options":{"A":"One","B":"Two","C":"Three","D":"Four"},
           "correctOptionId":"A",
           "rationale":"Because",
-          "examMappings":{"aanpcbFnpC":{"eligible":true,"practiceDomain":"assess"}},
-          "reviewStatus":"clinically_reviewed"
+          "examMappings":{
+            "aanpcbFnpC":{"eligible":\(aanpcbEligible),"practiceDomain":"assess"},
+            "anccFnpBc":{"eligible":\(anccEligible),"contentDomain":"assessment"}
+          },
+          "reviewStatus":"\(reviewStatus)"
         }
         """
     }
