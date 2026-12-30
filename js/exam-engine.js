@@ -369,28 +369,32 @@ export function buildPanceMockExam(questions, blueprint, {
       Math.max(0, minSurgery - surgery) + Math.max(0, surgery - maxSurgery);
   };
   // Swap only within a subject/task cell, preserving both blueprint marginals.
+  let pediatricCount = selected.filter(q => q.taxonomy.pediatric).length;
+  let surgeryCount = selected.filter(q => q.taxonomy.generalSurgery).length;
+  const penalty = (pediatric, surgery) =>
+    Math.max(0, minPediatric - pediatric) + Math.max(0, pediatric - maxPediatric) +
+    Math.max(0, minSurgery - surgery) + Math.max(0, surgery - maxSurgery);
   for (let iteration = 0; iteration < 300; iteration++) {
     let best = null, bestGain = 0;
+    const before = penalty(pediatricCount, surgeryCount);
     for (const group of groups.values()) {
       for (let i = 0; i < group.chosen.length; i++) {
+        const outgoing = group.chosen[i];
         for (let j = 0; j < group.remaining.length; j++) {
-          const before = violation(selected);
-          const outgoing = group.chosen[i], incoming = group.remaining[j];
-          selected[selected.indexOf(outgoing)] = incoming;
-          const after = violation(selected);
-          selected[selected.indexOf(incoming)] = outgoing;
-          const gain = before - after;
-          if (gain > bestGain) { bestGain = gain; best = { group, i, j, outgoing, incoming }; }
+          const incoming = group.remaining[j];
+          const nextPediatric = pediatricCount - Number(outgoing.taxonomy.pediatric) + Number(incoming.taxonomy.pediatric);
+          const nextSurgery = surgeryCount - Number(outgoing.taxonomy.generalSurgery) + Number(incoming.taxonomy.generalSurgery);
+          const gain = before - penalty(nextPediatric, nextSurgery);
+          if (gain > bestGain) { bestGain = gain; best = { group, i, j, outgoing, incoming, nextPediatric, nextSurgery }; }
         }
       }
     }
     if (!best || bestGain <= 0) break;
-    const { group, i, j, outgoing, incoming } = best;
+    const { group, i, j, outgoing, incoming, nextPediatric, nextSurgery } = best;
     group.chosen[i] = incoming; group.remaining[j] = outgoing;
     selected[selected.indexOf(outgoing)] = incoming;
+    pediatricCount = nextPediatric; surgeryCount = nextSurgery;
   }
-  const pediatricCount = selected.filter(q => q.taxonomy.pediatric).length;
-  const surgeryCount = selected.filter(q => q.taxonomy.generalSurgery).length;
   if (pediatricCount < minPediatric || pediatricCount > maxPediatric || surgeryCount < minSurgery || surgeryCount > maxSurgery) {
     const error = new Error("PANCE bank cannot meet the NCCPA pediatric and general-surgery coverage ranges while preserving both blueprint dimensions.");
     error.crossCategoryShortages = { pediatric: { minimum: minPediatric, maximum: maxPediatric, availableSelected: pediatricCount }, generalSurgery: { minimum: minSurgery, maximum: maxSurgery, availableSelected: surgeryCount } };
