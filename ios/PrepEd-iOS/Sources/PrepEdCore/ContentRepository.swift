@@ -172,27 +172,54 @@ actor ContentDiskCache {
     static let shared = ContentDiskCache()
 
     private let directory: URL
+    private let legacyDirectory: URL?
 
     init(directory: URL? = nil) {
-        self.directory = directory ?? FileManager.default.urls(
-            for: .cachesDirectory,
-            in: .userDomainMask
-        ).first!.appendingPathComponent("PrepEdContentCache", isDirectory: true)
-        try? FileManager.default.createDirectory(
+        let fileManager = FileManager.default
+        if let directory {
+            self.directory = directory
+            self.legacyDirectory = nil
+        } else {
+            self.directory = fileManager.urls(
+                for: .applicationSupportDirectory,
+                in: .userDomainMask
+            ).first!.appendingPathComponent("PrepEdContentCache", isDirectory: true)
+            self.legacyDirectory = fileManager.urls(
+                for: .cachesDirectory,
+                in: .userDomainMask
+            ).first?.appendingPathComponent("PrepEdContentCache", isDirectory: true)
+        }
+        try? fileManager.createDirectory(
             at: self.directory,
             withIntermediateDirectories: true
         )
+        // The content is reproducible from PrepEd's published source; keep it
+        // persistent for offline use but exclude it from device backups.
+        var values = URLResourceValues()
+        values.isExcludedFromBackup = true
+        var cacheDirectory = self.directory
+        try? cacheDirectory.setResourceValues(values)
     }
 
     func load(for url: URL) -> Data? {
-        try? Data(contentsOf: fileURL(for: url))
+        if let current = try? Data(contentsOf: fileURL(for: url, in: directory)) {
+            return current
+        }
+        // Preserve offline content downloaded by earlier versions, which used
+        // the purgeable Caches directory, and migrate it lazily on first read.
+        guard let legacyDirectory,
+              let legacy = try? Data(contentsOf: fileURL(for: url, in: legacyDirectory)) else {
+            return nil
+        }
+        store(legacy, for: url)
+        return legacy
     }
 
     func store(_ data: Data, for url: URL) {
-        try? data.write(to: fileURL(for: url), options: .atomic)
+        try? data.write(to: fileURL(for: url, in: directory), options: .atomic)
     }
 
-    private func fileURL(for url: URL) -> URL {
+    private func fileURL(for url: URL, in directory: URL) -> URL {
         let key = Data(url.absoluteString.utf8).base64EncodedString()
             .replacingOccurrences(of: "/", with: "_")
             .replacingOccurrences(of: "+", with: "-")
