@@ -14,7 +14,7 @@ The official structure is 300 items in five 60-item blocks, 60 minutes per block
 
 ## Content status
 
-This branch contains the verified blueprint, independent certification registration, mock-exam sampler, and tutorial/block/break UI. The bank currently contains 35 draft questions: 18 rewritten, provenance-linked questions from FNP-C and AACN CMC, plus 17 original PANCE questions. The bank is not complete, independently clinically reviewed, or release-approved, and is excluded from standard learner sessions. It is excluded from standard learner sessions. The initial minimum planning threshold is 1,200 unique items, sufficient for four non-overlapping 300-question simulations; this is not a cap and must increase if blueprint topic coverage or variety requires it. PANCE question records use new PANCE IDs and provenance metadata; source certification records remain unchanged.
+This branch contains the verified blueprint, independent certification registration, mock-exam sampler, and tutorial/block/break UI. The bank currently contains 35 draft questions: 18 rewritten, provenance-linked questions from FNP-C and AACN CMC, plus 17 original PANCE questions. The bank is not complete, independently clinically reviewed, or release-approved, and is excluded from standard learner sessions. The user-set minimum content target is **1,200 unique questions**, sufficient for four non-overlapping 300-question simulations. This is a minimum, not a cap; the final bank must grow beyond 1,200 if needed to achieve adequate blueprint topic coverage, difficulty balance, and meaningful clinical variety. PANCE question records use new PANCE IDs and provenance metadata; source certification records remain unchanged.
 
 ## Reuse policy
 
