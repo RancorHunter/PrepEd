@@ -1,12 +1,12 @@
 # PANCE clinical review inventory
 
-As of 2026-12-30, the PANCE bank contains 35 unique questions.
+As of 2026-12-30, the PANCE bank contains 36 unique questions.
 
 | Disposition | Count |
 |---|---:|
-| Rewritten from FNP-C and AACN CMC | 18 |
+| Rewritten from FNP-C, AACN CMC, and Barkley | 19 |
 | Original PANCE drafts | 17 |
-| Evidence-reviewed, awaiting independent clinical review | 35 |
+| Evidence-reviewed, awaiting independent clinical review | 36 |
 | Independently clinically verified | 0 |
 | Approved for release | 0 |
 
@@ -31,7 +31,7 @@ No item is eligible for standard learner sessions until it reaches `independentl
 
 - Medical content: all 15 categories represented at least once.
 - Clinical task: all eight categories represented at least once.
-- Pediatric tag: 3 questions.
+- Pediatric tag: 4 questions.
 - General-surgery tag: 2 questions.
 - Project bank target: 1,200 unique items for four non-overlapping 300-item mock forms; the final bank may exceed this target if topic coverage or variety requires it.
 
