@@ -100,7 +100,7 @@ function pool(filters={}){
 }
 
 function saveActiveSession(){
-  if(!state.session.length||!$("questionArea").classList.contains("active")||$("results").classList.contains("show"))return;
+  if(!state.session.length||(!$("questionArea").classList.contains("active")&&$("panceBreak").hidden)||$("results").classList.contains("show"))return;
   try{
     const scope=state.sessionScope||"default";
     writeStored(activeSessionKey(state.examId,scope).replace("preped:fnp:v1:",""),{
@@ -214,7 +214,7 @@ function startMode(mode) {
 }
 function renderQuestion(){
   const item=state.session[state.index]; if(!item)return;
-  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||Object.hasOwn(state.responses,question.questionId);
+  const question=item.question; state.selected=state.responses[question.questionId]??null; state.submitted=state.reviewMode||(Object.hasOwn(state.responses,question.questionId)&&!(state.examId==="pance"&&state.mock?.certificationId==="pance"));
   $("modePill").textContent=state.mode+(item.scoring==="simulated-pretest"?" · SIMULATED PRETEST":"");
   $("qMeta").textContent=question.taxonomy.subjectId+" · "+question.taxonomy.subtopic+" · "+question.taxonomy.difficulty;
   $("position").textContent=(state.index+1)+" / "+state.session.length;
@@ -228,11 +228,11 @@ function renderQuestion(){
     button.textContent=label+". "+option.text;
     if(state.selected===option.id)button.classList.add("selected");
     if(state.submitted){button.disabled=true;if(!state.mock||state.reviewMode){if(option.id===question.correctOptionId)button.classList.add("correct");else if(option.id===state.selected)button.classList.add("wrong");}}
-    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
+    button.addEventListener("click",()=>{if(state.submitted)return;state.selected=option.id;if(state.examId==="pance"&&state.mock?.certificationId==="pance")state.responses[question.questionId]=option.id;document.querySelectorAll(".option").forEach(x=>x.classList.toggle("selected",x===button));saveActiveSession();});
     $("options").append(button);
   });
   const bookmarked=getBookmarkedQuestionIds(state.examId).includes(question.questionId);$("bookmark").textContent=bookmarked?"★ Bookmarked":"☆ Bookmark";
-  $("previous").disabled=state.index===0;$("submit").hidden=state.reviewMode||state.submitted;$("next").hidden=false;
+  $("previous").disabled=state.index===0||(state.examId==="pance"&&state.mock?.certificationId==="pance"&&state.index%60===0);$("submit").hidden=state.reviewMode||state.submitted||(state.examId==="pance"&&state.mock?.certificationId==="pance");$("next").hidden=false;
   $("next").textContent=state.reviewMode?(state.index===state.session.length-1?"Finish review":"Next review"):(state.index===state.session.length-1?"Finish session":state.submitted?"Next":"Skip");
   $("feedback").classList.toggle("show",(!state.mock||state.reviewMode)&&state.submitted);
   if((!state.mock||state.reviewMode)&&state.submitted)renderFeedback(question,state.selected);
