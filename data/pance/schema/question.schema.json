@@ -1,0 +1,20 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "$id":"https://preped.app/schemas/pance-question-v1.0.0.json",
+  "title":"PrepEd PANCE Question","type":"object","additionalProperties":false,
+  "required":["schemaVersion","questionId","stem","options","correctOptionId","rationale","clinicalPearl","references","taxonomy","examMappings","reviewStatus","provenance"],
+  "properties":{
+    "schemaVersion":{"const":"1.0.0"},
+    "questionId":{"type":"string","pattern":"^PANCE-[A-Z0-9-]+-[0-9]{4}$"},
+    "stem":{"type":"string","minLength":20},
+    "options":{"type":"array","minItems":4,"maxItems":4,"items":{"type":"object","required":["id","text"],"additionalProperties":false,"properties":{"id":{"enum":["A","B","C","D"]},"text":{"type":"string","minLength":1}}}},
+    "correctOptionId":{"enum":["A","B","C","D"]},
+    "rationale":{"type":"object","required":["correctAnswer","distractors"],"additionalProperties":false,"properties":{"correctAnswer":{"type":"string","minLength":20},"distractors":{"type":"array","minItems":3,"maxItems":3,"items":{"type":"object","required":["optionId","whyIncorrect"],"properties":{"optionId":{"enum":["A","B","C","D"]},"whyIncorrect":{"type":"string","minLength":10}}}}}},
+    "clinicalPearl":{"type":"string","minLength":10},
+    "references":{"type":"array","minItems":1,"items":{"type":"object","required":["title","organization","year","url"],"properties":{"title":{"type":"string"},"organization":{"type":"string"},"year":{"type":"integer"},"url":{"type":"string","format":"uri"}}}},
+    "taxonomy":{"type":"object","required":["subjectId","subtopic","difficulty","pediatric","generalSurgery"],"properties":{"subjectId":{"type":"string"},"subtopic":{"type":"string"},"difficulty":{"enum":["easy","moderate","hard"]},"pediatric":{"type":"boolean"},"generalSurgery":{"type":"boolean"}}},
+    "examMappings":{"type":"object","required":["pance"],"properties":{"pance":{"type":"object","required":["eligible","clinicalTask"],"properties":{"eligible":{"const":true},"clinicalTask":{"type":"string"}}}},
+    "reviewStatus":{"enum":["draft","evidence_reviewed_pending_independent_clinical_review","independently_clinically_verified","approved_for_release"]},
+    "provenance":{"type":"object","required":["disposition"],"properties":{"disposition":{"enum":["original","reused","rewritten"]},"sourceCertification":{"type":"string"},"sourceQuestionId":{"type":"string"},"sourceBranch":{"type":"string"},"reviewNotes":{"type":"string"}}}
+  }
+}
