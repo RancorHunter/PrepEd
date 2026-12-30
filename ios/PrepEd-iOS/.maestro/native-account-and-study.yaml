@@ -10,6 +10,10 @@ appId: com.preped.mobile
 - inputText: "__PASSWORD__"
 - hideKeyboard
 - tapOn: "Create account"
+- extendedWaitUntil:
+    visible: "Save your recovery code"
+    timeout: 60000
+- assertVisible: "I've saved this code"
 - scrollUntilVisible:
     element:
       text: "I've saved this code"
