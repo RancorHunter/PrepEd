@@ -273,7 +273,7 @@ export function buildPanceMockExam(questions, blueprint, {
   }
   const eligible = filterQuestions(questions, { examId: "pance", reviewStatuses });
   if (eligible.length < 300) {
-    const error = new Error("PANCE requires at least 300 eligible, independently reviewed questions; " + eligible.length + " are currently eligible.");
+    const error = new Error("PANCE requires at least 300 eligible questions; " + eligible.length + " are currently eligible.");
     error.shortage = { needed: 300, available: eligible.length };
     throw error;
   }
