@@ -1,0 +1,91 @@
+{
+  "batch": 1,
+  "questionCount": 50,
+  "idRange": [
+    "PANCE-0001",
+    "PANCE-0050"
+  ],
+  "status": "NOT_ACCEPTED_FOR_RELEASE",
+  "counts": {
+    "authored": 50,
+    "structurally_present": 50,
+    "accepted": 0,
+    "pending_evidence_and_clinical_review": 50,
+    "pediatric": 4,
+    "surgical": 10,
+    "pediatricPercent": 8,
+    "surgicalPercent": 20,
+    "byDomain": {
+      "Cardiovascular": 5,
+      "Pulmonary": 5,
+      "GI/nutrition": 5,
+      "Musculoskeletal": 5,
+      "Infectious diseases": 5,
+      "Neurologic": 5,
+      "Psychiatry/behavioral": 5,
+      "Renal": 5,
+      "Reproductive": 5,
+      "Dermatologic": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly50": true,
+    "uniqueIds": true,
+    "requiredFieldsPresent": true,
+    "optionsAtoD": true,
+    "answerKeyValid": true
+  },
+  "failedOrPendingChecks": [
+    {
+      "check": "Individual distractor explanations",
+      "status": "FAIL",
+      "detail": "The current distractorRationales are generic placeholders, not individualized clinical explanations for each option."
+    },
+    {
+      "check": "Reference verification",
+      "status": "INCOMPLETE",
+      "detail": "Several references are broad landing pages or legacy guidelines; dates, current status, and claim-level support must be verified before acceptance. The AHA/ASA stroke references were upgraded to the 2026 guideline; KDIGO's focused update is underway."
+    },
+    {
+      "check": "Clinical evidence audit",
+      "status": "PENDING",
+      "detail": "Each clinical claim, contraindication, diagnostic threshold, and treatment statement requires claim-level source verification."
+    },
+    {
+      "check": "Independent clinician review",
+      "status": "NOT PERFORMED",
+      "detail": "No licensed PA or physician has independently reviewed these items."
+    },
+    {
+      "check": "Pediatric/surgical overlays",
+      "status": "REBALANCE",
+      "detail": "Overlay proportions in this initial 50-question draft are not representative of the target 300-question exam proportions; adjust across subsequent batches and before exam assembly."
+    },
+    {
+      "check": "NCCPA blueprint task distribution",
+      "status": "REBALANCE",
+      "detail": "This exploratory batch is not a proportional 300-question exam allocation; cumulative tracking is required."
+    },
+    {
+      "check": "Duplicate/near-duplicate review",
+      "status": "PARTIAL",
+      "detail": "IDs are unique within this batch; semantic comparison against all existing PANCE content and future batches remains required."
+    }
+  ],
+  "dispositions": {
+    "allItems": "complete_draft",
+    "evidenceBasedVerified": 0,
+    "releaseApproved": 0
+  },
+  "nextActions": [
+    "Replace generic distractor explanations with item-specific explanations.",
+    "Verify each question against current primary guidelines and record access/update dates.",
+    "Revise legacy references where current guidance exists.",
+    "Complete clinical safety and ambiguity review.",
+    "Obtain independent PA/physician review before release approval.",
+    "Rebalance blueprint and pediatric/surgical overlays over the full 1,200-item inventory."
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf",
+  "note": "AI-authored content only. This report does not claim independent clinician review or release readiness."
+}
