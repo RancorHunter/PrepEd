@@ -597,8 +597,7 @@ jobs:
           # reject a predictable CI fixture. Reuse it for the second-device flow.
           PREPED_UI_TEST_PASSWORD="Aa9!$(openssl rand -hex 18)PrepEd"
           echo "PREPED_UI_TEST_PASSWORD=$PREPED_UI_TEST_PASSWORD" >> "$GITHUB_ENV"
-          curl -fsSL "https://get.maestro.mobile.dev" | bash
-          export PATH="$HOME/.maestro/bin:$PATH"
+          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
           capture_maestro_debug_on_failure() {
             local status="$?"
             if [ "$status" -ne 0 ]; then
@@ -612,10 +611,25 @@ jobs:
             fi
           }
           trap capture_maestro_debug_on_failure EXIT
+          install_script="$RUNNER_TEMP/install-maestro.sh"
+          install_log="$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-install.log"
+          echo "Downloading Maestro CLI installer (version $MAESTRO_VERSION)."
+          if ! curl --retry 5 --retry-all-errors --retry-delay 3 -fsSL "https://get.maestro.mobile.dev" -o "$install_script"; then
+            echo "Maestro CLI installer download failed after retries." | tee "$install_log"
+            exit 1
+          fi
+          if ! bash "$install_script" 2>&1 | tee "$install_log"; then
+            echo "Maestro CLI installation failed." | tee -a "$install_log"
+            exit 1
+          fi
+          export PATH="$HOME/.maestro/bin:$PATH"
           echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
-          test -x "$HOME/.maestro/bin/maestro"
-          maestro --version
-          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
+          if [ ! -x "$HOME/.maestro/bin/maestro" ]; then
+            echo "Maestro installer completed without creating an executable at $HOME/.maestro/bin/maestro." | tee -a "$install_log"
+            find "$HOME/.maestro" -maxdepth 3 -type f -print >> "$install_log" 2>&1 || true
+            exit 1
+          fi
+          maestro --version 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-version.log"
           for flow in native-account-and-study.yaml native-device-b-sync-and-cmc.yaml native-device-a-verify-and-delete.yaml; do
             output="$RUNNER_TEMP/${flow%.yaml}.yaml"
             sed \
