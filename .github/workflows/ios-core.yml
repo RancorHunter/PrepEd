@@ -421,10 +421,9 @@ jobs:
         timeout-minutes: 20
         continue-on-error: true
         run: |
-          # Parse simctl's structured device inventory. Device names such as
-          # "iPad Pro (M5)" contain parentheses, so text-field extraction can
-          # accidentally pass a model label instead of a simulator UDID.
-          IPAD_DEVICE_UDID="$(python3 - <<'PY'
+          # simctl can take over a minute to enumerate devices while another
+          # simulator is booting. Use one inventory call and a generous timeout.
+          IPAD_SELECTION="$(python3 - <<'PY'
           import json
           import subprocess
           import sys
@@ -432,49 +431,50 @@ jobs:
           inventory = json.loads(subprocess.check_output(
               ["xcrun", "simctl", "list", "devices", "available", "-j"],
               text=True,
-              timeout=30,
-          ))
-          devices = [
-              device
-              for runtime_devices in inventory["devices"].values()
-              for device in runtime_devices
-              if device.get("isAvailable") and device.get("name", "").startswith("iPad")
-          ]
-          devices.sort(key=lambda device: (device.get("state") != "Booted", device.get("name", "")))
-          if devices:
-              selected = devices[0]
-              print(selected["udid"])
-              print(f"Selected iPad simulator: {selected['name']} state={selected.get('state')}", file=sys.stderr)
-          PY
-          )"
-          if [ -z "$IPAD_DEVICE_UDID" ]; then
-            echo "No available iPad simulator was found on the Apple runner."
-            xcrun simctl list devices available
-            exit 1
-          fi
-          echo "Selected iPad simulator: $IPAD_DEVICE_UDID"
-          python3 - "$IPAD_DEVICE_UDID" <<'PY'
-          import json
-          import subprocess
-          import sys
-
-          udid = sys.argv[1]
-          inventory = json.loads(subprocess.check_output(
-              ["xcrun", "simctl", "list", "devices", "available", "-j"],
-              text=True,
-              timeout=30,
+              timeout=180,
           ))
           devices = [
               device
               for runtime_devices in inventory.get("devices", {}).values()
               for device in runtime_devices
-              if device.get("udid") == udid
+              if device.get("name", "").startswith("iPad")
           ]
-          if not devices:
-              raise SystemExit("Selected iPad simulator is no longer available.")
-          if devices[0].get("state") != "Booted":
-              subprocess.run(["xcrun", "simctl", "boot", udid], check=True, timeout=120)
-          subprocess.run(["xcrun", "simctl", "bootstatus", udid, "-b"], check=True, timeout=360)
+          devices.sort(key=lambda device: (
+              device.get("state") != "Booted",
+              device.get("name", ""),
+          ))
+          if devices:
+              selected = devices[0]
+              print(f"{selected['udid']}|{selected.get('state', 'Shutdown')}")
+              print(
+                  f"Selected iPad simulator: {selected['name']} state={selected.get('state')}",
+                  file=sys.stderr,
+              )
+          PY
+          )"
+          if [ -z "$IPAD_SELECTION" ]; then
+            echo "No available iPad simulator was found on the Apple runner."
+            xcrun simctl list devices available
+            exit 1
+          fi
+          IFS='|' read -r IPAD_DEVICE_UDID IPAD_DEVICE_STATE <<< "$IPAD_SELECTION"
+          echo "Selected iPad simulator: $IPAD_DEVICE_UDID ($IPAD_DEVICE_STATE)"
+          python3 - "$IPAD_DEVICE_UDID" "$IPAD_DEVICE_STATE" <<'PY'
+          import subprocess
+          import sys
+
+          udid, state = sys.argv[1:]
+          if state != "Booted":
+              subprocess.run(
+                  ["xcrun", "simctl", "boot", udid],
+                  check=True,
+                  timeout=180,
+              )
+          subprocess.run(
+              ["xcrun", "simctl", "bootstatus", udid, "-b"],
+              check=True,
+              timeout=600,
+          )
           PY
           echo "IPAD_DEVICE_UDID=$IPAD_DEVICE_UDID" >> "$GITHUB_ENV"
       - name: Record optional simulator matrix availability
@@ -521,12 +521,12 @@ jobs:
             xcrun simctl get_app_container "$IPAD_DEVICE_UDID" com.preped.mobile app
           fi
       - name: Launch app and capture system, light, and dark appearances
-        timeout-minutes: 10
+        timeout-minutes: 30
         run: |
           set -euo pipefail
           # Keep the app running while changing simulator appearance and accessibility
-          # settings. Terminating/relaunching on hosted simulators intermittently left
-          # a blank white frame and stalled simctl; each command now has a hard timeout.
+          # settings. Hosted simulators can be slow under a multi-device load, so
+          # individual simctl commands have bounded but generous timeouts.
           python3 - "$DEVICE_UDID" "${IPAD_DEVICE_UDID:-}" "$RUNNER_TEMP" <<'PY'
           import subprocess
           import sys
@@ -536,7 +536,7 @@ jobs:
           primary, ipad, output = sys.argv[1:]
           output = Path(output)
 
-          def simctl(args, *, timeout=90, optional=False):
+          def simctl(args, *, timeout=240, optional=False):
               command = ["xcrun", "simctl", *args]
               print("+ " + " ".join(command), flush=True)
               try:
