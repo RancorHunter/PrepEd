@@ -2,14 +2,14 @@
 
 Generated from `data/pance/questions.json` on 2026-12-30.
 
-- Total unique question records: **35**
-- Rewritten source questions: **18**
+- Total unique question records: **36**
+- Rewritten source questions: **19**
 - Original PANCE questions: **17**
 - Unchanged reused questions: **0**
-- Pending independent clinical review: **35**
+- Pending independent clinical review: **36**
 - Independently clinically verified: **0**
 - Approved for release: **0**
-- Pediatric tag: **3**
+- Pediatric tag: **4**
 - General-surgery tag: **2**
 
 ## Medical content distribution
@@ -23,7 +23,7 @@ Generated from `data/pance/questions.json` on 2026-12-30.
 | Gastrointestinal/Nutrition | 4 |
 | Genitourinary | 1 |
 | Hematologic | 1 |
-| Infectious Diseases | 5 |
+| Infectious Diseases | 6 |
 | Musculoskeletal | 2 |
 | Neurologic | 3 |
 | Psychiatry/Behavioral Science | 1 |
@@ -39,7 +39,7 @@ Generated from `data/pance/questions.json` on 2026-12-30.
 | History Taking and Physical Examination | 2 |
 | Diagnostic and Laboratory Studies | 5 |
 | Formulating Most Likely Diagnosis | 7 |
-| Health Maintenance, Education, and Prevention | 1 |
+| Health Maintenance, Education, and Prevention | 2 |
 | Clinical Intervention | 11 |
 | Pharmaceutical Therapeutics | 7 |
 | Foundational Scientific Concepts | 1 |
