@@ -33,7 +33,7 @@ struct AccountView: View {
                         account.signOut()
                     }
                 }
-                } else {
+                if account.recoveryCode == nil {
                     Section("Password recovery") {
                         Text("Create a one-time recovery code. You will need your current password to generate it.")
                             .font(.footnote).foregroundStyle(.secondary)
