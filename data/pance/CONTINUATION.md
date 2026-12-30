@@ -1,10 +1,10 @@
 # PANCE development continuation checkpoint
 
-Checkpoint date: 2026-12-30
+Checkpoint date: 2026-12-30 (continued session)
 Authorized branch: `feat/pance-certification-foundation`
 Base: `Unified-PrepEd-release`
 Draft PR: https://github.com/RancorHunter/PrepEd/pull/23
-Latest PR head at checkpoint creation: `2727127139792d565c1c201a5458f93d4c658d18`
+Latest PR head at checkpoint update: `5e19447884e10519aa8225a05757efa39f03174e`
 
 ## Boundaries
 
@@ -19,7 +19,7 @@ Continue only on `feat/pance-certification-foundation`. Do not modify `main`, `f
   - Pediatric range 12–15%, general-surgery range 8–10%.
   - Topic-area headings from the official blueprint.
   - 300 items, five 60-item blocks, 60 minutes per block, 45 total break minutes, 15-minute tutorial.
-  - Minimum planning bank size 600, justified as two non-overlapping full-length forms; not a cap.
+  - User-set minimum planning bank size 1,200, sufficient for four non-overlapping full-length forms; not a cap.
 - Added PANCE certification registration, selector, subject navigation, loader, schema, and adapter.
 - Added PANCE-specific progress namespace and question-engine mapping.
 - Added PANCE mock sampler that uses a bipartite max-flow allocation to match both blueprint marginals and a same-cell swap step to meet cross-category ranges.
@@ -28,7 +28,7 @@ Continue only on `feat/pance-certification-foundation`. Do not modify `main`, `f
   - 1 rewritten FNP-C source item: `FNP-CV-0001` → `PANCE-CV-0001`.
   - 17 original questions.
   - All 15 medical content categories and all 8 clinical task categories are represented.
-  - 1 pediatric-tagged item and 2 general-surgery-tagged items; this is far below final coverage.
+  - 2 pediatric-tagged items and 2 general-surgery-tagged items; this is far below final coverage.
   - All 18 remain `evidence_reviewed_pending_independent_clinical_review`; none are release-eligible.
 - Added initial source-reuse, clinical review, reference currency, question inventory, and mock-exam validation reports.
 - Added PANCE tests covering schema, bank records, provenance, progress isolation, blueprint counts, mock sampler allocation, UI controls, and undersized-bank fail-closed behavior.
@@ -53,13 +53,13 @@ Continue only on `feat/pance-certification-foundation`. Do not modify `main`, `f
 1. Verify the latest-head CI run, inspect logs, fix all failures, rerun until green.
 2. Run browser/accessibility/regression tests and manually inspect PANCE desktop/mobile, light/dark, certification switching, progress, and session restore.
 3. Finish item-level PANCE suitability audits across all 1,093 FNP, 553 Barkley, 1,030 CMC, and 600 CCRN source records. Select and adapt only clinically sound PA-scope items; record all inclusions/exclusions and provenance.
-4. Expand PANCE content to at least 600 unique items, likely more if topic-level coverage requires it. Balance actual content and task distributions, pediatric 12–15%, general surgery 8–10%, and difficulty. Avoid shallow variants and duplicates.
+4. Expand PANCE content to at least 1,200 unique items, likely more if topic-level coverage requires it. Balance actual content and task distributions, pediatric 12–15%, general surgery 8–10%, and difficulty. Avoid shallow variants and duplicates.
 5. Complete question-by-question clinical review, reference support checks, reference URL checks, currentness checks, and duplicate/near-duplicate audit. Current drafts require independent PA/physician clinical sign-off; do not mark them independently verified without a real qualified review.
 6. Build complete reports for actual bank distribution, task distribution, pediatric/surgical coverage, reference audit, and source reuse.
 7. Test actual 300-item mock generation from the completed eligible bank, five blocks, timer, shared breaks, tutorial, answer persistence, block lock, scoring, and post-exam review.
 8. Validate cross-certification isolation and all existing certification regressions.
 9. Update this checkpoint after material progress and keep PR #23 draft. Do not merge or deploy.
 
-## Current release disposition
+## Continued work on 2026-12-30\n\n- User clarified the project target is **1,200 unique questions**, sufficient for four non-overlapping 300-item full-length mock examinations. The target is not a cap; increase it if topic coverage or quality requires.\n- Updated `data/pance/blueprint.json` minimumUniqueQuestions to 1,200 and updated README, clinical-review inventory, mock-exam validation, question inventory, PR #23 description, and a test asserting the 1,200 target.\n- Current real bank independently re-counted: 18 unique IDs, 15/15 medical categories, 8/8 task categories, 2 pediatric-tagged, 2 general-surgery-tagged, 1 rewritten source item, 17 original drafts; all 18 still pending independent clinical review, zero approved. Structural checks found no missing options/distractor explanations/reference fields.\n- Prior CI run `52690878986` failed after unit checks passed, at the automated accessibility test. The timeout occurred at `tests/accessibility-axe.e2e.mjs:101` waiting for the FNP bank count to equal `1093`; the guest unauthenticated accessibility audit passed. Need determine whether the expected count, auth mock, or app startup/data load caused the timeout. Do not weaken the assertion without confirming the actual intended count and cause.\n- A later run `52697582635` was queued for an earlier head; refresh Actions and wait for a run matching the latest branch SHA before declaring CI status.\n\n## Current release disposition
 
-**Not complete.** Bank is 18/600 minimum, zero independent clinical approvals, no full-bank mock run, and latest-head CI/browser acceptance are not yet verified. Do not present the PANCE certification as ready for release.
+**Not complete.** Bank is 18/1,200 target, zero independent clinical approvals, no full-bank mock run, and latest-head CI/browser acceptance are not yet verified. Do not present the PANCE certification as ready for release.
