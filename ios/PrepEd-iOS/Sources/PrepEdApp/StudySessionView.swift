@@ -1,6 +1,30 @@
 import SwiftUI
 import PrepEdCore
 
+/// Merges local and cloud session history by stable session identity.
+/// Legacy browser records retain their decoded composite ID, while native
+/// records use UUIDs so same-time sessions are never collapsed.
+enum StudySessionHistoryMerger {
+    static func merge(
+        local: [StudySessionRecord],
+        remote: [StudySessionRecord]
+    ) -> [StudySessionRecord] {
+        var merged: [String: StudySessionRecord] = [:]
+        for record in local {
+            merged[record.id] = record
+        }
+        for record in remote {
+            merged[record.id] = record
+        }
+        return merged.values.sorted {
+            if $0.completedAt == $1.completedAt {
+                return $0.id < $1.id
+            }
+            return $0.completedAt > $1.completedAt
+        }
+    }
+}
+
 struct StudySessionView: View {
     @Environment(\.scenePhase) private var scenePhase
     let certification: Certification
@@ -1033,12 +1057,10 @@ struct StudySessionView: View {
             if !cloudHistory.isEmpty,
                let historyData = try? JSONSerialization.data(withJSONObject: cloudHistory),
                let remoteHistory = try? JSONDecoder().decode([StudySessionRecord].self, from: historyData) {
-                func historyIdentity(_ record: StudySessionRecord) -> String {
-                    [record.completedAt, record.mode, String(record.total)].joined(separator: "|")
-                }
-                var mergedHistory = Dictionary(uniqueKeysWithValues: sessionHistory.map { (historyIdentity($0), $0) })
-                for record in remoteHistory { mergedHistory[historyIdentity(record)] = record }
-                sessionHistory = mergedHistory.values.sorted { $0.completedAt > $1.completedAt }
+                sessionHistory = StudySessionHistoryMerger.merge(
+                    local: sessionHistory,
+                    remote: remoteHistory
+                )
             }
             rebuildProgressIndexes()
             persistLocalProgress()
