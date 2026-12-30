@@ -309,7 +309,7 @@ private struct CertificationOverview: View {
 
     private var contentStageLabel: String {
         switch certification.contentStage {
-        case .standardSession: "Production content source identified"
+        case .standardSession: "Standard study content"
         case .draftPractice: "Draft practice content — currently marked draft"
         case .internalPreview: "Internal preview content — not approved for learner release"
         }
