@@ -411,7 +411,7 @@ export function buildPanceMockExam(questions, blueprint, {
     breakMinutesTotal: 45, tutorialMinutes: 15, items,
     medicalContentDistribution: subjects.map(x => ({ id: x.id, target: x.examItems, actual: items.filter(item => item.question.taxonomy.subjectId === x.id).length })),
     clinicalTaskDistribution: tasks.map(x => ({ id: x.id, target: x.examItems, actual: items.filter(item => item.question.examMappings.pance.clinicalTask === x.id).length })),
-    pediatricCount, generalSurgeryCount,
+    pediatricCount, generalSurgeryCount: surgeryCount,
     notice: "PrepEd PANCE simulation; raw practice performance is not an official NCCPA scaled score."
   };
 }
