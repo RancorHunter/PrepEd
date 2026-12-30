@@ -71,3 +71,7 @@ Five cardiovascular clinical-decision items were selected from the individually 
 | CMC-0008 | PANCE-CV-0007 | Cardiogenic shock | APPROVED / evidence_based_verified | 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes (2025) |
 
 All five PANCE adaptations remain pending independent PA-scope review.
+
+## Expanded taxonomy status — 2026-12-30
+
+An expanded working taxonomy and first-pass topic coverage matrix were added at `data/pance/topic-inventory.json` and `data/pance/topic-coverage-matrix.json`. The 89 clusters span all 15 medical categories. The initial matrix mechanically maps the 35 current PANCE questions: 72 clusters have no mapped question, 16 have one, and one has multiple. This does not constitute adequate coverage. These additions are planning and traceability infrastructure, not a completed item-level suitability audit of the four source banks. No source bank was modified.
