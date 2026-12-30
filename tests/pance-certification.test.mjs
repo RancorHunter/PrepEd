@@ -126,3 +126,22 @@ test("static build packages the PANCE blueprint and question bank",async()=>{
   const script=await readFile(new URL("../scripts/build-static.mjs",import.meta.url),"utf8");
   assert.match(script,/"data\/pance"/);
 });
+
+
+test("PANCE expanded topic taxonomy and first-pass coverage matrix are internally consistent",async()=>{
+  const inventory=JSON.parse(await readFile(new URL("../data/pance/topic-inventory.json",import.meta.url),"utf8"));
+  const matrix=JSON.parse(await readFile(new URL("../data/pance/topic-coverage-matrix.json",import.meta.url),"utf8"));
+  const bank=JSON.parse(await readFile(new URL("../data/pance/questions.json",import.meta.url),"utf8"));
+  assert.equal(inventory.topics.length,inventory.topicCount);
+  assert.equal(new Set(inventory.topics.map(x=>x.topicId)).size,inventory.topics.length);
+  assert.equal(new Set(inventory.officialMedicalCategoryWeights.map(x=>x.id)).size,15);
+  assert.equal(matrix.topics.length,inventory.topics.length);
+  assert.equal(matrix.questionCount,bank.length);
+  assert.equal(matrix.topicsWithNoQuestions+matrix.topicsWithOneQuestion+matrix.topicsWithMultipleQuestions,matrix.topics.length);
+  const ids=new Set(bank.map(x=>x.questionId));
+  for(const row of matrix.topics){
+    assert.ok(inventory.topics.some(topic=>topic.topicId===row.topicId));
+    row.associatedQuestionIds.forEach(id=>assert.ok(ids.has(id)));
+  }
+  assert.match(inventory.taxonomyDisclaimer,/not an NCCPA-endorsed exhaustive list/);
+});
