@@ -53,7 +53,7 @@ AACN's December 10, 2026 administration FAQ states that both CCRN Adult and CMC 
 - Account/certification-scoped bookmarks with timestamped cloud changes, cross-device merge, and a separate Review bookmarks utility.
 - Username/password account registration and sign-in; one-time recovery-code enrollment/rotation and password reset; current-password-confirmed account deletion.
 - Keychain-backed credentials and account/certification-scoped local progress.
-- Browser-compatible user_progress payload keys. Browser and native clients call a row-locked server-side merge RPC; PostgreSQL integration tests cover concurrent writers, bookmark tombstones, legacy progress, RLS isolation, and account-deletion cascades. The migration and Edge Functions are source-controlled but not deployed to the production Supabase project.
+- Browser-compatible user_progress payload keys. Browser and native clients call a row-locked server-side merge RPC; PostgreSQL integration tests cover concurrent writers, bookmark tombstones, legacy progress, RLS isolation, and account-deletion cascades. Native exam history merges by stable session UUID, preserving distinct same-time sessions while retaining legacy browser composite-key compatibility. The migration and Edge Functions are source-controlled but not deployed to the production Supabase project.
 - Per-source-file disk cache with HTTP cache revalidation and offline fallback after content has been downloaded. Cache storage is best-effort and may be purged by iOS.
 
 Level Up uses difficulty tags that actually exist in each bank. The current Barkley bank has only the moderate tag and CMC has no difficulty tags, so those products currently fall back to mixed eligible practice rather than inventing difficulty levels.
