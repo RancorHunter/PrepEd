@@ -356,6 +356,7 @@ jobs:
       # Produce the owner-signable device IPA before simulator UI flows.
       # A later UI-test failure must not prevent the installation artifact from being available.
       - name: Build release IPA for physical iPhone (unsigned)
+        id: release-ipa
         timeout-minutes: 30
         run: |
           set -euo pipefail
@@ -365,19 +366,32 @@ jobs:
           test -s "$IPA_PATH"
           IPA_REVIEW_DIR="$(mktemp -d)"
           unzip -q "$IPA_PATH" -d "$IPA_REVIEW_DIR"
-          IPA_PRIVACY_MANIFEST="$(find "$IPA_REVIEW_DIR/Payload" -path "*/PrivacyInfo.xcprivacy" -type f -print -quit)"
-          test -n "$IPA_PRIVACY_MANIFEST"
+          IPA_APP_DIR="$(find "$IPA_REVIEW_DIR/Payload" -maxdepth 1 -type d -name "*.app" -print -quit)"
+          test -n "$IPA_APP_DIR"
+          IPA_APP_PLIST="$IPA_APP_DIR/Info.plist"
+          IPA_PRIVACY_MANIFEST="$IPA_APP_DIR/PrivacyInfo.xcprivacy"
+          test -s "$IPA_APP_PLIST"
+          test -s "$IPA_PRIVACY_MANIFEST"
+          plutil -lint "$IPA_APP_PLIST"
           plutil -lint "$IPA_PRIVACY_MANIFEST"
+          BUNDLE_ID=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$IPA_APP_PLIST")
+          MINIMUM_OS=$(/usr/libexec/PlistBuddy -c 'Print :MinimumOSVersion' "$IPA_APP_PLIST")
+          EXECUTABLE=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "$IPA_APP_PLIST")
+          test "$BUNDLE_ID" = "com.preped.mobile"
+          test "$MINIMUM_OS" = "17.0"
+          file "$IPA_APP_DIR/$EXECUTABLE" | grep -q "arm64"
           rm -rf "$IPA_REVIEW_DIR"
-          mkdir -p "$GITHUB_WORKSPACE/artifacts/preped-ios-review"
-          shasum -a 256 "$IPA_PATH" | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/unsigned-device-ipa.sha256"
+          mkdir -p "$GITHUB_WORKSPACE/artifacts/device-ipa"
+          cp "$IPA_PATH" "$GITHUB_WORKSPACE/artifacts/device-ipa/PrepEdApp.ipa"
+          shasum -a 256 "$IPA_PATH" > "$GITHUB_WORKSPACE/artifacts/device-ipa/unsigned-device-ipa.sha256"
       - name: Upload unsigned physical-device IPA for owner signing
+        if: steps.release-ipa.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
           name: preped-ios-device-unsigned-ipa
           path: |
-            xtool/PrepEdApp.ipa
-            artifacts/preped-ios-review/unsigned-device-ipa.sha256
+            artifacts/device-ipa/PrepEdApp.ipa
+            artifacts/device-ipa/unsigned-device-ipa.sha256
           if-no-files-found: error
       - name: Save pinned xtool SwiftPM build cache after successful build
         if: steps.build-xtool.outcome == 'success' && steps.xtool-cache.outputs.cache-hit != 'true'
