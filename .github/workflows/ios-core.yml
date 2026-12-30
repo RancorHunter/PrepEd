@@ -631,7 +631,6 @@ jobs:
         timeout-minutes: 120
         env:
           PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
-          PREPED_UI_TEST_PASSWORD: "Aa9!${{ github.run_id }}PrepEd"
           MAESTRO_DRIVER_STARTUP_TIMEOUT: "600000"
           MAESTRO_CLI_NO_ANALYTICS: "true"
         run: |
