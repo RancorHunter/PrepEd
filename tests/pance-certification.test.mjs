@@ -59,6 +59,7 @@ test("PANCE official blueprint allocations total 300 items in both dimensions",a
   assert.equal(blueprint.medicalContent.domains.reduce((s,x)=>s+x.examItems,0),300);
   assert.equal(blueprint.clinicalTasks.domains.reduce((s,x)=>s+x.examItems,0),300);
   assert.equal(blueprint.exam.blocks*blueprint.exam.itemsPerBlock,300);
+  assert.equal(blueprint.bankTarget.minimumUniqueQuestions,1200);
   assert.equal(blueprint.exam.blocks*blueprint.exam.minutesPerBlock,300);
 });
 test("PANCE loader can read its isolated empty bank without touching other certification banks",async()=>{
