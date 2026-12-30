@@ -4,6 +4,7 @@ import { readFile } from "node:fs/promises";
 import { validatePanceQuestion, normalizePanceQuestion, loadPanceQuestionBank } from "../js/pance-question-adapter.js";
 import { CERTIFICATIONS, getCertification } from "../js/certification-registry.js";
 import { filterQuestions, examMapping } from "../js/question-engine.js";
+import { buildPanceMockExam } from "../js/exam-engine.js";
 
 const sample={
   schemaVersion:"1.0.0",questionId:"PANCE-CV-0001",
@@ -63,4 +64,43 @@ test("PANCE official blueprint allocations total 300 items in both dimensions",a
 test("PANCE loader can read its isolated empty bank without touching other certification banks",async()=>{
   const loaded=await loadPanceQuestionBank({fetchImpl:async()=>({ok:true,json:async()=>[]})});
   assert.deepEqual(loaded,[]);
+});
+
+
+test("PANCE mock sampler satisfies both blueprint dimensions and cross-category ranges",async()=>{
+  const blueprint=JSON.parse(await readFile(new URL("../data/pance/blueprint.json",import.meta.url),"utf8"));
+  const questions=[];let n=1;
+  for(const subject of blueprint.medicalContent.domains){
+    if(subject.id==="professional-practice"){
+      for(let i=0;i<20;i++){
+        questions.push({...sample,questionId:"PANCE-TEST-"+String(n++).padStart(4,"0"),
+          taxonomy:{...sample.taxonomy,subjectId:subject.id,pediatric:false,generalSurgery:false},
+          examMappings:{pance:{eligible:true,clinicalTask:"professional-practice"}},
+          reviewStatus:"independently_clinically_verified"});
+      }
+      continue;
+    }
+    for(const task of blueprint.clinicalTasks.domains.filter(x=>x.id!=="professional-practice")){
+      for(let i=0;i<5;i++){
+        const pediatric=["cardiovascular","dermatologic"].includes(subject.id);
+        const generalSurgery=subject.id==="gastrointestinal-nutrition";
+        questions.push({...sample,questionId:"PANCE-TEST-"+String(n++).padStart(4,"0"),
+          taxonomy:{...sample.taxonomy,subjectId:subject.id,pediatric,generalSurgery},
+          examMappings:{pance:{eligible:true,clinicalTask:task.id}},
+          reviewStatus:"independently_clinically_verified"});
+      }
+    }
+  }
+  const mock=buildPanceMockExam(questions,blueprint,{random:()=>0.37});
+  assert.equal(mock.items.length,300);
+  assert.equal(mock.blocks.length,5);
+  assert.deepEqual(mock.blocks.map(x=>x.itemCount),[60,60,60,60,60]);
+  assert.ok(mock.medicalContentDistribution.every(x=>x.actual===x.target));
+  assert.ok(mock.clinicalTaskDistribution.every(x=>x.actual===x.target));
+  assert.ok(mock.pediatricCount>=36&&mock.pediatricCount<=45);
+  assert.ok(mock.generalSurgeryCount>=24&&mock.generalSurgeryCount<=30);
+});
+test("PANCE mock sampler fails closed when the approved bank is undersized",async()=>{
+  const blueprint=JSON.parse(await readFile(new URL("../data/pance/blueprint.json",import.meta.url),"utf8"));
+  assert.throws(()=>buildPanceMockExam([],blueprint),/at least 300 eligible/);
 });
