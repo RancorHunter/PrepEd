@@ -33,6 +33,52 @@ struct AccountView: View {
                         account.signOut()
                     }
                 }
+                } else {
+                    Section("Password recovery") {
+                        Text("Create a one-time recovery code. You will need your current password to generate it.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                        SecureField("Current password", text: $issueRecoveryPassword)
+                            .accessibilityLabel("Recovery code current password")
+                        Button("Generate recovery code") {
+                            Task {
+                                do {
+                                    try await account.issueRecoveryCode(currentPassword: issueRecoveryPassword)
+                                    issueRecoveryPassword = ""
+                                } catch { message = error.localizedDescription }
+                            }
+                        }.disabled(issueRecoveryPassword.isEmpty || account.isBusy)
+                    }
+                }
+                Section("Delete account") {
+                    if confirmingDelete {
+                        Text("This permanently deletes your PrepEd account and cloud progress. Enter your current password to confirm.")
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                        SecureField("Current password", text: $deletePassword)
+                            .accessibilityLabel("Delete account current password")
+                        Button("Permanently delete account", role: .destructive) {
+                            Task {
+                                do {
+                                    try await account.deleteAccount(currentPassword: deletePassword)
+                                    deletePassword = ""
+                                    confirmingDelete = false
+                                    message = "Your account and cloud progress have been deleted."
+                                } catch {
+                                    message = error.localizedDescription
+                                }
+                            }
+                        }
+                        .disabled(deletePassword.isEmpty || account.isBusy)
+                        Button("Cancel", role: .cancel) {
+                            confirmingDelete = false
+                            deletePassword = ""
+                        }
+                    } else {
+                        Button("Delete account and cloud progress", role: .destructive) {
+                            confirmingDelete = true
+                        }
+                    }
+                }
             } else if recoveringAccount {
                 Section("Recover account") {
                     TextField("Username", text: $username)
