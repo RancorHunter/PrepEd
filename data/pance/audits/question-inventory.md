@@ -47,4 +47,4 @@ Generated from `data/pance/questions.json` on 2026-12-30.
 
 ## Release interpretation
 
-This is a small draft inventory only. Counts are not blueprint-balanced. All 15 medical content categories and all eight task categories have at least one item, but this does not constitute adequate topic-level coverage. Pediatric and general-surgery counts are far below the absolute counts needed for the planned 600-item bank. No question is eligible for standard learner sessions.
+This is a small draft inventory only. Counts are not blueprint-balanced. All 15 medical content categories and all eight task categories have at least one item, but this does not constitute adequate topic-level coverage. Pediatric and general-surgery counts are far below the absolute counts needed for the planned 1,200-item bank. No question is eligible for standard learner sessions.
