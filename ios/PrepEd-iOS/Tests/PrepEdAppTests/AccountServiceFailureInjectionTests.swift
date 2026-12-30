@@ -619,6 +619,48 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
     }
 
     @MainActor
+    func testRegistrationPublishesOneTimeRecoveryCodeAfterSuccessfulAuthentication() async throws {
+        let code = String(repeating: "R", count: 32)
+        AccountStubURLProtocol.handler = { request in
+            switch request.url?.path {
+            case "/functions/v1/username-register":
+                return (201, Data("{\"created\":true,\"recoveryCode\":\"\\(code)\"}".utf8))
+            case "/auth/v1/token":
+                return (200, Self.authBody(userID: "registered-user", username: "new_learner", refreshToken: "registered-refresh", expiresIn: 3600))
+            default:
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+        }
+        let service = makeService()
+        try await service.register(username: "New_Learner", password: "NewPassword!2026")
+        XCTAssertEqual(service.account?.id, "registered-user")
+        XCTAssertEqual(service.recoveryCode, code)
+    }
+
+    @MainActor
+    func testRegistrationKeepsRecoveryCodeWhenAutomaticSignInFails() async throws {
+        let code = String(repeating: "S", count: 32)
+        AccountStubURLProtocol.handler = { request in
+            switch request.url?.path {
+            case "/functions/v1/username-register":
+                return (201, Data("{\"created\":true,\"recoveryCode\":\"\\(code)\"}".utf8))
+            case "/auth/v1/token":
+                return (400, Data(#"{"message":"temporary sign-in failure"}"#.utf8))
+            default:
+                return (404, Data(#"{"message":"unexpected request"}"#.utf8))
+            }
+        }
+        let service = makeService()
+        do {
+            try await service.register(username: "new_learner", password: "NewPassword!2026")
+            XCTFail("The simulated automatic sign-in failure must be surfaced.")
+        } catch {
+            XCTAssertNil(service.account)
+        }
+        XCTAssertEqual(service.recoveryCode, code)
+    }
+
+    @MainActor
     func testAccountRecoverySubmitsNormalizedUsernameAndOneTimeCodeWithoutSigningIn() async throws {
         let counters = RequestCounters()
         AccountStubURLProtocol.handler = { request in
