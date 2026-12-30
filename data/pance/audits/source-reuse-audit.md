@@ -28,9 +28,9 @@ Any modified source item receives a new PANCE ID and a `rewritten` provenance re
 ## Current disposition
 
 - PANCE items reused unchanged: **0**
-- PANCE items rewritten from another bank: **1** (FNP-C `FNP-CV-0001` → PANCE `PANCE-CV-0001`)
+- PANCE items rewritten from another bank: **13** (FNP-C `FNP-CV-0001` plus 12 additional FNP-C items adapted with new PANCE stems and classifications)
 - Original PANCE questions in bank: **17**
-- PANCE items awaiting independent clinical sign-off: **18**
+- PANCE items awaiting independent clinical sign-off: **30**
 - PANCE-specific release approvals: **0**
 
-The initial source-bank inventory is not the completed item-level reuse audit. The first rewrite is based on FNP-C `FNP-CV-0001`, whose source individual-audit disposition is APPROVED and whose 2025 AHA/ACC guideline reference is marked verified. The question was rewritten for PA-level decision-making, assigned a new PANCE ID, and explicitly remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
+The initial source-bank inventory is not the completed item-level reuse audit. The initial set of 13 rewrites is based on FNP-C source items with APPROVED individual audit dispositions and references, whose source individual-audit disposition is APPROVED and whose 2025 AHA/ACC guideline reference is marked verified. The question was rewritten for PA-level decision-making, assigned a new PANCE ID, and explicitly remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
