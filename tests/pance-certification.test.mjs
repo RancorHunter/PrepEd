@@ -139,6 +139,7 @@ test("PANCE expanded topic taxonomy and first-pass coverage matrix are internall
   assert.equal(inventory.officialTopicAreaCount,164);
   assert.equal(matrix.topics.length,inventory.topics.length);
   assert.equal(matrix.questionCount,bank.length);
+  assert.equal(matrix.questionMappingCount,bank.length);
   assert.equal(matrix.topicsWithNoQuestions+matrix.topicsWithOneQuestion+matrix.topicsWithMultipleQuestions,matrix.topics.length);
   const ids=new Set(bank.map(x=>x.questionId));
   for(const row of matrix.topics){
