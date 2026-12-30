@@ -769,7 +769,7 @@ struct StudySessionView: View {
             correct: isCorrect,
             subjectId: question.subjectID,
             domain: mappedDomain,
-            attemptedAt: ISO8601DateFormatter().string(from: Date()),
+            attemptedAt: StudyAttemptTimestamp.string(from: Date()),
             sessionID: sessionID,
             mode: selectedMode?.rawValue
         ))
@@ -1134,21 +1134,48 @@ private struct LocalProgress: Codable {
 /// update the question's current result without inflating unique completion,
 /// accuracy, or weakest-subject calculations. Unanswered items do not count as
 /// completed and do not erase an earlier answered result.
+enum StudyAttemptTimestamp {
+    static func string(from date: Date) -> String {
+        let formatter = ISO8601DateFormatter()
+        formatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        return formatter.string(from: date)
+    }
+}
+
 enum StudyProgressIndex {
     static func latestAnsweredAttempts(_ attempts: [StudyAttempt]) -> [String: StudyAttempt] {
-        let ordered = attempts.sorted {
-            if $0.attemptedAt != $1.attemptedAt { return $0.attemptedAt < $1.attemptedAt }
-            if ($0.sessionID ?? "") != ($1.sessionID ?? "") {
-                return ($0.sessionID ?? "") < ($1.sessionID ?? "")
+        let fractionalFormatter = ISO8601DateFormatter()
+        fractionalFormatter.formatOptions = [.withInternetDateTime, .withFractionalSeconds]
+        let legacyFormatter = ISO8601DateFormatter()
+        legacyFormatter.formatOptions = [.withInternetDateTime]
+
+        let ordered = attempts.map { attempt in
+            (
+                attempt: attempt,
+                date: fractionalFormatter.date(from: attempt.attemptedAt)
+                    ?? legacyFormatter.date(from: attempt.attemptedAt)
+            )
+        }.sorted { lhs, rhs in
+            if let leftDate = lhs.date, let rightDate = rhs.date, leftDate != rightDate {
+                return leftDate < rightDate
             }
-            if ($0.selectedOptionId ?? "") != ($1.selectedOptionId ?? "") {
-                return ($0.selectedOptionId ?? "") < ($1.selectedOptionId ?? "")
+            if lhs.date == nil, rhs.date != nil { return true }
+            if lhs.date != nil, rhs.date == nil { return false }
+            if lhs.date == nil, rhs.date == nil, lhs.attempt.attemptedAt != rhs.attempt.attemptedAt {
+                return lhs.attempt.attemptedAt < rhs.attempt.attemptedAt
             }
-            return $0.questionId < $1.questionId
+            if (lhs.attempt.sessionID ?? "") != (rhs.attempt.sessionID ?? "") {
+                return (lhs.attempt.sessionID ?? "") < (rhs.attempt.sessionID ?? "")
+            }
+            if (lhs.attempt.selectedOptionId ?? "") != (rhs.attempt.selectedOptionId ?? "") {
+                return (lhs.attempt.selectedOptionId ?? "") < (rhs.attempt.selectedOptionId ?? "")
+            }
+            return lhs.attempt.questionId < rhs.attempt.questionId
         }
+
         var latest: [String: StudyAttempt] = [:]
-        for attempt in ordered where !attempt.unanswered {
-            latest[attempt.questionId] = attempt
+        for entry in ordered where !entry.attempt.unanswered {
+            latest[entry.attempt.questionId] = entry.attempt
         }
         return latest
     }
