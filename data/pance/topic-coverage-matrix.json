@@ -7,19 +7,22 @@
   "generatedAt": "2026-12-30",
   "questionCount": 35,
   "topicCount": 89,
-  "topicsWithNoQuestions": 72,
-  "topicsWithOneQuestion": 16,
-  "topicsWithMultipleQuestions": 1,
-  "policy": "One question mention is never sufficient for topic completion. Multiple items remain limited until distinct clinical presentations/tasks and references are reviewed. This is a mechanical first-pass map, not a clinical coverage audit.",
+  "topicsWithNoQuestions": 60,
+  "topicsWithOneQuestion": 24,
+  "topicsWithMultipleQuestions": 5,
+  "questionMappingCount": 35,
+  "policy": "This is an explicit first-pass editorial mapping of each existing PANCE question to its primary topic cluster. One question mention is never sufficient for topic completion. Multiple items remain limited until distinct clinical presentations/tasks and references are reviewed. This is a mechanical coverage map, not a clinical coverage audit.",
   "topics": [
     {
       "topicId": "PANCE-CARDI-001",
       "medicalCategory": "cardiovascular",
       "topic": "Ischemic heart disease and acute coronary syndromes",
       "expectedQuestionCoverage": 22,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-CV-0003"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -28,9 +31,11 @@
       "medicalCategory": "cardiovascular",
       "topic": "Heart failure and cardiomyopathy",
       "expectedQuestionCoverage": 22,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-CV-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -39,9 +44,11 @@
       "medicalCategory": "cardiovascular",
       "topic": "Dysrhythmias and conduction disease",
       "expectedQuestionCoverage": 22,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-CV-0005"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -51,10 +58,11 @@
       "topic": "Hypertension, hypotension, and shock",
       "expectedQuestionCoverage": 22,
       "associatedQuestionIds": [
+        "PANCE-CV-0001",
         "PANCE-CV-0007"
       ],
-      "questionCount": 1,
-      "coverageStatus": "single_question_insufficient",
+      "questionCount": 2,
+      "coverageStatus": "limited_multiple_questions_requires_scenario_audit",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -159,9 +167,10 @@
       "expectedQuestionCoverage": 12,
       "associatedQuestionIds": [
         "PANCE-ENDO-0001",
-        "PANCE-ENDO-0002"
+        "PANCE-ENDO-0002",
+        "PANCE-ENDO-0003"
       ],
-      "questionCount": 2,
+      "questionCount": 3,
       "coverageStatus": "limited_multiple_questions_requires_scenario_audit",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
@@ -294,9 +303,11 @@
       "medicalCategory": "gastrointestinal-nutrition",
       "topic": "Esophageal and gastric disorders",
       "expectedQuestionCoverage": 12,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-GI-0003"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -327,9 +338,11 @@
       "medicalCategory": "gastrointestinal-nutrition",
       "topic": "Hepatic disorders and portal hypertension",
       "expectedQuestionCoverage": 12,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-GI-0004"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -338,9 +351,11 @@
       "medicalCategory": "gastrointestinal-nutrition",
       "topic": "Biliary and pancreatic disorders",
       "expectedQuestionCoverage": 12,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-GI-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -349,9 +364,11 @@
       "medicalCategory": "gastrointestinal-nutrition",
       "topic": "Colorectal, anorectal, and hernia disorders",
       "expectedQuestionCoverage": 12,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-GI-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -496,9 +513,11 @@
       "medicalCategory": "infectious-diseases",
       "topic": "Sepsis, bacteremia, and systemic infection",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-ID-0005"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -507,9 +526,11 @@
       "medicalCategory": "infectious-diseases",
       "topic": "Bacterial infections by site",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-ID-0002"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -518,9 +539,11 @@
       "medicalCategory": "infectious-diseases",
       "topic": "Viral infections and vaccine-preventable disease",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-ID-0004"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -529,9 +552,12 @@
       "medicalCategory": "infectious-diseases",
       "topic": "Spirochetal and vector-borne infections",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-ID-0001",
+        "PANCE-ID-0003"
+      ],
+      "questionCount": 2,
+      "coverageStatus": "limited_multiple_questions_requires_scenario_audit",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -633,10 +659,11 @@
       "topic": "Cerebrovascular disease and intracranial emergencies",
       "expectedQuestionCoverage": 14,
       "associatedQuestionIds": [
-        "PANCE-NEURO-0001"
+        "PANCE-NEURO-0001",
+        "PANCE-NEURO-0002"
       ],
-      "questionCount": 1,
-      "coverageStatus": "single_question_insufficient",
+      "questionCount": 2,
+      "coverageStatus": "limited_multiple_questions_requires_scenario_audit",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -757,9 +784,11 @@
       "medicalCategory": "psychiatry-behavioral-science",
       "topic": "Safety, capacity, abuse, and suicide risk",
       "expectedQuestionCoverage": 14,
-      "associatedQuestionIds": [],
-      "questionCount": 0,
-      "coverageStatus": "no_questions",
+      "associatedQuestionIds": [
+        "PANCE-PSY-0001"
+      ],
+      "questionCount": 1,
+      "coverageStatus": "single_question_insufficient",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
@@ -769,10 +798,11 @@
       "topic": "Obstructive airway disease",
       "expectedQuestionCoverage": 18,
       "associatedQuestionIds": [
+        "PANCE-PULM-0001",
         "PANCE-PULM-0002"
       ],
-      "questionCount": 1,
-      "coverageStatus": "single_question_insufficient",
+      "questionCount": 2,
+      "coverageStatus": "limited_multiple_questions_requires_scenario_audit",
       "reviewStatus": "requires_PA_subject_matter_review",
       "referenceStatus": "candidate_sources_not_individually_verified"
     },
