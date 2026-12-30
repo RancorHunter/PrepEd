@@ -1,1 +1,73 @@
-[]
+[
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-CV-0001",
+    "stem": "A 58-year-old adult has a mean blood pressure of 148/92 mm Hg on properly obtained measurements at two separate visits. The patient has no known cardiovascular disease, secondary cause, or contraindication to first-line therapy. Which initial medication strategy best aligns with the 2025 AHA/ACC guideline?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin beta-blocker monotherapy because beta blockers are preferred for all patients with stage 2 hypertension."
+      },
+      {
+        "id": "B",
+        "text": "Begin two first-line agents from different classes, preferably as a fixed-dose combination."
+      },
+      {
+        "id": "C",
+        "text": "Combine an ACE inhibitor with an angiotensin receptor blocker to maximize renin-angiotensin blockade."
+      },
+      {
+        "id": "D",
+        "text": "Defer pharmacologic treatment until the average blood pressure reaches at least 160/100 mm Hg."
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "An average systolic pressure of at least 140 mm Hg or diastolic pressure of at least 90 mm Hg meets the stage 2 threshold. The 2025 AHA/ACC guideline recommends initiating two first-line antihypertensive agents from different classes for stage 2 hypertension, ideally in a single-pill combination when appropriate. First-line classes include thiazide-type diuretics, long-acting dihydropyridine calcium-channel blockers, ACE inhibitors, and ARBs; selection should account for comorbidities and contraindications.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Beta blockers are not universal first-line therapy for uncomplicated hypertension. They are selected when a compelling indication or comorbidity supports their use."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Combining an ACE inhibitor with an ARB increases risks such as hyperkalemia, hypotension, and kidney injury without providing routine outcome benefit."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "The stage 2 threshold is already met. Waiting for a substantially higher pressure delays indicated treatment and is not the recommended initial strategy."
+        }
+      ]
+    },
+    "clinicalPearl": "For stage 2 hypertension, initiate two complementary first-line drug classes; consider a single-pill combination to simplify treatment and support adherence.",
+    "references": [
+      {
+        "title": "2025 High Blood Pressure Guideline",
+        "organization": "American Heart Association / American College of Cardiology",
+        "year": 2025,
+        "url": "https://professional.heart.org/en/science-news/2025-high-blood-pressure-guideline"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "cardiovascular",
+      "subtopic": "Initial pharmacologic treatment of stage 2 hypertension",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "rewritten",
+      "sourceCertification": "FNP-C",
+      "sourceQuestionId": "FNP-CV-0001",
+      "sourceBranch": "Unified-PrepEd-release",
+      "reviewNotes": "Rewritten for entry-level PA scope and mapped to the NCCPA PANCE cardiovascular/pharmaceutical-therapeutics blueprint. The source-bank individual audit record is APPROVED and its 2025 guideline reference is verified; this does not replace independent PANCE-specific clinical sign-off."
+    }
+  }
+]
