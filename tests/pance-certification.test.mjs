@@ -105,9 +105,10 @@ test("PANCE mock sampler fails closed when the approved bank is undersized",asyn
   assert.throws(()=>buildPanceMockExam([],blueprint),/at least 300 eligible/);
 });
 
-test("the authored PANCE bank contains a provenance-linked PA-scope rewrite",async()=>{
+test("the authored PANCE bank contains a provenance-linked rewrite and validated original category drafts",async()=>{
   const bank=JSON.parse(await readFile(new URL("../data/pance/questions.json",import.meta.url),"utf8"));
-  assert.equal(bank.length,1);
+  assert.equal(bank.length,15);
+  bank.forEach(question=>assert.equal(validatePanceQuestion(question),question));
   assert.equal(bank[0].questionId,"PANCE-CV-0001");
   assert.equal(validatePanceQuestion(bank[0]),bank[0]);
   assert.equal(bank[0].provenance.disposition,"rewritten");
