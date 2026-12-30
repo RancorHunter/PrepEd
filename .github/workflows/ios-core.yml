@@ -2,7 +2,7 @@ name: PrepEd iOS Core
 
 concurrency:
   group: preped-ios-core-v6-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 on:
   push:
@@ -205,7 +205,7 @@ jobs:
     needs: core-tests
     concurrency:
       group: preped-ios-simulator-v6-${{ github.ref }}
-      cancel-in-progress: false
+      cancel-in-progress: true
     runs-on: macos-26-intel
     # Keep the complete native simulator, Maestro, and unsigned IPA gates
     # inside one job even when hosted macOS startup is unusually slow.
@@ -269,6 +269,7 @@ jobs:
       - name: Generate original 1024px app icon asset
         run: swift scripts/generate-app-icon.swift
       - name: Run Apple-platform account and offline-recovery failure-injection tests
+        timeout-minutes: 15
         # The test runner owns @main; omit the app entry point only for this test build.
         run: swift test -Xswiftc -DPREPED_TESTING
       - name: Boot primary iPhone simulator for Apple XCTest
