@@ -681,6 +681,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       - name: Run native UI acceptance in iOS Simulator
+        id: native-ui-acceptance
         timeout-minutes: 60
         env:
           PREPED_UI_TEST_USERNAME: "nativeci${{ github.run_id }}"
@@ -762,7 +763,7 @@ jobs:
             artifacts/preped-ios-review/unsigned-device-ipa.sha256
           if-no-files-found: error
       - name: Clean up synthetic native UI account
-        if: always()
+        if: always() && steps.native-ui-acceptance.outcome != 'skipped'
         timeout-minutes: 2
         env:
           PREPED_STAGING_URL: https://zqkkfekpjgktdcnroqje.supabase.co
