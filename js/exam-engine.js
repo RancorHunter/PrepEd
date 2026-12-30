@@ -255,3 +255,159 @@ export function scoreMockExam(mockExam, responses) {
   const scoredItems = mockExam.items.filter(item => item.scoring === "scored").map(item => item.question);
   return scoreAttempt(scoredItems, responses);
 }
+
+
+
+/**
+ * Build a 300-item PANCE simulation with exact medical-content and clinical-task
+ * marginals. A bipartite max-flow allocator preserves both published dimensions.
+ * Pediatric and general-surgery tags are overlapping constraints.
+ */
+export function buildPanceMockExam(questions, blueprint, {
+  random = Math.random,
+  reviewStatuses = ["approved_for_release"]
+} = {}) {
+  if (!Array.isArray(questions) || !blueprint?.medicalContent?.domains ||
+      !blueprint?.clinicalTasks?.domains || blueprint.exam?.totalItems !== 300) {
+    throw new Error("Invalid PANCE question bank or blueprint");
+  }
+  const eligible = filterQuestions(questions, { examId: "pance", reviewStatuses });
+  if (eligible.length < 300) {
+    const error = new Error("PANCE requires at least 300 eligible, independently reviewed questions; " + eligible.length + " are currently eligible.");
+    error.shortage = { needed: 300, available: eligible.length };
+    throw error;
+  }
+  const subjects = blueprint.medicalContent.domains;
+  const tasks = blueprint.clinicalTasks.domains;
+  const subjectIds = new Set(subjects.map(x => x.id));
+  const taskIds = new Set(tasks.map(x => x.id));
+  const pools = new Map();
+  const seen = new Set();
+  for (const question of eligible) {
+    if (!question.questionId || seen.has(question.questionId)) throw new Error("PANCE bank contains a missing or duplicate question ID");
+    seen.add(question.questionId);
+    const mapping = question.examMappings?.pance;
+    const subject = mapping?.contentDomain || question.taxonomy?.subjectId;
+    const task = mapping?.clinicalTask;
+    if (!subjectIds.has(subject) || !taskIds.has(task)) throw new Error("PANCE question " + question.questionId + " has an invalid blueprint mapping");
+    if ((subject === "professional-practice") !== (task === "professional-practice")) {
+      throw new Error("PANCE Professional Practice subject/task classifications must be paired");
+    }
+    const key = subject + "::" + task;
+    if (!pools.has(key)) pools.set(key, []);
+    pools.get(key).push(question);
+  }
+  const source = 0, subjectStart = 1, taskStart = subjectStart + subjects.length;
+  const sink = taskStart + tasks.length;
+  const graph = Array.from({ length: sink + 1 }, () => []);
+  const pairEdges = new Map();
+  const addEdge = (from, to, capacity) => {
+    const forward = { to, rev: graph[to].length, cap: capacity, initialCap: capacity };
+    const reverse = { to: from, rev: graph[from].length, cap: 0, initialCap: 0 };
+    graph[from].push(forward); graph[to].push(reverse); return forward;
+  };
+  subjects.forEach((item, index) => addEdge(source, subjectStart + index, item.examItems));
+  for (let s = 0; s < subjects.length; s++) {
+    for (let t = 0; t < tasks.length; t++) {
+      const key = subjects[s].id + "::" + tasks[t].id;
+      const capacity = (pools.get(key) || []).length;
+      pairEdges.set(key, addEdge(subjectStart + s, taskStart + t, capacity));
+    }
+  }
+  tasks.forEach((item, index) => addEdge(taskStart + index, sink, item.examItems));
+  let flow = 0;
+  while (true) {
+    const parentNode = Array(graph.length).fill(-1), parentEdge = Array(graph.length).fill(-1);
+    const queue = [source]; parentNode[source] = source;
+    for (let cursor = 0; cursor < queue.length && parentNode[sink] === -1; cursor++) {
+      const node = queue[cursor];
+      for (let edgeIndex = 0; edgeIndex < graph[node].length; edgeIndex++) {
+        const edge = graph[node][edgeIndex];
+        if (edge.cap <= 0 || parentNode[edge.to] !== -1) continue;
+        parentNode[edge.to] = node; parentEdge[edge.to] = edgeIndex; queue.push(edge.to);
+        if (edge.to === sink) break;
+      }
+    }
+    if (parentNode[sink] === -1) break;
+    let amount = Infinity;
+    for (let node = sink; node !== source; node = parentNode[node]) amount = Math.min(amount, graph[parentNode[node]][parentEdge[node]].cap);
+    for (let node = sink; node !== source; node = parentNode[node]) {
+      const edge = graph[parentNode[node]][parentEdge[node]];
+      edge.cap -= amount; graph[node][edge.rev].cap += amount;
+    }
+    flow += amount;
+  }
+  if (flow !== 300) {
+    const subjectShortages = subjects.filter(x => eligible.filter(q => (q.examMappings.pance.contentDomain || q.taxonomy.subjectId) === x.id).length < x.examItems)
+      .map(x => ({ category: x.id, needed: x.examItems, available: eligible.filter(q => (q.examMappings.pance.contentDomain || q.taxonomy.subjectId) === x.id).length }));
+    const taskShortages = tasks.filter(x => eligible.filter(q => q.examMappings.pance.clinicalTask === x.id).length < x.examItems)
+      .map(x => ({ task: x.id, needed: x.examItems, available: eligible.filter(q => q.examMappings.pance.clinicalTask === x.id).length }));
+    const error = new Error("The PANCE bank cannot satisfy both NCCPA blueprint dimensions.");
+    error.shortages = { subjectShortages, taskShortages, allocated: flow, required: 300 };
+    throw error;
+  }
+  const selected = [];
+  for (const [key, pool] of pools) {
+    const edge = pairEdges.get(key), count = edge.initialCap - edge.cap;
+    if (count) selected.push(...shuffle(pool, random).slice(0, count));
+  }
+  const minPediatric = Math.ceil(300 * blueprint.crossCategory.pediatric.minimumPercent / 100);
+  const maxPediatric = Math.floor(300 * blueprint.crossCategory.pediatric.maximumPercent / 100);
+  const minSurgery = Math.ceil(300 * blueprint.crossCategory.generalSurgery.minimumPercent / 100);
+  const maxSurgery = Math.floor(300 * blueprint.crossCategory.generalSurgery.maximumPercent / 100);
+  const selectedIds = new Set(selected.map(q => q.questionId));
+  const groups = new Map();
+  for (const subject of subjects) for (const task of tasks) {
+    const key = subject.id + "::" + task.id;
+    groups.set(key, { chosen: selected.filter(q => (q.examMappings.pance.contentDomain || q.taxonomy.subjectId) === subject.id && q.examMappings.pance.clinicalTask === task.id),
+      remaining: shuffle((pools.get(key) || []).filter(q => !selectedIds.has(q.questionId)), random) });
+  }
+  const violation = list => {
+    const pediatric = list.filter(q => q.taxonomy.pediatric).length;
+    const surgery = list.filter(q => q.taxonomy.generalSurgery).length;
+    return Math.max(0, minPediatric - pediatric) + Math.max(0, pediatric - maxPediatric) +
+      Math.max(0, minSurgery - surgery) + Math.max(0, surgery - maxSurgery);
+  };
+  // Swap only within a subject/task cell, preserving both blueprint marginals.
+  for (let iteration = 0; iteration < 300; iteration++) {
+    let best = null, bestGain = 0;
+    for (const group of groups.values()) {
+      for (let i = 0; i < group.chosen.length; i++) {
+        for (let j = 0; j < group.remaining.length; j++) {
+          const before = violation(selected);
+          const outgoing = group.chosen[i], incoming = group.remaining[j];
+          selected[selected.indexOf(outgoing)] = incoming;
+          const after = violation(selected);
+          selected[selected.indexOf(incoming)] = outgoing;
+          const gain = before - after;
+          if (gain > bestGain) { bestGain = gain; best = { group, i, j, outgoing, incoming }; }
+        }
+      }
+    }
+    if (!best || bestGain <= 0) break;
+    const { group, i, j, outgoing, incoming } = best;
+    group.chosen[i] = incoming; group.remaining[j] = outgoing;
+    selected[selected.indexOf(outgoing)] = incoming;
+  }
+  const pediatricCount = selected.filter(q => q.taxonomy.pediatric).length;
+  const surgeryCount = selected.filter(q => q.taxonomy.generalSurgery).length;
+  if (pediatricCount < minPediatric || pediatricCount > maxPediatric || surgeryCount < minSurgery || surgeryCount > maxSurgery) {
+    const error = new Error("PANCE bank cannot meet the NCCPA pediatric and general-surgery coverage ranges while preserving both blueprint dimensions.");
+    error.crossCategoryShortages = { pediatric: { minimum: minPediatric, maximum: maxPediatric, availableSelected: pediatricCount }, generalSurgery: { minimum: minSurgery, maximum: maxSurgery, availableSelected: surgeryCount } };
+    throw error;
+  }
+  const items = shuffle(selected, random).map((question, index) => ({
+    question, scoring: "scored", position: index + 1,
+    blockNumber: Math.floor(index / 60) + 1,
+    blockPosition: (index % 60) + 1
+  }));
+  return {
+    certificationId: "pance", totalItems: 300, durationMinutes: 300,
+    blocks: Array.from({ length: 5 }, (_, index) => ({ blockNumber: index + 1, itemCount: 60, durationMinutes: 60 })),
+    breakMinutesTotal: 45, tutorialMinutes: 15, items,
+    medicalContentDistribution: subjects.map(x => ({ id: x.id, target: x.examItems, actual: items.filter(item => item.question.taxonomy.subjectId === x.id).length })),
+    clinicalTaskDistribution: tasks.map(x => ({ id: x.id, target: x.examItems, actual: items.filter(item => item.question.examMappings.pance.clinicalTask === x.id).length })),
+    pediatricCount, generalSurgeryCount,
+    notice: "PrepEd PANCE simulation; raw practice performance is not an official NCCPA scaled score."
+  };
+}
