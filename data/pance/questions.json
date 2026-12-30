@@ -1021,5 +1021,141 @@
       "disposition": "original",
       "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
     }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-GI-0002",
+    "stem": "A healthy 47-year-old with no gastrointestinal symptoms, personal history of colorectal neoplasia, inflammatory bowel disease, or family history of colorectal cancer presents for preventive care. The patient has never undergone colorectal cancer screening. What is the most appropriate recommendation?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin colorectal cancer screening now; for average-risk adults, screening is recommended from age 45 through 75 using an accepted strategy."
+      },
+      {
+        "id": "B",
+        "text": "Wait until age 50 because screening before age 50 is not recommended for average-risk adults."
+      },
+      {
+        "id": "C",
+        "text": "Order annual serum carcinoembryonic antigen testing instead of an established screening test."
+      },
+      {
+        "id": "D",
+        "text": "Begin annual abdominal CT screening because it is the preferred test for average-risk adults."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The USPSTF recommends screening for colorectal cancer in average-risk asymptomatic adults beginning at age 45 and continuing through age 75. Recommended strategies include stool-based tests and direct visualization tests such as colonoscopy, selected through shared decision-making and patient preference. Screening from ages 76 to 85 is selective.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "The USPSTF lowered the recommended starting age to 45 because of increasing colorectal cancer incidence in younger adults."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Serum CEA is not recommended as a primary colorectal cancer screening test in asymptomatic average-risk adults."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Annual abdominal CT is not an accepted routine colorectal cancer screening strategy; use an evidence-based stool-based or visualization test."
+        }
+      ]
+    },
+    "clinicalPearl": "Offer colorectal cancer screening to average-risk adults beginning at age 45; use an accepted screening strategy and shared decision-making.",
+    "references": [
+      {
+        "title": "Screening for Colorectal Cancer: US Preventive Services Task Force Recommendation Statement",
+        "organization": "U.S. Preventive Services Task Force",
+        "year": 2021,
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-nutrition",
+      "subtopic": "Average-risk colorectal cancer screening",
+      "difficulty": "easy",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "health-maintenance-prevention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence reference attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-RENAL-0002",
+    "stem": "A 42-year-old presents with progressive peripheral edema. Urinalysis shows 4+ protein, serum albumin is 1.8 g/dL, and the urine protein-to-creatinine ratio is markedly elevated. Which pathophysiologic change most directly contributes to the edema?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduced plasma oncotic pressure caused by urinary albumin loss."
+      },
+      {
+        "id": "B",
+        "text": "Increased plasma oncotic pressure caused by hepatic albumin overproduction."
+      },
+      {
+        "id": "C",
+        "text": "Increased lymphatic drainage from the interstitial space."
+      },
+      {
+        "id": "D",
+        "text": "Reduced capillary hydrostatic pressure caused by sodium retention."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Nephrotic-range urinary protein loss causes hypoalbuminemia, reducing plasma colloid oncotic pressure. This favors movement of fluid from the intravascular compartment into the interstitial space and contributes to edema. Renal sodium retention can further amplify edema.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serum albumin is low because of urinary loss; increased plasma oncotic pressure would oppose edema rather than cause it."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Increased lymphatic drainage would help return interstitial fluid to the circulation and reduce edema."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Reduced capillary hydrostatic pressure would tend to limit filtration; it is not the primary mechanism in this presentation."
+        }
+      ]
+    },
+    "clinicalPearl": "In nephrotic syndrome, urinary albumin loss lowers plasma oncotic pressure and contributes to generalized edema.",
+    "references": [
+      {
+        "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "year": 2021,
+        "url": "https://kdigo.org/wp-content/uploads/2021/06/KDIGO-2021-Glomerular-Diseases-Guideline.pdf"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal",
+      "subtopic": "Nephrotic syndrome pathophysiology and edema",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "foundational-scientific-concepts"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence reference attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
   }
 ]
