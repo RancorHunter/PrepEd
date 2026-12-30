@@ -265,7 +265,7 @@ export function scoreMockExam(mockExam, responses) {
  */
 export function buildPanceMockExam(questions, blueprint, {
   random = Math.random,
-  reviewStatuses = ["approved_for_release"]
+  reviewStatuses = ["independently_clinically_verified", "approved_for_release"]
 } = {}) {
   if (!Array.isArray(questions) || !blueprint?.medicalContent?.domains ||
       !blueprint?.clinicalTasks?.domains || blueprint.exam?.totalItems !== 300) {
