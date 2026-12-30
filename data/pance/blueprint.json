@@ -380,5 +380,11 @@
     "method": "Largest remainder; stable blueprint order breaks exact ties. For this 300-item form, the published percentages yield integer quotas without rounding.",
     "countsExact": true
   },
-  "status": "blueprint_verified_content_bank_not_yet_built"
+  "status": "blueprint_verified_content_bank_not_yet_built",
+  "bankTarget": {
+    "minimumUniqueQuestions": 600,
+    "rationale": "Two non-overlapping full-length 300-item simulations can be generated without repeating questions. This is a minimum planning threshold, not a cap; the final bank must be larger if topic-level coverage, task allocation, pediatric/surgical representation, or meaningful variation cannot be achieved at 600.",
+    "upperLimit": null,
+    "releaseRequirement": "Do not release the PANCE certification until the final bank meets the verified coverage and review gates; do not fill the target with low-value duplicates."
+  }
 }
