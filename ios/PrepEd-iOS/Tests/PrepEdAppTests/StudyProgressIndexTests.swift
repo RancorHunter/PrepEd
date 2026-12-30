@@ -60,7 +60,7 @@ final class StudyProgressIndexTests: XCTestCase {
         ]
 
         let first = StudyProgressIndex.latestAnsweredAttempts(attempts)
-        let second = StudyProgressIndex.latestAnsweredAttempts(attempts.reversed())
+        let second = StudyProgressIndex.latestAnsweredAttempts(Array(attempts.reversed()))
 
         XCTAssertEqual(first["Q-1"]?.sessionID, "session-b")
         XCTAssertEqual(second["Q-1"]?.sessionID, "session-b")
