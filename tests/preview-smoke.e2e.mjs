@@ -150,6 +150,7 @@ try {
   await verifyQuickQuestion("pance", 35, true);
 
   // PANCE mock sampling fails closed until 300 questions have PANCE-approved review status.
+  await page.evaluate(() => localStorage.clear());
   await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=pance", { waitUntil: "domcontentloaded" });
   await waitForBankCount(35);
   await page.locator('[data-mode="mock"]').click();
