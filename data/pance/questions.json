@@ -69,5 +69,957 @@
       "sourceBranch": "Unified-PrepEd-release",
       "reviewNotes": "Rewritten for entry-level PA scope and mapped to the NCCPA PANCE cardiovascular/pharmaceutical-therapeutics blueprint. The source-bank individual audit record is APPROVED and its 2025 guideline reference is verified; this does not replace independent PANCE-specific clinical sign-off."
     }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-DERM-0001",
+    "stem": "A 34-year-old develops fever, skin pain, dusky targetoid macules, epidermal blistering, and painful oral erosions 10 days after starting trimethoprim-sulfamethoxazole. What is the most appropriate immediate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Stop the suspected medication and arrange urgent hospital-level supportive care with specialist involvement."
+      },
+      {
+        "id": "B",
+        "text": "Continue the antibiotic and add an oral antihistamine."
+      },
+      {
+        "id": "C",
+        "text": "Begin topical corticosteroids and reassess in one week."
+      },
+      {
+        "id": "D",
+        "text": "Wait for skin biopsy confirmation before discontinuing the medication."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The presentation is concerning for Stevens-Johnson syndrome/toxic epidermal necrolysis, a life-threatening mucocutaneous reaction. Immediately discontinue the suspected culprit drug and arrange urgent inpatient care for fluid/electrolyte management, wound and mucosal care, pain control, infection surveillance, and dermatology/burn-center consultation as indicated. Do not delay drug withdrawal for biopsy.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Continuing the likely culprit can worsen epidermal necrolysis; antihistamines do not address the emergency."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Outpatient topical treatment and delayed reassessment are inadequate for extensive mucosal and epidermal involvement."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Treatment should not wait for histopathology when the clinical syndrome is suspected."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected SJS/TEN requires immediate withdrawal of the likely culprit medication and urgent supportive hospital care.",
+    "references": [
+      {
+        "title": "Stevens-Johnson Syndrome",
+        "organization": "National Library of Medicine, StatPearls",
+        "year": 2024,
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK459323/"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "dermatologic",
+      "subtopic": "Stevens-Johnson syndrome and toxic epidermal necrolysis",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ENDO-0001",
+    "stem": "A 24-year-old with type 1 diabetes presents with vomiting, abdominal pain, Kussmaul respirations, glucose 520 mg/dL, anion-gap metabolic acidosis, and serum potassium 3.1 mmol/L. After initial isotonic fluid resuscitation, which treatment sequence is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start IV insulin immediately without potassium replacement."
+      },
+      {
+        "id": "B",
+        "text": "Replace potassium and delay insulin until serum potassium is above 3.5 mmol/L."
+      },
+      {
+        "id": "C",
+        "text": "Give sodium bicarbonate routinely, then begin insulin when the glucose is below 200 mg/dL."
+      },
+      {
+        "id": "D",
+        "text": "Restrict fluids and administer subcutaneous long-acting insulin only."
+      }
+    ],
+    "correctOptionId": "B",
+    "rationale": {
+      "correctAnswer": "In DKA, insulin shifts potassium intracellularly and can precipitate life-threatening hypokalemia. When serum potassium is below 3.5 mmol/L, potassium must be replaced and insulin withheld until potassium rises above 3.5 mmol/L. Continue fluid resuscitation and monitor electrolytes, glucose, ketones, and acid-base status frequently.",
+      "distractors": [
+        {
+          "optionId": "A",
+          "whyIncorrect": "Insulin before correcting significant hypokalemia can cause dangerous worsening of potassium depletion and arrhythmia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine bicarbonate is not indicated for most DKA presentations and the glucose threshold does not replace potassium-guided treatment."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Fluid restriction worsens volume depletion; IV insulin is generally required in significant DKA after potassium is safe."
+        }
+      ]
+    },
+    "clinicalPearl": "In DKA, check potassium before insulin; if K is below 3.5 mmol/L, replace potassium first and delay insulin.",
+    "references": [
+      {
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "organization": "American Diabetes Association and partner societies",
+        "year": 2024,
+        "url": "https://doi.org/10.2337/dci24-0032"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "endocrine",
+      "subtopic": "Diabetic ketoacidosis and potassium-guided insulin therapy",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-EENT-0001",
+    "stem": "A 67-year-old presents with sudden severe unilateral eye pain, blurred vision with halos around lights, nausea, and vomiting. The affected eye has conjunctival injection and a mid-dilated poorly reactive pupil. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Treat as acute angle closure with immediate pressure-lowering therapy and emergent ophthalmology consultation."
+      },
+      {
+        "id": "B",
+        "text": "Prescribe topical antibiotic drops and arrange routine follow-up."
+      },
+      {
+        "id": "C",
+        "text": "Patch the eye and reassess visual acuity the next day."
+      },
+      {
+        "id": "D",
+        "text": "Reassure the patient that symptoms are typical of uncomplicated conjunctivitis."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The symptoms and examination suggest acute angle-closure glaucoma, an ophthalmic emergency that can cause rapid irreversible vision loss. Initiate immediate intraocular-pressure-lowering treatment according to local emergency protocols and obtain emergent ophthalmology consultation for definitive management.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Antibiotics do not treat elevated intraocular pressure and delay risks permanent visual loss."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Patching and next-day reassessment are unsafe when acute angle closure is suspected."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Conjunctivitis does not explain the severe pain, halos, mid-dilated pupil, and systemic nausea."
+        }
+      ]
+    },
+    "clinicalPearl": "A painful red eye with halos, a mid-dilated pupil, and nausea is acute angle closure until proven otherwise.",
+    "references": [
+      {
+        "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+        "organization": "American Academy of Ophthalmology",
+        "year": 2021,
+        "url": "https://www.aao.org/education/preferred-practice-pattern/primary-angle-closure-ppp"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "eent",
+      "subtopic": "Acute angle-closure glaucoma",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-GI-0001",
+    "stem": "A 46-year-old is admitted with mild acute pancreatitis. After initial fluid resuscitation, the patient is hemodynamically stable, nausea has improved, and abdominal pain is decreasing. Which nutritional approach is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Begin oral feeding as tolerated with a low-fat solid diet rather than keeping the patient NPO until lipase normalizes."
+      },
+      {
+        "id": "B",
+        "text": "Maintain strict NPO status until serum lipase returns to the reference range."
+      },
+      {
+        "id": "C",
+        "text": "Start total parenteral nutrition immediately to rest the pancreas."
+      },
+      {
+        "id": "D",
+        "text": "Use prophylactic broad-spectrum antibiotics before any oral intake."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "For mild acute pancreatitis, oral feeding can be started early as tolerated; a low-fat solid diet is acceptable and does not require a stepwise clear-liquid progression. Feeding should not be delayed until pancreatic enzymes normalize. Parenteral nutrition is reserved for situations in which enteral/oral nutrition is not feasible.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting for lipase normalization unnecessarily delays nutrition and is not recommended in improving mild disease."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Routine early parenteral nutrition is unnecessary when oral or enteral feeding is feasible."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Prophylactic antibiotics are not recommended for uncomplicated acute pancreatitis or sterile necrosis."
+        }
+      ]
+    },
+    "clinicalPearl": "In mild acute pancreatitis, resume oral feeding early as tolerated; do not wait for lipase normalization.",
+    "references": [
+      {
+        "title": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis",
+        "organization": "American College of Gastroenterology",
+        "year": 2024,
+        "url": "https://doi.org/10.14309/ajg.0000000000002645"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "gastrointestinal-nutrition",
+      "subtopic": "Early oral feeding in acute pancreatitis",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "health-maintenance-prevention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-GU-0001",
+    "stem": "A 16-year-old presents with abrupt severe unilateral scrotal pain and vomiting that began 90 minutes ago. The affected testis is high-riding and the cremasteric reflex is absent. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrange immediate urologic evaluation and surgical exploration; do not delay for imaging when clinical suspicion is high."
+      },
+      {
+        "id": "B",
+        "text": "Obtain outpatient urinalysis and prescribe oral antibiotics."
+      },
+      {
+        "id": "C",
+        "text": "Schedule scrotal ultrasonography for the following morning."
+      },
+      {
+        "id": "D",
+        "text": "Treat with analgesics and reassess after 24 hours."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The abrupt onset, high-riding testis, vomiting, and absent cremasteric reflex strongly suggest testicular torsion. This is a time-critical surgical emergency; urgent exploration and detorsion are required to maximize testicular salvage. Ultrasound is useful when the diagnosis is uncertain but should not delay surgery when suspicion is high.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Epididymo-orchitis is less likely with abrupt severe pain and these classic torsion findings; outpatient treatment risks loss of the testis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Imaging the following day would create an unacceptable delay in a time-dependent emergency."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Analgesia does not correct spermatic-cord twisting and observation risks testicular infarction."
+        }
+      ]
+    },
+    "clinicalPearl": "Suspected testicular torsion is a surgical emergency; do not delay exploration for imaging when clinical suspicion is high.",
+    "references": [
+      {
+        "title": "Testicular Torsion: Diagnosis, Evaluation, and Management",
+        "organization": "American Family Physician",
+        "year": 2013,
+        "url": "https://www.aafp.org/pubs/afp/issues/2013/1215/p835.html"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "genitourinary",
+      "subtopic": "Testicular torsion",
+      "difficulty": "moderate",
+      "pediatric": true,
+      "generalSurgery": true
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-HEM-0001",
+    "stem": "A 63-year-old man reports fatigue. Hemoglobin is 9.8 g/dL, mean corpuscular volume is 72 fL, ferritin is 8 ng/mL, and transferrin saturation is low. He denies visible gastrointestinal bleeding. Which evaluation is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bidirectional endoscopy with upper endoscopy and colonoscopy to evaluate for occult gastrointestinal blood loss."
+      },
+      {
+        "id": "B",
+        "text": "Begin oral iron and omit evaluation unless anemia persists for two years."
+      },
+      {
+        "id": "C",
+        "text": "Order only a hemoglobin electrophoresis to evaluate for thalassemia trait."
+      },
+      {
+        "id": "D",
+        "text": "Repeat the complete blood count in one year without further investigation."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "The laboratory profile supports iron deficiency anemia. In men with iron deficiency anemia, occult gastrointestinal blood loss, including malignancy, must be evaluated. The AGA recommends bidirectional endoscopy in asymptomatic men and postmenopausal women with iron deficiency anemia, with further testing guided by initial findings and clinical context.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Iron replacement alone does not identify potentially serious gastrointestinal pathology and should not replace indicated evaluation."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Hemoglobin electrophoresis may be appropriate for suspected hemoglobinopathy but does not explain depleted ferritin or replace evaluation for blood loss."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Deferring evaluation risks missing gastrointestinal malignancy or another treatable bleeding source."
+        }
+      ]
+    },
+    "clinicalPearl": "New iron deficiency anemia in an adult man warrants evaluation for occult gastrointestinal blood loss, typically with bidirectional endoscopy.",
+    "references": [
+      {
+        "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+        "organization": "American Gastroenterological Association",
+        "year": 2020,
+        "url": "https://doi.org/10.1053/j.gastro.2020.06.046"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "hematologic",
+      "subtopic": "Iron deficiency anemia in adult men",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "diagnostic-laboratory-studies"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-ID-0001",
+    "stem": "A 9-year-old from North Carolina presents in July with fever, severe headache, myalgias, and a recent tick exposure. There is no rash. Rocky Mountain spotted fever is suspected. Which action is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Start doxycycline immediately without waiting for serologic confirmation."
+      },
+      {
+        "id": "B",
+        "text": "Wait for a positive acute-phase serology before treating."
+      },
+      {
+        "id": "C",
+        "text": "Use amoxicillin because doxycycline is contraindicated in all children younger than 12 years."
+      },
+      {
+        "id": "D",
+        "text": "Treat symptomatically and wait for the characteristic rash to appear."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Doxycycline is the treatment of choice for suspected Rocky Mountain spotted fever in adults and children of all ages. Treatment should begin as soon as the disease is suspected because early serologic tests are frequently negative and delays increase the risk of severe disease and death. Do not wait for rash or laboratory confirmation.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Waiting for serology delays lifesaving treatment; acute serology may be negative early in illness."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Doxycycline is recommended for children of all ages when RMSF is suspected; short-course use is not withheld because of age."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Waiting for rash is unsafe because rash may be absent early or never develop."
+        }
+      ]
+    },
+    "clinicalPearl": "Treat suspected Rocky Mountain spotted fever with doxycycline immediately, regardless of patient age or early negative serology.",
+    "references": [
+      {
+        "title": "Clinical Care of Rocky Mountain Spotted Fever",
+        "organization": "Centers for Disease Control and Prevention",
+        "year": 2024,
+        "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/index.html"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "infectious-diseases",
+      "subtopic": "Immediate treatment of suspected Rocky Mountain spotted fever",
+      "difficulty": "moderate",
+      "pediatric": true,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "pharmaceutical-therapeutics"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-MS-0001",
+    "stem": "A 59-year-old presents with acute atraumatic knee pain, fever, and a hot swollen joint with markedly limited passive range of motion. The patient is hemodynamically stable and has no overlying cellulitis. Which diagnostic step should be performed promptly?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Perform urgent arthrocentesis for synovial fluid cell count, Gram stain, culture, and crystal analysis before antibiotics when feasible."
+      },
+      {
+        "id": "B",
+        "text": "Order serum uric acid and diagnose gout if it is elevated."
+      },
+      {
+        "id": "C",
+        "text": "Obtain an MRI and defer joint aspiration until imaging is complete."
+      },
+      {
+        "id": "D",
+        "text": "Start an intra-articular corticosteroid injection before obtaining synovial fluid."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Septic arthritis is a time-sensitive joint-threatening emergency. Prompt synovial fluid aspiration is central to diagnosis and should include leukocyte count/differential, Gram stain, bacterial culture, and crystal analysis. In a stable patient, obtain synovial fluid and blood cultures before starting empiric antibiotics when feasible; do not delay antibiotics in sepsis or hemodynamic instability.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Serum urate neither confirms nor excludes gout and cannot rule out septic arthritis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "MRI may help evaluate associated disease but does not replace urgent synovial fluid analysis."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Intra-articular corticosteroid injection before excluding infection can worsen an untreated septic joint."
+        }
+      ]
+    },
+    "clinicalPearl": "Acute monoarthritis with fever requires urgent joint aspiration to exclude septic arthritis; crystals do not exclude concomitant infection.",
+    "references": [
+      {
+        "title": "Guideline for Management of Septic Arthritis in Native Joints (SANJO)",
+        "organization": "European Bone and Joint Infection Society",
+        "year": 2023,
+        "url": "https://doi.org/10.5194/jbji-8-29-2023"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "musculoskeletal",
+      "subtopic": "Initial diagnosis of native-joint septic arthritis",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "diagnostic-laboratory-studies"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-NEURO-0001",
+    "stem": "A 48-year-old develops a sudden, maximal-at-onset severe headache while exercising, followed by vomiting and neck stiffness. The neurologic examination is nonfocal. Which initial diagnostic study is most appropriate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Urgent noncontrast CT of the head."
+      },
+      {
+        "id": "B",
+        "text": "Outpatient MRI of the cervical spine."
+      },
+      {
+        "id": "C",
+        "text": "Elective electroencephalography."
+      },
+      {
+        "id": "D",
+        "text": "Immediate lumbar puncture before any neuroimaging in every patient."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A sudden thunderclap headache with vomiting and meningismus raises concern for subarachnoid hemorrhage. Obtain urgent noncontrast head CT as the initial study. If CT is negative but clinical suspicion remains, further evaluation with lumbar puncture and/or CT angiography is guided by time from onset, scan quality, and the clinical pathway.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Cervical spine MRI does not evaluate the suspected intracranial hemorrhage and delays emergency diagnosis."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "EEG is not the initial diagnostic study for suspected subarachnoid hemorrhage."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Lumbar puncture may be indicated after a negative CT when suspicion remains, but it is not the universal first study before CT."
+        }
+      ]
+    },
+    "clinicalPearl": "A thunderclap headache requires emergency evaluation for subarachnoid hemorrhage, beginning with noncontrast head CT.",
+    "references": [
+      {
+        "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
+        "organization": "American Heart Association / American Stroke Association",
+        "year": 2023,
+        "url": "https://doi.org/10.1161/STR.0000000000000436"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "neurologic",
+      "subtopic": "Initial evaluation of suspected aneurysmal subarachnoid hemorrhage",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "diagnostic-laboratory-studies"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-PSY-0001",
+    "stem": "A 29-year-old with major depressive disorder tells the clinician that they intend to die tonight, describes a specific plan, and has immediate access to the intended means. The patient declines voluntary emergency evaluation. What is the most appropriate next step?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Maintain immediate safety, do not leave the patient alone, and arrange emergency psychiatric evaluation using applicable involuntary-protection procedures if necessary."
+      },
+      {
+        "id": "B",
+        "text": "Schedule routine outpatient follow-up in one week and provide a crisis hotline card only."
+      },
+      {
+        "id": "C",
+        "text": "Ask the patient to sign a promise not to self-harm and allow them to leave alone."
+      },
+      {
+        "id": "D",
+        "text": "Begin an antidepressant and discharge because medication will reduce risk immediately."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Active suicidal intent with a specific plan and access to lethal means indicates imminent risk. Maintain continuous safety observation, remove access to means when feasible, and arrange immediate emergency psychiatric assessment. If the patient refuses and meets applicable legal criteria, use emergency involuntary evaluation procedures. A safety plan and follow-up are important but do not replace emergency disposition in imminent risk.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Routine follow-up is inadequate for imminent risk and leaves the patient without immediate protection."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A no-suicide contract does not reliably prevent suicide and is not a substitute for risk management or appropriate disposition."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Antidepressants do not provide immediate protection and outpatient medication initiation is insufficient for imminent risk."
+        }
+      ]
+    },
+    "clinicalPearl": "Specific suicidal intent, plan, and access to means require immediate safety measures and emergency psychiatric evaluation.",
+    "references": [
+      {
+        "title": "The Suicidal Patient: Evaluation and Management",
+        "organization": "American Family Physician",
+        "year": 2021,
+        "url": "https://www.aafp.org/pubs/afp/issues/2021/0401/p417.html"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "psychiatry-behavioral-science",
+      "subtopic": "Immediate safety management for active suicidal intent",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "history-physical-exam"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-PULM-0001",
+    "stem": "A 71-year-old with severe COPD presents with increased dyspnea and sputum production. Oxygen saturation is 82% on room air. The patient is alert and has no immediate indication for intubation. What oxygen saturation target is generally recommended during initial controlled oxygen therapy?",
+    "options": [
+      {
+        "id": "A",
+        "text": "88% to 92%."
+      },
+      {
+        "id": "B",
+        "text": "98% to 100% in all patients."
+      },
+      {
+        "id": "C",
+        "text": "75% to 80% to avoid suppressing respiratory drive."
+      },
+      {
+        "id": "D",
+        "text": "Above 95% before obtaining an arterial blood gas."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "In an acute COPD exacerbation, controlled oxygen is generally titrated to a target saturation of 88% to 92% while assessing for hypercapnia with blood gas testing when indicated. Excessive oxygen can worsen hypercapnia in susceptible patients; oxygen should not be withheld from a hypoxemic patient.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Aiming for 98% to 100% may expose a patient at risk of hypercapnia to unnecessary hyperoxia."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A target of 75% to 80% leaves clinically significant hypoxemia untreated."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Do not delay oxygen in a hypoxemic patient or use a saturation above 95% as a universal target."
+        }
+      ]
+    },
+    "clinicalPearl": "For most acute COPD exacerbations, titrate supplemental oxygen to 88%–92% and reassess gas exchange.",
+    "references": [
+      {
+        "title": "Global Strategy for Prevention, Diagnosis and Management of COPD — 2025 Report",
+        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "year": 2025,
+        "url": "https://goldcopd.org/2025-gold-report/"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "pulmonary",
+      "subtopic": "Controlled oxygen therapy during acute COPD exacerbation",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-RENAL-0001",
+    "stem": "A 66-year-old with chronic kidney disease presents with weakness. Serum potassium is 7.1 mmol/L, and ECG shows peaked T waves with QRS widening. Which intervention should be given first?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IV calcium gluconate to stabilize the cardiac membrane."
+      },
+      {
+        "id": "B",
+        "text": "Oral sodium polystyrene sulfonate as the only immediate treatment."
+      },
+      {
+        "id": "C",
+        "text": "A loop diuretic and discharge when urine output increases."
+      },
+      {
+        "id": "D",
+        "text": "IV insulin without glucose and no cardiac monitoring."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Severe hyperkalemia with ECG changes is a life-threatening emergency. IV calcium (calcium gluconate or calcium chloride according to access and protocol) is given first to stabilize the myocardial membrane. Then rapidly shift potassium intracellularly with insulin plus glucose and other indicated therapies, while arranging potassium removal and continuous cardiac monitoring.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "A potassium binder has delayed onset and does not immediately stabilize the myocardium."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A diuretic alone is too slow and unreliable as the sole treatment for ECG-toxic hyperkalemia."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Insulin shifts potassium but does not stabilize the cardiac membrane; glucose is generally coadministered to reduce hypoglycemia risk."
+        }
+      ]
+    },
+    "clinicalPearl": "With hyperkalemia and ECG changes, give IV calcium first for cardiac membrane stabilization, then shift and remove potassium.",
+    "references": [
+      {
+        "title": "Acute Hyperkalemia in the Emergency Department: A Summary From a KDIGO Conference",
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "year": 2020,
+        "url": "https://kdigo.org/wp-content/uploads/2020/10/KDIGO-2020-Hyperkalemia-Conference-Report.pdf"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "renal",
+      "subtopic": "Immediate stabilization of hyperkalemia with ECG changes",
+      "difficulty": "hard",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-REPRO-0001",
+    "stem": "A 27-year-old with a positive pregnancy test presents with severe unilateral pelvic pain, shoulder-tip pain, syncope, and vaginal bleeding. Blood pressure is 78/44 mm Hg, and bedside ultrasound shows free intraperitoneal fluid. What is the most appropriate management?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Initiate resuscitation and obtain immediate gynecologic surgical management for suspected ruptured ectopic pregnancy."
+      },
+      {
+        "id": "B",
+        "text": "Administer methotrexate and discharge for outpatient serial beta-hCG testing."
+      },
+      {
+        "id": "C",
+        "text": "Wait for a formal transvaginal ultrasound before initiating treatment."
+      },
+      {
+        "id": "D",
+        "text": "Provide analgesics and repeat the pregnancy test in 48 hours."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "Hemodynamic instability, peritoneal symptoms, and free intraperitoneal fluid in a pregnant patient strongly suggest ruptured ectopic pregnancy with internal hemorrhage. Begin emergency resuscitation, obtain urgent gynecologic/surgical intervention, and do not delay definitive care for additional imaging or serial outpatient testing.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Methotrexate is not appropriate for a ruptured ectopic pregnancy with hemodynamic instability and suspected hemoperitoneum."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "Further imaging should not delay emergency intervention when instability and hemoperitoneum are present."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Outpatient observation is unsafe in suspected rupture and hemorrhagic shock."
+        }
+      ]
+    },
+    "clinicalPearl": "Hemodynamic instability with suspected ectopic pregnancy is a surgical emergency; resuscitate and obtain immediate operative management.",
+    "references": [
+      {
+        "title": "Tubal Ectopic Pregnancy",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "year": 2018,
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "reproductive",
+      "subtopic": "Ruptured ectopic pregnancy with hemodynamic instability",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": true
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "clinical-intervention"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
+  },
+  {
+    "schemaVersion": "1.0.0",
+    "questionId": "PANCE-PP-0001",
+    "stem": "A hospitalized adult with decision-making capacity refuses a recommended blood transfusion after the clinician explains that refusal may result in death. The patient consistently understands the information and communicates a clear choice. What is the most appropriate response?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Respect the informed refusal, document the discussion and the patient's decision, and continue to offer appropriate alternative care."
+      },
+      {
+        "id": "B",
+        "text": "Obtain a family member's permission and transfuse despite the patient's refusal."
+      },
+      {
+        "id": "C",
+        "text": "Assume that refusing a life-saving treatment proves the patient lacks decision-making capacity."
+      },
+      {
+        "id": "D",
+        "text": "Discharge the patient immediately because continued care is not permitted after treatment refusal."
+      }
+    ],
+    "correctOptionId": "A",
+    "rationale": {
+      "correctAnswer": "A patient with decision-making capacity has the right to refuse recommended treatment, even when the decision may result in serious harm or death. The clinician should assess and document capacity, explain the diagnosis, proposed intervention, material risks and benefits, alternatives, and consequences of refusal, explore the patient's values and concerns, and continue appropriate care consistent with the patient's decision.",
+      "distractors": [
+        {
+          "optionId": "B",
+          "whyIncorrect": "Family permission does not override the decision of an adult with capacity who refuses treatment."
+        },
+        {
+          "optionId": "C",
+          "whyIncorrect": "A decision that clinicians consider unwise does not by itself establish incapacity; capacity is decision-specific."
+        },
+        {
+          "optionId": "D",
+          "whyIncorrect": "Refusal of one intervention does not end the clinician's duty to provide appropriate ongoing care and discuss alternatives."
+        }
+      ]
+    },
+    "clinicalPearl": "A capacitated adult may refuse even life-sustaining treatment; document informed refusal and continue appropriate patient-centered care.",
+    "references": [
+      {
+        "title": "Informed Consent",
+        "organization": "American Medical Association Code of Medical Ethics",
+        "year": 2024,
+        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+      }
+    ],
+    "taxonomy": {
+      "subjectId": "professional-practice",
+      "subtopic": "Informed refusal by a patient with decision-making capacity",
+      "difficulty": "moderate",
+      "pediatric": false,
+      "generalSurgery": false
+    },
+    "examMappings": {
+      "pance": {
+        "eligible": true,
+        "clinicalTask": "professional-practice"
+      }
+    },
+    "reviewStatus": "evidence_reviewed_pending_independent_clinical_review",
+    "provenance": {
+      "disposition": "original",
+      "reviewNotes": "Original PANCE draft; evidence references attached; requires independent PANCE/PA clinical sign-off before standard-session release."
+    }
   }
 ]
