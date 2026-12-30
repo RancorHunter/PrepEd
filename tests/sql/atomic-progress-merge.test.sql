@@ -16,14 +16,15 @@ select * from public.merge_user_progress('{
   "preped:fnp:v1:syncMeta":{"preped:fnp:v1:progress:cmc":{"deleted":true,"updatedAt":300}}
 }'::jsonb);
 
--- Same attempt identity is deduplicated and the newer incoming record wins.
+-- Same attempt identity is deduplicated; newer and more complete session records win while stale copies cannot regress history.
 select * from public.merge_user_progress('{
   "preped:fnp:v1:progress:aanpcb-fnp-c":{"attempts":[
     {"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","sessionID":"study-a","correct":false},
     {"questionId":"q1","attemptedAt":"2026-12-28T00:00:00Z","selectedOptionId":"A","sessionID":"study-b","correct":true}
   ]},
   "preped:fnp:v1:examHistory:aanpcb-fnp-c":[
-    {"id":"session-a","completedAt":"2026-12-28T00:02:00Z","mode":"mock","total":100,"correct":81}
+    {"id":"session-a","completedAt":"2026-12-28T00:03:00Z","mode":"mock","total":100,"correct":81},
+    {"id":"session-a","completedAt":"2026-12-28T00:01:00Z","mode":"mock","total":100,"correct":99}
   ],
   "custom":{"right":2}
 }'::jsonb);
