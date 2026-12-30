@@ -1,0 +1,3845 @@
+{
+  "schemaVersion": "1.0.0",
+  "title": "PrepEd PANCE expanded study-topic taxonomy",
+  "status": "working_taxonomy_not_an_official_NCCPA_disease_list",
+  "sourceOfOfficialRequirements": "NCCPA PANCE Content Blueprint effective January 2025",
+  "officialBlueprintUrl": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf",
+  "officialBlueprintPage": "https://www.nccpa.net/become-certified/pance-blueprint/",
+  "taxonomyDisclaimer": "NCCPA publishes category/task specifications and illustrative topic areas, not a guaranteed exhaustive disease list. This is an evidence-informed expanded study taxonomy for coverage planning; it is not an NCCPA-endorsed exhaustive list. Topic examples and priorities require review by practicing PAs and ongoing guideline verification.",
+  "officialMedicalCategoryWeights": [
+    {
+      "id": "cardiovascular",
+      "label": "Cardiovascular System",
+      "percent": 11
+    },
+    {
+      "id": "dermatologic",
+      "label": "Dermatologic System",
+      "percent": 4
+    },
+    {
+      "id": "endocrine",
+      "label": "Endocrine System",
+      "percent": 6
+    },
+    {
+      "id": "eent",
+      "label": "Eyes, Ears, Nose, and Throat",
+      "percent": 6
+    },
+    {
+      "id": "gastrointestinal-nutrition",
+      "label": "Gastrointestinal System/Nutrition",
+      "percent": 8
+    },
+    {
+      "id": "genitourinary",
+      "label": "Genitourinary System",
+      "percent": 4
+    },
+    {
+      "id": "hematologic",
+      "label": "Hematologic System",
+      "percent": 5
+    },
+    {
+      "id": "infectious-diseases",
+      "label": "Infectious Diseases",
+      "percent": 7
+    },
+    {
+      "id": "musculoskeletal",
+      "label": "Musculoskeletal System",
+      "percent": 8
+    },
+    {
+      "id": "neurologic",
+      "label": "Neurologic System",
+      "percent": 7
+    },
+    {
+      "id": "psychiatry-behavioral-science",
+      "label": "Psychiatry/Behavioral Science",
+      "percent": 7
+    },
+    {
+      "id": "pulmonary",
+      "label": "Pulmonary System",
+      "percent": 9
+    },
+    {
+      "id": "renal",
+      "label": "Renal System",
+      "percent": 5
+    },
+    {
+      "id": "reproductive",
+      "label": "Reproductive System",
+      "percent": 7
+    },
+    {
+      "id": "professional-practice",
+      "label": "Professional Practice",
+      "percent": 6
+    }
+  ],
+  "officialClinicalTaskWeights": [
+    {
+      "id": "diagnosis",
+      "label": "Formulating Most Likely Diagnosis",
+      "percent": 18
+    },
+    {
+      "id": "history-exam",
+      "label": "History Taking and Performing Physical Examination",
+      "percent": 16
+    },
+    {
+      "id": "clinical-intervention",
+      "label": "Clinical Intervention",
+      "percent": 16
+    },
+    {
+      "id": "pharmaceutical-therapeutics",
+      "label": "Pharmaceutical Therapeutics",
+      "percent": 15
+    },
+    {
+      "id": "prevention",
+      "label": "Health Maintenance, Education, and Prevention",
+      "percent": 11
+    },
+    {
+      "id": "diagnostic-studies",
+      "label": "Diagnostic/Laboratory Studies",
+      "percent": 10
+    },
+    {
+      "id": "foundational-science",
+      "label": "Foundational Scientific Concepts",
+      "percent": 8
+    },
+    {
+      "id": "professional-practice",
+      "label": "Professional Practice",
+      "percent": 6
+    }
+  ],
+  "crossCategoryRequirements": {
+    "pediatric": {
+      "minPercent": 12,
+      "maxPercent": 15
+    },
+    "generalSurgery": {
+      "minPercent": 8,
+      "maxPercent": 10
+    }
+  },
+  "questionCoveragePolicy": "A topic is not adequately covered merely because it appears in one stem. Coverage requires multiple distinct scenarios spanning applicable diagnosis, workup, management, prevention/follow-up, and special-population considerations. Topic-level target counts are planning minima and should be refined after PA review.",
+  "tasks": [
+    "history-exam",
+    "diagnosis",
+    "diagnostic-studies",
+    "clinical-intervention",
+    "pharmaceutical-therapeutics",
+    "prevention",
+    "foundational-science",
+    "professional-practice"
+  ],
+  "topicCount": 89,
+  "topics": [
+    {
+      "topicId": "PANCE-CARDI-001",
+      "medicalCategory": "cardiovascular",
+      "medicalCategoryLabel": "Cardiovascular System",
+      "blueprintPercent": 11,
+      "topic": "Ischemic heart disease and acute coronary syndromes",
+      "subtopic": "Ischemic heart disease and acute coronary syndromes",
+      "conditionsAndConcepts": [
+        "stable angina",
+        "unstable angina",
+        "NSTEMI",
+        "STEMI",
+        "coronary vasospasm",
+        "myocardial infarction complications"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 22,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-CARDI-002",
+      "medicalCategory": "cardiovascular",
+      "medicalCategoryLabel": "Cardiovascular System",
+      "blueprintPercent": 11,
+      "topic": "Heart failure and cardiomyopathy",
+      "subtopic": "Heart failure and cardiomyopathy",
+      "conditionsAndConcepts": [
+        "HFrEF",
+        "HFpEF",
+        "acute decompensated heart failure",
+        "dilated cardiomyopathy",
+        "hypertrophic cardiomyopathy",
+        "restrictive cardiomyopathy",
+        "myocarditis-related dysfunction"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 22,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-CARDI-003",
+      "medicalCategory": "cardiovascular",
+      "medicalCategoryLabel": "Cardiovascular System",
+      "blueprintPercent": 11,
+      "topic": "Dysrhythmias and conduction disease",
+      "subtopic": "Dysrhythmias and conduction disease",
+      "conditionsAndConcepts": [
+        "atrial fibrillation and flutter",
+        "supraventricular tachycardia",
+        "ventricular tachycardia and fibrillation",
+        "bradyarrhythmias",
+        "AV blocks",
+        "long-QT syndrome",
+        "pacemaker indications"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 22,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-CARDI-004",
+      "medicalCategory": "cardiovascular",
+      "medicalCategoryLabel": "Cardiovascular System",
+      "blueprintPercent": 11,
+      "topic": "Hypertension, hypotension, and shock",
+      "subtopic": "Hypertension, hypotension, and shock",
+      "conditionsAndConcepts": [
+        "primary and secondary hypertension",
+        "hypertensive emergency",
+        "orthostatic hypotension",
+        "syncope",
+        "cardiogenic shock",
+        "hypovolemic shock",
+        "distributive shock"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 22,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-CARDI-005",
+      "medicalCategory": "cardiovascular",
+      "medicalCategoryLabel": "Cardiovascular System",
+      "blueprintPercent": 11,
+      "topic": "Valvular, congenital, and inflammatory heart disease",
+      "subtopic": "Valvular, congenital, and inflammatory heart disease",
+      "conditionsAndConcepts": [
+        "aortic stenosis and regurgitation",
+        "mitral stenosis and regurgitation",
+        "endocarditis",
+        "pericarditis",
+        "cardiac tamponade",
+        "ASD and VSD",
+        "PDA",
+        "coarctation of the aorta"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 22,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-CARDI-006",
+      "medicalCategory": "cardiovascular",
+      "medicalCategoryLabel": "Cardiovascular System",
+      "blueprintPercent": 11,
+      "topic": "Vascular and lipid disorders",
+      "subtopic": "Vascular and lipid disorders",
+      "conditionsAndConcepts": [
+        "peripheral arterial disease",
+        "acute limb ischemia",
+        "DVT",
+        "venous insufficiency",
+        "aortic aneurysm",
+        "aortic dissection",
+        "dyslipidemia",
+        "carotid artery disease"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 22,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-DERMA-001",
+      "medicalCategory": "dermatologic",
+      "medicalCategoryLabel": "Dermatologic System",
+      "blueprintPercent": 4,
+      "topic": "Acneiform, follicular, and inflammatory eruptions",
+      "subtopic": "Acneiform, follicular, and inflammatory eruptions",
+      "conditionsAndConcepts": [
+        "acne vulgaris",
+        "rosacea",
+        "folliculitis",
+        "hidradenitis suppurativa",
+        "perioral dermatitis",
+        "seborrheic dermatitis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 8,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-DERMA-002",
+      "medicalCategory": "dermatologic",
+      "medicalCategoryLabel": "Dermatologic System",
+      "blueprintPercent": 4,
+      "topic": "Papulosquamous and eczematous disorders",
+      "subtopic": "Papulosquamous and eczematous disorders",
+      "conditionsAndConcepts": [
+        "atopic dermatitis",
+        "contact dermatitis",
+        "psoriasis",
+        "lichen planus",
+        "pityriasis rosea",
+        "nummular eczema"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 8,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-DERMA-003",
+      "medicalCategory": "dermatologic",
+      "medicalCategoryLabel": "Dermatologic System",
+      "blueprintPercent": 4,
+      "topic": "Vesiculobullous and severe drug reactions",
+      "subtopic": "Vesiculobullous and severe drug reactions",
+      "conditionsAndConcepts": [
+        "bullous pemphigoid",
+        "pemphigus vulgaris",
+        "Stevens-Johnson syndrome",
+        "toxic epidermal necrolysis",
+        "DRESS",
+        "erythema multiforme"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 8,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-DERMA-004",
+      "medicalCategory": "dermatologic",
+      "medicalCategoryLabel": "Dermatologic System",
+      "blueprintPercent": 4,
+      "topic": "Cutaneous infections and infestations",
+      "subtopic": "Cutaneous infections and infestations",
+      "conditionsAndConcepts": [
+        "impetigo",
+        "cellulitis",
+        "erysipelas",
+        "abscess",
+        "tinea",
+        "candidiasis",
+        "scabies",
+        "lice",
+        "herpes simplex",
+        "herpes zoster",
+        "molluscum contagiosum",
+        "warts"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 8,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-DERMA-005",
+      "medicalCategory": "dermatologic",
+      "medicalCategoryLabel": "Dermatologic System",
+      "blueprintPercent": 4,
+      "topic": "Skin neoplasms and premalignant lesions",
+      "subtopic": "Skin neoplasms and premalignant lesions",
+      "conditionsAndConcepts": [
+        "actinic keratosis",
+        "basal cell carcinoma",
+        "squamous cell carcinoma",
+        "melanoma",
+        "dysplastic nevi",
+        "cutaneous lymphoma"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 8,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-DERMA-006",
+      "medicalCategory": "dermatologic",
+      "medicalCategoryLabel": "Dermatologic System",
+      "blueprintPercent": 4,
+      "topic": "Hair, nail, pigment, vascular, and wound disorders",
+      "subtopic": "Hair, nail, pigment, vascular, and wound disorders",
+      "conditionsAndConcepts": [
+        "alopecia areata",
+        "androgenetic alopecia",
+        "onychomycosis",
+        "paronychia",
+        "vitiligo",
+        "melasma",
+        "pressure injuries",
+        "venous ulcers",
+        "arterial ulcers",
+        "diabetic foot ulcers",
+        "hemangiomas"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 8,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-ENDOC-001",
+      "medicalCategory": "endocrine",
+      "medicalCategoryLabel": "Endocrine System",
+      "blueprintPercent": 6,
+      "topic": "Diabetes mellitus and acute glycemic emergencies",
+      "subtopic": "Diabetes mellitus and acute glycemic emergencies",
+      "conditionsAndConcepts": [
+        "type 1 diabetes",
+        "type 2 diabetes",
+        "gestational diabetes",
+        "diabetic ketoacidosis",
+        "hyperosmolar hyperglycemic state",
+        "hypoglycemia",
+        "diabetic neuropathy",
+        "retinopathy and nephropathy"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-ENDOC-002",
+      "medicalCategory": "endocrine",
+      "medicalCategoryLabel": "Endocrine System",
+      "blueprintPercent": 6,
+      "topic": "Thyroid disorders",
+      "subtopic": "Thyroid disorders",
+      "conditionsAndConcepts": [
+        "hypothyroidism",
+        "hyperthyroidism",
+        "Graves disease",
+        "Hashimoto thyroiditis",
+        "thyroid storm",
+        "myxedema coma",
+        "thyroid nodules",
+        "thyroid cancer"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-ENDOC-003",
+      "medicalCategory": "endocrine",
+      "medicalCategoryLabel": "Endocrine System",
+      "blueprintPercent": 6,
+      "topic": "Adrenal and pituitary disorders",
+      "subtopic": "Adrenal and pituitary disorders",
+      "conditionsAndConcepts": [
+        "primary adrenal insufficiency",
+        "Cushing syndrome",
+        "primary hyperaldosteronism",
+        "pheochromocytoma",
+        "adrenal crisis",
+        "acromegaly",
+        "prolactinoma",
+        "diabetes insipidus",
+        "SIADH",
+        "hypopituitarism"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-ENDOC-004",
+      "medicalCategory": "endocrine",
+      "medicalCategoryLabel": "Endocrine System",
+      "blueprintPercent": 6,
+      "topic": "Calcium, parathyroid, and bone-mineral disorders",
+      "subtopic": "Calcium, parathyroid, and bone-mineral disorders",
+      "conditionsAndConcepts": [
+        "primary hyperparathyroidism",
+        "hypoparathyroidism",
+        "hypercalcemia",
+        "hypocalcemia",
+        "vitamin D deficiency",
+        "osteoporosis",
+        "osteomalacia"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-ENDOC-005",
+      "medicalCategory": "endocrine",
+      "medicalCategoryLabel": "Endocrine System",
+      "blueprintPercent": 6,
+      "topic": "Metabolic syndrome, obesity, and lipid-endocrine overlap",
+      "subtopic": "Metabolic syndrome, obesity, and lipid-endocrine overlap",
+      "conditionsAndConcepts": [
+        "metabolic syndrome",
+        "obesity",
+        "insulin resistance",
+        "dyslipidemia",
+        "nonalcoholic fatty liver disease associations"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-ENDOC-006",
+      "medicalCategory": "endocrine",
+      "medicalCategoryLabel": "Endocrine System",
+      "blueprintPercent": 6,
+      "topic": "Endocrine neoplasia and reproductive endocrine disorders",
+      "subtopic": "Endocrine neoplasia and reproductive endocrine disorders",
+      "conditionsAndConcepts": [
+        "multiple endocrine neoplasia syndromes",
+        "thyroid neoplasms",
+        "adrenal neoplasms",
+        "hypogonadism",
+        "precocious puberty",
+        "delayed puberty"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-EENT-001",
+      "medicalCategory": "eent",
+      "medicalCategoryLabel": "Eyes, Ears, Nose, and Throat",
+      "blueprintPercent": 6,
+      "topic": "Eye emergencies and visual disorders",
+      "subtopic": "Eye emergencies and visual disorders",
+      "conditionsAndConcepts": [
+        "acute angle-closure glaucoma",
+        "open-angle glaucoma",
+        "retinal detachment",
+        "central retinal artery occlusion",
+        "optic neuritis",
+        "uveitis",
+        "conjunctivitis",
+        "keratitis",
+        "corneal abrasion",
+        "cataract",
+        "macular degeneration"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-EENT-002",
+      "medicalCategory": "eent",
+      "medicalCategoryLabel": "Eyes, Ears, Nose, and Throat",
+      "blueprintPercent": 6,
+      "topic": "Ear and vestibular disorders",
+      "subtopic": "Ear and vestibular disorders",
+      "conditionsAndConcepts": [
+        "acute otitis media",
+        "otitis externa",
+        "mastoiditis",
+        "cerumen impaction",
+        "tympanic membrane perforation",
+        "conductive and sensorineural hearing loss",
+        "Ménière disease",
+        "BPPV",
+        "vestibular neuritis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-EENT-003",
+      "medicalCategory": "eent",
+      "medicalCategoryLabel": "Eyes, Ears, Nose, and Throat",
+      "blueprintPercent": 6,
+      "topic": "Nasal, sinus, and allergic disorders",
+      "subtopic": "Nasal, sinus, and allergic disorders",
+      "conditionsAndConcepts": [
+        "allergic rhinitis",
+        "acute and chronic rhinosinusitis",
+        "epistaxis",
+        "nasal polyps",
+        "septal hematoma",
+        "nasal fracture",
+        "foreign body"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-EENT-004",
+      "medicalCategory": "eent",
+      "medicalCategoryLabel": "Eyes, Ears, Nose, and Throat",
+      "blueprintPercent": 6,
+      "topic": "Oropharyngeal, laryngeal, and salivary disorders",
+      "subtopic": "Oropharyngeal, laryngeal, and salivary disorders",
+      "conditionsAndConcepts": [
+        "streptococcal pharyngitis",
+        "peritonsillar abscess",
+        "retropharyngeal abscess",
+        "epiglottitis",
+        "laryngitis",
+        "oral candidiasis",
+        "sialolithiasis",
+        "sialadenitis",
+        "parotitis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-EENT-005",
+      "medicalCategory": "eent",
+      "medicalCategoryLabel": "Eyes, Ears, Nose, and Throat",
+      "blueprintPercent": 6,
+      "topic": "Eye, ear, nose, and throat trauma and foreign bodies",
+      "subtopic": "Eye, ear, nose, and throat trauma and foreign bodies",
+      "conditionsAndConcepts": [
+        "chemical eye injury",
+        "open-globe injury",
+        "hyphema",
+        "auricular hematoma",
+        "button battery ingestion or nasal insertion",
+        "airway foreign body",
+        "facial fractures"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-EENT-006",
+      "medicalCategory": "eent",
+      "medicalCategoryLabel": "Eyes, Ears, Nose, and Throat",
+      "blueprintPercent": 6,
+      "topic": "Head and neck neoplasms and congenital disorders",
+      "subtopic": "Head and neck neoplasms and congenital disorders",
+      "conditionsAndConcepts": [
+        "oral cavity cancer",
+        "laryngeal cancer",
+        "nasopharyngeal cancer",
+        "thyroglossal duct cyst",
+        "branchial cleft cyst",
+        "neck mass evaluation"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-001",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Esophageal and gastric disorders",
+      "subtopic": "Esophageal and gastric disorders",
+      "conditionsAndConcepts": [
+        "GERD",
+        "Barrett esophagus",
+        "esophageal motility disorders",
+        "achalasia",
+        "esophageal rupture",
+        "peptic ulcer disease",
+        "gastritis",
+        "H pylori infection",
+        "gastroparesis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-002",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Gastrointestinal bleeding and acute abdomen",
+      "subtopic": "Gastrointestinal bleeding and acute abdomen",
+      "conditionsAndConcepts": [
+        "upper GI bleeding",
+        "lower GI bleeding",
+        "bowel perforation",
+        "peritonitis",
+        "appendicitis",
+        "bowel obstruction",
+        "ileus",
+        "mesenteric ischemia"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-003",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Intestinal, inflammatory, and malabsorptive disorders",
+      "subtopic": "Intestinal, inflammatory, and malabsorptive disorders",
+      "conditionsAndConcepts": [
+        "Crohn disease",
+        "ulcerative colitis",
+        "celiac disease",
+        "irritable bowel syndrome",
+        "diverticulitis",
+        "diverticulosis",
+        "small bowel obstruction",
+        "short bowel syndrome"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-004",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Hepatic disorders and portal hypertension",
+      "subtopic": "Hepatic disorders and portal hypertension",
+      "conditionsAndConcepts": [
+        "viral hepatitis",
+        "alcohol-associated liver disease",
+        "metabolic dysfunction-associated steatotic liver disease",
+        "cirrhosis",
+        "hepatic encephalopathy",
+        "spontaneous bacterial peritonitis",
+        "portal hypertension",
+        "acute liver failure"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-005",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Biliary and pancreatic disorders",
+      "subtopic": "Biliary and pancreatic disorders",
+      "conditionsAndConcepts": [
+        "cholelithiasis",
+        "acute cholecystitis",
+        "choledocholithiasis",
+        "ascending cholangitis",
+        "acute and chronic pancreatitis",
+        "pancreatic pseudocyst",
+        "pancreatic cancer"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-006",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Colorectal, anorectal, and hernia disorders",
+      "subtopic": "Colorectal, anorectal, and hernia disorders",
+      "conditionsAndConcepts": [
+        "colorectal cancer",
+        "polyps",
+        "hemorrhoids",
+        "anal fissure",
+        "perirectal abscess",
+        "fistula-in-ano",
+        "inguinal and femoral hernia",
+        "incarcerated and strangulated hernia"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-007",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Diarrhea, constipation, toxic ingestion, and foreign bodies",
+      "subtopic": "Diarrhea, constipation, toxic ingestion, and foreign bodies",
+      "conditionsAndConcepts": [
+        "acute infectious diarrhea",
+        "C difficile colitis",
+        "chronic diarrhea",
+        "constipation",
+        "fecal impaction",
+        "toxic alcohol ingestion",
+        "caustic ingestion",
+        "foreign-body ingestion"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GASTR-008",
+      "medicalCategory": "gastrointestinal-nutrition",
+      "medicalCategoryLabel": "Gastrointestinal System/Nutrition",
+      "blueprintPercent": 8,
+      "topic": "Nutrition, obesity, and pediatric GI presentations",
+      "subtopic": "Nutrition, obesity, and pediatric GI presentations",
+      "conditionsAndConcepts": [
+        "failure to thrive",
+        "dehydration",
+        "malnutrition",
+        "obesity",
+        "feeding disorders",
+        "hypertrophic pyloric stenosis",
+        "intussusception",
+        "Hirschsprung disease",
+        "necrotizing enterocolitis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GENIT-001",
+      "medicalCategory": "genitourinary",
+      "medicalCategoryLabel": "Genitourinary System",
+      "blueprintPercent": 4,
+      "topic": "Prostate and lower urinary tract disorders",
+      "subtopic": "Prostate and lower urinary tract disorders",
+      "conditionsAndConcepts": [
+        "benign prostatic hyperplasia",
+        "acute urinary retention",
+        "prostatitis",
+        "prostate cancer",
+        "overactive bladder",
+        "urinary incontinence"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 10,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GENIT-002",
+      "medicalCategory": "genitourinary",
+      "medicalCategoryLabel": "Genitourinary System",
+      "blueprintPercent": 4,
+      "topic": "Scrotal and testicular emergencies",
+      "subtopic": "Scrotal and testicular emergencies",
+      "conditionsAndConcepts": [
+        "testicular torsion",
+        "epididymitis",
+        "orchitis",
+        "hydrocele",
+        "varicocele",
+        "spermatocele",
+        "testicular cancer"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 10,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GENIT-003",
+      "medicalCategory": "genitourinary",
+      "medicalCategoryLabel": "Genitourinary System",
+      "blueprintPercent": 4,
+      "topic": "Urolithiasis, obstruction, and structural abnormalities",
+      "subtopic": "Urolithiasis, obstruction, and structural abnormalities",
+      "conditionsAndConcepts": [
+        "nephrolithiasis",
+        "ureterolithiasis",
+        "hydronephrosis",
+        "urethral stricture",
+        "urethral trauma",
+        "posterior urethral valves",
+        "hypospadias"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 10,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GENIT-004",
+      "medicalCategory": "genitourinary",
+      "medicalCategoryLabel": "Genitourinary System",
+      "blueprintPercent": 4,
+      "topic": "Bladder, penile, and urethral disorders",
+      "subtopic": "Bladder, penile, and urethral disorders",
+      "conditionsAndConcepts": [
+        "cystitis",
+        "bladder cancer",
+        "urethritis",
+        "phimosis",
+        "paraphimosis",
+        "balanitis",
+        "Peyronie disease",
+        "erectile dysfunction"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 10,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-GENIT-005",
+      "medicalCategory": "genitourinary",
+      "medicalCategoryLabel": "Genitourinary System",
+      "blueprintPercent": 4,
+      "topic": "Male reproductive infections and sexual health",
+      "subtopic": "Male reproductive infections and sexual health",
+      "conditionsAndConcepts": [
+        "gonorrhea",
+        "chlamydia",
+        "syphilis",
+        "genital herpes",
+        "HPV",
+        "HIV-related GU manifestations"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 10,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-HEMAT-001",
+      "medicalCategory": "hematologic",
+      "medicalCategoryLabel": "Hematologic System",
+      "blueprintPercent": 5,
+      "topic": "Anemia and red-cell disorders",
+      "subtopic": "Anemia and red-cell disorders",
+      "conditionsAndConcepts": [
+        "iron deficiency anemia",
+        "anemia of chronic disease",
+        "B12 and folate deficiency",
+        "hemolytic anemia",
+        "G6PD deficiency",
+        "hereditary spherocytosis",
+        "sickle cell disease",
+        "thalassemia",
+        "aplastic anemia"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-HEMAT-002",
+      "medicalCategory": "hematologic",
+      "medicalCategoryLabel": "Hematologic System",
+      "blueprintPercent": 5,
+      "topic": "Coagulation and thrombotic disorders",
+      "subtopic": "Coagulation and thrombotic disorders",
+      "conditionsAndConcepts": [
+        "von Willebrand disease",
+        "hemophilia A and B",
+        "DIC",
+        "ITP",
+        "TTP",
+        "HUS",
+        "factor V Leiden",
+        "antiphospholipid syndrome",
+        "anticoagulant complications"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-HEMAT-003",
+      "medicalCategory": "hematologic",
+      "medicalCategoryLabel": "Hematologic System",
+      "blueprintPercent": 5,
+      "topic": "White-cell, platelet, and marrow disorders",
+      "subtopic": "White-cell, platelet, and marrow disorders",
+      "conditionsAndConcepts": [
+        "neutropenia",
+        "febrile neutropenia",
+        "leukocytosis",
+        "thrombocytopenia",
+        "thrombocytosis",
+        "polycythemia vera",
+        "essential thrombocythemia",
+        "myelodysplastic syndromes"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-HEMAT-004",
+      "medicalCategory": "hematologic",
+      "medicalCategoryLabel": "Hematologic System",
+      "blueprintPercent": 5,
+      "topic": "Hematologic malignancies",
+      "subtopic": "Hematologic malignancies",
+      "conditionsAndConcepts": [
+        "acute and chronic leukemias",
+        "Hodgkin lymphoma",
+        "non-Hodgkin lymphoma",
+        "multiple myeloma",
+        "myeloproliferative neoplasms"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-HEMAT-005",
+      "medicalCategory": "hematologic",
+      "medicalCategoryLabel": "Hematologic System",
+      "blueprintPercent": 5,
+      "topic": "Transfusion medicine and immunohematology",
+      "subtopic": "Transfusion medicine and immunohematology",
+      "conditionsAndConcepts": [
+        "ABO/Rh compatibility",
+        "acute hemolytic transfusion reaction",
+        "febrile nonhemolytic reaction",
+        "TRALI",
+        "TACO",
+        "transfusion thresholds",
+        "hemolytic disease of the fetus and newborn"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-INFEC-001",
+      "medicalCategory": "infectious-diseases",
+      "medicalCategoryLabel": "Infectious Diseases",
+      "blueprintPercent": 7,
+      "topic": "Sepsis, bacteremia, and systemic infection",
+      "subtopic": "Sepsis, bacteremia, and systemic infection",
+      "conditionsAndConcepts": [
+        "sepsis and septic shock",
+        "bacteremia",
+        "toxic shock syndrome",
+        "infective endocarditis",
+        "fever of unknown origin",
+        "post-splenectomy infection risk"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-INFEC-002",
+      "medicalCategory": "infectious-diseases",
+      "medicalCategoryLabel": "Infectious Diseases",
+      "blueprintPercent": 7,
+      "topic": "Bacterial infections by site",
+      "subtopic": "Bacterial infections by site",
+      "conditionsAndConcepts": [
+        "community-acquired pneumonia",
+        "cellulitis",
+        "osteomyelitis",
+        "septic arthritis",
+        "meningitis",
+        "tuberculosis",
+        "urinary tract infection",
+        "pyelonephritis",
+        "intra-abdominal infection"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-INFEC-003",
+      "medicalCategory": "infectious-diseases",
+      "medicalCategoryLabel": "Infectious Diseases",
+      "blueprintPercent": 7,
+      "topic": "Viral infections and vaccine-preventable disease",
+      "subtopic": "Viral infections and vaccine-preventable disease",
+      "conditionsAndConcepts": [
+        "influenza",
+        "COVID-19",
+        "RSV",
+        "HIV",
+        "hepatitis viruses",
+        "EBV",
+        "CMV",
+        "measles",
+        "mumps",
+        "rubella",
+        "varicella",
+        "parvovirus B19"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-INFEC-004",
+      "medicalCategory": "infectious-diseases",
+      "medicalCategoryLabel": "Infectious Diseases",
+      "blueprintPercent": 7,
+      "topic": "Spirochetal and vector-borne infections",
+      "subtopic": "Spirochetal and vector-borne infections",
+      "conditionsAndConcepts": [
+        "Lyme disease",
+        "syphilis",
+        "leptospirosis",
+        "Rocky Mountain spotted fever",
+        "ehrlichiosis",
+        "anaplasmosis",
+        "babesiosis"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-INFEC-005",
+      "medicalCategory": "infectious-diseases",
+      "medicalCategoryLabel": "Infectious Diseases",
+      "blueprintPercent": 7,
+      "topic": "Fungal, mycobacterial, and opportunistic infections",
+      "subtopic": "Fungal, mycobacterial, and opportunistic infections",
+      "conditionsAndConcepts": [
+        "candidiasis",
+        "aspergillosis",
+        "cryptococcosis",
+        "histoplasmosis",
+        "coccidioidomycosis",
+        "Pneumocystis jirovecii pneumonia",
+        "nontuberculous mycobacteria"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-INFEC-006",
+      "medicalCategory": "infectious-diseases",
+      "medicalCategoryLabel": "Infectious Diseases",
+      "blueprintPercent": 7,
+      "topic": "Parasitic, travel-related, and perinatal infections",
+      "subtopic": "Parasitic, travel-related, and perinatal infections",
+      "conditionsAndConcepts": [
+        "malaria",
+        "giardiasis",
+        "toxoplasmosis",
+        "trichomoniasis",
+        "pinworm",
+        "Strongyloides",
+        "congenital CMV",
+        "congenital syphilis",
+        "group B streptococcal disease"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-MUSCU-001",
+      "medicalCategory": "musculoskeletal",
+      "medicalCategoryLabel": "Musculoskeletal System",
+      "blueprintPercent": 8,
+      "topic": "Degenerative and inflammatory joint disease",
+      "subtopic": "Degenerative and inflammatory joint disease",
+      "conditionsAndConcepts": [
+        "osteoarthritis",
+        "rheumatoid arthritis",
+        "gout",
+        "pseudogout",
+        "ankylosing spondylitis",
+        "psoriatic arthritis",
+        "reactive arthritis",
+        "juvenile idiopathic arthritis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 16,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-MUSCU-002",
+      "medicalCategory": "musculoskeletal",
+      "medicalCategoryLabel": "Musculoskeletal System",
+      "blueprintPercent": 8,
+      "topic": "Acute injuries, fractures, and dislocations",
+      "subtopic": "Acute injuries, fractures, and dislocations",
+      "conditionsAndConcepts": [
+        "sprains and strains",
+        "long-bone fractures",
+        "hip fracture",
+        "shoulder dislocation",
+        "ankle fracture",
+        "scaphoid fracture",
+        "growth-plate injury",
+        "neurovascular compromise"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 16,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-MUSCU-003",
+      "medicalCategory": "musculoskeletal",
+      "medicalCategoryLabel": "Musculoskeletal System",
+      "blueprintPercent": 8,
+      "topic": "Spinal disorders and back pain",
+      "subtopic": "Spinal disorders and back pain",
+      "conditionsAndConcepts": [
+        "cervical and lumbar radiculopathy",
+        "spinal stenosis",
+        "herniated disc",
+        "cauda equina syndrome",
+        "vertebral compression fracture",
+        "spondylolysis",
+        "spondylolisthesis",
+        "ankylosing spondylitis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 16,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-MUSCU-004",
+      "medicalCategory": "musculoskeletal",
+      "medicalCategoryLabel": "Musculoskeletal System",
+      "blueprintPercent": 8,
+      "topic": "Bone, joint, and soft-tissue infection",
+      "subtopic": "Bone, joint, and soft-tissue infection",
+      "conditionsAndConcepts": [
+        "septic arthritis",
+        "osteomyelitis",
+        "discitis",
+        "epidural abscess",
+        "infectious tenosynovitis",
+        "prosthetic joint infection"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 16,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-MUSCU-005",
+      "medicalCategory": "musculoskeletal",
+      "medicalCategoryLabel": "Musculoskeletal System",
+      "blueprintPercent": 8,
+      "topic": "Sports, overuse, and regional extremity disorders",
+      "subtopic": "Sports, overuse, and regional extremity disorders",
+      "conditionsAndConcepts": [
+        "rotator cuff disease",
+        "adhesive capsulitis",
+        "lateral and medial epicondylitis",
+        "carpal tunnel syndrome",
+        "De Quervain tenosynovitis",
+        "meniscal injury",
+        "ACL injury",
+        "plantar fasciitis"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 16,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-MUSCU-006",
+      "medicalCategory": "musculoskeletal",
+      "medicalCategoryLabel": "Musculoskeletal System",
+      "blueprintPercent": 8,
+      "topic": "Rheumatologic, metabolic bone, and limb-threatening conditions",
+      "subtopic": "Rheumatologic, metabolic bone, and limb-threatening conditions",
+      "conditionsAndConcepts": [
+        "systemic lupus erythematosus",
+        "polymyalgia rheumatica",
+        "giant cell arteritis",
+        "vasculitis",
+        "osteoporosis",
+        "compartment syndrome",
+        "rhabdomyolysis",
+        "thoracic outlet syndrome"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 16,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-NEURO-001",
+      "medicalCategory": "neurologic",
+      "medicalCategoryLabel": "Neurologic System",
+      "blueprintPercent": 7,
+      "topic": "Cerebrovascular disease and intracranial emergencies",
+      "subtopic": "Cerebrovascular disease and intracranial emergencies",
+      "conditionsAndConcepts": [
+        "ischemic stroke",
+        "intracerebral hemorrhage",
+        "subarachnoid hemorrhage",
+        "TIA",
+        "cerebral venous sinus thrombosis",
+        "increased intracranial pressure"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-NEURO-002",
+      "medicalCategory": "neurologic",
+      "medicalCategoryLabel": "Neurologic System",
+      "blueprintPercent": 7,
+      "topic": "Headache and facial pain syndromes",
+      "subtopic": "Headache and facial pain syndromes",
+      "conditionsAndConcepts": [
+        "migraine",
+        "tension-type headache",
+        "cluster headache",
+        "medication-overuse headache",
+        "trigeminal neuralgia",
+        "giant cell arteritis headache",
+        "meningitis red flags"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-NEURO-003",
+      "medicalCategory": "neurologic",
+      "medicalCategoryLabel": "Neurologic System",
+      "blueprintPercent": 7,
+      "topic": "Seizures, epilepsy, and altered mental status",
+      "subtopic": "Seizures, epilepsy, and altered mental status",
+      "conditionsAndConcepts": [
+        "focal and generalized seizures",
+        "status epilepticus",
+        "febrile seizures",
+        "syncope mimics",
+        "delirium",
+        "encephalopathy",
+        "nonconvulsive status"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-NEURO-004",
+      "medicalCategory": "neurologic",
+      "medicalCategoryLabel": "Neurologic System",
+      "blueprintPercent": 7,
+      "topic": "Neurodegenerative and movement disorders",
+      "subtopic": "Neurodegenerative and movement disorders",
+      "conditionsAndConcepts": [
+        "Parkinson disease",
+        "essential tremor",
+        "Huntington disease",
+        "Alzheimer disease",
+        "Lewy body dementia",
+        "frontotemporal dementia",
+        "normal-pressure hydrocephalus"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-NEURO-005",
+      "medicalCategory": "neurologic",
+      "medicalCategoryLabel": "Neurologic System",
+      "blueprintPercent": 7,
+      "topic": "Peripheral nerve, neuromuscular, and spinal cord disorders",
+      "subtopic": "Peripheral nerve, neuromuscular, and spinal cord disorders",
+      "conditionsAndConcepts": [
+        "Bell palsy",
+        "Guillain-Barré syndrome",
+        "myasthenia gravis",
+        "multiple sclerosis",
+        "ALS",
+        "peripheral neuropathy",
+        "spinal cord compression",
+        "cauda equina syndrome"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-NEURO-006",
+      "medicalCategory": "neurologic",
+      "medicalCategoryLabel": "Neurologic System",
+      "blueprintPercent": 7,
+      "topic": "CNS infections, trauma, and neoplasms",
+      "subtopic": "CNS infections, trauma, and neoplasms",
+      "conditionsAndConcepts": [
+        "bacterial and viral meningitis",
+        "encephalitis",
+        "brain abscess",
+        "concussion",
+        "subdural and epidural hematoma",
+        "brain tumors",
+        "cervical spine injury"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PSYCH-001",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "medicalCategoryLabel": "Psychiatry/Behavioral Science",
+      "blueprintPercent": 7,
+      "topic": "Mood and anxiety disorders",
+      "subtopic": "Mood and anxiety disorders",
+      "conditionsAndConcepts": [
+        "major depressive disorder",
+        "persistent depressive disorder",
+        "bipolar I and II",
+        "generalized anxiety disorder",
+        "panic disorder",
+        "social anxiety",
+        "postpartum depression"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PSYCH-002",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "medicalCategoryLabel": "Psychiatry/Behavioral Science",
+      "blueprintPercent": 7,
+      "topic": "Psychosis, trauma, and stressor-related disorders",
+      "subtopic": "Psychosis, trauma, and stressor-related disorders",
+      "conditionsAndConcepts": [
+        "schizophrenia",
+        "schizoaffective disorder",
+        "brief psychotic disorder",
+        "PTSD",
+        "acute stress disorder",
+        "adjustment disorder"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PSYCH-003",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "medicalCategoryLabel": "Psychiatry/Behavioral Science",
+      "blueprintPercent": 7,
+      "topic": "Substance use and addictive disorders",
+      "subtopic": "Substance use and addictive disorders",
+      "conditionsAndConcepts": [
+        "alcohol use disorder and withdrawal",
+        "opioid use disorder and overdose",
+        "stimulant use disorder",
+        "sedative withdrawal",
+        "tobacco use",
+        "cannabis use disorder"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PSYCH-004",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "medicalCategoryLabel": "Psychiatry/Behavioral Science",
+      "blueprintPercent": 7,
+      "topic": "Neurodevelopmental, disruptive, and behavioral disorders",
+      "subtopic": "Neurodevelopmental, disruptive, and behavioral disorders",
+      "conditionsAndConcepts": [
+        "ADHD",
+        "autism spectrum disorder",
+        "intellectual disability",
+        "oppositional defiant disorder",
+        "conduct disorder",
+        "tic disorders"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PSYCH-005",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "medicalCategoryLabel": "Psychiatry/Behavioral Science",
+      "blueprintPercent": 7,
+      "topic": "Eating, sleep, somatic, and obsessive-compulsive disorders",
+      "subtopic": "Eating, sleep, somatic, and obsessive-compulsive disorders",
+      "conditionsAndConcepts": [
+        "anorexia nervosa",
+        "bulimia nervosa",
+        "binge-eating disorder",
+        "insomnia",
+        "obstructive sleep apnea",
+        "OCD",
+        "somatic symptom disorder"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PSYCH-006",
+      "medicalCategory": "psychiatry-behavioral-science",
+      "medicalCategoryLabel": "Psychiatry/Behavioral Science",
+      "blueprintPercent": 7,
+      "topic": "Safety, capacity, abuse, and suicide risk",
+      "subtopic": "Safety, capacity, abuse, and suicide risk",
+      "conditionsAndConcepts": [
+        "suicide risk assessment",
+        "homicide risk",
+        "intimate partner violence",
+        "child and elder abuse",
+        "human trafficking",
+        "decision-making capacity",
+        "involuntary evaluation criteria"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "prevention",
+        "professional-practice"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PULMO-001",
+      "medicalCategory": "pulmonary",
+      "medicalCategoryLabel": "Pulmonary System",
+      "blueprintPercent": 9,
+      "topic": "Obstructive airway disease",
+      "subtopic": "Obstructive airway disease",
+      "conditionsAndConcepts": [
+        "asthma",
+        "COPD",
+        "bronchiectasis",
+        "cystic fibrosis",
+        "bronchiolitis",
+        "status asthmaticus"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 18,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PULMO-002",
+      "medicalCategory": "pulmonary",
+      "medicalCategoryLabel": "Pulmonary System",
+      "blueprintPercent": 9,
+      "topic": "Pneumonia and respiratory infections",
+      "subtopic": "Pneumonia and respiratory infections",
+      "conditionsAndConcepts": [
+        "community-acquired pneumonia",
+        "hospital-acquired pneumonia",
+        "aspiration pneumonia",
+        "influenza",
+        "RSV",
+        "pertussis",
+        "tuberculosis"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 18,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PULMO-003",
+      "medicalCategory": "pulmonary",
+      "medicalCategoryLabel": "Pulmonary System",
+      "blueprintPercent": 9,
+      "topic": "Pulmonary vascular and pleural disease",
+      "subtopic": "Pulmonary vascular and pleural disease",
+      "conditionsAndConcepts": [
+        "pulmonary embolism",
+        "pulmonary hypertension",
+        "pleural effusion",
+        "pneumothorax",
+        "hemothorax",
+        "tension pneumothorax"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 18,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PULMO-004",
+      "medicalCategory": "pulmonary",
+      "medicalCategoryLabel": "Pulmonary System",
+      "blueprintPercent": 9,
+      "topic": "Respiratory failure and diffuse parenchymal disease",
+      "subtopic": "Respiratory failure and diffuse parenchymal disease",
+      "conditionsAndConcepts": [
+        "acute respiratory distress syndrome",
+        "hypoxemic and hypercapnic respiratory failure",
+        "interstitial lung disease",
+        "pulmonary fibrosis",
+        "sarcoidosis",
+        "occupational lung disease"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 18,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PULMO-005",
+      "medicalCategory": "pulmonary",
+      "medicalCategoryLabel": "Pulmonary System",
+      "blueprintPercent": 9,
+      "topic": "Sleep-disordered breathing and hypoventilation",
+      "subtopic": "Sleep-disordered breathing and hypoventilation",
+      "conditionsAndConcepts": [
+        "obstructive sleep apnea",
+        "central sleep apnea",
+        "obesity hypoventilation syndrome",
+        "sleep-related hypoventilation"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 18,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PULMO-006",
+      "medicalCategory": "pulmonary",
+      "medicalCategoryLabel": "Pulmonary System",
+      "blueprintPercent": 9,
+      "topic": "Thoracic neoplasms, congenital disease, and airway emergencies",
+      "subtopic": "Thoracic neoplasms, congenital disease, and airway emergencies",
+      "conditionsAndConcepts": [
+        "lung cancer",
+        "pulmonary nodules",
+        "croup",
+        "epiglottitis",
+        "foreign-body aspiration",
+        "neonatal respiratory distress syndrome"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "high",
+      "expectedQuestionCoverage": 18,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-RENAL-001",
+      "medicalCategory": "renal",
+      "medicalCategoryLabel": "Renal System",
+      "blueprintPercent": 5,
+      "topic": "Acute kidney injury and chronic kidney disease",
+      "subtopic": "Acute kidney injury and chronic kidney disease",
+      "conditionsAndConcepts": [
+        "prerenal azotemia",
+        "acute tubular necrosis",
+        "acute interstitial nephritis",
+        "CKD staging",
+        "end-stage kidney disease",
+        "uremic complications"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-RENAL-002",
+      "medicalCategory": "renal",
+      "medicalCategoryLabel": "Renal System",
+      "blueprintPercent": 5,
+      "topic": "Glomerular and tubular disorders",
+      "subtopic": "Glomerular and tubular disorders",
+      "conditionsAndConcepts": [
+        "nephritic syndrome",
+        "nephrotic syndrome",
+        "IgA nephropathy",
+        "poststreptococcal glomerulonephritis",
+        "minimal change disease",
+        "FSGS",
+        "renal tubular acidosis"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-RENAL-003",
+      "medicalCategory": "renal",
+      "medicalCategoryLabel": "Renal System",
+      "blueprintPercent": 5,
+      "topic": "Electrolyte and acid-base disorders",
+      "subtopic": "Electrolyte and acid-base disorders",
+      "conditionsAndConcepts": [
+        "hyponatremia",
+        "hypernatremia",
+        "hypokalemia",
+        "hyperkalemia",
+        "hypercalcemia",
+        "hypocalcemia",
+        "metabolic acidosis",
+        "metabolic alkalosis"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-RENAL-004",
+      "medicalCategory": "renal",
+      "medicalCategoryLabel": "Renal System",
+      "blueprintPercent": 5,
+      "topic": "Urinary infection, obstruction, and structural disease",
+      "subtopic": "Urinary infection, obstruction, and structural disease",
+      "conditionsAndConcepts": [
+        "cystitis",
+        "pyelonephritis",
+        "obstructive uropathy",
+        "hydronephrosis",
+        "polycystic kidney disease",
+        "vesicoureteral reflux"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-RENAL-005",
+      "medicalCategory": "renal",
+      "medicalCategoryLabel": "Renal System",
+      "blueprintPercent": 5,
+      "topic": "Nephrolithiasis, dialysis, and renal replacement care",
+      "subtopic": "Nephrolithiasis, dialysis, and renal replacement care",
+      "conditionsAndConcepts": [
+        "calcium oxalate stones",
+        "uric acid stones",
+        "struvite stones",
+        "renal colic",
+        "dialysis complications",
+        "vascular access complications"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "targeted",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-REPRO-001",
+      "medicalCategory": "reproductive",
+      "medicalCategoryLabel": "Reproductive System",
+      "blueprintPercent": 7,
+      "topic": "Pregnancy assessment and common complications",
+      "subtopic": "Pregnancy assessment and common complications",
+      "conditionsAndConcepts": [
+        "normal pregnancy changes",
+        "ectopic pregnancy",
+        "spontaneous abortion",
+        "molar pregnancy",
+        "hyperemesis gravidarum",
+        "preeclampsia",
+        "eclampsia",
+        "gestational diabetes"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-REPRO-002",
+      "medicalCategory": "reproductive",
+      "medicalCategoryLabel": "Reproductive System",
+      "blueprintPercent": 7,
+      "topic": "Obstetric emergencies and intrapartum care",
+      "subtopic": "Obstetric emergencies and intrapartum care",
+      "conditionsAndConcepts": [
+        "placenta previa",
+        "placental abruption",
+        "preterm labor",
+        "premature rupture of membranes",
+        "postpartum hemorrhage",
+        "shoulder dystocia",
+        "uterine rupture",
+        "postpartum endometritis"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-REPRO-003",
+      "medicalCategory": "reproductive",
+      "medicalCategoryLabel": "Reproductive System",
+      "blueprintPercent": 7,
+      "topic": "Menstrual, ovarian, and uterine disorders",
+      "subtopic": "Menstrual, ovarian, and uterine disorders",
+      "conditionsAndConcepts": [
+        "abnormal uterine bleeding",
+        "amenorrhea",
+        "dysmenorrhea",
+        "endometriosis",
+        "adenomyosis",
+        "uterine fibroids",
+        "PCOS",
+        "ovarian torsion",
+        "ovarian cysts"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-REPRO-004",
+      "medicalCategory": "reproductive",
+      "medicalCategoryLabel": "Reproductive System",
+      "blueprintPercent": 7,
+      "topic": "Cervical, vaginal, and vulvar disorders",
+      "subtopic": "Cervical, vaginal, and vulvar disorders",
+      "conditionsAndConcepts": [
+        "vaginitis",
+        "bacterial vaginosis",
+        "vulvovaginal candidiasis",
+        "trichomoniasis",
+        "cervicitis",
+        "cervical dysplasia",
+        "cervical cancer",
+        "vulvar dermatoses"
+      ],
+      "clinicalTasks": [
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-REPRO-005",
+      "medicalCategory": "reproductive",
+      "medicalCategoryLabel": "Reproductive System",
+      "blueprintPercent": 7,
+      "topic": "Breast disorders and reproductive neoplasms",
+      "subtopic": "Breast disorders and reproductive neoplasms",
+      "conditionsAndConcepts": [
+        "mastitis",
+        "breast abscess",
+        "fibroadenoma",
+        "breast cancer",
+        "endometrial cancer",
+        "ovarian cancer",
+        "gestational trophoblastic disease"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "diagnostic-studies",
+        "clinical-intervention",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": true,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-REPRO-006",
+      "medicalCategory": "reproductive",
+      "medicalCategoryLabel": "Reproductive System",
+      "blueprintPercent": 7,
+      "topic": "Contraception, infertility, and menopause",
+      "subtopic": "Contraception, infertility, and menopause",
+      "conditionsAndConcepts": [
+        "contraceptive selection and contraindications",
+        "emergency contraception",
+        "infertility evaluation",
+        "menopause",
+        "hormone therapy risks",
+        "preconception counseling"
+      ],
+      "clinicalTasks": [
+        "history-exam",
+        "diagnosis",
+        "clinical-intervention",
+        "pharmaceutical-therapeutics",
+        "prevention"
+      ],
+      "pediatricRelevance": true,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "pregnancy",
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 14,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PROFE-001",
+      "medicalCategory": "professional-practice",
+      "medicalCategoryLabel": "Professional Practice",
+      "blueprintPercent": 6,
+      "topic": "Ethics, consent, capacity, and confidentiality",
+      "subtopic": "Ethics, consent, capacity, and confidentiality",
+      "conditionsAndConcepts": [
+        "informed consent",
+        "decision-making capacity",
+        "surrogate decision-making",
+        "confidentiality",
+        "HIPAA principles",
+        "mandatory reporting",
+        "ethical conflicts"
+      ],
+      "clinicalTasks": [
+        "professional-practice"
+      ],
+      "pediatricRelevance": false,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PROFE-002",
+      "medicalCategory": "professional-practice",
+      "medicalCategoryLabel": "Professional Practice",
+      "blueprintPercent": 6,
+      "topic": "PA role, scope, supervision, and team practice",
+      "subtopic": "PA role, scope, supervision, and team practice",
+      "conditionsAndConcepts": [
+        "PA scope of practice",
+        "delegation and supervision",
+        "interprofessional collaboration",
+        "consultation and referral",
+        "credentialing concepts"
+      ],
+      "clinicalTasks": [
+        "professional-practice"
+      ],
+      "pediatricRelevance": false,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PROFE-003",
+      "medicalCategory": "professional-practice",
+      "medicalCategoryLabel": "Professional Practice",
+      "blueprintPercent": 6,
+      "topic": "Patient safety, quality, and risk management",
+      "subtopic": "Patient safety, quality, and risk management",
+      "conditionsAndConcepts": [
+        "medical error disclosure",
+        "root-cause analysis",
+        "quality improvement",
+        "patient safety events",
+        "infection prevention",
+        "handoff communication"
+      ],
+      "clinicalTasks": [
+        "professional-practice"
+      ],
+      "pediatricRelevance": false,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PROFE-004",
+      "medicalCategory": "professional-practice",
+      "medicalCategoryLabel": "Professional Practice",
+      "blueprintPercent": 6,
+      "topic": "Documentation, coding, and healthcare systems",
+      "subtopic": "Documentation, coding, and healthcare systems",
+      "conditionsAndConcepts": [
+        "medical record standards",
+        "coding principles",
+        "prior authorization",
+        "care coordination",
+        "transitions of care",
+        "healthcare access"
+      ],
+      "clinicalTasks": [
+        "professional-practice"
+      ],
+      "pediatricRelevance": false,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PROFE-005",
+      "medicalCategory": "professional-practice",
+      "medicalCategoryLabel": "Professional Practice",
+      "blueprintPercent": 6,
+      "topic": "Public health, law, and professional responsibilities",
+      "subtopic": "Public health, law, and professional responsibilities",
+      "conditionsAndConcepts": [
+        "reportable diseases",
+        "immunization policy",
+        "occupational exposure",
+        "controlled substance prescribing responsibilities",
+        "telehealth considerations"
+      ],
+      "clinicalTasks": [
+        "professional-practice"
+      ],
+      "pediatricRelevance": false,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    },
+    {
+      "topicId": "PANCE-PROFE-006",
+      "medicalCategory": "professional-practice",
+      "medicalCategoryLabel": "Professional Practice",
+      "blueprintPercent": 6,
+      "topic": "End-of-life care, communication, and cultural humility",
+      "subtopic": "End-of-life care, communication, and cultural humility",
+      "conditionsAndConcepts": [
+        "advance directives",
+        "goals-of-care discussions",
+        "palliative care",
+        "medical aid-in-dying legal variability",
+        "breaking bad news",
+        "culturally responsive care"
+      ],
+      "clinicalTasks": [
+        "professional-practice"
+      ],
+      "pediatricRelevance": false,
+      "generalSurgeryRelevance": false,
+      "specialPopulationTags": [
+        "geriatric",
+        "comorbidity"
+      ],
+      "priority": "standard",
+      "expectedQuestionCoverage": 12,
+      "authoritativeReferenceStatus": "candidate_sources_not_yet_individually_verified",
+      "authoritativeReferenceCandidates": [
+        {
+          "organization": "NCCPA",
+          "title": "PANCE Content Blueprint (effective January 2025)",
+          "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+        }
+      ],
+      "reviewStatus": "taxonomy_draft_requires_PA_subject_matter_review",
+      "associatedQuestionIds": []
+    }
+  ]
+}
