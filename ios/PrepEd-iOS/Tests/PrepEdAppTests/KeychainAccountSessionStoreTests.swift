@@ -45,8 +45,9 @@ final class KeychainAccountSessionStoreTests: XCTestCase {
         let status = SecItemCopyMatching(query as CFDictionary, &result)
         XCTAssertEqual(status, errSecSuccess)
         let attributes = result as? [String: Any]
+        let storedAccessibility = attributes?[kSecAttrAccessible as String] as? String
         XCTAssertEqual(
-            attributes?[kSecAttrAccessible as String] as? String,
+            storedAccessibility,
             kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly as String
         )
 
