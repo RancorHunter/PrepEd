@@ -683,6 +683,8 @@ jobs:
           )
           echo "Secondary iPhone: $SECOND_DEVICE_UDID"
           echo "iPad: $IPAD_DEVICE_UDID"
+          echo "SECOND_DEVICE_UDID=$SECOND_DEVICE_UDID" >> "$GITHUB_ENV"
+          echo "IPAD_DEVICE_UDID=$IPAD_DEVICE_UDID" >> "$GITHUB_ENV"
           boot_one() {
             local device="$1"
             xcrun simctl boot "$device"
@@ -704,6 +706,24 @@ jobs:
 
           shutdown_one "$SECOND_DEVICE_UDID"
           boot_one "$IPAD_DEVICE_UDID"
+          xcrun simctl launch "$IPAD_DEVICE_UDID" com.preped.mobile
+          sleep 8
+          xcrun simctl io "$IPAD_DEVICE_UDID" screenshot "$RUNNER_TEMP/preped-ipad-system.png"
+          swift - "$RUNNER_TEMP/preped-ipad-system.png" <<'SWIFT'
+          import Foundation
+          import Vision
+
+          let url = URL(fileURLWithPath: CommandLine.arguments[1])
+          let request = VNRecognizeTextRequest()
+          request.recognitionLevel = .accurate
+          try VNImageRequestHandler(url: url).perform([request])
+          let text = (request.results ?? []).compactMap { $0.topCandidates(1).first?.string }
+              .joined(separator: " ").lowercased()
+          guard text.contains("your study library") && text.contains("prepare with purpose") else {
+              fatalError("iPad screenshot did not contain the PrepEd home interface: \\(text)")
+          }
+          print("Verified PrepEd home interface on iPad: \\(text)")
+          SWIFT
           maestro --device "$IPAD_DEVICE_UDID" test "$RUNNER_TEMP/native-ipad-layout.yaml" 2>&1 | tee "$GITHUB_WORKSPACE/artifacts/preped-ios-review/maestro-ipad-layout.log"
 
           shutdown_one "$IPAD_DEVICE_UDID"
