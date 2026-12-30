@@ -164,8 +164,11 @@ public final class AccountService: ObservableObject {
             throw AccountError.accountChanged
         }
         let registration = try JSONDecoder().decode(RegistrationResponse.self, from: data)
-        try await authenticate(email: normalized + "@users.preped.invalid", password: password)
+        // Preserve the one-time credential as soon as registration succeeds.
+        // Automatic sign-in is a separate network operation and must not hide
+        // or discard the recovery code if that request fails.
         recoveryCode = registration.recoveryCode
+        try await authenticate(email: normalized + "@users.preped.invalid", password: password)
     }
 
     public func issueRecoveryCode(currentPassword: String) async throws {
