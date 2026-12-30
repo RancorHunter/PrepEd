@@ -33,7 +33,9 @@ public struct ContentRepository: Sendable {
     private let cache: ContentDiskCache
 
     public init(
-        baseURL: URL = URL(string: "https://preped.onrender.com")!,
+        // FNP and CMC content is pinned to the immutable native-development source.
+        // This keeps the iOS build independent of browser production deployments.
+        baseURL: URL = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/119ec75e27e6d1ed87f36572f558a58bdd1cfc33")!,
         internalPreviewBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/9d3c1d3bf394eef73fd5fd526025c0c87c17af72"),
         practiceContentBaseURL: URL? = URL(string: "https://raw.githubusercontent.com/RancorHunter/PrepEd/788c7dafbe4983881b2e00b95d44c0e789d5d4bd"),
         session: URLSession = .shared

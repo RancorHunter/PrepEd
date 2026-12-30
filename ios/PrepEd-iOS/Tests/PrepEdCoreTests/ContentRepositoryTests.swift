@@ -72,6 +72,13 @@ final class ContentRepositoryTests: XCTestCase {
         XCTAssertEqual(questions.map(\.id), ["CCRN-TEST-001"])
     }
 
+    func testDefaultRepositoryPinsFNPAndCMCToImmutableDevelopmentContent() {
+        XCTAssertEqual(
+            ContentRepository().baseURL.absoluteString,
+            "https://raw.githubusercontent.com/RancorHunter/PrepEd/119ec75e27e6d1ed87f36572f558a58bdd1cfc33"
+        )
+    }
+
     func testDefaultRepositoryPinsDedicatedCCRNPreviewRevision() {
         XCTAssertEqual(
             ContentRepository().internalPreviewBaseURL?.absoluteString,
