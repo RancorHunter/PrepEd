@@ -1,0 +1,189 @@
+{
+  "blueprintVersion": "NCCPA PANCE Content Blueprint effective January 2025",
+  "certificationId": "pance",
+  "certificationName": "Physician Assistant National Certifying Examination (PANCE)",
+  "source": {
+    "organization": "National Commission on Certification of Physician Assistants",
+    "title": "Content Blueprint for the Physician Assistant National Certifying Examination",
+    "effectiveDate": "2025-01-01",
+    "url": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf",
+    "blueprintPage": "https://www.nccpa.net/become-certified/pance-blueprint/",
+    "testDayUrl": "https://www.nccpa.net/become-certified/test-day/"
+  },
+  "exam": {
+    "totalItems": 300,
+    "blocks": 5,
+    "itemsPerBlock": 60,
+    "minutesPerBlock": 60,
+    "breakMinutesTotal": 45,
+    "tutorialMinutes": 15,
+    "officialScaledScore": null,
+    "scoringNote": "PrepEd reports raw practice performance only. It does not calculate or predict an official NCCPA scaled score."
+  },
+  "medicalContent": {
+    "note": "Professional Practice is a separate 6% category and is not additionally classified into the seven clinical task areas. All other medical-content questions receive exactly one clinical task classification.",
+    "domains": [
+      {
+        "id": "cardiovascular",
+        "label": "Cardiovascular System",
+        "percent": 11,
+        "examItems": 33
+      },
+      {
+        "id": "dermatologic",
+        "label": "Dermatologic System",
+        "percent": 4,
+        "examItems": 12
+      },
+      {
+        "id": "endocrine",
+        "label": "Endocrine System",
+        "percent": 6,
+        "examItems": 18
+      },
+      {
+        "id": "eent",
+        "label": "Eyes, Ears, Nose, and Throat",
+        "percent": 6,
+        "examItems": 18
+      },
+      {
+        "id": "gastrointestinal-nutrition",
+        "label": "Gastrointestinal System/Nutrition",
+        "percent": 8,
+        "examItems": 24
+      },
+      {
+        "id": "genitourinary",
+        "label": "Genitourinary System",
+        "percent": 4,
+        "examItems": 12
+      },
+      {
+        "id": "hematologic",
+        "label": "Hematologic System",
+        "percent": 5,
+        "examItems": 15
+      },
+      {
+        "id": "infectious-diseases",
+        "label": "Infectious Diseases",
+        "percent": 7,
+        "examItems": 21
+      },
+      {
+        "id": "musculoskeletal",
+        "label": "Musculoskeletal System",
+        "percent": 8,
+        "examItems": 24
+      },
+      {
+        "id": "neurologic",
+        "label": "Neurologic System",
+        "percent": 7,
+        "examItems": 21
+      },
+      {
+        "id": "psychiatry-behavioral-science",
+        "label": "Psychiatry/Behavioral Science",
+        "percent": 7,
+        "examItems": 21
+      },
+      {
+        "id": "pulmonary",
+        "label": "Pulmonary System",
+        "percent": 9,
+        "examItems": 27
+      },
+      {
+        "id": "renal",
+        "label": "Renal System",
+        "percent": 5,
+        "examItems": 15
+      },
+      {
+        "id": "reproductive",
+        "label": "Reproductive System",
+        "percent": 7,
+        "examItems": 21
+      },
+      {
+        "id": "professional-practice",
+        "label": "Professional Practice",
+        "percent": 6,
+        "examItems": 18
+      }
+    ]
+  },
+  "clinicalTasks": {
+    "note": "Applies to the 94% medical-content portion; the 6% Professional Practice category is classified separately as required by the NCCPA blueprint.",
+    "domains": [
+      {
+        "id": "history-physical-exam",
+        "label": "History Taking and Performing Physical Examination",
+        "percent": 16,
+        "examItems": 48
+      },
+      {
+        "id": "diagnostic-laboratory-studies",
+        "label": "Using Diagnostic and Laboratory Studies",
+        "percent": 10,
+        "examItems": 30
+      },
+      {
+        "id": "most-likely-diagnosis",
+        "label": "Formulating the Most Likely Diagnosis",
+        "percent": 18,
+        "examItems": 54
+      },
+      {
+        "id": "health-maintenance-prevention",
+        "label": "Health Maintenance, Patient Education, and Preventive Measures",
+        "percent": 11,
+        "examItems": 33
+      },
+      {
+        "id": "clinical-intervention",
+        "label": "Clinical Intervention",
+        "percent": 16,
+        "examItems": 48
+      },
+      {
+        "id": "pharmaceutical-therapeutics",
+        "label": "Pharmaceutical Therapeutics",
+        "percent": 15,
+        "examItems": 45
+      },
+      {
+        "id": "foundational-scientific-concepts",
+        "label": "Applying Foundational Scientific Concepts",
+        "percent": 8,
+        "examItems": 24
+      },
+      {
+        "id": "professional-practice",
+        "label": "Professional Practice",
+        "percent": 6,
+        "examItems": 18
+      }
+    ]
+  },
+  "crossCategory": {
+    "pediatric": {
+      "minimumPercent": 12,
+      "maximumPercent": 15,
+      "targetPercent": 13.5
+    },
+    "generalSurgery": {
+      "minimumPercent": 8,
+      "maximumPercent": 10,
+      "targetPercent": 9
+    },
+    "note": "These are overlapping tags, not additional medical content categories."
+  },
+  "allocation": {
+    "method": "Largest remainder; stable blueprint order breaks exact ties. For this 300-item form, the published percentages yield integer quotas without rounding.",
+    "countsExact": true
+  },
+  "status": "blueprint_verified_content_bank_not_yet_built"
+}
