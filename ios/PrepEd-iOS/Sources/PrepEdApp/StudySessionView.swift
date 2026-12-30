@@ -4,6 +4,38 @@ import PrepEdCore
 /// Merges local and cloud session history by stable session identity.
 /// Legacy browser records retain their decoded composite ID, while native
 /// records use UUIDs so same-time sessions are never collapsed.
+/// Idempotent attempt merging for app-session recovery. A question appears at
+/// most once in a selected session; a repeated write for the same session/question
+/// replaces the older copy, while separate sessions remain separate attempts.
+/// Legacy browser records without a session ID keep their timestamp/answer identity.
+enum StudyAttemptMerger {
+    static func merge(local: [StudyAttempt], remote: [StudyAttempt]) -> [StudyAttempt] {
+        var merged: [String: (attempt: StudyAttempt, priority: Int)] = [:]
+        for (priority, attempt) in local.map({ (0, $0) }) + remote.map({ (1, $0) }) {
+            let key: String
+            if let sessionID = attempt.sessionID, !sessionID.isEmpty {
+                key = "session|\\(sessionID)|\\(attempt.questionId)"
+            } else {
+                key = "legacy|\\(attempt.questionId)|\\(attempt.attemptedAt)|\\(attempt.selectedOptionId ?? "")"
+            }
+            if let existing = merged[key] {
+                if attempt.attemptedAt > existing.attempt.attemptedAt
+                    || (attempt.attemptedAt == existing.attempt.attemptedAt && priority > existing.priority) {
+                    merged[key] = (attempt, priority)
+                }
+            } else {
+                merged[key] = (attempt, priority)
+            }
+        }
+        return merged.values.map(\\.attempt).sorted {
+            if $0.attemptedAt == $1.attemptedAt {
+                return ($0.sessionID ?? "") < ($1.sessionID ?? "")
+            }
+            return $0.attemptedAt < $1.attemptedAt
+        }
+    }
+}
+
 enum StudySessionHistoryMerger {
     static func merge(
         local: [StudySessionRecord],
@@ -760,7 +792,7 @@ struct StudySessionView: View {
             ?? question.examMappings[mappingKey]?.contentDomain
             ?? question.examMappings[mappingKey]?.domain
             ?? question.subjectID
-        attempts.append(StudyAttempt(
+        let attempt = StudyAttempt(
             questionId: question.id,
             certificationId: certification.rawValue,
             examId: certification.rawValue,
@@ -772,7 +804,8 @@ struct StudySessionView: View {
             attemptedAt: StudyAttemptTimestamp.string(from: Date()),
             sessionID: sessionID,
             mode: selectedMode?.rawValue
-        ))
+        )
+        attempts = StudyAttemptMerger.merge(local: attempts, remote: [attempt])
 
         rebuildProgressIndexes()
     }
@@ -1025,12 +1058,7 @@ struct StudySessionView: View {
             if !cloudAttempts.isEmpty {
                 let data = try JSONSerialization.data(withJSONObject: cloudAttempts)
                 let remote = try JSONDecoder().decode([StudyAttempt].self, from: data)
-                var merged = Dictionary<String, StudyAttempt>()
-                for attempt in attempts + remote {
-                    let key = [attempt.sessionID ?? "", attempt.questionId, attempt.attemptedAt, attempt.selectedOptionId ?? ""].joined(separator: "|")
-                    merged[key] = attempt
-                }
-                attempts = merged.values.sorted { $0.attemptedAt < $1.attemptedAt }
+                attempts = StudyAttemptMerger.merge(local: attempts, remote: remote)
             }
             let cloudHistory = cloudState[cloudSessionHistoryKey] as? [[String: Any]] ?? []
             if !cloudHistory.isEmpty,
