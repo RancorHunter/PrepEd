@@ -75,8 +75,8 @@ function showSubjectDetail(subject){
 function populateSubjectBrowser(){
   const container=$("categories");container.replaceChildren();subjectProgressNodes.clear();
   const subject=$("customSubject");while(subject.options&&subject.options.length>1)subject.remove(1);
-  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep";
-  const categories=isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
+  const isCmc=state.examId==="cmc",isBarkley=state.examId==="barkley-prep",isPance=state.examId==="pance";
+  const categories=isPance?state.blueprints.pance.medicalContent.domains.map(domain=>({id:domain.id,label:domain.label})):isCmc?state.blueprints.cmc.domains.map(domain=>({id:domain.id,label:domain.label})):isBarkley?barkleySubjectCategories():state.metadata.categories;
   categories.forEach(category=>{
     const row=document.createElement("button");row.type="button";row.className="cat";row.dataset.subjectId=category.id;
     row.setAttribute("aria-label","Open "+category.label+" subject");
