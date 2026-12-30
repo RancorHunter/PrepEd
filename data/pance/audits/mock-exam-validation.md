@@ -16,7 +16,7 @@ This synthetic fixture validates allocation logic only. It is not learner conten
 
 ## Current real-bank status
 
-- Current PANCE records: 35
+- Current PANCE records: 36
 - Eligible for standard mock exams: 0
 - Project bank target: 1,200 unique questions (four non-overlapping full-length forms)
 - Required eligible records for a single full mock: 300
