@@ -1,7 +1,7 @@
 name: PrepEd iOS Core
 
 concurrency:
-  group: preped-ios-core-v5-${{ github.ref }}
+  group: preped-ios-core-v6-${{ github.ref }}
   cancel-in-progress: false
 
 on:
@@ -204,7 +204,7 @@ jobs:
     name: Native app build and iOS Simulator smoke test
     needs: core-tests
     concurrency:
-      group: preped-ios-simulator-v5-${{ github.ref }}
+      group: preped-ios-simulator-v6-${{ github.ref }}
       cancel-in-progress: false
     runs-on: macos-26-intel
     # Keep the complete native simulator, Maestro, and unsigned IPA gates
