@@ -141,21 +141,21 @@ try {
   await verifySubjectNavigation("ancc-fnp-bc", 1093);
   await verifySubjectNavigation("cmc", 1030);
   await verifySubjectNavigation("barkley-prep", 553);
-  await verifySubjectNavigation("pance", 35, true);
+  await verifySubjectNavigation("pance", 36, true);
 
   await verifyQuickQuestion("aanpcb-fnp-c", 1093);
   await verifyQuickQuestion("ancc-fnp-bc", 1093);
   await verifyQuickQuestion("cmc", 1030);
   await verifyQuickQuestion("barkley-prep", 553);
-  await verifyQuickQuestion("pance", 35, true);
+  await verifyQuickQuestion("pance", 36, true);
 
   // PANCE mock sampling fails closed until 300 questions have PANCE-approved review status.
   await page.evaluate(() => localStorage.clear());
   await page.goto(baseUrl + "/fnp.html?preview=drafts&certification=pance", { waitUntil: "domcontentloaded" });
-  await waitForBankCount(35);
+  await waitForBankCount(36);
   await page.locator('[data-mode="mock"]').click();
   await page.locator("#appNotice[role='alert']").waitFor({ state: "visible", timeout: 15000 });
-  assert.match(await page.locator("#appNotice").textContent(), /PANCE requires at least 300 eligible questions; 35 are currently eligible/);
+  assert.match(await page.locator("#appNotice").textContent(), /PANCE requires at least 300 eligible questions; 36 are currently eligible/);
   assert.equal(await page.locator("#questionArea.active").count(), 0, "PANCE does not start an undersized mock exam");
 
 
