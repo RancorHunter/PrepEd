@@ -10,7 +10,9 @@ psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261228071336_align_private_gran
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261229074108_stable_exam_history_merge_identity.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230004354_study_attempt_session_identity.sql
 psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230012207_stale_safe_exam_history_merge.sql
+psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261230014500_idempotent_session_question_attempts.sql
 psql -v ON_ERROR_STOP=1 -f tests/sql/atomic-progress-merge.test.sql
+psql -v ON_ERROR_STOP=1 -f tests/sql/session-attempt-idempotency.test.sql
 
 # Two independent sessions merge different fields into the same JSON object.
 psql -v ON_ERROR_STOP=1 -c "set role authenticated; select set_config('request.jwt.claim.sub','11111111-1111-4111-8111-111111111111',false); select * from public.merge_user_progress('{\"concurrent\":{\"device_a\":1}}'::jsonb);" &
