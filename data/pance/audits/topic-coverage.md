@@ -2,13 +2,13 @@
 
 Generated 2026-12-30 from the topic coverage matrix and question bank.
 
-- Current unique questions: **36**
+- Current unique questions: **46**
 - NCCPA-aligned topic clusters: **89**
-- Topics with no mapped question: **60**
-- Topics with exactly one mapped question: **23**
-- Topics with multiple mapped questions: **6**
-- Topics with at least one question: **29**
-- Question-to-topic mappings: **36**
+- Topics with no mapped question: **52**
+- Topics with exactly one mapped question: **30**
+- Topics with multiple mapped questions: **7**
+- Topics with at least one question: **37**
+- Question-to-topic mappings: **46**
 - Duplicate question mappings: **0**
 - Unmapped or unknown question IDs: **0**
 - All topics remain `requires_PA_subject_matter_review`.
@@ -17,24 +17,24 @@ The mapping is an editorial first-pass topic association, not a clinical coverag
 
 ## Medical-content allocation targets
 
-The expected counts below sum to exactly 1,200 and preserve NCCPA medical-content category weights. Actual counts reflect the current 36 draft questions.
+The expected counts below sum to exactly 1,200 and preserve NCCPA medical-content category weights. Actual counts reflect the current 46 draft questions.
 
 | Medical content category | 1,200-item target | Current drafts | Topics with zero questions |
 |---|---:|---:|---:|
 | Cardiovascular | 132 | 7 | 0/6 |
 | Dermatologic | 48 | 1 | 5/6 |
-| Endocrine | 72 | 3 | 5/6 |
-| EENT | 72 | 1 | 5/6 |
+| Endocrine | 72 | 4 | 4/6 |
+| EENT | 72 | 2 | 4/6 |
 | Gastrointestinal/Nutrition | 96 | 4 | 4/8 |
-| Genitourinary | 48 | 1 | 4/5 |
+| Genitourinary | 48 | 3 | 2/5 |
 | Hematologic | 60 | 1 | 4/5 |
-| Infectious Diseases | 84 | 6 | 2/6 |
+| Infectious Diseases | 84 | 7 | 2/6 |
 | Musculoskeletal | 96 | 2 | 4/6 |
-| Neurologic | 84 | 3 | 4/6 |
-| Psychiatry/Behavioral Science | 84 | 1 | 5/6 |
+| Neurologic | 84 | 4 | 4/6 |
+| Psychiatry/Behavioral Science | 84 | 2 | 4/6 |
 | Pulmonary | 108 | 2 | 5/6 |
 | Renal | 60 | 2 | 3/5 |
-| Reproductive | 84 | 1 | 5/6 |
+| Reproductive | 84 | 4 | 2/6 |
 | Professional Practice | 72 | 1 | 5/6 |
 
 ## Topic allocation rule
@@ -47,9 +47,10 @@ The topic-level expected counts sum to **1200**. The five genitourinary topic cl
 |---|---:|---|
 | Hypertension, hypotension, and shock | 2 | PANCE-CV-0001, PANCE-CV-0007 |
 | Diabetes mellitus and acute glycemic emergencies | 3 | PANCE-ENDO-0001, PANCE-ENDO-0002, PANCE-ENDO-0003 |
-| Viral infections and vaccine-preventable disease | 2 | PANCE-ID-0004, PANCE-ID-0006 |
+| Viral infections and vaccine-preventable disease | 3 | PANCE-ID-0004, PANCE-ID-0006, PANCE-ID-0007 |
 | Spirochetal and vector-borne infections | 2 | PANCE-ID-0001, PANCE-ID-0003 |
 | Cerebrovascular disease and intracranial emergencies | 2 | PANCE-NEURO-0001, PANCE-NEURO-0002 |
+| Seizures, epilepsy, and altered mental status | 2 | PANCE-NEURO-0003, PANCE-NEURO-0004 |
 | Obstructive airway disease | 2 | PANCE-PULM-0001, PANCE-PULM-0002 |
 
 ## Release and authoring requirements
