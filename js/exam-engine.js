@@ -406,7 +406,7 @@ export function buildPanceMockExam(questions, blueprint, {
     blockPosition: (index % 60) + 1
   }));
   return {
-    certificationId: "pance", totalItems: 300, durationMinutes: 300,
+    certificationId: "pance", totalItems: 300, scoredItems: 300, durationMinutes: 300,
     blocks: Array.from({ length: 5 }, (_, index) => ({ blockNumber: index + 1, itemCount: 60, durationMinutes: 60 })),
     breakMinutesTotal: 45, tutorialMinutes: 15, items,
     medicalContentDistribution: subjects.map(x => ({ id: x.id, target: x.examItems, actual: items.filter(item => item.question.taxonomy.subjectId === x.id).length })),
