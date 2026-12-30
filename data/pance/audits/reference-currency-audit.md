@@ -1,10 +1,10 @@
 # PANCE reference inventory and currency audit
 
-Audit date: 2026-12-30. This is a complete metadata inventory for the 35 current draft questions (36 reference instances). It is **not** a completed URL, source-passage, or currentness verification. Source audit evidence from FNP-C/CMC is recorded separately and does not substitute for PANCE-specific source checking.
+Audit date: 2026-12-30. Complete metadata inventory for 36 current draft questions (37 reference instances). This is **not** a completed URL, source-passage, or currentness verification.
 
-- Draft questions: 35
-- Reference instances: 36
-- References dated 2022 or later: 31
+- Draft questions: 36
+- Reference instances: 37
+- References dated 2022 or later: 32
 - References dated before 2022: 5
 - Missing title, organization, year, or URL: 0
 
@@ -48,6 +48,7 @@ Audit date: 2026-12-30. This is a complete metadata inventory for the 35 current
 | PANCE-CV-0005 | American College of Cardiology / American Heart Association / American College of Clinical Pharmacy / Heart Rhythm Society | 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation | 2023 | https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193 |
 | PANCE-CV-0006 | American College of Cardiology / American Heart Association | 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease | 2022 | https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106 |
 | PANCE-CV-0007 | American College of Cardiology / American Heart Association and partner societies | 2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes | 2025 | https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009 |
+| PANCE-ID-0006 | Centers for Disease Control and Prevention | Child and Adolescent Immunization Schedule Notes: Human Papillomavirus Vaccination | 2025 | https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-notes.html |
 
 ## Currency review priorities
 
@@ -59,4 +60,4 @@ Audit date: 2026-12-30. This is a complete metadata inventory for the 35 current
 
 ## Current disposition
 
-No reference is marked PANCE-verified solely because it appears in this inventory. All 35 questions remain pending independent clinical review, and no question is approved for standard learner sessions.
+No reference is marked PANCE-verified solely because it appears in this inventory. All 36 questions remain pending independent clinical review, and no question is approved for standard learner sessions.
