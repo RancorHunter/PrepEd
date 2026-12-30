@@ -106,3 +106,25 @@ test("subject completion counts distinct attempted question IDs, including incor
   assert.deepEqual(summary.bySubject.cardiovascular.completedQuestionIds,["FNP-COMPLETE-1","FNP-COMPLETE-2"]);
   assert.equal(summary.bySubject.cardiovascular.correct,1,"incorrect attempts still count as completed");
 });
+
+
+const panceQuestion={
+  questionId:"PANCE-CV-0001",correctOptionId:"A",
+  taxonomy:{subjectId:"cardiovascular"},
+  examMappings:{pance:{eligible:true,contentDomain:"cardiovascular",clinicalTask:"most-likely-diagnosis"}}
+};
+test("PANCE attempts, bookmarks, and exam history remain separate from all existing certifications",()=>{
+  const storage=new MemoryStorage();
+  recordAttempt(panceQuestion,"A",{examId:"pance",storage});
+  assert.equal(getProgressSummary({examId:"pance",storage}).correct,1);
+  assert.equal(getProgressSummary({examId:"aanpcb-fnp-c",storage}).attempts,0);
+  assert.equal(getProgressSummary({examId:"ancc-fnp-bc",storage}).attempts,0);
+  assert.equal(getProgressSummary({examId:"cmc",storage}).attempts,0);
+  assert.equal(getProgressSummary({examId:"barkley-prep",storage}).attempts,0);
+  setBookmarked("PANCE-CV-0001",true,{examId:"pance",storage});
+  assert.deepEqual(getBookmarkedQuestionIds("pance",storage),["PANCE-CV-0001"]);
+  assert.deepEqual(getBookmarkedQuestionIds("cmc",storage),[]);
+  recordSessionResult("pance",{mode:"PANCE Mock Exam",total:300,correct:250,incorrect:50,percent:83.3,isMockExam:true,examTotalItems:300,durationMinutes:300},storage);
+  assert.equal(getExamHistory("pance",storage)[0].total,300);
+  assert.equal(getExamHistory("aanpcb-fnp-c",storage).length,0);
+});
