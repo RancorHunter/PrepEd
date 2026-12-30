@@ -44,7 +44,7 @@ final class StudySessionHistoryMergerTests: XCTestCase {
         XCTAssertEqual(merged.first?.id, "2026-12-27T10:00:00.000Z|Quick 10|10")
     }
 
-    func testMergeUsesRemoteVersionForTheSameSessionAndSortsNewestFirst() {
+    func testMergeKeepsLocalVersionWhenSameSessionTimestampsAndCompletenessTie() {
         let older = record(id: "older", correct: 70, completedAt: "2026-12-26T11:00:00.000Z")
         let newer = record(id: "newer", correct: 90, completedAt: "2026-12-28T11:00:00.000Z")
 
@@ -54,6 +54,6 @@ final class StudySessionHistoryMergerTests: XCTestCase {
         )
 
         XCTAssertEqual(merged.map(\.id), ["newer", "older"])
-        XCTAssertEqual(merged.first?.correct, 90)
+        XCTAssertEqual(merged.first?.correct, 88)
     }
 }
