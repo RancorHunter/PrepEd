@@ -4,17 +4,19 @@ appId: com.preped.mobile
 - assertVisible: "YOUR STUDY LIBRARY"
 - tapOn: "PrepEd account"
 - tapOn: "New to PrepEd? Create an account"
-- tapOn: "Username"
+- tapOn:
+    id: "account.username"
 - inputText: "__USERNAME__"
-- tapOn: "Password"
+- assertVisible: "__USERNAME__"
+- tapOn:
+    id: "account.password"
 - inputText: "__PASSWORD__"
 - hideKeyboard
-- tapOn: "Create account"
-- scrollUntilVisible:
-    element:
-      text: "I've saved this code"
-    direction: DOWN
-    timeout: 30000
+- tapOn:
+    id: "account.submit"
+- extendedWaitUntil:
+    visible: "Save your recovery code"
+    timeout: 90000
 - assertVisible: "Save your recovery code"
 - assertVisible: "I've saved this code"
 - tapOn: "I've saved this code"
