@@ -16,10 +16,11 @@ This synthetic fixture validates allocation logic only. It is not learner conten
 
 ## Current real-bank status
 
-- Current PANCE records: 18
+- Current PANCE records: 35
 - Eligible for standard mock exams: 0
-- Project bank target: 1,200 unique questions (four non-overlapping full-length forms)\n- Required eligible records for a single full mock: 300
+- Project bank target: 1,200 unique questions (four non-overlapping full-length forms)
+- Required eligible records for a single full mock: 300
 - Actual full mock generated from PANCE learner content: no
 - Actual 5-block/timer acceptance test against a full PANCE bank: pending
 
-The 15-minute tutorial, five 60-minute blocks, shared 45-minute break timer, within-block navigation, block locking, answer persistence, and end-of-exam review are implemented in the learner UI. End-to-end browser acceptance remains pending CI and a full approved question bank.
+The 15-minute tutorial, five 60-minute blocks, shared 45-minute break timer, within-block navigation, block locking, answer persistence, and end-of-exam review are implemented in the learner UI. The browser smoke suite now verifies PANCE category navigation in draft-preview mode, exclusion of drafts from standard sessions, and fail-closed behavior when fewer than 300 eligible questions exist. A real full-length PANCE exam remains untestable until 300 approved items are available.
