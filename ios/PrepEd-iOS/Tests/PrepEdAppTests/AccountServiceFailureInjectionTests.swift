@@ -624,7 +624,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         AccountStubURLProtocol.handler = { request in
             switch request.url?.path {
             case "/functions/v1/username-register":
-                return (201, Data("{\"created\":true,\"recoveryCode\":\"\\(code)\"}".utf8))
+                return (201, try JSONSerialization.data(withJSONObject: ["created": true, "recoveryCode": code]))
             case "/auth/v1/token":
                 return (200, Self.authBody(userID: "registered-user", username: "new_learner", refreshToken: "registered-refresh", expiresIn: 3600))
             default:
@@ -643,7 +643,7 @@ final class AccountServiceFailureInjectionTests: XCTestCase {
         AccountStubURLProtocol.handler = { request in
             switch request.url?.path {
             case "/functions/v1/username-register":
-                return (201, Data("{\"created\":true,\"recoveryCode\":\"\\(code)\"}".utf8))
+                return (201, try JSONSerialization.data(withJSONObject: ["created": true, "recoveryCode": code]))
             case "/auth/v1/token":
                 return (400, Data(#"{"message":"temporary sign-in failure"}"#.utf8))
             default:
