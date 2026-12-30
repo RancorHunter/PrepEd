@@ -25,7 +25,15 @@ const lastActiveSessionScopeKey = examId => "preped:fnp:v1:lastActiveSessionScop
 let loadError = null;
 const subjectProgressNodes = new Map();
 
-function notice(message, kind="") { if(kind==="error") console.error(message); }
+function notice(message, kind="") {
+  const node=$("appNotice");
+  if(node){node.textContent=message;node.dataset.kind=kind;node.hidden=false;node.setAttribute("role",kind==="error"?"alert":"status");}
+  if(kind==="error")console.error(message);
+}
+function clearNotice(){
+  const node=$("appNotice");
+  if(node){node.textContent="";node.hidden=true;node.dataset.kind="";node.setAttribute("role","status");}
+}
 function escapeText(value) { return String(value ?? ""); }
 async function jsonFile(path) { const response=await fetch(path); if(!response.ok) throw new Error("Unable to load "+path+" ("+response.status+")"); return response.json(); }
 async function loadBank() {
@@ -43,7 +51,7 @@ async function loadBank() {
     populateSubjectBrowser();updateMetrics();renderProgress();
   }catch(error){loadError=error;notice("The selected certification bank could not be loaded: "+error.message,"error");}
 }
-function homeElements(){return ["homeHero","homeMetrics","homeModes","builderSection","progressPanel","subjectBrowser"];}
+function homeElements(){return ["homeHero","homeMetrics","homeModes","appNotice","builderSection","progressPanel","subjectBrowser"];}
 function showHome(){
   homeElements().forEach(id=>$(id)?.classList.remove("view-hidden"));
   $("subjectDetail").hidden=true;
