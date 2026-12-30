@@ -121,3 +121,8 @@ test("the authored PANCE bank contains a provenance-linked rewrite and validated
   assert.equal(bank[0].provenance.sourceQuestionId,"FNP-CV-0001");
   assert.equal(bank[0].reviewStatus,"evidence_reviewed_pending_independent_clinical_review");
 });
+
+test("static build packages the PANCE blueprint and question bank",async()=>{
+  const script=await readFile(new URL("../scripts/build-static.mjs",import.meta.url),"utf8");
+  assert.match(script,/"data\/pance"/);
+});
