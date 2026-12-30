@@ -65,4 +65,33 @@ final class StudyProgressIndexTests: XCTestCase {
         XCTAssertEqual(first["Q-1"]?.sessionID, "session-b")
         XCTAssertEqual(second["Q-1"]?.sessionID, "session-b")
     }
+    func testFractionalTimestampOrderingOverridesLegacyLexicalOrdering() {
+        let legacy = attempt(
+            questionID: "Q-1",
+            attemptedAt: "2026-12-27T10:00:00Z",
+            correct: true,
+            sessionID: "session-a"
+        )
+        let fractional = attempt(
+            questionID: "Q-1",
+            attemptedAt: "2026-12-27T10:00:00.900Z",
+            correct: false,
+            sessionID: "session-a"
+        )
+
+        let latest = StudyProgressIndex.latestAnsweredAttempts([legacy, fractional])
+
+        XCTAssertEqual(latest["Q-1"]?.attemptedAt, "2026-12-27T10:00:00.900Z")
+        XCTAssertEqual(latest["Q-1"]?.correct, false)
+    }
+
+    func testNewAttemptTimestampsIncludeFractionalSeconds() {
+        let timestamp = StudyAttemptTimestamp.string(
+            from: Date(timeIntervalSince1970: 1_798_376_400.123)
+        )
+
+        XCTAssertTrue(timestamp.contains("."))
+        XCTAssertNotNil(ISO8601DateFormatter().date(from: timestamp))
+    }
+
 }
