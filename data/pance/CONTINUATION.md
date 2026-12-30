@@ -4,7 +4,7 @@ Checkpoint date: 2026-12-30 (continued session)
 Authorized branch: `feat/pance-certification-foundation`
 Base: `Unified-PrepEd-release`
 Draft PR: https://github.com/RancorHunter/PrepEd/pull/23
-Latest PR head at checkpoint update: `5e19447884e10519aa8225a05757efa39f03174e`
+Latest PR head at checkpoint update: pending final checkpoint commit
 
 ## Boundaries
 
@@ -24,7 +24,7 @@ Continue only on `feat/pance-certification-foundation`. Do not modify `main`, `f
 - Added PANCE-specific progress namespace and question-engine mapping.
 - Added PANCE mock sampler that uses a bipartite max-flow allocation to match both blueprint marginals and a same-cell swap step to meet cross-category ranges.
 - Added PANCE UI for a 15-minute tutorial, 5 timed blocks, locked completed blocks, shared 45-minute break countdown, within-block answer editing, immediate response persistence, and post-exam review.
-- Added 18 PANCE drafts in `data/pance/questions.json`:
+- Added 30 PANCE drafts in `data/pance/questions.json`:
   - 1 rewritten FNP-C source item: `FNP-CV-0001` → `PANCE-CV-0001`.
   - 17 original questions.
   - All 15 medical content categories and all 8 clinical task categories are represented.
@@ -63,3 +63,13 @@ Continue only on `feat/pance-certification-foundation`. Do not modify `main`, `f
 ## Continued work on 2026-12-30\n\n- User clarified the project target is **1,200 unique questions**, sufficient for four non-overlapping 300-item full-length mock examinations. The target is not a cap; increase it if topic coverage or quality requires.\n- Updated `data/pance/blueprint.json` minimumUniqueQuestions to 1,200 and updated README, clinical-review inventory, mock-exam validation, question inventory, PR #23 description, and a test asserting the 1,200 target.\n- Current real bank independently re-counted: 18 unique IDs, 15/15 medical categories, 8/8 task categories, 2 pediatric-tagged, 2 general-surgery-tagged, 1 rewritten source item, 17 original drafts; all 18 still pending independent clinical review, zero approved. Structural checks found no missing options/distractor explanations/reference fields.\n- Prior CI run `52690878986` failed after unit checks passed, at the automated accessibility test. The timeout occurred at `tests/accessibility-axe.e2e.mjs:101` waiting for the FNP bank count to equal `1093`; the guest unauthenticated accessibility audit passed. Need determine whether the expected count, auth mock, or app startup/data load caused the timeout. Do not weaken the assertion without confirming the actual intended count and cause.\n- A later run `52697582635` was queued for an earlier head; refresh Actions and wait for a run matching the latest branch SHA before declaring CI status.\n\n## Current release disposition
 
 **Not complete.** Bank is 18/1,200 target, zero independent clinical approvals, no full-bank mock run, and latest-head CI/browser acceptance are not yet verified. Do not present the PANCE certification as ready for release.
+
+## Continued work after 1,200-target clarification
+
+- User explicitly set the PANCE target at **1,200 unique questions**, enough for four non-overlapping 300-item mock forms. Blueprint `bankTarget.minimumUniqueQuestions` is 1,200 and is tested; this is not a cap.
+- Added 12 new PANCE records adapted from individually audited FNP-C questions: FNP-CV-0004, FNP-RI-0001, FNP-EMH-0003, FNP-GI-0002, FNP-GI-0005, FNP-WHP-0004, FNP-NP-0002, FNP-MSK-0002, FNP-DH-0003, FNP-DH-0008, FNP-APM-0003, FNP-IMS-0001. Together with the first FNP-CV-0001 rewrite, there are now 13 source adaptations and 17 original PANCE drafts.
+- Added item-level FNP source-to-PANCE adaptation ledger. All 13 source records have APPROVED individual source audit dispositions; this is not independent PANCE clinical approval.
+- Recounted PANCE bank: 30 unique IDs, all 15 medical categories and all 8 clinical tasks represented, 3 pediatric-tagged, 2 general-surgery-tagged. Distribution is not balanced. All 30 remain pending independent PANCE/PA clinical review; zero approved for release.
+- The FNP source bank has 1,093 individual audit records (1,080 APPROVED, 13 CORRECTED). A screening pass found 873 with at least one reference dated 2022 or later; this is a candidate filter, not confirmation that those references are current or that the questions are PANCE-suitable.
+- The 553 Barkley and 1,030 CMC individual audit records are available for further item-level PA-scope screening; CCRN Adult's 600 records remain draft_needs_evidence_based_verification and are not to be reused unchanged because of nursing-role content.
+- Prior CI run 52690878986 passed the question-bank/reference/review-inventory/unit step and failed at accessibility: tests/accessibility-axe.e2e.mjs:101 timed out waiting for authenticated FNP #bankCount to equal 1093. The unauthenticated account gate passed axe with zero violations. Subsequent runs were cancelled by newer commits. Refresh latest-head CI and fix the underlying timeout without weakening the check.
