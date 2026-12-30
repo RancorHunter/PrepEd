@@ -86,6 +86,7 @@ enum PrepEdPalette {
     static let primary = Color.primary
     static let muted = Color.secondary
     static let ice = Color.accentColor
+    static let border = Color.secondary.opacity(0.35)
     static let success = Color.green
     static let warning = Color.orange
     static let urgent = Color.red
