@@ -34,3 +34,26 @@ Any modified source item receives a new PANCE ID and a `rewritten` provenance re
 - PANCE-specific release approvals: **0**
 
 The initial source-bank inventory is not the completed item-level reuse audit. The initial set of 13 rewrites is based on FNP-C source items with APPROVED individual audit dispositions and references, whose source individual-audit disposition is APPROVED and whose 2025 AHA/ACC guideline reference is marked verified. The question was rewritten for PA-level decision-making, assigned a new PANCE ID, and explicitly remains `evidence_reviewed_pending_independent_clinical_review`. No item is standard-session eligible. Candidate screening and PANCE-specific clinical review remain outstanding.
+
+
+## PANCE source-to-target adaptation ledger
+
+The following 13 FNP-C records have individual source audit disposition APPROVED. Each received a new PANCE ID; 12 stems were reworded for the PANCE assessment context. Their PANCE review status remains pending independent clinical review. Source approval is not PANCE approval.
+
+| Source FNP ID | New PANCE ID | Source learning objective | Source audit | Evidence references |
+|---|---|---|---|---|
+| FNP-CV-0001 | PANCE-CV-0001 | hypertension pharmacotherapy | APPROVED | 2025 High Blood Pressure Guideline (2025) |
+| FNP-CV-0004 | PANCE-CV-0002 | heart failure guideline-directed therapy | APPROVED | 2022 AHA/ACC/HFSA Heart Failure Guideline (2022) |
+| FNP-RI-0001 | PANCE-PULM-0002 | asthma controller therapy | APPROVED | Global Strategy for Asthma Management and Prevention (2026) |
+| FNP-EMH-0003 | PANCE-ENDO-0002 | diabetic ketoacidosis recognition | APPROVED | Hyperglycemic Crises in Adults With Diabetes: A Consensus Report (2024) |
+| FNP-GI-0002 | PANCE-GI-0003 | H pylori test of cure | APPROVED | ACG Clinical Guideline: Treatment of Helicobacter pylori Infection (2024) |
+| FNP-GI-0005 | PANCE-GI-0004 | hepatic encephalopathy precipitants | APPROVED | ACG Clinical Guideline: Hepatic Encephalopathy (2026) |
+| FNP-WHP-0004 | PANCE-ID-0002 | pediatric streptococcal pharyngitis | APPROVED | Clinical Guidance for Group A Streptococcal Pharyngitis (2025) |
+| FNP-NP-0002 | PANCE-NEURO-0003 | delirium recognition | APPROVED | Delirium: prevention, diagnosis and management in hospital and long-term care (CG103; updated January 2023) (2023) |
+| FNP-MSK-0002 | PANCE-MS-0002 | cauda equina syndrome | APPROVED | Cauda Equina Syndrome (2024) |
+| FNP-DH-0003 | PANCE-ID-0003 | erythema migrans diagnosis | APPROVED | Clinical Testing and Diagnosis for Lyme Disease (2024) |
+| FNP-DH-0008 | PANCE-ID-0004 | acute herpes zoster treatment | APPROVED | Clinical Overview of Shingles (2024) |
+| FNP-APM-0003 | PANCE-ENDO-0003 | metformin interruption for iodinated contrast | APPROVED | Metformin Hydrochloride Prescribing Information (2026) |
+| FNP-IMS-0001 | PANCE-ID-0005 | sepsis recognition and escalation | APPROVED | Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026 (2026) |
+
+These records are not eligible for standard PANCE sessions until independent PA-scope review is completed and the PANCE-specific status is explicitly advanced.
