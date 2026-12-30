@@ -15,7 +15,10 @@ final class ContentDiskCacheTests: XCTestCase {
         let initiallyCached = await cache.load(for: url)
         XCTAssertNil(initiallyCached)
         await cache.store(source, for: url)
-        let restored = await cache.load(for: url)
+
+        // A new cache actor models a fresh app process reading the durable file.
+        let relaunchedCache = ContentDiskCache(directory: directory)
+        let restored = await relaunchedCache.load(for: url)
 
         XCTAssertEqual(restored, source)
     }
