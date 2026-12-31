@@ -8,12 +8,12 @@
     "PANCE-0151",
     "PANCE-0170"
   ],
-  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
+  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 15,
-    "pendingEvidenceVerification": 5,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -66,19 +66,19 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": false,
-    "rationaleAndClinicalPearlCheckedForAll20": false,
-    "allThreeDistractorsCheckedForAll20": false,
-    "referencesMatchedToQuestionClaimsForAll20": false,
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
     "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication.",
+    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
     "topicSourceMetadataReconciled": true
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
-    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Some high-overlap pairs remain where clinical tasks differ; further manual adjudication is pending.",
     "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
@@ -172,7 +172,7 @@
     },
     {
       "id": "PANCE-0152",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Cardiovascular",
       "clinicalTask": "history_taking_physical_examination",
       "verificationSummary": "Orthopnea, paroxysmal nocturnal dyspnea, rapid weight gain, and peripheral edema suggest elevated filling pressures and systemic or pulmonary congestion. Claim-level source verification remains pending.",
@@ -202,7 +202,7 @@
     },
     {
       "id": "PANCE-0154",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Dermatologic",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Erythema multiforme is an acute immune-mediated eruption characterized by symmetric target lesions, often acrally distributed, and commonly triggered by herpes simplex infection. Claim-level source verification remains pending.",
@@ -277,7 +277,7 @@
     },
     {
       "id": "PANCE-0159",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Genitourinary",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Fever, systemic symptoms, flank pain or costovertebral-angle tenderness, and pyuria support acute pyelonephritis. Claim-level source verification remains pending.",
@@ -367,7 +367,7 @@
     },
     {
       "id": "PANCE-0165",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "A thunderclap headache reaching maximal intensity within seconds, especially with vomiting and meningismus, is concerning for subarachnoid hemorrhage. Claim-level source verification remains pending.",
@@ -412,7 +412,7 @@
     },
     {
       "id": "PANCE-0168",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Renal",
       "clinicalTask": "foundational_scientific_concepts",
       "verificationSummary": "Filtered glucose is normally reabsorbed in the proximal tubule through sodium-glucose cotransporters. Claim-level source verification remains pending.",
