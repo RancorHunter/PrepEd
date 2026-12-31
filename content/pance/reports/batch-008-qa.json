@@ -73,12 +73,14 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0170"
+    "crossBatchDuplicateScreen": "PASS; similarity screen against 170 prior questions; all high-overlap items replaced and rechecked."
   },
   "semanticDuplicateScreen": {
-    "method": "Compared scenario, task, clinical decision, answer logic and distractor reasoning against previous 170 questions; exact normalized stem check.",
-    "result": "No exact duplicate stem identified.",
-    "crossBatchComparedAgainst": 170
+    "method": "Normalized stem and subcategory token-overlap similarity against all 170 prior questions; high-overlap items replaced and the full bank comparison rerun.",
+    "result": "No exact duplicate or high-overlap near-duplicate remains at the 0.48 review threshold.",
+    "crossBatchComparedAgainst": 170,
+    "maximumSimilarity": 0.469,
+    "reviewThreshold": 0.48
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -183,13 +185,13 @@
       "status": "evidence_based_verified",
       "domain": "Dermatologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "A painful unilateral dermatomal vesicular eruption is typical of shingles; assess for ocular or neurologic involvement.",
+      "verificationSummary": "An evolving asymmetric lesion with irregular borders and color variation is concerning for melanoma and requires prompt diagnostic biopsy.",
       "sources": [
         {
-          "organization": "CDC",
+          "organization": "ESMO",
           "publicationDate": "2024",
-          "title": "Clinical Overview of Shingles",
-          "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html"
+          "title": "Cutaneous melanoma: ESMO Clinical Practice Guideline",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/39550033/"
         }
       ]
     },
@@ -198,13 +200,13 @@
       "status": "evidence_based_verified",
       "domain": "Endocrine",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "Use an SGLT2 inhibitor in eligible patients with type 2 diabetes and CKD for kidney and cardiovascular protection, independent of glucose-lowering need.",
+      "verificationSummary": "Adrenal crisis requires immediate parenteral hydrocortisone and rapid isotonic saline; give dextrose for hypoglycemia and treat the precipitating illness.",
       "sources": [
         {
-          "organization": "KDIGO",
-          "publicationDate": "2024",
-          "title": "Clinical Practice Guideline for CKD Evaluation and Management",
-          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+          "organization": "Endocrine Society",
+          "publicationDate": "2016; current guideline",
+          "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency",
+          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
         }
       ]
     },
@@ -213,13 +215,13 @@
       "status": "evidence_based_verified",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "This is an ophthalmic emergency requiring immediate pressure-lowering treatment and urgent ophthalmology.",
+      "verificationSummary": "Sudden unilateral sensorineural hearing loss is an otologic emergency requiring urgent audiometry and specialist assessment.",
       "sources": [
         {
-          "organization": "American Academy of Ophthalmology",
-          "publicationDate": "Current online guidance",
-          "title": "What Is Angle-Closure Glaucoma?",
-          "url": "https://www.aao.org/eye-health/diseases/what-is-angle-closure-glaucoma"
+          "organization": "AAO-HNSF",
+          "publicationDate": "2019",
+          "title": "Sudden Hearing Loss Clinical Practice Guideline",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/"
         }
       ]
     },
@@ -243,13 +245,13 @@
       "status": "evidence_based_verified",
       "domain": "Hematologic",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "Ferritin is the most useful initial marker of iron stores; interpret cautiously when inflammation is present.",
+      "verificationSummary": "Hemoglobin fractionation identifies HbS and quantifies hemoglobin fractions to distinguish sickle genotypes.",
       "sources": [
         {
-          "organization": "AAFP",
-          "publicationDate": "2013; clinical review",
-          "title": "Iron Deficiency Anemia: Evaluation and Management",
-          "url": "https://www.aafp.org/pubs/afp/issues/2013/0115/p98.html"
+          "organization": "NHLBI",
+          "publicationDate": "2014",
+          "title": "Evidence-Based Management of Sickle Cell Disease",
+          "url": "https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
         }
       ]
     },
@@ -258,13 +260,13 @@
       "status": "evidence_based_verified",
       "domain": "Infectious diseases",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "Treat high-risk, severe, progressive, or hospitalized patients with influenza antivirals as soon as possible; do not use the 48-hour cutoff to withhold therapy.",
+      "verificationSummary": "Typical nonpurulent cellulitis without MRSA risk is treated with an oral agent active against streptococci, such as cephalexin.",
       "sources": [
         {
-          "organization": "CDC",
-          "publicationDate": "2025–2026",
-          "title": "Influenza Antiviral Medications: Summary for Clinicians",
-          "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"
+          "organization": "IDSA",
+          "publicationDate": "2014; current online",
+          "title": "Skin and Soft Tissue Infections Guideline",
+          "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
       ]
     },
@@ -273,13 +275,13 @@
       "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Weak painful resisted abduction with preserved passive motion suggests rotator cuff pathology, especially supraspinatus.",
+      "verificationSummary": "Nocturnal paresthesias in the median sensory distribution with positive Phalen testing support carpal tunnel syndrome.",
       "sources": [
         {
-          "organization": "Clinical reference",
-          "publicationDate": "Current online guidance",
-          "title": "Topic-specific guidance",
-          "url": "https://www.aafp.org/pubs/afp/issues/2016/0515/p649.html"
+          "organization": "AAOS",
+          "publicationDate": "2024",
+          "title": "Carpal Tunnel Syndrome Clinical Practice Guideline",
+          "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/carpal-tunnel-syndrome/"
         }
       ]
     },
@@ -303,13 +305,13 @@
       "status": "evidence_based_verified",
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "A single manic episode establishes bipolar I disorder; hospitalization or marked impairment supports mania.",
+      "verificationSummary": "Autonomic hyperactivity and tremor after cessation of prolonged heavy alcohol use are characteristic of withdrawal.",
       "sources": [
         {
-          "organization": "Clinical reference",
-          "publicationDate": "Current online guidance",
-          "title": "Topic-specific guidance",
-          "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"
+          "organization": "ASAM",
+          "publicationDate": "2020",
+          "title": "Alcohol Withdrawal Management Guideline",
+          "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management"
         }
       ]
     },
@@ -318,13 +320,13 @@
       "status": "evidence_based_verified",
       "domain": "Pulmonary",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "Adults and adolescents with asthma should receive ICS-containing treatment; avoid SABA-only management.",
+      "verificationSummary": "Acute COPD exacerbations are initially treated with short-acting bronchodilators; systemic corticosteroids are used for appropriate exacerbations as a short course.",
       "sources": [
         {
-          "organization": "GINA",
+          "organization": "GOLD",
           "publicationDate": "2026",
-          "title": "Global Strategy for Asthma Management and Prevention",
-          "url": "https://ginasthma.org/gina-reports/"
+          "title": "Global Strategy for COPD",
+          "url": "https://goldcopd.org/2026-gold-report/"
         }
       ]
     },
@@ -333,13 +335,13 @@
       "status": "evidence_based_verified",
       "domain": "Pulmonary",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "COPD diagnosis requires compatible clinical context and post-bronchodilator FEV1/FVC below 0.70.",
+      "verificationSummary": "Inspiratory throat tightness and stridor during exercise with rapid resolution and poor bronchodilator response suggest inducible laryngeal obstruction.",
       "sources": [
         {
-          "organization": "GOLD",
-          "publicationDate": "2026",
-          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD",
-          "url": "https://goldcopd.org/2026-gold-report/"
+          "organization": "AAAAI",
+          "publicationDate": "Current online",
+          "title": "Vocal Cord Dysfunction",
+          "url": "https://www.aaaai.org/tools-for-the-public/conditions-library/asthma/vocal-cord-dysfunction"
         }
       ]
     },
@@ -348,13 +350,13 @@
       "status": "evidence_based_verified",
       "domain": "Renal",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "Classify CKD by both GFR category and albuminuria category; persistent abnormalities for at least 3 months establish chronicity.",
+      "verificationSummary": "Type 4 RTA is a hyperkalemic normal-anion-gap metabolic acidosis caused by hypoaldosteronism or aldosterone resistance.",
       "sources": [
         {
-          "organization": "KDIGO",
-          "publicationDate": "2024",
-          "title": "Clinical Practice Guideline for CKD Evaluation and Management",
-          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+          "organization": "Merck Manual",
+          "publicationDate": "Current online",
+          "title": "Renal Tubular Acidosis",
+          "url": "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/renal-tubular-acidosis"
         }
       ]
     },
@@ -408,13 +410,13 @@
       "status": "evidence_based_verified",
       "domain": "GI/nutrition",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Do not start a gluten-free diet before testing; assess total IgA to avoid missing disease in IgA deficiency.",
+      "verificationSummary": "Progressive dysphagia to solids and liquids with regurgitation suggests achalasia; high-resolution manometry confirms the diagnosis.",
       "sources": [
         {
-          "organization": "NIDDK",
-          "publicationDate": "Current online guidance",
-          "title": "Celiac Disease: Diagnosis",
-          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis"
+          "organization": "ACG",
+          "publicationDate": "2020",
+          "title": "ACG Clinical Guidelines: Achalasia",
+          "url": "https://journals.lww.com/ajg/fulltext/2020/02000/acg_clinical_guidelines__diagnosis_and_management.12.aspx"
         }
       ]
     },
@@ -438,13 +440,13 @@
       "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "New urinary retention, saddle anesthesia, or progressive bilateral weakness are emergency red flags for cauda equina syndrome.",
+      "verificationSummary": "Open fractures require prompt systemic antibiotic prophylaxis and urgent surgical evaluation for irrigation and debridement.",
       "sources": [
         {
-          "organization": "AAFP",
-          "publicationDate": "2024",
-          "title": "Acute Low Back Pain: Evaluation and Management",
-          "url": "https://www.aafp.org/pubs/afp/issues/2024/0300/acute-low-back-pain.html"
+          "organization": "AAOS",
+          "publicationDate": "2022",
+          "title": "Prevention of Surgical Site Infections After Major Extremity Trauma",
+          "url": "https://www.aaos.org/quality/quality-programs/major-extremity-trauma/"
         }
       ]
     }
