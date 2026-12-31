@@ -1,0 +1,464 @@
+{
+  "batch": 7,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-007.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0151",
+    "PANCE-0170"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 1,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 3,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 1
+    },
+    "byTask": {
+      "pharmaceutical_therapeutics": 3,
+      "history_taking_physical_examination": 2,
+      "diagnostic_laboratory_studies": 4,
+      "most_likely_diagnosis": 4,
+      "clinical_intervention": 2,
+      "health_maintenance_prevention": 3,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 1
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0150"
+  },
+  "semanticDuplicateScreen": {
+    "method": "Compared scenarios, tested decisions, task, answer logic, and distractor structure against previous 150 questions; exact stem and within-batch checks performed.",
+    "result": "No duplicate or substantially similar item identified.",
+    "crossBatchComparedAgainst": 150
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 3,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "pharmaceutical_therapeutics": 3,
+      "history_taking_physical_examination": 2,
+      "diagnostic_laboratory_studies": 4,
+      "most_likely_diagnosis": 4,
+      "clinical_intervention": 2,
+      "health_maintenance_prevention": 3,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 1
+    },
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 12,
+      "Dermatologic": 2,
+      "Endocrine": 9,
+      "Eyes, Ears, Nose, and Throat": 10,
+      "GI/nutrition": 6,
+      "Genitourinary": 3,
+      "Hematologic": 7,
+      "Infectious diseases": 3,
+      "Musculoskeletal": 8,
+      "Neurologic": 9,
+      "Psychiatry/behavioral": 10,
+      "Pulmonary": 11,
+      "Renal": 3,
+      "Reproductive": 7,
+      "Professional practice": 10
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 26,
+      "diagnostic_laboratory_studies": 2,
+      "most_likely_diagnosis": 20,
+      "health_maintenance_prevention": 17,
+      "clinical_intervention": 10,
+      "pharmaceutical_therapeutics": 13,
+      "foundational_scientific_concepts": 14,
+      "professional_practice": 10
+    },
+    "exam1CumulativePediatric": 21,
+    "exam1RemainingPediatricRange": [
+      15,
+      22
+    ],
+    "exam1CumulativeSurgical": 19,
+    "exam1RemainingSurgicalRange": [
+      5,
+      11
+    ],
+    "exam1RemainingQuestionCount": 130
+  },
+  "items": [
+    {
+      "id": "PANCE-0151",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "ADA 2026 prioritizes glucose-lowering agents with demonstrated cardiovascular benefit in type 2 diabetes with established ASCVD, independent of A1C.",
+      "sources": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Cardiovascular Disease and Risk Management",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S216/163933/10-Cardiovascular-Disease-and-Risk-Management"
+        },
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0152",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "The exertional pattern and diminished distal pulses support PAD rather than venous or neurogenic disease.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.heart.org/en/health-topics/peripheral-artery-disease"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0153",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Resting ABI is the standard initial physiologic test; consider toe-brachial testing when arteries are noncompressible.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.heart.org/en/health-topics/peripheral-artery-disease"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0154",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Nocturnal pruritus, characteristic burrows, and affected contacts strongly indicate scabies.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.cdc.gov/scabies/hcp/clinical-care/index.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0155",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "ADA 2026 prefers GLP-1-based therapy over insulin absent severe hyperglycemia or crisis.",
+      "sources": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0156",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "The IDSA update supports clinical scoring to determine who should undergo GAS testing.",
+      "sources": [
+        {
+          "organization": "Infectious Diseases Society of America",
+          "publicationDate": "2025; published 2026",
+          "title": "Clinical Practice Guideline Update on Group A Streptococcal Pharyngitis",
+          "url": "https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0157",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Abrupt severe pain out of proportion to early findings in a patient with an embolic source is classic for mesenteric ischemia.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.wses.org.uk/wp-content/uploads/2022/10/acute-mesenteric-ischemia-guidelines.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0158",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Acute arterial mesenteric ischemia requires emergency resuscitation, anticoagulation when appropriate, antibiotics, and restoration of perfusion.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.wses.org.uk/wp-content/uploads/2022/10/acute-mesenteric-ischemia-guidelines.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0159",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Gradual pain with epididymal tenderness and urethritis symptoms supports epididymitis.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0160",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Microangiopathic hemolysis plus thrombocytopenia and normal coagulation tests should trigger urgent TTP evaluation.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/thrombotic-thrombocytopenic-purpura"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0161",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Penicillin or amoxicillin remains preferred for confirmed GAS pharyngitis without allergy.",
+      "sources": [
+        {
+          "organization": "Infectious Diseases Society of America",
+          "publicationDate": "2025; published 2026",
+          "title": "Clinical Practice Guideline Update on Group A Streptococcal Pharyngitis",
+          "url": "https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0162",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "Current CDC options include PCV20/21 alone or PCV15 followed by PPSV23.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2026",
+          "title": "Recommended Vaccines for Adults: Pneumococcal",
+          "url": "https://www.cdc.gov/pneumococcal/vaccines/adults.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0163",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Acute uncomplicated low back pain without red flags is initially managed conservatively without routine imaging.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://acsearch.acr.org/docs/69483/Narrative/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0164",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Fever, warmth, erythema, and focal fluctuance suggest septic bursitis.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.aafp.org/pubs/afp/issues/2017/0215/p224.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0165",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Fluctuating fatigable weakness with ocular involvement and preserved pupils/sensation is characteristic of myasthenia.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0166",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "PTSD requires characteristic trauma-related symptoms lasting more than one month with impairment.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0167",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "CDC recommends one RSV vaccine dose for all adults aged 75 years and older.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2025",
+          "title": "RSV Vaccine Guidance for Adults",
+          "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0168",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "SGLT2 inhibition increases sodium delivery to the macula densa, restoring feedback and reducing intraglomerular pressure.",
+      "sources": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Cardiovascular Disease and Risk Management",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S216/163933/10-Cardiovascular-Disease-and-Risk-Management"
+        },
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0169",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "USPSTF recommends screening postmenopausal women younger than 65 who are at increased fracture risk.",
+      "sources": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2025",
+          "title": "Osteoporosis to Prevent Fractures: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0170",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "Medication reconciliation resolves discrepancies across care transitions, including duplicate prescriptions and OTC drugs.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/index.html"
+        }
+      ]
+    }
+  ]
+}

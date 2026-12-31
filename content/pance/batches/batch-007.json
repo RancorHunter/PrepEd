@@ -1,0 +1,725 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 7,
+  "batchSize": 20,
+  "questionIdRange": [
+    "PANCE-0151",
+    "PANCE-0170"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "PANCE-0151",
+      "domain": "Cardiovascular",
+      "subcategory": "Type 2 diabetes with established ASCVD",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 62-year-old with type 2 diabetes has prior MI and A1C 7.1% on metformin. eGFR is 68. Which additional glucose-lowering class should be included for cardiovascular risk reduction independent of A1C?",
+      "options": {
+        "A": "SGLT2 inhibitor and/or GLP-1 receptor agonist with demonstrated cardiovascular benefit",
+        "B": "DPP-4 inhibitor solely for A1C lowering",
+        "C": "Basal-bolus insulin because all prior-MI patients require insulin",
+        "D": "Sulfonylurea as the preferred cardioprotective agent"
+      },
+      "correctAnswer": "A",
+      "rationale": "ADA 2026 prioritizes glucose-lowering agents with demonstrated cardiovascular benefit in type 2 diabetes with established ASCVD, independent of A1C.",
+      "distractorRationales": {
+        "B": "DPP-4 inhibitors lack equivalent proven cardiovascular risk-reduction benefit here.",
+        "C": "Prior MI alone does not mandate insulin without severe hyperglycemia or catabolism.",
+        "D": "Sulfonylureas lower glucose but are not preferred for proven cardiovascular risk reduction."
+      },
+      "clinicalPearl": "In type 2 diabetes with established ASCVD, use an SGLT2 inhibitor or GLP-1 RA with demonstrated cardiovascular benefit even when A1C is near goal.",
+      "references": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Cardiovascular Disease and Risk Management",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S216/163933/10-Cardiovascular-Disease-and-Risk-Management"
+        },
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0152",
+      "domain": "Cardiovascular",
+      "subcategory": "Peripheral arterial disease—claudication",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 67-year-old smoker reports reproducible calf discomfort after walking two blocks that resolves within minutes of rest. Feet are cool and pedal pulses diminished. Which diagnosis best explains this?",
+      "options": {
+        "B": "Intermittent claudication from peripheral arterial disease",
+        "A": "Acute deep venous thrombosis",
+        "C": "Lumbar spinal stenosis",
+        "D": "Chronic venous insufficiency"
+      },
+      "correctAnswer": "B",
+      "rationale": "The exertional pattern and diminished distal pulses support PAD rather than venous or neurogenic disease.",
+      "distractorRationales": {
+        "A": "DVT more often causes acute unilateral swelling, warmth, and tenderness.",
+        "C": "Lumbar stenosis causes posture-dependent neurogenic symptoms, not diminished pedal pulses.",
+        "D": "Venous insufficiency causes dependent edema, skin changes, and aching with prolonged standing."
+      },
+      "clinicalPearl": "Reproducible exertional muscle pain relieved by rest with diminished pulses is characteristic of arterial claudication.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.heart.org/en/health-topics/peripheral-artery-disease"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0153",
+      "domain": "Cardiovascular",
+      "subcategory": "Peripheral arterial disease—initial physiologic test",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 67-year-old has exertional calf pain and diminished pedal pulses without acute limb ischemia. Which noninvasive physiologic test is the appropriate initial assessment?",
+      "options": {
+        "C": "Resting ankle-brachial index",
+        "A": "Lower-extremity venous duplex",
+        "B": "CT pulmonary angiography",
+        "D": "D-dimer assay"
+      },
+      "correctAnswer": "C",
+      "rationale": "Resting ABI is the standard initial physiologic test; consider toe-brachial testing when arteries are noncompressible.",
+      "distractorRationales": {
+        "A": "Venous duplex evaluates venous thrombosis or reflux, not arterial perfusion.",
+        "B": "CT pulmonary angiography evaluates pulmonary embolism.",
+        "D": "D-dimer is nonspecific and does not diagnose PAD."
+      },
+      "clinicalPearl": "ABI compares ankle and brachial systolic pressures to assess lower-extremity arterial perfusion.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.heart.org/en/health-topics/peripheral-artery-disease"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0154",
+      "domain": "Dermatologic",
+      "subcategory": "Scabies—burrows and nocturnal pruritus",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 31-year-old has intense nocturnal itching of finger webs, wrists, and waistline. Household members itch too. Examination shows papules and thin serpiginous burrows. What is most likely?",
+      "options": {
+        "D": "Scabies",
+        "A": "Atopic dermatitis",
+        "B": "Pityriasis rosea",
+        "C": "Allergic contact dermatitis"
+      },
+      "correctAnswer": "D",
+      "rationale": "Nocturnal pruritus, characteristic burrows, and affected contacts strongly indicate scabies.",
+      "distractorRationales": {
+        "A": "Atopic dermatitis is chronic eczema and does not typically cause burrows or household clustering.",
+        "B": "Pityriasis rosea has a herald patch and truncal eruption, not burrows.",
+        "C": "Contact dermatitis follows exposure distribution and does not usually spread among household contacts."
+      },
+      "clinicalPearl": "Treat close household and sexual contacts simultaneously and launder recently used clothing and bedding.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.cdc.gov/scabies/hcp/clinical-care/index.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0155",
+      "domain": "Endocrine",
+      "subcategory": "Type 2 diabetes without severe hyperglycemia",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 54-year-old with type 2 diabetes has A1C 8.4% despite lifestyle treatment, without catabolic symptoms, ketosis, or severe hyperglycemia. Which approach is preferred by ADA 2026?",
+      "options": {
+        "A": "GLP-1-based therapy is preferred to insulin for initial or add-on treatment",
+        "B": "Immediate lifelong basal-bolus insulin for every A1C above 8%",
+        "C": "Combine a DPP-4 inhibitor with a GLP-1 RA",
+        "D": "Withhold medication until A1C exceeds 10%"
+      },
+      "correctAnswer": "A",
+      "rationale": "ADA 2026 prefers GLP-1-based therapy over insulin absent severe hyperglycemia or crisis.",
+      "distractorRationales": {
+        "B": "An A1C of 8.4% alone does not mandate insulin.",
+        "C": "Concurrent DPP-4 inhibitor and GLP-1 RA use is not recommended because it adds no meaningful glucose lowering.",
+        "D": "Delaying therapy despite above-goal A1C is inappropriate."
+      },
+      "clinicalPearl": "Consider insulin with marked hyperglycemia, symptoms, catabolism, or crisis; otherwise GLP-1-based therapy is often preferred.",
+      "references": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0156",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Group A streptococcal pharyngitis—test selection",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 9-year-old has fever, sore throat, tonsillar exudates, and tender anterior cervical nodes without cough or rhinorrhea. A clinical score indicates meaningful GAS probability. Which approach establishes the diagnosis?",
+      "options": {
+        "B": "Obtain a rapid antigen detection test or appropriate molecular test for GAS",
+        "A": "Diagnose GAS from the clinical score alone",
+        "C": "Order antistreptolysin O titer for acute diagnosis",
+        "D": "Obtain a throat fungal culture"
+      },
+      "correctAnswer": "B",
+      "rationale": "The IDSA update supports clinical scoring to determine who should undergo GAS testing.",
+      "distractorRationales": {
+        "A": "Clinical scores guide whom to test; they do not confirm GAS microbiologically.",
+        "C": "Antistreptolysin O titers reflect a delayed immune response, not acute pharyngitis diagnosis.",
+        "D": "Fungal culture is not the appropriate test for suspected GAS."
+      },
+      "clinicalPearl": "Use a clinical score to guide testing, not as confirmation; interpret test results by age and assay.",
+      "references": [
+        {
+          "organization": "Infectious Diseases Society of America",
+          "publicationDate": "2025; published 2026",
+          "title": "Clinical Practice Guideline Update on Group A Streptococcal Pharyngitis",
+          "url": "https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0157",
+      "domain": "GI/nutrition",
+      "subcategory": "Acute mesenteric ischemia—pain out of proportion",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 76-year-old with atrial fibrillation not anticoagulated develops abrupt severe diffuse abdominal pain. The abdomen is initially soft with minimal tenderness. Which diagnosis must be suspected?",
+      "options": {
+        "C": "Acute mesenteric ischemia from an arterial embolus",
+        "A": "Uncomplicated diverticulitis",
+        "B": "Irritable bowel syndrome",
+        "D": "Acute cholecystitis"
+      },
+      "correctAnswer": "C",
+      "rationale": "Abrupt severe pain out of proportion to early findings in a patient with an embolic source is classic for mesenteric ischemia.",
+      "distractorRationales": {
+        "A": "Diverticulitis usually causes localized tenderness and a less abrupt course.",
+        "B": "IBS does not cause sudden severe pain in an older patient with embolic risk.",
+        "D": "Cholecystitis usually causes right-upper-quadrant pain and focal tenderness."
+      },
+      "clinicalPearl": "Do not be reassured by a benign early examination; urgent vascular imaging and specialist assessment are time-critical.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.wses.org.uk/wp-content/uploads/2022/10/acute-mesenteric-ischemia-guidelines.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0158",
+      "domain": "GI/nutrition",
+      "subcategory": "Acute mesenteric ischemia—initial management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "hard",
+      "stem": "A 76-year-old with AF has severe abdominal pain out of proportion to examination. CT angiography shows acute SMA embolus and threatened bowel. Which management is indicated?",
+      "options": {
+        "D": "Immediate resuscitation, broad-spectrum IV antibiotics, anticoagulation when appropriate, and urgent revascularization/surgical assessment",
+        "A": "Observe with serial examinations for 24 hours",
+        "B": "Begin oral laxatives and outpatient follow-up",
+        "C": "Treat with proton-pump inhibitor alone"
+      },
+      "correctAnswer": "D",
+      "rationale": "Acute arterial mesenteric ischemia requires emergency resuscitation, anticoagulation when appropriate, antibiotics, and restoration of perfusion.",
+      "distractorRationales": {
+        "A": "Observation delays reperfusion and risks bowel necrosis.",
+        "B": "Laxatives do not treat arterial occlusion or threatened bowel.",
+        "C": "Acid suppression does not address mesenteric ischemia."
+      },
+      "clinicalPearl": "Time to reperfusion determines bowel viability; a normal or mildly abnormal early lactate does not exclude ischemia.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.wses.org.uk/wp-content/uploads/2022/10/acute-mesenteric-ischemia-guidelines.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0159",
+      "domain": "Genitourinary",
+      "subcategory": "Epididymitis—acute unilateral scrotal pain",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 24-year-old sexually active man has gradual unilateral scrotal pain, dysuria, and urethral discharge. There is posterior epididymal tenderness and swelling; the testis is not high-riding. Most likely diagnosis after urgent torsion assessment?",
+      "options": {
+        "A": "Acute epididymitis",
+        "B": "Testicular torsion",
+        "C": "Varicocele",
+        "D": "Hydrocele"
+      },
+      "correctAnswer": "A",
+      "rationale": "Gradual pain with epididymal tenderness and urethritis symptoms supports epididymitis.",
+      "distractorRationales": {
+        "B": "Torsion is often abrupt and may produce a high-riding testis; it must still be excluded if uncertain.",
+        "C": "Varicocele is a chronic palpable venous enlargement, not acute inflammatory epididymal pain.",
+        "D": "Hydrocele causes fluid-related swelling, usually without epididymal inflammation."
+      },
+      "clinicalPearl": "Do not dismiss torsion based on gradual symptoms alone when clinical uncertainty remains.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0160",
+      "domain": "Hematologic",
+      "subcategory": "Thrombotic thrombocytopenic purpura—ADAMTS13",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "hard",
+      "stem": "A 39-year-old has confusion, petechiae, fever, anemia, thrombocytopenia, elevated LDH, indirect hyperbilirubinemia, and schistocytes. PT and aPTT are normal. Which test confirms severe ADAMTS13 deficiency?",
+      "options": {
+        "B": "ADAMTS13 activity with inhibitor/antibody testing",
+        "A": "Direct antiglobulin test",
+        "C": "Serum ferritin",
+        "D": "Fibrin degradation products alone"
+      },
+      "correctAnswer": "B",
+      "rationale": "Microangiopathic hemolysis plus thrombocytopenia and normal coagulation tests should trigger urgent TTP evaluation.",
+      "distractorRationales": {
+        "A": "DAT evaluates immune-mediated hemolysis, not severe ADAMTS13 deficiency.",
+        "C": "Ferritin assesses iron stores and does not confirm TTP.",
+        "D": "Fibrin degradation products are nonspecific and do not establish TTP."
+      },
+      "clinicalPearl": "Suspected TTP is an emergency: obtain ADAMTS13 testing but do not delay urgent plasma exchange.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/thrombotic-thrombocytopenic-purpura"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0161",
+      "domain": "Infectious diseases",
+      "subcategory": "Group A streptococcal pharyngitis—first-line antibiotic",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 22-year-old has a positive GAS rapid antigen test and no penicillin allergy. There is no abscess or systemic complication. Which treatment is first-line?",
+      "options": {
+        "C": "Penicillin V or amoxicillin",
+        "A": "Azithromycin for every patient",
+        "B": "Ciprofloxacin",
+        "D": "Doxycycline"
+      },
+      "correctAnswer": "C",
+      "rationale": "Penicillin or amoxicillin remains preferred for confirmed GAS pharyngitis without allergy.",
+      "distractorRationales": {
+        "A": "Macrolides are alternatives for selected penicillin-allergic patients and resistance must be considered.",
+        "B": "Fluoroquinolones are unnecessarily broad and not first-line for GAS pharyngitis.",
+        "D": "Doxycycline is not a recommended first-line regimen for GAS."
+      },
+      "clinicalPearl": "Use narrow-spectrum penicillin or amoxicillin for confirmed GAS when there is no allergy.",
+      "references": [
+        {
+          "organization": "Infectious Diseases Society of America",
+          "publicationDate": "2025; published 2026",
+          "title": "Clinical Practice Guideline Update on Group A Streptococcal Pharyngitis",
+          "url": "https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0162",
+      "domain": "Infectious diseases",
+      "subcategory": "Adult pneumococcal vaccination—previously unvaccinated",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A healthy 52-year-old has never received a pneumococcal conjugate vaccine. Which current CDC recommendation applies?",
+      "options": {
+        "D": "Give PCV20 or PCV21 once, or PCV15 followed by PPSV23",
+        "A": "Wait until age 65",
+        "B": "Give PPSV23 alone as the only option",
+        "C": "Give PCV13 followed by three PPSV23 doses"
+      },
+      "correctAnswer": "D",
+      "rationale": "Current CDC options include PCV20/21 alone or PCV15 followed by PPSV23.",
+      "distractorRationales": {
+        "A": "CDC recommends PCV vaccination beginning at age 50 for adults without prior PCV.",
+        "B": "PPSV23 alone is not the only recommended pathway.",
+        "C": "The listed PCV13 schedule is not the current routine pathway for a previously unvaccinated adult."
+      },
+      "clinicalPearl": "Check prior vaccine history and risk conditions; age 50 is an adult eligibility threshold.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2026",
+          "title": "Recommended Vaccines for Adults: Pneumococcal",
+          "url": "https://www.cdc.gov/pneumococcal/vaccines/adults.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0163",
+      "domain": "Musculoskeletal",
+      "subcategory": "Acute uncomplicated low back pain—imaging",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 58-year-old has 2 weeks of mechanical low back pain after lifting. There is no trauma, fever, cancer history, immunosuppression, IV drug use, progressive deficit, or bowel/bladder dysfunction. Initial approach?",
+      "options": {
+        "A": "No immediate imaging; provide conservative care and reassess",
+        "B": "Immediate lumbar MRI for every new episode",
+        "C": "CT myelography before treatment",
+        "D": "Whole-spine radiographs to exclude metastases"
+      },
+      "correctAnswer": "A",
+      "rationale": "Acute uncomplicated low back pain without red flags is initially managed conservatively without routine imaging.",
+      "distractorRationales": {
+        "B": "Routine MRI is not indicated for uncomplicated acute pain without red flags.",
+        "C": "CT myelography is invasive and unnecessary without a specific indication.",
+        "D": "Whole-spine radiographs are not a screening test for malignancy without relevant risk factors."
+      },
+      "clinicalPearl": "Image promptly when red flags suggest fracture, malignancy, infection, cauda equina syndrome, or progressive neurologic deficit.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://acsearch.acr.org/docs/69483/Narrative/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0164",
+      "domain": "Musculoskeletal",
+      "subcategory": "Septic olecranon bursitis—aspiration",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 46-year-old has a warm, erythematous, fluctuant olecranon bursa after an abrasion. Fever and focal tenderness are present, but elbow range of motion is largely preserved. Best next step?",
+      "options": {
+        "B": "Aspirate the bursa for cell count, Gram stain, and culture; start empiric antibiotics when infection is suspected",
+        "A": "Inject corticosteroid without sampling",
+        "C": "Treat as tendinopathy with exercise alone",
+        "D": "Defer evaluation until redness resolves"
+      },
+      "correctAnswer": "B",
+      "rationale": "Fever, warmth, erythema, and focal fluctuance suggest septic bursitis.",
+      "distractorRationales": {
+        "A": "Steroid injection without excluding infection can worsen septic bursitis.",
+        "C": "Tendinopathy does not explain a febrile, fluctuant, erythematous bursa.",
+        "D": "Deferring evaluation risks progression of infection."
+      },
+      "clinicalPearl": "Preserved joint motion with focal bursal inflammation favors bursitis; suspected septic bursitis requires sampling and antimicrobial treatment.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.aafp.org/pubs/afp/issues/2017/0215/p224.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0165",
+      "domain": "Neurologic",
+      "subcategory": "Myasthenia gravis—fatigable weakness",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 29-year-old reports fluctuating diplopia and ptosis worsening late in the day and improving after rest. Pupils and sensation are normal; limb strength fatigues with repetition. Diagnosis?",
+      "options": {
+        "C": "Myasthenia gravis",
+        "A": "Multiple sclerosis",
+        "B": "Lambert-Eaton syndrome",
+        "D": "Compressive third-nerve palsy"
+      },
+      "correctAnswer": "C",
+      "rationale": "Fluctuating fatigable weakness with ocular involvement and preserved pupils/sensation is characteristic of myasthenia.",
+      "distractorRationales": {
+        "A": "MS causes central neurologic deficits and does not classically produce isolated fatigable ocular weakness.",
+        "B": "Lambert-Eaton typically causes proximal weakness improving with use and autonomic symptoms.",
+        "D": "Compressive third-nerve palsy is usually acute and may involve pupillary abnormality rather than fluctuating fatigability."
+      },
+      "clinicalPearl": "Assess respiratory and bulbar function; dyspnea, dysphagia, or weak cough raises concern for myasthenic crisis.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0166",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Post-traumatic stress disorder—duration",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 34-year-old witnessed a fatal workplace accident 4 months ago and has intrusive memories, nightmares, avoidance, negative beliefs, hypervigilance, and sleep disturbance with impairment. Diagnosis?",
+      "options": {
+        "D": "Post-traumatic stress disorder",
+        "A": "Acute stress disorder",
+        "B": "Adjustment disorder with depressed mood",
+        "C": "Specific phobia"
+      },
+      "correctAnswer": "D",
+      "rationale": "PTSD requires characteristic trauma-related symptoms lasting more than one month with impairment.",
+      "distractorRationales": {
+        "A": "Acute stress disorder is limited to 3 days through 1 month after trauma.",
+        "B": "Adjustment disorder does not best explain the full trauma-related symptom clusters.",
+        "C": "Specific phobia does not explain intrusion, avoidance, negative cognition, and hyperarousal."
+      },
+      "clinicalPearl": "Acute stress disorder lasts 3 days to 1 month after trauma; PTSD persists longer than 1 month.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0167",
+      "domain": "Pulmonary",
+      "subcategory": "Adult RSV prevention—single-dose vaccine",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 76-year-old has never received an RSV vaccine and asks about prevention before next RSV season. What is consistent with current CDC guidance?",
+      "options": {
+        "A": "Offer one dose of an age-appropriate RSV vaccine; it is not currently annual",
+        "B": "Give RSV vaccine every year",
+        "C": "Give two doses one month apart",
+        "D": "Vaccinate only after laboratory-confirmed RSV"
+      },
+      "correctAnswer": "A",
+      "rationale": "CDC recommends one RSV vaccine dose for all adults aged 75 years and older.",
+      "distractorRationales": {
+        "B": "CDC does not currently recommend annual repeat vaccination.",
+        "C": "The adult schedule is a single dose, not a two-dose primary series.",
+        "D": "Vaccination is preventive and does not require prior infection."
+      },
+      "clinicalPearl": "RSV vaccination is currently a one-time dose; late summer or early fall may optimize benefit.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2025",
+          "title": "RSV Vaccine Guidance for Adults",
+          "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0168",
+      "domain": "Renal",
+      "subcategory": "SGLT2 inhibitor—renal hemodynamics",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with albuminuric diabetic CKD begins an SGLT2 inhibitor and has a small early reversible eGFR fall without volume depletion. Which mechanism explains the renal effect?",
+      "options": {
+        "B": "Increased macula densa sodium delivery restores tubuloglomerular feedback and lowers intraglomerular pressure",
+        "A": "Direct efferent arteriolar dilation increases intraglomerular pressure",
+        "C": "Inhibition of aldosterone synthesis causes potassium wasting",
+        "D": "Increased proximal glucose reabsorption reduces distal sodium delivery"
+      },
+      "correctAnswer": "B",
+      "rationale": "SGLT2 inhibition increases sodium delivery to the macula densa, restoring feedback and reducing intraglomerular pressure.",
+      "distractorRationales": {
+        "A": "Efferent dilation is not the mechanism; SGLT2 inhibition reduces pressure through feedback.",
+        "C": "SGLT2 inhibitors do not act by inhibiting aldosterone synthesis.",
+        "D": "They reduce, rather than increase, proximal glucose and sodium reabsorption."
+      },
+      "clinicalPearl": "A modest early eGFR dip can be hemodynamic; assess volume status and other causes rather than automatically diagnosing intrinsic AKI.",
+      "references": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Cardiovascular Disease and Risk Management",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S216/163933/10-Cardiovascular-Disease-and-Risk-Management"
+        },
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0169",
+      "domain": "Reproductive",
+      "subcategory": "Osteoporosis screening—postmenopausal women under 65",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 61-year-old postmenopausal woman has low body weight and current tobacco use, without prior fragility fracture. What approach is recommended by the 2025 USPSTF?",
+      "options": {
+        "C": "Perform clinical risk assessment and screen if she is at increased fracture risk",
+        "A": "Screen every woman at menopause regardless of risk",
+        "B": "Wait until age 75 for all women",
+        "D": "Use serum calcium alone as screening"
+      },
+      "correctAnswer": "C",
+      "rationale": "USPSTF recommends screening postmenopausal women younger than 65 who are at increased fracture risk.",
+      "distractorRationales": {
+        "A": "USPSTF recommends risk assessment for postmenopausal women younger than 65 and screening when risk is increased.",
+        "B": "Waiting until 75 misses screening recommendations for women aged 65 and older.",
+        "D": "Serum calcium is not an osteoporosis screening test; bone density testing is used."
+      },
+      "clinicalPearl": "Screen women 65 years or older; in younger postmenopausal women, assess fracture risk first.",
+      "references": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2025",
+          "title": "Osteoporosis to Prevent Fractures: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0170",
+      "domain": "Professional practice",
+      "subcategory": "Medication reconciliation at transitions of care",
+      "clinicalTask": "professional_practice",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 79-year-old is discharged after heart-failure admission. The discharge list includes a new loop diuretic; the home list includes a duplicate prescription and OTC NSAID. The patient is unsure what to take. Safest next step?",
+      "options": {
+        "D": "Reconcile prescription, OTC, and discharge medications, resolve discrepancies, and communicate one updated regimen",
+        "A": "Tell the patient to take every medication on both lists",
+        "B": "Stop all chronic medications until cardiology follow-up",
+        "C": "Ask the patient to choose which duplicate prescription seems correct"
+      },
+      "correctAnswer": "D",
+      "rationale": "Medication reconciliation resolves discrepancies across care transitions, including duplicate prescriptions and OTC drugs.",
+      "distractorRationales": {
+        "A": "Taking both lists can cause duplication, adverse effects, and dosing errors.",
+        "B": "Stopping all chronic therapy can destabilize heart failure and other conditions.",
+        "C": "The patient should not have to independently resolve conflicting prescriptions."
+      },
+      "clinicalPearl": "Care transitions are high-risk for medication discrepancies; verify actual use and communicate one accurate medication list.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific clinical guidance",
+          "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/index.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ]
+}

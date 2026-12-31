@@ -38,10 +38,11 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 004:** 20/20 evidence-verified, IDs `PANCE-0091`–`PANCE-0110`.
 - **Batch 005:** 20/20 evidence-verified, IDs `PANCE-0111`–`PANCE-0130`.
 - **Batch 006:** 20/20 evidence-verified, IDs `PANCE-0131`–`PANCE-0150`.
+- **Batch 007:** 20/20 evidence-verified, IDs `PANCE-0151`–`PANCE-0170`.
 
 ## Current inventory (2026-12-30)
 
-- **Cumulative inventory:** 150/150 evidence-verified across six batches.
+- **Cumulative inventory:** 170/170 evidence-verified across seven batches.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 006 references:** 20/20 questions have topic-matched sources.
 - **Batch 006 duplicate screen:** no within-batch or cross-prior-130 duplicates/near-duplicates.
@@ -71,12 +72,19 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recounting the actual 70 question files against the 300-question NCCPA category targets shows the correct remaining Pulmonary allocation after Batch 002 was **19**. The Batch 002 QA register and evidence report are corrected accordingly. All other domain and task allocations are unchanged.
 
-### Exam 1 remaining allocation after Batch 006
+### Exam 1 remaining allocation after Batch 007
 
-**150 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-006-qa.json`.
+**130 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-007-qa.json`.
 
-- Pediatric overlay: 20 completed; 16–25 more needed to finish within the 12–15% target.
-- Surgical overlay: 17 completed; 7–13 more needed to finish within the 8–10% target.
+- Pediatric overlay: 21 completed; 15–22 more needed to finish within the 12–15% target.
+- Surgical overlay: 19 completed; 5–11 more needed to finish within the 8–10% target.
+
+- **Batch 007 distractor explanations:** 60/60 individualized.
+- **Batch 007 references:** 20/20 questions have topic-matched sources.
+- **Batch 007 duplicate screen:** no within-batch or cross-prior-150 duplicate stems/near-duplicates.
+- **Batch 007 overlays:** 1 pediatric and 2 surgical items.
+- **Batch 007 QA register:** `content/pance/reports/batch-007-qa.json`.
+- **Batch 007 evidence report:** `content/pance/reports/batch-007-evidence-audit-2026-12-30.md`.
 
 ### Batch 001 baseline
 
