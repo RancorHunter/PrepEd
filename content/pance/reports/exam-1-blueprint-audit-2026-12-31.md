@@ -73,7 +73,7 @@ A lexical similarity triage across all 300 question stems and subcategories iden
 - `PANCE-0152`: replaced a repeated PAD claudication history with focused heart-failure symptom history.
 - `PANCE-0154`: replaced a second scabies diagnosis with erythema multiforme.
 - `PANCE-0159`: replaced a second epididymitis decision with acute pyelonephritis diagnosis.
-- `PANCE-0165`: replaced a second myasthenia gravis diagnosis with subarachnoid hemorrhage recognition.
+- `PANCE-0165`: replaced a repeated myasthenia gravis diagnosis with Guillain-Barré syndrome; a subsequent duplicate pass replaced an interim subarachnoid-hemorrhage version with this final item.
 - `PANCE-0168`: replaced repeated SGLT2 renal-hemodynamics physiology with proximal tubular glucose transport.
 - `PANCE-0182`: replaced a second COPD-exacerbation medication question with acute severe asthma treatment.
 - `PANCE-0213`: replaced a second primary-hyperparathyroidism laboratory diagnosis with pheochromocytoma biochemical testing.
@@ -107,11 +107,11 @@ The replacements retain the original 300-item inventory and all domain/task tota
 - `PANCE-0243`: updated to the 2021 third-edition idiopathic normal-pressure hydrocephalus guideline.
 - `PANCE-0245`: updated to CDC adult pneumococcal vaccine recommendations updated February 2026.
 - `PANCE-0270`: updated to HHS OCR guidance on family disclosures; the stem now explicitly states the patient has refused disclosure.
-- These corrections improve source specificity and support the tested claims. The affected replacement items are marked `evidence_based_verified` after author-level claim, answer-key, rationale, distractor, and source matching review; they remain `not_independently_reviewed`.
+- These corrections improve source specificity and support the tested claims. The affected replacement items are marked `evidence_based_verified` after author-level claim, answer-key, rationale, distractor, source matching, and source-currency review; they remain `not_independently_reviewed`.
 
 ## Conclusion and limitations
 
-Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 20 duplicate corrections preserved the exact domain and clinical-task allocations.
+Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 25 replacement operations (affecting 24 unique question IDs) preserved the exact domain and clinical-task allocations.
 
-The 13 answer-key corrections were checked against the question stems, options, and supplied clinical rationale; they have not undergone independent clinician review. This is a distribution, structural, and targeted duplicate-correction audit, not a completed clinical-content verification. The 20 replacement items remain `complete_draft` pending source-by-source verification. Remaining high-overlap clusters require manual semantic adjudication, and every clinical claim/reference still requires current-evidence review. No item has received independent clinician review. Those checks remain separate acceptance requirements before release.
+The 13 answer-key corrections were checked against the question stems, options, and supplied clinical rationale; they have not undergone independent clinician review. This is a distribution, structural, and targeted duplicate-correction audit, not a completed clinical-content verification. The 25 replacement operations (24 unique IDs) have completed author-level answer, rationale, distractor, topic-matched reference, and source-currency review and are marked `evidence_based_verified`; all remain `not_independently_reviewed`. Remaining high-overlap clusters require manual semantic adjudication, and every clinical claim/reference still requires current-evidence review. No item has received independent clinician review. Those checks remain separate acceptance requirements before release.
 
