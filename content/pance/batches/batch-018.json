@@ -632,31 +632,31 @@
   {
     "id": "PANCE-0379",
     "domain": "Professional Practice",
-    "subcategory": "Informed refusal—decision-making capacity",
+    "subcategory": "Medical record integrity—accurate late entry",
     "clinicalTask": "professional_practice",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 70-year-old with a suspected bowel obstruction declines recommended surgery. The patient accurately explains the diagnosis, risks of refusing, alternatives, and likely consequences, and consistently communicates the same choice. There is no delirium or intoxication. What should the clinician do?",
+    "stem": "A clinician realizes that an assessment performed earlier in the day was not entered in the electronic health record. The record is still open for documentation. What is the most appropriate way to correct the omission?",
     "options": {
-      "A": "Proceed with surgery because clinicians may disregard refusal when they disagree",
-      "B": "Document noncompliance and terminate the clinical relationship immediately",
-      "C": "Assess and document capacity, explain and document the material risks and alternatives, address reversible barriers, and respect the informed refusal",
-      "D": "Ask the patient's adult child to override the refusal regardless of capacity"
+      "A": "Enter the note with the earlier time so the record appears complete",
+      "B": "Make a clearly identified late entry using the current date and time, state when the care occurred, and document only accurate contemporaneous facts",
+      "C": "Delete the encounter and recreate it under another clinician's account",
+      "D": "Ask a colleague to sign the note because the original clinician forgot to document"
     },
-    "correctAnswer": "C",
-    "rationale": "A capable adult may refuse recommended treatment. Capacity is decision-specific and includes understanding, appreciation, reasoning, and communicating a choice; clinicians should explain risks and alternatives, document the discussion, and respect the refusal absent a legal exception.",
+    "correctAnswer": "B",
+    "rationale": "A late entry should be clearly identified as such and entered with the actual current date and time. It should state the date/time of the care being documented, identify the author, and contain accurate information based on the clinician's recollection and available contemporaneous records. The original record must not be backdated, falsified, or altered to conceal the omission.",
     "distractorRationales": {
-      "A": "A: A clinician's disagreement does not override a capable adult's informed refusal; proceeding without consent would violate patient autonomy except under a narrowly applicable legal emergency exception.",
-      "B": "B: Labeling the patient noncompliant and terminating care fails to assess capacity, address concerns, and communicate risks; it may also constitute abandonment without appropriate transition arrangements.",
-      "D": "D: An adult family member cannot override the decision of a patient who has decision-making capacity; surrogate authority applies when the patient lacks capacity under applicable law."
+      "A": "Backdating misrepresents when the documentation was created and compromises record integrity.",
+      "C": "Deleting and recreating an encounter or using another clinician's account creates an inaccurate audit trail and inappropriate attribution.",
+      "D": "A clinician must not ask another person to authenticate care they did not provide; the responsible clinician should make an appropriately identified late entry."
     },
-    "clinicalPearl": "A capable adult may refuse recommended treatment.",
+    "clinicalPearl": "Never backdate or falsify a medical record; identify late entries and preserve the audit trail.",
     "references": [
       {
-        "organization": "American Medical Association",
-        "publicationDate": "2024",
-        "title": "Informed Consent: Code of Medical Ethics Opinion 2.1.1",
-        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        "organization": "American Academy of PAs",
+        "publicationDate": "2024–2025",
+        "title": "Guidelines for Ethical Conduct for the PA Profession",
+        "url": "https://www.aapa.org/download/80863/"
       }
     ],
     "pediatric": false,
