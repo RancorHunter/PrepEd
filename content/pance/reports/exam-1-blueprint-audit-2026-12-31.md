@@ -90,7 +90,15 @@ A lexical similarity triage across all 300 question stems and subcategories iden
 - `PANCE-0256`: replaced a second acute pancreatitis diagnosis with acute diverticulitis.
 - `PANCE-0270`: replaced a second medication-error disclosure question with HIPAA confidentiality and family-record requests.
 
-The replacements retain the original 300-item inventory and all domain/task totals. The 20 replacement items have completed author-level answer/rationale/distractor and topic-matched source verification and are marked `evidence_based_verified`; all remain `not_independently_reviewed`. A separate source-currency audit and manual adjudication of remaining high-overlap pairs are still required. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
+The replacements retain the original 300-item inventory and all domain/task totals. The 25 replacement items have completed author-level answer/rationale/distractor and topic-matched source verification and are marked `evidence_based_verified`; all remain `not_independently_reviewed`. A separate source-currency audit and manual adjudication of remaining high-overlap pairs are still required. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
+
+### Additional duplicate corrections — 2026-12-31
+- `PANCE-0165`: replaced a repeated subarachnoid hemorrhage diagnosis with Guillain-Barré syndrome.
+- `PANCE-0166`: replaced a repeated PTSD diagnosis with schizophrenia and duration-based diagnostic criteria.
+- `PANCE-0223`: replaced a repeated delirium diagnosis with brief psychotic disorder.
+- `PANCE-0244`: replaced a repeated PTSD history/diagnosis item with alcohol-withdrawal risk history.
+- `PANCE-0249`: replaced a near-duplicate decision-capacity assessment with professional boundaries when asked to treat a close family member.
+- These five replacements preserve the original domain and task classifications and retain the 300-question inventory. Their content and topic-matched sources received author-level verification; none is independently clinician-reviewed.
 
 ### Source corrections for replacement questions
 - `PANCE-0070`: corrected to AMA Opinion 1.2.8, *Gifts from Patients*.
