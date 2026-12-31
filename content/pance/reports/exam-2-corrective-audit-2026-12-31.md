@@ -37,6 +37,15 @@
 - All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, reference, and authoring/review status. All remain `not_independently_reviewed`.
 - The replacement batch was fetched back from GitHub and structurally rechecked. Full source-by-source claim verification and full-bank semantic duplicate review remain open.
 
+### Batch 023 full replacement — 2026-12-31
+- Replaced all 20 prior questions while preserving IDs `PANCE-0461`–`PANCE-0480` and the 300-question inventory.
+- New topics: pediatric epiglottitis, slipped capital femoral epiphysis, childhood absence epilepsy, bowel-obstruction history, acute cholecystitis, rabies exposure assessment, adjustment-disorder history, acute pericarditis history, thyroid negative-feedback physiology, erythema nodosum, orbital compartment syndrome, chronic rhinosinusitis history, aldosterone renal physiology, hereditary spherocytosis physiology, adult hepatitis B vaccination, HIPAA law-enforcement disclosure, COPD screening recommendation, type 2 diabetes screening, diabetic kidney disease monitoring, and meniscal-injury history.
+- Actual task distribution: history/examination 6; most-likely diagnosis 6; foundational science 3; health maintenance/prevention 4; professional practice 1.
+- Actual domains: EENT 3; musculoskeletal 2; neurologic 1; GI/Nutrition 2; infectious diseases 2; psychiatry/behavioral 1; cardiovascular 1; endocrine 2; dermatologic 1; renal 2; hematologic 1; professional practice 1; pulmonary 1.
+- Pediatric overlay: 3; surgical overlay: 4. Answer keys balanced A=5, B=5, C=5, D=5.
+- All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, and reference. All are marked `complete_draft` pending claim-level source verification and `not_independently_reviewed`.
+- The file was fetched back from GitHub and structurally rechecked.
+
 ### Targeted semantic-duplicate corrections and answer-key balance — 2026-12-31
 - A full-inventory lexical similarity pass across all 300 current Exam 2 records flagged repeated or near-repeated clinical decisions. It was used as a triage tool, not treated as a definitive semantic audit.
 - Replaced the flagged items with distinct decisions: `PANCE-0491` (somatic symptom disorder), `PANCE-0494` (vasopressin/AQP2 renal physiology), `PANCE-0499` (trigeminal neuralgia diagnosis), `PANCE-0501` (social anxiety history), `PANCE-0502` (hidradenitis suppurativa), `PANCE-0507` (asymptomatic carotid screening recommendation), `PANCE-0508` (screening ECG recommendation), `PANCE-0509` (bullous pemphigoid), `PANCE-0525` (anterior uveitis), `PANCE-0526` (testicular germ-cell tumor), `PANCE-0529` (inflammatory myopathy history), `PANCE-0533` (oxygen-hemoglobin dissociation curve), and `PANCE-0540` (mandatory reporting of suspected child abuse).
