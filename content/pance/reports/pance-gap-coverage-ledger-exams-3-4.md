@@ -82,3 +82,29 @@ The following topics remain **Not yet covered** in the Exam 3–4 production led
 Future batches should deliberately select from the remaining list, prioritizing hematologic malignancy/coagulopathy, systemic autoimmune disease, obstetric emergencies, pediatric GI/orthopedics, neurodegenerative/demyelinating disease, occupational/pulmonary disease, renal pathology, and ophthalmic emergencies. Mark a topic **Assigned** only when it is reserved to a specific upcoming batch. Never mark it Written before the question is saved.
 
 Batch 030 is a 20-question draft batch. Its structural QA register is `content/pance/reports/batch-030-qa.json`. The end-of-project comprehensive source audit, semantic duplicate screening, and final validation remain deferred until both Exams 3 and 4 are complete.
+
+
+## Written in Exam 3 Batch 032
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Constrictive pericarditis | Written | PANCE-0641 |
+| Acute myocarditis—diagnostic characterization | Written | PANCE-0642 |
+| Sarcoidosis | Written | PANCE-0643 |
+| Primary spontaneous pneumothorax—stable patient | Written | PANCE-0644 |
+| Celiac disease—initial serology | Written | PANCE-0645 |
+| Acute severe ulcerative colitis | Written | PANCE-0646 |
+| SIADH | Written | PANCE-0647 |
+| Pheochromocytoma preoperative blockade sequence | Written | PANCE-0648 |
+| Rapidly progressive glomerulonephritis | Written | PANCE-0649 |
+| ADPKD extrarenal association | Written | PANCE-0650 |
+| Dementia with Lewy bodies | Written | PANCE-0651 |
+| Trigeminal neuralgia | Written | PANCE-0652 |
+| Pediatric acute hematogenous osteomyelitis | Written | PANCE-0653 |
+| Atypical hemolytic uremic syndrome | Written | PANCE-0654 |
+| Disseminated intravascular coagulation | Written | PANCE-0655 |
+| HELLP syndrome | Written | PANCE-0656 |
+| Kawasaki disease | Written | PANCE-0657 |
+| Wet age-related macular degeneration | Written | PANCE-0658 |
+| Bipolar I disorder—acute mania | Written | PANCE-0659 |
+| Negative likelihood ratio—post-test odds | Written | PANCE-0660 |
