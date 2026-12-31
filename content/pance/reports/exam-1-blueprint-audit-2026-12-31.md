@@ -115,6 +115,16 @@ The replacements retain the original 300-item inventory and all domain/task tota
 - `PANCE-0110`: corrected the medical-error disclosure citation to AMA Code of Medical Ethics Opinion 8.6, *Promoting Patient Safety*.
 - `PANCE-0150`: replaced a generic elder-abuse page with AAFP 2022 clinician guidance and HHS 2024 reporting guidance; state-specific mandatory-reporting requirements remain explicit.
 
+### Additional source-currentness corrections — Batches 008–014
+- `PANCE-0177`: updated sickle-cell diagnosis to current NCBI GeneReviews hemoglobin-assay guidance.
+- `PANCE-0194`: replaced the 2017 pregnancy-thyroid citation with the 2026 ATA guideline.
+- `PANCE-0206`: replaced the 2016 alpha-1 antitrypsin source with the 2025 Canadian Thoracic Society guideline.
+- `PANCE-0224`: clarified that NICE delirium recommendations were amended in 2023.
+- `PANCE-0257`: updated portal-hypertension physiology to the 2025 AASLD noninvasive liver disease assessment guideline.
+- `PANCE-0294`: added the current AAP SBIRT resource alongside the 2016 clinical report.
+- `PANCE-0300`: updated the PA ethics reference to the AAPA 2024–2025 Guidelines for Ethical Conduct.
+- Completed date/access-date, organization, title, and URL metadata for `PANCE-0183`, `0184`, `0193`, `0209`, `0218`, `0220`, `0230`, `0248`, `0250`, `0269`, `0280`, `0289`, `0290`, `0291`, and `0297`.
+
 ## Conclusion and limitations
 
 Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 25 replacement operations (affecting 24 unique question IDs) preserved the exact domain and clinical-task allocations.
