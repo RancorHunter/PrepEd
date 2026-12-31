@@ -18,3 +18,8 @@ AAP febrile infant guideline (2021); AAP AOM guideline (2013); AAP ADHD guidelin
 
 ## Caveats
 The febrile-infant pathway applies only to well-appearing term infants without exclusion criteria. PrEP renal criteria are formulation-specific. Intra-articular steroid for gout requires reasonable exclusion of septic arthritis. Early cholecystectomy applies to suitable operative candidates where expertise is available. Sinusitis diagnosis and antibiotic decision-making are distinct; watchful waiting may be appropriate in uncomplicated cases with reliable follow-up. Evidence review is author-level, not independent clinician review. No full-bank semantic duplicate scan is claimed.
+
+
+## Final evidence/source-currency addendum — 2026-12-31
+
+This addendum supersedes any earlier draft-status, pending-verification, or cumulative-overlay statement in this file. The current branch contains 20/20 questions in this batch marked `evidence_based_verified`; all 20 have current, topic-matched source references following the source-currency review. Structural verification passed for all 20: four options, valid answer key, three individualized distractor rationales, reference, and clinical pearl. Current cumulative Exam 2 overlays after this batch are pediatric 32/300 and surgical 23/300. Every question remains `not_independently_reviewed`. The manual cross-exam duplicate-cluster adjudication is documented in `cross-exam-duplicate-audit-2026-12-31.md`. This author-level audit does not claim independent clinician review or release approval.
