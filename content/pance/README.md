@@ -78,7 +78,7 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 **90 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-009-qa.json`.
 
-- Pediatric overlay: 21 completed; 15–22 more needed to finish within the 12–15% target.
+- Pediatric overlay: 21 completed; 15–24 more needed to finish within the 12–15% target.
 - Surgical overlay: 20 completed; 4–10 more needed to finish within the 8–10% target.
 
 - **Batch 009 distractor explanations:** 60/60 individualized.
