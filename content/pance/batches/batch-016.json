@@ -247,31 +247,37 @@
   {
     "id": "PANCE-0328",
     "domain": "Neurologic",
-    "subcategory": "Transient ischemic attack—diagnostic recognition and differentiation",
-    "clinicalTask": "most_likely_diagnosis",
+    "subcategory": "High-risk noncardioembolic transient ischemic attack—early antiplatelet treatment",
+    "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 68-year-old with atrial fibrillation develops sudden expressive aphasia and right-hand weakness that resolve completely after 12 minutes. There is no headache, seizure activity, or residual deficit. Which diagnosis best explains this transient focal neurologic episode?",
+    "stem": "A 68-year-old has a high-risk noncardioembolic transient ischemic attack with resolved aphasia and unilateral weakness. Noncontrast head CT shows no hemorrhage, and there is no indication for anticoagulation or contraindication to antiplatelet therapy. Which early treatment is appropriate?",
     "options": {
-      "A": "Focal seizure with postictal weakness",
-      "B": "Transient ischemic attack",
-      "C": "Migraine with typical visual aura",
-      "D": "Peripheral neuropathy"
+      "A": "Begin antiplatelet therapy promptly; consider short-course dual antiplatelet therapy when the patient meets guideline criteria",
+      "B": "Withhold all antithrombotic therapy because symptoms have resolved",
+      "C": "Give full-dose thrombolysis after symptoms have resolved",
+      "D": "Start long-term full-dose anticoagulation in every patient with TIA regardless of mechanism"
     },
-    "correctAnswer": "B",
-    "rationale": "Abrupt, negative focal neurologic symptoms in a vascular distribution that resolve completely are characteristic of a transient ischemic attack. Atrial fibrillation increases the likelihood of cerebral embolism. A TIA remains an urgent warning event and requires prompt evaluation even after symptoms resolve.",
+    "correctAnswer": "A",
+    "rationale": "After intracranial hemorrhage is excluded, early antiplatelet therapy is indicated for noncardioembolic TIA. In selected patients with high-risk TIA or minor ischemic stroke who present early and have acceptable bleeding risk, short-course aspirin plus clopidogrel is recommended, followed by single antiplatelet therapy. Long-term dual therapy is generally avoided because bleeding risk increases.",
     "distractorRationales": {
-      "A": "A focal seizure may cause postictal weakness, but no positive motor activity, altered awareness, or postictal state is described.",
-      "C": "Migraine aura more often has positive or spreading symptoms that evolve over minutes and commonly includes visual phenomena or headache.",
-      "D": "Peripheral neuropathy does not cause a sudden transient cortical deficit such as aphasia with unilateral hand weakness."
+      "B": "TIA is a warning event with substantial early stroke risk; resolution of symptoms is not a reason to withhold secondary prevention.",
+      "C": "Thrombolysis is not administered after a fully resolved TIA without a persisting disabling deficit.",
+      "D": "Anticoagulation is indicated for selected cardioembolic mechanisms such as atrial fibrillation, not for every TIA regardless of cause."
     },
-    "clinicalPearl": "Sudden focal negative neurologic symptoms that fully resolve suggest TIA; symptom resolution does not remove the need for urgent stroke evaluation.",
+    "clinicalPearl": "After excluding hemorrhage, start antiplatelet therapy for noncardioembolic TIA; reserve short-course dual therapy for eligible high-risk patients.",
     "references": [
       {
         "organization": "American Heart Association",
         "publicationDate": "2023",
         "title": "Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement",
         "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000418"
+      },
+      {
+        "organization": "American Heart Association/American Stroke Association",
+        "publicationDate": "2021",
+        "title": "Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375"
       }
     ],
     "pediatric": false,
