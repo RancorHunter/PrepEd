@@ -10,6 +10,9 @@
 
 ## Corrections completed
 
+### Batch 024 reference currency review — 2026-12-31
+- `PANCE-0490`: replaced the GINA 2025 citation with the official GINA 2026 Strategy Report. The reference was fetched and verified in the committed batch. The item's exact Track 1 treatment recommendation still requires claim-level verification against the 2026 report.
+
 ### Batch 025 reference currency review — 2026-12-31
 - `PANCE-0519`: replaced the 2013 Endocrine Society PCOS citation with the 2023 international evidence-based PCOS guideline.
 - `PANCE-0512`: made the source status explicit: the 2018 USPSTF statement remains the final USPSTF recommendation while its update is in progress; the 2024 USPSTF document is a draft, and HRSA's 2026 cervical-screening update has a 2027 plan-year effective date. These sources are separately labelled to avoid presenting draft/future guidance as the current USPSTF final statement.
