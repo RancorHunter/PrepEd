@@ -168,7 +168,7 @@ All work remains confined to `feat/pance-question-bank` and the separate PANCE c
 ### Exam 2 — Batch 016
 
 - Batch 016 contains 20/20 evidence-verified questions, IDs `PANCE-0321`–`PANCE-0340`.
-- Exam 2 cumulative pediatric overlay: 3/300 (1.00%); surgical overlay: 1/300 (0.33%). Remaining Exam 2 batches must bring both overlays into target range.
+- Exam 2 cumulative pediatric overlay: 3/300 (1.00%); surgical overlay: 2/300 (0.67%). Remaining Exam 2 batches must bring both overlays into target range.
 - All 60 distractor explanations are individualized; all 20 questions have topic-matched references.
 - QA register: `content/pance/reports/batch-016-qa.json`.
 - Evidence report: `content/pance/reports/batch-016-evidence-audit-2026-12-30.md`.
