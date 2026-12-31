@@ -1,0 +1,464 @@
+{
+  "batch": 3,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-003.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0071",
+    "PANCE-0090"
+  ],
+  "status": "evidence_based_verified",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 4,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 2,
+      "Professional practice": 1
+    },
+    "byTask": {
+      "history_taking_physical_examination": 4,
+      "diagnostic_laboratory_studies": 2,
+      "most_likely_diagnosis": 3,
+      "pharmaceutical_therapeutics": 4,
+      "clinical_intervention": 2,
+      "foundational_scientific_concepts": 2,
+      "health_maintenance_prevention": 2,
+      "professional_practice": 1
+    },
+    "answerPositions": {
+      "A": 4,
+      "B": 5,
+      "C": 5,
+      "D": 6
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true,
+    "all20HaveBlueprintTaskAndDomain": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesExistAndMatchQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "PASS"
+  },
+  "semanticDuplicateScreen": {
+    "method": "Manual comparison of clinical presentation, diagnosis or decision tested, task, and distractor structure against all 70 existing questions and within Batch 003.",
+    "result": "No duplicate or substantially similar item identified.",
+    "crossBatchComparedAgainst": 70,
+    "relatedButDistinct": [
+      [
+        "PANCE-0072",
+        "PANCE-0025",
+        "Endocarditis microbiologic workup versus meningococcal emergency treatment."
+      ],
+      [
+        "PANCE-0077",
+        "PANCE-0012",
+        "Acute cholecystitis inpatient care versus mild pancreatitis feeding strategy."
+      ],
+      [
+        "PANCE-0081",
+        "PANCE-0022",
+        "HIV postexposure prophylaxis versus influenza antiviral treatment."
+      ],
+      [
+        "PANCE-0085",
+        "PANCE-0066",
+        "COPD diagnostic threshold versus general obstructive/restrictive PFT interpretation."
+      ],
+      [
+        "PANCE-0087",
+        "PANCE-0045",
+        "Ovarian torsion versus testicular torsion: distinct anatomy and organ-preserving treatment."
+      ]
+    ]
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 2,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 4,
+      "diagnostic_laboratory_studies": 2,
+      "most_likely_diagnosis": 3,
+      "pharmaceutical_therapeutics": 4,
+      "clinical_intervention": 2,
+      "foundational_scientific_concepts": 2,
+      "health_maintenance_prevention": 2,
+      "professional_practice": 1
+    },
+    "pediatric": 4,
+    "surgical": 2
+  },
+  "items": [
+    {
+      "id": "PANCE-0071",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "subcategory": "Hypertrophic cardiomyopathy—risk-focused history and examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "A first-degree relative with premature sudden cardiac death is an important inherited-risk clue. Initial HCM assessment includes detailed cardiac and three-generation family history, physical examination, ECG, and echocardiography.",
+      "sources": [
+        {
+          "organization": "AHA/ACC",
+          "publicationDate": "2024",
+          "title": "Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.014"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0072",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "subcategory": "Suspected infective endocarditis—initial microbiologic evaluation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "In a stable patient with suspected infective endocarditis, obtain multiple blood-culture sets before antimicrobial therapy to maximize microbiologic yield and guide targeted treatment. Echocardiography is first-line imaging but does not replace cultures.",
+      "sources": [
+        {
+          "organization": "American Heart Association",
+          "publicationDate": "2025",
+          "title": "Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management",
+          "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001466"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0073",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "subcategory": "Cutaneous melanoma—clinical recognition",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Evolution, asymmetry, border irregularity, color variation, and an outlier lesion are concerning for melanoma. A changing atypical pigmented lesion requires prompt dermatologic assessment and diagnostic biopsy.",
+      "sources": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "2024",
+          "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
+          "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0074",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "subcategory": "Thyroid storm—sequence of pharmacologic treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "A thionamide (PTU or methimazole) is given before inorganic iodine. Giving iodine first can provide substrate for new thyroid hormone synthesis. Additional therapy includes beta blockade, glucocorticoids, supportive care, and treatment of the precipitant.",
+      "sources": [
+        {
+          "organization": "Endotext",
+          "publicationDate": "2025",
+          "title": "Thyroid Storm",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK278927/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0075",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Pediatric epiglottitis—immediate airway safety",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "This presentation suggests acute epiglottitis with impending upper-airway obstruction. Avoid agitation and unmonitored oropharyngeal examination; maintain the position of comfort and arrange controlled airway management, with antibiotics after airway stabilization.",
+      "sources": [
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2026",
+          "title": "Airways Obstruction: Pediatric Care Quick Reference",
+          "url": "https://publications.aap.org/pediatriccare/article-lookup/doi/10.1542/aap.ppcqr.396244"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0076",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "subcategory": "Crohn disease—recognition of characteristic pattern",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Crohn disease can affect any GI segment and is characterized by segmental inflammation, transmural disease, and complications such as strictures and fistulas. Clinical, endoscopic, histologic, and imaging findings are considered together.",
+      "sources": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2025",
+          "title": "ACG Guideline Highlights: Management of Crohn’s Disease in Adults",
+          "url": "https://gi.org/wp-content/uploads/2018/04/ACG_CrohnsHighight2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0077",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "subcategory": "Acute calculous cholecystitis—initial inpatient treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Acute cholecystitis requires supportive care including IV fluids and analgesia; empiric antibiotics are appropriate when infection is suspected, selected by severity and local resistance. Early surgical consultation is needed because cholecystectomy is definitive for most suitable patients.",
+      "sources": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "2022",
+          "title": "ACR Appropriateness Criteria: Right Upper Quadrant Pain",
+          "url": "https://acsearch.acr.org/docs/69474/Narrative"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0078",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "subcategory": "Acute epididymitis—history and physical examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Gradual unilateral scrotal pain with epididymal tenderness and urethritis symptoms supports epididymitis. Torsion remains urgent to consider, especially with abrupt severe pain, a high-riding testis, or absent cremasteric reflex.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2021; current online guidance",
+          "title": "STI Treatment Guidelines: Epididymitis",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0079",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "subcategory": "Sickle cell disease—hydroxyurea in a child with recurrent pain",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Hydroxyurea is disease-modifying therapy for children and adults with sickle cell anemia. It increases fetal hemoglobin and reduces painful crises and other complications; monitor blood counts and adherence.",
+      "sources": [
+        {
+          "organization": "National Heart, Lung, and Blood Institute",
+          "publicationDate": "2014",
+          "title": "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report",
+          "url": "https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0080",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "subcategory": "Early localized Lyme disease—clinical recognition",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "An expanding erythema migrans lesion with plausible exposure in an endemic area is sufficient for a clinical diagnosis of early localized Lyme disease. Early serology can be falsely negative, so treatment should not wait for acute antibody testing.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2026-03-27",
+          "title": "Clinical Treatment of Erythema Migrans Rash",
+          "url": "https://www.cdc.gov/lyme/hcp/clinical-care/erythema-migrans-rash.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0081",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "subcategory": "Nonoccupational HIV postexposure prophylaxis—timing and duration",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "For substantial-risk exposure within 72 hours, initiate nPEP as soon as possible, ideally within 24 hours, without delaying the first dose for pending laboratory results. The recommended course is 28 days, with baseline assessment and follow-up testing.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2025",
+          "title": "Antiretroviral Postexposure Prophylaxis: 2025 Recommendations",
+          "url": "https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0082",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "subcategory": "Rotator cuff tear—focused physical examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "A combination of targeted clinical tests improves diagnostic accuracy compared with a single maneuver. Empty-can/full-can, external-rotation resistance, and lag signs assess different cuff components; imaging is selected when needed to clarify diagnosis or guide management.",
+      "sources": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2025",
+          "title": "Management of Rotator Cuff Injuries: Clinical Practice Guideline",
+          "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/rotator-cuff/rotator-cuff-2025/rotator-cuff-cpg.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0083",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "subcategory": "Myasthenia gravis—initial antibody testing",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Acetylcholine-receptor antibody testing is a key initial serologic test for suspected myasthenia gravis. If negative despite a convincing presentation, additional antibodies (such as MuSK) and electrodiagnostic studies may be considered.",
+      "sources": [
+        {
+          "organization": "Myasthenia Gravis Foundation of America",
+          "publicationDate": "2025",
+          "title": "Diagnosing Myasthenia Gravis",
+          "url": "https://myasthenia.org/understanding-mg/diagnosing-mg/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0084",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Posttraumatic stress disorder—duration and symptom clusters",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "PTSD involves trauma-related intrusion, avoidance, negative cognition/mood, and arousal symptoms lasting more than 1 month and causing significant distress or impairment. The duration and clusters support PTSD.",
+      "sources": [
+        {
+          "organization": "U.S. Department of Veterans Affairs",
+          "publicationDate": "2026",
+          "title": "Clinician-Administered PTSD Scale for DSM-5",
+          "url": "https://www.ptsd.va.gov/professional/assessment/adult-int/caps.asp"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0085",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "subcategory": "COPD—spirometric diagnostic criterion",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "GOLD requires post-bronchodilator FEV1/FVC below 0.70 to establish COPD in the appropriate clinical context. Symptoms and exposure prompt testing, but spirometry confirms persistent airflow obstruction.",
+      "sources": [
+        {
+          "organization": "GOLD",
+          "publicationDate": "2027",
+          "title": "GOLD 2027 Pocket Guide",
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0086",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "subcategory": "IgA nephropathy—timing of gross hematuria",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "IgA nephropathy may cause visible hematuria during or within a day or two of an upper respiratory infection ('synpharyngitic' hematuria). Poststreptococcal GN more typically follows a latent interval.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2025",
+          "title": "Clinical Practice Guideline for IgA Nephropathy and IgA Vasculitis",
+          "url": "https://kdigo.org/guidelines/igA-nephropathy/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0087",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "subcategory": "Adolescent ovarian torsion—ovarian-preserving surgery",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Adnexal torsion is a surgical diagnosis. No clinical or imaging finding, including preserved Doppler flow, reliably excludes torsion. Timely laparoscopy and detorsion with preservation of the adnexa are recommended when possible.",
+      "sources": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2019",
+          "title": "Adnexal Torsion in Adolescents: Committee Opinion No. 783",
+          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0088",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "subcategory": "Gestational diabetes—routine screening window",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "For pregnant patients without known diabetes, routine screening generally occurs at 24–28 weeks. Earlier testing may be appropriate to identify previously unrecognized diabetes in selected at-risk patients but does not replace routine screening when indicated.",
+      "sources": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2018; current practice-bulletin topic",
+          "title": "Gestational Diabetes Mellitus",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/02/gestational-diabetes-mellitus"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0089",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "subcategory": "Lung cancer—eligibility for annual low-dose CT screening",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "USPSTF recommends annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. Screening is for asymptomatic patients and should include shared decision-making and cessation support.",
+      "sources": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2021",
+          "title": "Lung Cancer: Screening—Final Recommendation Statement",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0090",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "subcategory": "Confidentiality—serious and imminent threat exception",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "Confidentiality is core, but limited disclosure may be justified when there is a reasonable probability of serious harm to an identifiable person. Follow applicable law and policy, disclose only what is necessary, and notify the patient when feasible and safe.",
+      "sources": [
+        {
+          "organization": "American Medical Association",
+          "publicationDate": "Current online guidance",
+          "title": "Code of Medical Ethics: Confidentiality",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality"
+        }
+      ]
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}
