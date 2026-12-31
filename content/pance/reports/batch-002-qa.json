@@ -8,12 +8,12 @@
     "PANCE-0051",
     "PANCE-0070"
   ],
-  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
+  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 19,
-    "pendingEvidenceVerification": 1,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -67,19 +67,19 @@
     "all20HaveBlueprintTaskAndDomain": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": false,
-    "rationaleAndClinicalPearlCheckedForAll20": false,
-    "allThreeDistractorsCheckedForAll20": false,
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
     "referencesExistAndMatchQuestionClaimsForAll20": true,
     "sourceCurrencyReviewedForAll20": false,
-    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication.",
-    "referencesMatchedToQuestionClaimsForAll20": false,
+    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
+    "referencesMatchedToQuestionClaimsForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
-    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Some high-overlap pairs remain where clinical tasks differ; further manual adjudication is pending.",
     "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
@@ -487,7 +487,7 @@
     },
     {
       "id": "PANCE-0070",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Professional practice",
       "subcategory": "Informed refusal and decision-making capacity",
       "clinicalTask": "professional_practice",
