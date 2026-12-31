@@ -72,31 +72,31 @@
   {
     "id": "PANCE-0403",
     "domain": "Pulmonary",
-    "subcategory": "COPD exacerbation—antibiotic indication",
+    "subcategory": "Acute hypercapnic respiratory failure in COPD—noninvasive ventilation",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with COPD has increased dyspnea, sputum volume, and new purulent sputum; no infiltrate on radiograph. Appropriate treatment?",
+    "stem": "A 69-year-old with COPD is admitted with an acute exacerbation. After initial bronchodilators, controlled oxygen, and systemic corticosteroids, the patient remains alert and cooperative but has a respiratory rate of 30/min, accessory-muscle use, pH 7.28, and PaCO₂ 68 mm Hg. There is no immediate indication for intubation. Which respiratory support is most appropriate?",
     "options": {
-      "A": "Antibiotics are never indicated",
-      "B": "Bronchodilators, short-course systemic steroid, and antibiotics",
-      "C": "Indefinite oral prednisone",
-      "D": "Inhaled corticosteroid alone"
+      "A": "High-flow oxygen alone without ventilatory support",
+      "B": "Initiate noninvasive ventilation, such as bilevel positive airway pressure, and closely reassess clinical and blood-gas response",
+      "C": "Avoid positive-pressure support because hypercapnia is expected in COPD",
+      "D": "Proceed directly to long-term home oxygen without acute ventilatory support"
     },
     "correctAnswer": "B",
-    "rationale": "Increased dyspnea, sputum volume, and purulence support antibiotic treatment. Add short-acting bronchodilators and a short systemic steroid course as indicated.",
+    "rationale": "Acute COPD exacerbation with persistent hypercapnic respiratory acidosis and increased work of breathing is a standard indication for noninvasive ventilation when the patient can protect the airway and cooperate. Bilevel NIV reduces work of breathing, improves gas exchange, and lowers intubation risk. Monitor closely for failure or contraindications and escalate to invasive ventilation if deterioration occurs.",
     "distractorRationales": {
-      "A": "A: Antibiotics are indicated in selected exacerbations, especially with purulence plus increased dyspnea and volume.",
-      "C": "C: Chronic systemic glucocorticoids cause harm and are not maintenance therapy.",
-      "D": "D: Inhaled corticosteroid monotherapy is not acute rescue treatment and does not replace bronchodilation."
+      "A": "Oxygen alone does not correct ventilatory failure and can worsen carbon dioxide retention if administered without appropriate titration and ventilatory support.",
+      "C": "Hypercapnic respiratory acidosis with ongoing distress is an indication to consider NIV, not a reason to avoid it.",
+      "D": "Long-term oxygen assessment is separate from acute management and does not treat the current respiratory acidosis or work of breathing."
     },
-    "clinicalPearl": "Purulent sputum with increased dyspnea and volume supports antibiotics in COPD exacerbation.",
+    "clinicalPearl": "In an alert, cooperative patient with COPD exacerbation and acute hypercapnic respiratory acidosis, initiate NIV unless contraindicated and monitor for failure.",
     "references": [
       {
         "organization": "Global Initiative for Chronic Obstructive Lung Disease",
-        "publicationDate": "2026",
-        "title": "Global Strategy for the Prevention, Diagnosis and Management of COPD: 2026 Report",
-        "url": "https://goldcopd.org/2026-gold-report-and-%20pocket-guide/"
+        "publicationDate": "2027",
+        "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2027 Report",
+        "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf"
       }
     ],
     "pediatric": false,
