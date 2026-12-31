@@ -1,9 +1,54 @@
 # Batch 028 Evidence Audit — 2026-12-31
 
-20 questions, PANCE-0561–PANCE-0580, Exam 2. Author-level review; not independent clinician review.
+## Scope and actual inventory
 
-Sources reviewed: 0561 2026 ACC/AHA/ADA/ASN CKM guideline; 0562 2026 ACC HFpEF consensus; 0563 2023 ACC/AHA/ACCP/HRS AF guideline; 0564 2020 ACC/AHA valvular guideline; 0565 ATA Graves guidance; 0566 ADA Standards 2025; 0567 AUA/SUFU microhematuria guideline amended 2025; 0568 ACOG AUB guidance; 0569 USPSTF prostate screening 2018 (update in progress); 0570 AASLD PBC guidance; 0571 GOLD 2025; 0572 MGFA resources; 0573 EULAR SLE 2023; 0574 European LeukemiaNet PV recommendations; 0575 AAD AK guideline; 0576 IDSA SSTI guideline; 0577 AAFP pyelonephritis review; 0578 CDC STI guidelines; 0579 MDS essential tremor review; 0580 USPSTF colorectal screening 2021.
+- Exam 2, PANCE-0561–PANCE-0580 (20 questions).
+- The current batch contents are psychiatric diagnosis/history, suicide-risk assessment, neurologic diagnosis and localization, pulmonary history/diagnosis, dermatologic diagnosis, HIPAA access, impaired-colleague response, and cardiopulmonary physiology.
+- All 20 records currently carry `evidence_based_verified`. The previous report text describing an unrelated replacement set and `complete_draft` status was stale and is superseded by this audit.
 
-Structural audit: 20 sequential unique IDs, four options and one keyed answer each, 60 option-specific distractor explanations, rationale/pearl/reference each. Answer distribution A=5, B=5, C=5, D=5. Pediatric overlay 0; cumulative Exam 2 39/300 (13%), within target. Surgical overlay 0; cumulative 30/300 (10%), within target. Recent-batch comparison found no exact repeat; full-bank semantic screening and independent clinician review remain outstanding.
+## Item-level source review
 
-Currency: 2026 CKM/HFpEF sources are current. USPSTF prostate screening remains 2018 with update in progress. Several specialty sources predate 2025 and require final currency review. Content-only; no merge or deployment.
+| ID | Tested topic | Current reference basis |
+|---|---|---|
+| 0561 | Bulimia nervosa diagnosis | APA DSM-5-TR (2022) |
+| 0562 | Schizoaffective disorder longitudinal criteria | APA DSM-5-TR (2022) |
+| 0563 | Generalized anxiety disorder history | APA DSM-5-TR (2022) |
+| 0564 | Suicide-risk interview | NIMH Adult Outpatient Brief Suicide Safety Assessment Guide (2024) |
+| 0565 | Panic disorder history | APA DSM-5-TR (2022) |
+| 0566 | Myasthenia gravis diagnosis | International Consensus Guidance for MG (2020 update) |
+| 0567 | Multiple sclerosis diagnostic history | 2024 revisions of McDonald criteria (published 2025) and National MS Society diagnostic guidance (2025) |
+| 0568 | Migraine diagnosis | ICHD-3 (2018), current headache classification |
+| 0569 | Myasthenia gravis history | MGFA clinical signs and symptoms (2024) |
+| 0570 | Cerebellar localization | Merck Manual Professional (2024) |
+| 0571 | Asthma history | GINA 2026 |
+| 0572 | COPD diagnosis | GOLD 2026 |
+| 0573 | OSA history | AASM adult OSA diagnostic-testing guideline (2017), still the current AASM diagnostic-testing guideline |
+| 0574 | Pulmonary embolism diagnosis | 2026 AHA/ACC multisociety acute PE guideline |
+| 0575 | Pityriasis rosea diagnosis | AAD clinical guidance (2024) |
+| 0576 | HIPAA right of access | HHS OCR right-of-access FAQs and 2026 HIPAA final-rule materials |
+| 0577 | Impaired colleague / patient protection | AMA ethical guidance (2024) |
+| 0578 | Heart failure physiology | Merck Manual Professional (2024) |
+| 0579 | Ventilation/perfusion physiology | Merck Manual Professional (2024) |
+| 0580 | Myasthenia gravis physiology | NINDS (2024) |
+
+Older sources in this batch were retained where they remain the relevant current standard: DSM-5-TR, ICHD-3, the AASM 2017 diagnostic-testing guideline, and the 2020 international MG consensus guidance. They were not treated as superseded merely because of publication age.
+
+## Structural verification
+
+- 20/20 sequential unique IDs.
+- 20/20 have four options and a valid answer key.
+- 60/60 individualized distractor explanations.
+- 20/20 have rationale, clinical pearl, and reference.
+- Answer distribution: A=5, B=5, C=5, D=5.
+- All 20 have `evidence_based_verified` authoring status and `not_independently_reviewed` clinical-review status.
+
+## Exam 2 cumulative overlays after Batch 028
+
+- Pediatric: 37/300 (12.33%).
+- Surgical: 25/300 (8.33%).
+
+These cumulative values supersede the prior stale figures in this file and its QA register.
+
+## Limitations
+
+This is author-level source and content verification, not independent clinician review. No release approval, merge, or deployment is claimed.
