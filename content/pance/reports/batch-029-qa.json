@@ -17,16 +17,16 @@
   },
   "answerDistribution": {
     "A": 5,
-    "B": 6,
-    "C": 5,
+    "B": 5,
+    "C": 6,
     "D": 4
   },
   "overlays": {
     "pediatric": 2,
     "surgical": 0,
-    "exam2CumulativeAfterBatch029": {
+    "exam2CumulativeAfterBatch": {
       "pediatric": 41,
-      "surgical": 30
+      "surgical": 28
     },
     "targets": {
       "pediatric": "36–45/300",
@@ -37,5 +37,12 @@
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Compared with recent Batches 025–028; no exact repeated tested decision identified. Full-bank semantic duplicate screening remains outstanding.",
   "currencyNotes": "Current 2025 CDC, GINA, GOLD, AAO-HNSF and ADA guidance used where available; several stable recommendations cite older specialty guidance and remain flagged for final currency review.",
-  "completion": "Completes Exam 2 at 300/300 questions. Exam 3 begins with PANCE-0601."
+  "completion": "Completes Exam 2 at 300/300 questions. Exam 3 begins with PANCE-0601.",
+  "correctiveAudit": {
+    "duplicateRemediation": [
+      "PANCE-0591 replaced overlapping acute-asthma initial-treatment decision with spirometric diagnosis item",
+      "PANCE-0592 replaced repeated COPD steroid-duration decision with lung-cancer screening item"
+    ],
+    "sourceCurrency": "COPD guidance references refreshed to GOLD 2026; PANCE-0589 updated to 2026 PREVENT-ASCVD risk framework"
+  }
 }
