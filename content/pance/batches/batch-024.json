@@ -352,25 +352,25 @@
   {
     "id": "PANCE-0491",
     "domain": "Psychiatry/Behavioral",
-    "subcategory": "Obsessive-compulsive disorder—clinical diagnosis",
+    "subcategory": "Somatic symptom disorder—clinical diagnosis",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient reports recurrent unwanted contamination thoughts and washes hands for several hours daily to reduce anxiety. The behavior is distressing, interferes with work, and is recognized as excessive. Which diagnosis is most likely?",
+    "stem": "A 41-year-old has persistent abdominal discomfort for 9 months. Repeated evaluations have not identified a dangerous cause. The patient spends several hours daily researching the symptom, repeatedly seeks reassurance, and has marked health-related anxiety and functional impairment. Which diagnosis best fits this pattern?",
     "options": {
-      "A": "Obsessive-compulsive disorder",
-      "B": "Delusional disorder",
-      "C": "Generalized anxiety disorder",
-      "D": "Illness anxiety disorder"
+      "A": "Somatic symptom disorder",
+      "B": "Factitious disorder imposed on self",
+      "C": "Malingering",
+      "D": "Delusional disorder"
     },
     "correctAnswer": "A",
-    "rationale": "The combination of intrusive unwanted obsessions and repetitive compulsions performed to reduce distress, consuming substantial time and impairing function, is characteristic of OCD. Insight may vary, but the patient in this vignette recognizes the behavior as excessive.",
+    "rationale": "Somatic symptom disorder is characterized by one or more distressing somatic symptoms accompanied by excessive thoughts, feelings, or behaviors related to the symptoms, such as disproportionate health anxiety, persistent concern, or excessive time and energy. Symptoms may or may not be associated with a diagnosed medical condition; the diagnosis is not based on symptoms being medically unexplained.",
     "distractorRationales": {
-      "B": "Delusional disorder involves fixed false beliefs rather than intrusive unwanted thoughts with ritualized neutralizing behavior.",
-      "C": "Generalized anxiety disorder involves excessive worry across multiple domains but does not require compulsive rituals.",
-      "D": "Illness anxiety disorder centers on fear of having or acquiring serious illness, not contamination obsessions with repetitive washing."
+      "B": "Factitious disorder involves intentional falsification or induction of illness without an obvious external reward; no such behavior is described.",
+      "C": "Malingering involves intentional symptom production for an external incentive, which is not present in the vignette.",
+      "D": "Delusional disorder involves fixed false beliefs; the vignette instead describes excessive anxiety and behaviors related to distressing physical symptoms."
     },
-    "clinicalPearl": "OCD requires obsessions, compulsions, or both that are time-consuming or cause significant distress or impairment; assess insight and comorbid depression.",
+    "clinicalPearl": "Somatic symptom disorder is defined by distressing symptoms plus excessive symptom-related thoughts or behaviors, not by the absence of an identifiable medical explanation.",
     "references": [
       {
         "organization": "American Psychiatric Association",
@@ -457,31 +457,31 @@
   {
     "id": "PANCE-0494",
     "domain": "Renal",
-    "subcategory": "Renal autoregulation—myogenic response and tubuloglomerular feedback",
+    "subcategory": "Renal physiology—vasopressin action in the collecting duct",
     "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A healthy adult experiences a brief increase in systemic arterial pressure. Despite the change, renal blood flow and glomerular filtration rate remain relatively stable over a physiologic range. Which mechanisms primarily maintain this stability?",
+    "stem": "A dehydrated patient releases increased arginine vasopressin. Which cellular event most directly increases water reabsorption in the collecting duct?",
     "options": {
-      "A": "Renal sympathetic activation and complete afferent arteriolar dilation",
-      "B": "Afferent arteriolar myogenic constriction and tubuloglomerular feedback",
-      "C": "Efferent arteriolar paralysis and increased Bowman capsule pressure",
-      "D": "Reduced sodium delivery to the macula densa causing permanent afferent dilation"
+      "A": "Insertion of aquaporin-2 channels into the apical membrane of collecting-duct principal cells",
+      "B": "Removal of aquaporin-2 channels from the apical membrane",
+      "C": "Inhibition of V2 receptors on principal cells",
+      "D": "Increased sodium secretion into the tubular lumen"
     },
-    "correctAnswer": "B",
-    "rationale": "Renal autoregulation maintains relatively stable renal blood flow and GFR through the afferent arteriole's myogenic response to stretch and tubuloglomerular feedback. Increased pressure promotes afferent constriction; increased distal sodium chloride delivery signals the macula densa to adjust afferent tone and renin release.",
+    "correctAnswer": "A",
+    "rationale": "Vasopressin binds V2 receptors on the basolateral membrane of collecting-duct principal cells, activates Gs-cAMP signaling, and promotes insertion of aquaporin-2 water channels into the apical membrane. This increases water permeability and allows water reabsorption down the medullary osmotic gradient.",
     "distractorRationales": {
-      "A": "Sympathetic activation may alter renal perfusion but is not the primary intrinsic autoregulatory mechanism maintaining stability during ordinary pressure changes.",
-      "C": "Afferent and efferent arteriolar tone, not paralysis, helps regulate glomerular pressure; increased Bowman space pressure opposes filtration.",
-      "D": "Increased distal sodium delivery, not reduced delivery, activates tubuloglomerular feedback that tends to constrict the afferent arteriole."
+      "B": "Removal of aquaporin-2 reduces collecting-duct water permeability and is associated with impaired urine concentration.",
+      "C": "V2 receptor inhibition blocks the antidiuretic effect of vasopressin rather than increasing water reabsorption.",
+      "D": "Sodium secretion is not the mechanism by which vasopressin increases collecting-duct water permeability."
     },
-    "clinicalPearl": "The renal myogenic response and macula-densa tubuloglomerular feedback stabilize renal blood flow and GFR across a range of perfusion pressures.",
+    "clinicalPearl": "Vasopressin increases collecting-duct water permeability by promoting apical aquaporin-2 insertion through V2 receptor signaling.",
     "references": [
       {
         "organization": "National Library of Medicine, NCBI Bookshelf",
         "publicationDate": "2023",
-        "title": "Physiology, Renal Blood Flow",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK538296/"
+        "title": "Physiology, Vasopressin",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK526069/"
       }
     ],
     "pediatric": false,
@@ -632,31 +632,31 @@
   {
     "id": "PANCE-0499",
     "domain": "Neurologic",
-    "subcategory": "Bell palsy—clinical diagnosis",
+    "subcategory": "Trigeminal neuralgia—clinical diagnosis",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 42-year-old develops acute unilateral facial weakness involving the forehead, inability to close the eye fully, and flattening of the nasolabial fold. There are no limb deficits, aphasia, or other focal neurologic findings. Which diagnosis is most likely?",
+    "stem": "A 58-year-old experiences brief, recurrent electric-shock-like pain over the right cheek and jaw. Episodes last seconds and are triggered by brushing the teeth or lightly touching the face. Neurologic examination is otherwise normal. Which diagnosis is most likely?",
     "options": {
-      "A": "Bell palsy",
-      "B": "Contralateral hemispheric stroke",
-      "C": "Trigeminal neuralgia",
-      "D": "Myasthenia gravis"
+      "A": "Trigeminal neuralgia",
+      "B": "Bell palsy",
+      "C": "Migraine without aura",
+      "D": "Temporal arteritis"
     },
     "correctAnswer": "A",
-    "rationale": "Bell palsy is an acute peripheral seventh cranial nerve palsy causing weakness of the entire ipsilateral face, including the forehead and eye closure. A central lesion such as hemispheric stroke often spares forehead movement, although atypical findings or additional neurologic deficits require urgent stroke evaluation.",
+    "rationale": "Trigeminal neuralgia causes recurrent unilateral, severe, electric-shock-like facial pain in one or more trigeminal nerve divisions, triggered by innocuous stimuli such as touch, chewing, or tooth brushing. The neurologic examination is often normal between attacks; sensory deficits or atypical features warrant evaluation for secondary causes.",
     "distractorRationales": {
-      "B": "A typical hemispheric stroke causes contralateral lower facial weakness with relative forehead sparing and may include other focal neurologic deficits.",
-      "C": "Trigeminal neuralgia causes episodic facial pain, not facial motor weakness.",
-      "D": "Myasthenia causes fatigable weakness and may affect ocular or bulbar muscles but does not typically cause an isolated acute unilateral whole-face palsy."
+      "B": "Bell palsy causes acute unilateral facial motor weakness, not brief triggerable paroxysms of facial pain.",
+      "C": "Migraine usually causes headache lasting hours with associated features rather than seconds-long electric shocks triggered by facial touch.",
+      "D": "Giant cell arteritis causes new headache, scalp tenderness, jaw claudication, and possible visual symptoms, not brief touch-triggered neuralgic pain."
     },
-    "clinicalPearl": "Acute whole-face weakness including forehead involvement supports a peripheral facial nerve palsy; assess carefully for atypical features and protect the cornea.",
+    "clinicalPearl": "Seconds-long unilateral electric facial pain triggered by innocuous stimuli is characteristic of trigeminal neuralgia; sensory loss or bilateral symptoms should prompt evaluation for secondary disease.",
     "references": [
       {
-        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
-        "publicationDate": "2013",
-        "title": "Clinical Practice Guideline: Bell's Palsy",
-        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bells-palsy/"
+        "organization": "National Institute of Neurological Disorders and Stroke",
+        "publicationDate": "2024",
+        "title": "Trigeminal Neuralgia",
+        "url": "https://www.ninds.nih.gov/health-information/disorders/trigeminal-neuralgia"
       }
     ],
     "pediatric": false,
