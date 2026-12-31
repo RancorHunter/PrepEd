@@ -22,7 +22,7 @@
   "overlays": {
     "pediatric": 3,
     "surgical": 4,
-    "exam2CumulativeAfterBatch023": {
+    "exam2CumulativeAfterBatch": {
       "pediatric": 30,
       "surgical": 27
     },
@@ -33,5 +33,10 @@
   },
   "evidenceReview": "Author-level item review against cited professional guidance, including guideline dates and clinical applicability. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared topic and clinical decision against reviewed recent batches 018–022 and recorded prior topic inventory; no direct duplicate clinical decision identified. No full-bank automated semantic scan."
+  "duplicateReview": "Compared topic and clinical decision against reviewed recent batches 018–022 and recorded prior topic inventory; no direct duplicate clinical decision identified. No full-bank automated semantic scan.",
+  "correctiveAudit": {
+    "duplicateRemediation": [
+      "PANCE-0475 replaced repeated primary-hyperparathyroidism decision with melanoma diagnosis item"
+    ]
+  }
 }
