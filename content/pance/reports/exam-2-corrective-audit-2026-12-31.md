@@ -18,7 +18,7 @@
 ### Batch 028 full replacement — 2026-12-31
 - Replaced all 20 prior questions in Batch 028 while preserving IDs `PANCE-0561`–`PANCE-0580` and the 300-question inventory.
 - Replacement topics now include major depressive disorder, mania, generalized anxiety disorder, suicide-risk assessment, panic disorder, Parkinson disease, multiple sclerosis, migraine, myasthenia gravis, cerebellar localization, asthma, COPD, obstructive sleep apnea, pulmonary embolism, psoriasis, decision-making capacity, informed consent, heart-failure physiology, V/Q physiology, and neuromuscular-junction physiology.
-- The new set contributes 8 history/examination items, 7 most-likely-diagnosis items, 4 foundational-science items, and 1 professional-practice item.
+- The new set contributes 7 history/examination items, 7 most-likely-diagnosis items, 4 foundational-science items, and 2 professional-practice items. The decision-making-capacity and informed-consent items are both classified as professional practice.
 - Answer key distribution is balanced: A=5, B=5, C=5, D=5.
 - Pediatric and surgical overlays are unchanged (0 in this batch).
 - Corrected task classifications: `PANCE-0577` is professional practice; `PANCE-0580` is foundational scientific concepts.
@@ -90,14 +90,14 @@ Domain distribution remains imbalanced. Gastrointestinal/Nutrition, Endocrine, a
 
 | Clinical task | Current | Approx. target |
 |---|---:|---:|
-| History taking / physical examination | 16 | 48 |
+| History taking / physical examination | 15 | 48 |
 | Diagnostic / laboratory studies | 42 | 30 |
 | Most likely diagnosis | 20 | 54 |
 | Health maintenance / prevention | 30 | 33 |
 | Clinical intervention | 94 | 48 |
 | Pharmaceutical therapeutics | 84 | 45 |
 | Foundational scientific concepts | 7 | 24 |
-| Professional practice | 7 | 18 |
+| Professional practice | 8 | 18 |
 | **Total** | **300** | **300** |
 
 Task balance improved in the intended direction, but remains substantially deficient in history/examination, diagnosis, foundational science, and professional practice. Clinical intervention and pharmaceutical therapeutics remain heavily overrepresented. Future replacements must change the actual tested clinical decision, not merely relabel task metadata.
