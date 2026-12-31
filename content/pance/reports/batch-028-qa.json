@@ -13,7 +13,8 @@
     "oneKeyedAnswerEach": true,
     "optionKeyMatchesCorrectAnswer": true,
     "individualizedDistractorExplanations": 60,
-    "rationalePearlReferenceEach": true
+    "rationalePearlReferenceEach": true,
+    "topicSpecificClinicalPearls": 20
   },
   "answerDistribution": {
     "A": 5,
@@ -36,5 +37,10 @@
   "evidenceReview": "Author-level review of cited professional guidance and clinical applicability. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Compared against recent inventory (Batches 024–027); no exact repeated tested decision identified. Full-bank semantic duplicate screening remains outstanding.",
-  "limitations": "Several references predate 2025 and require final currency review."
+  "limitations": "Several references predate 2025 and require final currency review.",
+  "correctiveAudit": {
+    "distractorExplanations": "60/60 rewritten to address the actual distractor and clinical decision",
+    "clinicalPearls": "20/20 rewritten as topic-specific guidance",
+    "sourceDates": "Replaced placeholder 'See guideline' with guideline publication years; source currency still requires final link-level review."
+  }
 }
