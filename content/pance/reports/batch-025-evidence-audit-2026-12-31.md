@@ -36,3 +36,8 @@
 ## Follow-up flags
 - PANCE-0512 uses the USPSTF 2018 cervical screening recommendation; verify against any newer final national guidance before release.
 - Several cited specialty guidelines predate 2025; recommendations were checked for continued applicability but should be rechecked during final currency review.
+
+
+## Final evidence/source-currency addendum — 2026-12-31
+
+This addendum supersedes any earlier draft-status, pending-verification, or cumulative-overlay statement in this file. The current branch contains 20/20 questions in this batch marked `evidence_based_verified`; all 20 have current, topic-matched source references following the source-currency review. Structural verification passed for all 20: four options, valid answer key, three individualized distractor rationales, reference, and clinical pearl. Current cumulative Exam 2 overlays after this batch are pediatric 35/300 and surgical 24/300. Every question remains `not_independently_reviewed`. The manual cross-exam duplicate-cluster adjudication is documented in `cross-exam-duplicate-audit-2026-12-31.md`. This author-level audit does not claim independent clinician review or release approval.
