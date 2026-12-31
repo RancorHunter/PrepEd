@@ -10,7 +10,7 @@
 - Clinical review status: not_independently_reviewed.
 
 ## Exam 2 overlays
-- Pediatric: 3 this batch; cumulative 23/300.
+- Pediatric: 4 this batch; cumulative 24/300.
 - Surgical: 3 this batch; cumulative 21/300.
 - Targets: pediatric 36–45; surgical 24–30. Both remain below target.
 

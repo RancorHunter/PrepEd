@@ -221,7 +221,7 @@ A post-commit audit found that the original 60 distractor explanations used a re
 ### Exam 2 — Batch 021
 
 - Batch 021 contains 20/20 evidence-based questions, IDs `PANCE-0421`–`PANCE-0440`.
-- Exam 2 cumulative pediatric overlay: 23/300; surgical overlay: 21/300. Both remain below target.
+- Exam 2 cumulative pediatric overlay: 24/300; surgical overlay: 21/300. Both remain below target.
 - Distractor explanations: 60/60 option-specific; answer positions A=5, B=5, C=5, D=5.
 - QA: `content/pance/reports/batch-021-qa.json`; evidence audit: `content/pance/reports/batch-021-evidence-audit-2026-12-31.md`.
 - Independent clinician review and full-bank automated semantic duplicate scan have not occurred.
