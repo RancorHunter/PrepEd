@@ -154,6 +154,11 @@ Counts were recomputed from the current 300 records in Batches 015–029 after t
 - Clinical pearls were present but 16 Batch 028 pearls were found to contain misplaced source labels during the replacement pass; all 20 Batch 028 pearls and references were repaired and rechecked. All 300 now have nonempty substantive pearls.
 - Structural checks do not establish that every clinical claim, answer key, or source is independently correct.
 
+### Current source updates in Batches 024–026
+- Batch 024: updated references for scarlet fever (CDC 2026), mastoiditis (specific AAP 2023 book chapter), hematuria risk history (AUA/SUFU 2025 amendment), acute renal colic imaging (ACR 2023), axial spondyloarthritis referral (specific ASAS recommendation), alpha-1 antitrypsin deficiency (Canadian Thoracic Society 2024), HPV catch-up vaccination (current CDC recommendations), and preconception diabetes care (ADA 2026).
+- Batch 026: updated anterior uveitis (AAO 2025), testicular cancer (AUA 2023 amendment), adult bronchiectasis (ERS 2025), and G6PD deficiency (current Merck Manual Professional topic).
+- The source pages/guidelines were located and the reference fields were fetched back from GitHub. These updates improve source specificity and currency but do not replace claim-by-claim verification of every option, answer key, or rationale.
+
 ## Remaining work
 
 1. Continue rebalancing Exam 2 through substantive replacement batches, prioritizing history/examination, most-likely-diagnosis, foundational-science, and professional-practice tasks.
