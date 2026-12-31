@@ -15,36 +15,44 @@
     "optionKeyMatchesCorrectAnswer": true
   },
   "answerDistribution": {
-    "A": 5,
-    "B": 5,
-    "C": 5,
-    "D": 5
+    "A": 6,
+    "B": 11,
+    "C": 3,
+    "D": 0
+  },
+  "domainDistribution": {
+    "Cardiovascular": 3,
+    "Eyes/Ears/Nose/Throat": 2,
+    "Genitourinary": 1,
+    "Hematologic": 1,
+    "Musculoskeletal": 3,
+    "Professional Practice": 2,
+    "Psychiatry/Behavioral": 1,
+    "Pulmonary": 3,
+    "Renal": 2,
+    "Reproductive": 2
+  },
+  "clinicalTaskDistribution": {
+    "foundational_scientific_concepts": 3,
+    "health_maintenance_prevention": 1,
+    "history_taking_physical_examination": 7,
+    "most_likely_diagnosis": 7,
+    "professional_practice": 2
   },
   "overlays": {
     "pediatric": 2,
-    "surgical": 0,
-    "exam2CumulativeAfterBatch026": {
-      "pediatric": 39,
-      "surgical": 30
+    "surgical": 1,
+    "exam2CumulativeAfterBatch": {
+      "pediatric": 41,
+      "surgical": 29
     },
     "targets": {
       "pediatric": "36–45/300",
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level review of cited guideline recommendations, applicability, keyed answer, rationale, each distractor, and clinical pearl. Not independently clinician-reviewed.",
+  "evidenceReview": "Author-level review of each new vignette, keyed answer, rationale, distractor explanation, clinical pearl, and topic-matched reference. Source-by-source claim verification and independent clinician review remain outstanding.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared topic, vignette, and tested decision against the reviewed recent inventory (Batches 019–025) and prior topic register; no direct repeat identified. No full-bank semantic duplicate scan.",
-  "referenceCurrencyUpdates": [
-    {
-      "id": "PANCE-0522",
-      "change": "Replaced 2025 GINA citation with the official 2026 GINA Strategy Report.",
-      "status": "reference updated; clinical recommendation still requires item-level verification."
-    },
-    {
-      "id": "PANCE-0536",
-      "change": "Replaced 2014 AUA kidney-stone guideline citation with the 2026 AUA Medical Management of Kidney Stones guideline.",
-      "status": "reference updated; clinical recommendation still requires item-level verification."
-    }
-  ]
+  "duplicateReview": "Replacement topics were compared against known repeated-decision clusters and recent inventory. A full-bank semantic duplicate scan remains outstanding.",
+  "replacement": "All 20 items in Batch 026 were substantively replaced while preserving IDs PANCE-0521–PANCE-0540 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, health maintenance, and professional-practice decisions; it removes the prior batch's concentration in pharmacotherapy and intervention."
 }
