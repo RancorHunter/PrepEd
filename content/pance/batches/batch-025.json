@@ -39,9 +39,9 @@
     "domain": "Dermatologic",
     "subcategory": "Acne vulgaris in adolescents—morphologic assessment",
     "clinicalTask": "most_likely_diagnosis",
-    "population": "Pediatric",
+    "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 15-year-old has open and closed comedones on the forehead and cheeks with scattered inflammatory papules. There are no nodules, sinus tracts, or scars. Which diagnosis best fits this morphology?",
+    "stem": "A 25-year-old has open and closed comedones on the forehead and cheeks with scattered inflammatory papules. There are no nodules, sinus tracts, or scars. Which diagnosis best fits this morphology?",
     "options": {
       "A": "Acne vulgaris, mild-to-moderate comedonal and inflammatory type",
       "B": "Rosacea",
@@ -64,7 +64,7 @@
         "url": "https://www.aad.org/member/clinical-quality/guidelines/acne"
       }
     ],
-    "pediatric": true,
+    "pediatric": false,
     "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
@@ -212,31 +212,31 @@
   {
     "id": "PANCE-0507",
     "domain": "Cardiovascular",
-    "subcategory": "Pericarditis—clinical diagnosis from positional chest pain",
-    "clinicalTask": "most_likely_diagnosis",
+    "subcategory": "Abdominal aortic aneurysm—one-time screening eligibility",
+    "clinicalTask": "health_maintenance_prevention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 27-year-old develops sharp central chest pain after a viral illness. The pain worsens with inspiration and lying flat and improves when sitting forward. A friction rub is heard. Which diagnosis is most likely?",
+    "stem": "A 67-year-old man who smoked one pack daily for 25 years but quit 8 years ago has never been screened for abdominal aortic aneurysm. He is asymptomatic. Which screening approach is recommended?",
     "options": {
-      "A": "Acute myocardial infarction",
-      "B": "Costochondritis",
-      "C": "Acute pericarditis",
-      "D": "Esophageal spasm"
+      "A": "Annual abdominal CT with contrast",
+      "B": "One-time abdominal ultrasonography",
+      "C": "Annual plain abdominal radiographs",
+      "D": "No screening unless abdominal pain develops"
     },
-    "correctAnswer": "C",
-    "rationale": "Acute pericarditis is supported by characteristic pleuritic, positional chest pain and a pericardial friction rub. Diagnostic criteria generally require at least two of typical chest pain, friction rub, characteristic ECG changes, or new/worsening pericardial effusion. ECG and evaluation for myocardial injury help assess associated myopericarditis and alternative diagnoses.",
+    "correctAnswer": "B",
+    "rationale": "USPSTF recommends one-time ultrasonography for AAA screening in men aged 65–75 years who have ever smoked. Ultrasound is noninvasive and avoids radiation. Screening decisions outside this group depend on sex, age, smoking history, family history, and evidence certainty.",
     "distractorRationales": {
-      "A": "Myocardial infarction may cause chest pain but does not typically produce pain relieved by leaning forward with a pericardial friction rub.",
-      "B": "Costochondritis causes reproducible chest-wall tenderness and does not explain a friction rub.",
-      "D": "Esophageal spasm may mimic chest pain but does not account for pleuritic positional pain and a pericardial rub."
+      "A": "CT adds radiation and contrast exposure and is not the recommended screening test.",
+      "C": "Plain radiographs are not sufficiently sensitive or specific for AAA screening.",
+      "D": "Screening is intended to identify aneurysms before symptoms or rupture; waiting for pain defeats its preventive purpose."
     },
-    "clinicalPearl": "Pericarditis classically causes pleuritic positional pain; obtain ECG and assess for effusion, myocardial involvement, and high-risk features.",
+    "clinicalPearl": "Offer one-time abdominal ultrasound to men aged 65–75 years who have ever smoked; do not substitute routine CT or radiography.",
     "references": [
       {
-        "organization": "European Society of Cardiology",
-        "publicationDate": "2015",
-        "title": "2015 ESC Guidelines for the Diagnosis and Management of Pericardial Diseases",
-        "url": "https://academic.oup.com/eurheartj/article/36/42/2921/2293375"
+        "organization": "U.S. Preventive Services Task Force",
+        "publicationDate": "2019",
+        "title": "Abdominal Aortic Aneurysm: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening"
       }
     ],
     "pediatric": false,
@@ -247,31 +247,31 @@
   {
     "id": "PANCE-0508",
     "domain": "Cardiovascular",
-    "subcategory": "Aortic dissection—high-risk symptom characterization",
-    "clinicalTask": "history_taking_physical_examination",
+    "subcategory": "Hypertension—screening and confirmation with out-of-office measurement",
+    "clinicalTask": "health_maintenance_prevention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 61-year-old with longstanding hypertension presents with abrupt severe chest pain. Which additional history most increases concern for acute aortic syndrome?",
+    "stem": "A 47-year-old with no history of hypertension has an office blood pressure of 148/92 mm Hg during a routine visit. The patient is asymptomatic and has no acute target-organ findings. What is the most appropriate next step before establishing a diagnosis?",
     "options": {
-      "A": "Pain that began gradually after lifting groceries and is reproducible with palpation",
-      "B": "Sudden pain maximal at onset, radiating to the back, with transient syncope",
-      "C": "Burning pain after meals that improves with antacid",
-      "D": "Localized pain worsened by shoulder abduction"
+      "A": "Diagnose hypertension from this single measurement and begin lifelong medication immediately",
+      "B": "Repeat the measurement using proper technique and confirm persistent elevation with ambulatory or validated home blood pressure monitoring",
+      "C": "Order emergency brain imaging",
+      "D": "Reassure the patient that asymptomatic elevated blood pressure never requires follow-up"
     },
     "correctAnswer": "B",
-    "rationale": "Abrupt severe pain maximal at onset, especially with back radiation, is a high-risk pain feature for acute aortic syndrome. Syncope may reflect malperfusion, tamponade, or hemodynamic compromise. The patient requires emergency evaluation; a normal or nonspecific initial ECG does not exclude dissection.",
+    "rationale": "Adults should be screened for hypertension, but an elevated office measurement should be confirmed with accurate repeat measurements and out-of-office blood pressure monitoring before diagnosis and treatment when there is no hypertensive emergency. Ambulatory monitoring is preferred when available; validated home monitoring is a reasonable alternative.",
     "distractorRationales": {
-      "A": "Gradual reproducible pain after exertion favors a musculoskeletal cause and lacks the high-risk abrupt onset pattern.",
-      "C": "Meal-related burning relieved by antacid is more consistent with reflux.",
-      "D": "Pain linked to shoulder movement suggests a musculoskeletal source rather than aortic pathology."
+      "A": "A single office reading may be affected by technique or white-coat effect and is insufficient for routine diagnosis in an otherwise stable patient.",
+      "C": "There are no neurologic symptoms or signs of acute target-organ injury to justify emergency brain imaging.",
+      "D": "Asymptomatic hypertension still requires timely confirmation, risk assessment, and appropriate follow-up."
     },
-    "clinicalPearl": "For suspected acute aortic syndrome, characterize onset, maximal intensity at onset, radiation, syncope, neurologic symptoms, and pulse or blood-pressure asymmetry.",
+    "clinicalPearl": "Confirm suspected hypertension with ambulatory or validated home blood pressure monitoring after an elevated office screen, unless urgent clinical circumstances require immediate action.",
     "references": [
       {
-        "organization": "American College of Cardiology/American Heart Association",
-        "publicationDate": "2022",
-        "title": "Guideline for the Diagnosis and Management of Aortic Disease",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001106"
+        "organization": "U.S. Preventive Services Task Force",
+        "publicationDate": "2021",
+        "title": "Hypertension in Adults: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening"
       }
     ],
     "pediatric": false,
