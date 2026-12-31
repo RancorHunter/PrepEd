@@ -395,39 +395,39 @@
       "clinicalReviewStatus": "not_independently_reviewed"
     },
     {
-      "id": "PANCE-0182",
       "domain": "Pulmonary",
-      "subcategory": "COPD exacerbation—initial pharmacologic management",
+      "subcategory": "Acute asthma exacerbation—initial pharmacologic treatment",
       "clinicalTask": "pharmaceutical_therapeutics",
       "population": "Adult",
       "difficulty": "moderate",
-      "stem": "A 69-year-old with established COPD presents with increased dyspnea, wheezing, and increased sputum volume over 2 days. Oxygen saturation is 91% on room air; there is no pneumonia on chest radiograph. Which initial medication strategy is appropriate?",
+      "stem": "A 28-year-old with asthma presents with marked wheezing, dyspnea, and difficulty speaking in full sentences. Oxygen saturation is 91% on room air. Which initial medication strategy is most appropriate while urgent assessment and monitoring proceed?",
       "options": {
-        "D": "Short-acting inhaled bronchodilators and a short course of systemic corticosteroid",
-        "A": "Start inhaled corticosteroid alone as rescue treatment",
-        "B": "Give chronic oral prednisone indefinitely",
-        "C": "Use a long-acting beta agonist alone for immediate relief"
+        "A": "Start a long-acting beta agonist alone and reassess in 24 hours",
+        "B": "Give repeated inhaled short-acting beta agonist, add inhaled ipratropium for severe exacerbation, and administer systemic corticosteroids early",
+        "C": "Use inhaled corticosteroid alone as the sole immediate rescue treatment",
+        "D": "Withhold bronchodilators until spirometry is completed"
       },
-      "correctAnswer": "D",
-      "rationale": "Acute COPD exacerbations are initially treated with short-acting bronchodilators; systemic corticosteroids are used for appropriate exacerbations as a short course.",
+      "correctAnswer": "B",
+      "rationale": "A severe acute asthma exacerbation requires prompt inhaled SABA, often repeated or continuous, with inhaled ipratropium added for severe attacks and systemic corticosteroids given early. Provide oxygen as needed and reassess response; escalate care for poor response or signs of impending respiratory failure.",
       "distractorRationales": {
-        "A": "Inhaled corticosteroids are not rapid rescue bronchodilators for an acute exacerbation.",
-        "B": "Long-term systemic corticosteroids have substantial harms and are not maintenance treatment for COPD.",
-        "C": "Long-acting maintenance bronchodilators are not the preferred immediate rescue approach during an acute exacerbation."
+        "A": "LABA monotherapy is unsafe in asthma and is not a rescue treatment for an acute exacerbation.",
+        "C": "Inhaled corticosteroids are important anti-inflammatory controller therapy but do not replace rapid bronchodilation and systemic corticosteroids in a severe attack.",
+        "D": "Treatment must not be delayed for spirometry when a patient has a clinically significant acute exacerbation."
       },
-      "clinicalPearl": "Assess severity, oxygenation, infection, and need for antibiotics; target oxygen saturation is generally 88–92% when supplemental oxygen is needed.",
+      "clinicalPearl": "Treat severe acute asthma promptly with repeated inhaled SABA, add ipratropium, give systemic corticosteroids early, and monitor response.",
       "references": [
         {
-          "organization": "GOLD",
+          "organization": "Global Initiative for Asthma",
           "publicationDate": "2026",
-          "title": "Global Strategy for COPD",
-          "url": "https://goldcopd.org/2026-gold-report/"
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
         }
       ],
       "pediatric": false,
       "surgical": false,
       "authoringStatus": "evidence_based_verified",
-      "clinicalReviewStatus": "not_independently_reviewed"
+      "clinicalReviewStatus": "not_independently_reviewed",
+      "id": "PANCE-0182"
     },
     {
       "id": "PANCE-0183",
