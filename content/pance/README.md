@@ -64,7 +64,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Current inventory (2026-12-31)
 
-- **Batch 035:** 20/20 draft questions saved, IDs `PANCE-0701`–`PANCE-0720`; answer keys A=5/B=5/C=5/D=5; pediatric 4, surgical 2. Item-level source verification and comprehensive source audit remain outstanding.
+- **Batch 035:** 20/20 draft questions saved, IDs `PANCE-0701`–`PANCE-0720`; answer keys A=5/B=5/C=5/D=5; pediatric 3, surgical 1. Item-level source verification and comprehensive source audit remain outstanding.
 - **Batch 035 QA:** `content/pance/reports/batch-035-qa.json`.
 
 - **Batch 034:** 20/20 draft questions saved, IDs `PANCE-0681`–`PANCE-0700`; answer keys A=5/B=5/C=5/D=5; pediatric 4, surgical 2. Item-level source verification and comprehensive source audit remain outstanding.
