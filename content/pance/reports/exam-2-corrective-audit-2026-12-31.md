@@ -169,6 +169,15 @@ Counts were recomputed from all 300 current records in Batches 015–029 after t
 - Batch 026: updated anterior uveitis (AAO 2025), testicular cancer (AUA 2023 amendment), adult bronchiectasis (ERS 2025), and G6PD deficiency (current Merck Manual Professional topic).
 - The source pages/guidelines were located and the reference fields were fetched back from GitHub. These updates improve source specificity and currency but do not replace claim-by-claim verification of every option, answer key, or rationale.
 
+### Additional source-currentness corrections in Batches 015–023
+- `PANCE-0313`: added the 2025 EULAR PMR/large-vessel vasculitis recommendations (published July 2026) alongside the classification criteria.
+- `PANCE-0348`: retained the final 2013 AAO-HNSF Bell's Palsy guideline; the December 2026 update page is not treated as a final replacement guideline.
+- `PANCE-0352`: updated acute bacterial rhinosinusitis to the 2025 AAO-HNSF Adult Sinusitis guideline and clarified that antibiotics are selected after shared decision-making.
+- `PANCE-0359`: updated primary hyperparathyroidism to the Fifth International Workshop 2022 guideline.
+- `PANCE-0393`: replaced CDC 2003 gastroenteritis guidance with IDSA 2017 infectious-diarrhea guidance for oral rehydration.
+- `PANCE-0454`: updated acute bacterial prostatitis to the EAU 2025 Urological Infections guideline.
+- `PANCE-0456` and `PANCE-0468`: updated pericarditis references to the 2025 ESC myocarditis/pericarditis guideline.
+
 ## Remaining work
 
 1. Continue rebalancing Exam 2 through substantive replacement batches, prioritizing history/examination, most-likely-diagnosis, foundational-science, and professional-practice tasks.
