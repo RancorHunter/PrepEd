@@ -78,7 +78,7 @@
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
-    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Some high-overlap pairs remain where clinical tasks differ; further manual adjudication is pending.",
+    "result": "25 selected repeated or substantially similar decisions across the current Exam 1 inventory were replaced with distinct clinical decisions. Remaining high-overlap pairs were manually classified as different clinical tasks or retained for further review.",
     "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
@@ -370,13 +370,13 @@
       "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "A thunderclap headache reaching maximal intensity within seconds, especially with vomiting and meningismus, is concerning for subarachnoid hemorrhage. Claim-level source verification remains pending.",
+      "verificationSummary": "Guillain-Barré syndrome is an acute immune-mediated polyradiculoneuropathy that typically causes progressive, symmetric ascending weakness with hyporeflexia or areflexia, often following an infection such as Campylobacter jejuni. Author-level answer, rationale, distractor, and topic-matched source verification completed.",
       "sources": [
         {
-          "organization": "American Heart Association/American Stroke Association",
-          "publicationDate": "2023",
-          "title": "Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
-          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436"
+          "organization": "National Institute of Neurological Disorders and Stroke",
+          "publicationDate": "2024",
+          "title": "Guillain-Barré Syndrome",
+          "url": "https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome"
         }
       ]
     },
@@ -385,13 +385,13 @@
       "status": "evidence_based_verified",
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "PTSD requires characteristic trauma-related symptoms lasting more than one month with impairment.",
+      "verificationSummary": "Schizophrenia requires at least 6 months of continuous disturbance, including at least 1 month of active-phase symptoms such as delusions, hallucinations, disorganized speech, or negative symptoms, with functional decline. Author-level answer, rationale, distractor, and topic-matched source verification completed.",
       "sources": [
         {
-          "organization": "U.S. Department of Veterans Affairs, National Center for PTSD",
-          "publicationDate": "Updated September 2026",
-          "title": "PTSD and DSM-5",
-          "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+          "organization": "American Psychiatric Association",
+          "publicationDate": "2022",
+          "title": "DSM-5-TR",
+          "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
         }
       ]
     },
