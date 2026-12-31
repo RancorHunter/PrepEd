@@ -58,3 +58,7 @@
 - Task counts: {"health_maintenance_prevention":5,"history_taking_physical_examination":7,"pharmaceutical_therapeutics":1,"diagnostic_laboratory_studies":1,"clinical_intervention":1,"most_likely_diagnosis":2,"foundational_scientific_concepts":1,"professional_practice":2}.
 - Answer positions: {"A":20,"B":0,"C":0,"D":0}.
 - Content audit only; no CI, runtime integration, production deployment, merge, or independent clinician review is claimed.
+
+## Answer-key position audit
+
+A post-authoring audit identified an initial answer-position imbalance. Option labels and corresponding distractor-rationale keys were permuted without changing clinical content. Final correct-answer distribution is A=5, B=5, C=5, D=5; all keys were revalidated.
