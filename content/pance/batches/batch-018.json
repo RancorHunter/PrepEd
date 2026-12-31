@@ -639,24 +639,25 @@
     "stem": "A clinician realizes that an assessment performed earlier in the day was not entered in the electronic health record. The record is still open for documentation. What is the most appropriate way to correct the omission?",
     "options": {
       "A": "Enter the note with the earlier time so the record appears complete",
-      "B": "Make a clearly identified late entry using the current date and time, state when the care occurred, and document only accurate contemporaneous facts",
+      "B": "Make a clearly identified late entry using the actual date and time it is entered, state when the care occurred, identify the author, and preserve the original record",
       "C": "Delete the encounter and recreate it under another clinician's account",
       "D": "Ask a colleague to sign the note because the original clinician forgot to document"
     },
     "correctAnswer": "B",
-    "rationale": "A late entry should be clearly identified as such and entered with the actual current date and time. It should state the date/time of the care being documented, identify the author, and contain accurate information based on the clinician's recollection and available contemporaneous records. The original record must not be backdated, falsified, or altered to conceal the omission.",
+    "rationale": "CMS recognizes that an omitted entry may need to be added after care is rendered. Any amendment, correction, or delayed entry must be clearly and permanently identified as such, and its date and author must be identifiable. The entry must accurately describe the care that occurred and preserve the integrity of the original record; it must not be backdated or falsely attributed.",
     "distractorRationales": {
-      "A": "Backdating misrepresents when the documentation was created and compromises record integrity.",
+      "A": "Backdating misrepresents when the documentation was created and undermines record integrity.",
       "C": "Deleting and recreating an encounter or using another clinician's account creates an inaccurate audit trail and inappropriate attribution.",
-      "D": "A clinician must not ask another person to authenticate care they did not provide; the responsible clinician should make an appropriately identified late entry."
+      "D": "A clinician must not ask another person to authenticate care they did not provide; the responsible clinician should make an appropriately identified late entry.",
+      "B": "A clearly labeled, dated, and authored late entry preserves transparency and the audit trail."
     },
     "clinicalPearl": "Never backdate or falsify a medical record; identify late entries and preserve the audit trail.",
     "references": [
       {
-        "organization": "American Academy of PAs",
-        "publicationDate": "2024–2025",
-        "title": "Guidelines for Ethical Conduct for the PA Profession",
-        "url": "https://www.aapa.org/download/80863/"
+        "organization": "Centers for Medicare & Medicaid Services",
+        "publicationDate": "2024",
+        "title": "Medicare Program Integrity Manual, Chapter 3, Section 3.3.2.5: Amendments, Corrections and Delayed Entries in Medical Documentation",
+        "url": "https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/pim83c03.pdf"
       }
     ],
     "pediatric": false,
