@@ -1,10 +1,10 @@
 {
   "batch": 30,
   "exam": 3,
-  "ids": [
-    "PANCE-0601",
-    "PANCE-0620"
-  ],
+  "ids": {
+    "first": "PANCE-0601",
+    "last": "PANCE-0620"
+  },
   "questionCount": 20,
   "uniqueIds": 20,
   "domainCounts": {
@@ -34,14 +34,14 @@
   },
   "pediatricCount": 2,
   "surgicalCount": 3,
-  "checks": {
+  "structuralChecks": {
     "fourOptions": true,
-    "validKeys": true,
-    "threeSpecificDistractorRationales": true,
-    "rationalesAndPearls": true,
-    "references": false,
-    "classification": true,
-    "booleanOverlays": true
+    "validAnswerKeys": true,
+    "threeOptionSpecificDistractorRationales": true,
+    "substantiveRationalesAndPearls": true,
+    "httpsReferencesPresent": true,
+    "classificationPresent": true,
+    "booleanOverlayFlags": true
   },
-  "status": "draft; author-level source verification not complete; not marked evidence_based_verified"
+  "status": "Draft authoring; item-level source verification remains incomplete. No evidence_based_verified claim."
 }
