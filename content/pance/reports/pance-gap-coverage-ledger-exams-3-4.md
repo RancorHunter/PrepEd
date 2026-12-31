@@ -134,3 +134,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Severe alcohol withdrawal | Written | PANCE-0678 |
 | Decision-making capacity | Written | PANCE-0679 |
 | Acute mesenteric ischemia | Written | PANCE-0680 |
+
+
+## Written in Exam 3 Batch 034
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Cardiac amyloidosis | Written | PANCE-0681 |
+| Obesity hypoventilation syndrome | Written | PANCE-0682 |
+| Spontaneous bacterial peritonitis | Written | PANCE-0683 |
+| Central diabetes insipidus | Written | PANCE-0684 |
+| Acute interstitial nephritis | Written | PANCE-0685 |
+| Convulsive status epilepticus | Written | PANCE-0686 |
+| Acute compartment syndrome | Written | PANCE-0687 |
+| Antiphospholipid syndrome | Written | PANCE-0688 |
+| Bullous pemphigoid | Written | PANCE-0689 |
+| Neuroleptic malignant syndrome | Written | PANCE-0690 |
+| Acute angle-closure glaucoma | Written | PANCE-0691 |
+| Shoulder dystocia | Written | PANCE-0692 |
+| Meckel diverticulum | Written | PANCE-0693 |
+| Developmental dysplasia of the hip | Written | PANCE-0694 |
+| Legg-Calvé-Perthes disease | Written | PANCE-0695 |
+| IgA vasculitis | Written | PANCE-0696 |
+| Rocky Mountain spotted fever | Written | PANCE-0697 |
+| Clostridioides difficile infection | Written | PANCE-0698 |
+| Informed refusal | Written | PANCE-0699 |
+| Screening test specificity | Written | PANCE-0700 |
