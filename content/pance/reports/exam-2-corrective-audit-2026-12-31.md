@@ -10,6 +10,11 @@
 
 ## Corrections completed
 
+### Batch 026 reference currency review — 2026-12-31
+- `PANCE-0522`: updated the cited asthma strategy from GINA 2025 to the official GINA 2026 Strategy Report.
+- `PANCE-0536`: updated the cited kidney-stone guideline from the 2014 AUA guidance to the 2026 AUA Medical Management of Kidney Stones guideline (Parts I and II).
+- Both source changes were fetched and verified in the committed Batch 026 file. These are reference-currency corrections, not independent verification that every stem, keyed answer, or rationale fully reflects the new guidance. Both questions remain `complete_draft` and `not_independently_reviewed`.
+
 ### Batch 021 clinical pearls
 - Replaced all 20 boolean `clinicalPearl` values with topic-specific clinical guidance.
 - Normalized `PANCE-0431` population from `Pediatric/adolescent` to `Pediatric`.
