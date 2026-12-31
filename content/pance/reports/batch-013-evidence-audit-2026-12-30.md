@@ -4,7 +4,7 @@
 - This installment advances Exam 1 from 270 to 280 questions; 20 remain to reach 300.
 - Keyed answers, rationales, clinical pearls, all three distractor explanations, source relevance, and NCCPA domain/task mapping reviewed for each item.
 - Distractor explanations: 30/30 individualized. References: 10/10 topic-matched.
-- Answer positions: A=3, B=3, C=2, D=2.
+- Answer positions after the duplicate-driven replacements: A=3, B=2, C=3, D=2.
 - Pediatric overlay: 2; Exam 1 cumulative 29. Seven to sixteen more are needed across the remaining 20 to finish within 12–15%.
 - Surgical overlay: 1; Exam 1 cumulative 25. Zero to five more are needed across the remaining 20 to finish within 8–10%.
 - Cross-batch duplicate screen: normalized-token Jaccard comparison of subcategory plus stem against all 270 prior questions and within-batch pairs. Three overlapping topics (ITP, myasthenia gravis, and adult pneumococcal vaccination) were replaced with von Willebrand disease, trigeminal neuralgia, and pulmonary rehabilitation. Final maximum cross-batch score 0.2453; no pair at or above the 0.48 review threshold.
