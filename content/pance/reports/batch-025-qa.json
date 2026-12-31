@@ -22,10 +22,10 @@
   },
   "overlays": {
     "pediatric": 3,
-    "surgical": 2,
-    "exam2CumulativeAfterBatch025": {
+    "surgical": 1,
+    "exam2CumulativeAfterBatch": {
       "pediatric": 37,
-      "surgical": 30
+      "surgical": 28
     },
     "targets": {
       "pediatric": "36–45/300",
@@ -34,5 +34,10 @@
   },
   "evidenceReview": "Author-level item review against the cited professional guidance; scope, patient applicability, correct answer, rationale, each distractor explanation, and clinical pearl checked. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared subcategory, vignette, and clinical decision against the recent reviewed inventory (Batches 019–024) and known earlier topic list; no direct repeated decision identified. No full-bank semantic duplicate scan."
+  "duplicateReview": "Compared subcategory, vignette, and clinical decision against the recent reviewed inventory (Batches 019–024) and known earlier topic list; no direct repeated decision identified. No full-bank semantic duplicate scan.",
+  "correctiveAudit": {
+    "duplicateRemediation": [
+      "PANCE-0519 replaced repeated unstable-ectopic-pregnancy decision with PCOS clinical-assessment item"
+    ]
+  }
 }
