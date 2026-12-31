@@ -64,17 +64,17 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Current inventory (2026-12-31)
 
-- **Cumulative inventory:** 600/1,200 evidence-based questions across 29 batches.
+- **Cumulative inventory:** 600/1,200 authored questions across 29 batches; Exam 2 corrective audit remains in progress.
 - **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300).
-- **Exam 2:** 300/300 complete (PANCE-0301–PANCE-0600); Exam 2 is complete.
+- **Exam 2:** 300/300 populated (PANCE-0301–PANCE-0600); not release-verified. Content-domain and task-distribution remediation remain open.
 - **Exam 1 overlays:** pediatric 41/300 (13.67%); surgical 26/300 (8.67%).
-- **Exam 2 overlays after Batch 029:** pediatric 41/300 (13.67%; target 36–45); surgical 30/300 (10.00%; target 24–30).
+- **Exam 2 overlays after corrective replacements:** pediatric 41/300 (13.67%; target 36–45); surgical 28/300 (9.33%; target 24–30).
 - **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 025:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
 - **Batch 026:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
-- **Batch 027:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
+- **Batch 027:** 20/20; 60/60 individualized distractor explanations; answer distribution A=4, B=6, C=5, D=5.
 - **Batch 028:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
-- **Batch 029:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
+- **Batch 029:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=6, D=4.
 - **Batch 029 QA:** `content/pance/reports/batch-029-qa.json`.
 - **Batch 029 evidence audit:** `content/pance/reports/batch-029-evidence-audit-2026-12-31.md`.
 - **Batch 028 QA:** `content/pance/reports/batch-028-qa.json`.
@@ -87,6 +87,9 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 025 evidence audit:** `content/pance/reports/batch-025-evidence-audit-2026-12-31.md`.
 - **Batch 024 QA:** `content/pance/reports/batch-024-qa.json`.
 - **Batch 024 evidence audit:** `content/pance/reports/batch-024-evidence-audit-2026-12-31.md`.
+- Exam 2 corrective audit: `content/pance/reports/exam-2-corrective-audit-2026-12-31.md`.
+- Nine repeated clinical-decision pairs were replaced with distinct questions; broader semantic-overlap review remains outstanding.
+- Exam 2 domain and task distributions remain outside blueprint targets; do not treat Exam 2 as release-ready.
 - Independent clinician review and full-bank semantic duplicate screening remain outstanding.
 - No merge or deployment is claimed.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
