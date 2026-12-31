@@ -632,31 +632,31 @@
   {
     "id": "PANCE-0459",
     "domain": "Cardiovascular",
-    "subcategory": "Emergency treatment refusal—decision-specific capacity and informed refusal",
+    "subcategory": "Safe handoff communication—transfer of a patient with acute cardiovascular instability",
     "clinicalTask": "professional_practice",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with severe hypertension and acute pulmonary edema is alert and refuses hospital admission after the clinician explains the immediate risks. The patient can accurately describe the condition and consequences but continues to disagree with the recommendation. What is the most appropriate next step?",
+    "stem": "A patient with acute pulmonary edema is being transferred from the emergency department to the intensive care unit. Which handoff practice best supports continuity and patient safety?",
     "options": {
-      "A": "Assume incapacity because the patient refuses recommended care",
-      "B": "Ask family to override the decision without assessing the patient",
-      "C": "Assess and document decision-specific capacity, ensure understanding and voluntariness, discuss alternatives, and respect an informed refusal if capacity is present",
-      "D": "Physically restrain the patient solely because the decision is medically unwise"
+      "A": "Send the patient with a copy of the chart and assume the receiving team will review it",
+      "B": "Provide a structured verbal handoff covering illness severity, current status, treatments and response, pending results, anticipated risks, and contingency plans, with an opportunity for questions and confirmation",
+      "C": "Limit the handoff to the admitting diagnosis to avoid overwhelming the receiving team",
+      "D": "Defer communication of pending test results until the next routine progress note"
     },
-    "correctAnswer": "C",
-    "rationale": "Decision-making capacity is decision-specific and is assessed through the patient's ability to communicate a choice, understand relevant information, appreciate the situation and consequences, and reason about options. A capable adult may refuse recommended treatment, even when the decision carries substantial risk. The clinician should ensure informed, voluntary refusal, explore barriers and alternatives, document the discussion, and provide return precautions when appropriate.",
+    "correctAnswer": "B",
+    "rationale": "A safe handoff is a structured transfer of responsibility that communicates the patient's current condition, severity, treatment and response, pending information, anticipated risks, and contingency plans. The receiver should have an opportunity to ask questions and confirm understanding. Written information supplements but does not replace direct communication for a high-risk transition.",
     "distractorRationales": {
-      "A": "Disagreement with medical advice does not establish incapacity; capacity depends on functional decision-making abilities.",
-      "B": "Family members do not automatically have authority to override a capable adult patient's decision.",
-      "D": "Restraint is not justified solely because a capable patient makes a medically unwise choice."
+      "A": "A chart transfer alone does not ensure that critical information is understood or that responsibility is explicitly transferred.",
+      "C": "Omitting current status, treatment response, and anticipated risks can leave the receiving team unprepared for deterioration.",
+      "D": "Pending results that may alter urgent care must be communicated during the handoff with a clear plan for follow-up."
     },
-    "clinicalPearl": "A capable adult may refuse recommended care; assess the four functional abilities and document informed, voluntary refusal.",
+    "clinicalPearl": "Use a structured, two-way handoff that transfers both clinical information and responsibility, including pending results and contingency plans.",
     "references": [
       {
-        "organization": "American Medical Association",
-        "publicationDate": "2024",
-        "title": "Decisions for Adult Patients Who Lack Capacity",
-        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/decisions-adult-patients-who-lack-capacity"
+        "organization": "Agency for Healthcare Research and Quality",
+        "publicationDate": "2023",
+        "title": "TeamSTEPPS 3.0: Handoff",
+        "url": "https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html"
       }
     ],
     "pediatric": false,
