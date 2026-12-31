@@ -50,6 +50,12 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 016:** 20/20 evidence-verified, IDs `PANCE-0321`–`PANCE-0340`.
 - **Batch 017:** 20/20 evidence-verified, IDs `PANCE-0341`–`PANCE-0360`.
 - **Batch 018:** 20/20 evidence-verified, IDs `PANCE-0361`–`PANCE-0380`.
+- **Batch 019:** 20/20 evidence-verified, IDs `PANCE-0381`–`PANCE-0400`.
+- **Batch 020:** 20/20 evidence-verified, IDs `PANCE-0401`–`PANCE-0420`.
+- **Batch 021:** 20/20 evidence-verified, IDs `PANCE-0421`–`PANCE-0440`.
+- **Batch 022:** 20/20 evidence-verified, IDs `PANCE-0441`–`PANCE-0460`.
+- **Batch 023:** 20/20 evidence-verified, IDs `PANCE-0461`–`PANCE-0480`.
+- **Batch 024:** 20/20 evidence-verified, IDs `PANCE-0481`–`PANCE-0500`.
 
 ## Current inventory (2026-12-30)
 
