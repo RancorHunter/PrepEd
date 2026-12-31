@@ -56,7 +56,7 @@
 - Three individualized distractor rationales per item (60 total).
 - Domain counts: {"Cardiovascular":2,"Dermatologic":1,"Endocrine":2,"Eyes, Ears, Nose, and Throat":2,"GI/nutrition":1,"Genitourinary":1,"Hematologic":1,"Infectious diseases":1,"Musculoskeletal":1,"Neurologic":1,"Psychiatry/behavioral":1,"Pulmonary":2,"Renal":1,"Reproductive":1,"Professional practice":2}.
 - Task counts: {"health_maintenance_prevention":5,"history_taking_physical_examination":7,"pharmaceutical_therapeutics":1,"diagnostic_laboratory_studies":1,"clinical_intervention":1,"most_likely_diagnosis":2,"foundational_scientific_concepts":1,"professional_practice":2}.
-- Answer positions: {"A":20,"B":0,"C":0,"D":0}.
+- Final answer positions: A=5, B=5, C=5, D=5.
 - Content audit only; no CI, runtime integration, production deployment, merge, or independent clinician review is claimed.
 
 ## Answer-key position audit

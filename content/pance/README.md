@@ -78,14 +78,14 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 ### Exam 1 remaining allocation after Batch 010
 
-**50 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-011-qa.json`. The reconciled category allocations are maintained in `content/pance/reports/batch-010-qa.json`.
+**50 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-011-qa.json`.
 
 - Pediatric overlay: 27 completed; 9–18 more needed to finish within the 12–15% target.
 - Surgical overlay: 24 completed; 0–6 more needed to finish within the 8–10% target.
 
 - **Batch 011 distractor explanations:** 60/60 individualized.
 - **Batch 011 references:** 20/20 questions have topic-matched sources.
-- **Batch 011 duplicate review:** manual comparison against all 230 prior questions; no exact or substantially similar tested decision identified; no numeric similarity score generated.
+- **Batch 011 duplicate review:** normalized-token Jaccard screen of stem plus subcategory against all 230 prior questions and within-batch pairs; four same-topic overlaps were replaced, and the final screen had no pairs at or above the 0.48 review threshold.
 - **Batch 011 overlays:** 3 pediatric and 2 surgical items.
 - **Batch 011 QA register:** `content/pance/reports/batch-011-qa.json`.
 - **Batch 011 evidence report:** `content/pance/reports/batch-011-evidence-audit-2026-12-30.md`.
