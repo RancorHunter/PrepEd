@@ -162,7 +162,7 @@ All work remains confined to `feat/pance-question-bank` and the separate PANCE c
 - Batch 015 contains 20/20 evidence-verified questions, IDs `PANCE-0301`–`PANCE-0320`.
 - Pediatric overlay: 1/300 (0.33%) at this early stage; future Exam 2 batches must bring the total into the 12–15% target.
 - Surgical overlay: 0/300 at this early stage; future Exam 2 batches must bring the total into the 8–10% target.
-- All 60 distractor explanations are individualized; all 20 questions have topic-matched references.
+- All 60 distractor explanations are option-specific; all 20 questions have topic-matched references. Correct-answer text is verified against the keyed option.
 - QA register: `content/pance/reports/batch-015-qa.json`.
 - Evidence report: `content/pance/reports/batch-015-evidence-audit-2026-12-30.md`.
 
