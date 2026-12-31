@@ -3,21 +3,18 @@
 ## Scope
 - IDs: PANCE-0191–PANCE-0210 (exactly 20).
 - Branch: `feat/pance-question-bank`.
-- Evidence state: item-level answer, rationale, distractor, clinical pearl, source relevance, and blueprint mapping review recorded.
+- Evidence state: answer, rationale, clinical pearl, three option-specific distractor explanations, source relevance, and blueprint mapping reviewed.
 - Independent clinician review has not been performed; `clinicalReviewStatus` remains `not_independently_reviewed`.
+
+## Duplicate-control correction
+A second, full topic-inventory comparison identified overlap between several initial Batch 009 drafts and earlier questions (including HCM, lipoprotein(a), psoriasis, thyroid storm, Lyme disease, rotator cuff injury, migraine, PTSD, OSA, CKD albuminuria, cervical screening, and informed-consent/capacity topics). Those overlapping items were replaced before this corrected batch was finalized. The final 20 items were manually compared against batches 001–008 by topic and tested clinical decision. No numeric lexical or embedding similarity scan was run, so this review is not a mathematical guarantee of semantic uniqueness.
 
 ## Structural checks
 - 20 unique sequential IDs; four A–D options per item; one keyed answer per item.
-- 60 individualized distractor rationales; 20 questions with topic-matched references.
+- 60 individualized distractor rationales; 20 questions with references.
 - Correct-answer positions: A=5, B=5, C=5, D=5.
-- All items carry the required question schema fields.
+- Pediatric and surgical overlays: 0 each.
+- All items retain the required schema; clinical review status is not independently reviewed.
 
 ## Evidence review
-References and claim alignment are documented per item in `batch-009.json` and `batch-009-qa.json`. Current 2026 guidance was used for HCM, primary cardiovascular prevention, acute ischemic stroke, migraine prevention, and early Lyme disease; 2025 guidance was used for ulcerative colitis and rotator cuff injuries; HRSA's updated cervical-screening recommendation is identified as taking effect for most plans beginning in 2027. Other sources are identified with their actual publication/review dates, including older guidelines that remain the cited online guidance.
-
-## Duplicate review limitation
-The scenarios and tested decisions were manually compared against the existing 190-question inventory and within this batch. No repeated tested decision or substantially similar vignette was identified in that review. A numeric lexical or embedding similarity scan was not run for this batch; this is not a mathematical guarantee of semantic uniqueness.
-
-## Overlay
-- Pediatric: 0/20.
-- Surgical: 0/20.
+Current sources were prioritized where available: 2025 ACC pericarditis consensus; CDC 2026 babesiosis care; AUA 2024 overactive bladder guidance; 2025 OCD guidance; 2026 endometriosis guidance; and AHRQ PSNet's 2025 patient-safety review. Publication dates and source URLs are included per item in the JSON and QA register. Older but current online guideline resources are identified by their actual publication dates.

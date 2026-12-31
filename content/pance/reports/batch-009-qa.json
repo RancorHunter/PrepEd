@@ -72,11 +72,11 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual topic/scenario review against prior 190-question inventory; no numeric similarity scan run."
+    "crossBatchDuplicateScreen": "Re-reviewed all 20 items against prior batches 001–008; 17 overlapping topic families were replaced with distinct clinical decisions. Manual scenario/decision comparison completed; no numeric similarity scan run."
   },
   "semanticDuplicateScreen": {
-    "method": "Manual comparison of tested diagnosis/decision, scenario, task, and answer logic against the previously completed 190-question inventory; exact ID and within-batch checks performed. No numeric semantic similarity score generated.",
-    "result": "No repeated tested decision or substantially similar vignette identified in the review performed.",
+    "method": "Manual topic and tested-decision comparison against the 190 questions in batches 001–008; 17 previously overlapping topic families were replaced. Within-batch exact stem/ID review performed. No numeric lexical or embedding score generated.",
+    "result": "No remaining exact duplicate or substantially similar tested decision identified in manual review; this is not a mathematical guarantee of semantic uniqueness.",
     "crossBatchComparedAgainst": 190
   },
   "blueprintCoverage": {
@@ -151,13 +151,13 @@
       "status": "evidence_based_verified",
       "domain": "Cardiovascular",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "A three-generation cardiac family history can identify inherited HCM and relatives at risk for sudden cardiac death; exertional symptoms and a dynamic murmur warrant prompt cardiac evaluation.",
+      "verificationSummary": "Positional pleuritic chest pain with a pericardial friction rub is characteristic of acute pericarditis. Diagnosis is supported by at least one additional finding such as a rub, typical ECG changes, or new/worsening effusion.",
       "sources": [
         {
-          "organization": "AHA/ACC",
-          "publicationDate": "2026",
-          "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060"
+          "organization": "ACC",
+          "publicationDate": "2025",
+          "title": "ACC Expert Consensus Statement on the Diagnosis and Management of Pericarditis",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.023"
         }
       ]
     },
@@ -166,13 +166,13 @@
       "status": "evidence_based_verified",
       "domain": "Cardiovascular",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "The 2026 multisociety primary-prevention guideline recommends measuring Lp(a) in all adults at least once to identify inherited risk that may refine preventive risk assessment.",
+      "verificationSummary": "For uncomplicated acute pericarditis, first-line treatment generally combines an NSAID or aspirin with colchicine; exercise restriction is advised until clinical remission. Gastroprotection may be appropriate with NSAID therapy.",
       "sources": [
         {
-          "organization": "ACC/AHA and partner societies",
-          "publicationDate": "2026",
-          "title": "2026 Guideline on the Primary Prevention of Cardiovascular Disease",
-          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.08.038"
+          "organization": "ACC",
+          "publicationDate": "2025",
+          "title": "ACC Expert Consensus Statement on the Diagnosis and Management of Pericarditis",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.023"
         }
       ]
     },
@@ -181,13 +181,13 @@
       "status": "evidence_based_verified",
       "domain": "Dermatologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Well-demarcated erythematous plaques with silvery scale on extensor surfaces and nail pitting are characteristic of plaque psoriasis.",
+      "verificationSummary": "Persistent central facial erythema, flushing, telangiectasias, and papules/pustules without comedones are typical of rosacea.",
       "sources": [
         {
           "organization": "American Academy of Dermatology",
           "publicationDate": "Current online",
-          "title": "Psoriasis clinical guidance",
-          "url": "https://www.aad.org/public/diseases/psoriasis"
+          "title": "Rosacea: Signs and Symptoms",
+          "url": "https://www.aad.org/public/diseases/rosacea/what-is"
         }
       ]
     },
@@ -196,13 +196,13 @@
       "status": "evidence_based_verified",
       "domain": "Endocrine",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "Thionamide therapy blocks new thyroid hormone synthesis; iodine is administered after the thionamide to inhibit hormone release without providing substrate first. Glucocorticoids reduce peripheral T4-to-T3 conversion and treat relative adrenal insufficiency; beta blockade is used",
+      "verificationSummary": "Pregnancy increases thyroid hormone requirements early. Patients with established hypothyroidism are commonly advised to increase levothyroxine by about 20%–30% when pregnancy is confirmed and obtain prompt TSH monitoring with ongoing dose adjustment.",
       "sources": [
         {
           "organization": "American Thyroid Association",
-          "publicationDate": "2016; current guideline",
-          "title": "2016 Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
-          "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/"
+          "publicationDate": "2017; current guideline",
+          "title": "Guidelines for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum",
+          "url": "https://www.thyroid.org/management-of-thyroid-disease-pregnancy/"
         }
       ]
     },
@@ -211,13 +211,13 @@
       "status": "evidence_based_verified",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Unilateral peritonsillar swelling, uvular deviation, trismus, and a muffled voice are classic for peritonsillar abscess.",
+      "verificationSummary": "Brief position-triggered vertigo with characteristic torsional upbeating nystagmus on Dix-Hallpike testing supports posterior-canal BPPV.",
       "sources": [
         {
-          "organization": "American Academy of Family Physicians",
-          "publicationDate": "2017; current review",
-          "title": "Peritonsillar Abscess",
-          "url": "https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html"
+          "organization": "AAO-HNSF",
+          "publicationDate": "2017; reaffirmed/current online",
+          "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/"
         }
       ]
     },
@@ -226,13 +226,13 @@
       "status": "evidence_based_verified",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "Adult epiglottitis can progress to complete airway obstruction. Avoid agitation and unnecessary pharyngeal manipulation; arrange expert airway management in a controlled environment while initiating appropriate hospital treatment.",
+      "verificationSummary": "Canalith repositioning maneuvers such as the Epley maneuver are recommended for posterior-canal BPPV and address the displaced otoconia causing positional vertigo.",
       "sources": [
         {
-          "organization": "Merck Manual Professional",
-          "publicationDate": "Current online",
-          "title": "Epiglottitis",
-          "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/epiglottitis"
+          "organization": "AAO-HNSF",
+          "publicationDate": "2017; reaffirmed/current online",
+          "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/"
         }
       ]
     },
@@ -256,13 +256,13 @@
       "status": "evidence_based_verified",
       "domain": "Genitourinary",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "An alpha-1 blocker relaxes smooth muscle in the prostate and bladder neck and can improve urinary flow and the chance of a successful trial without catheter in men with acute retention related to BPH.",
+      "verificationSummary": "AUA/SUFU guidance supports offering antimuscarinic medication or a beta-3 agonist for bothersome OAB symptoms, with counseling about adverse effects and shared selection.",
       "sources": [
         {
-          "organization": "American Urological Association",
-          "publicationDate": "2023 amendment; current online",
-          "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia",
-          "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline"
+          "organization": "AUA/SUFU",
+          "publicationDate": "2024",
+          "title": "Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder",
+          "url": "https://www.auanet.org/documents/Guidelines/PDF/2024%20Guidelines/OAB%202024%20Unabridgedv2.pdf"
         }
       ]
     },
@@ -286,13 +286,13 @@
       "status": "evidence_based_verified",
       "domain": "Infectious diseases",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Erythema migrans expands over days and may have uniform erythema or central clearing; a typical lesion in an endemic setting is a clinical diagnosis. Early serology can be falsely negative, so testing should not delay treatment when the lesion is characteristic.",
+      "verificationSummary": "Babesiosis is a tick-borne intraerythrocytic infection that can cause flu-like illness with hemolytic anemia, thrombocytopenia, and sometimes jaundice or splenomegaly; manual peripheral smear review is important.",
       "sources": [
         {
           "organization": "CDC",
-          "publicationDate": "2026-03-27",
-          "title": "Clinical Treatment of Erythema Migrans Rash",
-          "url": "https://www.cdc.gov/lyme/hcp/clinical-care/erythema-migrans-rash.html"
+          "publicationDate": "2026-11-12",
+          "title": "Clinical Care of Babesiosis",
+          "url": "https://www.cdc.gov/babesiosis/hcp/clinical-care/index.html"
         }
       ]
     },
@@ -301,13 +301,13 @@
       "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "Treatment should incorporate tear characteristics, symptoms, functional goals, patient preferences, and evidence for nonoperative and operative options. A structured rehabilitation trial is reasonable for many patients, with reassessment and referral based on response and clinica",
+      "verificationSummary": "Adhesive capsulitis causes painful restriction of both active and passive glenohumeral motion, especially external rotation; diabetes is a recognized associated condition.",
       "sources": [
         {
-          "organization": "American Academy of Orthopaedic Surgeons",
-          "publicationDate": "2025",
-          "title": "Management of Rotator Cuff Injuries: Clinical Practice Guideline",
-          "url": "https://www.aaos.org/quality/quality-programs/rotator-cuff"
+          "organization": "AAFP",
+          "publicationDate": "2019",
+          "title": "Adhesive Capsulitis: Diagnosis and Management",
+          "url": "https://www.aafp.org/afp/2019/0301/p297"
         }
       ]
     },
@@ -316,13 +316,13 @@
       "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "For selected patients with anterior-circulation proximal large-vessel occlusion, early endovascular thrombectomy improves functional outcomes and reduces mortality. IV thrombolysis eligibility should be assessed promptly; one treatment should not unnecessarily delay the other whe",
+      "verificationSummary": "Papilledema requires urgent evaluation for secondary causes of raised intracranial pressure. Neuroimaging, including venography, should exclude a mass lesion and cerebral venous sinus thrombosis before lumbar puncture; opening pressure and CSF composition are then assessed.",
       "sources": [
         {
-          "organization": "AHA/ASA",
-          "publicationDate": "2026",
-          "title": "Guideline for the Early Management of Patients With Acute Ischemic Stroke",
-          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+          "organization": "JNNP/UK consensus group",
+          "publicationDate": "2018; current consensus guidance",
+          "title": "Idiopathic Intracranial Hypertension: Consensus Guidelines on Management",
+          "url": "https://jnnp.bmj.com/content/89/10/1088"
         }
       ]
     },
@@ -331,13 +331,13 @@
       "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "The 2026 AAN/AHS guideline recommends offering preventive treatment to adults with at least four migraine days per month or substantial migraine-related disability. Selection should incorporate efficacy, tolerability, comorbidities, and patient preference.",
+      "verificationSummary": "Current neurology and maternal-fetal medicine guidance recommends at least 0.4 mg folic acid daily before conception and during pregnancy for people with epilepsy taking antiseizure medication; medication selection and seizure control should be reviewed before pregnancy.",
       "sources": [
         {
-          "organization": "AAN/AHS",
-          "publicationDate": "2026-08-31",
-          "title": "Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations",
-          "url": "https://www.neurology.org/doi/full/10.1212/WNL.0000000000214881"
+          "organization": "AAN/AES/SMFM",
+          "publicationDate": "2024",
+          "title": "Teratogenesis, Perinatal, and Neurodevelopmental Outcomes After In Utero Exposure to Antiseizure Medication",
+          "url": "https://www.neurology.org/doi/10.1212/WNL.0000000000209279"
         }
       ]
     },
@@ -346,13 +346,13 @@
       "status": "evidence_based_verified",
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "A manic episode involves a distinct period of elevated, expansive, or irritable mood and increased energy lasting at least 1 week (or any duration if hospitalization is required), with associated symptoms and marked impairment. A manic episode establishes bipolar I disorder.",
+      "verificationSummary": "OCD involves obsessions, compulsions, or both that are time-consuming or cause significant distress or impairment. The patient has intrusive unwanted fears and repetitive checking performed to reduce distress.",
       "sources": [
         {
-          "organization": "American Psychiatric Association",
-          "publicationDate": "2022; current practice guideline",
-          "title": "The American Psychiatric Association Practice Guideline for the Treatment of Patients With Bipolar Disorder",
-          "url": "https://psychiatryonline.org/doi/book/10.1176/appi.books.9780890426807"
+          "organization": "CANMAT/ICOCS",
+          "publicationDate": "2025",
+          "title": "International Guidelines for the Management of Patients With Obsessive-Compulsive Disorder",
+          "url": "https://www.sciencedirect.com/science/article/pii/S002239562500785X"
         }
       ]
     },
@@ -361,13 +361,13 @@
       "status": "evidence_based_verified",
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "PTSD requires a qualifying traumatic exposure and symptom clusters involving intrusion, avoidance, negative alterations in cognition or mood, and arousal/reactivity, lasting more than 1 month and causing clinically significant distress or impairment.",
+      "verificationSummary": "Eating disorders can cause bradycardia, hypotension, orthostasis, hypothermia, dehydration, electrolyte abnormalities, and arrhythmia. A focused medical stability assessment is essential and cannot rely on BMI alone.",
       "sources": [
         {
-          "organization": "VA/DoD",
-          "publicationDate": "2023",
-          "title": "Clinical Practice Guideline for Management of Posttraumatic Stress Disorder and Acute Stress Disorder",
-          "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/"
+          "organization": "NICE",
+          "publicationDate": "2017; current guideline",
+          "title": "Eating Disorders: Recognition and Treatment (NG69)",
+          "url": "https://www.nice.org.uk/guidance/ng69"
         }
       ]
     },
@@ -376,13 +376,13 @@
       "status": "evidence_based_verified",
       "domain": "Pulmonary",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "Symptoms and risk factors warrant clinical assessment and objective testing. A consumer app or questionnaire can support screening but cannot establish the diagnosis or determine severity.",
+      "verificationSummary": "Guidance recommends testing all individuals with COPD for alpha-1 antitrypsin deficiency at least once, regardless of age or ethnicity, because identifying deficiency can affect family counseling and management.",
       "sources": [
         {
-          "organization": "American Academy of Sleep Medicine",
-          "publicationDate": "2017; current online",
-          "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
-          "url": "https://aasm.org/clinical-resources/practice-standards/practice-guidelines/"
+          "organization": "Alpha-1 Foundation",
+          "publicationDate": "2016; current guideline",
+          "title": "The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult",
+          "url": "https://journal.copdfoundation.org/jcopdf/id/1115/The-Diagnosis-and-Management-of-Alpha-1-Antitrypsin-Deficiency-in-the-Adult"
         }
       ]
     },
@@ -391,13 +391,13 @@
       "status": "evidence_based_verified",
       "domain": "Renal",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "ACE inhibitors and ARBs reduce angiotensin II-mediated efferent arteriolar constriction, lowering intraglomerular pressure and albuminuria; they are recommended for many patients with diabetes, hypertension, and albuminuria, with potassium and renal function monitoring.",
+      "verificationSummary": "Reduced perfusion pressure at the affected kidney stimulates juxtaglomerular renin release and activates the renin-angiotensin-aldosterone system, promoting vasoconstriction and sodium retention. Bilateral disease can cause a clinically important creatinine rise after ACE inhibit",
       "sources": [
         {
-          "organization": "KDIGO",
-          "publicationDate": "2024",
-          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
-          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+          "organization": "American Heart Association",
+          "publicationDate": "2022",
+          "title": "Revascularization for Renovascular Disease: A Scientific Statement From the AHA",
+          "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000217"
         }
       ]
     },
@@ -406,13 +406,13 @@
       "status": "evidence_based_verified",
       "domain": "Reproductive",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "HRSA announced updated cervical screening guidance allowing an option for self-collected samples for HPV testing in average-risk individuals aged 30–65; the updated guideline becomes effective for most plans beginning in 2027. Apply current implementation rules and follow-up path",
+      "verificationSummary": "Cyclic pelvic pain, dysmenorrhea, deep dyspareunia, dyschezia, and infertility are characteristic symptoms of endometriosis. A normal examination does not exclude the diagnosis; clinical assessment can support empiric management and imaging when indicated.",
       "sources": [
         {
-          "organization": "Health Resources and Services Administration",
-          "publicationDate": "2026-01-05; effective for most plans 2027",
-          "title": "Women's Preventive Services Guidelines—Cervical Cancer Screening",
-          "url": "https://www.hrsa.gov/womens-guidelines"
+          "organization": "ACOG",
+          "publicationDate": "2026",
+          "title": "Diagnosis of Endometriosis: ACOG Clinical Practice Guideline",
+          "url": "https://www.acog.org/clinical/clinical-guidance/clinical-practice-guideline/articles/2026/03/diagnosis-of-endometriosis"
         }
       ]
     },
@@ -421,13 +421,13 @@
       "status": "evidence_based_verified",
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "Informed consent is a communication and decision process, not merely a signed form. The patient needs understandable information about purpose, risks, benefits, alternatives, and expected outcomes and must be free from undue influence.",
+      "verificationSummary": "An advance directive guides care when the patient lacks decision-making capacity and the document applies to the circumstances. It does not override the contemporaneous wishes of a patient who currently has capacity.",
       "sources": [
         {
-          "organization": "Agency for Healthcare Research and Quality",
+          "organization": "AMA Code of Medical Ethics",
           "publicationDate": "Current online",
-          "title": "Making Informed Consent an Informed Choice",
-          "url": "https://www.ahrq.gov/health-literacy/professional-training/informed-choice/guide.html"
+          "title": "Advance Directives",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/advance-directives"
         }
       ]
     },
@@ -436,13 +436,13 @@
       "status": "evidence_based_verified",
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "Capacity is decision-specific and time-specific. A patient may make a choice clinicians consider unwise and still have capacity. Assess the patient's ability to understand relevant information, appreciate its application, reason about options, and communicate a stable choice; add",
+      "verificationSummary": "Near misses are valuable patient-safety events because they reveal system vulnerabilities before harm occurs. Reporting supports analysis, feedback, and process improvement; it should not be limited to events causing injury.",
       "sources": [
         {
-          "organization": "Agency for Healthcare Research and Quality",
-          "publicationDate": "Current online",
-          "title": "Making Informed Consent an Informed Choice",
-          "url": "https://www.ahrq.gov/health-literacy/professional-training/informed-choice/guide.html"
+          "organization": "AHRQ PSNet",
+          "publicationDate": "2025-03-15",
+          "title": "Reporting Patient Safety Events",
+          "url": "https://psnet.ahrq.gov/primer/reporting-patient-safety-events"
         }
       ]
     }
