@@ -136,7 +136,45 @@
       "professional_practice": 1
     },
     "pediatric": 4,
-    "surgical": 2
+    "surgical": 2,
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 24,
+      "Dermatologic": 7,
+      "Endocrine": 15,
+      "Eyes, Ears, Nose, and Throat": 15,
+      "GI/nutrition": 15,
+      "Genitourinary": 8,
+      "Hematologic": 12,
+      "Infectious diseases": 13,
+      "Musculoskeletal": 17,
+      "Neurologic": 14,
+      "Psychiatry/behavioral": 15,
+      "Pulmonary": 17,
+      "Renal": 9,
+      "Reproductive": 14,
+      "Professional practice": 15
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 41,
+      "diagnostic_laboratory_studies": 18,
+      "most_likely_diagnosis": 35,
+      "health_maintenance_prevention": 26,
+      "clinical_intervention": 25,
+      "pharmaceutical_therapeutics": 31,
+      "foundational_scientific_concepts": 19,
+      "professional_practice": 15
+    },
+    "exam1CumulativePediatric": 11,
+    "exam1RemainingPediatricRange": [
+      25,
+      34
+    ],
+    "exam1CumulativeSurgical": 11,
+    "exam1RemainingSurgicalRange": [
+      13,
+      19
+    ],
+    "exam1RemainingQuestionCount": 210
   },
   "items": [
     {
@@ -216,6 +254,12 @@
           "publicationDate": "2026",
           "title": "Airways Obstruction: Pediatric Care Quick Reference",
           "url": "https://publications.aap.org/pediatriccare/article-lookup/doi/10.1542/aap.ppcqr.396244"
+        },
+        {
+          "organization": "Government of Northwest Territories",
+          "publicationDate": "2020",
+          "title": "Pediatric Clinical Practice Guideline: Epiglottitis",
+          "url": "https://www.hss.gov.nt.ca/professionals/sites/professionals/files/resources/cpgpccn-respiratory-system-pediatric-epiglottitis.pdf"
         }
       ]
     },
@@ -248,6 +292,12 @@
           "publicationDate": "2022",
           "title": "ACR Appropriateness Criteria: Right Upper Quadrant Pain",
           "url": "https://acsearch.acr.org/docs/69474/Narrative"
+        },
+        {
+          "organization": "Tokyo Guidelines",
+          "publicationDate": "2018",
+          "title": "Management Bundles for Acute Cholangitis and Cholecystitis",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.519"
         }
       ]
     },
@@ -356,10 +406,10 @@
       "verificationSummary": "PTSD involves trauma-related intrusion, avoidance, negative cognition/mood, and arousal symptoms lasting more than 1 month and causing significant distress or impairment. The duration and clusters support PTSD.",
       "sources": [
         {
-          "organization": "U.S. Department of Veterans Affairs",
-          "publicationDate": "2026",
-          "title": "Clinician-Administered PTSD Scale for DSM-5",
-          "url": "https://www.ptsd.va.gov/professional/assessment/adult-int/caps.asp"
+          "organization": "U.S. Department of Veterans Affairs, National Center for PTSD",
+          "publicationDate": "2026-09",
+          "title": "PTSD and DSM-5",
+          "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
         }
       ]
     },
