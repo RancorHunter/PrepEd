@@ -1,0 +1,37 @@
+{
+  "batch": 20,
+  "idRange": [
+    "PANCE-0401",
+    "PANCE-0420"
+  ],
+  "exam": 2,
+  "structural": {
+    "validJson": true,
+    "sequentialUniqueIds": true,
+    "fourOptionsEach": true,
+    "oneKeyedAnswerEach": true,
+    "distractorExplanations": 60,
+    "rationalePearlReferenceEach": true
+  },
+  "answerDistribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "overlays": {
+    "pediatric": 4,
+    "surgical": 6,
+    "exam2CumulativeAfterBatch020": {
+      "pediatric": 20,
+      "surgical": 18
+    },
+    "targets": {
+      "pediatric": "36–45/300",
+      "surgical": "24–30/300"
+    }
+  },
+  "evidenceReview": "Author review against cited professional guidance; not independently clinician-reviewed.",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "duplicateReview": "Manual comparison with Exam 2 batches 015–019; no full-bank automated semantic scan."
+}
