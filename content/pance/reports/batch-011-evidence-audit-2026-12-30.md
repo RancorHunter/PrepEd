@@ -10,8 +10,8 @@
 - clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed.
 
 ## Item-level evidence review
-- **PANCE-0231 — Cardiovascular / health_maintenance_prevention:** The 2026 multisociety guideline recommends measuring Lp(a) in all adults at least once. Lp(a) is largely genetically determined and can identify inherited residual ASCVD risk not captured by a standard lipid panel.
-  - ACC/AHA multisociety (2026): 2026 Guideline on the Primary Prevention of Cardiovascular Disease — https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498
+- **PANCE-0231 — Cardiovascular / health_maintenance_prevention:** The 2026 multisociety primary-prevention guideline recommends resistance exercise at least 2 days per week for adults to optimize blood pressure and other cardiometabolic risk factors. It also recommends at least 150 minutes weekly of moderate-intensity or 75 minutes of vigorous aerobic activity, or an equivalent combination.
+  - ACC/AHA multisociety (2026): 2026 Guideline on the Primary Prevention of Cardiovascular Disease — https://www.jacc.org/doi.org/10.1016/j.jacc.2026.08.038
 - **PANCE-0232 — Cardiovascular / history_taking_physical_examination:** The postural trigger and relief with sitting suggest orthostatic hypotension. Supine-to-standing blood pressure and heart-rate measurements directly assess the hemodynamic response; medication review and volume assessment help identify causes.
   - American Heart Association (2024): Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement — https://www.ahajournals.org/doi/10.1161/HYP.0000000000000236
 - **PANCE-0233 — Dermatologic / history_taking_physical_examination:** A changing lesion with ABCDE warning features requires histopathologic evaluation. Complete excisional biopsy with narrow margins, when feasible, preserves assessment of Breslow thickness and other prognostic features.
@@ -26,18 +26,18 @@
   - American Academy of Pediatrics (2013; reaffirmed/current criteria): Acute Bacterial Sinusitis in Children Aged 1 to 18 Years — https://publications.aap.org/pediatrics/article/132/1/e262/31488/Clinical-Practice-Guideline-for-the-Diagnosis-and
 - **PANCE-0238 — GI/nutrition / health_maintenance_prevention:** USPSTF recommends screening average-risk asymptomatic adults from age 45 through 75. Acceptable strategies include annual FIT and colonoscopy every 10 years after a normal examination; intervals depend on the chosen test and findings.
   - USPSTF (2021; current recommendation): Colorectal Cancer: Screening — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening
-- **PANCE-0239 — Genitourinary / history_taking_physical_examination:** Sudden severe scrotal pain, a high-riding or transverse testis, and absent cremasteric reflex strongly suggest torsion. Salvage is time-dependent; immediate surgical evaluation is indicated and imaging must not delay treatment when suspicion is high.
-  - American Urological Association (Current online): Medical Student Curriculum: Acute Scrotum — https://www.auanet.org/education/auauniversity/medical-student-education/medical-student-curriculum/acute-scrotum
-- **PANCE-0240 — Hematologic / most_likely_diagnosis:** Low ferritin and serum iron with increased TIBC and RDW are characteristic of iron-deficiency anemia. The source of iron deficiency should also be identified, considering menstrual and gastrointestinal blood loss and dietary factors.
-  - American Gastroenterological Association (2020): AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia — https://www.gastrojournal.org/article/S0016-5085(20)34847-2/fulltext
+- **PANCE-0239 — Genitourinary / history_taking_physical_examination:** For an undescended testis that has not descended by 6 months corrected age, spontaneous descent is unlikely and referral to an appropriate surgical specialist is recommended. Orchiopexy should be performed within the next year, generally by 18 months of age, to optimize outcomes.
+  - American Urological Association (2014; current guideline): Evaluation and Treatment of Cryptorchidism — https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Cryptorchidism.pdf
+- **PANCE-0240 — Hematologic / most_likely_diagnosis:** G6PD deficiency impairs the red cell's ability to handle oxidative stress. Oxidant medications, including some sulfonamides, can precipitate episodic hemolysis. A negative direct antiglobulin test and bite or blister cells support nonimmune oxidative hemolysis; confirm with a G6PD assay, recognizing that testing during an acute episode can be falsely normal and may need repeating.
+  - Merck Manual Professional Edition (2026; updated online): Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency — https://www.merckmanuals.com/professional/hematology/anemias-caused-by-hemolysis/glucose-6-phosphate-dehydrogenase-g6pd-deficiency
 - **PANCE-0241 — Infectious diseases / health_maintenance_prevention:** PrEP is appropriate for people who may be exposed to HIV and want additional prevention. HIV infection must be excluded before initiation, with regimen-specific baseline evaluation and periodic HIV testing during use; renal function and hepatitis B status are assessed when relevant.
   - CDC (2025; current online guidance): Clinical Guidance for PrEP — https://www.cdc.gov/hivnexus/hcp/prep/index.html
 - **PANCE-0242 — Musculoskeletal / history_taking_physical_examination:** Pain with overhead activity, relatively preserved passive range of motion, and weakness with resisted abduction or external rotation support rotator cuff pathology. The supraspinatus is commonly involved.
   - AAOS (2025): Management of Rotator Cuff Injuries: Clinical Practice Guideline — https://www.aaos.org/quality/quality-programs/upper-extremity-programs/rotator-cuff-injuries/
 - **PANCE-0243 — Neurologic / most_likely_diagnosis:** Brief position-triggered episodes with transient torsional upbeating nystagmus on Dix-Hallpike are typical of posterior-canal BPPV.
   - AAO-HNSF (2017; current guideline): Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update) — https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/
-- **PANCE-0244 — Psychiatry/behavioral / history_taking_physical_examination:** GAD involves excessive, difficult-to-control worry about multiple domains occurring more days than not for at least 6 months, with associated symptoms such as restlessness, fatigue, impaired concentration, irritability, muscle tension, or sleep disturbance.
-  - NIMH (Current online): Generalized Anxiety Disorder: What You Need to Know — https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad
+- **PANCE-0244 — Psychiatry/behavioral / history_taking_physical_examination:** PTSD follows exposure to actual or threatened death, serious injury, or sexual violence and requires symptoms across intrusion, avoidance, negative cognition/mood, and arousal/reactivity domains, with duration longer than 1 month and clinically significant distress or impairment. Symptoms at 6 weeks meet the duration criterion for PTSD rather than acute stress disorder.
+  - VA National Center for PTSD (Updated 2026-09): PTSD and DSM-5 — https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp
 - **PANCE-0245 — Pulmonary / health_maintenance_prevention:** USPSTF recommends annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years, provided they are candidates for and willing to undergo curative treatment.
   - USPSTF (2021; current recommendation): Lung Cancer: Screening — https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening
 - **PANCE-0246 — Pulmonary / history_taking_physical_examination:** A focused sleep history should assess witnessed apneas, daytime symptoms, comorbidities, and safety consequences such as drowsy driving. Questionnaires stratify risk but do not establish diagnosis; polysomnography or appropriate home sleep apnea testing is required.
@@ -62,3 +62,11 @@
 ## Answer-key position audit
 
 A post-authoring audit identified an initial answer-position imbalance. Option labels and corresponding distractor-rationale keys were permuted without changing clinical content. Final correct-answer distribution is A=5, B=5, C=5, D=5; all keys were revalidated.
+
+## Duplicate-screen correction
+
+A normalized-token Jaccard screen against the 230 earlier questions identified four same-topic overlaps (Lp(a), testicular torsion, iron-deficiency anemia, and generalized anxiety disorder). These four questions were replaced with distinct clinical decisions: resistance-exercise prevention, cryptorchidism referral, G6PD oxidative hemolysis, and PTSD recognition. The screen was rerun; no remaining pair met the 0.48 lexical review threshold. This is a lexical screen, not a guarantee of semantic uniqueness.
+
+## Answer-key balance correction
+
+All correct options and their associated distractor explanations were permuted while preserving their wording. Final distribution: A=5, B=5, C=5, D=5.

@@ -73,12 +73,13 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual comparison against prior 230 questions by scenario, tested decision, task, and answer logic; no exact or substantially similar tested decision identified. No numeric lexical or embedding score generated."
+    "crossBatchDuplicateScreen": "A normalized-token Jaccard screen of new stems plus subcategories against the 230 prior questions initially flagged four overlaps. Those four items were replaced and the screen rerun; no remaining pair met the 0.48 review threshold. This lexical screen is not a guarantee of semantic uniqueness."
   },
   "semanticDuplicateScreen": {
-    "method": "Manual comparison of scenarios, tested decisions, clinical tasks, and answer logic against all 230 previous items and within batch.",
-    "result": "No exact duplicate or substantially similar tested decision identified. Not a mathematical guarantee of semantic uniqueness.",
-    "crossBatchComparedAgainst": 230
+    "method": "Initial normalized-token Jaccard review of each new stem plus subcategory against the full 250-item inventory flagged four same-topic overlaps. Replaced PANCE-0231, PANCE-0239, PANCE-0240, and PANCE-0244 with distinct clinical decisions, then reran the review.",
+    "result": "Replacement topics are resistance-exercise prevention, cryptorchidism referral, G6PD oxidative hemolysis, and PTSD recognition. No remaining pair met the 0.48 lexical review threshold.",
+    "crossBatchComparedAgainst": 230,
+    "lexicalReviewThreshold": 0.48
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -153,13 +154,13 @@
       "status": "evidence_based_verified",
       "domain": "Cardiovascular",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "The 2026 multisociety guideline recommends measuring Lp(a) in all adults at least once. Lp(a) is largely genetically determined and can identify inherited residual ASCVD risk not captured by a standard lipid panel.",
+      "verificationSummary": "The 2026 multisociety primary-prevention guideline recommends resistance exercise at least 2 days per week for adults to optimize blood pressure and other cardiometabolic risk factors. It also recommends at least 150 minutes weekly of moderate-intensity or 75 minutes of vigorous aerobic activity, or an equivalent combination.",
       "sources": [
         {
           "organization": "ACC/AHA multisociety",
           "publicationDate": "2026",
           "title": "2026 Guideline on the Primary Prevention of Cardiovascular Disease",
-          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498"
+          "url": "https://www.jacc.org/doi.org/10.1016/j.jacc.2026.08.038"
         }
       ]
     },
@@ -273,13 +274,13 @@
       "status": "evidence_based_verified",
       "domain": "Genitourinary",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Sudden severe scrotal pain, a high-riding or transverse testis, and absent cremasteric reflex strongly suggest torsion. Salvage is time-dependent; immediate surgical evaluation is indicated and imaging must not delay treatment when suspicion is high.",
+      "verificationSummary": "For an undescended testis that has not descended by 6 months corrected age, spontaneous descent is unlikely and referral to an appropriate surgical specialist is recommended. Orchiopexy should be performed within the next year, generally by 18 months of age, to optimize outcomes.",
       "sources": [
         {
           "organization": "American Urological Association",
-          "publicationDate": "Current online",
-          "title": "Medical Student Curriculum: Acute Scrotum",
-          "url": "https://www.auanet.org/education/auauniversity/medical-student-education/medical-student-curriculum/acute-scrotum"
+          "publicationDate": "2014; current guideline",
+          "title": "Evaluation and Treatment of Cryptorchidism",
+          "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Cryptorchidism.pdf"
         }
       ]
     },
@@ -288,13 +289,13 @@
       "status": "evidence_based_verified",
       "domain": "Hematologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Low ferritin and serum iron with increased TIBC and RDW are characteristic of iron-deficiency anemia. The source of iron deficiency should also be identified, considering menstrual and gastrointestinal blood loss and dietary factors.",
+      "verificationSummary": "G6PD deficiency impairs the red cell's ability to handle oxidative stress. Oxidant medications, including some sulfonamides, can precipitate episodic hemolysis. A negative direct antiglobulin test and bite or blister cells support nonimmune oxidative hemolysis; confirm with a G6PD assay, recognizing that testing during an acute episode can be falsely normal and may need repeating.",
       "sources": [
         {
-          "organization": "American Gastroenterological Association",
-          "publicationDate": "2020",
-          "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
-          "url": "https://www.gastrojournal.org/article/S0016-5085(20)34847-2/fulltext"
+          "organization": "Merck Manual Professional Edition",
+          "publicationDate": "2026; updated online",
+          "title": "Glucose-6-Phosphate Dehydrogenase (G6PD) Deficiency",
+          "url": "https://www.merckmanuals.com/professional/hematology/anemias-caused-by-hemolysis/glucose-6-phosphate-dehydrogenase-g6pd-deficiency"
         }
       ]
     },
@@ -348,13 +349,13 @@
       "status": "evidence_based_verified",
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "GAD involves excessive, difficult-to-control worry about multiple domains occurring more days than not for at least 6 months, with associated symptoms such as restlessness, fatigue, impaired concentration, irritability, muscle tension, or sleep disturbance.",
+      "verificationSummary": "PTSD follows exposure to actual or threatened death, serious injury, or sexual violence and requires symptoms across intrusion, avoidance, negative cognition/mood, and arousal/reactivity domains, with duration longer than 1 month and clinically significant distress or impairment. Symptoms at 6 weeks meet the duration criterion for PTSD rather than acute stress disorder.",
       "sources": [
         {
-          "organization": "NIMH",
-          "publicationDate": "Current online",
-          "title": "Generalized Anxiety Disorder: What You Need to Know",
-          "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad"
+          "organization": "VA National Center for PTSD",
+          "publicationDate": "Updated 2026-09",
+          "title": "PTSD and DSM-5",
+          "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
         }
       ]
     },
@@ -450,7 +451,7 @@
     }
   ],
   "answerKeyBalance": {
-    "method": "Deterministic permutation of option labels preserving every option's text and its corresponding distractor explanation; correct answers balanced across A–D.",
+    "method": "Corrected the option-order imbalance and applied a deterministic permutation preserving each option's wording and matching distractor rationale.",
     "distribution": {
       "A": 5,
       "B": 5,
