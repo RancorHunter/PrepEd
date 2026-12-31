@@ -562,31 +562,31 @@
   {
     "id": "PANCE-0417",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Acute pancreatitis—diagnosis and initial treatment",
-    "clinicalTask": "clinical_intervention",
+    "subcategory": "Biliary physiology—cholecystokinin-mediated gallbladder contraction",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has severe epigastric pain radiating to back and lipase 5 times ULN. Stable, no organ failure. Initial management?",
+    "stem": "After a meal containing long-chain fats and amino acids enters the duodenum, which hormone most directly stimulates gallbladder contraction and relaxation of the sphincter of Oddi?",
     "options": {
-      "A": "Prophylactic antibiotics and surgery",
-      "B": "NPO for several days in all cases",
-      "C": "CT in every patient before diagnosis",
-      "D": "Monitored isotonic crystalloid, analgesia, reassessment, early oral feeding as tolerated"
+      "A": "Secretin",
+      "B": "Gastrin",
+      "C": "Cholecystokinin",
+      "D": "Motilin"
     },
-    "correctAnswer": "D",
-    "rationale": "Characteristic pain plus lipase greater than three times ULN satisfies two diagnostic criteria; CT is not required here. Use monitored isotonic fluids, analgesia, and early oral feeding. Routine prophylactic antibiotics are not indicated.",
+    "correctAnswer": "C",
+    "rationale": "Cholecystokinin is released from duodenal and jejunal I cells in response to fatty acids and amino acids. It stimulates gallbladder contraction and promotes sphincter of Oddi relaxation, delivering bile into the duodenum to support fat digestion.",
     "distractorRationales": {
-      "A": "A: Routine antibiotics and surgery are not indicated in uncomplicated pancreatitis.",
-      "B": "B: Prolonged routine fasting is not recommended; feed early as tolerated.",
-      "C": "C: CT is reserved for uncertainty or suspected complications when clinical criteria establish diagnosis."
+      "A": "Secretin is released in response to acid and primarily stimulates pancreatic and biliary bicarbonate secretion.",
+      "B": "Gastrin stimulates gastric acid secretion and gastric motility; it is not the principal hormone for gallbladder contraction.",
+      "D": "Motilin coordinates migrating motor complexes during fasting and does not mediate the postprandial gallbladder response."
     },
-    "clinicalPearl": "Diagnose pancreatitis with two of three criteria; reassess fluids and feed early as tolerated.",
+    "clinicalPearl": "Fat and amino acids stimulate cholecystokinin release, which contracts the gallbladder and relaxes the sphincter of Oddi.",
     "references": [
       {
-        "organization": "ACG",
-        "publicationDate": "2024",
-        "title": "Acute Pancreatitis Guideline",
-        "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx"
+        "organization": "NCBI Bookshelf",
+        "publicationDate": "2023",
+        "title": "Physiology, Gastrointestinal Hormones",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK538337/"
       }
     ],
     "pediatric": false,
@@ -597,31 +597,31 @@
   {
     "id": "PANCE-0418",
     "domain": "Reproductive",
-    "subcategory": "Preeclampsia with severe features—34 weeks",
-    "clinicalTask": "clinical_intervention",
-    "population": "Adult",
+    "subcategory": "Prenatal care—gestational diabetes screening",
+    "clinicalTask": "health_maintenance_prevention",
+    "population": "Pregnant adult",
     "difficulty": "moderate",
-    "stem": "At 34 weeks, a patient has repeated BP 168/112 and persistent severe headache with proteinuria; platelets and creatinine normal. Management?",
+    "stem": "A 31-year-old with no known diabetes has an uncomplicated pregnancy and is now 26 weeks' gestation. Which preventive screening is routinely recommended at this stage?",
     "options": {
-      "A": "Urgently treat BP, give magnesium sulfate, plan delivery after stabilization",
-      "B": "Discharge for routine follow-up",
-      "C": "ACE inhibitor and continue pregnancy to term",
-      "D": "Wait for thrombocytopenia"
+      "A": "Annual fasting insulin measurement",
+      "B": "Routine pancreatic CT",
+      "C": "Screening for gestational diabetes",
+      "D": "No glucose assessment until labor"
     },
-    "correctAnswer": "A",
-    "rationale": "Severe-range hypertension and persistent neurologic symptoms indicate preeclampsia with severe features. Stabilize BP with pregnancy-appropriate medication, administer magnesium, and plan delivery at or beyond 34 weeks after stabilization.",
+    "correctAnswer": "C",
+    "rationale": "Screening for gestational diabetes is routinely performed at 24 to 28 weeks in pregnant patients not already known to have diabetes. Identifying hyperglycemia allows treatment to reduce maternal and fetal complications. Earlier testing may be appropriate when risk factors or suspected preexisting diabetes are present.",
     "distractorRationales": {
-      "B": "B: Severe hypertension and neurologic symptoms require inpatient management.",
-      "C": "C: ACE inhibitors are contraindicated in pregnancy; expectant management to term is inappropriate.",
-      "D": "D: Normal platelets do not exclude severe disease; do not delay treatment."
+      "A": "Fasting insulin is not a validated routine screening test for gestational diabetes.",
+      "B": "Pancreatic imaging has no role in routine gestational diabetes screening.",
+      "D": "Deferring assessment until labor misses the opportunity to identify and treat hyperglycemia during pregnancy."
     },
-    "clinicalPearl": "Treat severe BP promptly, give magnesium, and plan delivery at 34 weeks or later after stabilization.",
+    "clinicalPearl": "Screen for gestational diabetes at 24–28 weeks when preexisting diabetes has not already been diagnosed.",
     "references": [
       {
-        "organization": "ACOG",
-        "publicationDate": "2020; reaffirmed",
-        "title": "Preeclampsia Guideline",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2024",
+        "title": "Screening for Gestational and Pregestational Diabetes in Pregnancy",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin"
       }
     ],
     "pediatric": false,
