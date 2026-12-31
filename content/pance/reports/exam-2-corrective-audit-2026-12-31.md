@@ -15,6 +15,14 @@
 - Normalized `PANCE-0431` population from `Pediatric/adolescent` to `Pediatric`.
 - Updated Batch 021 QA record.
 
+### Batch 027 full replacement — 2026-12-31
+- Replaced all 20 questions in Batch 027, preserving IDs `PANCE-0541`–`PANCE-0560` and the 300-question inventory.
+- The replacement set contains 7 history/examination, 7 most-likely-diagnosis, 3 foundational-science, 1 health-maintenance, and 2 professional-practice questions. Answer positions are balanced A=5, B=5, C=5, D=5. No pediatric or surgical overlay flags were added.
+- Content domains represented: Cardiovascular (2), Dermatologic (2), EENT (2), Hematologic (2), Musculoskeletal (2), Psychiatry/Behavioral (2), Renal (2), Reproductive (4), and Professional Practice (2).
+- All 20 have four options, one keyed answer, three distractor explanations, a rationale, a clinical pearl, and a topic-matched reference. All are `complete_draft` and `not_independently_reviewed`.
+- Task taxonomy was normalized to the repository's existing `most_likely_diagnosis` and `foundational_scientific_concepts` values. Answer-option order and distractor-rationale keys were rebalanced together; the final answer-key distribution is 5 per letter.
+- Batch 027 QA was rewritten after fetching and checking the committed batch. Clinical claims, reference currency, and semantic uniqueness still require further audit.
+
 ### Batch 028 full replacement — 2026-12-31
 - Replaced all 20 prior questions in Batch 028 while preserving IDs `PANCE-0561`–`PANCE-0580` and the 300-question inventory.
 - Replacement topics now include major depressive disorder, mania, generalized anxiety disorder, suicide-risk assessment, panic disorder, Parkinson disease, multiple sclerosis, migraine, myasthenia gravis, cerebellar localization, asthma, COPD, obstructive sleep apnea, pulmonary embolism, psoriasis, decision-making capacity, informed consent, heart-failure physiology, V/Q physiology, and neuromuscular-junction physiology.
@@ -61,27 +69,27 @@ The full-bank semantic duplicate audit remains open. These replacements do not e
 
 ## Recount after Batch 028 replacement
 
-Counts below were recomputed from the 300 question records in Batches 015–029 after the replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
+Counts below were recomputed from the 300 question records in Batches 015–029 after the Batch 027 replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
 
 ### Medical-content domains
 
 | NCCPA domain | Current | Approx. target |
 |---|---:|---:|
-| Cardiovascular | 28 | 33 |
+| Cardiovascular | 27 | 33 |
 | Dermatologic | 10 | 12 |
-| Endocrine | 23 | 18 |
-| Eyes/Ears/Nose/Throat | 16 | 18 |
-| Gastrointestinal/Nutrition | 35 | 24 |
-| Genitourinary | 12 | 12 |
-| Hematologic | 14 | 15 |
-| Infectious Diseases | 27 | 21 |
-| Musculoskeletal | 22 | 24 |
+| Endocrine | 22 | 18 |
+| Eyes/Ears/Nose/Throat | 17 | 18 |
+| Gastrointestinal/Nutrition | 33 | 24 |
+| Genitourinary | 11 | 12 |
+| Hematologic | 15 | 15 |
+| Infectious Diseases | 26 | 21 |
+| Musculoskeletal | 23 | 24 |
 | Neurologic | 21 | 21 |
 | Professional Practice | 14 | 18 |
 | Psychiatry/Behavioral | 18 | 21 |
-| Pulmonary | 27 | 27 |
+| Pulmonary | 26 | 27 |
 | Renal | 14 | 15 |
-| Reproductive | 19 | 21 |
+| Reproductive | 23 | 21 |
 | **Total** | **300** | **300** |
 
 Domain distribution remains imbalanced. Gastrointestinal/Nutrition, Endocrine, and Infectious Diseases remain over target; Cardiovascular, Dermatologic, EENT, Hematologic, Musculoskeletal, Professional Practice, Psychiatry/Behavioral, Renal, and Reproductive remain under target.
@@ -90,14 +98,14 @@ Domain distribution remains imbalanced. Gastrointestinal/Nutrition, Endocrine, a
 
 | Clinical task | Current | Approx. target |
 |---|---:|---:|
-| History taking / physical examination | 15 | 48 |
-| Diagnostic / laboratory studies | 42 | 30 |
-| Most likely diagnosis | 20 | 54 |
-| Health maintenance / prevention | 30 | 33 |
-| Clinical intervention | 94 | 48 |
-| Pharmaceutical therapeutics | 84 | 45 |
-| Foundational scientific concepts | 7 | 24 |
-| Professional practice | 8 | 18 |
+| History taking / physical examination | 20 | 48 |
+| Diagnostic / laboratory studies | 37 | 30 |
+| Most likely diagnosis | 27 | 54 |
+| Health maintenance / prevention | 29 | 33 |
+| Clinical intervention | 91 | 48 |
+| Pharmaceutical therapeutics | 76 | 45 |
+| Foundational scientific concepts | 10 | 24 |
+| Professional practice | 10 | 18 |
 | **Total** | **300** | **300** |
 
 Task balance improved in the intended direction, but remains substantially deficient in history/examination, diagnosis, foundational science, and professional practice. Clinical intervention and pharmaceutical therapeutics remain heavily overrepresented. Future replacements must change the actual tested clinical decision, not merely relabel task metadata.
