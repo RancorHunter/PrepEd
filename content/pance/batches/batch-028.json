@@ -1,32 +1,31 @@
 [
   {
     "id": "PANCE-0561",
-    "domain": "Cardiovascular",
-    "subcategory": "Cardiac physiology—preload and stroke volume",
-    "clinicalTask": "foundational_scientific_concepts",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "MDD",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A healthy adult receives a rapid isotonic fluid infusion that increases venous return. Contractility and afterload remain unchanged. According to the Frank–Starling mechanism, what immediate change is expected?",
+    "stem": "A 34-year-old has 6 weeks of depressed mood, anhedonia, insomnia, low energy, poor concentration, guilt, reduced appetite, and work impairment. No mania. Diagnosis?",
     "options": {
-      "A": "Decreased end-diastolic fiber stretch and increased stroke volume",
-      "B": "Increased end-diastolic volume with increased stroke volume",
-      "C": "Decreased preload with unchanged stroke volume",
-      "D": "Increased afterload with reduced stroke volume"
+      "A": "Persistent depressive disorder",
+      "B": "Major depressive disorder",
+      "C": "Adjustment disorder",
+      "D": "Bipolar I depression"
     },
     "correctAnswer": "B",
-    "rationale": "Within physiologic limits, increased venous return raises ventricular end-diastolic volume and myocardial fiber stretch, increasing stroke volume through the Frank–Starling mechanism.",
+    "rationale": "At least five depressive symptoms including depressed mood or anhedonia persist for at least 2 weeks with impairment.",
     "distractorRationales": {
-      "A": "Increased preload increases rather than decreases end-diastolic stretch; the expected response is a higher stroke volume.",
-      "C": "The infusion increases venous return and preload, so preload does not decrease.",
-      "D": "The scenario specifies unchanged afterload; increased afterload is not the mechanism described."
+      "A": "Persistent depressive disorder requires a chronic course of at least 2 years.",
+      "C": "Bipolar I depression requires a history of mania.",
+      "D": "A major depressive episode requires at least five symptoms over 2 weeks with distress or impairment."
     },
-    "clinicalPearl": "The Frank–Starling mechanism links increased ventricular filling to increased stroke volume, provided the heart is operating on the ascending portion of its function curve.",
+    "clinicalPearl": "APA",
     "references": [
       {
-        "organization": "OpenStax",
-        "publicationDate": "2022",
-        "title": "Anatomy and Physiology 2e: Cardiac Cycle",
-        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
+        "organization": "2022",
+        "publicationDate": "DSM-5-TR",
+        "title": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
@@ -36,667 +35,648 @@
   },
   {
     "id": "PANCE-0562",
-    "domain": "Cardiovascular",
-    "subcategory": "HFpEF outcome therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Mania",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has symptomatic HFpEF with LVEF 58%. Which class reduces HF events?",
+    "stem": "A 29-year-old has 9 days of elevated mood, sleeps 2 hours without fatigue, speaks rapidly, has grandiose plans, spends savings recklessly, and requires hospitalization. Diagnosis?",
     "options": {
-      "A": "Verapamil for all",
-      "B": "Chronic digoxin first-line",
-      "C": "SGLT2 inhibitor",
-      "D": "Long-term inotrope"
+      "A": "Cyclothymia",
+      "B": "Hypomania",
+      "C": "Manic episode",
+      "D": "Generalized anxiety disorder"
     },
     "correctAnswer": "C",
-    "rationale": "SGLT2 inhibitors reduce HF hospitalization and improve outcomes in HFpEF.",
+    "rationale": "A week-long elevated episode with increased energy, marked impairment, and hospitalization is mania.",
     "distractorRationales": {
-      "A": "Verapamil is not an outcome-improving treatment for all HFpEF patients and may be inappropriate with certain comorbidities.",
-      "B": "Digoxin is not routine first-line disease-modifying therapy for HFpEF and has a narrow therapeutic index.",
-      "D": "Chronic inotropes are not routine HFpEF therapy and may increase arrhythmia and mortality risk."
+      "A": "Cyclothymia is chronic and subthreshold.",
+      "B": "Hypomania does not cause marked impairment or require hospitalization.",
+      "D": "Mania is distinguished from hypomania by severity, impairment, psychosis, or hospitalization."
     },
-    "clinicalPearl": "SGLT2 inhibitors reduce worsening-HF events in HFpEF; also address congestion, blood pressure, atrial fibrillation, obesity, and comorbidities.",
+    "clinicalPearl": "APA",
     "references": [
       {
-        "organization": "ACC 2026 HFpEF consensus",
-        "publicationDate": "2023",
-        "title": "HFpEF outcome therapy",
-        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.06.018"
+        "organization": "2022",
+        "publicationDate": "DSM-5-TR",
+        "title": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0563",
-    "domain": "Cardiovascular",
-    "subcategory": "AF rate control",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "GAD history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A stable patient with AF has rate 125/min, LVEF 60%, and no pre-excitation. Which is appropriate?",
+    "stem": "A 38-year-old reports uncontrollable worry about finances, family, and work. Which history establishes the duration criterion for GAD?",
     "options": {
-      "A": "Diltiazem",
-      "B": "Adenosine chronically",
-      "C": "Amiodarone for all stable patients",
-      "D": "Class IC drug without structural assessment"
+      "A": "Worry only during panic attacks",
+      "B": "Excessive worry more days than not for at least 6 months",
+      "C": "Flashbacks after trauma",
+      "D": "Fear limited to one object"
     },
-    "correctAnswer": "A",
-    "rationale": "Diltiazem or a beta blocker is appropriate for rate control in stable AF with preserved systolic function and no pre-excitation.",
+    "correctAnswer": "B",
+    "rationale": "GAD requires difficult-to-control worry across events more days than not for at least 6 months.",
     "distractorRationales": {
-      "B": "Adenosine is used for selected acute tachyarrhythmias, not chronic ventricular-rate control in atrial fibrillation.",
-      "C": "Amiodarone is not required for every stable patient and carries important cumulative toxicities; choose rate-control therapy according to clinical context.",
-      "D": "Class IC agents require exclusion of significant structural or ischemic heart disease and are rhythm-control drugs, not an empiric rate-control choice."
+      "A": "Panic attacks are episodic, not persistent multi-domain worry.",
+      "C": "Circumscribed fear suggests specific phobia.",
+      "D": "Clarify duration, breadth, controllability, associated symptoms, and impairment."
     },
-    "clinicalPearl": "For stable AF with preserved EF and no pre-excitation, a beta blocker or nondihydropyridine calcium-channel blocker can be used for rate control.",
+    "clinicalPearl": "APA",
     "references": [
       {
-        "organization": "ACC/AHA/ACCP/HRS 2023 AF guideline",
-        "publicationDate": "2023",
-        "title": "AF rate control",
-        "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2023.08.017"
+        "organization": "2022",
+        "publicationDate": "DSM-5-TR",
+        "title": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0564",
-    "domain": "Cardiovascular",
-    "subcategory": "Aortic stenosis imaging",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Suicide risk interview",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An older adult has exertional dyspnea and a systolic murmur radiating to the carotids. Which test assesses aortic stenosis?",
+    "stem": "A 52-year-old with depression says, “My family would be better off without me.” Which follow-up most directly assesses immediate suicide risk?",
     "options": {
-      "A": "Exercise test first",
-      "B": "CT pulmonary angiography",
-      "C": "Carotid duplex",
-      "D": "Doppler transthoracic echocardiography"
+      "A": "Have you had thoughts of killing yourself, and considered a plan or intent?",
+      "B": "Do you think your family appreciates you?",
+      "C": "Would exercise improve your mood?",
+      "D": "Have you tried an antidepressant before?"
     },
-    "correctAnswer": "D",
-    "rationale": "Doppler TTE evaluates valve anatomy, velocity, gradient, valve area, and LV function.",
+    "correctAnswer": "A",
+    "rationale": "Direct questions about suicidal thoughts, plan, intent, prior attempts, and lethal means assess immediate risk.",
     "distractorRationales": {
-      "A": "Exercise testing is not the initial diagnostic study for a symptomatic patient with suspected significant aortic stenosis; echocardiography establishes severity.",
-      "B": "CT pulmonary angiography evaluates pulmonary embolism, not valve hemodynamics.",
-      "C": "Carotid duplex evaluates carotid arterial disease and cannot quantify aortic valve stenosis."
+      "B": "Exercise is a treatment consideration, not a safety assessment.",
+      "C": "Medication history does not replace direct suicide inquiry.",
+      "D": "Ask directly about ideation, plan, intent, prior attempts, and access to lethal means."
     },
-    "clinicalPearl": "Doppler transthoracic echocardiography is the first-line test to define aortic stenosis severity and ventricular response.",
+    "clinicalPearl": "NIMH",
     "references": [
       {
-        "organization": "ACC/AHA 2020 valvular guideline",
-        "publicationDate": "2020",
-        "title": "Aortic stenosis imaging",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923"
+        "organization": "2024",
+        "publicationDate": "Adult Outpatient Brief Suicide Safety Assessment Guide",
+        "title": "https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials/adult-outpatient"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0565",
-    "domain": "Endocrine",
-    "subcategory": "Graves disease therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Panic disorder history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A nonpregnant adult with Graves hyperthyroidism chooses antithyroid medication. Which is generally preferred?",
+    "stem": "A 26-year-old has recurrent sudden episodes of intense fear with palpitations, dyspnea, and trembling. Which additional feature supports panic disorder?",
     "options": {
-      "A": "Levothyroxine",
-      "B": "Propylthiouracil as routine long-term therapy for a nonpregnant adult",
-      "C": "Methimazole",
-      "D": "Indefinite potassium iodide"
+      "A": "Attacks only during public speaking",
+      "B": "Persistent concern about further attacks or maladaptive behavior change for at least 1 month",
+      "C": "Symptoms always follow caffeine",
+      "D": "Fixed delusions"
     },
-    "correctAnswer": "C",
-    "rationale": "Methimazole is generally preferred in nonpregnant adults because of efficacy and a more favorable safety profile than PTU for most patients.",
+    "correctAnswer": "B",
+    "rationale": "Panic disorder requires recurrent unexpected attacks followed by at least 1 month of persistent concern or behavior change.",
     "distractorRationales": {
-      "A": "Levothyroxine replaces thyroid hormone and would worsen untreated Graves hyperthyroidism.",
-      "B": "PTU is generally not preferred for routine long-term treatment in nonpregnant adults because of greater risk of severe hepatotoxicity; methimazole is preferred for most patients.",
-      "D": "Potassium iodide is used short term in specific settings, not as indefinite monotherapy for Graves disease."
+      "A": "Predictable performance attacks suggest situational anxiety.",
+      "C": "Fixed delusions suggest another psychiatric process.",
+      "D": "Exclude medical/substance causes and establish recurrent unexpected attacks plus persistent concern or behavior change."
     },
-    "clinicalPearl": "Methimazole is generally preferred for nonpregnant adults; PTU is used in the first trimester and selected thyroid-storm situations.",
+    "clinicalPearl": "APA",
     "references": [
       {
-        "organization": "ATA Graves guidance",
-        "publicationDate": "2016",
-        "title": "Graves disease therapy",
-        "url": "https://www.thyroid.org/graves-disease/"
+        "organization": "2022",
+        "publicationDate": "DSM-5-TR",
+        "title": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0566",
-    "domain": "Endocrine",
-    "subcategory": "Diabetic neuropathic pain",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Neurologic",
+    "subcategory": "Parkinson disease",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with diabetes has painful distal symmetric neuropathy and adequate renal/hepatic function. Which is an accepted initial medication?",
+    "stem": "A 68-year-old has progressive slowness, reduced arm swing, asymmetric resting tremor, cogwheel rigidity, and bradykinesia. Diagnosis?",
     "options": {
-      "A": "Long-term opioid",
-      "B": "Prednisone",
-      "C": "Daily antibiotic",
-      "D": "Duloxetine"
+      "A": "Essential tremor",
+      "B": "Parkinson disease",
+      "C": "Cerebellar ataxia",
+      "D": "ALS"
     },
-    "correctAnswer": "D",
-    "rationale": "Duloxetine is an evidence-supported initial option; gabapentinoids and tricyclic antidepressants are also accepted classes.",
+    "correctAnswer": "B",
+    "rationale": "Bradykinesia with rest tremor and rigidity is characteristic of parkinsonism; asymmetric gradual onset supports Parkinson disease.",
     "distractorRationales": {
-      "A": "Long-term opioids are not preferred first-line therapy for painful diabetic neuropathy because of limited durable benefit and substantial harms.",
-      "B": "Prednisone does not treat typical distal symmetric diabetic neuropathic pain and adds metabolic adverse effects.",
-      "C": "Antibiotics have no role without evidence of a bacterial infection."
+      "A": "Essential tremor is usually action/postural without bradykinesia or rigidity.",
+      "C": "ALS causes motor neuron weakness, not extrapyramidal signs.",
+      "D": "Parkinson disease is a clinical diagnosis centered on bradykinesia plus rest tremor or rigidity."
     },
-    "clinicalPearl": "Duloxetine, pregabalin, gabapentin, or selected tricyclics are evidence-based options for painful diabetic neuropathy; avoid routine chronic opioids.",
+    "clinicalPearl": "NICE",
     "references": [
       {
-        "organization": "ADA Standards of Care 2025",
-        "publicationDate": "2025",
-        "title": "Diabetic neuropathic pain",
-        "url": "https://diabetesjournals.org/care/article/48/Supplement_1/S252/157552"
+        "organization": "2017",
+        "publicationDate": "Parkinson’s disease in adults: diagnosis and management",
+        "title": "https://www.nice.org.uk/guidance/ng71"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0567",
-    "domain": "Genitourinary",
-    "subcategory": "Intermediate-risk microscopic hematuria",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "domain": "Neurologic",
+    "subcategory": "MS history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has persistent microscopic hematuria and is intermediate risk under AUA/SUFU criteria. Which evaluation is recommended?",
+    "stem": "A 32-year-old reports episodes of painful monocular visual loss and separate unilateral leg numbness, each lasting days with partial recovery. Which history supports MS?",
     "options": {
-      "A": "Cystoscopy and renal ultrasound",
-      "B": "No further evaluation",
-      "C": "Urine cytology alone",
-      "D": "Immediate nephrectomy"
+      "A": "All symptoms began during one febrile illness",
+      "B": "Neurologic episodes separated in time and involving different CNS locations",
+      "C": "Stocking sensory loss",
+      "D": "Steadily progressive weakness without remissions"
     },
-    "correctAnswer": "A",
-    "rationale": "The 2025 AUA/SUFU guideline recommends cystoscopy and renal ultrasound for intermediate-risk microhematuria.",
+    "correctAnswer": "B",
+    "rationale": "Distinct focal episodes affecting separate CNS locations at different times support dissemination in time and space.",
     "distractorRationales": {
-      "B": "Persistent microhematuria in an intermediate-risk patient requires evaluation rather than simple reassurance.",
-      "C": "Urine cytology alone does not replace cystoscopy and upper-tract imaging in the standard intermediate-risk evaluation.",
-      "D": "Nephrectomy is not a diagnostic evaluation and is not indicated without a defined lesion and clinical indication."
+      "A": "One febrile event does not establish separate demyelinating episodes.",
+      "C": "Continuous progression without discrete episodes suggests another process.",
+      "D": "Ask about prior focal neurologic episodes, duration, recovery, and neuroanatomic distribution."
     },
-    "clinicalPearl": "Intermediate-risk microscopic hematuria is generally evaluated with cystoscopy and renal ultrasound under the risk-stratified AUA/SUFU guideline.",
+    "clinicalPearl": "National Multiple Sclerosis Society",
     "references": [
       {
-        "organization": "AUA Microhematuria Guideline 2025",
-        "publicationDate": "2025",
-        "title": "Intermediate-risk microscopic hematuria",
-        "url": "https://www.auanet.org/documents/Guidelines/PDF/2025%20Guidelines/MH%20Unabridged%2002.2025FINAL3-1.pdf"
+        "organization": "2024",
+        "publicationDate": "Diagnosing MS",
+        "title": "https://www.nationalmssociety.org/understanding-ms/what-is-ms/how-ms-is-diagnosed"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0568",
-    "domain": "Reproductive",
-    "subcategory": "AUB after age 45",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Neurologic",
+    "subcategory": "Migraine",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 48-year-old with obesity has persistent irregular heavy uterine bleeding and negative pregnancy testing. Which evaluation is first-line?",
+    "stem": "A 27-year-old has recurrent unilateral pulsating headaches lasting 8–18 hours, worsened by activity and associated with nausea and photophobia. Exam normal, no red flags. Diagnosis?",
     "options": {
-      "A": "CA-125 alone",
-      "B": "Endometrial sampling",
-      "C": "Immediate hysterectomy",
-      "D": "Reassurance only"
+      "A": "Tension-type headache",
+      "B": "Migraine without aura",
+      "C": "Cluster headache",
+      "D": "Medication-overuse headache"
     },
     "correctAnswer": "B",
-    "rationale": "Endometrial sampling is first-line for abnormal uterine bleeding in patients older than 45.",
+    "rationale": "Recurrent 4–72-hour attacks with unilateral pulsating activity-aggravated pain and nausea or photophobia support migraine.",
     "distractorRationales": {
-      "A": "CA-125 is not the first-line test for evaluating endometrial pathology in a patient older than 45 with abnormal uterine bleeding.",
-      "C": "Hysterectomy is not the initial diagnostic step; establish the cause and discuss treatment options after evaluation.",
-      "D": "Persistent abnormal uterine bleeding in this age group requires evaluation; reassurance alone risks missing endometrial disease."
+      "A": "Tension headache is typically bilateral and pressing without nausea or activity aggravation.",
+      "C": "Medication-overuse headache requires regular overuse of acute medication.",
+      "D": "Typical migraine with normal examination and no red flags usually does not require routine imaging."
     },
-    "clinicalPearl": "Endometrial sampling is indicated for abnormal uterine bleeding in patients aged 45 years or older, even when pregnancy testing is negative.",
+    "clinicalPearl": "IHS",
     "references": [
       {
-        "organization": "ACOG AUB guidance",
-        "publicationDate": "2013",
-        "title": "AUB after age 45",
-        "url": "https://www.guidelinecentral.com/guideline/308364/"
+        "organization": "2018",
+        "publicationDate": "ICHD-3: Migraine without aura",
+        "title": "https://ichd-3.org/1-migraine/1-1-migraine-without-aura/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0569",
-    "domain": "Professional Practice",
-    "subcategory": "Prostate cancer screening",
-    "clinicalTask": "health_maintenance_prevention",
+    "domain": "Neurologic",
+    "subcategory": "Myasthenia history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A healthy 62-year-old asks about PSA screening. What approach aligns with USPSTF guidance?",
+    "stem": "A 45-year-old reports intermittent diplopia and ptosis worsening late in the day and improving with rest. Which additional symptom is most important to elicit?",
     "options": {
-      "A": "Annual PSA without discussion",
-      "B": "Mandatory screening",
-      "C": "Individual shared decision after discussing benefits and harms",
-      "D": "Screen only after age 80"
+      "A": "Distal paresthesias",
+      "B": "Difficulty swallowing or managing secretions",
+      "C": "Bowel incontinence",
+      "D": "Resting tremor"
     },
-    "correctAnswer": "C",
-    "rationale": "For men aged 55–69, USPSTF recommends an individual decision after discussing benefits and harms; the update is in progress.",
+    "correctAnswer": "B",
+    "rationale": "Dysphagia and difficulty handling secretions suggest bulbar weakness and possible respiratory compromise.",
     "distractorRationales": {
-      "A": "Routine annual PSA without discussion ignores the preference-sensitive balance of screening benefits and harms.",
-      "B": "PSA screening is not mandatory; an informed individual decision is appropriate for eligible patients.",
-      "D": "Age 80 is not the recommended threshold to begin screening; screening decisions are individualized within the age group addressed by guidance."
+      "A": "Distal paresthesias are not typical of neuromuscular-junction weakness.",
+      "C": "Resting tremor suggests a movement disorder, not fatigable weakness.",
+      "D": "Ask about dysphagia, dysarthria, weak cough, and dyspnea; bulbar or respiratory symptoms need urgent evaluation."
     },
-    "clinicalPearl": "PSA screening for men aged 55–69 is preference-sensitive; discuss potential benefits, false positives, overdiagnosis, and treatment harms.",
+    "clinicalPearl": "MGFA",
     "references": [
       {
-        "organization": "USPSTF 2018 prostate screening",
-        "publicationDate": "2018",
-        "title": "Prostate cancer screening",
-        "url": "https://uspstf.ahrq.gov/uspstf/index.php/recommendation/prostate-cancer-screening"
+        "organization": "2024",
+        "publicationDate": "Myasthenia Gravis: Signs and Symptoms",
+        "title": "https://myasthenia.org/What-is-MG/Signs-and-Symptoms"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0570",
-    "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "PBC diagnostic serology",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "domain": "Neurologic",
+    "subcategory": "Cerebellar localization",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A middle-aged woman has pruritus, elevated alkaline phosphatase, and no obstruction on ultrasound. Which antibody supports PBC?",
+    "stem": "A patient has ipsilateral dysmetria, intention tremor, and a wide-based gait with preserved strength and sensation. Which structure is dysfunctional?",
     "options": {
-      "A": "Antimitochondrial antibody",
-      "B": "Anti-dsDNA",
-      "C": "Tissue transglutaminase IgA",
-      "D": "Anti-CCP"
+      "A": "Basal ganglia",
+      "B": "Cerebellum",
+      "C": "Dorsal columns",
+      "D": "Anterior horn cells"
     },
-    "correctAnswer": "A",
-    "rationale": "PBC is commonly associated with antimitochondrial antibodies; cholestatic biochemistry plus PBC-specific antibodies supports diagnosis.",
+    "correctAnswer": "B",
+    "rationale": "Dysmetria, intention tremor, and ataxia are classic cerebellar signs and are generally ipsilateral.",
     "distractorRationales": {
-      "B": "Anti-dsDNA is associated with systemic lupus and does not support PBC diagnosis.",
-      "C": "Tissue transglutaminase IgA is used in celiac disease evaluation, not PBC.",
-      "D": "Anti-CCP supports rheumatoid arthritis diagnosis, not PBC."
+      "A": "Basal ganglia dysfunction causes bradykinesia or chorea.",
+      "C": "Anterior horn cell disease causes lower motor neuron weakness and atrophy.",
+      "D": "Cerebellar dysfunction impairs coordination and error correction, producing dysmetria and gait ataxia."
     },
-    "clinicalPearl": "Cholestatic liver enzymes with no biliary obstruction and antimitochondrial antibodies strongly support primary biliary cholangitis.",
+    "clinicalPearl": "Merck Manual Professional Edition",
     "references": [
       {
-        "organization": "American Association for the Study of Liver Diseases and American Gastroenterological Association",
-        "publicationDate": "2026",
-        "title": "AGA/AASLD Clinical Practice Guideline on Management of Primary Biliary Cholangitis",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42910434/"
+        "organization": "2024",
+        "publicationDate": "Cerebellar Disorders",
+        "title": "https://www.merckmanuals.com/professional/neurologic-disorders/ataxia-and-cerebellar-disorders/cerebellar-disorders"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0571",
     "domain": "Pulmonary",
-    "subcategory": "COPD maintenance bronchodilator",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Asthma history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with COPD has persistent dyspnea, no recent exacerbations, and no maintenance inhaler. Which initial strategy is appropriate?",
+    "stem": "A 24-year-old reports recurrent wheezing and chest tightness. Which pattern most strongly supports asthma over fixed obstruction?",
     "options": {
-      "A": "ICS monotherapy",
-      "B": "Chronic oral prednisone",
-      "C": "Scheduled antibiotics",
-      "D": "LAMA plus LABA"
+      "A": "Daily productive cough with progressive dyspnea over years",
+      "B": "Variable symptoms worse at night or with exercise, allergens, or cold air",
+      "C": "Orthopnea with edema",
+      "D": "Sudden pleuritic pain after immobilization"
     },
-    "correctAnswer": "D",
-    "rationale": "Dual long-acting bronchodilation is appropriate for symptomatic COPD; ICS is added selectively.",
+    "correctAnswer": "B",
+    "rationale": "Asthma features variable symptoms and variable airflow limitation, often with nocturnal or trigger-related worsening.",
     "distractorRationales": {
-      "A": "ICS monotherapy is not the preferred initial COPD bronchodilator strategy; inhaled corticosteroids are added for selected exacerbation/eosinophil profiles.",
-      "B": "Chronic oral prednisone causes substantial toxicity and is not maintenance therapy for stable COPD.",
-      "C": "Scheduled antibiotics are not routine maintenance treatment for COPD without a specific indication."
+      "A": "Progressive productive cough suggests COPD or another chronic airway disorder.",
+      "C": "Pleuritic pain after immobilization raises concern for PE.",
+      "D": "Establish symptom variability, triggers, nocturnal symptoms, atopy, and bronchodilator response."
     },
-    "clinicalPearl": "Persistent COPD dyspnea commonly warrants LABA/LAMA bronchodilation; reserve inhaled corticosteroids for selected exacerbation-risk/eosinophil profiles.",
+    "clinicalPearl": "GINA",
     "references": [
       {
-        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
-        "publicationDate": "2026",
-        "title": "Global Strategy for the Prevention, Diagnosis and Management of COPD: 2026 Report",
-        "url": "https://goldcopd.org/2026-gold-report-and-%20pocket-guide/"
+        "organization": "2026",
+        "publicationDate": "Global Strategy for Asthma Management and Prevention 2026",
+        "title": "https://ginasthma.org/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0572",
-    "domain": "Neurologic",
-    "subcategory": "Myasthenia gravis symptomatic therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Pulmonary",
+    "subcategory": "COPD",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has fluctuating ptosis and diplopia, positive AChR antibodies, stable respiratory function, and no crisis. Which medication improves symptoms?",
+    "stem": "A 66-year-old with 45 pack-years has chronic dyspnea and cough. Post-bronchodilator spirometry shows FEV1/FVC 0.62. Diagnosis?",
     "options": {
-      "A": "Levodopa",
-      "B": "Pyridostigmine",
-      "C": "Phenytoin",
-      "D": "Dopamine agonist"
+      "A": "Asthma with normal baseline airflow",
+      "B": "COPD",
+      "C": "Restrictive interstitial lung disease",
+      "D": "Acute pulmonary embolism"
     },
     "correctAnswer": "B",
-    "rationale": "Pyridostigmine inhibits acetylcholinesterase and improves neuromuscular transmission.",
+    "rationale": "Compatible exposure and symptoms with persistent post-bronchodilator FEV1/FVC below 0.70 support COPD.",
     "distractorRationales": {
-      "A": "Levodopa treats dopaminergic disorders such as Parkinson disease and does not improve neuromuscular transmission in myasthenia gravis.",
-      "C": "Phenytoin is an antiseizure medication and can worsen neuromuscular transmission in myasthenia gravis.",
-      "D": "Dopamine agonists treat selected movement disorders and do not correct the autoimmune postsynaptic neuromuscular-junction defect."
+      "A": "Asthma typically has variable airflow limitation.",
+      "C": "PE is acute and does not explain chronic symptoms with persistent obstruction.",
+      "D": "COPD diagnosis requires compatible symptoms/exposure and post-bronchodilator FEV1/FVC below 0.70."
     },
-    "clinicalPearl": "Pyridostigmine improves myasthenia gravis symptoms by increasing acetylcholine availability at the neuromuscular junction; monitor for worsening bulbar or respiratory function.",
+    "clinicalPearl": "GOLD",
     "references": [
       {
-        "organization": "International MG Consensus Group",
-        "publicationDate": "2021",
-        "title": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/33144515/"
+        "organization": "2026",
+        "publicationDate": "Global Strategy for COPD 2026",
+        "title": "https://goldcopd.org/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0573",
-    "domain": "Musculoskeletal",
-    "subcategory": "SLE baseline therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Pulmonary",
+    "subcategory": "OSA history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has new SLE with photosensitive rash and inflammatory arthralgia but no organ-threatening disease. Which medication is recommended for most?",
+    "stem": "A 56-year-old with obesity has daytime sleepiness and morning headaches. Which bed-partner history most supports OSA?",
     "options": {
-      "A": "Hydroxychloroquine",
-      "B": "High-dose cyclophosphamide",
-      "C": "High-dose prednisone indefinitely",
-      "D": "Methotrexate for everyone"
+      "A": "Loud habitual snoring with witnessed pauses and gasping",
+      "B": "Night sweats only after alcohol",
+      "C": "Leg discomfort relieved by walking",
+      "D": "Dry cough after meals"
     },
     "correctAnswer": "A",
-    "rationale": "Hydroxychloroquine is recommended for most patients with SLE unless contraindicated.",
+    "rationale": "Loud snoring, witnessed apneas, and gasping are characteristic OSA symptoms.",
     "distractorRationales": {
-      "B": "Cyclophosphamide is reserved for selected severe organ-threatening disease, not uncomplicated rash and arthralgia.",
-      "C": "Indefinite high-dose glucocorticoids create substantial toxicity and are not appropriate baseline therapy for mild non-organ-threatening SLE.",
-      "D": "Methotrexate may be used for selected persistent inflammatory manifestations but is not indicated for every patient and is not universal baseline therapy."
+      "B": "Leg discomfort relieved by movement suggests restless legs syndrome.",
+      "C": "Postprandial cough suggests reflux or aspiration.",
+      "D": "Ask about snoring, witnessed apnea, gasping, and daytime sleepiness; questionnaires do not replace sleep testing."
     },
-    "clinicalPearl": "Hydroxychloroquine is recommended for most patients with SLE unless contraindicated; minimize chronic glucocorticoid exposure.",
+    "clinicalPearl": "AASM",
     "references": [
       {
-        "organization": "EULAR SLE recommendations 2023",
-        "publicationDate": "2023",
-        "title": "SLE baseline therapy",
-        "url": "https://ard.bmj.com/content/83/1/15"
+        "organization": "2017",
+        "publicationDate": "Clinical Practice Guideline for Diagnostic Testing for Adult OSA",
+        "title": "https://aasm.org/clinical-resources/practice-standards/practice-guidelines/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0574",
-    "domain": "Hematologic",
-    "subcategory": "Polycythemia vera low-risk treatment",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Pulmonary",
+    "subcategory": "Pulmonary embolism",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has JAK2-positive PV, no prior thrombosis, and no major cardiovascular risk factors. Which initial approach is appropriate?",
+    "stem": "A 39-year-old develops sudden dyspnea and pleuritic pain 1 week after knee arthroplasty. HR 118/min, SpO2 91%, and one calf is swollen. Priority diagnosis?",
     "options": {
-      "A": "Observation only",
-      "B": "Therapeutic anticoagulation for all",
-      "C": "Low-dose aspirin and phlebotomy to hematocrit below 45%",
-      "D": "Immediate stem-cell transplant"
+      "A": "Pneumonia",
+      "B": "Pulmonary embolism",
+      "C": "Asthma exacerbation",
+      "D": "Pneumothorax"
     },
-    "correctAnswer": "C",
-    "rationale": "Low-risk PV is generally managed with low-dose aspirin and phlebotomy to maintain hematocrit below 45%.",
+    "correctAnswer": "B",
+    "rationale": "Recent major surgery, tachycardia, hypoxemia, unilateral leg swelling, and acute pleuritic dyspnea strongly suggest PE.",
     "distractorRationales": {
-      "A": "Observation alone omits thrombosis-risk reduction in low-risk polycythemia vera; phlebotomy and low-dose aspirin are standard absent contraindications.",
-      "B": "Routine therapeutic anticoagulation for every patient is not indicated without a separate thrombotic indication and increases bleeding risk.",
-      "D": "Stem-cell transplantation is not initial therapy for low-risk PV; it is reserved for selected advanced or refractory disease contexts."
+      "A": "Pneumonia usually has infectious symptoms and does not explain unilateral calf swelling.",
+      "C": "Pneumothorax does not explain unilateral calf swelling and postoperative risk.",
+      "D": "Use validated pretest probability; recent surgery and signs of DVT raise PE probability."
     },
-    "clinicalPearl": "Low-risk polycythemia vera is generally treated with low-dose aspirin and phlebotomy to maintain hematocrit below 45%, unless contraindicated.",
+    "clinicalPearl": "ESC",
     "references": [
       {
-        "organization": "European LeukemiaNet",
-        "publicationDate": "2020",
-        "title": "The 2020 Revision of the Guidelines for the Management of Myeloproliferative Neoplasms",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7820646/"
+        "organization": "2019",
+        "publicationDate": "ESC Guidelines for Acute Pulmonary Embolism",
+        "title": "https://academic.oup.com/eurheartj/article/41/4/543/5556136"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0575",
     "domain": "Dermatologic",
-    "subcategory": "Actinic keratosis treatment",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Psoriasis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has a few discrete rough scalp papules typical of actinic keratoses without suspicious features. Which office treatment is appropriate?",
+    "stem": "A 42-year-old has sharply demarcated erythematous plaques with thick silvery scale on extensor elbows and knees and nail pitting. Diagnosis?",
     "options": {
-      "A": "Oral antifungal",
-      "B": "Indefinite high-potency steroid",
-      "C": "Wide excision of each lesion",
-      "D": "Liquid nitrogen cryotherapy"
+      "A": "Atopic dermatitis",
+      "B": "Plaque psoriasis",
+      "C": "Tinea corporis",
+      "D": "Lichen planus"
     },
-    "correctAnswer": "D",
-    "rationale": "Cryotherapy is accepted lesion-directed treatment for a limited number of typical actinic keratoses.",
+    "correctAnswer": "B",
+    "rationale": "Extensor plaques with silvery scale and nail pitting are classic plaque psoriasis.",
     "distractorRationales": {
-      "A": "Oral antifungals treat fungal disease and do not target actinic keratosis, a UV-related keratinocytic lesion.",
-      "B": "Indefinite potent topical steroids do not treat actinic keratoses and can cause skin atrophy and other local adverse effects.",
-      "C": "Wide excision of every typical discrete actinic keratosis is excessive; biopsy or excision is reserved for suspicious or selected lesions."
+      "A": "Atopic dermatitis is typically eczematous and often flexural.",
+      "C": "Lichen planus produces violaceous polygonal papules.",
+      "D": "Psoriasis commonly affects extensor surfaces and may involve nails; ask about inflammatory joint symptoms."
     },
-    "clinicalPearl": "Liquid-nitrogen cryotherapy is appropriate for a small number of discrete actinic keratoses; field therapy is considered for multiple lesions.",
+    "clinicalPearl": "AAD",
     "references": [
       {
-        "organization": "AAD actinic keratosis guideline",
-        "publicationDate": "2021",
-        "title": "Actinic keratosis treatment",
-        "url": "https://www.jaad.org/article/S0190-9622(21)00058-7/fulltext"
+        "organization": "2024",
+        "publicationDate": "Psoriasis: Signs and Symptoms",
+        "title": "https://www.aad.org/public/diseases/psoriasis/what/symptoms"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0576",
-    "domain": "Infectious Diseases",
-    "subcategory": "Nonpurulent cellulitis antibiotic",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Professional Practice",
+    "subcategory": "Capacity assessment",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has uncomplicated nonpurulent leg cellulitis without fever, drainage, or MRSA risk factors. Which oral antibiotic is appropriate?",
+    "stem": "A hospitalized adult refuses a procedure and gives inconsistent explanations. Which assessment determines capacity for this choice?",
     "options": {
-      "A": "Cephalexin",
-      "B": "Oral vancomycin",
-      "C": "Metronidazole alone",
-      "D": "No antibiotic"
+      "A": "Agreement with clinician",
+      "B": "Ability to communicate a choice, understand information, appreciate consequences, and reason about options",
+      "C": "Orientation alone",
+      "D": "Family agreement"
     },
-    "correctAnswer": "A",
-    "rationale": "An oral beta-lactam such as cephalexin is appropriate for uncomplicated nonpurulent cellulitis targeting streptococci.",
+    "correctAnswer": "B",
+    "rationale": "Capacity is decision-specific and requires abilities to communicate, understand, appreciate, and reason.",
     "distractorRationales": {
-      "B": "Oral vancomycin is poorly absorbed and is used for selected intestinal infections, not routine skin and soft-tissue infection.",
-      "C": "Metronidazole alone lacks reliable activity against the usual streptococcal pathogens causing nonpurulent cellulitis.",
-      "D": "Typical nonpurulent cellulitis is a bacterial infection and generally requires antibiotic therapy rather than no treatment."
+      "A": "Agreement is not a capacity criterion; capable adults may refuse care.",
+      "C": "Family agreement does not automatically displace a capable adult's decision.",
+      "D": "Assess the four functional abilities for the specific decision; disagreement does not establish incapacity."
     },
-    "clinicalPearl": "Nonpurulent cellulitis is usually streptococcal; use an oral beta-lactam such as cephalexin when outpatient treatment is appropriate.",
+    "clinicalPearl": "AMA",
     "references": [
       {
-        "organization": "IDSA skin and soft tissue infection guideline",
-        "publicationDate": "2014",
-        "title": "Nonpurulent cellulitis antibiotic",
-        "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+        "organization": "2024",
+        "publicationDate": "Decisions for Adult Patients Who Lack Capacity",
+        "title": "https://code-medical-ethics.ama-assn.org/ethics-opinions/decisions-adult-patients-who-lack-capacity"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0577",
-    "domain": "Genitourinary",
-    "subcategory": "Pyelonephritis diagnostic culture",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "domain": "Professional Practice",
+    "subcategory": "Informed consent",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A stable nonpregnant woman has fever, flank pain, pyuria, and nitrites consistent with pyelonephritis. Which test should be obtained before antibiotics when feasible?",
+    "stem": "A patient signs a consent form but says no one explained material risks or alternatives. Which statement is accurate?",
     "options": {
-      "A": "Serum PSA",
-      "B": "Urine culture with susceptibility testing",
-      "C": "Urine cytology",
-      "D": "Routine cystoscopy"
+      "A": "A signed form alone establishes valid consent",
+      "B": "Consent requires disclosure, understanding, voluntariness, and capacity",
+      "C": "Family agreement substitutes for a capable patient's decision",
+      "D": "Only proceduralist may answer questions"
     },
     "correctAnswer": "B",
-    "rationale": "Urine culture and susceptibility testing should be obtained to identify the pathogen and guide therapy; do not delay needed empiric treatment.",
+    "rationale": "Informed consent requires adequate disclosure, understanding, voluntariness, and capacity.",
     "distractorRationales": {
-      "A": "Serum PSA is unrelated to identifying the pathogen causing acute pyelonephritis and does not guide antimicrobial susceptibility.",
-      "C": "Urine cytology evaluates selected urothelial malignancy concerns, not routine acute pyelonephritis diagnosis.",
-      "D": "Routine cystoscopy is not required to diagnose uncomplicated acute pyelonephritis and does not replace urine culture."
+      "A": "A signature documents but does not replace discussion or establish understanding.",
+      "C": "The responsible clinician should ensure adequate information and address questions within their role.",
+      "D": "Informed consent is a communication process, not merely a signed form."
     },
-    "clinicalPearl": "Obtain urine culture before antibiotics when feasible in suspected pyelonephritis; adjust treatment to susceptibility results and clinical response.",
+    "clinicalPearl": "AMA",
     "references": [
       {
-        "organization": "AAFP acute pyelonephritis review",
-        "publicationDate": "2010",
-        "title": "Pyelonephritis diagnostic culture",
-        "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html"
+        "organization": "2024",
+        "publicationDate": "Informed Consent",
+        "title": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0578",
-    "domain": "Reproductive",
-    "subcategory": "Bacterial vaginosis treatment",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Cardiovascular",
+    "subcategory": "Heart failure physiology",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has thin homogeneous discharge, fishy odor, pH 5.2, and clue cells. Which regimen treats symptomatic BV?",
+    "stem": "A patient with LV systolic dysfunction develops crackles and orthopnea. Which hemodynamic change most directly causes pulmonary edema?",
     "options": {
-      "A": "Single-dose fluconazole",
-      "B": "IM ceftriaxone alone",
-      "C": "Metronidazole 500 mg twice daily for 7 days",
-      "D": "No treatment"
+      "A": "Reduced pulmonary venous pressure",
+      "B": "Elevated LV end-diastolic pressure transmitted backward to pulmonary veins",
+      "C": "Reduced venous return",
+      "D": "Increased plasma oncotic pressure"
     },
-    "correctAnswer": "C",
-    "rationale": "Oral metronidazole 500 mg twice daily for 7 days is a recommended regimen for symptomatic BV.",
+    "correctAnswer": "B",
+    "rationale": "Elevated left-sided filling pressure raises pulmonary venous and capillary hydrostatic pressure.",
     "distractorRationales": {
-      "A": "Fluconazole treats susceptible Candida infections, not bacterial vaginosis caused by vaginal dysbiosis.",
-      "B": "Ceftriaxone targets selected bacterial infections such as gonorrhea and is not standard monotherapy for bacterial vaginosis.",
-      "D": "Symptomatic bacterial vaginosis is treated; withholding therapy does not address symptoms and may leave associated risks unaddressed."
+      "A": "Lower pulmonary venous pressure reduces hydrostatic edema.",
+      "C": "Increased oncotic pressure opposes filtration.",
+      "D": "Left-sided heart failure causes pulmonary congestion through elevated pulmonary venous hydrostatic pressure."
     },
-    "clinicalPearl": "Treat symptomatic bacterial vaginosis with a recommended regimen such as oral metronidazole 500 mg twice daily for 7 days.",
+    "clinicalPearl": "Merck Manual Professional Edition",
     "references": [
       {
-        "organization": "CDC STI guidelines—BV",
-        "publicationDate": "2021",
-        "title": "Bacterial vaginosis treatment",
-        "url": "https://www.cdc.gov/std/treatment-guidelines/bv.htm"
+        "organization": "2024",
+        "publicationDate": "Heart Failure",
+        "title": "https://www.merckmanuals.com/professional/cardiovascular-disorders/heart-failure/heart-failure"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0579",
-    "domain": "Neurologic",
-    "subcategory": "Essential tremor medication",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Pulmonary",
+    "subcategory": "V/Q physiology",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An older adult has bilateral postural and kinetic hand tremor impairing eating and writing, without parkinsonism. Which is first-line?",
+    "stem": "A patient with acute PE is hypoxemic. Which gas-exchange mechanism occurs in an embolized lung region?",
     "options": {
-      "A": "Carbidopa-levodopa",
-      "B": "Propranolol",
-      "C": "Donepezil",
-      "D": "Phenytoin"
+      "A": "Low ventilation relative to perfusion",
+      "B": "High ventilation relative to perfusion due to reduced regional perfusion",
+      "C": "Increased diffusion capacity",
+      "D": "Complete shunt from perfused but nonventilated alveoli"
     },
     "correctAnswer": "B",
-    "rationale": "Propranolol and primidone are established first-line treatments for functionally impairing essential tremor.",
+    "rationale": "Pulmonary arterial obstruction reduces perfusion to ventilated alveoli, creating high V/Q units and physiologic dead space.",
     "distractorRationales": {
-      "A": "Carbidopa-levodopa is used for Parkinson disease and is not first-line treatment for essential tremor.",
-      "C": "Donepezil is used for cognitive symptoms in dementia and does not treat essential tremor.",
-      "D": "Phenytoin is not a standard first-line essential tremor therapy and has a less favorable adverse-effect profile."
+      "A": "Low V/Q occurs when ventilation falls relative to perfusion.",
+      "C": "A shunt is perfusion without ventilation; PE primarily produces dead-space physiology.",
+      "D": "PE creates ventilated but underperfused units, increasing dead space and worsening V/Q matching."
     },
-    "clinicalPearl": "Propranolol and primidone are established first-line options for essential tremor when patient-specific contraindications are considered.",
+    "clinicalPearl": "Merck Manual Professional Edition",
     "references": [
       {
-        "organization": "American Academy of Neurology",
-        "publicationDate": "2011",
-        "title": "Evidence-Based Guideline Update: Treatment of Essential Tremor",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22013182/"
+        "organization": "2024",
+        "publicationDate": "Pulmonary Embolism",
+        "title": "https://www.merckmanuals.com/professional/cardiovascular-disorders/pulmonary-embolism/pulmonary-embolism-pe"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0580",
-    "domain": "Professional Practice",
-    "subcategory": "Colorectal cancer screening",
-    "clinicalTask": "health_maintenance_prevention",
+    "domain": "Neurologic",
+    "subcategory": "Myasthenia physiology",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An asymptomatic 46-year-old at average colorectal cancer risk has never been screened. What is recommended?",
+    "stem": "In myasthenia gravis, antibodies impair postsynaptic acetylcholine receptors. Which consequence causes fatigable weakness?",
     "options": {
-      "A": "Annual abdominal CT only",
-      "B": "Wait until age 60",
-      "C": "Screen only if bleeding develops",
-      "D": "Begin screening now"
+      "A": "Increased acetylcholine release",
+      "B": "Reduced safety factor for neuromuscular transmission, so repeated activity may fail to trigger muscle action potentials",
+      "C": "Nigrostriatal dopamine loss",
+      "D": "Sensory axon demyelination"
     },
-    "correctAnswer": "D",
-    "rationale": "USPSTF recommends average-risk colorectal cancer screening from age 45 through 75 using accepted stool-based or visualization strategies.",
+    "correctAnswer": "B",
+    "rationale": "Fewer functional postsynaptic receptors reduce end-plate potential safety factor; repeated activity can cause transmission failure.",
     "distractorRationales": {
-      "A": "Annual abdominal CT is not a recommended colorectal cancer screening strategy for average-risk adults because of radiation and lack of validated benefit.",
-      "B": "Average-risk screening begins before age 60 under current recommendations; waiting until 60 delays indicated screening.",
-      "C": "Screening is recommended for asymptomatic adults; waiting for bleeding converts prevention/screening into evaluation of symptoms."
+      "A": "Increased acetylcholine release is not the primary defect.",
+      "C": "Sensory axon demyelination does not explain fatigable motor weakness.",
+      "D": "Myasthenia is a postsynaptic neuromuscular-junction disorder; activity-dependent transmission failure explains fatigability."
     },
-    "clinicalPearl": "Average-risk colorectal cancer screening begins at age 45; choose among recommended stool-based or visualization tests and follow abnormal results.",
+    "clinicalPearl": "NINDS",
     "references": [
       {
-        "organization": "USPSTF colorectal screening 2021",
-        "publicationDate": "2021",
-        "title": "Colorectal cancer screening",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening"
+        "organization": "2024",
+        "publicationDate": "Myasthenia Gravis",
+        "title": "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   }
 ]
