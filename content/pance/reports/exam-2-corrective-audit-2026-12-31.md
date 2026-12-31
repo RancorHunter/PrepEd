@@ -169,6 +169,10 @@ Counts were recomputed from all 300 current records in Batches 015–029 after t
 - Batch 026: updated anterior uveitis (AAO 2025), testicular cancer (AUA 2023 amendment), adult bronchiectasis (ERS 2025), and G6PD deficiency (current Merck Manual Professional topic).
 - The source pages/guidelines were located and the reference fields were fetched back from GitHub. These updates improve source specificity and currency but do not replace claim-by-claim verification of every option, answer key, or rationale.
 
+### Additional source corrections in Batches 015–016
+- `PANCE-0305`: added the 2021 Pituitary Society consensus for Cushing disease diagnosis alongside the Endocrine Society screening guideline.
+- `PANCE-0340`: replaced the generic AHIMA homepage with the AHIMA EHR amendments toolkit and CMS documentation-integrity guidance.
+
 ### Additional source-currentness corrections in Batches 015–023
 - `PANCE-0313`: added the 2025 EULAR PMR/large-vessel vasculitis recommendations (published July 2026) alongside the classification criteria.
 - `PANCE-0348`: retained the final 2013 AAO-HNSF Bell's Palsy guideline; the December 2026 update page is not treated as a final replacement guideline.
