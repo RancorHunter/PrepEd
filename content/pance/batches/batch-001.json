@@ -151,7 +151,7 @@
     },
     {
       "id": "PANCE-0005",
-      "domain": "Cardiovascular",
+      "domain": "Endocrine",
       "subcategory": "Pheochromocytoma",
       "clinicalTask": "most_likely_diagnosis",
       "population": "Adult",
@@ -747,38 +747,32 @@
     },
     {
       "id": "PANCE-0021",
-      "domain": "Infectious diseases",
-      "subcategory": "GAS pharyngitis in child",
-      "clinicalTask": "diagnostic_laboratory_studies",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Acute otitis media—diagnosis",
+      "clinicalTask": "most_likely_diagnosis",
       "population": "Pediatric",
-      "difficulty": "moderate",
-      "stem": "A 9-year-old has fever, exudative tonsils, tender anterior nodes, and no cough. RADT is negative. What next?",
+      "difficulty": "Easy",
+      "stem": "A 20-month-old has 2 days of fever and ear pain. Otoscopy shows moderate bulging of the right tympanic membrane with middle-ear effusion. Which diagnosis best explains these findings?",
       "options": {
-        "A": "Throat culture confirmation",
-        "B": "Empiric antibiotics without testing",
-        "C": "Heterophile antibody test",
-        "D": "No further testing"
+        "A": "Acute otitis media",
+        "B": "Otitis media with effusion",
+        "C": "Acute otitis externa",
+        "D": "Eustachian tube dysfunction"
       },
       "correctAnswer": "A",
-      "rationale": "In symptomatic children aged 3 years or older, a negative rapid antigen test generally needs backup throat culture.",
+      "rationale": "Moderate tympanic-membrane bulging with middle-ear effusion and acute symptoms meets the AAP diagnostic criteria for acute otitis media.",
       "distractorRationales": {
-        "B": "Empiric antibiotics without testing is not indicated solely from this presentation when a confirmatory test can be obtained; use testing to establish GAS and avoid unnecessary antimicrobial exposure.",
-        "C": "A heterophile antibody test evaluates infectious mononucleosis, not GAS pharyngitis, and is not the next test for this classic GAS presentation.",
-        "D": "No further testing risks missing GAS in a symptomatic child; a negative RADT should be followed by throat culture or an appropriately validated molecular test."
+        "B": "Otitis media with effusion is middle-ear fluid without the acute inflammatory symptoms and bulging tympanic membrane that define this presentation.",
+        "C": "Otitis externa involves inflammation of the external auditory canal, often with tragal or pinna tenderness and canal edema; it does not cause a bulging tympanic membrane with middle-ear effusion.",
+        "D": "Eustachian tube dysfunction can cause pressure, popping, or a retracted tympanic membrane, but it does not explain acute fever, otalgia, and moderate tympanic-membrane bulging."
       },
-      "clinicalPearl": "A negative rapid antigen test in children generally requires culture confirmation.",
+      "clinicalPearl": "Do not diagnose acute otitis media without middle-ear effusion; moderate or severe tympanic-membrane bulging is a key diagnostic sign.",
       "references": [
         {
-          "organization": "IDSA",
-          "publicationDate": "2025/2026",
-          "title": "IDSA Clinical Practice Guideline Update on Group A Streptococcal Pharyngitis",
-          "url": "https://www.idsociety.org/practice-guideline/streptococcal-pharyngitis2/"
-        },
-        {
-          "organization": "CDC",
-          "publicationDate": "2025",
-          "title": "Clinical Guidance for Group A Streptococcal Pharyngitis",
-          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/strep-throat.html"
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2013",
+          "title": "The Diagnosis and Management of Acute Otitis Media",
+          "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/"
         }
       ],
       "pediatric": true,
@@ -1226,32 +1220,44 @@
     },
     {
       "id": "PANCE-0034",
-      "domain": "Psychiatry/behavioral",
-      "subcategory": "Panic attack",
-      "clinicalTask": "most_likely_diagnosis",
+      "domain": "Professional practice",
+      "subcategory": "Informed refusal and decision-making capacity",
+      "clinicalTask": "professional_practice",
       "population": "Adult",
-      "difficulty": "moderate",
-      "stem": "A patient has recurrent abrupt episodes of intense fear with palpitations, dyspnea, trembling, and fear of dying, peaking within minutes. Medical causes are assessed. What is likely?",
+      "difficulty": "Intermediate",
+      "stem": "A 54-year-old with a stable but potentially serious condition refuses recommended hospital admission. The patient can explain the condition, the risks of leaving, available alternatives, and the likely consequences, and communicates a consistent choice. What is the PA's best next step?",
       "options": {
-        "B": "Panic attacks",
-        "A": "Delirium",
-        "C": "Obsessive-compulsive disorder",
-        "D": "Somatic symptom disorder"
+        "A": "Ask the patient's spouse to authorize admission over the patient's refusal",
+        "B": "Respect the informed refusal after confirming capacity, discussing alternatives, documenting the conversation, and offering a safer follow-up plan",
+        "C": "Obtain an against-medical-advice signature without further discussion",
+        "D": "Use physical restraints to prevent departure despite the patient's decision-making capacity"
       },
       "correctAnswer": "B",
-      "rationale": "Abrupt surges of fear with autonomic symptoms peaking within minutes are panic attacks; panic disorder also requires persistent concern or maladaptive behavior.",
+      "rationale": "A patient with decision-making capacity may refuse recommended care. The PA should confirm capacity for this decision, explain the material risks, benefits, and alternatives (including no treatment), answer questions, document the discussion and refusal, and offer harm-reduction and follow-up arrangements.",
       "distractorRationales": {
-        "A": "Delirium involves an acute disturbance in attention and awareness with fluctuating cognition; the described brief, abrupt episodes of intense fear and autonomic symptoms are panic attacks.",
-        "C": "Obsessive-compulsive disorder is characterized by obsessions and/or compulsions, which are not described in this episodic autonomic presentation.",
-        "D": "Somatic symptom disorder involves disproportionate thoughts, feelings, or behaviors related to somatic symptoms; it does not define abrupt episodes of intense fear peaking within minutes."
+        "A": "A spouse does not override the decision of an adult patient who has capacity for the decision; surrogate authority is relevant when the patient lacks capacity or applicable law otherwise provides.",
+        "C": "A signed form alone is not informed refusal. The clinician must communicate the condition, recommended care, material risks, alternatives, and the patient's understanding and choice, then document the process.",
+        "D": "Restraint is not justified merely because a capacitated adult refuses recommended treatment; it requires a separate lawful and clinically justified basis."
       },
-      "clinicalPearl": "Exclude cardiopulmonary, endocrine, and substance causes when indicated.",
+      "clinicalPearl": "Capacity is decision-specific; assess understanding, appreciation, reasoning, and ability to communicate a choice. Respect a capacitated patient's informed refusal.",
       "references": [
         {
-          "organization": "MSD Manual Professional Edition",
-          "publicationDate": "2026",
-          "title": "Panic Attacks and Panic Disorder",
-          "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/panic-attacks-and-panic-disorder"
+          "organization": "American Academy of PAs",
+          "publicationDate": "2021",
+          "title": "Guidelines for Ethical Conduct for the PA Profession",
+          "url": "https://www.aapa.org/wp-content/uploads/2021/11/Guidelines-for-Ethical-Conduct-for-the-PA-Profession-7-1-21.pdf"
+        },
+        {
+          "organization": "American Medical Association",
+          "publicationDate": "Current online ethics guidance",
+          "title": "Code of Medical Ethics: Informed Consent",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        },
+        {
+          "organization": "Merck Manual Professional Edition",
+          "publicationDate": "2025",
+          "title": "Informed Consent",
+          "url": "https://www.merckmanuals.com/professional/special-subjects/medicolegal-issues/informed-consent"
         }
       ],
       "pediatric": false,
@@ -1413,7 +1419,7 @@
     },
     {
       "id": "PANCE-0039",
-      "domain": "Renal",
+      "domain": "Genitourinary",
       "subcategory": "Ureteral stone imaging",
       "clinicalTask": "diagnostic_laboratory_studies",
       "population": "Adult",
@@ -1635,7 +1641,7 @@
     },
     {
       "id": "PANCE-0045",
-      "domain": "Reproductive",
+      "domain": "Genitourinary",
       "subcategory": "Testicular torsion",
       "clinicalTask": "clinical_intervention",
       "population": "Pediatric",
@@ -1670,38 +1676,38 @@
     },
     {
       "id": "PANCE-0046",
-      "domain": "Dermatologic",
-      "subcategory": "Suspicious pigmented lesion",
-      "clinicalTask": "diagnostic_laboratory_studies",
+      "domain": "Hematologic",
+      "subcategory": "Iron deficiency anemia—laboratory diagnosis",
+      "clinicalTask": "most_likely_diagnosis",
       "population": "Adult",
-      "difficulty": "moderate",
-      "stem": "A changing pigmented lesion is asymmetric with irregular borders, color variation, and 9-mm diameter. Preferred diagnostic procedure?",
+      "difficulty": "Intermediate",
+      "stem": "A 38-year-old with fatigue has hemoglobin 9.4 g/dL, MCV 68 fL, ferritin 7 ng/mL, low serum iron, elevated total iron-binding capacity, and transferrin saturation 5%. Which diagnosis best fits?",
       "options": {
-        "B": "Excisional biopsy with narrow margins when feasible",
-        "A": "Superficial shave without depth assessment",
-        "C": "Observe for one year",
-        "D": "Topical corticosteroid"
+        "A": "Thalassemia trait",
+        "B": "Iron deficiency anemia",
+        "C": "Anemia of chronic inflammation",
+        "D": "Sideroblastic anemia"
       },
       "correctAnswer": "B",
-      "rationale": "Biopsy should permit accurate Breslow depth assessment; complete excisional biopsy with narrow margins is preferred when feasible.",
+      "rationale": "Microcytosis with very low ferritin and serum iron, increased iron-binding capacity, and low transferrin saturation is the characteristic pattern of iron deficiency anemia.",
       "distractorRationales": {
-        "A": "A superficial shave that transects the lesion base may prevent accurate Breslow-depth measurement and compromise staging; choose a biopsy technique that samples the full lesion when feasible.",
-        "C": "A changing asymmetric lesion with irregular borders and color variation is suspicious for melanoma and should not be observed for a year without diagnostic assessment.",
-        "D": "Topical corticosteroids do not diagnose or treat a suspicious melanocytic lesion and may delay definitive diagnosis."
+        "A": "Thalassemia trait can cause microcytosis, but iron stores are generally normal; a very low ferritin and low transferrin saturation instead establish iron deficiency.",
+        "C": "Anemia of chronic inflammation typically has low serum iron with low or normal iron-binding capacity and normal or elevated ferritin, unlike this low-ferritin, high-TIBC pattern.",
+        "D": "Sideroblastic anemia is associated with impaired heme synthesis and usually increased iron stores or ferritin, often with ring sideroblasts; it does not fit the depleted iron profile."
       },
-      "clinicalPearl": "Biopsy evolving suspicious lesions promptly.",
+      "clinicalPearl": "A ferritin below 30 ng/mL is highly specific for iron deficiency in the absence of confounding inflammation; ferritin can be falsely normal or elevated as an acute-phase reactant.",
       "references": [
         {
-          "organization": "American Academy of Dermatology",
-          "publicationDate": "2019",
-          "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/30392755/"
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "Current online guidance",
+          "title": "Iron Deficiency Anemia",
+          "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
         },
         {
-          "organization": "American Academy of Dermatology",
-          "publicationDate": "Current guideline page",
-          "title": "Melanoma Clinical Guideline",
-          "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma"
+          "organization": "American Gastroenterological Association",
+          "publicationDate": "2020",
+          "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+          "url": "https://els-jbs-prod-cdn.jbs.elsevierhealth.com/article/S0016-5085%25252820%25252934847-2/fulltext"
         }
       ],
       "pediatric": false,
@@ -1822,7 +1828,7 @@
     },
     {
       "id": "PANCE-0050",
-      "domain": "Dermatologic",
+      "domain": "Infectious diseases",
       "subcategory": "Necrotizing soft tissue infection",
       "clinicalTask": "clinical_intervention",
       "population": "Adult",
