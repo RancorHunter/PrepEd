@@ -2,31 +2,31 @@
   {
     "id": "PANCE-0441",
     "domain": "Pulmonary",
-    "subcategory": "COPD exacerbation—systemic corticosteroid course",
+    "subcategory": "Acute asthma exacerbation in adults—initial pharmacotherapy",
     "clinicalTask": "pharmaceutical_therapeutics",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with a moderate COPD exacerbation has no pneumonia or ventilatory failure. Which systemic steroid regimen is generally recommended?",
+    "stem": "A 34-year-old with asthma presents with diffuse wheezing, increased work of breathing, and oxygen saturation of 92% on room air. The patient is alert and speaking in short phrases. Which initial pharmacologic treatment is most appropriate?",
     "options": {
-      "A": "Prednisone 40 mg orally daily for 5 days",
-      "B": "Prednisone 100 mg daily for 30 days",
-      "C": "No corticosteroid unless intubated",
-      "D": "Monthly depot steroid injections"
+      "A": "Inhaled short-acting beta₂-agonist promptly, with early systemic corticosteroids for this moderate exacerbation",
+      "B": "Oral antibiotics as sole treatment",
+      "C": "Long-acting beta₂-agonist monotherapy",
+      "D": "Withhold bronchodilators until spirometry is completed"
     },
     "correctAnswer": "A",
-    "rationale": "A short systemic corticosteroid course improves lung function and recovery; GOLD recommends prednisone-equivalent 40 mg daily for 5 days.",
+    "rationale": "Acute asthma exacerbations require prompt inhaled bronchodilation with a short-acting beta₂-agonist. Systemic corticosteroids should be given early for moderate or severe exacerbations to reduce relapse and hospitalization risk. Assess oxygenation and response, and add ipratropium or escalate care according to severity.",
     "distractorRationales": {
-      "B": "A prolonged high-dose course increases adverse effects without routine benefit.",
-      "C": "Steroids are used for exacerbations that do not require intubation.",
-      "D": "Repeated depot injections are not the recommended acute regimen."
+      "B": "Antibiotics do not treat bronchospasm and are not routinely indicated without evidence of bacterial infection.",
+      "C": "LABA monotherapy is unsafe in asthma and does not provide rapid rescue bronchodilation.",
+      "D": "Treatment should not be delayed for spirometry in a patient with an acute exacerbation."
     },
-    "clinicalPearl": "Reassess for pneumonia, heart failure, and other exacerbation mimics rather than extending steroids reflexively.",
+    "clinicalPearl": "Treat acute asthma promptly with inhaled SABA; give systemic corticosteroids early for moderate or severe exacerbations and reassess response.",
     "references": [
       {
-        "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "organization": "Global Initiative for Asthma",
         "publicationDate": "2026",
-        "title": "Global Strategy for the Prevention, Diagnosis and Management of COPD: 2026 Report",
-        "url": "https://goldcopd.org/2026-gold-report-and-%20pocket-guide/"
+        "title": "Global Strategy for Asthma Management and Prevention, 2026",
+        "url": "https://ginasthma.org/2026-gina-strategy-report/"
       }
     ],
     "pediatric": false,
