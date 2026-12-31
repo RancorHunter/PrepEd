@@ -1,0 +1,713 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 10,
+  "batchSize": 20,
+  "questionIdRange": [
+    "PANCE-0211",
+    "PANCE-0230"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "PANCE-0211",
+      "domain": "Cardiovascular",
+      "subcategory": "Aortic stenosis—symptom recognition and examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 76-year-old reports progressive exertional dyspnea and two episodes of near-syncope while walking uphill. Examination reveals a harsh crescendo-decrescendo systolic murmur at the right upper sternal border radiating to the carotids, with a diminished aortic component of S2. Which additional historical feature is most concerning for symptomatic severe aortic stenosis?",
+      "options": {
+        "A": "Exertional syncope or presyncope",
+        "B": "Pleuritic pain that improves when leaning forward",
+        "C": "Brief vertigo triggered by rolling over in bed",
+        "D": "Calf discomfort that resolves promptly with rest"
+      },
+      "correctAnswer": "A",
+      "rationale": "Exertional syncope or presyncope, angina, and heart-failure symptoms are classic manifestations of symptomatic severe aortic stenosis. The characteristic ejection murmur radiating to the carotids and diminished A2 further support the diagnosis.",
+      "distractorRationales": {
+        "B": "Pleuritic pain relieved by leaning forward suggests pericarditis rather than fixed outflow obstruction.",
+        "C": "Brief positional vertigo suggests BPPV and does not explain the exertional murmur or presyncope.",
+        "D": "Reproducible exertional calf pain suggests peripheral arterial disease, not symptomatic aortic stenosis."
+      },
+      "clinicalPearl": "Aortic stenosis classically causes exertional syncope, angina, and dyspnea; symptoms warrant prompt echocardiographic evaluation.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2020; current guideline",
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.11.035"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0212",
+      "domain": "Cardiovascular",
+      "subcategory": "Acute limb ischemia—immediate initial management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 72-year-old with atrial fibrillation not taking anticoagulation develops sudden severe left-foot pain. The foot is pale and cool, pedal Doppler signals are absent, and sensation is beginning to diminish. There is no active bleeding or major trauma. What should be initiated immediately while arranging urgent vascular evaluation?",
+      "options": {
+        "B": "Intravenous unfractionated heparin",
+        "A": "Aspirin alone and outpatient vascular follow-up",
+        "C": "Compression wrapping and limb elevation",
+        "D": "A vasodilator trial with reassessment the next day"
+      },
+      "correctAnswer": "B",
+      "rationale": "Acute limb ischemia is a vascular emergency. Unless contraindicated, systemic anticoagulation with intravenous unfractionated heparin should be started at diagnosis to limit thrombus propagation while urgent assessment for revascularization proceeds.",
+      "distractorRationales": {
+        "A": "Aspirin alone does not prevent propagation of an acute arterial thrombus and outpatient follow-up risks limb loss.",
+        "C": "Compression and elevation do not restore arterial perfusion and may worsen ischemia.",
+        "D": "A vasodilator trial delays definitive management of a time-critical arterial occlusion."
+      },
+      "clinicalPearl": "Suspected acute limb ischemia requires immediate systemic heparin unless contraindicated and urgent vascular consultation for revascularization.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2024",
+          "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0213",
+      "domain": "Endocrine",
+      "subcategory": "Primary hyperparathyroidism—biochemical diagnosis",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 58-year-old has two measurements, obtained 3 weeks apart, showing albumin-adjusted serum calcium of 11.2 mg/dL. Intact PTH is elevated on both occasions. Which interpretation is most appropriate?",
+      "options": {
+        "C": "The biochemical pattern establishes hypercalcemic primary hyperparathyroidism",
+        "A": "The pattern establishes secondary hyperparathyroidism from vitamin D deficiency",
+        "B": "The pattern is diagnostic of malignancy-associated hypercalcemia",
+        "D": "A normal-range PTH would be expected and excludes a parathyroid cause"
+      },
+      "correctAnswer": "C",
+      "rationale": "Hypercalcemic primary hyperparathyroidism is diagnosed by elevated albumin-adjusted serum calcium with elevated or inappropriately normal intact PTH on at least two occasions separated by at least 2 weeks. Secondary hyperparathyroidism generally occurs with normal or low calcium, while malignancy-associated hypercalcemia typically suppresses PTH.",
+      "distractorRationales": {
+        "A": "Secondary hyperparathyroidism generally occurs with normal or low calcium, not persistent hypercalcemia with non-suppressed PTH.",
+        "B": "Malignancy-associated hypercalcemia usually suppresses endogenous PTH.",
+        "D": "A normal PTH can still be inappropriate in hypercalcemia, but this patient's PTH is elevated."
+      },
+      "clinicalPearl": "In hypercalcemia, a PTH that is elevated or not appropriately suppressed points toward PTH-dependent hypercalcemia.",
+      "references": [
+        {
+          "organization": "Fifth International Workshop",
+          "publicationDate": "2022",
+          "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop",
+          "url": "https://asbmr.onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0214",
+      "domain": "Endocrine",
+      "subcategory": "Diabetes insipidus—central versus nephrogenic physiology",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with marked polyuria has persistently dilute urine despite elevated plasma osmolality. After supervised administration of desmopressin, urine osmolality rises substantially. Which mechanism best explains this response?",
+      "options": {
+        "D": "Deficient endogenous arginine vasopressin with preserved renal responsiveness",
+        "A": "Renal resistance to arginine vasopressin at the collecting duct",
+        "B": "Excess aldosterone causing impaired sodium reabsorption",
+        "C": "Excess insulin causing osmotic diuresis from glucosuria"
+      },
+      "correctAnswer": "D",
+      "rationale": "A substantial rise in urine osmolality after desmopressin indicates preserved renal responsiveness to vasopressin and supports central diabetes insipidus (arginine vasopressin deficiency). Nephrogenic DI produces little or no concentrating response because the kidney is resistant to vasopressin.",
+      "distractorRationales": {
+        "A": "Nephrogenic DI causes renal resistance and little or no rise in urine osmolality after desmopressin.",
+        "B": "Aldosterone excess does not produce this characteristic vasopressin-dependent concentrating response.",
+        "C": "Glucosuria causes osmotic diuresis and would be supported by hyperglycemia and urinary glucose, not a desmopressin response."
+      },
+      "clinicalPearl": "A marked concentrating response to desmopressin supports central DI; minimal response suggests nephrogenic resistance.",
+      "references": [
+        {
+          "organization": "Endotext",
+          "publicationDate": "Updated 2025-11-23",
+          "title": "Diagnostic Tests for Diabetes Insipidus",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537591/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0215",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Acute primary angle-closure crisis—clinical recognition",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 68-year-old develops sudden severe unilateral eye pain, blurred vision with colored halos, headache, and nausea. The eye is injected, the cornea appears hazy, and the pupil is mid-dilated and poorly reactive. Which diagnosis is most likely?",
+      "options": {
+        "A": "Acute primary angle-closure crisis",
+        "B": "Anterior uveitis",
+        "C": "Bacterial conjunctivitis",
+        "D": "Optic neuritis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Acute angle closure causes a rapid rise in intraocular pressure, producing severe ocular pain, blurred vision or halos, headache, nausea, conjunctival congestion, corneal edema, and a mid-dilated poorly reactive pupil. It is an ophthalmic emergency because untreated pressure elevation can cause permanent visual loss.",
+      "distractorRationales": {
+        "B": "Anterior uveitis more often causes consensual photophobia and a constricted or irregular pupil, not the mid-dilated pupil and marked pressure elevation of angle closure.",
+        "C": "Conjunctivitis causes surface irritation and discharge but not corneal edema, halos, severe pain, and a fixed mid-dilated pupil.",
+        "D": "Optic neuritis causes visual loss and pain with eye movement, not a red eye with a markedly elevated intraocular pressure."
+      },
+      "clinicalPearl": "A painful red eye with halos, corneal edema, and a mid-dilated pupil is acute angle closure until proven otherwise.",
+      "references": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "2025",
+          "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+          "url": "https://www.aaojournal.org/article/S0161-6420%2825%2900816-4/fulltext"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0216",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Acute angle-closure crisis—initial pressure-lowering treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient is diagnosed with acute primary angle-closure crisis after presenting with severe eye pain, corneal edema, and markedly elevated intraocular pressure. While arranging immediate ophthalmology management and definitive laser treatment, which initial medication approach is appropriate?",
+      "options": {
+        "B": "Rapidly lower intraocular pressure with systemic acetazolamide and topical aqueous-suppressing agents",
+        "A": "Use topical corticosteroid monotherapy and review in one week",
+        "C": "Start a topical prostaglandin analogue alone and defer urgent referral",
+        "D": "Give oral antihistamine and lubricating drops as the only treatment"
+      },
+      "correctAnswer": "B",
+      "rationale": "Acute angle closure requires immediate pressure reduction and emergency ophthalmology involvement. Initial medical treatment commonly combines systemic acetazolamide with topical aqueous suppressants; definitive treatment generally includes laser peripheral iridotomy when clinically appropriate.",
+      "distractorRationales": {
+        "A": "Steroid monotherapy does not rapidly lower the dangerously elevated intraocular pressure and delayed referral risks permanent vision loss.",
+        "C": "A prostaglandin analogue alone is inadequate initial emergency treatment and must not delay urgent pressure lowering and specialist care.",
+        "D": "Antihistamines and lubricants do not treat angle closure or reduce intraocular pressure."
+      },
+      "clinicalPearl": "Do not delay emergency ophthalmology care in acute angle closure; lower IOP promptly and arrange definitive angle treatment.",
+      "references": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "2025",
+          "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+          "url": "https://www.aaojournal.org/article/S0161-6420%2825%2900816-4/fulltext"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0217",
+      "domain": "GI/nutrition",
+      "subcategory": "Acute hepatitis B—serologic interpretation",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 34-year-old presents with fatigue, nausea, dark urine, and elevated aminotransferases. Hepatitis B testing shows HBsAg positive, total anti-HBc positive, IgM anti-HBc positive, and anti-HBs negative. Which interpretation is correct?",
+      "options": {
+        "C": "Acute hepatitis B infection",
+        "A": "Immunity from hepatitis B vaccination",
+        "B": "Resolved past hepatitis B infection",
+        "D": "Chronic hepatitis B without evidence of recent infection"
+      },
+      "correctAnswer": "C",
+      "rationale": "HBsAg positivity with total anti-HBc and IgM anti-HBc positivity and absent anti-HBs is the characteristic serologic pattern of acute hepatitis B. Vaccine-derived immunity produces anti-HBs without anti-HBc, while resolved infection has anti-HBs and total anti-HBc with negative HBsAg.",
+      "distractorRationales": {
+        "A": "Vaccination produces anti-HBs without anti-HBc; HBsAg is absent in vaccine-derived immunity.",
+        "B": "Resolved infection has negative HBsAg, positive anti-HBs, and positive total anti-HBc, usually with negative IgM anti-HBc.",
+        "D": "Chronic infection is generally HBsAg positive with total anti-HBc positive but IgM anti-HBc negative; the IgM result supports acute infection."
+      },
+      "clinicalPearl": "IgM anti-HBc positivity in an HBsAg-positive patient indicates recent acute HBV infection in the appropriate clinical context.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2023; current recommendation",
+          "title": "Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations",
+          "url": "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0218",
+      "domain": "Hematologic",
+      "subcategory": "Acute transfusion reaction—immediate response",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "Twenty minutes after a packed red blood cell transfusion begins, a patient develops fever, rigors, flank pain, and hypotension. An acute transfusion reaction is suspected. What is the immediate first action?",
+      "options": {
+        "D": "Stop the transfusion immediately",
+        "A": "Slow the transfusion and administer acetaminophen",
+        "B": "Discard the blood bag and continue with a new unit",
+        "C": "Flush the existing blood tubing with saline to clear the line"
+      },
+      "correctAnswer": "D",
+      "rationale": "When a potentially serious transfusion reaction is suspected, stop the transfusion immediately, assess airway/breathing/circulation and vital signs, maintain IV access without flushing the existing line, verify patient/product identity, and notify the treating team and transfusion service. The blood product and tubing should be retained according to local protocol for investigation.",
+      "distractorRationales": {
+        "A": "Slowing the transfusion and treating symptoms risks continued exposure to the implicated product during a potentially life-threatening reaction.",
+        "B": "The implicated unit and tubing must be retained for investigation; starting another unit before evaluation is unsafe.",
+        "C": "Flushing the existing line may infuse residual blood product; maintain access without flushing and use new tubing/line per protocol."
+      },
+      "clinicalPearl": "Suspected acute transfusion reaction: stop the product first, assess the patient, preserve access, and notify the transfusion service.",
+      "references": [
+        {
+          "organization": "Australian Red Cross Lifeblood",
+          "publicationDate": "Current online",
+          "title": "Management of Suspected Transfusion Reactions",
+          "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0219",
+      "domain": "Musculoskeletal",
+      "subcategory": "Acute ankle injury—Ottawa Ankle Rules",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 27-year-old twists an ankle while playing basketball. There is focal tenderness over the posterior edge of the lateral malleolus and the patient cannot take four steps in the emergency department. Which next step is indicated?",
+      "options": {
+        "A": "Obtain ankle radiographs",
+        "B": "Diagnose a sprain without imaging because the mechanism was inversion",
+        "C": "Obtain MRI as the initial imaging study",
+        "D": "Obtain ultrasound to exclude an ankle fracture"
+      },
+      "correctAnswer": "A",
+      "rationale": "The Ottawa Ankle Rules are positive with malleolar-zone pain plus posterior-edge or tip tenderness of either malleolus, or inability to bear weight for four steps. Ankle radiography is the appropriate initial imaging study when criteria are met.",
+      "distractorRationales": {
+        "B": "The inversion mechanism alone does not exclude fracture when Ottawa criteria are positive.",
+        "C": "MRI is not the initial imaging study for acute ankle trauma with positive Ottawa criteria; radiographs are indicated first.",
+        "D": "Ultrasound is not the recommended initial imaging test to exclude ankle fracture in this setting."
+      },
+      "clinicalPearl": "Malleolar posterior-edge tenderness or inability to take four steps makes the Ottawa Ankle Rules positive and supports initial radiography.",
+      "references": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "2020; current appropriateness criteria",
+          "title": "ACR Appropriateness Criteria: Acute Trauma to the Ankle",
+          "url": "https://acsearch.acr.org/docs/69436/Narrative/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0220",
+      "domain": "Musculoskeletal",
+      "subcategory": "Achilles tendon rupture—focused examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 39-year-old reports feeling as if someone kicked the back of the ankle while sprinting, followed by difficulty pushing off while walking. There is a palpable gap in the tendon several centimeters above the calcaneus. Which bedside maneuver most directly supports the suspected diagnosis?",
+      "options": {
+        "B": "Thompson calf-squeeze test",
+        "A": "Anterior drawer test of the ankle",
+        "C": "Tinel sign over the tarsal tunnel",
+        "D": "McMurray test of the knee"
+      },
+      "correctAnswer": "B",
+      "rationale": "In the Thompson test, squeezing the calf normally produces plantar flexion. Absent or markedly reduced plantar flexion supports Achilles tendon rupture when interpreted with the history and examination.",
+      "distractorRationales": {
+        "A": "The anterior drawer test assesses lateral ankle ligament laxity, not Achilles tendon continuity.",
+        "C": "Tinel sign assesses nerve irritation and does not evaluate Achilles tendon rupture.",
+        "D": "McMurray testing evaluates meniscal pathology of the knee, not the Achilles tendon."
+      },
+      "clinicalPearl": "A positive Thompson test is failure of the foot to plantar-flex when the calf is squeezed.",
+      "references": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "Current online",
+          "title": "Achilles Tendon Rupture (Tear)",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0221",
+      "domain": "Neurologic",
+      "subcategory": "Guillain–Barré syndrome—clinical diagnosis",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 41-year-old develops progressive symmetric weakness beginning in the feet and ascending over 6 days, 2 weeks after a diarrheal illness. Deep tendon reflexes are absent in the legs and reduced in the arms. Which diagnosis is most likely?",
+      "options": {
+        "C": "Guillain–Barré syndrome",
+        "A": "Myasthenia gravis",
+        "B": "Multiple sclerosis",
+        "D": "Amyotrophic lateral sclerosis"
+      },
+      "correctAnswer": "C",
+      "rationale": "Guillain–Barré syndrome is an acute immune-mediated polyradiculoneuropathy characterized by progressive limb weakness and reduced or absent reflexes, often following a respiratory or gastrointestinal infection. Respiratory function and autonomic instability require close monitoring.",
+      "distractorRationales": {
+        "A": "Myasthenia gravis causes fatigable weakness but typically preserves deep tendon reflexes and does not cause ascending areflexic paralysis.",
+        "B": "Multiple sclerosis usually causes central nervous system findings such as hyperreflexia, sensory changes, or optic neuritis rather than acute ascending areflexia.",
+        "D": "ALS causes progressive motor neuron dysfunction over time, not an acute postinfectious ascending polyradiculoneuropathy."
+      },
+      "clinicalPearl": "Rapidly progressive symmetric weakness with areflexia after infection should raise immediate concern for GBS and respiratory compromise.",
+      "references": [
+        {
+          "organization": "European Academy of Neurology/Peripheral Nerve Society",
+          "publicationDate": "2023",
+          "title": "Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+          "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1111/ene.16073"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0222",
+      "domain": "Neurologic",
+      "subcategory": "Guillain–Barré syndrome—disease-modifying treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A hospitalized patient with Guillain–Barré syndrome has progressive weakness and can no longer walk independently. Symptoms began 8 days ago. Which disease-modifying treatment is recommended?",
+      "options": {
+        "D": "Intravenous immunoglobulin 0.4 g/kg daily for 5 days",
+        "A": "High-dose oral prednisone for 5 days",
+        "B": "Long-term pyridostigmine monotherapy",
+        "C": "No treatment until nerve-conduction studies become abnormal"
+      },
+      "correctAnswer": "D",
+      "rationale": "For patients with GBS who cannot walk unaided, the EAN/PNS guideline recommends IVIG 0.4 g/kg for 5 days when started within 2 weeks of weakness onset, or plasma exchange within the recommended treatment window. Corticosteroids are not recommended as disease-modifying therapy for GBS.",
+      "distractorRationales": {
+        "A": "Corticosteroids have not demonstrated benefit in GBS and are not recommended as disease-modifying treatment.",
+        "B": "Pyridostigmine treats myasthenia gravis and does not modify the immune-mediated peripheral nerve injury of GBS.",
+        "C": "Treatment should not be delayed for electrodiagnostic confirmation when clinical severity meets treatment criteria; early therapy is important."
+      },
+      "clinicalPearl": "Treat nonambulatory GBS early with IVIG or plasma exchange; corticosteroids are not effective disease-modifying therapy.",
+      "references": [
+        {
+          "organization": "European Academy of Neurology/Peripheral Nerve Society",
+          "publicationDate": "2023",
+          "title": "Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+          "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1111/ene.16073"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0223",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Delirium—acute fluctuating inattention",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An 83-year-old hospitalized with a urinary infection becomes acutely disoriented over several hours. Attention fluctuates, the patient cannot sustain a conversation, and symptoms are worse at night. Family reports normal cognition before admission. Which diagnosis is most likely?",
+      "options": {
+        "A": "Delirium",
+        "B": "Major neurocognitive disorder with gradual progression",
+        "C": "Persistent depressive disorder",
+        "D": "Schizophrenia with chronic psychosis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Delirium is an acute and often fluctuating disturbance in attention and awareness, developing over hours to days and commonly triggered by infection, medications, metabolic abnormalities, or hospitalization. A previously normal baseline and rapid fluctuating change favor delirium over chronic neurocognitive or primary psychiatric disorders.",
+      "distractorRationales": {
+        "B": "Major neurocognitive disorder generally progresses gradually rather than causing an abrupt fluctuating change over hours.",
+        "C": "Persistent depressive disorder is chronic and does not explain acute fluctuating attention and awareness in a medically ill inpatient.",
+        "D": "Schizophrenia is a primary psychotic disorder and does not account for the acute fluctuating inattention and altered awareness."
+      },
+      "clinicalPearl": "Acute fluctuating inattention in a medically ill older adult is delirium until another cause is established.",
+      "references": [
+        {
+          "organization": "NICE",
+          "publicationDate": "2010; amended 2023",
+          "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care (CG103)",
+          "url": "https://www.nice.org.uk/guidance/cg103"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0224",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Delirium—prevention and nonpharmacologic management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An older inpatient is at high risk for delirium after surgery. Which prevention plan is most appropriate?",
+      "options": {
+        "B": "Provide orientation cues, mobilization, hydration, sleep support, glasses/hearing aids, and correction of reversible contributors",
+        "A": "Use scheduled benzodiazepines to prevent nighttime agitation",
+        "C": "Keep the patient in bed and minimize daytime stimulation",
+        "D": "Apply physical restraints preemptively to prevent falls"
+      },
+      "correctAnswer": "B",
+      "rationale": "Multicomponent delirium prevention includes orientation and cognitive support, early mobilization, adequate hydration and nutrition, sleep hygiene, sensory aids, pain control, and review of medications and other precipitating factors. Routine benzodiazepines and unnecessary restraints can worsen delirium and cause harm.",
+      "distractorRationales": {
+        "A": "Benzodiazepines can worsen delirium and are not used routinely for prevention except in specific indications such as alcohol or benzodiazepine withdrawal.",
+        "C": "Immobility and sensory deprivation increase delirium risk; daytime orientation and mobilization are protective.",
+        "D": "Preemptive restraints can worsen agitation, injury risk, and delirium and should not be used as routine prevention."
+      },
+      "clinicalPearl": "Delirium prevention is multicomponent: orient, mobilize, hydrate, support sleep and senses, and treat precipitating causes.",
+      "references": [
+        {
+          "organization": "NICE",
+          "publicationDate": "2010; amended 2023",
+          "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care (CG103)",
+          "url": "https://www.nice.org.uk/guidance/cg103"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0225",
+      "domain": "Pulmonary",
+      "subcategory": "Parapneumonic effusion—pleural fluid pH and drainage",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 61-year-old with bacterial pneumonia has a moderate loculated pleural effusion. Ultrasound-guided diagnostic aspiration yields cloudy, nonpurulent fluid with a pH of 7.08. Which management is indicated?",
+      "options": {
+        "C": "Insert an intercostal chest drain if an accessible fluid pocket can be safely drained",
+        "A": "Treat with oral antibiotics alone and repeat imaging in 6 weeks",
+        "B": "Perform repeated thoracentesis only if fever persists",
+        "D": "Avoid drainage because the fluid is not frankly purulent"
+      },
+      "correctAnswer": "C",
+      "rationale": "For suspected pleural infection, pleural fluid pH should be measured promptly when aspiration does not yield frank pus. A pH of 7.2 or lower indicates high risk of complicated parapneumonic effusion or pleural infection and supports intercostal drainage when safely accessible.",
+      "distractorRationales": {
+        "A": "A low-pH loculated parapneumonic effusion is complicated and requires drainage rather than antibiotics alone.",
+        "B": "Repeated aspiration alone is not the recommended definitive drainage strategy for a complicated pleural infection.",
+        "D": "Frank pus is not required; a pleural-fluid pH ≤7.2 indicates high risk and supports chest drainage."
+      },
+      "clinicalPearl": "In suspected pleural infection, pleural pH ≤7.2 is a strong indicator for chest-tube drainage when safely accessible.",
+      "references": [
+        {
+          "organization": "British Thoracic Society",
+          "publicationDate": "2023",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0226",
+      "domain": "Pulmonary",
+      "subcategory": "Pleural effusion—transudate versus exudate by Light criteria",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "Pleural fluid analysis shows a pleural-fluid-to-serum protein ratio of 0.62. The LDH ratio is 0.48, and pleural-fluid LDH is below two-thirds of the serum laboratory upper limit of normal. How should the effusion be classified using Light criteria?",
+      "options": {
+        "D": "Exudative, because at least one Light criterion is met",
+        "A": "Transudative, because two of the three criteria are negative",
+        "B": "Transudative, because the LDH ratio is below 0.6",
+        "C": "Indeterminate until pleural-fluid glucose is measured"
+      },
+      "correctAnswer": "D",
+      "rationale": "An effusion is exudative if at least one Light criterion is met: pleural/serum protein ratio greater than 0.5, pleural/serum LDH ratio greater than 0.6, or pleural LDH greater than two-thirds the serum LDH upper limit of normal. The protein ratio of 0.62 alone establishes an exudate.",
+      "distractorRationales": {
+        "A": "Only one positive Light criterion is needed to classify an effusion as exudative; two negative criteria do not negate the positive protein ratio.",
+        "B": "The LDH ratio is negative, but the protein ratio independently meets the exudate threshold.",
+        "C": "Glucose may help evaluate pleural infection but is not required to classify this fluid by Light criteria."
+      },
+      "clinicalPearl": "Light criteria classify an effusion as exudative when any one of the three thresholds is exceeded.",
+      "references": [
+        {
+          "organization": "British Thoracic Society",
+          "publicationDate": "2023",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0227",
+      "domain": "Reproductive",
+      "subcategory": "Adnexal torsion in an adolescent—urgent management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Pediatric/adolescent",
+      "difficulty": "moderate",
+      "stem": "A 16-year-old presents with sudden intermittent unilateral lower abdominal pain and vomiting. Pelvic ultrasound shows an enlarged ovary with peripheral follicles; Doppler flow is still present. Clinical suspicion for ovarian torsion remains high. What is the most appropriate next step?",
+      "options": {
+        "A": "Urgent diagnostic laparoscopy with detorsion and ovarian preservation when feasible",
+        "B": "Discharge because preserved Doppler flow excludes torsion",
+        "C": "Observe for 24–48 hours and repeat ultrasound",
+        "D": "Perform oophorectomy routinely because the ovary appears enlarged"
+      },
+      "correctAnswer": "A",
+      "rationale": "No clinical or imaging criterion, including Doppler flow alone, reliably excludes adnexal torsion. When torsion is suspected, timely diagnostic laparoscopy is indicated; detorsion and preservation of adnexal structures are recommended regardless of ovarian appearance when feasible.",
+      "distractorRationales": {
+        "B": "Preserved Doppler flow does not exclude torsion because the ovary may have dual blood supply or intermittent torsion.",
+        "C": "Observation risks irreversible ovarian ischemia when clinical suspicion remains high; timely surgical evaluation is required.",
+        "D": "Routine oophorectomy is not recommended; detorsion and ovarian preservation are preferred whenever feasible."
+      },
+      "clinicalPearl": "Normal Doppler flow does not rule out ovarian torsion; timely laparoscopy and ovarian preservation are priorities.",
+      "references": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2019",
+          "title": "Adnexal Torsion in Adolescents: Committee Opinion No. 783",
+          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+        }
+      ],
+      "pediatric": true,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0228",
+      "domain": "Renal",
+      "subcategory": "Post-streptococcal glomerulonephritis—pediatric presentation",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 9-year-old develops periorbital edema, cola-colored urine, hypertension, and reduced urine output 2 weeks after a documented streptococcal throat infection. Urinalysis shows hematuria and red blood cell casts; serum C3 is low. Which diagnosis is most likely?",
+      "options": {
+        "B": "Post-streptococcal glomerulonephritis",
+        "A": "Minimal change disease",
+        "C": "Acute pyelonephritis",
+        "D": "IgA nephropathy occurring concurrently with the sore throat"
+      },
+      "correctAnswer": "B",
+      "rationale": "Post-streptococcal glomerulonephritis typically develops after a latent period following group A streptococcal pharyngitis or skin infection. It causes an acute nephritic syndrome with edema, hypertension, hematuria, proteinuria, reduced urine output, and often low C3.",
+      "distractorRationales": {
+        "A": "Minimal change disease typically causes nephrotic-range proteinuria and edema without the classic nephritic hematuria, hypertension, and low complement pattern.",
+        "C": "Pyelonephritis causes fever, flank pain, and urinary infection findings rather than a delayed nephritic syndrome after streptococcal infection.",
+        "D": "IgA nephropathy typically causes hematuria concurrent with or shortly after an upper respiratory infection, rather than after a latent interval with low C3."
+      },
+      "clinicalPearl": "A child with edema, hypertension, cola-colored urine, and low C3 after a latent interval following strep infection has classic PSGN.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2025-08-05",
+          "title": "Clinical Guidelines for Post-Streptococcal Glomerulonephritis",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0229",
+      "domain": "Professional practice",
+      "subcategory": "Adolescent confidentiality—limits and safety exceptions",
+      "clinicalTask": "professional_practice",
+      "population": "Pediatric/adolescent",
+      "difficulty": "moderate",
+      "stem": "A 16-year-old requests confidential time with the clinician and discloses sexual activity. There is no indication of abuse, coercion, exploitation, or immediate danger. The parent asks to hear everything discussed. What is the best response?",
+      "options": {
+        "C": "Explain the confidentiality protections and their legal limits, preserve privacy as permitted, and encourage the adolescent to involve a trusted parent when appropriate",
+        "A": "Disclose the entire discussion because the patient is a minor",
+        "B": "Promise absolute confidentiality regardless of safety or mandatory-reporting laws",
+        "D": "Refuse to provide confidential adolescent care unless a parent is present"
+      },
+      "correctAnswer": "C",
+      "rationale": "AAP guidance supports confidential adolescent care when legally permitted, while clinicians must explain limits such as suspected abuse, immediate safety concerns, or other legally mandated disclosures. Adolescents can be encouraged to involve parents when acceptable, but parental access is not automatically unlimited.",
+      "distractorRationales": {
+        "A": "A minor's status does not automatically authorize disclosure of every confidential adolescent health detail; applicable law and safety exceptions govern.",
+        "B": "Absolute confidentiality cannot be promised because mandatory reporting, abuse, exploitation, or immediate safety concerns may require disclosure.",
+        "D": "Confidential time is a recommended component of adolescent care when legally permitted and does not require a parent to be present."
+      },
+      "clinicalPearl": "Adolescent confidentiality is important but not absolute; explain legal and safety exceptions before sensitive discussions.",
+      "references": [
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2024-04-22",
+          "title": "Confidentiality in the Care of Adolescents: Policy Statement",
+          "url": "https://publications.aap.org/pediatrics/article/153/5/e2024066326/197115/Confidentiality-in-the-Care-of-Adolescents"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0230",
+      "domain": "Professional practice",
+      "subcategory": "Limited English proficiency—qualified interpreter use",
+      "clinicalTask": "professional_practice",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with limited English proficiency is scheduled for a discussion of a new cancer diagnosis and treatment options. The patient's 12-year-old child offers to interpret. What is the most appropriate approach?",
+      "options": {
+        "D": "Arrange a qualified medical interpreter and speak directly to the patient",
+        "A": "Use the child because the patient has agreed",
+        "B": "Ask a bilingual staff member with no interpreter training to translate complex consent information",
+        "C": "Speak louder and use simplified English without an interpreter"
+      },
+      "correctAnswer": "D",
+      "rationale": "For complex, high-stakes medical communication, a qualified medical interpreter supports accurate communication, informed decision-making, and patient autonomy. Clinicians should address the patient directly rather than relying on a child or an unqualified interpreter.",
+      "distractorRationales": {
+        "A": "A child's agreement does not make them an appropriate interpreter for high-stakes medical communication; use a qualified interpreter.",
+        "B": "Bilingual ability alone does not establish interpreter competence for complex consent and diagnosis discussions.",
+        "C": "Speaking louder or simplifying English does not ensure accurate communication and does not replace qualified interpretation."
+      },
+      "clinicalPearl": "Use a qualified medical interpreter for consequential clinical discussions; do not place interpretation responsibility on a child.",
+      "references": [
+        {
+          "organization": "AMA Code of Medical Ethics",
+          "publicationDate": "Current online",
+          "title": "Medical Interpreter Services",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/medical-interpreter-services"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ]
+}

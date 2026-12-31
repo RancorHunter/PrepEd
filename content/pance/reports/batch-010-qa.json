@@ -1,0 +1,444 @@
+{
+  "batch": 10,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-010.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0211",
+    "PANCE-0230"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 3,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 2,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 2,
+      "GI/nutrition": 1,
+      "Hematologic": 1,
+      "Musculoskeletal": 2,
+      "Neurologic": 2,
+      "Psychiatry/behavioral": 2,
+      "Pulmonary": 2,
+      "Reproductive": 1,
+      "Renal": 1,
+      "Professional practice": 2
+    },
+    "byTask": {
+      "history_taking_physical_examination": 3,
+      "clinical_intervention": 5,
+      "diagnostic_laboratory_studies": 1,
+      "foundational_scientific_concepts": 2,
+      "most_likely_diagnosis": 5,
+      "pharmaceutical_therapeutics": 2,
+      "professional_practice": 2
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Manual topic and tested-decision comparison against all 210 questions in batches 001–009; no exact or substantially similar tested decision identified."
+  },
+  "semanticDuplicateScreen": {
+    "method": "Manual review of all 20 scenarios and tested decisions against prior batch inventory (210 items) and within-batch. Checked diagnosis/decision, presentation, task, and answer logic; no numeric lexical or embedding score generated.",
+    "result": "No exact duplicate or substantially similar tested decision identified in the manual review. This is not a mathematical guarantee of semantic uniqueness.",
+    "crossBatchComparedAgainst": 210
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 2,
+      "GI/nutrition": 1,
+      "Hematologic": 1,
+      "Musculoskeletal": 2,
+      "Neurologic": 2,
+      "Psychiatry/behavioral": 2,
+      "Pulmonary": 2,
+      "Reproductive": 1,
+      "Renal": 1,
+      "Professional practice": 2
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 3,
+      "clinical_intervention": 5,
+      "diagnostic_laboratory_studies": 1,
+      "foundational_scientific_concepts": 2,
+      "most_likely_diagnosis": 5,
+      "pharmaceutical_therapeutics": 2,
+      "professional_practice": 2
+    },
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 8,
+      "Dermatologic": 1,
+      "Endocrine": 6,
+      "Eyes, Ears, Nose, and Throat": 6,
+      "GI/nutrition": 5,
+      "Genitourinary": 2,
+      "Hematologic": 5,
+      "Infectious diseases": 3,
+      "Musculoskeletal": 5,
+      "Neurologic": 5,
+      "Psychiatry/behavioral": 6,
+      "Pulmonary": 7,
+      "Renal": 1,
+      "Reproductive": 4,
+      "Professional practice": 6
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 23,
+      "diagnostic_laboratory_studies": 1,
+      "most_likely_diagnosis": 7,
+      "health_maintenance_prevention": 16,
+      "clinical_intervention": 4,
+      "pharmaceutical_therapeutics": 4,
+      "foundational_scientific_concepts": 9,
+      "professional_practice": 6
+    },
+    "exam1CumulativePediatric": 23,
+    "exam1RemainingPediatricRange": [
+      13,
+      22
+    ],
+    "exam1CumulativeSurgical": 22,
+    "exam1RemainingSurgicalRange": [
+      2,
+      8
+    ],
+    "exam1RemainingQuestionCount": 70
+  },
+  "items": [
+    {
+      "id": "PANCE-0211",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Exertional syncope or presyncope, angina, and heart-failure symptoms are classic manifestations of symptomatic severe aortic stenosis. The characteristic ejection murmur radiating to the carotids and diminished A2 further support the diagnosis.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2020; current guideline",
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.11.035"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0212",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Acute limb ischemia is a vascular emergency. Unless contraindicated, systemic anticoagulation with intravenous unfractionated heparin should be started at diagnosis to limit thrombus propagation while urgent assessment for revascularization proceeds.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2024",
+          "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0213",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Hypercalcemic primary hyperparathyroidism is diagnosed by elevated albumin-adjusted serum calcium with elevated or inappropriately normal intact PTH on at least two occasions separated by at least 2 weeks. Secondary hyperparathyroidism generally occurs with normal or low calcium, while malignancy-associated hypercalcemia typically suppresses PTH.",
+      "sources": [
+        {
+          "organization": "Fifth International Workshop",
+          "publicationDate": "2022",
+          "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop",
+          "url": "https://asbmr.onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0214",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "A substantial rise in urine osmolality after desmopressin indicates preserved renal responsiveness to vasopressin and supports central diabetes insipidus (arginine vasopressin deficiency). Nephrogenic DI produces little or no concentrating response because the kidney is resistant to vasopressin.",
+      "sources": [
+        {
+          "organization": "Endotext",
+          "publicationDate": "Updated 2025-11-23",
+          "title": "Diagnostic Tests for Diabetes Insipidus",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK537591/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0215",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Acute angle closure causes a rapid rise in intraocular pressure, producing severe ocular pain, blurred vision or halos, headache, nausea, conjunctival congestion, corneal edema, and a mid-dilated poorly reactive pupil. It is an ophthalmic emergency because untreated pressure elevation can cause permanent visual loss.",
+      "sources": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "2025",
+          "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+          "url": "https://www.aaojournal.org/article/S0161-6420%2825%2900816-4/fulltext"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0216",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Acute angle closure requires immediate pressure reduction and emergency ophthalmology involvement. Initial medical treatment commonly combines systemic acetazolamide with topical aqueous suppressants; definitive treatment generally includes laser peripheral iridotomy when clinically appropriate.",
+      "sources": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "2025",
+          "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+          "url": "https://www.aaojournal.org/article/S0161-6420%2825%2900816-4/fulltext"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0217",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "HBsAg positivity with total anti-HBc and IgM anti-HBc positivity and absent anti-HBs is the characteristic serologic pattern of acute hepatitis B. Vaccine-derived immunity produces anti-HBs without anti-HBc, while resolved infection has anti-HBs and total anti-HBc with negative HBsAg.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2023; current recommendation",
+          "title": "Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations",
+          "url": "https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0218",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "When a potentially serious transfusion reaction is suspected, stop the transfusion immediately, assess airway/breathing/circulation and vital signs, maintain IV access without flushing the existing line, verify patient/product identity, and notify the treating team and transfusion service. The blood product and tubing should be retained according to local protocol for investigation.",
+      "sources": [
+        {
+          "organization": "Australian Red Cross Lifeblood",
+          "publicationDate": "Current online",
+          "title": "Management of Suspected Transfusion Reactions",
+          "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0219",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "The Ottawa Ankle Rules are positive with malleolar-zone pain plus posterior-edge or tip tenderness of either malleolus, or inability to bear weight for four steps. Ankle radiography is the appropriate initial imaging study when criteria are met.",
+      "sources": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "2020; current appropriateness criteria",
+          "title": "ACR Appropriateness Criteria: Acute Trauma to the Ankle",
+          "url": "https://acsearch.acr.org/docs/69436/Narrative/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0220",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "In the Thompson test, squeezing the calf normally produces plantar flexion. Absent or markedly reduced plantar flexion supports Achilles tendon rupture when interpreted with the history and examination.",
+      "sources": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "Current online",
+          "title": "Achilles Tendon Rupture (Tear)",
+          "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0221",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Guillain–Barré syndrome is an acute immune-mediated polyradiculoneuropathy characterized by progressive limb weakness and reduced or absent reflexes, often following a respiratory or gastrointestinal infection. Respiratory function and autonomic instability require close monitoring.",
+      "sources": [
+        {
+          "organization": "European Academy of Neurology/Peripheral Nerve Society",
+          "publicationDate": "2023",
+          "title": "Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+          "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1111/ene.16073"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0222",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "For patients with GBS who cannot walk unaided, the EAN/PNS guideline recommends IVIG 0.4 g/kg for 5 days when started within 2 weeks of weakness onset, or plasma exchange within the recommended treatment window. Corticosteroids are not recommended as disease-modifying therapy for GBS.",
+      "sources": [
+        {
+          "organization": "European Academy of Neurology/Peripheral Nerve Society",
+          "publicationDate": "2023",
+          "title": "Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+          "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1111/ene.16073"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0223",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Delirium is an acute and often fluctuating disturbance in attention and awareness, developing over hours to days and commonly triggered by infection, medications, metabolic abnormalities, or hospitalization. A previously normal baseline and rapid fluctuating change favor delirium over chronic neurocognitive or primary psychiatric disorders.",
+      "sources": [
+        {
+          "organization": "NICE",
+          "publicationDate": "2010; amended 2023",
+          "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care (CG103)",
+          "url": "https://www.nice.org.uk/guidance/cg103"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0224",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Multicomponent delirium prevention includes orientation and cognitive support, early mobilization, adequate hydration and nutrition, sleep hygiene, sensory aids, pain control, and review of medications and other precipitating factors. Routine benzodiazepines and unnecessary restraints can worsen delirium and cause harm.",
+      "sources": [
+        {
+          "organization": "NICE",
+          "publicationDate": "2010; amended 2023",
+          "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care (CG103)",
+          "url": "https://www.nice.org.uk/guidance/cg103"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0225",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "For suspected pleural infection, pleural fluid pH should be measured promptly when aspiration does not yield frank pus. A pH of 7.2 or lower indicates high risk of complicated parapneumonic effusion or pleural infection and supports intercostal drainage when safely accessible.",
+      "sources": [
+        {
+          "organization": "British Thoracic Society",
+          "publicationDate": "2023",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0226",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "An effusion is exudative if at least one Light criterion is met: pleural/serum protein ratio greater than 0.5, pleural/serum LDH ratio greater than 0.6, or pleural LDH greater than two-thirds the serum LDH upper limit of normal. The protein ratio of 0.62 alone establishes an exudate.",
+      "sources": [
+        {
+          "organization": "British Thoracic Society",
+          "publicationDate": "2023",
+          "title": "British Thoracic Society Guideline for Pleural Disease",
+          "url": "https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0227",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "No clinical or imaging criterion, including Doppler flow alone, reliably excludes adnexal torsion. When torsion is suspected, timely diagnostic laparoscopy is indicated; detorsion and preservation of adnexal structures are recommended regardless of ovarian appearance when feasible.",
+      "sources": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2019",
+          "title": "Adnexal Torsion in Adolescents: Committee Opinion No. 783",
+          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0228",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Post-streptococcal glomerulonephritis typically develops after a latent period following group A streptococcal pharyngitis or skin infection. It causes an acute nephritic syndrome with edema, hypertension, hematuria, proteinuria, reduced urine output, and often low C3.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2025-08-05",
+          "title": "Clinical Guidelines for Post-Streptococcal Glomerulonephritis",
+          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0229",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "AAP guidance supports confidential adolescent care when legally permitted, while clinicians must explain limits such as suspected abuse, immediate safety concerns, or other legally mandated disclosures. Adolescents can be encouraged to involve parents when acceptable, but parental access is not automatically unlimited.",
+      "sources": [
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2024-04-22",
+          "title": "Confidentiality in the Care of Adolescents: Policy Statement",
+          "url": "https://publications.aap.org/pediatrics/article/153/5/e2024066326/197115/Confidentiality-in-the-Care-of-Adolescents"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0230",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "For complex, high-stakes medical communication, a qualified medical interpreter supports accurate communication, informed decision-making, and patient autonomy. Clinicians should address the patient directly rather than relying on a child or an unqualified interpreter.",
+      "sources": [
+        {
+          "organization": "AMA Code of Medical Ethics",
+          "publicationDate": "Current online",
+          "title": "Medical Interpreter Services",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/medical-interpreter-services"
+        }
+      ]
+    }
+  ]
+}
