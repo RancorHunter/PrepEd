@@ -247,35 +247,35 @@
   {
     "id": "PANCE-0448",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Suspected appendicitis in a child—initial imaging",
+    "subcategory": "Pediatric ileocolic intussusception—diagnostic imaging",
     "clinicalTask": "diagnostic_laboratory_studies",
     "population": "Pediatric",
     "difficulty": "moderate",
-    "stem": "A 10-year-old has migratory right lower-quadrant pain and localized tenderness. Appendicitis is suspected but not clinically definitive. Preferred initial imaging?",
+    "stem": "A 14-month-old has episodic severe crying, drawing the knees toward the abdomen, and intermittent lethargy. The child is stable and has no peritoneal signs. Which initial diagnostic study is most appropriate for suspected ileocolic intussusception?",
     "options": {
-      "A": "CT with contrast in every child",
-      "B": "Plain abdominal radiograph",
-      "C": "No imaging under any circumstance",
-      "D": "Graded-compression abdominal ultrasonography"
+      "A": "Abdominal ultrasound",
+      "B": "Routine colonoscopy",
+      "C": "Plain chest radiograph",
+      "D": "Barium swallow"
     },
-    "correctAnswer": "D",
-    "rationale": "Ultrasound is an appropriate first-line imaging test in children because it avoids ionizing radiation; further imaging depends on findings and residual suspicion.",
+    "correctAnswer": "A",
+    "rationale": "Abdominal ultrasound is the preferred initial imaging study for suspected pediatric intussusception. It can demonstrate the characteristic target or doughnut sign without ionizing radiation. If confirmed and the child is stable without perforation or peritonitis, image-guided air or contrast enema is often both diagnostic and therapeutic.",
     "distractorRationales": {
-      "A": "CT may follow a nondiagnostic ultrasound, but routine first-line CT exposes children to radiation.",
-      "B": "Plain radiographs do not reliably diagnose appendicitis.",
-      "C": "Imaging can clarify uncertain cases and support timely surgical assessment."
+      "B": "Colonoscopy is not an initial diagnostic study for suspected intussusception and may delay appropriate reduction.",
+      "C": "A chest radiograph does not evaluate the bowel for intussusception.",
+      "D": "A barium swallow evaluates the upper gastrointestinal tract and does not diagnose ileocolic intussusception."
     },
-    "clinicalPearl": "A nondiagnostic ultrasound does not exclude appendicitis when clinical suspicion remains high; reassess and escalate.",
+    "clinicalPearl": "Use abdominal ultrasound first for suspected pediatric intussusception; a stable child without perforation may undergo image-guided enema reduction.",
     "references": [
       {
-        "organization": "ACR",
-        "publicationDate": "2022",
-        "title": "Appropriateness Criteria: Suspected Appendicitis—Child",
-        "url": "https://acsearch.acr.org/docs/67622/Narrative/"
+        "organization": "American College of Radiology",
+        "publicationDate": "2024",
+        "title": "ACR Appropriateness Criteria: Abdominal Pain—Child",
+        "url": "https://acsearch.acr.org/docs/3196027/Narrative/"
       }
     ],
     "pediatric": true,
-    "surgical": true,
+    "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
