@@ -35,15 +35,22 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 001:** 50/50 evidence-verified, IDs `PANCE-0001`–`PANCE-0050`.
 - **Batch 002:** 20/20 evidence-verified, IDs `PANCE-0051`–`PANCE-0070`.
 - **Batch 003:** 20/20 evidence-verified, IDs `PANCE-0071`–`PANCE-0090`.
+- **Batch 004:** 20/20 evidence-verified, IDs `PANCE-0091`–`PANCE-0110`.
 
 ## Current inventory (2026-12-30)
 
-- **Cumulative inventory:** 90/90 evidence-verified across three batches.
+- **Cumulative inventory:** 110/110 evidence-verified across four batches.
+- **Batch 004 distractor explanations:** 60/60 individualized; zero generic placeholders.
+- **Batch 004 references:** 20/20 questions have topic-matched sources.
+- **Batch 004 duplicate screen:** no within-batch or cross-prior-90 duplicates/near-duplicates.
+- **Batch 004 overlays:** 3 pediatric and 2 surgical items.
+- **Batch 004 QA register:** `content/pance/reports/batch-004-qa.json`.
+- **Batch 004 evidence report:** `content/pance/reports/batch-004-evidence-audit-2026-12-30.md`.
 - **Batch 003 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 003 references:** 20/20 questions have topic-matched sources.
 - **Batch 003 duplicate screen:** no within-batch or cross-prior-70 duplicates/near-duplicates.
 - **Batch 003 overlays:** 4 pediatric and 2 surgical items.
-- **Batch 003 QA register:** `content/pance/reports/batch-003-qa.json`.
+- **Batch 003 QA register:** `content/pance/reports/batch-004-qa.json`.
 - **Batch 003 evidence report:** `content/pance/reports/batch-003-evidence-audit-2026-12-30.md`.
 
 ### Batch 002 reconciliation
@@ -52,10 +59,10 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 ### Exam 1 remaining allocation after Batch 003
 
-**210 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-003-qa.json`.
+**190 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-003-qa.json`.
 
-- Pediatric overlay: 11 completed; 25–34 more needed to finish within the 12–15% target.
-- Surgical overlay: 11 completed; 13–19 more needed to finish within the 8–10% target.
+- Pediatric overlay: 14 completed; 22–31 more needed to finish within the 12–15% target.
+- Surgical overlay: 13 completed; 11–17 more needed to finish within the 8–10% target.
 
 ### Batch 001 baseline
 

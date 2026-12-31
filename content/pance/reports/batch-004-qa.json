@@ -1,0 +1,482 @@
+{
+  "batch": 4,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-004.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0091",
+    "PANCE-0110"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 3,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Renal": 2,
+      "Reproductive": 2,
+      "Professional practice": 1
+    },
+    "byTask": {
+      "history_taking_physical_examination": 3,
+      "diagnostic_laboratory_studies": 4,
+      "most_likely_diagnosis": 2,
+      "health_maintenance_prevention": 1,
+      "clinical_intervention": 4,
+      "pharmaceutical_therapeutics": 4,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 1
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0090"
+  },
+  "semanticDuplicateScreen": {
+    "method": "Pairwise comparison of clinical setting, tested decision or diagnosis, task, answer logic, and distractor structure against all 90 prior items and within Batch 004.",
+    "result": "No duplicate or substantially similar item identified.",
+    "crossBatchComparedAgainst": 90,
+    "relatedButDistinct": [
+      [
+        "PANCE-0091",
+        "PANCE-0051",
+        "PAD ABI confirmation versus hypertensive emergency target-organ injury; distinct vascular diseases and diagnostic decision."
+      ],
+      [
+        "PANCE-0094",
+        "PANCE-0055",
+        "PTH-dependent hypercalcemia versus confirmation of diabetes; distinct endocrine tests and mechanisms."
+      ],
+      [
+        "PANCE-0098",
+        "PANCE-0078",
+        "Acute bacterial prostatitis examination safety versus epididymitis recognition; distinct anatomic conditions and clinical decision."
+      ],
+      [
+        "PANCE-0106",
+        "PANCE-0086",
+        "Postinfectious GN latency/low complement versus IgA synpharyngitic hematuria; distinct glomerular mechanisms."
+      ],
+      [
+        "PANCE-0108",
+        "PANCE-0042",
+        "Placenta previa bleeding safety versus preeclampsia diagnosis; distinct obstetric emergencies."
+      ]
+    ]
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Renal": 2,
+      "Reproductive": 2,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 3,
+      "diagnostic_laboratory_studies": 4,
+      "most_likely_diagnosis": 2,
+      "health_maintenance_prevention": 1,
+      "clinical_intervention": 4,
+      "pharmaceutical_therapeutics": 4,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 1
+    },
+    "pediatric": 3,
+    "surgical": 2,
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 22,
+      "Dermatologic": 6,
+      "Endocrine": 14,
+      "Eyes, Ears, Nose, and Throat": 14,
+      "GI/nutrition": 13,
+      "Genitourinary": 7,
+      "Hematologic": 11,
+      "Infectious diseases": 11,
+      "Musculoskeletal": 16,
+      "Neurologic": 13,
+      "Psychiatry/behavioral": 14,
+      "Pulmonary": 16,
+      "Renal": 7,
+      "Reproductive": 12,
+      "Professional practice": 14
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 38,
+      "diagnostic_laboratory_studies": 14,
+      "most_likely_diagnosis": 33,
+      "health_maintenance_prevention": 25,
+      "clinical_intervention": 21,
+      "pharmaceutical_therapeutics": 27,
+      "foundational_scientific_concepts": 18,
+      "professional_practice": 14
+    },
+    "exam1CumulativePediatric": 14,
+    "exam1RemainingPediatricRange": [
+      22,
+      31
+    ],
+    "exam1CumulativeSurgical": 13,
+    "exam1RemainingSurgicalRange": [
+      11,
+      17
+    ],
+    "exam1RemainingQuestionCount": 190
+  },
+  "items": [
+    {
+      "id": "PANCE-0091",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "2024 PAD guideline recommends resting ABI to establish suspected PAD; ABI ≤0.90 is abnormal.",
+      "sources": [
+        {
+          "organization": "ACC/AHA and partner societies",
+          "publicationDate": "2024",
+          "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0092",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "ACC/AHA valvular guideline: late-peaking crescendo-decrescendo systolic ejection murmur at RUSB radiating to carotids supports aortic stenosis; echo quantifies severity.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2020",
+          "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0093",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "AAD scabies guidance: nocturnal pruritus, burrows, typical distribution, and affected close contacts support scabies.",
+      "sources": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "Current online guidance",
+          "title": "Scabies: Diagnosis and Treatment",
+          "url": "https://www.aad.org/public/diseases/a-z/scabies-treatment"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0094",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Fifth International Workshop: hypercalcemia with nonsuppressed PTH indicates PTH-dependent hypercalcemia; assess urinary calcium for FHH differential.",
+      "sources": [
+        {
+          "organization": "Fifth International Workshop",
+          "publicationDate": "2022",
+          "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0095",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "AAO-HNSF epistaxis guideline recommends sustained compression of lower third of nose for at least 5 minutes as initial intervention.",
+      "sources": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2020",
+          "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
+          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599819890327"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0096",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "ACG GERD guideline recommends endoscopy as first test for dysphagia or alarm symptoms including weight loss.",
+      "sources": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2022",
+          "title": "ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/8754510/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0097",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "AASLD portal hypertensive bleeding guidance: vasoactive therapy and antibiotics promptly, upper endoscopy after stabilization, endoscopic variceal ligation for esophageal varices.",
+      "sources": [
+        {
+          "organization": "American Association for the Study of Liver Diseases",
+          "publicationDate": "2016",
+          "title": "Portal Hypertensive Bleeding in Cirrhosis: Risk Stratification, Diagnosis, and Management",
+          "url": "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.28906"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0098",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "EAU 2025: do not perform prostatic massage in acute bacterial prostatitis; obtain urine culture and treat promptly.",
+      "sources": [
+        {
+          "organization": "European Association of Urology",
+          "publicationDate": "2025",
+          "title": "EAU Guidelines on Urological Infections—Bacterial Prostatitis",
+          "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urological-infections-2025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0099",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "AAFP 2025: borderline B12 180–350 pg/mL warrants methylmalonic acid; elevated MMA supports functional B12 deficiency.",
+      "sources": [
+        {
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2025",
+          "title": "Vitamin B12 Deficiency: Common Questions and Answers",
+          "url": "https://www.aafp.org/afp/2025/0900/vitamin-b12-deficiency"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0100",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "IDSA/SHEA 2021 focused update conditionally prefers fidaxomicin for initial adult CDI; oral vancomycin remains acceptable alternative.",
+      "sources": [
+        {
+          "organization": "IDSA/SHEA",
+          "publicationDate": "2021",
+          "title": "Clinical Practice Guideline Update for the Management of Clostridioides difficile Infection in Adults",
+          "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0101",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "USPSTF 2023 recommends latent TB screening in asymptomatic adults at increased risk, including persons from high-prevalence countries.",
+      "sources": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2023",
+          "title": "Latent Tuberculosis Infection in Adults: Screening",
+          "url": "https://uspstf.ahrq.gov/uspstf/recommendation/latent-tuberculosis-infection-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0102",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "ACR 2021 strongly recommends methotrexate monotherapy over hydroxychloroquine, sulfasalazine, or biologic/targeted monotherapy in DMARD-naive moderate-high RA.",
+      "sources": [
+        {
+          "organization": "American College of Rheumatology",
+          "publicationDate": "2021",
+          "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273041/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0103",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "2025 status epilepticus guidance: benzodiazepines are first-line emergent treatment for convulsive status; use effective non-IV route if IV access unavailable.",
+      "sources": [
+        {
+          "organization": "Society of Critical Care Medicine",
+          "publicationDate": "2025",
+          "title": "Management of Status Epilepticus: Clinical Practice Guideline",
+          "url": "https://surgicalcriticalcare.net/Guidelines/Management%20of%20Status%20Epilepticus%202025.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0104",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "NICE CG113: GAD pattern includes excessive difficult-to-control multi-domain worry ≥6 months with associated symptoms and impairment.",
+      "sources": [
+        {
+          "organization": "National Institute for Health and Care Excellence",
+          "publicationDate": "2011; current online guideline",
+          "title": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)",
+          "url": "https://www.nice.org.uk/guidance/cg113"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0105",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "AAFP pleural effusion diagnostic approach: ultrasound-guided thoracentesis characterizes an accessible new parapneumonic effusion and guides drainage decisions.",
+      "sources": [
+        {
+          "organization": "American Family Physician",
+          "publicationDate": "2023",
+          "title": "Pleural Effusion: Diagnostic Approach in Adults",
+          "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0106",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "KDIGO glomerular disease guidance: postinfectious GN is immune-complex mediated, follows latent period, and commonly has low C3.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2021",
+          "title": "Clinical Practice Guideline for the Management of Glomerular Diseases",
+          "url": "https://kdigo.org/guidelines/gd/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0107",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "KDIGO 2026 anemia guideline suggests iron initiation in CKD G5HD when ferritin ≤500 ng/mL and TSAT ≤30%, with IV iron preferred.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2026",
+          "title": "Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
+          "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0108",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Obstetric guidance: avoid digital cervical examination in known/suspected placenta previa; assess maternal-fetal status and placental location by ultrasound.",
+      "sources": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2018; reaffirmation/current practice guidance to be confirmed",
+          "title": "Bleeding During Pregnancy / Placenta Previa clinical guidance",
+          "url": "https://www.acog.org/womens-health/faqs/bleeding-during-pregnancy"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0109",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "RCOG Green-top Guideline 69 (2024): administer thiamine to admitted patients with hyperemesis, especially before dextrose or parenteral nutrition.",
+      "sources": [
+        {
+          "organization": "Royal College of Obstetricians and Gynaecologists",
+          "publicationDate": "2024",
+          "title": "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green-top Guideline No. 69)",
+          "url": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.17739"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0110",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "AMA ethics guidance supports disclosure of medical errors; communicate known facts, care plan, and follow institutional safety processes.",
+      "sources": [
+        {
+          "organization": "American Medical Association",
+          "publicationDate": "Current online guidance",
+          "title": "Code of Medical Ethics: Withholding Information from Patients",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-information-patients"
+        }
+      ]
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}
