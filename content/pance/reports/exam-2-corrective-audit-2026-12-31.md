@@ -111,18 +111,18 @@ Counts below were recomputed from the current 300 question records in Batches 01
 |---|---:|---:|
 | Cardiovascular | 33 | 33 |
 | Dermatologic | 12 | 12 |
-| Endocrine | 17 | 18 |
+| Endocrine | 18 | 18 |
 | Eyes/Ears/Nose/Throat | 17 | 18 |
-| Gastrointestinal/Nutrition | 27 | 24 |
+| Gastrointestinal/Nutrition | 23 | 24 |
 | Genitourinary | 12 | 12 |
 | Hematologic | 15 | 15 |
 | Infectious Diseases | 21 | 21 |
-| Musculoskeletal | 22 | 24 |
+| Musculoskeletal | 24 | 24 |
 | Neurologic | 21 | 21 |
-| Professional Practice | 20 | 18 |
+| Professional Practice | 21 | 18 |
 | Psychiatry/Behavioral | 21 | 21 |
-| Pulmonary | 26 | 27 |
-| Renal | 15 | 15 |
+| Pulmonary | 27 | 27 |
+| Renal | 14 | 15 |
 | Reproductive | 21 | 21 |
 | **Total** | **300** | **300** |
 
@@ -130,17 +130,17 @@ Counts below were recomputed from the current 300 question records in Batches 01
 
 | Clinical task | Current | Approx. target |
 |---|---:|---:|
-| History taking / physical examination | 40 | 48 |
-| Diagnostic / laboratory studies | 29 | 30 |
-| Most likely diagnosis | 47 | 54 |
-| Health maintenance / prevention | 25 | 33 |
-| Clinical intervention | 75 | 48 |
-| Pharmaceutical therapeutics | 52 | 45 |
-| Foundational scientific concepts | 17 | 24 |
-| Professional practice | 15 | 18 |
+| History taking / physical examination | 46 | 48 |
+| Diagnostic / laboratory studies | 28 | 30 |
+| Most likely diagnosis | 52 | 54 |
+| Health maintenance / prevention | 27 | 33 |
+| Clinical intervention | 66 | 48 |
+| Pharmaceutical therapeutics | 45 | 45 |
+| Foundational scientific concepts | 20 | 24 |
+| Professional practice | 16 | 18 |
 | **Total** | **300** | **300** |
 
-Counts were recomputed from the current 300 records in Batches 015–029 after the Batch 024 replacement. History/examination, diagnosis, and science coverage improved; health maintenance and professional practice remain under target. Clinical intervention remains the largest excess and must be reduced through substantive content replacement, not metadata relabeling.
+Counts were recomputed from all 300 current records in Batches 015–029 after the Batch 023 replacement. The replacement reduced intervention and pharmacotherapy excess while increasing history, diagnosis, science, health-maintenance, and professional-practice coverage. Health maintenance and foundational science remain under target; clinical intervention remains the largest excess.
 
 ### Overlay counts
 - Pediatric: 40/300 (13.33%) — within the 12–15% planning range.
