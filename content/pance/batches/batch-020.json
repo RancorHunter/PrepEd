@@ -177,35 +177,35 @@
   {
     "id": "PANCE-0406",
     "domain": "Reproductive",
-    "subcategory": "Ruptured ectopic pregnancy—unstable patient",
+    "subcategory": "Postpartum endometritis—empiric antimicrobial treatment",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with positive pregnancy test has pelvic pain, syncope, hypotension, and free intraperitoneal fluid without confirmed IUP. Priority?",
+    "stem": "A 29-year-old develops fever, uterine tenderness, and foul-smelling lochia 2 days after cesarean delivery. There is no evidence of wound infection or retained products. Which initial treatment is most appropriate?",
     "options": {
-      "A": "Resuscitate and activate urgent operative gynecologic management",
-      "B": "Repeat hCG in 48 hours as outpatient",
-      "C": "Outpatient methotrexate",
-      "D": "Wait for formal ultrasound before resuscitation"
+      "A": "Oral nitrofurantoin alone",
+      "B": "No antibiotics unless blood cultures are positive",
+      "C": "Broad-spectrum IV antibiotics such as clindamycin plus gentamicin",
+      "D": "High-dose oral fluconazole"
     },
-    "correctAnswer": "A",
-    "rationale": "Instability, pain, and free fluid suggest ruptured ectopic pregnancy with hemorrhage. Resuscitation, blood-product preparation, and urgent operative management take priority.",
+    "correctAnswer": "C",
+    "rationale": "Postpartum endometritis is a polymicrobial uterine infection, more common after cesarean delivery. Begin empiric broad-spectrum IV therapy covering anaerobes and gram-negative organisms; clindamycin plus gentamicin is a commonly recommended regimen. Continue until clinical improvement and sustained defervescence, and evaluate for alternative sources or complications if fever persists.",
     "distractorRationales": {
-      "B": "B: Serial hCG is for stable pregnancies of unknown location, not shock with suspected hemorrhage.",
-      "C": "C: Methotrexate is for selected stable patients without rupture and is inappropriate as sole therapy here.",
-      "D": "D: Resuscitation and surgical activation must not wait for formal imaging."
+      "A": "Nitrofurantoin treats lower urinary tract infection and does not provide adequate broad-spectrum coverage for postpartum uterine infection.",
+      "B": "Treatment should not be delayed until cultures are positive when the clinical diagnosis is strongly suspected.",
+      "D": "Fluconazole treats susceptible fungal infections and does not cover the typical polymicrobial bacterial pathogens."
     },
-    "clinicalPearl": "An unstable pregnant patient with pelvic pain and free fluid has ruptured ectopic pregnancy until proven otherwise.",
+    "clinicalPearl": "Fever and uterine tenderness after cesarean delivery suggest postpartum endometritis; initiate broad-spectrum IV antibiotics promptly.",
     "references": [
       {
-        "organization": "ACOG",
-        "publicationDate": "2018; reaffirmed",
-        "title": "Tubal Ectopic Pregnancy",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
+        "organization": "Merck Manual Professional Edition",
+        "publicationDate": "2025",
+        "title": "Postpartum Endometritis",
+        "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-endometritis"
       }
     ],
     "pediatric": false,
-    "surgical": true,
+    "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
