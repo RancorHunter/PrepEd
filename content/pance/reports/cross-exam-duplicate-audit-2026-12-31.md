@@ -18,16 +18,16 @@ The 300 current Exam 2 records were recounted from Batches 015–029. IDs remain
 | Clinical task | Actual | 300-item target | Difference |
 |---|---:|---:|---:|
 | History taking / physical examination | 46 | 48 | -2 |
-| Diagnostic / laboratory studies | 28 | 30 | -2 |
+| Diagnostic / laboratory studies | 30 | 30 | 0 |
 | Most likely diagnosis | 52 | 54 | -2 |
 | Health maintenance / prevention | 27 | 33 | -6 |
-| Clinical intervention | 66 | 48 | +18 |
+| Clinical intervention | 64 | 48 | +16 |
 | Pharmaceutical therapeutics | 45 | 45 | 0 |
 | Foundational scientific concepts | 20 | 24 | -4 |
 | Professional practice | 16 | 18 | -2 |
 | **Total** | **300** | **300** | **0** |
 
-The six duplicate replacements in Batch 029 retained their original clinical-task categories, so they did not resolve the 18-item clinical-intervention excess. A full 18-item task rebalance remains required; it must replace or genuinely reclassify decisions based on the question actually being tested, not alter labels to force the totals.
+Two additional task-classification corrections were made after item-level review: `PANCE-0364` is diagnostic/laboratory studies because it tests next-step imaging after a nondiagnostic ultrasound, and `PANCE-0405` is diagnostic/laboratory studies because it tests urinalysis and urine culture as the initial workup. The clinical-intervention excess is therefore 16 rather than 18. A 16-item task rebalance remains required; it must replace or genuinely reclassify decisions based on the question actually being tested, not alter labels to force the totals.
 
 ### Medical-content domains
 
