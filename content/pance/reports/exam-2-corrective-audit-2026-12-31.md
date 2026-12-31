@@ -22,10 +22,14 @@
 - All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, reference, and authoring/review status. All remain `not_independently_reviewed`.
 - The replacement batch was fetched back from GitHub and structurally rechecked. Full source-by-source claim verification and full-bank semantic duplicate review remain open.
 
-### Batch 026 reference currency review — 2026-12-31
-- `PANCE-0522`: updated the cited asthma strategy from GINA 2025 to the official GINA 2026 Strategy Report.
-- `PANCE-0536`: updated the cited kidney-stone guideline from the 2014 AUA guidance to the 2026 AUA Medical Management of Kidney Stones guideline (Parts I and II).
-- Both source changes were fetched and verified in the committed Batch 026 file. These are reference-currency corrections, not independent verification that every stem, keyed answer, or rationale fully reflects the new guidance. Both questions remain `complete_draft` and `not_independently_reviewed`.
+### Batch 026 full replacement — 2026-12-31
+- Replaced all 20 prior questions while preserving IDs `PANCE-0521`–`PANCE-0540` and the 300-question inventory.
+- New topics: stable-angina history, infective-endocarditis diagnostic evaluation, Frank-Starling physiology, sudden sensorineural hearing-loss history, acute angle-closure glaucoma, testicular torsion, neurogenic claudication, adolescent idiopathic scoliosis, polymyalgia rheumatica/GCA symptom history, anorexia nervosa risk assessment, bronchiectasis history, sarcoidosis diagnosis, V/Q physiology, pediatric nephrotic syndrome, countercurrent multiplication, secondary amenorrhea history, preconception folic acid prevention, G6PD hemolysis, conflict-of-interest management, and medical-record amendment.
+- Actual task distribution: history/examination 7; most-likely diagnosis 7; foundational science 3; health maintenance/prevention 1; professional practice 2.
+- Actual medical-content domains: Cardiovascular 3; EENT 2; Genitourinary 1; Musculoskeletal 3; Psychiatry/Behavioral 1; Pulmonary 3; Renal 2; Reproductive 2; Hematologic 1; Professional Practice 2.
+- Pediatric overlay: 2; surgical overlay: 1. Answer keys: A=6, B=11, C=3, D=0.
+- All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, reference, and authoring/review status. All remain `not_independently_reviewed`.
+- The replacement batch was fetched back from GitHub and structurally rechecked. Full source-by-source claim verification and full-bank semantic duplicate review remain open.
 
 ### Batch 021 clinical pearls
 - Replaced all 20 boolean `clinicalPearl` values with topic-specific clinical guidance.
@@ -86,48 +90,48 @@ The full-bank semantic duplicate audit remains open. These replacements do not e
 
 ## Recount after Batch 028 replacement
 
-Counts below were recomputed from the current 300 question records in Batches 015–029 after the Batch 025 replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
+Counts below were recomputed from the current 300 question records in Batches 015–029 after the Batch 026 replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
 
 ### Medical-content domains
 
 | NCCPA domain | Current | Approx. target |
 |---|---:|---:|
-| Cardiovascular | 30 | 33 |
+| Cardiovascular | 31 | 33 |
 | Dermatologic | 12 | 12 |
-| Endocrine | 20 | 18 |
+| Endocrine | 19 | 18 |
 | Eyes/Ears/Nose/Throat | 18 | 18 |
-| Gastrointestinal/Nutrition | 30 | 24 |
-| Genitourinary | 11 | 12 |
+| Gastrointestinal/Nutrition | 27 | 24 |
+| Genitourinary | 12 | 12 |
 | Hematologic | 15 | 15 |
-| Infectious Diseases | 26 | 21 |
+| Infectious Diseases | 25 | 21 |
 | Musculoskeletal | 23 | 24 |
 | Neurologic | 21 | 21 |
-| Professional Practice | 18 | 18 |
+| Professional Practice | 20 | 18 |
 | Psychiatry/Behavioral | 20 | 21 |
-| Pulmonary | 23 | 27 |
+| Pulmonary | 25 | 27 |
 | Renal | 14 | 15 |
-| Reproductive | 19 | 21 |
+| Reproductive | 18 | 21 |
 | **Total** | **300** | **300** |
 
 ### Clinical-task distribution
 
 | Clinical task | Current | Approx. target |
 |---|---:|---:|
-| History taking / physical examination | 25 | 48 |
-| Diagnostic / laboratory studies | 35 | 30 |
-| Most likely diagnosis | 34 | 54 |
-| Health maintenance / prevention | 28 | 33 |
-| Clinical intervention | 84 | 48 |
-| Pharmaceutical therapeutics | 69 | 45 |
-| Foundational scientific concepts | 12 | 24 |
-| Professional practice | 13 | 18 |
+| History taking / physical examination | 32 | 48 |
+| Diagnostic / laboratory studies | 34 | 30 |
+| Most likely diagnosis | 41 | 54 |
+| Health maintenance / prevention | 26 | 33 |
+| Clinical intervention | 78 | 48 |
+| Pharmaceutical therapeutics | 59 | 45 |
+| Foundational scientific concepts | 15 | 24 |
+| Professional practice | 15 | 18 |
 | **Total** | **300** | **300** |
 
-Counts were recomputed from the current 300 records in Batches 015–029 after the Batch 025 replacement. The replacement improved the underrepresented history, diagnosis, science, health-maintenance, and professional-practice tasks and reduced intervention/pharmacotherapy excess, but task balance remains substantially incomplete. Future replacements must change the actual tested clinical decision, not merely relabel task metadata.
+Counts were recomputed from the current 300 question records in Batches 015–029 after the Batch 026 replacement. The last two replacement batches increased history/examination, diagnosis, foundational-science, and professional-practice coverage while reducing intervention and pharmacotherapy excess. Health-maintenance remains underrepresented and requires deliberate additions; task balance remains incomplete.
 
 ### Overlay counts
 - Pediatric: 41/300 (13.67%) — within the 12–15% planning range.
-- Surgical: 28/300 (9.33%) — within the 8–10% planning range.
+- Surgical: 29/300 (9.67%) — within the 8–10% planning range.
 
 ### Structural recount
 - 300/300 questions have four options and a valid keyed answer.
