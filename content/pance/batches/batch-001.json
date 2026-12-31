@@ -26,16 +26,16 @@
       "correctAnswer": "A",
       "rationale": "Immediate ECG identifies STEMI and guides reperfusion; obtain high-sensitivity troponin promptly as well.",
       "distractorRationales": {
-        "B": "Serial troponin before ECG is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Outpatient stress test is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Chest CT before ECG is incorrect because it is inconsistent with the key clinical findings."
+        "B": "A troponin series is necessary for myocardial injury assessment but waiting for it before ECG can delay STEMI recognition and reperfusion.",
+        "C": "Stress testing is intended for selected stable patients after acute ischemia is assessed; it is unsafe as the first test during ongoing possible ACS.",
+        "D": "Chest CT does not evaluate acute coronary ischemia and should not delay the immediate ECG."
       },
       "clinicalPearl": "In suspected ACS, ECG should be acquired and interpreted within 10 minutes.",
       "references": [
         {
           "organization": "ACC/AHA",
           "publicationDate": "2025",
-          "title": "2025 Guideline for Acute Coronary Syndromes",
+          "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
         }
       ],
@@ -53,24 +53,24 @@
       "difficulty": "moderate",
       "stem": "A patient with confirmed ACS has no aspirin allergy or active bleeding. Which immediate medication is indicated?",
       "options": {
-        "A": "Chewable aspirin",
-        "B": "Warfarin",
+        "B": "Chewable aspirin",
+        "A": "Warfarin",
         "C": "Rivaroxaban alone",
         "D": "Routine aspirin omission"
       },
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "rationale": "Aspirin is foundational acute antiplatelet therapy in ACS unless contraindicated; further antiplatelet strategy depends on presentation and intervention.",
       "distractorRationales": {
-        "B": "Warfarin is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Rivaroxaban alone is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Routine aspirin omission is incorrect because it is inconsistent with the key clinical findings."
+        "A": "Warfarin is an anticoagulant for selected indications, not the immediate antiplatelet treatment for ACS.",
+        "C": "Rivaroxaban alone does not replace guideline-directed antiplatelet therapy in ACS and may add bleeding risk without a separate indication.",
+        "D": "With no aspirin contraindication, omitting aspirin withholds a core early ACS treatment."
       },
       "clinicalPearl": "Do not delay aspirin in ACS when no contraindication exists.",
       "references": [
         {
           "organization": "ACC/AHA",
           "publicationDate": "2025",
-          "title": "2025 Guideline for Acute Coronary Syndromes",
+          "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
         }
       ],
@@ -88,25 +88,25 @@
       "difficulty": "moderate",
       "stem": "A patient with HFrEF has severe dyspnea, hypoxemia, crackles, elevated JVP, and BP 168/94. Which treatment addresses congestion?",
       "options": {
-        "A": "IV loop diuretic with respiratory support as needed",
-        "B": "Rapid IV fluid bolus",
-        "C": "Stop diuretics and observe",
+        "C": "IV loop diuretic with respiratory support as needed",
+        "A": "Rapid IV fluid bolus",
+        "B": "Stop diuretics and observe",
         "D": "Immediate beta-blocker escalation"
       },
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "rationale": "IV loop diuresis treats volume overload; oxygen or noninvasive ventilation is added based on respiratory status.",
       "distractorRationales": {
-        "B": "Rapid IV fluid bolus is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Stop diuretics and observe is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Immediate beta-blocker escalation is incorrect because it is inconsistent with the key clinical findings."
+        "A": "A rapid fluid bolus can worsen pulmonary edema in a patient with elevated JVP and crackles; fluids require evidence of hypovolemia or shock.",
+        "B": "Stopping diuresis leaves objective volume overload untreated and can worsen respiratory compromise.",
+        "D": "Beta-blocker escalation during acute decompensation before stabilization can worsen hemodynamics; reassess chronic therapy after stabilization."
       },
       "clinicalPearl": "Treat congestion while assessing perfusion and precipitating causes.",
       "references": [
         {
-          "organization": "ACC/AHA",
-          "publicationDate": "2025",
-          "title": "2025 Guideline for Acute Coronary Syndromes",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+          "organization": "AHA/ACC/HFSA",
+          "publicationDate": "2022",
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063"
         }
       ],
       "pediatric": false,
@@ -123,25 +123,25 @@
       "difficulty": "moderate",
       "stem": "A patient with AF has BP 76/44, chest discomfort, and altered mentation. What is the immediate intervention?",
       "options": {
-        "A": "Synchronized electrical cardioversion",
-        "B": "Oral beta blocker and discharge",
-        "C": "Wait for spontaneous conversion",
-        "D": "Elective outpatient ablation"
+        "D": "Synchronized electrical cardioversion",
+        "A": "Oral beta blocker and discharge",
+        "B": "Wait for spontaneous conversion",
+        "C": "Elective outpatient ablation"
       },
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "rationale": "Hemodynamic instability attributable to AF requires immediate synchronized cardioversion.",
       "distractorRationales": {
-        "B": "Oral beta blocker and discharge is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Wait for spontaneous conversion is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Elective outpatient ablation is incorrect because it is inconsistent with the key clinical findings."
+        "A": "An unstable patient requires immediate synchronized cardioversion; oral rate-control medication is too slow and may worsen hypotension.",
+        "B": "Waiting for spontaneous conversion prolongs hypotension and end-organ hypoperfusion; instability makes immediate cardioversion necessary.",
+        "C": "Ablation is an elective rhythm-control option and does not address the current shock state."
       },
       "clinicalPearl": "Unstable tachyarrhythmia with a pulse requires synchronized cardioversion.",
       "references": [
         {
-          "organization": "ACC/AHA",
-          "publicationDate": "2025",
-          "title": "2025 Guideline for Acute Coronary Syndromes",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+          "organization": "AHA",
+          "publicationDate": "2023",
+          "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193"
         }
       ],
       "pediatric": false,
@@ -166,17 +166,17 @@
       "correctAnswer": "A",
       "rationale": "Paroxysmal adrenergic spells with hypertension suggest pheochromocytoma; evaluate with plasma free or urinary fractionated metanephrines.",
       "distractorRationales": {
-        "B": "Essential hypertension is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Primary hyperaldosteronism is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Coarctation of the aorta is incorrect because it is inconsistent with the key clinical findings."
+        "B": "Essential hypertension is generally sustained and does not explain stereotyped episodic adrenergic spells.",
+        "C": "Primary aldosteronism causes resistant hypertension and may cause hypokalemia, but the paroxysmal headache-palpitations-diaphoresis pattern points elsewhere.",
+        "D": "Coarctation is suggested by an arm-leg pressure gradient and diminished femoral pulses, not episodic catecholamine symptoms."
       },
       "clinicalPearl": "Avoid isolated beta blockade before alpha blockade when treating pheochromocytoma.",
       "references": [
         {
-          "organization": "ACC/AHA",
-          "publicationDate": "2025",
-          "title": "2025 Guideline for Acute Coronary Syndromes",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+          "organization": "Endocrine Society",
+          "publicationDate": "2014",
+          "title": "Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline",
+          "url": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
         }
       ],
       "pediatric": false,
@@ -193,17 +193,17 @@
       "difficulty": "moderate",
       "stem": "A 24-year-old has recurrent asthma symptoms and uses albuterol alone. Which treatment principle is appropriate?",
       "options": {
-        "A": "Use an inhaled corticosteroid-containing regimen",
-        "B": "Continue SABA-only indefinitely",
+        "B": "Use an inhaled corticosteroid-containing regimen",
+        "A": "Continue SABA-only indefinitely",
         "C": "Chronic oral prednisone first-line",
         "D": "LABA monotherapy"
       },
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "rationale": "GINA recommends ICS-containing treatment; SABA-only treatment leaves airway inflammation untreated and increases exacerbation risk.",
       "distractorRationales": {
-        "B": "Continue SABA-only indefinitely is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Chronic oral prednisone first-line is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "LABA monotherapy is incorrect because it is inconsistent with the key clinical findings."
+        "A": "SABA-only treatment leaves airway inflammation untreated and is not recommended as the sole asthma strategy.",
+        "C": "Chronic oral prednisone has substantial systemic toxicity and is not first-line controller treatment for routine asthma.",
+        "D": "LABA monotherapy is unsafe in asthma; a LABA must be paired with an inhaled corticosteroid."
       },
       "clinicalPearl": "Asthma treatment should include inhaled corticosteroid exposure.",
       "references": [
@@ -228,25 +228,25 @@
       "difficulty": "moderate",
       "stem": "A COPD patient has increased dyspnea, sputum volume, and purulence without pneumonia. Which treatment is appropriate?",
       "options": {
-        "A": "Short-acting bronchodilators, systemic corticosteroid, and indicated antibiotics",
-        "B": "Antibiotics are never indicated",
-        "C": "ICS alone",
+        "C": "Short-acting bronchodilators, systemic corticosteroid, and indicated antibiotics",
+        "A": "Antibiotics are never indicated",
+        "B": "ICS alone",
         "D": "Long-term oxygen for every exacerbation"
       },
-      "correctAnswer": "A",
+      "correctAnswer": "C",
       "rationale": "Bronchodilators and a short systemic steroid course are standard; antibiotics are appropriate with purulent sputum plus other cardinal symptoms or ventilatory support need.",
       "distractorRationales": {
-        "B": "Antibiotics are never indicated is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "ICS alone is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Long-term oxygen for every exacerbation is incorrect because it is inconsistent with the key clinical findings."
+        "A": "Purulent sputum is a recognized feature supporting antibiotics in a COPD exacerbation; antibiotics are not universally required, but an absolute prohibition is wrong.",
+        "B": "ICS alone does not provide acute bronchodilation or adequately treat an exacerbation; short-acting bronchodilators and systemic steroids are commonly indicated.",
+        "D": "Long-term oxygen is reserved for qualifying chronic hypoxemia and is not automatically prescribed for every exacerbation."
       },
       "clinicalPearl": "Assess gas exchange and severity; use antibiotics selectively.",
       "references": [
         {
-          "organization": "GINA",
-          "publicationDate": "2026",
-          "title": "Global Strategy for Asthma Management and Prevention",
-          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+          "organization": "GOLD",
+          "publicationDate": "2027",
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2027 Report",
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf"
         }
       ],
       "pediatric": false,
@@ -263,25 +263,25 @@
       "difficulty": "moderate",
       "stem": "A patient has pleuritic pain, tachycardia, unilateral leg swelling, and high clinical probability of PE. Renal function is normal. Which test?",
       "options": {
-        "A": "CT pulmonary angiography",
-        "B": "D-dimer alone to exclude PE",
-        "C": "Spirometry",
-        "D": "Exercise stress test"
+        "D": "CT pulmonary angiography",
+        "A": "D-dimer alone to exclude PE",
+        "B": "Spirometry",
+        "C": "Exercise stress test"
       },
-      "correctAnswer": "A",
+      "correctAnswer": "D",
       "rationale": "With high pretest probability, proceed to definitive imaging rather than relying on D-dimer to exclude PE.",
       "distractorRationales": {
-        "B": "D-dimer alone to exclude PE is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Spirometry is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Exercise stress test is incorrect because it is inconsistent with the key clinical findings."
+        "A": "With high pretest probability, D-dimer alone is not a reliable exclusion strategy; definitive imaging is appropriate when the patient can undergo it.",
+        "B": "Spirometry evaluates airflow obstruction and does not diagnose acute pulmonary embolism.",
+        "C": "Exercise stress testing evaluates inducible myocardial ischemia and is not the diagnostic test for suspected acute PE."
       },
       "clinicalPearl": "Use validated pretest probability to choose D-dimer versus imaging.",
       "references": [
         {
-          "organization": "GINA",
-          "publicationDate": "2026",
-          "title": "Global Strategy for Asthma Management and Prevention",
-          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+          "organization": "AHA/ACC",
+          "publicationDate": "2019",
+          "title": "2019 ESC Guidelines for the Diagnosis and Management of Acute Pulmonary Embolism",
+          "url": "https://academic.oup.com/eurheartj/article/41/4/543/5556136"
         }
       ],
       "pediatric": false,
@@ -306,17 +306,17 @@
       "correctAnswer": "A",
       "rationale": "Hypotension, tachypnea, and confusion indicate severe illness and possible sepsis requiring inpatient management and prompt therapy.",
       "distractorRationales": {
-        "B": "Outpatient oral therapy is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Wait for sputum culture before treatment is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Treat as uncomplicated bronchitis is incorrect because it is inconsistent with the key clinical findings."
+        "B": "Confusion, tachypnea, and hypotension indicate severe pneumonia with possible sepsis; outpatient management is unsafe.",
+        "C": "Outpatient oral therapy is inappropriate with hypotension and altered mentation; inpatient stabilization and treatment are required.",
+        "D": "Do not delay empiric treatment in a severely ill patient while awaiting sputum culture; collect cultures when indicated without delaying care."
       },
       "clinicalPearl": "Clinical instability overrides a reassuring score.",
       "references": [
         {
-          "organization": "GINA",
-          "publicationDate": "2026",
-          "title": "Global Strategy for Asthma Management and Prevention",
-          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+          "organization": "ATS/IDSA",
+          "publicationDate": "2019",
+          "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
+          "url": "https://www.atsjournals.org/doi/10.1164/rccm.201908-1581ST"
         }
       ],
       "pediatric": false,
@@ -333,25 +333,25 @@
       "difficulty": "moderate",
       "stem": "After trauma, a patient develops severe distress, hypotension, unilateral absent breath sounds, and neck-vein distention. What is the immediate action?",
       "options": {
-        "A": "Immediate pleural decompression followed by chest tube",
-        "B": "Wait for chest radiograph",
+        "B": "Immediate pleural decompression followed by chest tube",
+        "A": "Wait for chest radiograph",
         "C": "Give diuretics",
         "D": "Bronchoscopy first"
       },
-      "correctAnswer": "A",
+      "correctAnswer": "B",
       "rationale": "Tension pneumothorax is a clinical diagnosis; decompress immediately without waiting for imaging.",
       "distractorRationales": {
-        "B": "Wait for chest radiograph is incorrect because it does not best address the clinical presentation or immediate priority.",
-        "C": "Give diuretics is incorrect because it is not the recommended diagnostic or management choice in this scenario.",
-        "D": "Bronchoscopy first is incorrect because it is inconsistent with the key clinical findings."
+        "A": "Tension pneumothorax in an unstable patient is a clinical emergency; imaging must not delay decompression.",
+        "C": "Diuretics do not relieve intrapleural pressure and can worsen hypotension in obstructive shock.",
+        "D": "Bronchoscopy does not decompress the pleural space; immediate pleural intervention is required."
       },
       "clinicalPearl": "Do not wait for imaging when tension physiology is present.",
       "references": [
         {
-          "organization": "GINA",
-          "publicationDate": "2026",
-          "title": "Global Strategy for Asthma Management and Prevention",
-          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+          "organization": "ATLS / ACS Committee on Trauma",
+          "publicationDate": "2023",
+          "title": "Advanced Trauma Life Support (ATLS)",
+          "url": "https://www.facs.org/quality-programs/trauma/education/advanced-trauma-life-support/"
         }
       ],
       "pediatric": false,
