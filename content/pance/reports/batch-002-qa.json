@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-002.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0051",
     "PANCE-0070"
   ],
-  "status": "evidence_based_verified",
+  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 19,
+    "pendingEvidenceVerification": 1,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -30,26 +30,26 @@
       "Infectious diseases": 1,
       "Musculoskeletal": 1,
       "Neurologic": 1,
+      "Professional practice": 1,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 3,
       "Renal": 1,
-      "Reproductive": 1,
-      "Professional practice": 1
+      "Reproductive": 1
     },
     "byTask": {
-      "history_taking_physical_examination": 3,
-      "pharmaceutical_therapeutics": 3,
-      "foundational_scientific_concepts": 3,
-      "most_likely_diagnosis": 2,
-      "diagnostic_laboratory_studies": 3,
       "clinical_intervention": 2,
+      "diagnostic_laboratory_studies": 3,
+      "foundational_scientific_concepts": 3,
       "health_maintenance_prevention": 3,
+      "history_taking_physical_examination": 3,
+      "most_likely_diagnosis": 2,
+      "pharmaceutical_therapeutics": 3,
       "professional_practice": 1
     },
     "answerPositions": {
       "A": 5,
-      "B": 5,
-      "C": 5,
+      "B": 6,
+      "C": 4,
       "D": 5
     }
   },
@@ -67,40 +67,20 @@
     "all20HaveBlueprintTaskAndDomain": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
+    "correctAnswerCheckedForAll20": false,
+    "rationaleAndClinicalPearlCheckedForAll20": false,
+    "allThreeDistractorsCheckedForAll20": false,
     "referencesExistAndMatchQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "PASS"
+    "sourceCurrencyReviewedForAll20": false,
+    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication.",
+    "referencesMatchedToQuestionClaimsForAll20": false,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true
   },
   "semanticDuplicateScreen": {
-    "method": "Manual comparison of clinical presentation, diagnosis, decision tested, task, and distractor structure against all Batch 001 items and within Batch 002.",
-    "result": "No duplicate or substantially similar item identified.",
-    "crossBatchComparedAgainst": 50,
-    "relatedButDistinct": [
-      [
-        "PANCE-0054",
-        "PANCE-0048",
-        "Plaque psoriasis versus atopic dermatitis: distinct diagnoses and morphology."
-      ],
-      [
-        "PANCE-0060",
-        "PANCE-0046",
-        "ITP workup versus iron-deficiency anemia: distinct hematologic decisions."
-      ],
-      [
-        "PANCE-0062",
-        "PANCE-0019",
-        "Open-fracture infection prevention/debridement versus compartment-syndrome recognition."
-      ],
-      [
-        "PANCE-0065",
-        "PANCE-0006",
-        "Pediatric Step 2 controller choice versus adult general ICS-containing-treatment principle."
-      ]
-    ]
+    "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -114,20 +94,20 @@
       "Infectious diseases": 1,
       "Musculoskeletal": 1,
       "Neurologic": 1,
+      "Professional practice": 1,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 3,
       "Renal": 1,
-      "Reproductive": 1,
-      "Professional practice": 1
+      "Reproductive": 1
     },
     "batchTaskCounts": {
-      "history_taking_physical_examination": 3,
-      "pharmaceutical_therapeutics": 3,
-      "foundational_scientific_concepts": 3,
-      "most_likely_diagnosis": 2,
-      "diagnostic_laboratory_studies": 3,
       "clinical_intervention": 2,
+      "diagnostic_laboratory_studies": 3,
+      "foundational_scientific_concepts": 3,
       "health_maintenance_prevention": 3,
+      "history_taking_physical_examination": 3,
+      "most_likely_diagnosis": 2,
+      "pharmaceutical_therapeutics": 3,
       "professional_practice": 1
     },
     "pediatric": 3,
@@ -507,17 +487,17 @@
     },
     {
       "id": "PANCE-0070",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Professional practice",
       "subcategory": "Informed refusal and decision-making capacity",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "A patient with decision-making capacity may refuse recommended treatment. The clinician should assess understanding and voluntariness, explain the diagnosis, proposed intervention, material risks and benefits, and alternatives including no treatment, answer questions, and document the decision.",
+      "verificationSummary": "Professional ethics require clinicians to maintain appropriate boundaries and avoid gifts that may influence, or appear to influence, clinical judgment or create an inappropriate personal relationship. Claim-level source verification remains pending.",
       "sources": [
         {
           "organization": "American Medical Association",
-          "publicationDate": "2026",
-          "title": "Code of Medical Ethics: Informed Consent",
-          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+          "publicationDate": "2024",
+          "title": "Gifts to Physicians from Patients",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/gifts-physicians"
         }
       ]
     }
