@@ -90,7 +90,7 @@ A lexical similarity triage across all 300 question stems and subcategories iden
 - `PANCE-0256`: replaced a second acute pancreatitis diagnosis with acute diverticulitis.
 - `PANCE-0270`: replaced a second medication-error disclosure question with HIPAA confidentiality and family-record requests.
 
-The replacements retain the original 300-item inventory and all domain/task totals. Twenty replacement items are marked `complete_draft` pending claim-level source verification; none is represented as independently clinician-reviewed. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
+The replacements retain the original 300-item inventory and all domain/task totals. The 20 replacement items have completed author-level answer/rationale/distractor and topic-matched source verification and are marked `evidence_based_verified`; all remain `not_independently_reviewed`. A separate source-currency audit and manual adjudication of remaining high-overlap pairs are still required. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
 
 ### Source corrections for replacement questions
 - `PANCE-0070`: corrected to AMA Opinion 1.2.8, *Gifts from Patients*.
@@ -99,7 +99,7 @@ The replacements retain the original 300-item inventory and all domain/task tota
 - `PANCE-0243`: updated to the 2021 third-edition idiopathic normal-pressure hydrocephalus guideline.
 - `PANCE-0245`: updated to CDC adult pneumococcal vaccine recommendations updated February 2026.
 - `PANCE-0270`: updated to HHS OCR guidance on family disclosures; the stem now explicitly states the patient has refused disclosure.
-- These corrections improve source specificity and support the tested claims. The affected replacement items remain `complete_draft` until their full claim, answer-key, and distractor review is completed.
+- These corrections improve source specificity and support the tested claims. The affected replacement items are marked `evidence_based_verified` after author-level claim, answer-key, rationale, distractor, and source matching review; they remain `not_independently_reviewed`.
 
 ## Conclusion and limitations
 
