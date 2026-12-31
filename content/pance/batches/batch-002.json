@@ -1,0 +1,743 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 2,
+  "batchSize": 20,
+  "questionIdRange": [
+    "PANCE-0051",
+    "PANCE-0070"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "PANCE-0051",
+      "domain": "Cardiovascular",
+      "subcategory": "Hypertensive emergency—acute target-organ injury",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 61-year-old has a repeated blood pressure of 212/118 mm Hg after resting. Which additional finding most strongly indicates a hypertensive emergency rather than severe asymptomatic hypertension?",
+      "options": {
+        "A": "Chronic intermittent mild headaches",
+        "B": "New pulmonary crackles with acute hypoxemia",
+        "C": "Family history of hypertension",
+        "D": "A persistently elevated repeat measurement"
+      },
+      "correctAnswer": "B",
+      "rationale": "A hypertensive emergency is severe blood-pressure elevation accompanied by acute target-organ injury. New pulmonary edema with hypoxemia indicates acute cardiac end-organ involvement and requires monitored urgent treatment.",
+      "distractorRationales": {
+        "A": "Chronic mild headache alone does not establish acute target-organ injury.",
+        "C": "Family history affects long-term risk but does not demonstrate acute organ damage.",
+        "D": "A repeat high reading confirms severe hypertension but does not establish an emergency without acute target-organ injury."
+      },
+      "clinicalPearl": "The presence of acute target-organ injury—not the blood-pressure number alone—defines hypertensive emergency.",
+      "references": [
+        {
+          "organization": "ACC/AHA and collaborating societies",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.05.007"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0052",
+      "domain": "Cardiovascular",
+      "subcategory": "Albuminuric diabetic chronic kidney disease—renin-angiotensin system blockade",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 56-year-old with type 2 diabetes has hypertension, eGFR 58 mL/min/1.73 m², urine albumin-to-creatinine ratio 420 mg/g, and potassium 4.4 mEq/L. Which medication class is preferred for blood-pressure and kidney-risk management?",
+      "options": {
+        "A": "A loop diuretic regardless of volume status",
+        "B": "Combined ACE inhibitor plus ARB therapy",
+        "C": "An ACE inhibitor or angiotensin-receptor blocker",
+        "D": "A beta blocker as the only kidney-protective class"
+      },
+      "correctAnswer": "C",
+      "rationale": "An ACE inhibitor or ARB is recommended for patients with diabetes and CKD with moderately to severely increased albuminuria. Use one agent, titrate to the highest tolerated approved dose, and monitor blood pressure, creatinine, and potassium after initiation or dose escalation.",
+      "distractorRationales": {
+        "A": "A loop diuretic is selected for volume overload or particular kidney-function circumstances, not automatically as albuminuria-directed kidney-protective therapy.",
+        "B": "Combining an ACE inhibitor with an ARB increases acute kidney injury and hyperkalemia risk and is specifically discouraged.",
+        "D": "A beta blocker may be indicated for another comorbidity but is not the preferred albuminuria-directed renin-angiotensin system therapy."
+      },
+      "clinicalPearl": "In diabetic CKD with A2/A3 albuminuria, use one ACE inhibitor or ARB and recheck creatinine and potassium within 2–4 weeks.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease—Executive Summary",
+          "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf"
+        },
+        {
+          "organization": "ACC/AHA and collaborating societies",
+          "publicationDate": "2025",
+          "title": "2025 Adult Hypertension Guideline",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.05.007"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0053",
+      "domain": "Cardiovascular",
+      "subcategory": "Renin-angiotensin-aldosterone system physiology",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with reduced renal perfusion has increased renin release. Which downstream action of angiotensin II most directly raises systemic vascular resistance and promotes sodium retention?",
+      "options": {
+        "A": "Arteriolar vasoconstriction and stimulation of aldosterone secretion",
+        "B": "Inhibition of aldosterone and increased sodium loss",
+        "C": "Direct relaxation of systemic arteriolar smooth muscle",
+        "D": "Suppression of vasopressin with increased free-water excretion"
+      },
+      "correctAnswer": "A",
+      "rationale": "Angiotensin II is a potent arteriolar vasoconstrictor and stimulates aldosterone and vasopressin release. Aldosterone promotes distal sodium retention and potassium excretion; retained sodium promotes water retention and increases intravascular volume.",
+      "distractorRationales": {
+        "B": "Angiotensin II stimulates rather than inhibits aldosterone secretion.",
+        "C": "Angiotensin II increases rather than decreases arteriolar tone.",
+        "D": "Angiotensin II stimulates vasopressin release rather than suppressing it."
+      },
+      "clinicalPearl": "The RAAS raises blood pressure through angiotensin-II-mediated vasoconstriction and aldosterone-mediated sodium retention.",
+      "references": [
+        {
+          "organization": "Merck Manual Professional Edition",
+          "publicationDate": "2026",
+          "title": "Hypertension—Renin-Angiotensin-Aldosterone System",
+          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0054",
+      "domain": "Dermatologic",
+      "subcategory": "Plaque psoriasis—clinical recognition in a child",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 13-year-old has sharply demarcated erythematous plaques with silvery scale over the elbows and knees. Several fingernails have shallow pits. Which diagnosis is most likely?",
+      "options": {
+        "A": "Tinea corporis",
+        "B": "Atopic dermatitis",
+        "C": "Pityriasis rosea",
+        "D": "Plaque psoriasis"
+      },
+      "correctAnswer": "D",
+      "rationale": "Well-demarcated erythematous plaques with silvery scale on extensor surfaces and nail pitting are characteristic of plaque psoriasis. Diagnosis is usually clinical.",
+      "distractorRationales": {
+        "A": "Tinea corporis typically has an annular advancing border and central clearing; nail pitting is not characteristic.",
+        "B": "Atopic dermatitis more often produces pruritic eczematous lesions in flexural areas rather than sharply demarcated extensor plaques with nail pitting.",
+        "C": "Pityriasis rosea typically begins with a herald patch followed by an eruption along cleavage lines."
+      },
+      "clinicalPearl": "Extensor plaques with silvery scale and nail pitting strongly support psoriasis.",
+      "references": [
+        {
+          "organization": "McGraw Hill Medical",
+          "publicationDate": "2025",
+          "title": "Current Medical Diagnosis & Treatment 2025: Psoriasis",
+          "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=3495&sectionid=288474071"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0055",
+      "domain": "Endocrine",
+      "subcategory": "Confirmation of diabetes mellitus by repeat A1C",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An asymptomatic 48-year-old has a laboratory A1C of 6.8%. A repeat standardized laboratory A1C 10 days later is 6.7%. Which interpretation is correct?",
+      "options": {
+        "A": "Diabetes is excluded without a fasting glucose",
+        "B": "Diabetes is confirmed by two abnormal A1C results",
+        "C": "Prediabetes is diagnosed because A1C is below 7.0%",
+        "D": "A random glucose above 200 mg/dL is required in every patient"
+      },
+      "correctAnswer": "B",
+      "rationale": "In the absence of unequivocal symptomatic hyperglycemia, diabetes requires two abnormal diagnostic results. Two standardized laboratory A1C values at or above 6.5% confirm diabetes.",
+      "distractorRationales": {
+        "A": "A fasting glucose is not required when two qualifying A1C results confirm diabetes.",
+        "C": "The diagnostic A1C threshold is at least 6.5%, not 7.0%.",
+        "D": "Random plasma glucose at least 200 mg/dL with classic symptoms is one diagnostic pathway, not a universal requirement."
+      },
+      "clinicalPearl": "In an asymptomatic patient, confirm diabetes with two abnormal results; A1C ≥6.5% is diagnostic.",
+      "references": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Diagnosis and Classification of Diabetes",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0056",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Sudden sensorineural hearing loss—diagnostic confirmation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 52-year-old reports abrupt unilateral hearing loss and tinnitus beginning yesterday. Otoscopy is normal, with no cerumen or middle-ear effusion. Which test should be arranged promptly to confirm the type of hearing loss?",
+      "options": {
+        "A": "Routine noncontrast head CT",
+        "B": "Serum viral antibody panel",
+        "C": "Formal audiometry",
+        "D": "Tympanostomy"
+      },
+      "correctAnswer": "C",
+      "rationale": "The AAO-HNSF guideline recommends audiometric confirmation as soon as possible and within 14 days of symptom onset. Audiometry distinguishes sensorineural from conductive hearing loss.",
+      "distractorRationales": {
+        "A": "Routine head CT is not recommended in the initial evaluation of presumptive sudden sensorineural hearing loss without another specific indication.",
+        "B": "Routine laboratory testing is not recommended because it is low yield without a specific clinical clue.",
+        "D": "Tympanostomy treats selected middle-ear disorders and does not confirm sensorineural hearing loss."
+      },
+      "clinicalPearl": "Sudden hearing loss is time-sensitive; distinguish conductive from sensorineural loss and obtain audiometry promptly.",
+      "references": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2019",
+          "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
+          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599819859885"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0057",
+      "domain": "GI/nutrition",
+      "subcategory": "Perforated diverticulitis with generalized peritonitis",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 67-year-old has severe left-lower-quadrant pain, fever, tachycardia, diffuse guarding, and rebound. CT shows sigmoid diverticulitis with free intraperitoneal air and diffuse fluid. After immediate resuscitation and broad-spectrum IV antibiotics, what is the next definitive step?",
+      "options": {
+        "A": "Discharge with oral antibiotics",
+        "B": "Urgent operative source control, generally sigmoid colectomy",
+        "C": "Colonoscopy before intervention",
+        "D": "Observation without surgical consultation"
+      },
+      "correctAnswer": "B",
+      "rationale": "Diffuse peritonitis from perforated diverticulitis requires urgent operative source control. The 2026 ASCRS guideline advises colectomy for diffuse peritonitis; resuscitation and broad-spectrum antibiotics are initiated promptly but do not replace surgery.",
+      "distractorRationales": {
+        "A": "Outpatient treatment is inappropriate with perforation and diffuse peritonitis.",
+        "C": "Colonoscopy is not performed before source control in acute perforation and could worsen the situation.",
+        "D": "Observation alone risks progression of intra-abdominal sepsis and does not control the perforation."
+      },
+      "clinicalPearl": "Diffuse peritonitis from perforated diverticulitis is a surgical emergency; resuscitation and antibiotics accompany operative source control.",
+      "references": [
+        {
+          "organization": "American Society of Colon and Rectal Surgeons",
+          "publicationDate": "2026",
+          "title": "Management of Left-Sided Colonic Diverticulitis: 2026 Guideline",
+          "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management_of_Left_Sided_Colonic_Diverticulitis__2026_"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0058",
+      "domain": "GI/nutrition",
+      "subcategory": "Average-risk colorectal cancer screening—starting age",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A healthy 46-year-old has no gastrointestinal symptoms, inflammatory bowel disease, prior polyps, personal colorectal cancer history, or hereditary-risk family history. Which recommendation is appropriate?",
+      "options": {
+        "A": "Begin colorectal cancer screening now",
+        "B": "Wait until age 50",
+        "C": "Screen only if visible blood appears in stool",
+        "D": "Do not screen before age 60"
+      },
+      "correctAnswer": "A",
+      "rationale": "The USPSTF recommends colorectal cancer screening for average-risk adults beginning at age 45 and continuing through age 75. Screening is intended for asymptomatic people.",
+      "distractorRationales": {
+        "B": "The recommended starting age for average-risk screening is 45, not 50.",
+        "C": "Screening is recommended for asymptomatic people and does not depend on visible bleeding.",
+        "D": "Average-risk screening is recommended well before age 60."
+      },
+      "clinicalPearl": "Average-risk colorectal cancer screening begins at age 45; symptoms are not required.",
+      "references": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2021",
+          "title": "Colorectal Cancer: Screening—Final Recommendation Statement",
+          "url": "https://uspstf.ahrq.gov/uspstf/recommendation/colorectal-cancer-screening"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0059",
+      "domain": "Genitourinary",
+      "subcategory": "Benign prostatic hyperplasia—history and physical findings",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 72-year-old reports years of progressively weaker urinary stream, hesitancy, nocturia, and incomplete emptying. He has no fever, dysuria, hematuria, or back pain. Digital rectal examination finds a symmetrically enlarged, smooth, nontender prostate. Which diagnosis best explains the presentation?",
+      "options": {
+        "A": "Acute bacterial prostatitis",
+        "B": "Locally advanced prostate cancer",
+        "C": "Urethral trauma",
+        "D": "Benign prostatic hyperplasia"
+      },
+      "correctAnswer": "D",
+      "rationale": "Progressive lower urinary tract symptoms with a symmetrically enlarged, smooth, nontender prostate are typical of benign prostatic hyperplasia. Urinalysis and appropriate prostate-cancer risk assessment remain part of evaluation.",
+      "distractorRationales": {
+        "A": "Acute bacterial prostatitis usually causes acute urinary or pelvic symptoms, systemic illness, and a tender prostate.",
+        "B": "A hard, irregular, or nodular prostate is more concerning for malignancy; the smooth symmetric enlargement described is more typical of BPH, although DRE alone cannot exclude cancer.",
+        "C": "Urethral trauma is associated with injury and often acute pain or bleeding, not years of progressive symptoms."
+      },
+      "clinicalPearl": "Chronic progressive obstructive urinary symptoms with smooth symmetric enlargement support BPH.",
+      "references": [
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "2025",
+          "title": "Benign Prostatic Hyperplasia",
+          "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia"
+        },
+        {
+          "organization": "American Urological Association",
+          "publicationDate": "2023",
+          "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline",
+          "url": "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/BPH%20Unabridged%2009-05-23%20Final.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0060",
+      "domain": "Hematologic",
+      "subcategory": "Immune thrombocytopenia—initial laboratory evaluation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 34-year-old has new petechiae and a platelet count of 24,000/µL. Hemoglobin and leukocyte counts are normal, and there is no splenomegaly or systemic illness. The peripheral smear has not yet been reviewed. Which initial test is most important before diagnosing immune thrombocytopenia?",
+      "options": {
+        "A": "Bone marrow biopsy in every patient",
+        "B": "Antiplatelet antibody testing as a definitive diagnostic test",
+        "C": "Peripheral blood smear review",
+        "D": "D-dimer testing alone"
+      },
+      "correctAnswer": "C",
+      "rationale": "ITP is a diagnosis of exclusion. Initial evaluation includes CBC and expert peripheral-smear review to confirm true isolated thrombocytopenia and look for platelet clumping, schistocytes, blasts, or other abnormalities suggesting an alternative diagnosis. There is no single definitive antiplatelet antibody test.",
+      "distractorRationales": {
+        "A": "Bone marrow examination is not routinely required in a typical presentation with isolated thrombocytopenia and an otherwise unremarkable examination and smear.",
+        "B": "Antiplatelet antibody assays are not sufficiently reliable to establish ITP as a definitive standalone test.",
+        "D": "D-dimer alone neither confirms ITP nor adequately evaluates the important alternative causes of thrombocytopenia."
+      },
+      "clinicalPearl": "Before labeling isolated thrombocytopenia as ITP, review the peripheral smear and exclude pseudothrombocytopenia and microangiopathy.",
+      "references": [
+        {
+          "organization": "American Society of Hematology",
+          "publicationDate": "2019",
+          "title": "American Society of Hematology 2019 Guidelines for Immune Thrombocytopenia",
+          "url": "https://ashpublications.org/bloodadvances/article/3/23/3829/429213/American-Society-of-Hematology-2019-guidelines-for"
+        },
+        {
+          "organization": "International Consensus Report",
+          "publicationDate": "2019",
+          "title": "Updated International Consensus Report on the Investigation and Management of Primary Immune Thrombocytopenia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+        },
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "2026",
+          "title": "Immune Thrombocytopenia (ITP)",
+          "url": "https://www.merckmanuals.com/professional/hematology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0061",
+      "domain": "Infectious diseases",
+      "subcategory": "Universal syphilis screening at the first prenatal visit",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 24-year-old presents for her first prenatal visit at 9 weeks. She reports one long-term partner and no prior sexually transmitted infection. Which screening recommendation is appropriate?",
+      "options": {
+        "A": "Screen only if symptoms develop",
+        "B": "Perform serologic syphilis screening at the first prenatal visit",
+        "C": "Defer screening until delivery",
+        "D": "Screen only if the partner tests positive"
+      },
+      "correctAnswer": "B",
+      "rationale": "CDC guidance recommends serologic syphilis screening at the first prenatal care visit for all pregnant patients. Repeat testing at 28 weeks and delivery is indicated for patients at increased risk or in high-prevalence settings.",
+      "distractorRationales": {
+        "A": "Syphilis can be asymptomatic; universal first-visit screening is recommended in pregnancy.",
+        "C": "Deferring screening misses the opportunity for timely treatment and prevention of congenital syphilis.",
+        "D": "Screening is recommended regardless of reported partner risk or symptoms."
+      },
+      "clinicalPearl": "Screen every pregnant patient for syphilis at the first prenatal visit; repeat later when risk or local prevalence warrants.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2021",
+          "title": "STI Treatment Guidelines: Syphilis During Pregnancy",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0062",
+      "domain": "Musculoskeletal",
+      "subcategory": "Open tibial fracture—initial emergency management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 28-year-old has a displaced tibial fracture with a 4-cm wound communicating with the fracture and visible bone. The patient is hemodynamically stable with intact distal perfusion. Which immediate emergency-department approach best reduces infection risk?",
+      "options": {
+        "A": "Close the wound at bedside before giving antibiotics",
+        "B": "Delay antibiotics until operative wound cultures return",
+        "C": "Apply a sterile dressing, immobilize the limb, and give IV antibiotics promptly while arranging urgent orthopedic debridement",
+        "D": "Irrigate deeply at bedside and discharge with oral antibiotics"
+      },
+      "correctAnswer": "C",
+      "rationale": "An open fracture requires prompt IV antibiotics, sterile wound coverage, limb stabilization, and urgent orthopedic management for operative irrigation and debridement. AAOS guidance supports early antibiotics and debridement as soon as reasonable, ideally within 24 hours when feasible.",
+      "distractorRationales": {
+        "A": "Primary bedside closure before appropriate operative assessment risks trapping contamination and does not replace debridement.",
+        "B": "Antibiotics should not be delayed for cultures; early administration reduces deep infection risk.",
+        "D": "Discharge with oral antibiotics is inappropriate for a communicating open fracture; definitive debridement and stabilization are required."
+      },
+      "clinicalPearl": "Open fractures require early IV antibiotics and sterile coverage, followed by timely operative irrigation, debridement, and stabilization.",
+      "references": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2022",
+          "title": "Prevention of Surgical Site Infections After Major Extremity Trauma Clinical Practice Guideline",
+          "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/dod/ssitrauma/ssitraumacpg.pdf"
+        },
+        {
+          "organization": "AAOS OrthoInfo",
+          "publicationDate": "2026",
+          "title": "Open Fractures",
+          "url": "https://www.orthoinfo.org/diseases--conditions/broken-bones/open-fractures/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0063",
+      "domain": "Neurologic",
+      "subcategory": "Acute stroke—time-critical history",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 70-year-old suddenly develops facial droop, right-arm weakness, and difficulty speaking. Emergency services are called. Which historical detail is most important to establish immediately?",
+      "options": {
+        "A": "The exact time the patient was last known to be at neurologic baseline",
+        "B": "The patient's usual bedtime",
+        "C": "Whether the patient has ever had a tension headache",
+        "D": "The date of the last routine dental examination"
+      },
+      "correctAnswer": "A",
+      "rationale": "The last-known-well time is essential for time-dependent reperfusion pathways and interpretation of treatment options. Acute focal deficits require immediate emergency stroke evaluation.",
+      "distractorRationales": {
+        "B": "Usual bedtime does not establish the treatment window unless it is directly relevant to when the patient was last observed at baseline.",
+        "C": "A remote headache history does not replace the last-known-well time.",
+        "D": "Dental history does not affect immediate stroke triage."
+      },
+      "clinicalPearl": "Document the last-known-well time precisely and activate emergency stroke evaluation without delay.",
+      "references": [
+        {
+          "organization": "American Heart Association/American Stroke Association",
+          "publicationDate": "2026",
+          "title": "Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0064",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Adult depression screening in preventive care",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 42-year-old presents for an annual preventive visit without a psychiatric diagnosis or current mental-health complaint. Which approach is consistent with the USPSTF depression-screening recommendation?",
+      "options": {
+        "A": "Screen only patients who volunteer depressed mood",
+        "B": "Screen adults, including pregnant and postpartum persons and older adults, with systems for diagnostic evaluation and evidence-based care",
+        "C": "Use a suicide-risk questionnaire as a substitute for depression screening",
+        "D": "Do not screen without a family history of depression"
+      },
+      "correctAnswer": "B",
+      "rationale": "The USPSTF recommends depression screening for adults, including pregnant and postpartum persons and older adults. Positive screens require diagnostic evaluation and, when appropriate, evidence-based treatment or referral. The recommendation does not establish a benefit for universal suicide-risk screening.",
+      "distractorRationales": {
+        "A": "The recommendation supports screening adults, not only patients who volunteer symptoms.",
+        "C": "Screening for depression and screening for suicide risk are distinct; the USPSTF finds insufficient evidence for population screening for suicide risk.",
+        "D": "A family history is not a prerequisite for recommended adult depression screening."
+      },
+      "clinicalPearl": "Screen adults for depression and ensure a pathway for diagnostic assessment, treatment, and follow-up.",
+      "references": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2023",
+          "title": "Depression and Suicide Risk in Adults: Screening",
+          "url": "https://uspstf.ahrq.gov/uspstf/recommendation/screening-depression-suicide-risk-adults"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0065",
+      "domain": "Pulmonary",
+      "subcategory": "Controller therapy for asthma in children aged 6–11 years",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "An 8-year-old with confirmed asthma has symptoms 3–4 days each week and uses albuterol for relief. There is no current exacerbation. According to GINA 2026, which is the preferred initial controller approach?",
+      "options": {
+        "A": "Continue SABA alone until hospitalization",
+        "B": "Start daily low-dose inhaled corticosteroid with an appropriate reliever",
+        "C": "Begin chronic oral prednisone",
+        "D": "Use LABA monotherapy"
+      },
+      "correctAnswer": "B",
+      "rationale": "For children aged 6–11 years with symptoms 3–4 days per week, GINA 2026 lists daily low-dose inhaled corticosteroid as preferred initial Step 2 treatment, with an appropriate reliever. SABA-only treatment is not recommended.",
+      "distractorRationales": {
+        "A": "SABA-only therapy leaves airway inflammation untreated and is not recommended as the sole asthma strategy.",
+        "C": "Chronic oral corticosteroids carry substantial toxicity and are not initial controller therapy.",
+        "D": "LABA monotherapy is inappropriate in asthma; a LABA-containing regimen must include inhaled corticosteroid."
+      },
+      "clinicalPearl": "Children aged 6–11 years should receive ICS-containing treatment; select the step based on symptom frequency and risk.",
+      "references": [
+        {
+          "organization": "Global Initiative for Asthma",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention: 2026 Report",
+          "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0066",
+      "domain": "Pulmonary",
+      "subcategory": "Pulmonary function testing—obstructive versus restrictive physiology",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 52-year-old with exertional dyspnea has spirometry showing FEV1 61% predicted, FVC 84% predicted, and FEV1/FVC below the lower limit of normal. Total lung capacity is normal. Which ventilatory impairment is demonstrated?",
+      "options": {
+        "A": "Restrictive impairment",
+        "B": "Obstructive impairment",
+        "C": "Mixed obstructive and restrictive impairment",
+        "D": "Normal ventilatory physiology"
+      },
+      "correctAnswer": "B",
+      "rationale": "An FEV1/FVC below the lower limit of normal defines an obstructive ventilatory impairment. Restriction requires a reduced total lung capacity; a normal TLC argues against restriction.",
+      "distractorRationales": {
+        "A": "A restrictive ventilatory impairment is confirmed by a reduced TLC, which is normal in this patient.",
+        "C": "A mixed impairment requires both an obstructive pattern and reduced TLC; the patient's TLC is normal.",
+        "D": "The FEV1/FVC ratio is below the lower limit of normal, so the ventilatory pattern is not normal."
+      },
+      "clinicalPearl": "Use FEV1/FVC to identify airflow obstruction; confirm restriction with a reduced total lung capacity.",
+      "references": [
+        {
+          "organization": "European Respiratory Society/American Thoracic Society",
+          "publicationDate": "2022",
+          "title": "ERS/ATS Technical Standard on Interpretive Strategies for Routine Lung Function Tests",
+          "url": "https://publications.ersnet.org/content/erj/60/1/2101499"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0067",
+      "domain": "Pulmonary",
+      "subcategory": "Obstructive sleep apnea—objective diagnostic testing",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 49-year-old with obesity reports loud snoring, witnessed apneas, and excessive daytime sleepiness. He has no heart failure, chronic opioid use, neuromuscular disease, prior stroke, or awake hypoventilation. Which statement about confirming the suspected diagnosis is correct?",
+      "options": {
+        "A": "A high questionnaire score alone establishes obstructive sleep apnea",
+        "B": "Normal office oxygen saturation excludes obstructive sleep apnea",
+        "C": "A technically adequate home sleep apnea test or in-laboratory polysomnography can be used in this uncomplicated high-risk adult",
+        "D": "Chest radiography is the preferred diagnostic test"
+      },
+      "correctAnswer": "C",
+      "rationale": "AASM recommends polysomnography or technically adequate home sleep apnea testing for uncomplicated adults with signs and symptoms indicating increased risk of moderate-to-severe OSA. Questionnaires and prediction tools cannot establish the diagnosis without objective testing.",
+      "distractorRationales": {
+        "A": "Questionnaires estimate risk but must not be used alone to diagnose OSA.",
+        "B": "Normal awake oxygen saturation does not exclude intermittent sleep-related upper-airway obstruction.",
+        "D": "Chest radiography does not measure sleep-related airflow, respiratory effort, or apnea events."
+      },
+      "clinicalPearl": "Use objective sleep testing to diagnose OSA; a questionnaire is a risk screen, not a diagnostic test.",
+      "references": [
+        {
+          "organization": "American Academy of Sleep Medicine",
+          "publicationDate": "2017",
+          "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0068",
+      "domain": "Renal",
+      "subcategory": "Distal renal tubular acidosis physiology",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 10-year-old has recurrent calcium kidney stones, hypokalemia, and normal-anion-gap metabolic acidosis. Urine pH remains 6.2 despite systemic acidosis. Which tubular defect best explains these findings?",
+      "options": {
+        "A": "Failure of proximal bicarbonate reabsorption",
+        "B": "Excess aldosterone-mediated potassium secretion with intact acidification",
+        "C": "Impaired hydrogen-ion secretion by distal tubular alpha-intercalated cells",
+        "D": "Increased ammonium excretion causing excessive urinary acidification"
+      },
+      "correctAnswer": "C",
+      "rationale": "Distal (type 1) renal tubular acidosis results from impaired distal hydrogen-ion secretion. The kidney cannot appropriately acidify urine during systemic acidosis, so urine pH remains above 5.5; hypokalemia, hypercalciuria, hypocitraturia, and stones may occur.",
+      "distractorRationales": {
+        "A": "Proximal (type 2) RTA is due to impaired bicarbonate reabsorption; once serum bicarbonate falls sufficiently, distal acidification can lower urine pH.",
+        "B": "Aldosterone excess typically causes hypokalemia with metabolic alkalosis, not the described acidosis and persistently alkaline urine.",
+        "D": "Increased ammonium excretion is an appropriate response to acidosis and helps excrete acid; it does not explain failure to acidify urine."
+      },
+      "clinicalPearl": "Distal RTA causes impaired urinary acidification, urine pH above 5.5 during acidosis, and often hypokalemia and stones.",
+      "references": [
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "2026",
+          "title": "Renal Tubular Acidosis",
+          "url": "https://www.msdmanuals.com/professional/nephrology/renal-transport-abnormalities/renal-tubular-acidosis"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0069",
+      "domain": "Reproductive",
+      "subcategory": "Combined hormonal contraception in the early postpartum period",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 29-year-old who is breastfeeding presents 10 days after delivery and requests a combined estrogen-progestin oral contraceptive. Which recommendation is appropriate?",
+      "options": {
+        "A": "Start today because breastfeeding eliminates postpartum venous thromboembolism risk",
+        "B": "Avoid combined hormonal contraception before 21 days postpartum because of elevated thromboembolic risk",
+        "C": "Start only if lactation has stopped",
+        "D": "Combined hormonal contraception is permanently contraindicated after pregnancy"
+      },
+      "correctAnswer": "B",
+      "rationale": "CDC U.S. MEC classifies combined hormonal contraception as category 4 for breastfeeding patients less than 21 days postpartum. Postpartum venous thromboembolism risk is highest in the first 3 weeks. Discuss an eligible progestin-only or nonhormonal method.",
+      "distractorRationales": {
+        "A": "Breastfeeding does not eliminate postpartum thromboembolic risk.",
+        "C": "The restriction is based on postpartum timing and risk, not solely lactation.",
+        "D": "Combined hormonal contraception is not permanently contraindicated; eligibility changes with time postpartum and individual risks."
+      },
+      "clinicalPearl": "Avoid estrogen-containing contraception during the first 21 days postpartum; select an eligible alternative.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2024",
+          "title": "U.S. Medical Eligibility Criteria: Combined Hormonal Contraceptives",
+          "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0070",
+      "domain": "Professional practice",
+      "subcategory": "Informed refusal and decision-making capacity",
+      "clinicalTask": "professional_practice",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 58-year-old with a newly diagnosed condition is offered an invasive procedure but declines. The patient is alert, communicates a consistent choice, accurately explains the condition, and describes the major risks of refusing treatment. What is the most appropriate response?",
+      "options": {
+        "A": "Proceed because the clinician believes the procedure is necessary",
+        "B": "Ask family to override the patient without assessing capacity",
+        "C": "Respect the informed refusal, explain material risks and alternatives, and document the discussion",
+        "D": "End the encounter without further discussion or documentation"
+      },
+      "correctAnswer": "C",
+      "rationale": "A patient with decision-making capacity may refuse recommended treatment. The clinician should assess understanding and voluntariness, explain the diagnosis, proposed intervention, material risks and benefits, and alternatives including no treatment, answer questions, and document the decision.",
+      "distractorRationales": {
+        "A": "A capable patient's refusal must be respected outside a qualifying emergency exception.",
+        "B": "Family does not automatically override a capable adult; surrogate decision-making applies when the patient lacks capacity or has delegated authority.",
+        "D": "The clinician should ensure the refusal is informed, discuss alternatives and safety planning, and document the process."
+      },
+      "clinicalPearl": "Capacity is decision-specific; a capable adult may refuse treatment after an informed discussion.",
+      "references": [
+        {
+          "organization": "American Medical Association",
+          "publicationDate": "2026",
+          "title": "Code of Medical Ethics: Informed Consent",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ]
+}
