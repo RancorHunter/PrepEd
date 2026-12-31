@@ -422,106 +422,106 @@
   {
     "id": "PANCE-0513",
     "domain": "Professional Practice",
-    "subcategory": "Informed consent—capacity and voluntary decision-making",
+    "subcategory": "Research participation—voluntary informed consent and right to withdraw",
     "clinicalTask": "professional_practice",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with decision-making capacity refuses a recommended blood transfusion after the clinician explains the risks, benefits, and alternatives. The patient's family demands that the transfusion proceed. What is the most appropriate response?",
+    "stem": "A patient considering enrollment in a clinical trial asks whether declining participation will affect access to usual medical care and whether the patient can leave the study later. Which response is most appropriate?",
     "options": {
-      "A": "Honor the informed refusal, confirm understanding and voluntariness, document the discussion, and continue to offer appropriate alternatives",
-      "B": "Proceed because the family has requested treatment",
-      "C": "Ask the hospital security team to obtain consent",
-      "D": "Declare the patient incapable solely because the decision differs from medical advice"
+      "A": "Explain that participation is voluntary, declining will not affect usual care, and the participant may withdraw without penalty while receiving appropriate follow-up",
+      "B": "Explain that enrollment is required to continue receiving care at the clinic",
+      "C": "State that withdrawal is not permitted after the first study procedure",
+      "D": "Ask the family to decide because research participation is not an individual choice"
     },
     "correctAnswer": "A",
-    "rationale": "A patient with decision-making capacity may refuse recommended treatment, even when refusal may result in serious harm. The clinician should assess understanding, appreciation, reasoning, and ability to communicate a choice; ensure the decision is voluntary; explain material risks and alternatives; document the discussion; and respect the refusal.",
+    "rationale": "Research participation requires voluntary informed consent. Patients must be told that declining participation will not compromise their clinical care and that they may withdraw at any time without penalty or loss of benefits to which they are otherwise entitled. The investigator should explain any practical implications for safety follow-up after withdrawal.",
     "distractorRationales": {
-      "B": "Family preference does not override the decision of an adult patient with capacity.",
-      "C": "Security personnel cannot provide consent on behalf of a capable patient or compel treatment.",
-      "D": "A decision that clinicians consider unwise does not, by itself, establish incapacity."
+      "B": "Making research enrollment a condition of ordinary clinical care is coercive and violates the voluntary nature of research consent.",
+      "C": "Participants may withdraw from research; the study team should explain any safety follow-up needed after withdrawal.",
+      "D": "A capable adult makes their own research participation decision; family members do not replace the participant's choice."
     },
-    "clinicalPearl": "Capacity is decision-specific and based on the patient's abilities, not agreement with the clinician; document informed refusal and maintain the therapeutic relationship.",
+    "clinicalPearl": "Research participation is voluntary; patients may decline or withdraw without penalty or loss of usual care.",
     "references": [
       {
-        "organization": "American Medical Association",
+        "organization": "U.S. Department of Health and Human Services, Office for Human Research Protections",
         "publicationDate": "2024",
-        "title": "Informed Consent",
-        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        "title": "Informed Consent FAQs",
+        "url": "https://www.hhs.gov/ohrp/regulations-and-policy/guidance/faq/informed-consent/index.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0514",
     "domain": "Professional Practice",
-    "subcategory": "Medical error disclosure—transparent communication",
+    "subcategory": "Patient safety—internal reporting of a medication near miss",
     "clinicalTask": "professional_practice",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A clinician discovers that a medication error reached a patient and caused temporary harm. The patient is clinically stable. What is the most appropriate professional response?",
+    "stem": "A pharmacist intercepts a prescribing error before the medication reaches the patient. No harm occurred. Which action best supports a culture of patient safety?",
     "options": {
-      "A": "Alter the medical record to remove evidence of the event",
-      "B": "Promptly assess and treat the patient, disclose the known facts honestly, explain the response plan, document accurately, and follow institutional reporting procedures",
-      "C": "Discuss the event only with coworkers and avoid telling the patient unless permanent harm occurs",
-      "D": "Wait to see whether the patient notices the error"
+      "A": "Ignore the event because the patient was not harmed",
+      "B": "Alter the prescription record so the near miss is not visible",
+      "C": "Report the near miss through the organization's patient-safety reporting process and contribute to systems-based review",
+      "D": "Publicly identify and blame the individual prescriber before the facts are reviewed"
     },
-    "correctAnswer": "B",
-    "rationale": "Ethical practice requires timely clinical assessment, honest disclosure of a medical error that reaches the patient, explanation of known consequences and next steps, accurate documentation, and appropriate reporting and systems review. Do not speculate beyond known facts or conceal the event.",
+    "correctAnswer": "C",
+    "rationale": "Near misses provide important information about system vulnerabilities even when no patient harm occurs. Reporting through the organization's safety system supports analysis of contributing factors and prevention of recurrence. A just culture emphasizes learning and system improvement while maintaining appropriate accountability.",
     "distractorRationales": {
-      "A": "Altering the record is unethical and may constitute falsification; the record should accurately document the event and response.",
-      "C": "Disclosure is not limited to errors causing permanent harm; temporary harm still warrants transparent communication.",
-      "D": "Delayed disclosure undermines trust and may postpone needed evaluation or treatment."
+      "A": "Near misses can reveal unsafe processes before harm occurs; failure to report loses an opportunity to prevent future injury.",
+      "B": "Falsifying or concealing the record undermines patient safety and accountability.",
+      "D": "Public blame discourages reporting and bypasses a fair, systems-based review of the event."
     },
-    "clinicalPearl": "After an error reaches a patient, prioritize safety, disclose known facts promptly, document accurately, and participate in systems-based prevention.",
+    "clinicalPearl": "Report near misses through the established patient-safety system; learning from events that cause no harm can prevent future patient injury.",
     "references": [
       {
-        "organization": "American Medical Association",
+        "organization": "Agency for Healthcare Research and Quality",
         "publicationDate": "2024",
-        "title": "Patient Safety",
-        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/patient-safety"
+        "title": "Patient Safety Network: Reporting Patient Safety Events",
+        "url": "https://psnet.ahrq.gov/primer/reporting-patient-safety-events"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0515",
     "domain": "Professional Practice",
-    "subcategory": "Language access—qualified medical interpreter use",
+    "subcategory": "Health literacy—assessing understanding with teach-back",
     "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with limited English proficiency arrives with an adult child who offers to interpret a discussion about a new cancer diagnosis. Which approach best supports accurate communication and informed decision-making?",
+    "stem": "A clinician explains a new anticoagulant regimen. The patient nods but appears uncertain about the dosing schedule. Which approach best assesses the patient's understanding without shaming them?",
     "options": {
-      "A": "Ask the patient to sign the treatment consent before discussing details",
-      "B": "Use the child as interpreter because family members know the patient best",
-      "C": "Use a qualified medical interpreter, address the patient directly, and confirm understanding with teach-back",
-      "D": "Speak loudly and slowly in English without an interpreter"
+      "A": "Ask, “You understand this, correct?” and move on if the patient agrees",
+      "B": "Ask the patient to explain in their own words how they will take the medication, then clarify and repeat as needed",
+      "C": "Assume the patient understands because written instructions were provided",
+      "D": "Ask a family member to answer instead of the patient"
     },
-    "correctAnswer": "C",
-    "rationale": "A qualified medical interpreter improves accuracy, confidentiality, and patient autonomy for complex clinical discussions. The clinician should speak directly to the patient in short segments, avoid relying on family members except in limited emergencies, and use teach-back to confirm understanding.",
+    "correctAnswer": "B",
+    "rationale": "Teach-back asks patients to explain information in their own words so the clinician can identify gaps in the explanation and clarify them. It should be framed as a check on how well the clinician explained the plan, not as a test of the patient's intelligence. Use plain language and repeat the process until the essential instructions are understood.",
     "distractorRationales": {
-      "A": "Consent is not informed unless the patient receives and understands the relevant information in a language they can understand.",
-      "B": "Family interpreters may omit, alter, or filter information and may compromise confidentiality or voluntariness.",
-      "D": "Speaking louder does not overcome a language barrier and may be disrespectful."
+      "A": "A yes-or-no question invites acquiescence and does not demonstrate that the patient can accurately describe the regimen.",
+      "C": "Written instructions support understanding but do not confirm that the patient can apply the instructions safely.",
+      "D": "A family member's understanding does not establish the patient's own understanding or ability to follow the regimen."
     },
-    "clinicalPearl": "Use qualified interpreters for diagnosis, consent, and treatment decisions; speak to the patient, not the interpreter, and verify comprehension.",
+    "clinicalPearl": "Use nonjudgmental teach-back to confirm that patients can explain medication instructions and the care plan in their own words.",
     "references": [
       {
-        "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+        "organization": "Agency for Healthcare Research and Quality",
         "publicationDate": "2024",
-        "title": "Limited English Proficiency (LEP)—Guidance and Resources",
-        "url": "https://www.hhs.gov/civil-rights/for-individuals/section-1557/limited-english-proficiency/index.html"
+        "title": "Health Literacy Universal Precautions Toolkit, 3rd Edition",
+        "url": "https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
@@ -562,25 +562,25 @@
   {
     "id": "PANCE-0517",
     "domain": "Psychiatry/Behavioral",
-    "subcategory": "Delirium—acute fluctuating inattention versus chronic cognitive decline",
+    "subcategory": "Acute stress disorder—clinical diagnosis and duration",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An 82-year-old hospitalized for a urinary infection becomes acutely disoriented over 24 hours. Attention fluctuates, the patient cannot sustain a conversation, and symptoms are worse at night. Which diagnosis best explains this change?",
+    "stem": "A 26-year-old witnessed a fatal workplace accident 2 weeks ago. Since then, the patient has intrusive memories, nightmares, avoidance, negative mood, dissociation, and hypervigilance with impaired functioning. Which diagnosis best fits the duration and symptom pattern?",
     "options": {
-      "A": "Delirium due to an acute medical precipitant",
-      "B": "Persistent depressive disorder",
-      "C": "Normal aging",
-      "D": "Major neurocognitive disorder with gradual progression"
+      "A": "Posttraumatic stress disorder",
+      "B": "Acute stress disorder",
+      "C": "Adjustment disorder",
+      "D": "Specific phobia"
     },
-    "correctAnswer": "A",
-    "rationale": "Delirium is an acute, fluctuating disturbance in attention and awareness with an additional cognitive change, usually caused by an underlying medical condition, medication, or other physiologic insult. The abrupt onset and fluctuating inattention distinguish it from the gradual decline of major neurocognitive disorder.",
+    "correctAnswer": "B",
+    "rationale": "Acute stress disorder follows exposure to actual or threatened death, serious injury, or sexual violence and involves at least 9 symptoms across intrusion, negative mood, dissociation, avoidance, and arousal categories. Symptoms last from 3 days to 1 month after the trauma and cause significant distress or impairment. Persistence beyond 1 month raises consideration of PTSD.",
     "distractorRationales": {
-      "B": "Depression may affect concentration and mood but does not explain acute fluctuating inattention in the setting of infection.",
-      "C": "Acute disorientation and inability to sustain attention are not normal features of aging.",
-      "D": "Major neurocognitive disorder usually develops gradually and does not typically cause an abrupt fluctuating change over one day."
+      "A": "PTSD requires symptoms to persist for more than 1 month; the current duration is 2 weeks.",
+      "C": "Adjustment disorder is not diagnosed when the symptom pattern meets criteria for a trauma- and stressor-related disorder such as acute stress disorder.",
+      "D": "A specific phobia is a circumscribed fear of an object or situation and does not explain the full post-traumatic symptom clusters."
     },
-    "clinicalPearl": "New fluctuating inattention in an older adult is delirium until proven otherwise; identify and treat precipitating causes, including infection, medications, and metabolic disturbance.",
+    "clinicalPearl": "Acute stress disorder occurs from 3 days to 1 month after trauma; PTSD requires symptoms lasting longer than 1 month.",
     "references": [
       {
         "organization": "American Psychiatric Association",
@@ -591,42 +591,42 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0518",
     "domain": "Psychiatry/Behavioral",
-    "subcategory": "Posttraumatic stress disorder—diagnostic symptom clusters",
+    "subcategory": "Illness anxiety disorder—clinical diagnosis",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 31-year-old who survived a serious motor vehicle collision 4 months ago reports recurrent intrusive memories, nightmares, avoidance of driving, negative beliefs, emotional detachment, and exaggerated startle. Symptoms impair work and relationships. Which diagnosis is most likely?",
+    "stem": "A 38-year-old with no significant somatic symptoms is persistently preoccupied with having a serious neurologic disease despite repeated reassuring examinations. The patient checks the body for signs of illness and repeatedly seeks reassurance. The preoccupation has lasted 9 months and causes substantial distress. Which diagnosis is most likely?",
     "options": {
-      "A": "Specific phobia",
-      "B": "Posttraumatic stress disorder",
-      "C": "Adjustment disorder without trauma-related symptoms",
-      "D": "Acute stress disorder"
+      "A": "Somatic symptom disorder",
+      "B": "Delusional disorder, somatic type",
+      "C": "Illness anxiety disorder",
+      "D": "Malingering"
     },
-    "correctAnswer": "B",
-    "rationale": "PTSD can be diagnosed when qualifying trauma exposure is followed by intrusion, avoidance, negative cognition or mood, and arousal/reactivity symptoms lasting more than one month and causing clinically significant distress or impairment. The 4-month duration exceeds the time threshold for acute stress disorder.",
+    "correctAnswer": "C",
+    "rationale": "Illness anxiety disorder involves preoccupation with having or acquiring a serious illness, absent or mild somatic symptoms, high health anxiety, and excessive health-related behaviors or maladaptive avoidance. The pattern persists for at least 6 months, although the specific feared illness may change.",
     "distractorRationales": {
-      "A": "A specific phobia does not account for the full trauma-related intrusion, avoidance, negative mood/cognition, and hyperarousal clusters.",
-      "C": "Adjustment disorder does not apply when the symptom pattern meets criteria for PTSD after qualifying trauma.",
-      "D": "Acute stress disorder occurs from 3 days to 1 month after trauma; this patient's symptoms have persisted for 4 months."
+      "A": "Somatic symptom disorder requires one or more distressing somatic symptoms with excessive thoughts or behaviors related to them; this patient has absent or mild symptoms.",
+      "B": "Delusional disorder involves a fixed delusion held with delusional conviction; the vignette describes health anxiety and repeated reassurance seeking rather than a fixed psychotic belief.",
+      "D": "Malingering involves intentional symptom production for an external incentive, which is not suggested."
     },
-    "clinicalPearl": "PTSD requires a qualifying trauma, characteristic symptom clusters, duration greater than one month, and functional impairment.",
+    "clinicalPearl": "Illness anxiety disorder features persistent fear of serious illness with absent or mild somatic symptoms and excessive health-related behaviors.",
     "references": [
       {
-        "organization": "U.S. Department of Veterans Affairs, National Center for PTSD",
-        "publicationDate": "2024",
-        "title": "DSM-5 Criteria for PTSD",
-        "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+        "organization": "American Psychiatric Association",
+        "publicationDate": "2022",
+        "title": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)",
+        "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
