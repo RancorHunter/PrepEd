@@ -247,25 +247,25 @@
   {
     "id": "PANCE-0328",
     "domain": "Neurologic",
-    "subcategory": "Transient ischemic attack—urgent vascular and brain evaluation",
-    "clinicalTask": "clinical_intervention",
+    "subcategory": "Transient ischemic attack—diagnostic recognition and differentiation",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 68-year-old with hypertension and atrial fibrillation experienced sudden expressive aphasia and right-hand weakness lasting 12 minutes. Symptoms have resolved, and the neurologic examination is now normal. What is the most appropriate next step?",
+    "stem": "A 68-year-old with atrial fibrillation develops sudden expressive aphasia and right-hand weakness that resolve completely after 12 minutes. There is no headache, seizure activity, or residual deficit. Which diagnosis best explains this transient focal neurologic episode?",
     "options": {
-      "A": "Reassure the patient because symptoms resolved",
-      "B": "Arrange routine follow-up in three months without testing",
-      "C": "Treat empirically for migraine and discharge",
-      "D": "Initiate urgent TIA evaluation with brain imaging, vascular imaging, cardiac assessment, and expedited stroke-neurology input"
+      "A": "Focal seizure with postictal weakness",
+      "B": "Transient ischemic attack",
+      "C": "Migraine with typical visual aura",
+      "D": "Peripheral neuropathy"
     },
-    "correctAnswer": "D",
-    "rationale": "Transient focal neurologic symptoms with abrupt onset and a vascular-territory pattern are concerning for TIA even after complete resolution. TIA is a medical emergency because early recurrent stroke risk is elevated. Urgent evaluation includes brain imaging (MRI with diffusion-weighted imaging when rapidly available or CT to assess for mimics/hemorrhage), cervical and intracranial vascular imaging, ECG/cardiac assessment, risk-factor evaluation, and rapid neurology involvement. Risk scores should not replace clinical and vascular imaging assessment.",
+    "correctAnswer": "B",
+    "rationale": "Abrupt, negative focal neurologic symptoms in a vascular distribution that resolve completely are characteristic of a transient ischemic attack. Atrial fibrillation increases the likelihood of cerebral embolism. A TIA remains an urgent warning event and requires prompt evaluation even after symptoms resolve.",
     "distractorRationales": {
-      "A": "Resolution of symptoms does not eliminate the risk of imminent stroke or remove the need for urgent evaluation.",
-      "B": "A three-month delay is unsafe because recurrence risk is concentrated early after a TIA.",
-      "C": "Migraine is a possible mimic, but abrupt negative focal deficits in an older patient with vascular risk factors require urgent cerebrovascular assessment."
+      "A": "A focal seizure may cause postictal weakness, but no positive motor activity, altered awareness, or postictal state is described.",
+      "C": "Migraine aura more often has positive or spreading symptoms that evolve over minutes and commonly includes visual phenomena or headache.",
+      "D": "Peripheral neuropathy does not cause a sudden transient cortical deficit such as aphasia with unilateral hand weakness."
     },
-    "clinicalPearl": "A resolved focal neurologic deficit may still represent TIA; arrange urgent brain and vascular imaging and rapid stroke-specialist assessment.",
+    "clinicalPearl": "Sudden focal negative neurologic symptoms that fully resolve suggest TIA; symptom resolution does not remove the need for urgent stroke evaluation.",
     "references": [
       {
         "organization": "American Heart Association",
@@ -352,29 +352,29 @@
   {
     "id": "PANCE-0331",
     "domain": "Reproductive",
-    "subcategory": "Preeclampsia with severe features—seizure prophylaxis and delivery timing",
-    "clinicalTask": "clinical_intervention",
-    "population": "Adult",
+    "subcategory": "Prenatal care—routine blood-pressure screening for hypertensive disorders",
+    "clinicalTask": "health_maintenance_prevention",
+    "population": "Pregnant adult",
     "difficulty": "moderate",
-    "stem": "A 35-year-old at 35 weeks' gestation has blood pressure readings of 168/112 mm Hg and 166/110 mm Hg 20 minutes apart, severe persistent headache, and thrombocytopenia. What is the appropriate management principle?",
+    "stem": "A 27-year-old with an uncomplicated singleton pregnancy attends a routine prenatal visit and has no headache, visual symptoms, or abdominal pain. Which routine assessment is essential at each prenatal visit to help detect a hypertensive disorder of pregnancy?",
     "options": {
-      "A": "Discharge with routine prenatal follow-up",
-      "B": "Stabilize the mother, treat acute severe hypertension, administer magnesium sulfate for seizure prophylaxis, and proceed to delivery",
-      "C": "Use oral antibiotics and delay reassessment until term",
-      "D": "Avoid magnesium sulfate because the patient has no seizure history"
+      "A": "Routine head CT",
+      "B": "Blood-pressure measurement",
+      "C": "Daily serum uric acid measurement",
+      "D": "Serial troponin testing"
     },
     "correctAnswer": "B",
-    "rationale": "Persistent severe-range blood pressure and severe features establish preeclampsia with severe features. Acute severe hypertension requires prompt antihypertensive treatment to reduce maternal stroke risk. Magnesium sulfate is indicated for seizure prophylaxis. At or beyond 34 weeks, delivery is recommended after maternal stabilization; delivery should not be delayed to complete late-preterm corticosteroids.",
+    "rationale": "Blood pressure should be measured at routine prenatal visits because gestational hypertension and preeclampsia may initially be asymptomatic. Abnormal readings require confirmation and evaluation for symptoms, proteinuria, and end-organ features; routine advanced imaging or laboratory panels are not screening tests for every uncomplicated visit.",
     "distractorRationales": {
-      "A": "Outpatient observation is unsafe with persistent severe hypertension and end-organ features.",
-      "C": "Antibiotics do not treat preeclampsia, and delaying delivery beyond 34 weeks with severe features increases maternal and fetal risk.",
-      "D": "Magnesium sulfate is used to prevent eclamptic seizures in preeclampsia with severe features even before any seizure occurs."
+      "A": "Routine neuroimaging is not a screening test for asymptomatic pregnant patients and is reserved for specific neurologic indications.",
+      "C": "Routine serial uric acid testing is not recommended as a universal screening method for hypertensive disorders of pregnancy.",
+      "D": "Troponin testing is not routine prenatal screening and is used when myocardial injury is suspected."
     },
-    "clinicalPearl": "Preeclampsia with severe features at 34 weeks or later requires maternal stabilization, seizure prophylaxis with magnesium sulfate, blood-pressure control, and delivery.",
+    "clinicalPearl": "Measure blood pressure at every prenatal encounter; hypertensive disorders may be asymptomatic before complications develop.",
     "references": [
       {
         "organization": "American College of Obstetricians and Gynecologists",
-        "publicationDate": "2019",
+        "publicationDate": "2020; reaffirmed",
         "title": "Gestational Hypertension and Preeclampsia: Practice Bulletin No. 222",
         "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
       }
