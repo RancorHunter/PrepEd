@@ -38,7 +38,11 @@
   },
   "overlays": {
     "pediatric": 0,
-    "surgical": 0
+    "surgical": 0,
+    "exam2CumulativeAfterBatch": {
+      "pediatric": 37,
+      "surgical": 25
+    }
   },
   "structural": {
     "validJson": true,
@@ -51,8 +55,8 @@
   "authoringStatus": "evidence_based_verified",
   "clinicalReviewStatus": "not_independently_reviewed",
   "evidenceReview": "All 20 questions received author-level answer-key, rationale, distractor, topic-matched source, and source-currency verification. None has independent clinician review.",
-  "duplicateReview": "Batch 027 contains distinct tested decisions across its 20 items. Full-bank semantic duplicate screening remains outstanding.",
-  "limitations": "References and recommendations require source-by-source currency verification. The cervical screening item explicitly uses the currently published 2018 USPSTF recommendation and flags that an update is in progress. No independent clinician review is claimed.",
+  "duplicateReview": "Manual adjudication of the previously identified cross-exam high-overlap clusters is complete; see content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md. This is not a guarantee that no other semantic overlap exists in the full 600-item bank.",
+  "limitations": "All 20 items remain not_independently_reviewed. No independent clinician review, release approval, merge, or deployment is claimed.",
   "status": "EVIDENCE_VERIFIED_NOT_INDEPENDENTLY_REVIEWED",
   "evidenceChecks": {
     "correctAnswerCheckedForAll20": true,
