@@ -2,71 +2,71 @@
   {
     "id": "PANCE-0561",
     "domain": "Psychiatry/Behavioral",
-    "subcategory": "MDD",
+    "subcategory": "Bulimia nervosa—clinical diagnosis",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 34-year-old has 6 weeks of depressed mood, anhedonia, insomnia, low energy, poor concentration, guilt, reduced appetite, and work impairment. No mania. Diagnosis?",
+    "stem": "A 23-year-old reports recurrent episodes of eating unusually large amounts of food with a sense of loss of control, followed by self-induced vomiting. This occurs about twice weekly for 4 months. Self-worth is strongly influenced by body shape and weight. BMI is within the expected range. Which diagnosis is most likely?",
     "options": {
-      "A": "Major depressive disorder",
-      "B": "Persistent depressive disorder",
-      "C": "Adjustment disorder",
-      "D": "Bipolar I depression"
+      "A": "Binge-eating disorder",
+      "B": "Anorexia nervosa, restricting type",
+      "C": "Bulimia nervosa",
+      "D": "Avoidant/restrictive food intake disorder"
     },
-    "correctAnswer": "A",
-    "rationale": "At least five depressive symptoms including depressed mood or anhedonia persist for at least 2 weeks with impairment.",
+    "correctAnswer": "C",
+    "rationale": "Bulimia nervosa involves recurrent binge-eating episodes with loss of control and recurrent inappropriate compensatory behavior, occurring at least once weekly for 3 months, with self-evaluation unduly influenced by body shape or weight. Body weight is often within or above the expected range; low body weight is not required.",
     "distractorRationales": {
-      "B": "Persistent depressive disorder requires a longer chronic course, typically at least 2 years in adults, rather than the discrete major depressive episode described.",
-      "C": "Bipolar depression requires a history of mania or hypomania; no elevated or expansive mood episode is provided.",
-      "D": "Adjustment disorder is tied to an identifiable stressor and does not meet criteria for a full major depressive episode when the full symptom threshold is present."
+      "A": "Binge-eating disorder involves recurrent binge episodes without regular inappropriate compensatory behaviors such as self-induced vomiting.",
+      "B": "Anorexia nervosa requires restriction leading to significantly low body weight together with the characteristic fear of weight gain or disturbance in body image; the vignette does not describe low weight.",
+      "D": "Avoidant/restrictive food intake disorder involves restricted intake without weight/shape-driven concerns or recurrent binge-compensatory cycles."
     },
-    "clinicalPearl": "A major depressive episode requires at least five symptoms over the same 2-week period, including depressed mood or anhedonia, with distress or impairment.",
+    "clinicalPearl": "Bulimia nervosa is distinguished by recurrent binge eating plus compensatory behaviors; patients may have a normal BMI, so weight alone does not exclude it.",
     "references": [
       {
         "organization": "American Psychiatric Association",
         "publicationDate": "2022",
-        "title": "Major depressive disorder—DSM-5-TR diagnostic criteria",
+        "title": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)",
         "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0562",
     "domain": "Psychiatry/Behavioral",
-    "subcategory": "Mania",
+    "subcategory": "Schizoaffective disorder—longitudinal diagnostic criteria",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
-    "difficulty": "moderate",
-    "stem": "A 29-year-old has 9 days of elevated mood, sleeps 2 hours without fatigue, speaks rapidly, has grandiose plans, spends savings recklessly, and requires hospitalization. Diagnosis?",
+    "difficulty": "challenging",
+    "stem": "A 31-year-old has a 2-year illness with recurrent major depressive episodes and persistent hallucinations and delusions. The record documents at least 3 weeks of hallucinations and delusions when no major mood episode was present. Mood episodes have occupied most of the total duration of the illness. Which diagnosis best fits this longitudinal pattern?",
     "options": {
-      "A": "Manic episode",
-      "B": "Cyclothymia",
-      "C": "Hypomania",
-      "D": "Generalized anxiety disorder"
+      "A": "Schizoaffective disorder, depressive type",
+      "B": "Major depressive disorder with psychotic features",
+      "C": "Schizophrenia",
+      "D": "Delusional disorder"
     },
     "correctAnswer": "A",
-    "rationale": "A week-long elevated episode with increased energy, marked impairment, and hospitalization is mania.",
+    "rationale": "Schizoaffective disorder requires an uninterrupted period of illness during which a major mood episode occurs concurrently with schizophrenia-spectrum symptoms, at least 2 weeks of delusions or hallucinations without a major mood episode, and major mood episodes present for the majority of the total active and residual illness duration. The described mood episode is depressive, supporting the depressive type.",
     "distractorRationales": {
-      "B": "Hypomania does not cause the marked functional impairment, hospitalization, or psychosis that distinguishes mania; the vignette describes a severe episode.",
-      "C": "Cyclothymic disorder involves chronic subthreshold hypomanic and depressive symptoms, not a full manic episode.",
-      "D": "Substance/medication-induced bipolar symptoms require a temporal relationship to an agent or substance; the vignette supplies none."
+      "B": "In major depressive disorder with psychotic features, psychosis occurs only during major depressive episodes; the vignette documents a period of psychosis without a mood episode.",
+      "C": "Schizophrenia is less likely because major mood episodes occupy the majority of the total illness duration in this vignette.",
+      "D": "Delusional disorder does not account for prominent hallucinations and the sustained major mood episodes described."
     },
-    "clinicalPearl": "Mania is distinguished from hypomania by severity, marked impairment, psychosis, or hospitalization.",
+    "clinicalPearl": "The key longitudinal distinction is psychosis for at least 2 weeks without a major mood episode, while major mood episodes occupy most of the illness course.",
     "references": [
       {
         "organization": "American Psychiatric Association",
         "publicationDate": "2022",
-        "title": "Manic episode—DSM-5-TR diagnostic criteria",
+        "title": "Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR)",
         "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
@@ -177,36 +177,36 @@
   {
     "id": "PANCE-0566",
     "domain": "Neurologic",
-    "subcategory": "Parkinson disease",
+    "subcategory": "Myasthenia gravis—clinical diagnosis",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 68-year-old has progressive slowness, reduced arm swing, asymmetric resting tremor, cogwheel rigidity, and bradykinesia. Diagnosis?",
+    "stem": "A 34-year-old develops fluctuating ptosis and diplopia that worsen with sustained upgaze and improve after rest. Sensation and pupillary responses are normal. Acetylcholine-receptor antibodies are detected. Which diagnosis is most likely?",
     "options": {
-      "B": "Parkinson disease",
-      "A": "Essential tremor",
-      "C": "Cerebellar ataxia",
-      "D": "ALS"
+      "A": "Lambert-Eaton myasthenic syndrome",
+      "B": "Myasthenia gravis",
+      "C": "Amyotrophic lateral sclerosis",
+      "D": "Botulism"
     },
     "correctAnswer": "B",
-    "rationale": "Bradykinesia with rest tremor and rigidity is characteristic of parkinsonism; asymmetric gradual onset supports Parkinson disease.",
+    "rationale": "Fluctuating, fatigable ocular weakness with preserved sensation and pupillary function is characteristic of myasthenia gravis. Acetylcholine-receptor antibodies support autoimmune postsynaptic neuromuscular-junction disease. Assess bulbar and respiratory function because weakness can progress to crisis.",
     "distractorRationales": {
-      "A": "Essential tremor is usually an action or postural tremor and does not account for bradykinesia, cogwheel rigidity, and reduced arm swing.",
-      "C": "Cerebellar disease produces dysmetria, intention tremor, and ataxia rather than the asymmetric bradykinetic-rigid syndrome described.",
-      "D": "ALS causes progressive motor neuron weakness, atrophy, and upper/lower motor neuron signs; a resting tremor with bradykinesia and rigidity is not typical."
+      "A": "Lambert-Eaton syndrome typically causes proximal weakness that may improve with repeated use, reduced reflexes, and autonomic symptoms; ocular symptoms are less prominent and acetylcholine-receptor antibodies are not characteristic.",
+      "C": "ALS causes progressive motor neuron dysfunction with upper and lower motor neuron findings rather than fluctuating fatigable ocular weakness.",
+      "D": "Botulism typically causes an acute descending paralysis with autonomic and pupillary involvement, often after a compatible exposure; it does not produce this chronic fatigable pattern."
     },
-    "clinicalPearl": "Parkinson disease is a clinical diagnosis centered on bradykinesia plus rest tremor or rigidity.",
+    "clinicalPearl": "Fluctuating fatigable ocular or bulbar weakness with preserved sensation suggests myasthenia gravis; promptly assess swallowing, cough, and respiratory function.",
     "references": [
       {
-        "organization": "National Institute for Health and Care Excellence",
-        "publicationDate": "2017",
-        "title": "Parkinson’s disease in adults: diagnosis and management (NG71)",
-        "url": "https://www.nice.org.uk/guidance/ng71"
+        "organization": "International Consensus Guidance for Management of Myasthenia Gravis",
+        "publicationDate": "2020",
+        "title": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
@@ -492,106 +492,106 @@
   {
     "id": "PANCE-0575",
     "domain": "Dermatologic",
-    "subcategory": "Psoriasis",
+    "subcategory": "Pityriasis rosea—clinical diagnosis",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 42-year-old has sharply demarcated erythematous plaques with thick silvery scale on extensor elbows and knees and nail pitting. Diagnosis?",
+    "stem": "A 26-year-old develops a single oval, salmon-colored plaque with a fine collarette of scale on the trunk. About 1 week later, numerous smaller oval lesions appear along the cleavage lines of the back in a symmetric pattern. The patient is otherwise well. Which diagnosis is most likely?",
     "options": {
-      "C": "Plaque psoriasis",
-      "A": "Atopic dermatitis",
-      "B": "Tinea corporis",
-      "D": "Lichen planus"
+      "A": "Tinea corporis",
+      "B": "Guttate psoriasis",
+      "C": "Pityriasis rosea",
+      "D": "Secondary syphilis"
     },
     "correctAnswer": "C",
-    "rationale": "Extensor plaques with silvery scale and nail pitting are classic plaque psoriasis.",
+    "rationale": "Pityriasis rosea commonly begins with a herald patch followed days to weeks later by multiple oval lesions with collarette scale distributed along skin cleavage lines, often creating a Christmas-tree pattern on the trunk. It is usually self-limited.",
     "distractorRationales": {
-      "A": "Atopic dermatitis is typically pruritic and flexural in adults, often with lichenification, rather than sharply demarcated extensor plaques with silvery scale and nail pitting.",
-      "B": "Tinea corporis usually has annular plaques with an advancing scaly border and central clearing; nail pitting and symmetric extensor plaques favor psoriasis.",
-      "D": "Lichen planus classically causes pruritic, polygonal, violaceous papules, often on flexor surfaces, rather than thick silvery extensor plaques."
+      "A": "Tinea corporis typically produces annular plaques with an advancing scaly border and central clearing; it does not usually produce a herald patch followed by a cleavage-line eruption.",
+      "B": "Guttate psoriasis produces numerous small drop-like scaly papules, often after streptococcal infection, but lacks the characteristic herald patch and collarette scale.",
+      "D": "Secondary syphilis may cause a generalized eruption that can involve palms and soles and requires serologic evaluation; the herald-patch sequence and cleavage-line distribution favor pityriasis rosea."
     },
-    "clinicalPearl": "Psoriasis commonly affects extensor surfaces and may involve nails; screen for inflammatory joint symptoms.",
+    "clinicalPearl": "A herald patch followed by an oval, cleavage-line eruption is characteristic of pityriasis rosea; consider syphilis testing when the history or examination is atypical.",
     "references": [
       {
         "organization": "American Academy of Dermatology",
         "publicationDate": "2024",
-        "title": "Psoriasis: Signs and Symptoms",
-        "url": "https://www.aad.org/public/diseases/psoriasis/what/symptoms"
+        "title": "Pityriasis Rosea: Diagnosis and Treatment",
+        "url": "https://www.aad.org/public/diseases/a-z/pityriasis-rosea-treatment"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0576",
     "domain": "Professional Practice",
-    "subcategory": "Capacity assessment",
+    "subcategory": "Patient access to medical records—HIPAA right of access",
     "clinicalTask": "professional_practice",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A hospitalized adult refuses a procedure and gives inconsistent explanations. Which assessment determines capacity for this choice?",
+    "stem": "A competent adult patient requests an electronic copy of the patient's medical record. The clinic manager proposes denying the request because the patient has an unpaid balance. Which response is most consistent with federal HIPAA access requirements?",
     "options": {
-      "D": "Ability to communicate a choice, understand information, appreciate consequences, and reason about options",
-      "A": "Agreement with clinician",
-      "B": "Orientation alone",
-      "C": "Family agreement"
+      "A": "Deny access until the balance is paid in full",
+      "B": "Provide access within the applicable HIPAA timeframe and may charge only a permitted reasonable, cost-based fee",
+      "C": "Require the patient to obtain a court order",
+      "D": "Release the record only to another treating clinician"
     },
-    "correctAnswer": "D",
-    "rationale": "Capacity is decision-specific and requires abilities to communicate, understand, appreciate, and reason.",
+    "correctAnswer": "B",
+    "rationale": "HIPAA generally gives individuals a right to inspect or obtain copies of protected health information in a designated record set, subject to limited exceptions. A provider may not deny access solely because the patient has an unpaid bill. Permitted fees are limited to reasonable, cost-based charges allowed by the rule, and access generally must be acted on within 30 calendar days, subject to one permitted extension.",
     "distractorRationales": {
-      "A": "Agreement with the clinician is not a capacity criterion; a patient may make an informed decision that clinicians consider unwise.",
-      "B": "Orientation is only a limited cognitive screen and does not establish the abilities to understand, appreciate, reason, and communicate a choice.",
-      "C": "Family preference cannot substitute for assessment of the patient's own decision-making abilities when the patient may have capacity."
+      "A": "An unpaid balance is not a permitted basis for denying an individual's HIPAA right of access.",
+      "C": "A competent patient generally does not need a court order to exercise the HIPAA right of access.",
+      "D": "The right of access belongs to the individual and is not limited to clinician-to-clinician disclosures."
     },
-    "clinicalPearl": "Assess the four functional abilities for the specific decision; disagreement with medical advice does not establish incapacity.",
+    "clinicalPearl": "Do not condition a patient's HIPAA right of access on payment of an outstanding bill; apply the rule's limited exceptions, response timeframe, and fee limits.",
     "references": [
       {
-        "organization": "American Medical Association",
+        "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
         "publicationDate": "2024",
-        "title": "Decisions for Adult Patients Who Lack Capacity",
-        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/decisions-adult-patients-who-lack-capacity"
+        "title": "Individuals’ Right under HIPAA to Access Their Health Information",
+        "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/access/index.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0577",
     "domain": "Professional Practice",
-    "subcategory": "Informed consent",
+    "subcategory": "Impaired colleague—professional duty to protect patients",
     "clinicalTask": "professional_practice",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient signs a consent form but says no one explained material risks or alternatives. Which statement is accurate?",
+    "stem": "A physician assistant observes a colleague repeatedly arriving for clinical shifts with slurred speech and impaired coordination. The colleague is scheduled to perform patient care, and the behavior creates an immediate safety concern. What is the most appropriate professional response?",
     "options": {
-      "D": "Consent requires disclosure, understanding, voluntariness, and capacity",
-      "A": "A signed form alone establishes valid consent",
-      "B": "Family agreement substitutes for a capable patient's decision",
-      "C": "Only proceduralist may answer questions"
+      "A": "Ignore the behavior unless a patient is already harmed",
+      "B": "Discuss the concern with patients in the waiting room",
+      "C": "Post the observations on social media to warn the community",
+      "D": "Take immediate steps through the appropriate supervisory or institutional safety process to remove the colleague from patient care and report the concern"
     },
     "correctAnswer": "D",
-    "rationale": "Informed consent requires adequate disclosure, understanding, voluntariness, and capacity.",
+    "rationale": "Clinicians have a professional obligation to protect patients when a colleague may be impaired. The immediate priority is to prevent unsafe patient care through the appropriate supervisor, medical director, or institutional safety pathway, while following applicable reporting requirements and maintaining appropriate confidentiality.",
     "distractorRationales": {
-      "A": "A signed form documents a step in the process but does not replace disclosure of material risks and alternatives or the patient's understanding and voluntary agreement.",
-      "B": "A capable adult makes their own health decisions; family agreement cannot replace the patient's consent.",
-      "C": "The clinician obtaining consent must ensure the patient receives adequate information and has questions answered; the process is not limited to a single professional title."
+      "A": "Waiting for an actual injury exposes patients to preventable risk and fails the duty to act on a credible safety concern.",
+      "B": "Publicly discussing a colleague's suspected impairment with patients is not an appropriate reporting pathway and may breach confidentiality.",
+      "C": "Social-media disclosure is not a responsible patient-safety mechanism and may disclose confidential or unverified information."
     },
-    "clinicalPearl": "Informed consent is a communication process requiring disclosure, understanding, voluntariness, and capacity—not merely a signed form.",
+    "clinicalPearl": "When credible impairment threatens patient safety, act promptly through appropriate supervisory and institutional reporting channels rather than ignoring or publicizing the concern.",
     "references": [
       {
         "organization": "American Medical Association",
         "publicationDate": "2024",
-        "title": "Informed Consent",
-        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        "title": "Physician Responsibilities to Impaired Colleagues",
+        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/physician-responsibilities-impaired-colleagues"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
