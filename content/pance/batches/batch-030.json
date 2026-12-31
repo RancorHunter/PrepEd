@@ -32,7 +32,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0602",
@@ -43,16 +44,16 @@
     "difficulty": "moderate",
     "stem": "A 68-year-old reports persistent back pain and fatigue. Hemoglobin is 9.2 g/dL, calcium 11.8 mg/dL, creatinine 2.0 mg/dL, and imaging shows multiple lytic lesions. Which test combination best establishes the suspected diagnosis?",
     "options": {
-      "A": "Serum/urine monoclonal protein studies with serum free light chains and bone marrow evaluation",
-      "B": "Direct antiglobulin test and cold agglutinin titer",
+      "A": "Direct antiglobulin test and cold agglutinin titer",
+      "B": "Serum/urine monoclonal protein studies with serum free light chains and bone marrow evaluation",
       "C": "JAK2 mutation testing and serum erythropoietin",
       "D": "Hemoglobin electrophoresis alone"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "rationale": "The combination of anemia, hypercalcemia, renal impairment, and lytic bone lesions is classic for symptomatic multiple myeloma. Evaluation includes serum and urine protein electrophoresis/immunofixation, serum free light chains, and bone marrow assessment for clonal plasma cells.",
     "distractorRationales": {
-      "A": "",
-      "B": "JAK2 testing evaluates myeloproliferative neoplasms, not a plasma-cell dyscrasia.",
+      "A": "JAK2 testing evaluates myeloproliferative neoplasms, not a plasma-cell dyscrasia.",
+      "B": "",
       "C": "Hemoglobin electrophoresis evaluates hemoglobinopathies and does not establish myeloma.",
       "D": "Remember CRAB: hyperCalcemia, Renal dysfunction, Anemia, and Bone lesions; confirm monoclonal plasma-cell disease rather than diagnosing from imaging alone."
     },
@@ -67,7 +68,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0603",
@@ -78,17 +80,17 @@
     "difficulty": "moderate",
     "stem": "A 29-year-old presents with fatigue, gingival bleeding, pancytopenia, and abnormal promyelocytes containing bundles of Auer rods. PT is prolonged, fibrinogen is low, and D-dimer is markedly elevated. What should be done immediately while confirmatory testing is pending?",
     "options": {
-      "A": "Start all-trans retinoic acid (ATRA) and urgently manage the coagulopathy",
-      "B": "Wait for cytogenetic confirmation before initiating therapy",
-      "C": "Give aspirin for suspected platelet activation",
+      "A": "Wait for cytogenetic confirmation before initiating therapy",
+      "B": "Give aspirin for suspected platelet activation",
+      "C": "Start all-trans retinoic acid (ATRA) and urgently manage the coagulopathy",
       "D": "Begin iron supplementation and repeat CBC in one month"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "Suspected acute promyelocytic leukemia is an emergency because of potentially fatal disseminated intravascular coagulation. ATRA should be started immediately when APL is suspected, alongside aggressive transfusion support and urgent hematology management.",
     "distractorRationales": {
-      "A": "",
-      "B": "Aspirin worsens bleeding risk in a patient with severe thrombocytopenia and coagulopathy.",
-      "C": "Iron deficiency does not explain abnormal promyelocytes or consumptive coagulopathy.",
+      "A": "Aspirin worsens bleeding risk in a patient with severe thrombocytopenia and coagulopathy.",
+      "B": "Iron deficiency does not explain abnormal promyelocytes or consumptive coagulopathy.",
+      "C": "",
       "D": "When APL is suspected, treat first with ATRA while urgently confirming PML-RARA; monitor fibrinogen, platelets, and coagulation parameters closely."
     },
     "clinicalPearl": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq",
@@ -102,7 +104,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0604",
@@ -113,18 +116,18 @@
     "difficulty": "moderate",
     "stem": "A 24-year-old with SLE develops edema, hypertension, proteinuria of 2.1 g/day, dysmorphic erythrocytes, and red-cell casts. Which next step best guides renal-specific treatment?",
     "options": {
-      "A": "Kidney biopsy for histologic classification, unless contraindicated",
-      "B": "Begin long-term NSAID monotherapy",
-      "C": "Assume uncomplicated cystitis and prescribe nitrofurantoin",
-      "D": "Repeat urinalysis in one year without further evaluation"
+      "A": "Begin long-term NSAID monotherapy",
+      "B": "Assume uncomplicated cystitis and prescribe nitrofurantoin",
+      "C": "Repeat urinalysis in one year without further evaluation",
+      "D": "Kidney biopsy for histologic classification, unless contraindicated"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "rationale": "Active urinary sediment and substantial proteinuria suggest lupus nephritis. Kidney biopsy identifies class and activity/chronicity, which guide induction and maintenance treatment. Nephrology/rheumatology coordination is urgent.",
     "distractorRationales": {
-      "A": "",
-      "B": "Cystitis does not account for red-cell casts, dysmorphic erythrocytes, and significant proteinuria.",
-      "C": "Deferring evaluation risks irreversible renal injury.",
-      "D": "In a patient with SLE, proteinuria plus an active sediment is not a benign flare marker; quantify protein and obtain timely renal biopsy to direct therapy."
+      "A": "Cystitis does not account for red-cell casts, dysmorphic erythrocytes, and significant proteinuria.",
+      "B": "Deferring evaluation risks irreversible renal injury.",
+      "C": "In a patient with SLE, proteinuria plus an active sediment is not a benign flare marker; quantify protein and obtain timely renal biopsy to direct therapy.",
+      "D": ""
     },
     "clinicalPearl": "https://kdigo.org/wp-content/uploads/2024/01/KDIGO-2024-Lupus-Nephritis-Guideline.pdf",
     "references": [
@@ -137,7 +140,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0605",
@@ -172,7 +176,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0606",
@@ -183,16 +188,16 @@
     "difficulty": "moderate",
     "stem": "A 31-year-old at 34 weeks' gestation has blood pressure 168/112 mm Hg on repeat measurement, severe persistent headache, and proteinuria. Which immediate management is most appropriate?",
     "options": {
-      "A": "Stabilize with urgent antihypertensive therapy, administer magnesium sulfate for seizure prophylaxis, and proceed to delivery after stabilization",
-      "B": "Discharge with bed rest and weekly blood pressure checks",
+      "A": "Discharge with bed rest and weekly blood pressure checks",
+      "B": "Stabilize with urgent antihypertensive therapy, administer magnesium sulfate for seizure prophylaxis, and proceed to delivery after stabilization",
       "C": "Use an ACE inhibitor to control blood pressure",
       "D": "Delay all treatment until proteinuria reaches nephrotic range"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "rationale": "Severe-range hypertension and neurologic symptoms indicate preeclampsia with severe features. Treat severe hypertension promptly, give magnesium sulfate for seizure prophylaxis, and plan delivery at or beyond 34 weeks after maternal stabilization.",
     "distractorRationales": {
-      "A": "",
-      "B": "ACE inhibitors are contraindicated during pregnancy because of fetal toxicity.",
+      "A": "ACE inhibitors are contraindicated during pregnancy because of fetal toxicity.",
+      "B": "",
       "C": "Protein quantity does not determine severity once severe features are present.",
       "D": "For preeclampsia with severe features, stabilize the mother first; magnesium prevents seizures but is not an antihypertensive."
     },
@@ -207,7 +212,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0607",
@@ -218,17 +224,17 @@
     "difficulty": "moderate",
     "stem": "A 26-year-old develops brisk vaginal bleeding immediately after vaginal delivery. The uterus is enlarged and boggy. She is tachycardic but initially normotensive. What is the first-line action?",
     "options": {
-      "A": "Perform uterine massage and administer oxytocin while activating the postpartum hemorrhage response",
-      "B": "Wait for spontaneous uterine contraction",
-      "C": "Give methotrexate",
+      "A": "Wait for spontaneous uterine contraction",
+      "B": "Give methotrexate",
+      "C": "Perform uterine massage and administer oxytocin while activating the postpartum hemorrhage response",
       "D": "Perform endometrial ablation"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "Uterine atony is the most common cause of postpartum hemorrhage. Immediate uterine massage and oxytocin are first-line while assessing blood loss, establishing IV access, and escalating uterotonics and hemorrhage management as needed.",
     "distractorRationales": {
-      "A": "",
-      "B": "Methotrexate is used for selected ectopic pregnancy or trophoblastic disease, not acute atony.",
-      "C": "Endometrial ablation is not an acute postpartum intervention and is inappropriate in a recently pregnant patient.",
+      "A": "Methotrexate is used for selected ectopic pregnancy or trophoblastic disease, not acute atony.",
+      "B": "Endometrial ablation is not an acute postpartum intervention and is inappropriate in a recently pregnant patient.",
+      "C": "",
       "D": "A boggy enlarged uterus with postpartum bleeding indicates atony: massage, oxytocin, resuscitation, and rapid escalation if bleeding persists."
     },
     "clinicalPearl": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/10/postpartum-hemorrhage",
@@ -240,9 +246,10 @@
         "url": false
       }
     ],
-    "pediatric": true,
+    "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": true
   },
   {
     "id": "PANCE-0608",
@@ -253,18 +260,18 @@
     "difficulty": "moderate",
     "stem": "A previously healthy 10-month-old has episodic severe crying with knees drawn to the chest, vomiting, and currant-jelly stool. Ultrasound shows a target sign. The child is hemodynamically stable without peritonitis or free air. What is the preferred treatment?",
     "options": {
-      "A": "Pneumatic or contrast enema reduction with surgical backup",
-      "B": "Immediate appendectomy",
-      "C": "Oral rehydration alone and discharge",
-      "D": "Colonoscopy with polypectomy"
+      "A": "Immediate appendectomy",
+      "B": "Oral rehydration alone and discharge",
+      "C": "Colonoscopy with polypectomy",
+      "D": "Pneumatic or contrast enema reduction with surgical backup"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "rationale": "In a stable child with suspected ileocolic intussusception and no perforation or peritonitis, image-guided pneumatic or hydrostatic enema reduction is the preferred initial treatment and is both diagnostic and therapeutic.",
     "distractorRationales": {
-      "A": "",
-      "B": "Supportive care alone risks bowel ischemia and perforation.",
-      "C": "Colonoscopy is not the standard reduction method and is not appropriate in this acute setting.",
-      "D": "The classic triad is often incomplete; episodic pain and a sonographic target sign warrant prompt reduction if no contraindication exists."
+      "A": "Supportive care alone risks bowel ischemia and perforation.",
+      "B": "Colonoscopy is not the standard reduction method and is not appropriate in this acute setting.",
+      "C": "The classic triad is often incomplete; episodic pain and a sonographic target sign warrant prompt reduction if no contraindication exists.",
+      "D": ""
     },
     "clinicalPearl": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-children/intussusception",
     "references": [
@@ -277,7 +284,8 @@
     ],
     "pediatric": true,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": true
   },
   {
     "id": "PANCE-0609",
@@ -312,7 +320,8 @@
     ],
     "pediatric": true,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": true
   },
   {
     "id": "PANCE-0610",
@@ -323,16 +332,16 @@
     "difficulty": "moderate",
     "stem": "A 27-year-old has painful monocular vision loss that worsens with eye movement, impaired color saturation, and a relative afferent pupillary defect. Funduscopic examination is initially normal. Which diagnosis is most likely?",
     "options": {
-      "A": "Optic neuritis associated with demyelinating disease",
-      "B": "Central retinal artery occlusion",
+      "A": "Central retinal artery occlusion",
+      "B": "Optic neuritis associated with demyelinating disease",
       "C": "Acute angle-closure glaucoma",
       "D": "Retinal detachment"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "rationale": "Pain with eye movement, subacute monocular visual loss, dyschromatopsia, and a relative afferent pupillary defect with a normal-appearing disc are characteristic of retrobulbar optic neuritis. MRI brain and orbits helps assess demyelination and risk of multiple sclerosis.",
     "distractorRationales": {
-      "A": "",
-      "B": "Angle closure causes painful red eye, halos, elevated intraocular pressure, and often nausea.",
+      "A": "Angle closure causes painful red eye, halos, elevated intraocular pressure, and often nausea.",
+      "B": "",
       "C": "Retinal detachment commonly causes flashes, floaters, and a curtain-like field defect.",
       "D": "Painful subacute visual loss with color desaturation points toward optic neuritis; urgent ophthalmic/neuro evaluation is warranted."
     },
@@ -347,7 +356,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0611",
@@ -358,17 +368,17 @@
     "difficulty": "moderate",
     "stem": "A 61-year-old has progressive asymmetric hand weakness, muscle atrophy, fasciculations, brisk reflexes, and spasticity. Sensation is intact and there are no ocular findings. Which diagnosis best explains this pattern?",
     "options": {
-      "A": "Amyotrophic lateral sclerosis",
-      "B": "Myasthenia gravis",
-      "C": "Peripheral polyneuropathy",
+      "A": "Myasthenia gravis",
+      "B": "Peripheral polyneuropathy",
+      "C": "Amyotrophic lateral sclerosis",
       "D": "Parkinson disease"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "ALS produces progressive motor dysfunction with combined upper and lower motor neuron signs in multiple regions, generally without sensory loss. Diagnosis requires clinical assessment and electrodiagnostic testing while excluding mimics.",
     "distractorRationales": {
-      "A": "",
-      "B": "Polyneuropathy usually produces sensory findings and reduced reflexes rather than widespread upper motor neuron signs.",
-      "C": "Parkinson disease causes bradykinesia and rigidity, not progressive combined UMN/LMN denervation.",
+      "A": "Polyneuropathy usually produces sensory findings and reduced reflexes rather than widespread upper motor neuron signs.",
+      "B": "Parkinson disease causes bradykinesia and rigidity, not progressive combined UMN/LMN denervation.",
+      "C": "",
       "D": "Combined upper and lower motor neuron signs with preserved sensation should raise concern for ALS; evaluate respiratory and bulbar function early."
     },
     "clinicalPearl": "https://www.ninds.nih.gov/health-information/disorders/amyotrophic-lateral-sclerosis-als",
@@ -382,7 +392,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0612",
@@ -393,18 +404,18 @@
     "difficulty": "moderate",
     "stem": "A 71-year-old has progressive exertional dyspnea and dry cough. Examination reveals bibasilar inspiratory crackles and digital clubbing. HRCT shows basal, subpleural reticulation and honeycombing in a usual interstitial pneumonia pattern, with no identified cause. What is the most likely diagnosis?",
     "options": {
-      "A": "Idiopathic pulmonary fibrosis",
-      "B": "Chronic obstructive pulmonary disease",
-      "C": "Acute pulmonary embolism",
-      "D": "Sarcoidosis"
+      "A": "Chronic obstructive pulmonary disease",
+      "B": "Acute pulmonary embolism",
+      "C": "Sarcoidosis",
+      "D": "Idiopathic pulmonary fibrosis"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "rationale": "An older adult with progressive dyspnea, dry cough, bibasilar crackles, and a UIP pattern on HRCT without an identifiable cause has a presentation consistent with IPF after multidisciplinary evaluation.",
     "distractorRationales": {
-      "A": "",
-      "B": "Acute PE generally causes abrupt symptoms and does not produce chronic honeycombing.",
-      "C": "Sarcoidosis more often has perilymphatic nodules and hilar/mediastinal adenopathy; the described pattern favors UIP/IPF.",
-      "D": "UIP-pattern fibrosis requires exclusion of connective-tissue disease, exposures, and drug causes before labeling it idiopathic."
+      "A": "Acute PE generally causes abrupt symptoms and does not produce chronic honeycombing.",
+      "B": "Sarcoidosis more often has perilymphatic nodules and hilar/mediastinal adenopathy; the described pattern favors UIP/IPF.",
+      "C": "UIP-pattern fibrosis requires exclusion of connective-tissue disease, exposures, and drug causes before labeling it idiopathic.",
+      "D": ""
     },
     "clinicalPearl": "https://www.thoracic.org/statements/resources/interstitial-lung-disease/diagnosis-of-idiopathic-pulmonary-fibrosis.pdf",
     "references": [
@@ -417,7 +428,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0613",
@@ -452,7 +464,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0614",
@@ -463,16 +476,16 @@
     "difficulty": "moderate",
     "stem": "A 22-year-old develops visible hematuria on the same day as an upper respiratory infection. Complement levels are normal, and urinalysis shows dysmorphic RBCs and RBC casts. Which diagnosis is most likely?",
     "options": {
-      "A": "IgA nephropathy",
-      "B": "Poststreptococcal glomerulonephritis",
+      "A": "Poststreptococcal glomerulonephritis",
+      "B": "IgA nephropathy",
       "C": "Minimal change disease",
       "D": "Acute interstitial nephritis"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "rationale": "IgA nephropathy classically causes episodic gross hematuria concurrent with or within a day or two of a mucosal infection (synpharyngitic hematuria), with normal complement and glomerular urine sediment.",
     "distractorRationales": {
-      "A": "",
-      "B": "Minimal change disease causes nephrotic-range proteinuria, typically without hematuria and RBC casts.",
+      "A": "Minimal change disease causes nephrotic-range proteinuria, typically without hematuria and RBC casts.",
+      "B": "",
       "C": "AIN usually causes AKI with pyuria, WBC casts, and possible drug-associated hypersensitivity features.",
       "D": "Timing matters: hematuria concurrent with a URI and normal complement suggests IgA nephropathy; delayed hematuria with low C3 suggests postinfectious GN."
     },
@@ -487,7 +500,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0615",
@@ -498,17 +512,17 @@
     "difficulty": "moderate",
     "stem": "A 39-year-old with recurrent calcium phosphate stones has serum bicarbonate 16 mEq/L, chloride 113 mEq/L, potassium 3.1 mEq/L, normal anion gap, and urine pH 6.4. Which disorder best explains these findings?",
     "options": {
-      "A": "Distal (type 1) renal tubular acidosis",
-      "B": "Proximal (type 2) renal tubular acidosis",
-      "C": "Type 4 renal tubular acidosis",
+      "A": "Proximal (type 2) renal tubular acidosis",
+      "B": "Type 4 renal tubular acidosis",
+      "C": "Distal (type 1) renal tubular acidosis",
       "D": "Diabetic ketoacidosis"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "Distal RTA reflects impaired distal urinary acidification, producing non-anion-gap metabolic acidosis, hypokalemia, and an inappropriately high urine pH. Alkaline urine promotes calcium phosphate stones and nephrocalcinosis.",
     "distractorRationales": {
-      "A": "",
-      "B": "Type 4 RTA is associated with hyperkalemia, not hypokalemia.",
-      "C": "DKA produces a high-anion-gap metabolic acidosis and usually hyperglycemia/ketosis.",
+      "A": "Type 4 RTA is associated with hyperkalemia, not hypokalemia.",
+      "B": "DKA produces a high-anion-gap metabolic acidosis and usually hyperglycemia/ketosis.",
+      "C": "",
       "D": "Hypokalemic non-anion-gap acidosis with persistently alkaline urine and calcium phosphate stones is a classic distal RTA pattern."
     },
     "clinicalPearl": "https://www.ncbi.nlm.nih.gov/books/NBK519044/",
@@ -522,7 +536,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0616",
@@ -533,18 +548,18 @@
     "difficulty": "moderate",
     "stem": "A 76-year-old develops sudden painless profound vision loss in one eye. Fundoscopy shows retinal whitening with a cherry-red spot. What is the most appropriate next step?",
     "options": {
-      "A": "Treat as an acute retinal ischemic stroke and arrange immediate emergency stroke-center evaluation",
-      "B": "Schedule routine optometry follow-up in one month",
-      "C": "Prescribe topical antibiotic drops",
-      "D": "Reassure that vision usually returns spontaneously without evaluation"
+      "A": "Schedule routine optometry follow-up in one month",
+      "B": "Prescribe topical antibiotic drops",
+      "C": "Reassure that vision usually returns spontaneously without evaluation",
+      "D": "Treat as an acute retinal ischemic stroke and arrange immediate emergency stroke-center evaluation"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "rationale": "CRAO is an ophthalmic and systemic vascular emergency. Immediate stroke-center evaluation is required to assess for concurrent cerebral ischemia and identify an embolic source and vascular risk factors. Time-sensitive acute interventions are determined by specialist protocols.",
     "distractorRationales": {
-      "A": "",
-      "B": "Antibiotics do not treat retinal arterial ischemia.",
-      "C": "Spontaneous recovery is not reliable; urgent evaluation is necessary even when ocular treatment options are limited.",
-      "D": "Sudden painless monocular visual loss is a stroke-equivalent emergency; assess carotid and cardiac sources and secondary prevention."
+      "A": "Antibiotics do not treat retinal arterial ischemia.",
+      "B": "Spontaneous recovery is not reliable; urgent evaluation is necessary even when ocular treatment options are limited.",
+      "C": "Sudden painless monocular visual loss is a stroke-equivalent emergency; assess carotid and cardiac sources and secondary prevention.",
+      "D": ""
     },
     "clinicalPearl": "https://www.aao.org/eyenet/article/central-retinal-artery-occlusion-2",
     "references": [
@@ -557,7 +572,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0617",
@@ -592,7 +608,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0618",
@@ -603,16 +620,16 @@
     "difficulty": "moderate",
     "stem": "A 63-year-old from the northeastern United States develops fever, fatigue, anemia, thrombocytopenia, and indirect hyperbilirubinemia after a tick exposure. Blood smear shows intraerythrocytic ring forms and occasional tetrads. Which infection is most likely?",
     "options": {
-      "A": "Babesiosis",
-      "B": "Ehrlichiosis",
+      "A": "Ehrlichiosis",
+      "B": "Babesiosis",
       "C": "Lyme disease",
       "D": "Rocky Mountain spotted fever"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "B",
     "rationale": "Babesia infects erythrocytes and causes hemolytic anemia, thrombocytopenia, and fever. Maltese-cross tetrads on smear are characteristic; PCR can support diagnosis when smear is nondiagnostic.",
     "distractorRationales": {
-      "A": "",
-      "B": "Lyme disease does not cause this characteristic intraerythrocytic parasitemia and hemolysis.",
+      "A": "Lyme disease does not cause this characteristic intraerythrocytic parasitemia and hemolysis.",
+      "B": "",
       "C": "RMSF causes vasculitic illness and rash, not intraerythrocytic tetrads.",
       "D": "In an older or asplenic patient, babesiosis can be severe; assess parasitemia and organ dysfunction and treat promptly."
     },
@@ -627,7 +644,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0619",
@@ -638,17 +656,17 @@
     "difficulty": "moderate",
     "stem": "A 42-year-old started allopurinol 5 weeks ago and now has fever, facial edema, diffuse morbilliform rash, eosinophilia, and elevated ALT. What is the most appropriate management?",
     "options": {
-      "A": "Immediately discontinue allopurinol and urgently assess for systemic organ involvement",
-      "B": "Continue allopurinol and add an oral antihistamine only",
-      "C": "Rechallenge at half dose after the rash fades",
+      "A": "Continue allopurinol and add an oral antihistamine only",
+      "B": "Rechallenge at half dose after the rash fades",
+      "C": "Immediately discontinue allopurinol and urgently assess for systemic organ involvement",
       "D": "Treat as uncomplicated acne with topical retinoid"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "The delayed onset, fever, facial edema, eosinophilia, rash, and hepatitis suggest DRESS. The culprit drug must be stopped immediately, and the patient needs urgent assessment for hepatic, renal, pulmonary, and cardiac involvement; systemic corticosteroids may be indicated for significant organ disease.",
     "distractorRationales": {
-      "A": "",
-      "B": "Rechallenge can provoke a severe or fatal recurrence and is contraindicated.",
-      "C": "Acne does not explain systemic inflammation, eosinophilia, or hepatitis.",
+      "A": "Rechallenge can provoke a severe or fatal recurrence and is contraindicated.",
+      "B": "Acne does not explain systemic inflammation, eosinophilia, or hepatitis.",
+      "C": "",
       "D": "DRESS often appears weeks after drug initiation; look beyond the skin because visceral involvement determines severity."
     },
     "clinicalPearl": "https://www.ncbi.nlm.nih.gov/books/NBK533000/",
@@ -662,7 +680,8 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   },
   {
     "id": "PANCE-0620",
@@ -673,18 +692,18 @@
     "difficulty": "moderate",
     "stem": "A  thirty-year-old with opioid use disorder requests treatment. The patient is alert, has no acute intoxication, and is in moderate withdrawal. Which approach best reduces overdose and improves treatment retention?",
     "options": {
-      "A": "Offer medication treatment with buprenorphine or methadone and provide naloxone",
-      "B": "Require completion of abstinence-only counseling before medication",
-      "C": "Prescribe benzodiazepines as maintenance therapy",
-      "D": "Recommend abrupt unsupported cessation as the only effective treatment"
+      "A": "Require completion of abstinence-only counseling before medication",
+      "B": "Prescribe benzodiazepines as maintenance therapy",
+      "C": "Recommend abrupt unsupported cessation as the only effective treatment",
+      "D": "Offer medication treatment with buprenorphine or methadone and provide naloxone"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "rationale": "Medication treatment with buprenorphine or methadone is evidence-based and reduces overdose risk and mortality. Initiation should account for withdrawal and precipitated-withdrawal risk; offer naloxone and ongoing support.",
     "distractorRationales": {
-      "A": "",
-      "B": "Benzodiazepines do not treat opioid use disorder and increase overdose risk, especially with opioids.",
-      "C": "Unsupported abrupt cessation has high relapse and overdose risk after loss of tolerance.",
-      "D": "Offer medications for opioid use disorder without arbitrary barriers; co-prescribe naloxone and coordinate longitudinal care."
+      "A": "Benzodiazepines do not treat opioid use disorder and increase overdose risk, especially with opioids.",
+      "B": "Unsupported abrupt cessation has high relapse and overdose risk after loss of tolerance.",
+      "C": "Offer medications for opioid use disorder without arbitrary barriers; co-prescribe naloxone and coordinate longitudinal care.",
+      "D": ""
     },
     "clinicalPearl": "https://www.samhsa.gov/substance-use/treatment/options",
     "references": [
@@ -697,6 +716,7 @@
     ],
     "pediatric": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "surgical": false
   }
 ]
