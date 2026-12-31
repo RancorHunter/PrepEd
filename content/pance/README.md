@@ -68,7 +68,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Exam 2 overlays after Batch 026:** pediatric 39/300 (13.00%; target 36–45); surgical 30/300 (10.00%; target 24–30).
 - **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 025:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
-- **Batch 026:** 20/20; 60/60 individualized distractor explanations; answer distribution A=6, B=7, C=6, D=1.
+- **Batch 026:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 026 QA:** `content/pance/reports/batch-026-qa.json`.
 - **Batch 026 evidence audit:** `content/pance/reports/batch-026-evidence-audit-2026-12-31.md`.
 - **Batch 025 QA:** `content/pance/reports/batch-025-qa.json`.
