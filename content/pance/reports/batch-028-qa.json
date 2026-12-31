@@ -41,20 +41,27 @@
     "pediatric": 0,
     "surgical": 0,
     "exam2CumulativeAfterBatch": {
-      "pediatric": 41,
-      "surgical": 28
+      "pediatric": 37,
+      "surgical": 25
     },
     "targets": {
       "pediatric": "36–45/300",
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Draft replacement set with references and author-level clinical rationale; item-level source claim verification remains open. Not independently clinician-reviewed.",
+  "evidenceReview": "Author-level evidence and source-currency review completed for all 20 items; current branch authoringStatus is evidence_based_verified for 20/20. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "New items have distinct clinical decisions within this batch; full Exam 2 semantic duplicate screening remains outstanding.",
-  "limitations": "All 20 replacement items are marked complete_draft pending source-by-source verification and detailed clinical review. Older references require currentness checks.",
+  "duplicateReview": "Manual cross-exam semantic duplicate adjudication completed for the previously identified clusters; see content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md. This does not establish that no other semantic overlap exists in the full 600-item bank.",
+  "limitations": "All 20 items remain not_independently_reviewed. No independent clinician review, release approval, merge, or deployment is claimed.",
   "correctiveAudit": {
     "replacement": "Replaced all 20 prior Batch 028 questions with new history/examination, most-likely-diagnosis, foundational-science, and professional-practice items to reduce overrepresentation of drug-selection and intervention tasks. Preserved IDs and pediatric/surgical overlays.",
     "taskClassification": "PANCE-0577 informed-consent item classified as professional_practice; PANCE-0580 neuromuscular-junction physiology classified as foundational_scientific_concepts."
+  },
+  "sourceCurrencyAudit": {
+    "date": "2026-12-31",
+    "itemsReviewed": 20,
+    "itemsWithCurrentTopicMatchedSources": 20,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
   }
 }
