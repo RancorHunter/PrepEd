@@ -57,9 +57,18 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 023:** 20/20 evidence-verified, IDs `PANCE-0461`–`PANCE-0480`.
 - **Batch 024:** 20/20 evidence-verified, IDs `PANCE-0481`–`PANCE-0500`.
 
-## Current inventory (2026-12-30)
+## Current inventory (2026-12-31)
 
-- **Cumulative inventory:** 480/480 evidence-based questions across twenty-three batches. Exam 1 is complete; Exam 2 has 180/300 questions.
+- **Cumulative inventory:** 500/1,200 evidence-based questions across 24 batches.
+- **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300).
+- **Exam 2:** 200/300 complete (PANCE-0301–PANCE-0500); 100 questions remain.
+- **Exam 1 overlays:** pediatric 41/300 (13.67%); surgical 26/300 (8.67%).
+- **Exam 2 overlays after Batch 024:** pediatric 34/300 (11.33%; target 36–45); surgical 28/300 (9.33%; target 24–30).
+- **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
+- **Batch 024 QA:** `content/pance/reports/batch-024-qa.json`.
+- **Batch 024 evidence audit:** `content/pance/reports/batch-024-evidence-audit-2026-12-31.md`.
+- Independent clinician review and full-bank semantic duplicate screening remain outstanding.
+- No merge or deployment is claimed.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 006 references:** 20/20 questions have topic-matched sources.
 - **Batch 006 duplicate screen:** no within-batch or cross-prior-130 duplicates/near-duplicates.
