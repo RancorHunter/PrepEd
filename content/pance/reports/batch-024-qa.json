@@ -21,10 +21,10 @@
   },
   "overlays": {
     "pediatric": 4,
-    "surgical": 1,
-    "exam2CumulativeAfterBatch024": {
+    "surgical": 0,
+    "exam2CumulativeAfterBatch": {
       "pediatric": 34,
-      "surgical": 28
+      "surgical": 27
     },
     "targets": {
       "pediatric": "36–45/300",
@@ -33,5 +33,10 @@
   },
   "evidenceReview": "Author-level review against cited professional guidance, including date and clinical applicability. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Topic and clinical-decision comparison against reviewed recent inventory; no direct duplicate identified. No full-bank semantic duplicate scan."
+  "duplicateReview": "Topic and clinical-decision comparison against reviewed recent inventory; no direct duplicate identified. No full-bank semantic duplicate scan.",
+  "correctiveAudit": {
+    "duplicateRemediation": [
+      "PANCE-0492 replaced repeated cholecystitis decision with myasthenia gravis diagnosis item"
+    ]
+  }
 }
