@@ -2,35 +2,37 @@
   {
     "id": "PANCE-0561",
     "domain": "Cardiovascular",
-    "subcategory": "HFrEF foundational therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Cardiac physiology—preload and stroke volume",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has symptomatic HFrEF with LVEF 30%. Which regimen is foundational?",
+    "stem": "A healthy adult receives a rapid isotonic fluid infusion that increases venous return. Contractility and afterload remain unchanged. According to the Frank–Starling mechanism, what immediate change is expected?",
     "options": {
-      "A": "Loop diuretic alone",
-      "B": "ARNI/ACEi/ARB, evidence-based beta blocker, MRA, SGLT2 inhibitor",
-      "C": "Digoxin plus verapamil",
-      "D": "Long-term nitrate alone"
+      "A": "Decreased end-diastolic fiber stretch and increased stroke volume",
+      "B": "Increased end-diastolic volume with increased stroke volume",
+      "C": "Decreased preload with unchanged stroke volume",
+      "D": "Increased afterload with reduced stroke volume"
     },
     "correctAnswer": "B",
-    "rationale": "Four classes form foundational HFrEF therapy and reduce morbidity and mortality.",
+    "rationale": "Within physiologic limits, increased venous return raises ventricular end-diastolic volume and myocardial fiber stretch, increasing stroke volume through the Frank–Starling mechanism.",
     "distractorRationales": {
-      "A": "A loop diuretic relieves congestion but does not replace disease-modifying HFrEF therapy that reduces mortality and hospitalization.",
-      "C": "Combining digoxin with verapamil is not foundational HFrEF therapy; verapamil can worsen systolic dysfunction through negative inotropy.",
-      "D": "Nitrates alone may relieve selected symptoms but do not provide the mortality benefit of the four foundational HFrEF classes."
+      "A": "Increased preload increases rather than decreases end-diastolic stretch; the expected response is a higher stroke volume.",
+      "C": "The infusion increases venous return and preload, so preload does not decrease.",
+      "D": "The scenario specifies unchanged afterload; increased afterload is not the mechanism described."
     },
-    "clinicalPearl": "Use the four foundational HFrEF medication classes as tolerated; loop diuretics treat congestion but are not a substitute for disease-modifying therapy.",
+    "clinicalPearl": "The Frank–Starling mechanism links increased ventricular filling to increased stroke volume, provided the heart is operating on the ascending portion of its function curve.",
     "references": [
       {
-        "organization": "ACC/AHA/ADA/ASN 2026 CKM guideline",
+        "organization": "OpenStax",
         "publicationDate": "2022",
-        "title": "HFrEF foundational therapy",
-        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.03.056"
+        "title": "Anatomy and Physiology 2e: Cardiac Cycle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-3-cardiac-cycle"
       }
     ],
     "pediatric": false,
-    "surgical": false
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0562",
