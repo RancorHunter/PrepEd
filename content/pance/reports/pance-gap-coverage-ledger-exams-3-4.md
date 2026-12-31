@@ -212,3 +212,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Obsessive-compulsive disorder | Written | PANCE-0738 |
 | Cauda equina syndrome—urgent decompression | Written | PANCE-0739 |
 | Informed consent and teach-back | Written | PANCE-0740 |
+
+
+## Written in Exam 3 Batch 037
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Aortic stenosis—classic examination findings | Written | PANCE-0741 |
+| Atrial fibrillation—stable rate control | Written | PANCE-0742 |
+| Pulmonary embolism—hemodynamic instability | Written | PANCE-0743 |
+| Asthma exacerbation—initial emergency treatment | Written | PANCE-0744 |
+| Acute appendicitis—diagnostic imaging in pregnancy | Written | PANCE-0745 |
+| Acute diverticulitis—outpatient management | Written | PANCE-0746 |
+| Diabetic ketoacidosis—potassium before insulin | Written | PANCE-0747 |
+| Thyroid nodule—initial evaluation | Written | PANCE-0748 |
+| Acute kidney injury—prerenal physiology | Written | PANCE-0749 |
+| Acute pyelonephritis—when to image | Written | PANCE-0750 |
+| Immune thrombocytopenia—initial management | Written | PANCE-0751 |
+| Iron deficiency anemia—confirmatory iron studies | Written | PANCE-0752 |
+| Meningococcal meningitis—empiric treatment | Written | PANCE-0753 |
+| Lyme disease—erythema migrans | Written | PANCE-0754 |
+| Septic arthritis—synovial fluid interpretation | Written | PANCE-0755 |
+| Osteoporosis—treatment threshold | Written | PANCE-0756 |
+| Ectopic pregnancy—hemodynamic instability | Written | PANCE-0757 |
+| Cervical cancer screening—age 30 to 65 | Written | PANCE-0758 |
+| Bipolar I disorder—acute mania | Written | PANCE-0759 |
+| Diagnostic test—positive predictive value | Written | PANCE-0760 |
