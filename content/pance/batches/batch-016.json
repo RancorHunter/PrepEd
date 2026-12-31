@@ -43,15 +43,15 @@
     "difficulty": "moderate",
     "stem": "A 59-year-old with established chronic coronary disease has predictable exertional chest pressure that resolves with rest. Resting heart rate is 86/min, blood pressure is 138/82 mm Hg, left ventricular ejection fraction is 60%, and there is no asthma or conduction disease. Which medication is an appropriate initial antianginal option to reduce exertional symptoms?",
     "options": {
-      "A": "Long-term oral antibiotics",
-      "B": "A beta blocker such as metoprolol",
+      "A": "A beta blocker such as metoprolol",
+      "B": "Long-term oral antibiotics",
       "C": "A loop diuretic in the absence of congestion",
       "D": "A short-acting insulin regimen"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "rationale": "A beta blocker can reduce myocardial oxygen demand by lowering heart rate and contractility and is an appropriate antianginal option for symptom control in chronic coronary disease when there is no contraindication. Other antianginal choices, including calcium-channel blockers and nitrates, may be selected according to comorbidities and response. Beta blockers are not automatically required lifelong for every patient with chronic coronary disease in the absence of a recent MI, reduced LVEF, or another indication.",
     "distractorRationales": {
-      "A": "Antibiotics do not treat myocardial ischemia or exertional angina.",
+      "B": "Antibiotics do not treat myocardial ischemia or exertional angina.",
       "C": "A loop diuretic is used for volume overload and does not provide primary antianginal symptom control in a euvolemic patient.",
       "D": "Insulin treats hyperglycemia and does not relieve coronary ischemia in a patient without a glycemic indication."
     },
@@ -114,16 +114,16 @@
     "stem": "A 24-year-old with mild asthma uses albuterol several times weekly and has had one exacerbation requiring oral corticosteroids in the past year. The patient is not pregnant and has no contraindication to inhaled corticosteroids. Which reliever strategy is preferred in the GINA Track 1 approach?",
     "options": {
       "A": "Scheduled oral prednisone every day",
-      "B": "As-needed low-dose inhaled corticosteroid-formoterol",
-      "C": "As-needed ipratropium alone",
-      "D": "A long-acting beta agonist inhaler without an inhaled corticosteroid"
+      "B": "As-needed ipratropium alone",
+      "C": "A long-acting beta agonist inhaler without an inhaled corticosteroid",
+      "D": "As-needed low-dose inhaled corticosteroid-formoterol"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "rationale": "GINA Track 1 prefers an inhaled corticosteroid-formoterol reliever for adults and adolescents. At Steps 1–2, as-needed low-dose ICS-formoterol provides rapid bronchodilation while delivering anti-inflammatory treatment and reduces severe exacerbations compared with a SABA-only reliever strategy. The exact inhaler and dose should follow local approvals and the current GINA strategy.",
     "distractorRationales": {
       "A": "Daily oral corticosteroids have substantial toxicity and are not appropriate initial therapy for mild asthma.",
-      "C": "Ipratropium alone is not the preferred routine reliever strategy for chronic asthma.",
-      "D": "LABA monotherapy without ICS is unsafe in asthma because it does not treat airway inflammation and increases risk."
+      "B": "Ipratropium alone is not the preferred routine reliever strategy for chronic asthma.",
+      "C": "LABA monotherapy without ICS is unsafe in asthma because it does not treat airway inflammation and increases risk."
     },
     "clinicalPearl": "Avoid SABA-only asthma management when an ICS-containing reliever is available; ICS-formoterol is GINA's preferred Track 1 reliever.",
     "references": [
@@ -185,15 +185,15 @@
     "options": {
       "A": "A thiazolidinedione",
       "B": "A chronic loop diuretic despite no edema",
-      "C": "An SGLT2 inhibitor",
-      "D": "A sulfonylurea"
+      "C": "A sulfonylurea",
+      "D": "An SGLT2 inhibitor"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "D",
     "rationale": "KDIGO 2024 recommends an SGLT2 inhibitor for adults with CKD, eGFR at least 20 mL/min/1.73 m², and urine ACR at least 200 mg/g, irrespective of diabetes status. These agents reduce CKD progression and cardiovascular risk. A reversible early eGFR dip can occur and is not usually a reason to stop therapy; withhold during prolonged fasting, surgery, or critical illness when ketosis risk increases.",
     "distractorRationales": {
       "A": "Thiazolidinediones are glucose-lowering drugs and can cause fluid retention; they do not provide the indicated renoprotective benefit.",
       "B": "A loop diuretic treats volume overload, which is absent, and is not a disease-modifying CKD therapy.",
-      "D": "A sulfonylurea is not indicated in a patient without diabetes and does not provide the established CKD benefit."
+      "C": "A sulfonylurea is not indicated in a patient without diabetes and does not provide the established CKD benefit."
     },
     "clinicalPearl": "SGLT2 inhibitors provide kidney and cardiovascular protection in eligible CKD patients even without diabetes; review sick-day and perioperative withholding guidance.",
     "references": [
@@ -660,7 +660,7 @@
       }
     ],
     "pediatric": false,
-    "surgical": false,
+    "surgical": true,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
