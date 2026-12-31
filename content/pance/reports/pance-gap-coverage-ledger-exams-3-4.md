@@ -29,26 +29,52 @@ Statuses: **Written** means a question is saved in a batch file; **Assigned** me
 | DRESS syndrome | Written | PANCE-0619 |
 | Opioid use disorder medication treatment | Written | PANCE-0620 |
 
+
+## Written in Exam 3 Batch 031
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Acute pericarditis with tamponade | Written | PANCE-0621 |
+| Aortic dissection—initial anti-impulse therapy | Written | PANCE-0622 |
+| Infective endocarditis with acute valve destruction | Written | PANCE-0623 |
+| Pleural empyema / complicated parapneumonic effusion | Written | PANCE-0624 |
+| Crohn disease with perianal fistulizing disease | Written | PANCE-0625 |
+| Acute mesenteric ischemia | Written | PANCE-0626 |
+| Primary hyperaldosteronism | Written | PANCE-0627 |
+| Adrenal crisis | Written | PANCE-0628 |
+| Membranous nephropathy | Written | PANCE-0629 |
+| Huntington disease | Written | PANCE-0630 |
+| Cauda equina syndrome | Written | PANCE-0631 |
+| Septic arthritis | Written | PANCE-0632 |
+| Systemic sclerosis renal crisis | Written | PANCE-0633 |
+| Febrile neutropenia | Written | PANCE-0634 |
+| G6PD deficiency | Written | PANCE-0635 |
+| Placental abruption | Written | PANCE-0636 |
+| Hirschsprung disease | Written | PANCE-0637 |
+| Central retinal vein occlusion | Written | PANCE-0638 |
+| Serotonin syndrome | Written | PANCE-0639 |
+| Positive predictive value / low prevalence | Written | PANCE-0640 |
+
 ## Remaining gap-candidate checklist
 
 The following topics remain **Not yet covered** in the Exam 3–4 production ledger unless subsequently assigned or written in a later batch. Do not infer coverage from broad domain representation.
 
 | Domain / priority group | Not-yet-covered candidates |
 |---|---|
-| Cardiovascular | Acute pericarditis/tamponade; constrictive pericarditis; myocarditis; aortic dissection/aneurysm; chronic venous insufficiency; Raynaud phenomenon; cardiogenic shock; cardiac amyloidosis; adult congenital heart disease; infective endocarditis complications |
-| Pulmonary | Sarcoidosis; pneumoconioses other than silicosis; pleural effusion/empyema; pneumothorax variations; pulmonary hypertension; cystic fibrosis; lung abscess; obesity hypoventilation; other occupational/environmental lung disease |
-| GI/Nutrition | Celiac disease; Crohn disease vs ulcerative colitis; diverticular complications; mesenteric ischemia; obstruction/ileus; peptic ulcer complications; esophageal motility; cirrhosis complications/SBP/HRS; Wilson disease/hemochromatosis; malabsorption; short bowel; upper/lower GI bleeding |
-| Endocrine | Cushing/adrenal insufficiency; primary hyperaldosteronism; DI; SIADH; pheochromocytoma/paraganglioma; MEN; HHS vs DKA; non-medication hypoglycemia; thyroid storm/myxedema coma; hypoparathyroidism |
+| Cardiovascular | Constrictive pericarditis; myocarditis; aortic aneurysm; chronic venous insufficiency; Raynaud phenomenon; cardiogenic shock; cardiac amyloidosis; adult congenital heart disease; infective endocarditis complications |
+| Pulmonary | Sarcoidosis; pneumoconioses other than silicosis; pneumothorax variations; pulmonary hypertension; cystic fibrosis; lung abscess; obesity hypoventilation; other occupational/environmental lung disease |
+| GI/Nutrition | Celiac disease; Ulcerative colitis; diverticular complications; obstruction/ileus; peptic ulcer complications; esophageal motility; cirrhosis complications/SBP/HRS; Wilson disease/hemochromatosis; malabsorption; short bowel; upper/lower GI bleeding |
+| Endocrine | Cushing syndrome; DI; SIADH; pheochromocytoma/paraganglioma; MEN; HHS vs DKA; non-medication hypoglycemia; thyroid storm/myxedema coma; hypoparathyroidism |
 | Renal/GU | Nephritic vs nephrotic syndromes; membranous nephropathy; FSGS; RPGN; PKD; interstitial nephritis; nephrolithiasis prevention/metabolic evaluation; renal artery stenosis; testicular/bladder/renal cell cancer; Peyronie disease; priapism |
-| Neurologic | Huntington disease; dementia with Lewy bodies; frontotemporal dementia; trigeminal neuralgia; cluster headache; idiopathic intracranial hypertension; spinal cord compression; cauda equina; transverse myelitis; status epilepticus; myopathies/muscular dystrophies |
-| Rheumatology/MSK | Systemic sclerosis; Sjögren syndrome; polymyalgia rheumatica; polymyositis/dermatomyositis; spondyloarthropathies; septic arthritis; osteomyelitis; compartment syndrome; osteonecrosis; Paget disease; bone/soft-tissue tumors |
+| Neurologic | Dementia with Lewy bodies; frontotemporal dementia; trigeminal neuralgia; cluster headache; idiopathic intracranial hypertension; spinal cord compression; cauda equina; transverse myelitis; status epilepticus; myopathies/muscular dystrophies |
+| Rheumatology/MSK | Sjögren syndrome; polymyalgia rheumatica; polymyositis/dermatomyositis; spondyloarthropathies; septic arthritis; osteomyelitis; compartment syndrome; osteonecrosis; Paget disease; bone/soft-tissue tumors |
 | Infectious Diseases | Latent vs active TB; HIV OIs/prophylaxis; RMSF; ehrlichiosis/anaplasmosis; histoplasmosis/other endemic fungi; cryptococcosis; candidemia; meningococcal disease; infectious diarrhea/C. difficile; pathogen-specific osteomyelitis; animal bites/rabies; sepsis source/antimicrobial selection |
-| Hematology/Oncology | Thalassemias; aplastic/hemolytic anemia; G6PD deficiency; hereditary spherocytosis; HUS; DIC; antiphospholipid syndrome; hemophilia/vWD; CLL/CML; Hodgkin/NHL; tumor lysis; neutropenic fever |
+| Hematology/Oncology | Thalassemias; aplastic/hemolytic anemia; hereditary spherocytosis; HUS; DIC; antiphospholipid syndrome; hemophilia/vWD; CLL/CML; Hodgkin/NHL; tumor lysis; neutropenic fever |
 | Dermatology | Pemphigus/bullous pemphigoid; SJS/TEN; severe psoriasis/psoriatic arthritis; rosacea; vitiligo; alopecia areata; lichen planus; cutaneous vasculitis; pressure injury staging; BCC vs SCC management; other drug eruptions |
 | Psychiatry | Bipolar I/II; schizoaffective/delusional disorders; OCD; somatic symptom/illness anxiety; eating disorders; non-alcohol intoxication/withdrawal; serotonin syndrome; NMS; tardive dyskinesia; medication-induced movement disorders |
 | EENT/Ophthalmology | Central retinal vein occlusion; AMD; diabetic retinopathy; uveitis; mastoiditis; cholesteatoma; Ménière disease; vestibular neuritis; peritonsillar/retropharyngeal abscess; epiglottitis; laryngeal cancer |
-| Reproductive/Obstetrics | Gestational trophoblastic disease; placental abruption; HELLP; postpartum endometritis; shoulder dystocia; preterm labor/PPROM; Rh alloimmunization; endometriosis; adenomyosis; fibroids; endometrial/ovarian malignancy; menopause/HRT contraindications |
-| Pediatrics | Kawasaki disease; IgA vasculitis; pyloric stenosis; Hirschsprung disease; Meckel diverticulum; DDH; Legg-Calvé-Perthes; JIA; congenital heart disease; pediatric diabetes emergencies; abuse recognition; growth faltering; autism/ADHD |
+| Reproductive/Obstetrics | Gestational trophoblastic disease; HELLP; postpartum endometritis; shoulder dystocia; preterm labor/PPROM; Rh alloimmunization; endometriosis; adenomyosis; fibroids; endometrial/ovarian malignancy; menopause/HRT contraindications |
+| Pediatrics | Kawasaki disease; IgA vasculitis; pyloric stenosis;  Meckel diverticulum; DDH; Legg-Calvé-Perthes; JIA; congenital heart disease; pediatric diabetes emergencies; abuse recognition; growth faltering; autism/ADHD |
 | Professional Practice | Advance directives/surrogates; mandatory reporting; minor consent; medical error disclosure/patient safety; likelihood ratios; screening test characteristics; medication reconciliation/high-risk prescribing; transitions/discharge safety; end-of-life symptom management |
 
 ## Assignment policy
