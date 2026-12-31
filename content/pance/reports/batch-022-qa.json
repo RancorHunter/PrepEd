@@ -22,7 +22,7 @@
   "overlays": {
     "pediatric": 3,
     "surgical": 2,
-    "exam2CumulativeAfterBatch022": {
+    "exam2CumulativeAfterBatch": {
       "pediatric": 27,
       "surgical": 23
     },
@@ -33,5 +33,10 @@
   },
   "evidenceReview": "Author review against cited professional guidance; not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared by topic and clinical decision against known topics in Batches 015–021; no direct duplicate identified. No full-bank automated semantic scan."
+  "duplicateReview": "Compared by topic and clinical decision against known topics in Batches 015–021; no direct duplicate identified. No full-bank automated semantic scan.",
+  "correctiveAudit": {
+    "duplicateRemediation": [
+      "PANCE-0455 replaced repeated COPD antibiotic-indication decision with professional-practice item"
+    ]
+  }
 }
