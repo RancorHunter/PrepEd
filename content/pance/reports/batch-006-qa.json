@@ -1,0 +1,480 @@
+{
+  "batch": 6,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-006.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0131",
+    "PANCE-0150"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 3,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Renal": 1,
+      "Reproductive": 2,
+      "Professional practice": 1
+    },
+    "byTask": {
+      "pharmaceutical_therapeutics": 5,
+      "history_taking_physical_examination": 3,
+      "most_likely_diagnosis": 3,
+      "diagnostic_laboratory_studies": 4,
+      "clinical_intervention": 3,
+      "health_maintenance_prevention": 1,
+      "professional_practice": 1
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0130"
+  },
+  "semanticDuplicateScreen": {
+    "method": "Compared each item with all 130 prior questions by topic, presentation, tested decision, task, answer logic, and distractor structure; screened within Batch 006.",
+    "result": "No duplicate or substantially similar item identified.",
+    "crossBatchComparedAgainst": 130,
+    "relatedButDistinct": [
+      [
+        "PANCE-0131",
+        "PANCE-0004",
+        "Long-term stroke prevention in stable AF versus immediate intervention for hemodynamically unstable AF."
+      ],
+      [
+        "PANCE-0135",
+        "PANCE-0021",
+        "External canal infection versus acute middle-ear infection."
+      ],
+      [
+        "PANCE-0136",
+        "PANCE-0097",
+        "Biliary drainage for cholangitis versus endoscopic variceal ligation for variceal hemorrhage."
+      ],
+      [
+        "PANCE-0140",
+        "PANCE-0080",
+        "Empiric RMSF treatment versus early localized Lyme disease."
+      ],
+      [
+        "PANCE-0147",
+        "PANCE-0106",
+        "Drug-induced interstitial nephritis versus postinfectious glomerulonephritis."
+      ]
+    ]
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Renal": 1,
+      "Reproductive": 2,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "pharmaceutical_therapeutics": 5,
+      "history_taking_physical_examination": 3,
+      "most_likely_diagnosis": 3,
+      "diagnostic_laboratory_studies": 4,
+      "clinical_intervention": 3,
+      "health_maintenance_prevention": 1,
+      "professional_practice": 1
+    },
+    "pediatric": 3,
+    "surgical": 2,
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 18,
+      "Dermatologic": 4,
+      "Endocrine": 11,
+      "Eyes, Ears, Nose, and Throat": 12,
+      "GI/nutrition": 10,
+      "Genitourinary": 5,
+      "Hematologic": 9,
+      "Infectious diseases": 7,
+      "Musculoskeletal": 12,
+      "Neurologic": 11,
+      "Psychiatry/behavioral": 12,
+      "Pulmonary": 13,
+      "Renal": 5,
+      "Reproductive": 9,
+      "Professional practice": 12
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 32,
+      "diagnostic_laboratory_studies": 8,
+      "most_likely_diagnosis": 27,
+      "health_maintenance_prevention": 22,
+      "clinical_intervention": 14,
+      "pharmaceutical_therapeutics": 18,
+      "foundational_scientific_concepts": 17,
+      "professional_practice": 12
+    },
+    "exam1CumulativePediatric": 20,
+    "exam1RemainingPediatricRange": [
+      16,
+      25
+    ],
+    "exam1CumulativeSurgical": 17,
+    "exam1RemainingSurgicalRange": [
+      7,
+      13
+    ],
+    "exam1RemainingQuestionCount": 150
+  },
+  "items": [
+    {
+      "id": "PANCE-0131",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "2023 AF guideline: anticoagulation recommended at annual thromboembolic risk ≥2%; DOACs preferred over warfarin in eligible nonvalvular AF.",
+      "sources": [
+        {
+          "organization": "ACC/AHA/ACCP/HRS",
+          "publicationDate": "2023",
+          "title": "Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0132",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "ACC/AHA valvular guideline and classic examination findings: early diastolic decrescendo murmur at left sternal border supports aortic regurgitation.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2020",
+          "title": "Guideline for the Management of Patients With Valvular Heart Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0133",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "AAD BCC guideline: pearly papule, telangiectasias, rolled border, and ulceration on sun-exposed skin warrant biopsy.",
+      "sources": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "Current online guideline",
+          "title": "Basal Cell Carcinoma Clinical Guideline",
+          "url": "https://www.aad.org/member/clinical-quality/guidelines/bcc"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0134",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "ATA thyroid nodule guideline: measure serum TSH during initial evaluation; low TSH prompts radionuclide scan.",
+      "sources": [
+        {
+          "organization": "American Thyroid Association",
+          "publicationDate": "2015",
+          "title": "Management Guidelines for Adult Patients With Thyroid Nodules and Differentiated Thyroid Cancer",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0135",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "AAO-HNSF AOE guideline: tragal/pinna tenderness and inflamed external canal distinguish otitis externa from middle-ear disease.",
+      "sources": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2014",
+          "title": "Clinical Practice Guideline: Acute Otitis Externa",
+          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813517083"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0136",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "ASGE cholangitis guideline: ERCP is preferred for biliary drainage and suggested within 48 hours.",
+      "sources": [
+        {
+          "organization": "American Society for Gastrointestinal Endoscopy",
+          "publicationDate": "2021",
+          "title": "ASGE Guideline on the Management of Cholangitis",
+          "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0137",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "2024 ACG H. pylori guideline: optimized bismuth quadruple therapy for 14 days when susceptibility is unknown.",
+      "sources": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39626064/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0138",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "ACOG pregnancy UTI consensus: pyelonephritis requires initial inpatient parenteral therapy and a 14-day total course.",
+      "sources": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2023",
+          "title": "Urinary Tract Infections in Pregnant Individuals: Clinical Consensus",
+          "url": "https://www.guidelinecentral.com/guideline/3193775/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0139",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "2024 AIHA review: DAT is the cornerstone test for immune-mediated hemolysis; warm AIHA commonly has IgG ± C3.",
+      "sources": [
+        {
+          "organization": "Michel et al., Nature Reviews Disease Primers",
+          "publicationDate": "2024",
+          "title": "Autoimmune Haemolytic Anaemias",
+          "url": "https://www.nature.com/articles/s41572-024-00566-2"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0140",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "CDC 2026: doxycycline is first-line for suspected RMSF in all ages; never delay for serology.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2026",
+          "title": "Clinical Care of Rocky Mountain Spotted Fever",
+          "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0141",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "CDC 2025: offer PEP to asymptomatic household contacts within 21 days of index-case cough onset regardless of vaccination.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2025",
+          "title": "Postexposure Antimicrobial Prophylaxis for Pertussis",
+          "url": "https://www.cdc.gov/pertussis/php/postexposure-prophylaxis/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0142",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "ACR Ottawa Ankle Rules: radiography indicated for malleolar pain with posterior-edge tenderness or inability to bear weight four steps.",
+      "sources": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "Current online criteria",
+          "title": "ACR Appropriateness Criteria: Acute Trauma to the Ankle",
+          "url": "https://acsearch.acr.org/docs/69436/Narrative/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0143",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "ACFAS consensus: Thompson calf-squeeze test with absent plantar flexion supports complete Achilles rupture.",
+      "sources": [
+        {
+          "organization": "American College of Foot and Ankle Surgeons",
+          "publicationDate": "2021",
+          "title": "Clinical Consensus Statement: Acute Achilles Tendon Pathology",
+          "url": "https://www.acfas.org/ACFAS/media/ACFAS_Media/PIIS1067251620300648-Final.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0144",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "EAN 2023: acute cluster attacks treated with 100% oxygen ≥12 L/min or SC sumatriptan 6 mg.",
+      "sources": [
+        {
+          "organization": "European Academy of Neurology",
+          "publicationDate": "2023",
+          "title": "Guideline on the Treatment of Cluster Headache",
+          "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1111/ene.15956"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0145",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "NICE 2023 delirium guideline: acute fluctuating cognitive/attention changes warrant 4AT assessment and clinical diagnosis.",
+      "sources": [
+        {
+          "organization": "National Institute for Health and Care Excellence",
+          "publicationDate": "2023 update",
+          "title": "Delirium: Prevention, Diagnosis and Management (CG103)",
+          "url": "https://www.nice.org.uk/guidance/cg103"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0146",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "ESC/ERS 2022: right heart catheterization is the gold standard for diagnosing and classifying pulmonary hypertension.",
+      "sources": [
+        {
+          "organization": "European Society of Cardiology and European Respiratory Society",
+          "publicationDate": "2022",
+          "title": "Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.00879-2022"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0147",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Drug-induced AKI review: PPI-associated AIN can cause AKI and sterile pyuria; urine eosinophils are unreliable and biopsy may be needed.",
+      "sources": [
+        {
+          "organization": "Drug-Induced Acute Kidney Injury Review",
+          "publicationDate": "2022",
+          "title": "Drug-Induced Acute Kidney Injury",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9435983/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0148",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "ACOG PPROM guidance: before 34 weeks, stable patients receive expectant management, corticosteroids, latency antibiotics, and monitoring.",
+      "sources": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2020; current summary updated 2026",
+          "title": "Prelabor Rupture of Membranes Guideline Summary",
+          "url": "https://www.guidelinecentral.com/guideline/308372/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0149",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "MSD Professional review: postpartum endometritis is treated with IV clindamycin plus gentamicin until afebrile for 48 hours.",
+      "sources": [
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "Current online review",
+          "title": "Postpartum Endometritis",
+          "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-endometritis"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0150",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "HHS elder-abuse guidance: prioritize safety, document concerns, and report suspected abuse under applicable law.",
+      "sources": [
+        {
+          "organization": "U.S. Department of Health and Human Services",
+          "publicationDate": "Current online guidance",
+          "title": "How to Report Elder Abuse",
+          "url": "https://www.hhs.gov/answers/programs-for-families-and-children/how-do-i-report-elder-abuse/index.html"
+        }
+      ]
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}

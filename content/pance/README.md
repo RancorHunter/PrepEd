@@ -37,10 +37,17 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 003:** 20/20 evidence-verified, IDs `PANCE-0071`–`PANCE-0090`.
 - **Batch 004:** 20/20 evidence-verified, IDs `PANCE-0091`–`PANCE-0110`.
 - **Batch 005:** 20/20 evidence-verified, IDs `PANCE-0111`–`PANCE-0130`.
+- **Batch 006:** 20/20 evidence-verified, IDs `PANCE-0131`–`PANCE-0150`.
 
 ## Current inventory (2026-12-30)
 
-- **Cumulative inventory:** 130/130 evidence-verified across five batches.
+- **Cumulative inventory:** 150/150 evidence-verified across six batches.
+- **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
+- **Batch 006 references:** 20/20 questions have topic-matched sources.
+- **Batch 006 duplicate screen:** no within-batch or cross-prior-130 duplicates/near-duplicates.
+- **Batch 006 overlays:** 3 pediatric and 2 surgical items.
+- **Batch 006 QA register:** `content/pance/reports/batch-006-qa.json`.
+- **Batch 006 evidence report:** `content/pance/reports/batch-006-evidence-audit-2026-12-30.md`.
 - **Batch 005 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 005 references:** 20/20 questions have topic-matched sources.
 - **Batch 005 duplicate screen:** no within-batch or cross-prior-110 duplicates/near-duplicates.
@@ -64,12 +71,12 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recounting the actual 70 question files against the 300-question NCCPA category targets shows the correct remaining Pulmonary allocation after Batch 002 was **19**. The Batch 002 QA register and evidence report are corrected accordingly. All other domain and task allocations are unchanged.
 
-### Exam 1 remaining allocation after Batch 005
+### Exam 1 remaining allocation after Batch 006
 
-**170 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-005-qa.json`.
+**150 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-006-qa.json`.
 
-- Pediatric overlay: 17 completed; 19–28 more needed to finish within the 12–15% target.
-- Surgical overlay: 15 completed; 9–15 more needed to finish within the 8–10% target.
+- Pediatric overlay: 20 completed; 16–25 more needed to finish within the 12–15% target.
+- Surgical overlay: 17 completed; 7–13 more needed to finish within the 8–10% target.
 
 ### Batch 001 baseline
 

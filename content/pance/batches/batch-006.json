@@ -1,0 +1,714 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 6,
+  "batchSize": 20,
+  "questionIdRange": [
+    "PANCE-0131",
+    "PANCE-0150"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "PANCE-0131",
+      "domain": "Cardiovascular",
+      "subcategory": "Atrial fibrillation—stroke prevention with oral anticoagulation",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 68-year-old woman with persistent nonvalvular atrial fibrillation has hypertension and type 2 diabetes. She has no mechanical heart valve, moderate-to-severe rheumatic mitral stenosis, active bleeding, or contraindication to anticoagulation. Which strategy is recommended to reduce stroke and systemic embolism risk?",
+      "options": {
+        "A": "Begin a direct oral anticoagulant",
+        "B": "Use aspirin alone",
+        "C": "Use clopidogrel alone",
+        "D": "Withhold antithrombotic therapy because AF is persistent"
+      },
+      "correctAnswer": "A",
+      "rationale": "Her CHA₂DS₂-VASc score is 4 (age 65–74, hypertension, diabetes, and female sex). The 2023 ACC/AHA/ACCP/HRS guideline recommends oral anticoagulation when annual thromboembolic risk is at least 2%; DOACs are preferred over warfarin in eligible patients without mechanical valves or moderate-to-severe rheumatic mitral stenosis.",
+      "distractorRationales": {
+        "B": "Aspirin is not an acceptable substitute for anticoagulation at this stroke-risk level.",
+        "C": "Clopidogrel monotherapy does not provide guideline-equivalent stroke prevention for AF.",
+        "D": "Thromboembolic risk is assessed regardless of AF pattern; persistent AF is not a reason to withhold stroke prevention."
+      },
+      "clinicalPearl": "Use a validated stroke-risk estimate; DOACs are preferred over warfarin in eligible nonvalvular AF.",
+      "references": [
+        {
+          "organization": "ACC/AHA/ACCP/HRS",
+          "publicationDate": "2023",
+          "title": "Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2023.08.017"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0132",
+      "domain": "Cardiovascular",
+      "subcategory": "Aortic regurgitation—characteristic auscultatory finding",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 56-year-old reports exertional dyspnea and awareness of a forceful heartbeat. Examination reveals widened pulse pressure and bounding peripheral pulses. Which murmur is most characteristic of chronic aortic regurgitation?",
+      "options": {
+        "A": "Holosystolic murmur at the apex radiating to the axilla",
+        "B": "High-pitched early diastolic decrescendo murmur along the left sternal border",
+        "C": "Late-peaking systolic ejection murmur radiating to the carotids",
+        "D": "Continuous machinery-like murmur below the left clavicle"
+      },
+      "correctAnswer": "B",
+      "rationale": "Chronic aortic regurgitation classically produces a high-pitched early diastolic decrescendo murmur, best heard along the left sternal border with the patient leaning forward at end-expiration. Wide pulse pressure and bounding pulses may accompany significant disease.",
+      "distractorRationales": {
+        "A": "A holosystolic apical murmur radiating to the axilla is typical of mitral regurgitation.",
+        "C": "A late-peaking systolic ejection murmur radiating to the carotids suggests aortic stenosis.",
+        "D": "A continuous infraclavicular murmur is characteristic of patent ductus arteriosus."
+      },
+      "clinicalPearl": "An early diastolic decrescendo murmur with widened pulse pressure suggests aortic regurgitation.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2020",
+          "title": "Guideline for the Management of Patients With Valvular Heart Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0133",
+      "domain": "Dermatologic",
+      "subcategory": "Basal cell carcinoma—clinical recognition",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 71-year-old with extensive lifetime sun exposure presents with a slowly enlarging papule on the nasal bridge. It is pearly and translucent with fine surface telangiectasias and a raised rolled border; a small central erosion intermittently bleeds. Which diagnosis is most likely?",
+      "options": {
+        "A": "Seborrheic keratosis",
+        "B": "Actinic keratosis",
+        "C": "Basal cell carcinoma",
+        "D": "Cutaneous melanoma"
+      },
+      "correctAnswer": "C",
+      "rationale": "A pearly papule with telangiectasias, rolled border, and central ulceration on a sun-exposed site is classic for BCC. Biopsy establishes the diagnosis and guides risk-stratified treatment; surgery is the cornerstone for most lesions.",
+      "distractorRationales": {
+        "A": "Seborrheic keratoses are waxy, stuck-on papules rather than pearly lesions with rolled borders and ulceration.",
+        "B": "Actinic keratoses are rough, gritty, scaly lesions and do not usually have this pearly morphology.",
+        "D": "Melanoma is typically a pigmented lesion with concerning asymmetry, border, color, or evolution; this morphology is classic for BCC."
+      },
+      "clinicalPearl": "A pearly papule with telangiectasias and a rolled, sometimes ulcerated border warrants biopsy for BCC.",
+      "references": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "Current online guideline",
+          "title": "Basal Cell Carcinoma Clinical Guideline",
+          "url": "https://www.aad.org/member/clinical-quality/guidelines/bcc"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0134",
+      "domain": "Endocrine",
+      "subcategory": "Thyroid nodule—initial laboratory evaluation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 48-year-old is found to have a solitary 1.8-cm thyroid nodule on examination. There are no symptoms of thyroid dysfunction. Which laboratory test is recommended as part of the initial evaluation?",
+      "options": {
+        "A": "Serum calcitonin in every patient as the sole initial test",
+        "B": "Serum thyroglobulin",
+        "C": "A 24-hour urinary iodine level",
+        "D": "Serum thyrotropin (TSH)"
+      },
+      "correctAnswer": "D",
+      "rationale": "The American Thyroid Association recommends serum TSH measurement during the initial evaluation of a thyroid nodule. If TSH is subnormal, radionuclide thyroid scintigraphy is recommended to determine whether the nodule is hyperfunctioning; radionuclide scanning is not the initial imaging test when TSH is normal or elevated.",
+      "distractorRationales": {
+        "A": "Calcitonin may be appropriate in selected contexts but is not the routine sole initial test for every nodule.",
+        "B": "Thyroglobulin is not recommended as the initial diagnostic laboratory test for a newly discovered nodule.",
+        "C": "Urinary iodine is not the recommended first-line evaluation of a thyroid nodule."
+      },
+      "clinicalPearl": "Measure TSH first; a subnormal TSH prompts radionuclide scanning.",
+      "references": [
+        {
+          "organization": "American Thyroid Association",
+          "publicationDate": "2015",
+          "title": "Management Guidelines for Adult Patients With Thyroid Nodules and Differentiated Thyroid Cancer",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0135",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Acute otitis externa—focused examination and diagnosis",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 10-year-old develops right ear pain after several days of swimming. Pain worsens when the tragus is pressed or the pinna is pulled. Otoscopy shows an erythematous, edematous external auditory canal with debris; the tympanic membrane is intact and the middle ear appears normal. Which diagnosis is most likely?",
+      "options": {
+        "A": "Diffuse acute otitis externa",
+        "B": "Acute otitis media",
+        "C": "Otitis media with effusion",
+        "D": "Mastoiditis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Tragal or pinna tenderness with an inflamed, edematous external auditory canal after moisture exposure is characteristic of diffuse acute otitis externa. A normal tympanic membrane and middle ear help distinguish it from acute otitis media.",
+      "distractorRationales": {
+        "B": "Acute otitis media requires middle-ear effusion with acute tympanic membrane inflammation or bulging; the middle ear is normal here.",
+        "C": "Otitis media with effusion produces middle-ear fluid without marked external canal inflammation or tragal tenderness.",
+        "D": "Mastoiditis causes postauricular erythema, swelling, and tenderness, often with displacement of the pinna."
+      },
+      "clinicalPearl": "Tragal tenderness plus external canal inflammation strongly supports acute otitis externa.",
+      "references": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2014",
+          "title": "Clinical Practice Guideline: Acute Otitis Externa",
+          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813517083"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0136",
+      "domain": "GI/nutrition",
+      "subcategory": "Acute ascending cholangitis—timing of biliary decompression",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "difficult",
+      "stem": "A 64-year-old presents with fever, right-upper-quadrant pain, jaundice, leukocytosis, and hypotension. Ultrasound shows a dilated common bile duct with a distal obstructing stone. IV fluids and broad-spectrum antibiotics have been started. Which definitive intervention should be arranged?",
+      "options": {
+        "A": "Elective cholecystectomy weeks later without duct treatment",
+        "B": "Urgent biliary decompression, preferably by ERCP within 48 hours",
+        "C": "Oral ursodeoxycholic acid alone",
+        "D": "Colonoscopy to exclude a lower gastrointestinal source"
+      },
+      "correctAnswer": "B",
+      "rationale": "Acute cholangitis from biliary obstruction requires antimicrobial therapy and biliary drainage. ASGE suggests ERCP over percutaneous drainage and recommends ERCP within 48 hours; immediate resuscitation and escalation based on severity are also required.",
+      "distractorRationales": {
+        "A": "Delayed gallbladder surgery alone does not relieve an obstructed infected common bile duct.",
+        "C": "Ursodeoxycholic acid is not adequate source control for acute obstructive cholangitis.",
+        "D": "Colonoscopy does not address the infected obstructed biliary system."
+      },
+      "clinicalPearl": "Treat cholangitis with resuscitation and antibiotics, then achieve biliary decompression; ERCP is preferred within 48 hours.",
+      "references": [
+        {
+          "organization": "American Society for Gastrointestinal Endoscopy",
+          "publicationDate": "2021",
+          "title": "ASGE Guideline on the Management of Cholangitis",
+          "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0137",
+      "domain": "GI/nutrition",
+      "subcategory": "Helicobacter pylori—empiric first-line eradication regimen",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 42-year-old has a positive urea breath test for Helicobacter pylori and has never received eradication therapy. Antibiotic susceptibility testing is unavailable. There is no penicillin allergy. Which empiric regimen is preferred by the 2024 ACG guideline?",
+      "options": {
+        "A": "Clarithromycin triple therapy for 7 days regardless of resistance",
+        "B": "Metronidazole monotherapy for 10 days",
+        "C": "Optimized bismuth quadruple therapy for 14 days",
+        "D": "Amoxicillin monotherapy for 14 days"
+      },
+      "correctAnswer": "C",
+      "rationale": "The 2024 ACG guideline recommends optimized bismuth quadruple therapy for 14 days in treatment-naive patients when antibiotic susceptibility is unknown. It combines a PPI, bismuth, tetracycline, and metronidazole. Clarithromycin- or levofloxacin-containing regimens should be used only when susceptibility is confirmed.",
+      "distractorRationales": {
+        "A": "Empiric clarithromycin triple therapy is no longer recommended when susceptibility is unknown because of resistance.",
+        "B": "Metronidazole alone does not reliably eradicate H. pylori.",
+        "D": "Amoxicillin monotherapy is inadequate for eradication and promotes treatment failure."
+      },
+      "clinicalPearl": "When susceptibility is unknown, use 14-day optimized bismuth quadruple therapy and confirm eradication afterward.",
+      "references": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39626064/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0138",
+      "domain": "Genitourinary",
+      "subcategory": "Pyelonephritis during pregnancy—initial treatment setting",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 26-year-old at 24 weeks' gestation presents with temperature 38.6°C, nausea, right flank pain, costovertebral-angle tenderness, and urinalysis showing pyuria and bacteriuria. She is hemodynamically stable and has no contractions. What is the recommended initial management?",
+      "options": {
+        "A": "Outpatient single-dose oral fosfomycin",
+        "B": "Delay treatment until urine culture results are finalized",
+        "C": "Treat only with acetaminophen and repeat urinalysis in one week",
+        "D": "Inpatient management with parenteral antibiotics that achieve renal tissue levels, adjusted to culture results"
+      },
+      "correctAnswer": "D",
+      "rationale": "ACOG recommends initially managing pyelonephritis in pregnancy in the inpatient setting. Start empiric parenteral antibiotics with adequate renal tissue penetration, tailor treatment to urine culture and susceptibility, continue IV therapy until clinical improvement, and complete a total 14-day course.",
+      "distractorRationales": {
+        "A": "Single-dose fosfomycin is not appropriate treatment for renal parenchymal infection in pregnancy.",
+        "B": "Treatment should begin promptly; waiting for culture finalization risks maternal and fetal complications.",
+        "C": "Analgesia alone does not treat pyelonephritis or prevent progression to sepsis."
+      },
+      "clinicalPearl": "Suspected pyelonephritis in pregnancy requires inpatient parenteral therapy and a 14-day total antibiotic course.",
+      "references": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2023",
+          "title": "Urinary Tract Infections in Pregnant Individuals: Clinical Consensus",
+          "url": "https://www.guidelinecentral.com/guideline/3193775/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0139",
+      "domain": "Hematologic",
+      "subcategory": "Warm autoimmune hemolytic anemia—confirmatory laboratory test",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 45-year-old has fatigue, jaundice, hemoglobin 7.8 g/dL, reticulocytosis, elevated indirect bilirubin and LDH, low haptoglobin, and spherocytes on peripheral smear. Which test is the cornerstone for confirming an immune-mediated cause of the hemolysis?",
+      "options": {
+        "A": "Direct antiglobulin (direct Coombs) test",
+        "B": "Serum ferritin",
+        "C": "Hemoglobin electrophoresis",
+        "D": "Fecal occult blood test"
+      },
+      "correctAnswer": "A",
+      "rationale": "In a patient with laboratory evidence of hemolysis, the direct antiglobulin test detects immunoglobulin and/or complement bound to red cells and is the cornerstone of AIHA diagnosis. Warm AIHA commonly has IgG with or without C3 on the DAT; interpret the result in clinical context.",
+      "distractorRationales": {
+        "B": "Ferritin assesses iron stores and does not identify antibody-mediated red-cell destruction.",
+        "C": "Hemoglobin electrophoresis evaluates hemoglobin variants, not immune coating of red cells.",
+        "D": "Fecal occult blood testing evaluates gastrointestinal blood loss and does not confirm immune hemolysis."
+      },
+      "clinicalPearl": "With established hemolysis, obtain DAT testing with anti-IgG and anti-C3 reagents.",
+      "references": [
+        {
+          "organization": "Michel et al., Nature Reviews Disease Primers",
+          "publicationDate": "2024",
+          "title": "Autoimmune Haemolytic Anaemias",
+          "url": "https://www.nature.com/articles/s41572-024-00566-2"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0140",
+      "domain": "Infectious diseases",
+      "subcategory": "Rocky Mountain spotted fever—empiric treatment in a young child",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Pediatric",
+      "difficulty": "difficult",
+      "stem": "A 7-year-old from an endemic region has fever, severe headache, myalgias, and a new maculopapular rash involving the wrists and ankles. A tick exposure is possible, but no bite was noticed. Serologic testing is pending. Which treatment should be started now?",
+      "options": {
+        "A": "Wait for confirmatory serology",
+        "B": "Doxycycline immediately, despite the child's age",
+        "C": "Amoxicillin because doxycycline is contraindicated under age 8",
+        "D": "Chloramphenicol as routine first-line therapy"
+      },
+      "correctAnswer": "B",
+      "rationale": "CDC recommends doxycycline as first-line treatment for suspected RMSF in patients of all ages, including children younger than 8 years. Treatment is most effective when started early and must not be delayed for serologic confirmation; early serology may be negative.",
+      "distractorRationales": {
+        "A": "Delaying treatment while awaiting serology increases the risk of severe disease and death.",
+        "C": "Short courses of doxycycline are recommended for children of all ages for suspected RMSF; historical tooth-staining concerns must not delay treatment.",
+        "D": "Chloramphenicol is not preferred and is associated with worse outcomes than doxycycline."
+      },
+      "clinicalPearl": "Treat suspected RMSF promptly with doxycycline at any age; do not wait for serology or a remembered tick bite.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2026",
+          "title": "Clinical Care of Rocky Mountain Spotted Fever",
+          "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0141",
+      "domain": "Infectious diseases",
+      "subcategory": "Pertussis—postexposure prophylaxis for household contacts",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An asymptomatic adult lives with a child who has confirmed pertussis. The child's cough began 12 days ago. The adult is fully vaccinated and has no symptoms. What does current CDC guidance recommend?",
+      "options": {
+        "A": "No prophylaxis because the adult is vaccinated",
+        "B": "Wait until the adult develops a cough",
+        "C": "Offer antimicrobial postexposure prophylaxis because the adult is a household contact within 21 days of index-case cough onset",
+        "D": "Give a vaccine booster as a substitute for antimicrobial prophylaxis"
+      },
+      "correctAnswer": "C",
+      "rationale": "CDC supports postexposure antimicrobial prophylaxis for all asymptomatic household contacts of a pertussis case within 21 days of cough onset in the index patient. Secondary household attack rates remain high even when contacts are up to date with vaccination.",
+      "distractorRationales": {
+        "A": "Vaccination does not eliminate the recommendation for qualifying household contacts.",
+        "B": "PEP is intended to prevent disease and transmission before symptoms develop.",
+        "D": "Vaccination is not a substitute for indicated antimicrobial prophylaxis after household exposure."
+      },
+      "clinicalPearl": "Offer pertussis PEP to asymptomatic household contacts within 21 days of the index patient's cough onset, regardless of vaccination status.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2025",
+          "title": "Postexposure Antimicrobial Prophylaxis for Pertussis",
+          "url": "https://www.cdc.gov/pertussis/php/postexposure-prophylaxis/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0142",
+      "domain": "Musculoskeletal",
+      "subcategory": "Acute ankle injury—Ottawa Ankle Rules for radiography",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 12-year-old twists an ankle playing basketball. There is pain in the malleolar zone and focal bony tenderness along the posterior edge of the distal 6 cm of the lateral malleolus. The child can take only two steps in the emergency department. Which imaging approach is appropriate?",
+      "options": {
+        "A": "No imaging because the child is younger than 18",
+        "B": "MRI as the routine first test",
+        "C": "CT angiography to evaluate ligament injury",
+        "D": "Ankle radiographs are indicated by the positive Ottawa Ankle Rules"
+      },
+      "correctAnswer": "D",
+      "rationale": "For patients aged 5 years or older with acute ankle trauma, the Ottawa Ankle Rules support radiography when malleolar-zone pain is accompanied by posterior-edge/tip malleolar tenderness or inability to bear weight for four steps. This patient meets more than one criterion.",
+      "distractorRationales": {
+        "A": "The rules apply to children aged 5 years and older when they can communicate and have no exclusion criteria.",
+        "B": "MRI is not routine initial imaging for an acute ankle injury meeting Ottawa criteria.",
+        "C": "CT angiography evaluates vascular pathology and is not indicated for uncomplicated ankle injury assessment."
+      },
+      "clinicalPearl": "Order ankle radiographs when malleolar pain is accompanied by posterior malleolar tenderness or inability to take four steps.",
+      "references": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "Current online criteria",
+          "title": "ACR Appropriateness Criteria: Acute Trauma to the Ankle",
+          "url": "https://acsearch.acr.org/docs/69436/Narrative/"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0143",
+      "domain": "Musculoskeletal",
+      "subcategory": "Achilles tendon rupture—Thompson calf-squeeze test",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 35-year-old recreational basketball player felt as though someone kicked the back of the ankle while jumping. The patient has posterior ankle swelling, weak plantar flexion, and a palpable tendon gap. Which examination finding most strongly supports a complete Achilles tendon rupture?",
+      "options": {
+        "A": "Absent or markedly reduced plantar flexion when the calf is squeezed with the patient prone",
+        "B": "Positive anterior drawer test at the ankle",
+        "C": "Pain with inversion stress",
+        "D": "Pain with passive great-toe extension"
+      },
+      "correctAnswer": "A",
+      "rationale": "The Thompson (calf-squeeze) test assesses Achilles tendon continuity. With the patient prone, squeezing the calf should produce plantar flexion; absent or reduced plantar flexion supports complete rupture. Diagnosis is primarily clinical; ultrasound or MRI is reserved for uncertain cases or planning.",
+      "distractorRationales": {
+        "B": "The anterior drawer test assesses lateral ankle ligament laxity, particularly the anterior talofibular ligament.",
+        "C": "Inversion stress evaluates lateral ankle ligament injury and does not test Achilles tendon continuity.",
+        "D": "Pain with passive great-toe extension raises concern for compartment syndrome or flexor tendon pathology, not Achilles rupture specifically."
+      },
+      "clinicalPearl": "A positive Thompson test—absent plantar flexion with calf squeeze—strongly supports complete Achilles tendon rupture.",
+      "references": [
+        {
+          "organization": "American College of Foot and Ankle Surgeons",
+          "publicationDate": "2021",
+          "title": "Clinical Consensus Statement: Acute Achilles Tendon Pathology",
+          "url": "https://www.acfas.org/ACFAS/media/ACFAS_Media/PIIS1067251620300648-Final.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0144",
+      "domain": "Neurologic",
+      "subcategory": "Cluster headache—acute abortive treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 39-year-old has repeated episodes of excruciating unilateral orbital pain lasting 45–60 minutes, accompanied by ipsilateral lacrimation, nasal congestion, and marked restlessness. Neurologic examination is normal between attacks. Which acute treatment is recommended?",
+      "options": {
+        "A": "Oral acetaminophen alone",
+        "B": "High-flow 100% oxygen by nonrebreather mask or subcutaneous sumatriptan 6 mg",
+        "C": "Daily topiramate as the sole abortive medication",
+        "D": "Oral prednisone as the only treatment for each attack"
+      },
+      "correctAnswer": "B",
+      "rationale": "The European Academy of Neurology guideline strongly recommends 100% oxygen at a flow of at least 12 L/min for 15 minutes or subcutaneous sumatriptan 6 mg for acute cluster headache attacks. These treatments have a rapid onset appropriate to short, severe attacks.",
+      "distractorRationales": {
+        "A": "Acetaminophen is generally too slow and insufficient for severe cluster attacks.",
+        "C": "Topiramate may be used as preventive therapy in selected patients, not as the sole acute abortive treatment.",
+        "D": "Corticosteroids may be used as transitional preventive therapy but are not the recommended sole abortive treatment for each attack."
+      },
+      "clinicalPearl": "Abort acute cluster attacks with high-flow 100% oxygen or subcutaneous sumatriptan.",
+      "references": [
+        {
+          "organization": "European Academy of Neurology",
+          "publicationDate": "2023",
+          "title": "Guideline on the Treatment of Cluster Headache",
+          "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1111/ene.15956"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0145",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Delirium—acute fluctuating disturbance in attention",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An 84-year-old hospitalized for a urinary infection was alert and oriented yesterday. Today the patient alternates between agitation and drowsiness, cannot sustain attention, gives disorganized answers, and has visual misperceptions. Family reports this is an abrupt change from baseline. Which diagnosis is most likely?",
+      "options": {
+        "A": "Major neurocognitive disorder with gradual course",
+        "B": "Schizophrenia",
+        "C": "Delirium",
+        "D": "Generalized anxiety disorder"
+      },
+      "correctAnswer": "C",
+      "rationale": "Delirium is an acute disturbance in attention and awareness with a change in cognition that develops over hours to days and fluctuates. Infection, medications, metabolic disturbances, and other acute illnesses are common precipitants. NICE recommends assessment with the 4AT when indicators are present.",
+      "distractorRationales": {
+        "A": "Major neurocognitive disorder generally develops gradually and does not usually cause an abrupt fluctuating change over one day.",
+        "B": "Schizophrenia is not characterized by a sudden fluctuating disturbance in attention and awareness during acute medical illness.",
+        "D": "Generalized anxiety does not explain acute inattention, fluctuating consciousness, and visual misperceptions."
+      },
+      "clinicalPearl": "Acute fluctuating inattention and altered awareness in a medically ill older adult should be treated as delirium until evaluated.",
+      "references": [
+        {
+          "organization": "National Institute for Health and Care Excellence",
+          "publicationDate": "2023 update",
+          "title": "Delirium: Prevention, Diagnosis and Management (CG103)",
+          "url": "https://www.nice.org.uk/guidance/cg103"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0146",
+      "domain": "Pulmonary",
+      "subcategory": "Pulmonary hypertension—confirmatory hemodynamic test",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 53-year-old with progressive exertional dyspnea has echocardiographic findings suggesting elevated pulmonary artery pressure and right ventricular enlargement. The diagnosis and hemodynamic classification must be confirmed before targeted therapy. Which test is the diagnostic gold standard?",
+      "options": {
+        "A": "Repeat chest radiograph",
+        "B": "Six-minute walk test alone",
+        "C": "Peak expiratory flow measurement",
+        "D": "Right heart catheterization"
+      },
+      "correctAnswer": "D",
+      "rationale": "The 2022 ESC/ERS guideline identifies right heart catheterization as the gold standard for diagnosing and classifying pulmonary hypertension. Echocardiography estimates probability and guides evaluation, but invasive hemodynamic measurements are required for confirmation and classification.",
+      "distractorRationales": {
+        "A": "Chest radiography may show supportive findings but cannot confirm pulmonary hemodynamics.",
+        "B": "The six-minute walk test assesses functional capacity and prognosis, not definitive diagnosis.",
+        "C": "Peak expiratory flow measures expiratory airflow and does not diagnose pulmonary hypertension."
+      },
+      "clinicalPearl": "Confirm and classify pulmonary hypertension with right heart catheterization; echocardiography is a noninvasive probability assessment.",
+      "references": [
+        {
+          "organization": "European Society of Cardiology and European Respiratory Society",
+          "publicationDate": "2022",
+          "title": "Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+          "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.00879-2022"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0147",
+      "domain": "Renal",
+      "subcategory": "Drug-induced acute interstitial nephritis—clinical recognition",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "difficult",
+      "stem": "A 58-year-old develops a rise in serum creatinine after starting a proton pump inhibitor several weeks ago. Urinalysis shows sterile pyuria and mild proteinuria. The patient has a new pruritic rash but no urinary obstruction. Which diagnosis is most likely?",
+      "options": {
+        "A": "Drug-induced acute interstitial nephritis",
+        "B": "Acute poststreptococcal glomerulonephritis",
+        "C": "Renal papillary necrosis",
+        "D": "Minimal change nephrotic syndrome"
+      },
+      "correctAnswer": "A",
+      "rationale": "Drug-induced acute interstitial nephritis can follow exposure to PPIs, antibiotics, NSAIDs, and other medications. Findings may include AKI, sterile pyuria, mild proteinuria, rash, fever, or eosinophilia, but the classic triad is often absent. Urine eosinophils are neither sensitive nor specific; biopsy may be needed when confirmation affects management.",
+      "distractorRationales": {
+        "B": "Poststreptococcal GN typically follows infection and produces a nephritic picture with hematuria, proteinuria, and often low complement.",
+        "C": "Papillary necrosis is associated with diabetes, sickle cell disease, analgesic exposure, or obstruction and does not best explain this drug-associated inflammatory pattern.",
+        "D": "Minimal change disease causes nephrotic-range proteinuria and edema rather than AKI with sterile pyuria and a recent drug exposure."
+      },
+      "clinicalPearl": "Consider drug-induced AIN with new AKI after a culprit medication; urine eosinophils do not reliably confirm or exclude it.",
+      "references": [
+        {
+          "organization": "Drug-Induced Acute Kidney Injury Review",
+          "publicationDate": "2022",
+          "title": "Drug-Induced Acute Kidney Injury",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9435983/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0148",
+      "domain": "Reproductive",
+      "subcategory": "Preterm prelabor rupture of membranes at 30 weeks—initial expectant management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "difficult",
+      "stem": "A 29-year-old at 30 weeks' gestation has confirmed preterm prelabor rupture of membranes. The patient is afebrile, has no uterine tenderness or labor, fetal monitoring is reassuring, and there is no abruption or other contraindication to continuing pregnancy. Which management is recommended?",
+      "options": {
+        "A": "Immediate delivery in every case",
+        "B": "Expectant inpatient management with antenatal corticosteroids and latency antibiotics, with maternal-fetal monitoring",
+        "C": "Discharge home without surveillance or medication",
+        "D": "Routine tocolysis for the remainder of pregnancy without antibiotics"
+      },
+      "correctAnswer": "B",
+      "rationale": "For PPROM before 34 weeks without maternal or fetal contraindications, ACOG recommends expectant management. A single course of antenatal corticosteroids is recommended at 24 0/7–33 6/7 weeks when preterm delivery is anticipated; latency antibiotics and monitoring are also part of management. Deliver if infection, abruption, labor, or fetal compromise develops.",
+      "distractorRationales": {
+        "A": "Immediate delivery is not required in a stable patient at 30 weeks without contraindications to expectant management.",
+        "C": "PPROM requires close maternal and fetal monitoring and treatment to reduce complications of prematurity and infection.",
+        "D": "Tocolysis alone does not address infection risk or fetal lung maturation and is not routine long-term management."
+      },
+      "clinicalPearl": "For stable PPROM at 24–33 6/7 weeks, use expectant management with corticosteroids, latency antibiotics, and surveillance.",
+      "references": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2020; current summary updated 2026",
+          "title": "Prelabor Rupture of Membranes Guideline Summary",
+          "url": "https://www.guidelinecentral.com/guideline/308372/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0149",
+      "domain": "Reproductive",
+      "subcategory": "Postpartum endometritis—initial intravenous antimicrobial regimen",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 31-year-old develops fever, uterine fundal tenderness, and foul-smelling lochia 2 days after an unplanned cesarean delivery. There is no evidence of retained products or wound infection. Which empiric regimen is appropriate for postpartum endometritis?",
+      "options": {
+        "A": "Oral nitrofurantoin alone",
+        "B": "Single-dose oral fluconazole",
+        "C": "Intravenous clindamycin plus gentamicin",
+        "D": "Oral amoxicillin alone"
+      },
+      "correctAnswer": "C",
+      "rationale": "Postpartum endometritis is usually polymicrobial and requires broad-spectrum IV therapy. Clindamycin plus gentamicin is a standard first-line regimen, generally continued until the patient is afebrile for 48 hours; ampicillin may be added if enterococcal infection is suspected or response is inadequate.",
+      "distractorRationales": {
+        "A": "Nitrofurantoin treats lower urinary infection and does not provide adequate polymicrobial uterine coverage.",
+        "B": "Fluconazole treats susceptible fungal infection and is not appropriate for postpartum bacterial endometritis.",
+        "D": "Amoxicillin alone does not provide the broad anaerobic and gram-negative coverage required empirically."
+      },
+      "clinicalPearl": "Treat postpartum endometritis with broad-spectrum IV clindamycin plus gentamicin until clinically improved and afebrile.",
+      "references": [
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "Current online review",
+          "title": "Postpartum Endometritis",
+          "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/postpartum-care-and-associated-disorders/postpartum-endometritis"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0150",
+      "domain": "Professional practice",
+      "subcategory": "Suspected elder abuse—safety, documentation, and reporting",
+      "clinicalTask": "professional_practice",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "An 82-year-old has multiple bruises in different stages of healing. The caregiver gives an explanation that conflicts with the patient's account. When interviewed privately, the patient appears frightened and says they do not feel safe returning home. What is the most appropriate response?",
+      "options": {
+        "A": "Confront the caregiver in front of the patient and demand an explanation",
+        "B": "Document only the caregiver's explanation and discharge the patient",
+        "C": "Assure the patient the information will remain secret and take no further action",
+        "D": "Assess immediate safety, document objective findings and the patient's statements, and report the suspicion to the appropriate protective service according to applicable law"
+      },
+      "correctAnswer": "D",
+      "rationale": "Suspected elder abuse requires attention to immediate safety, private and sensitive assessment, objective documentation, and reporting to Adult Protective Services or the appropriate authority as required by state law and setting. Do not promise absolute confidentiality or delay action when there is immediate danger.",
+      "distractorRationales": {
+        "A": "Confrontation can increase risk to the patient and does not replace safety planning and reporting.",
+        "B": "Omitting the patient's account and objective findings compromises documentation and fails to address suspected abuse.",
+        "C": "A promise of secrecy is inappropriate when reporting duties or immediate safety concerns may apply."
+      },
+      "clinicalPearl": "Prioritize immediate safety, document objectively, and follow applicable mandatory-reporting requirements.",
+      "references": [
+        {
+          "organization": "U.S. Department of Health and Human Services",
+          "publicationDate": "Current online guidance",
+          "title": "How to Report Elder Abuse",
+          "url": "https://www.hhs.gov/answers/programs-for-families-and-children/how-do-i-report-elder-abuse/index.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}
