@@ -197,3 +197,13 @@ All work remains confined to `feat/pance-question-bank` and the separate PANCE c
 ### Batch 018 corrective audit
 
 A post-commit audit found that the original 60 distractor explanations used a repetitive generic template. The explanations were rewritten individually to explain the clinical reason each displayed distractor is incorrect. The batch QA register and evidence report were corrected in the same commit. The earlier claim of individualized distractor reasoning is superseded by this correction; no independent clinician review is claimed.
+
+
+### Exam 2 — Batch 019
+
+- Batch 019 contains 20/20 evidence-based questions, IDs `PANCE-0381`–`PANCE-0400`.
+- Exam 2 cumulative pediatric overlay: 16/300 (5.33%); surgical overlay: 12/300 (4.00%). Both remain below final target and require continued attention.
+- All 60 distractor explanations are option-specific; all 20 questions have topic-matched references.
+- Answer positions: A=5, B=5, C=5, D=5.
+- QA register: `content/pance/reports/batch-019-qa.json`.
+- Evidence report: `content/pance/reports/batch-019-evidence-audit-2026-12-31.md`.
