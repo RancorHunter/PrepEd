@@ -1,0 +1,151 @@
+{
+  "batch": 13,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-013.json",
+  "questionCount": 10,
+  "idRange": [
+    "PANCE-0271",
+    "PANCE-0280"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 10,
+    "structurallyValid": 10,
+    "evidenceVerified": 10,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 30,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 10,
+    "pediatric": 2,
+    "surgical": 1
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly10": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all30DistractorExplanationsSpecific": true,
+    "all10HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll10": true,
+    "rationaleAndClinicalPearlCheckedForAll10": true,
+    "allThreeDistractorsCheckedForAll10": true,
+    "referencesMatchedToQuestionClaimsForAll10": true,
+    "sourceCurrencyReviewedForAll10": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll10": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Manual topic/scenario comparison against prior 270 items; no duplicate clinical decision identified. Numeric similarity screen not run."
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 1,
+      "Hematologic": 1,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 4,
+      "foundational_scientific_concepts": 1,
+      "health_maintenance_prevention": 2,
+      "most_likely_diagnosis": 1,
+      "clinical_intervention": 1,
+      "professional_practice": 1
+    },
+    "exam1CumulativePediatric": 29,
+    "exam1RemainingPediatricRange": [
+      7,
+      16
+    ],
+    "exam1CumulativeSurgical": 25,
+    "exam1RemainingSurgicalRange": [
+      0,
+      5
+    ],
+    "exam1RemainingQuestionCount": 20
+  },
+  "answerPositions": {
+    "A": 3,
+    "B": 3,
+    "C": 2,
+    "D": 2
+  },
+  "items": [
+    {
+      "id": "PANCE-0271",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "source": "2022 ACC/AHA Aortic Disease Guideline"
+    },
+    {
+      "id": "PANCE-0272",
+      "domain": "Endocrine",
+      "clinicalTask": "foundational_scientific_concepts",
+      "source": "2015 ATA Thyroid Nodule Guideline"
+    },
+    {
+      "id": "PANCE-0273",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "history_taking_physical_examination",
+      "source": "Rhinitis 2020 Practice Parameter"
+    },
+    {
+      "id": "PANCE-0274",
+      "domain": "GI/nutrition",
+      "clinicalTask": "health_maintenance_prevention",
+      "source": "2024 ACG H. pylori Guideline"
+    },
+    {
+      "id": "PANCE-0275",
+      "domain": "Hematologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "source": "ASH ITP Guideline Pocket Guide"
+    },
+    {
+      "id": "PANCE-0276",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "source": "ACR Juvenile Arthritis"
+    },
+    {
+      "id": "PANCE-0277",
+      "domain": "Neurologic",
+      "clinicalTask": "history_taking_physical_examination",
+      "source": "NINDS Myasthenia Gravis"
+    },
+    {
+      "id": "PANCE-0278",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "clinical_intervention",
+      "source": "APA Schizophrenia Practice Guideline"
+    },
+    {
+      "id": "PANCE-0279",
+      "domain": "Pulmonary",
+      "clinicalTask": "health_maintenance_prevention",
+      "source": "CDC Risk-based Pneumococcal Vaccination Recommendations"
+    },
+    {
+      "id": "PANCE-0280",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "source": "AMA Code of Medical Ethics—Transparency in Health Care"
+    }
+  ],
+  "notes": [
+    "This 10-question installment advances Exam 1 from 270 to 280 questions; 20 remain to reach 300.",
+    "The remaining 20 questions must continue to satisfy pediatric and surgical overlay ranges.",
+    "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed."
+  ]
+}
