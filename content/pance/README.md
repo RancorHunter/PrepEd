@@ -32,27 +32,42 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Batch status
 
-Batch 001 is complete as an evidence-verification batch. It contains exactly 50 questions, IDs `PANCE-0001`–`PANCE-0050`, with all 50 items marked `evidence_based_verified`.
+- **Batch 001:** 50/50 evidence-verified, IDs `PANCE-0001`–`PANCE-0050`.
+- **Batch 002:** 20/20 evidence-verified, IDs `PANCE-0051`–`PANCE-0070`.
+- **Batch 003:** 20/20 evidence-verified, IDs `PANCE-0071`–`PANCE-0090`.
 
 ## Current inventory (2026-12-30)
 
-- **Batch 002:** 20/20 evidence-verified (PANCE-0051–PANCE-0070).
-- **Cumulative inventory:** 70/70 evidence-verified across Batch 001 and Batch 002.
-- **Batch 002 distractor explanations:** 60/60 individualized; zero generic placeholders.
-- **Batch 002 references:** 20/20 questions have topic-matched sources.
-- **Batch 002 duplicate screen:** no within-batch or cross-Batch-001 duplicates/near-duplicates.
+- **Cumulative inventory:** 90/90 evidence-verified across three batches.
+- **Batch 003 distractor explanations:** 60/60 individualized; zero generic placeholders.
+- **Batch 003 references:** 20/20 questions have topic-matched sources.
+- **Batch 003 duplicate screen:** no within-batch or cross-prior-70 duplicates/near-duplicates.
+- **Batch 003 overlays:** 4 pediatric and 2 surgical items.
+- **Batch 003 QA register:** `content/pance/reports/batch-003-qa.json`.
+- **Batch 003 evidence report:** `content/pance/reports/batch-003-evidence-audit-2026-12-30.md`.
 
-- **Batch 001:** 50/50 evidence-verified.
-- **Structural validation:** 50/50; unique IDs and valid A–D answer keys.
-- **Distractor explanations:** 150/150 specific to the actual option; zero generic placeholders.
-- **References:** all 50 items have matched, topic-specific sources.
-- **Blueprint coverage:** all 15 NCCPA medical-content categories are represented.
-- **Correct-answer positions:** A=13, B=13, C=12, D=12.
-- **Semantic duplicate screen:** no duplicate or near-duplicate found within Batch 001.
-- **Overlays:** 4 pediatric items (8%) and 7 surgical items (14%). These are batch-level counts, not final exam proportions; the remaining Exam 1 allocation is documented in `content/pance/reports/batch-001-evidence-audit-2026-12-30.md`.
-- **QA register:** `content/pance/reports/batch-001-qa.json`.
-- **Evidence report:** `content/pance/reports/batch-001-evidence-audit-2026-12-30.md`.
+### Batch 002 reconciliation
 
-Batch 001 remains the original 50-question legacy batch. Batch 002 (PANCE-0051–PANCE-0070) begins the exactly-20-question cadence. The remaining 230 Exam 1 questions must follow the updated category, task, pediatric, and surgical allocations in `content/pance/reports/batch-002-qa.json`. Each subsequent batch must contain exactly 20 fully verified questions and pass the same structural, evidence, distractor, reference, and cross-batch duplicate checks before work advances.
+The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recounting the actual 70 question files against the 300-question NCCPA category targets shows the correct remaining Pulmonary allocation after Batch 002 was **19**. The Batch 002 QA register and evidence report are corrected accordingly. All other domain and task allocations are unchanged.
 
-All work remains confined to `feat/pance-question-bank` and the separate PANCE content paths.
+### Exam 1 remaining allocation after Batch 003
+
+**210 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-003-qa.json`.
+
+- Pediatric overlay: 11 completed; 25–34 more needed to finish within the 12–15% target.
+- Surgical overlay: 11 completed; 13–19 more needed to finish within the 8–10% target.
+
+### Batch 001 baseline
+
+- 50/50 evidence-verified.
+- Structural validation: 50/50; unique IDs and valid A–D answer keys.
+- Distractor explanations: 150/150 specific to the actual option; zero generic placeholders.
+- References: all 50 items have matched, topic-specific sources.
+- Blueprint coverage: all 15 NCCPA medical-content categories are represented.
+- Correct-answer positions: A=13, B=13, C=12, D=12.
+- Semantic duplicate screen: no duplicate or near-duplicate found within Batch 001.
+- Overlays: 4 pediatric and 7 surgical items.
+- QA register: `content/pance/reports/batch-001-qa.json`.
+- Evidence report: `content/pance/reports/batch-001-evidence-audit-2026-12-30.md`.
+
+All work remains confined to `feat/pance-question-bank` and the separate PANCE content paths. No CI, runtime integration, production deployment, or merge is claimed for these content batches.
