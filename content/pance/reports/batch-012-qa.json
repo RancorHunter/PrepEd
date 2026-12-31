@@ -1,6 +1,6 @@
 {
   "batch": 12,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-012.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0251",
     "PANCE-0270"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 17,
+    "pendingEvidenceVerification": 3,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -29,25 +29,25 @@
       "Infectious diseases": 2,
       "Musculoskeletal": 2,
       "Neurologic": 1,
+      "Professional practice": 2,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 1,
-      "Reproductive": 1,
-      "Professional practice": 2
+      "Reproductive": 1
     },
     "byTask": {
-      "history_taking_physical_examination": 6,
-      "pharmaceutical_therapeutics": 3,
-      "health_maintenance_prevention": 4,
-      "most_likely_diagnosis": 2,
-      "foundational_scientific_concepts": 2,
       "clinical_intervention": 1,
+      "foundational_scientific_concepts": 2,
+      "health_maintenance_prevention": 4,
+      "history_taking_physical_examination": 6,
+      "most_likely_diagnosis": 2,
+      "pharmaceutical_therapeutics": 3,
       "professional_practice": 2
     },
     "answerPositions": {
-      "A": 5,
-      "B": 5,
-      "C": 5,
-      "D": 5
+      "A": 6,
+      "B": 4,
+      "C": 6,
+      "D": 4
     }
   },
   "structuralChecks": {
@@ -63,14 +63,14 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
+    "correctAnswerCheckedForAll20": false,
+    "rationaleAndClinicalPearlCheckedForAll20": false,
+    "allThreeDistractorsCheckedForAll20": false,
+    "referencesMatchedToQuestionClaimsForAll20": false,
+    "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual review of topics/scenarios; no duplicate clinical decision identified. Lexical screen not run."
+    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication."
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -83,18 +83,18 @@
       "Infectious diseases": 2,
       "Musculoskeletal": 2,
       "Neurologic": 1,
+      "Professional practice": 2,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 1,
-      "Reproductive": 1,
-      "Professional practice": 2
+      "Reproductive": 1
     },
     "batchTaskCounts": {
-      "history_taking_physical_examination": 6,
-      "pharmaceutical_therapeutics": 3,
-      "health_maintenance_prevention": 4,
-      "most_likely_diagnosis": 2,
-      "foundational_scientific_concepts": 2,
       "clinical_intervention": 1,
+      "foundational_scientific_concepts": 2,
+      "health_maintenance_prevention": 4,
+      "history_taking_physical_examination": 6,
+      "most_likely_diagnosis": 2,
+      "pharmaceutical_therapeutics": 3,
       "professional_practice": 2
     },
     "exam1CumulativePediatric": 27,
@@ -199,31 +199,31 @@
     },
     {
       "id": "PANCE-0255",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Sudden unilateral hearing loss with normal otoscopy and Weber lateralization to the unaffected ear suggests sensorineural loss in the symptomatic ear. It is time-sensitive; prompt audiometry and specialist assessment avoid delaying treatment options.",
+      "verificationSummary": "A focused epistaxis history should establish bleeding severity, frequency, duration, laterality, trauma or digital manipulation, intranasal medications, anticoagulant or antiplatelet exposure, hypertension, and personal or family bleeding history. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "AAO-HNSF",
-          "publicationDate": "2019; current guideline",
-          "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
-          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/"
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2020",
+          "title": "Epistaxis: Outpatient Management",
+          "url": "https://www.aafp.org/pubs/afp/issues/2018/0815/p240.html"
         }
       ]
     },
     {
       "id": "PANCE-0256",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "GI/nutrition",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Acute pancreatitis is diagnosed when at least two of three criteria are present: characteristic pain, amylase or lipase at least three times the upper limit of normal, or characteristic imaging. This patient meets the first two. Early CT is not routinely needed when diagnosis is clear.",
+      "verificationSummary": "Acute diverticulitis commonly causes left lower quadrant pain, fever, and localized tenderness. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "American College of Gastroenterology",
-          "publicationDate": "2024",
-          "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
-          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf"
+          "organization": "American Gastroenterological Association",
+          "publicationDate": "2021",
+          "title": "AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(20)35512-8/fulltext"
         }
       ]
     },
@@ -424,18 +424,23 @@
     },
     {
       "id": "PANCE-0270",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "Ethical error disclosure prioritizes patient safety, truthful communication, and follow-up. Explain what is known, acknowledge uncertainty, describe immediate care and monitoring, and comply with safety reporting. Documentation must remain accurate.",
+      "verificationSummary": "HIPAA generally requires patient authorization before disclosing protected health information to a spouse or other family member, unless a specific permitted disclosure applies. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "AMA Code of Medical Ethics",
-          "publicationDate": "Current online",
-          "title": "Disclosure of Errors",
-          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/disclosure-errors"
+          "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+          "publicationDate": "2024",
+          "title": "HIPAA Privacy Rule and Sharing Information Related to Mental Health",
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
         }
       ]
     }
-  ]
+  ],
+  "semanticDuplicateScreen": {
+    "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "crossBatchComparedAgainst": 300
+  }
 }
