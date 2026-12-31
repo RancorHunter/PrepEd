@@ -1,6 +1,6 @@
 {
   "batch": 7,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-007.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0151",
     "PANCE-0170"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 15,
+    "pendingEvidenceVerification": 5,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -30,27 +30,27 @@
       "Infectious diseases": 2,
       "Musculoskeletal": 2,
       "Neurologic": 1,
+      "Professional practice": 1,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 1,
       "Renal": 1,
-      "Reproductive": 1,
-      "Professional practice": 1
+      "Reproductive": 1
     },
     "byTask": {
-      "pharmaceutical_therapeutics": 3,
-      "history_taking_physical_examination": 2,
-      "diagnostic_laboratory_studies": 4,
-      "most_likely_diagnosis": 4,
       "clinical_intervention": 2,
-      "health_maintenance_prevention": 3,
+      "diagnostic_laboratory_studies": 4,
       "foundational_scientific_concepts": 1,
+      "health_maintenance_prevention": 3,
+      "history_taking_physical_examination": 2,
+      "most_likely_diagnosis": 4,
+      "pharmaceutical_therapeutics": 3,
       "professional_practice": 1
     },
     "answerPositions": {
-      "A": 5,
-      "B": 5,
-      "C": 5,
-      "D": 5
+      "A": 6,
+      "B": 6,
+      "C": 4,
+      "D": 4
     }
   },
   "structuralChecks": {
@@ -66,20 +66,20 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
+    "correctAnswerCheckedForAll20": false,
+    "rationaleAndClinicalPearlCheckedForAll20": false,
+    "allThreeDistractorsCheckedForAll20": false,
+    "referencesMatchedToQuestionClaimsForAll20": false,
+    "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0150",
+    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication.",
     "topicSourceMetadataReconciled": true
   },
   "semanticDuplicateScreen": {
-    "method": "Compared scenarios, tested decisions, task, answer logic, and distractor structure against previous 150 questions; exact stem and within-batch checks performed.",
-    "result": "No duplicate or substantially similar item identified.",
-    "crossBatchComparedAgainst": 150
+    "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -93,20 +93,20 @@
       "Infectious diseases": 2,
       "Musculoskeletal": 2,
       "Neurologic": 1,
+      "Professional practice": 1,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 1,
       "Renal": 1,
-      "Reproductive": 1,
-      "Professional practice": 1
+      "Reproductive": 1
     },
     "batchTaskCounts": {
-      "pharmaceutical_therapeutics": 3,
-      "history_taking_physical_examination": 2,
-      "diagnostic_laboratory_studies": 4,
-      "most_likely_diagnosis": 4,
       "clinical_intervention": 2,
-      "health_maintenance_prevention": 3,
+      "diagnostic_laboratory_studies": 4,
       "foundational_scientific_concepts": 1,
+      "health_maintenance_prevention": 3,
+      "history_taking_physical_examination": 2,
+      "most_likely_diagnosis": 4,
+      "pharmaceutical_therapeutics": 3,
       "professional_practice": 1
     },
     "exam1RemainingDomainAllocation": {
@@ -172,16 +172,16 @@
     },
     {
       "id": "PANCE-0152",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Cardiovascular",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "The exertional pattern and diminished distal pulses support PAD rather than venous or neurogenic disease.",
+      "verificationSummary": "Orthopnea, paroxysmal nocturnal dyspnea, rapid weight gain, and peripheral edema suggest elevated filling pressures and systemic or pulmonary congestion. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "ACC/AHA",
-          "publicationDate": "2024",
-          "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013"
+          "organization": "American College of Cardiology/American Heart Association/Heart Failure Society of America",
+          "publicationDate": "2022",
+          "title": "Guideline for the Management of Heart Failure",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063"
         }
       ]
     },
@@ -202,16 +202,16 @@
     },
     {
       "id": "PANCE-0154",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Dermatologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Nocturnal pruritus, characteristic burrows, and affected contacts strongly indicate scabies.",
+      "verificationSummary": "Erythema multiforme is an acute immune-mediated eruption characterized by symmetric target lesions, often acrally distributed, and commonly triggered by herpes simplex infection. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "Centers for Disease Control and Prevention",
-          "publicationDate": "2023",
-          "title": "Clinical Care of Scabies",
-          "url": "https://www.cdc.gov/scabies/hcp/clinical-care/"
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2019",
+          "title": "Erythema Multiforme: Recognition and Management",
+          "url": "https://www.aafp.org/pubs/afp/issues/2019/0715/p82.html"
         }
       ]
     },
@@ -277,16 +277,16 @@
     },
     {
       "id": "PANCE-0159",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Genitourinary",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Gradual pain with epididymal tenderness and urethritis symptoms supports epididymitis.",
+      "verificationSummary": "Fever, systemic symptoms, flank pain or costovertebral-angle tenderness, and pyuria support acute pyelonephritis. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "Centers for Disease Control and Prevention",
-          "publicationDate": "2021; current online guideline",
-          "title": "Sexually Transmitted Infections Treatment Guidelines: Epididymitis",
-          "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2020",
+          "title": "Acute Pyelonephritis in Adults: Rapid Evidence Review",
+          "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html"
         }
       ]
     },
@@ -367,16 +367,16 @@
     },
     {
       "id": "PANCE-0165",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Neurologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Fluctuating fatigable weakness with ocular involvement and preserved pupils/sensation is characteristic of myasthenia.",
+      "verificationSummary": "A thunderclap headache reaching maximal intensity within seconds, especially with vomiting and meningismus, is concerning for subarachnoid hemorrhage. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "National Institute of Neurological Disorders and Stroke",
-          "publicationDate": "Current online resource",
-          "title": "Myasthenia Gravis",
-          "url": "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+          "organization": "American Heart Association/American Stroke Association",
+          "publicationDate": "2023",
+          "title": "Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436"
         }
       ]
     },
@@ -412,22 +412,16 @@
     },
     {
       "id": "PANCE-0168",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Renal",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "SGLT2 inhibition increases sodium delivery to the macula densa, restoring feedback and reducing intraglomerular pressure.",
+      "verificationSummary": "Filtered glucose is normally reabsorbed in the proximal tubule through sodium-glucose cotransporters. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "American Diabetes Association",
-          "publicationDate": "2026",
-          "title": "Standards of Care in Diabetes—2026: Cardiovascular Disease and Risk Management",
-          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S216/163933/10-Cardiovascular-Disease-and-Risk-Management"
-        },
-        {
-          "organization": "American Diabetes Association",
-          "publicationDate": "2026",
-          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
-          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+          "organization": "National Library of Medicine, NCBI Bookshelf",
+          "publicationDate": "2023",
+          "title": "Physiology, Renal Glucose Handling",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK545201/"
         }
       ]
     },
