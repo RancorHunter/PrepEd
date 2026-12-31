@@ -11,7 +11,8 @@
     "fourOptionsEach": true,
     "oneKeyedAnswerEach": true,
     "distractorExplanations": 60,
-    "rationalePearlReferenceEach": true
+    "rationalePearlReferenceEach": true,
+    "optionKeyMatchesCorrectAnswer": true
   },
   "answerDistribution": {
     "A": 5,
@@ -23,20 +24,65 @@
     "pediatric": 3,
     "surgical": 4,
     "exam2CumulativeAfterBatch": {
-      "pediatric": 30,
-      "surgical": 27
+      "pediatric": 40,
+      "surgical": 29
     },
     "targets": {
       "pediatric": "36–45/300",
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level item review against cited professional guidance, including guideline dates and clinical applicability. Not independently clinician-reviewed.",
+  "evidenceReview": "Author-level question construction and structural review completed. Claim-level source verification remains pending; all 20 are marked complete_draft. No independent clinician review has occurred.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared topic and clinical decision against reviewed recent batches 018–022 and recorded prior topic inventory; no direct duplicate clinical decision identified. No full-bank automated semantic scan.",
+  "duplicateReview": "Replacement topics were compared with known repeated-decision clusters and recent inventory. Full-bank semantic duplicate review remains outstanding.",
   "correctiveAudit": {
-    "duplicateRemediation": [
-      "PANCE-0475 replaced repeated primary-hyperparathyroidism decision with melanoma diagnosis item"
-    ]
-  }
+    "replacement": "All 20 items in Batch 023 were substantively replaced while preserving IDs PANCE-0461–PANCE-0480 and the 300-question inventory. The new set reduces the batch's prior concentration in intervention and pharmacotherapy and adds history/examination, diagnosis, foundational science, health maintenance, and professional practice.",
+    "taskDistribution": {
+      "foundational_scientific_concepts": 3,
+      "health_maintenance_prevention": 4,
+      "history_taking_physical_examination": 6,
+      "most_likely_diagnosis": 6,
+      "professional_practice": 1
+    },
+    "domainDistribution": {
+      "Cardiovascular": 1,
+      "Dermatologic": 1,
+      "Endocrine": 2,
+      "Eyes/Ears/Nose/Throat": 3,
+      "Gastrointestinal/Nutrition": 2,
+      "Hematologic": 1,
+      "Infectious Diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Professional Practice": 1,
+      "Psychiatry/Behavioral": 1,
+      "Pulmonary": 1,
+      "Renal": 2
+    },
+    "answerPositionsBalanced": true,
+    "sourceVerificationPending": true
+  },
+  "domainDistribution": {
+    "Cardiovascular": 1,
+    "Dermatologic": 1,
+    "Endocrine": 2,
+    "Eyes/Ears/Nose/Throat": 3,
+    "Gastrointestinal/Nutrition": 2,
+    "Hematologic": 1,
+    "Infectious Diseases": 2,
+    "Musculoskeletal": 2,
+    "Neurologic": 1,
+    "Professional Practice": 1,
+    "Psychiatry/Behavioral": 1,
+    "Pulmonary": 1,
+    "Renal": 2
+  },
+  "clinicalTaskDistribution": {
+    "foundational_scientific_concepts": 3,
+    "health_maintenance_prevention": 4,
+    "history_taking_physical_examination": 6,
+    "most_likely_diagnosis": 6,
+    "professional_practice": 1
+  },
+  "authoringStatus": "complete_draft"
 }
