@@ -125,6 +125,11 @@ The replacements retain the original 300-item inventory and all domain/task tota
 - `PANCE-0300`: updated the PA ethics reference to the AAPA 2024–2025 Guidelines for Ethical Conduct.
 - Completed date/access-date, organization, title, and URL metadata for `PANCE-0183`, `0184`, `0193`, `0209`, `0218`, `0220`, `0230`, `0248`, `0250`, `0269`, `0280`, `0289`, `0290`, `0291`, and `0297`.
 
+### Older-source currency decisions
+- `PANCE-0176`: retained the 2011-published IDSA uncomplicated-cystitis guideline because it remains active for its defined population; the 2025 IDSA update addresses complicated UTI and does not replace that scope.
+- `PANCE-0205`: NICE NG69 remains current after the 2024 exceptional surveillance decision not to update it; 2025 changes were minor link updates.
+- Other older references retained after currentness review include the Endocrine Society primary adrenal insufficiency and pheochromocytoma guidance, IDSA skin/soft-tissue infection guideline, ATA hypothyroidism guidance, AAP bronchiolitis and pediatric sinusitis guidance, AUA cryptorchidism guidance, AASM OSA diagnostic testing guideline, ATA thyroid-nodule guidance, and AAO-HNS BPPV/OME guidelines. Their age alone was not treated as proof of supersession.
+
 ## Conclusion and limitations
 
 Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 25 replacement operations (affecting 24 unique question IDs) preserved the exact domain and clinical-task allocations.
