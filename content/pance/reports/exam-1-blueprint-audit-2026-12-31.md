@@ -54,7 +54,7 @@
 
 ## Overlay checks
 
-- Pediatric flag: 41/300 (13.67%).
+- Pediatric flag: 40/300 (13.33%).
 - Surgical flag: 26/300 (8.67%).
 - The pediatric overlay count is within the 12–15% planning range used for this bank.
 - The surgical overlay count is within the 8–10% planning range used for this bank.
@@ -65,9 +65,36 @@
 - A detailed structural check identified 13 Exam 1 answer keys in Batch 011 that pointed to distractors while the option-level explanations identified a different correct option. The answer keys were corrected for `PANCE-0232`, `0233`, `0234`, `0236`, `0237`, `0238`, `0241`, `0242`, `0245`, `0246`, `0248`, `0249`, and `0250`. A subsequent structural recheck passed for all 300 questions: four options, valid answer key, three distractor explanations, at least one reference, substantive clinical pearl, and authoring/review status fields.
 - The pediatric flag/population consistency check also found four adolescent records using the population value `Pediatric/adolescent`: `PANCE-0227`, `PANCE-0229`, `PANCE-0239`, and `PANCE-0248`. These remain pediatric-overlay items and were not changed.
 
+## Duplicate-screen corrections — 2026-12-31
+
+A lexical similarity triage across all 300 question stems and subcategories identified high-overlap pairs. This was used to prioritize manual review; lexical similarity alone was not treated as proof of duplication. Twenty repeated or substantially similar tested decisions were replaced while preserving each question ID, domain, clinical-task category, and overlay flags:
+
+- `PANCE-0070`: replaced a second informed-refusal/capacity item with professional boundaries and patient gifts.
+- `PANCE-0152`: replaced a repeated PAD claudication history with focused heart-failure symptom history.
+- `PANCE-0154`: replaced a second scabies diagnosis with erythema multiforme.
+- `PANCE-0159`: replaced a second epididymitis decision with acute pyelonephritis diagnosis.
+- `PANCE-0165`: replaced a second myasthenia gravis diagnosis with subarachnoid hemorrhage recognition.
+- `PANCE-0168`: replaced repeated SGLT2 renal-hemodynamics physiology with proximal tubular glucose transport.
+- `PANCE-0182`: replaced a second COPD-exacerbation medication question with acute severe asthma treatment.
+- `PANCE-0213`: replaced a second primary-hyperparathyroidism laboratory diagnosis with pheochromocytoma biochemical testing.
+- `PANCE-0215`: replaced a second acute angle-closure glaucoma diagnosis with bacterial keratitis.
+- `PANCE-0219`: replaced a second Ottawa Ankle Rules item with ACL-injury history.
+- `PANCE-0227`: replaced a second adolescent ovarian-torsion management question with placenta-previa hemorrhage intervention; pediatric and surgical flags were preserved.
+- `PANCE-0228`: replaced a second pediatric poststreptococcal glomerulonephritis diagnosis with hemolytic uremic syndrome; pediatric flag preserved.
+- `PANCE-0233`: replaced a second melanoma biopsy question with necrotizing soft-tissue infection red-flag history; surgical flag preserved.
+- `PANCE-0238`: replaced a second colorectal screening question with the recommendation against pancreatic cancer screening in average-risk asymptomatic adults.
+- `PANCE-0242`: replaced a second rotator-cuff examination item with rheumatoid arthritis history.
+- `PANCE-0243`: replaced a second BPPV diagnosis with normal-pressure hydrocephalus.
+- `PANCE-0245`: replaced a second lung-cancer screening eligibility question with pneumococcal vaccination in COPD.
+- `PANCE-0255`: replaced a second sudden sensorineural hearing-loss item with epistaxis history.
+- `PANCE-0256`: replaced a second acute pancreatitis diagnosis with acute diverticulitis.
+- `PANCE-0270`: replaced a second medication-error disclosure question with HIPAA confidentiality and family-record requests.
+
+The replacements retain the original 300-item inventory and all domain/task totals. Twenty replacement items are marked `complete_draft` pending claim-level source verification; none is represented as independently clinician-reviewed. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
+
 ## Conclusion and limitations
 
-Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated.
+Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 20 duplicate corrections preserved the exact domain and clinical-task allocations.
 
-The 13 answer-key corrections were checked against the question stems, options, and supplied clinical rationale; they have not undergone independent clinician review. This is a distribution and structural audit, not a full clinical-content verification. It does not establish that every question's domain/task classification is semantically correct, that every clinical claim and reference has been independently checked against current evidence, or that the bank has received independent clinician review. Those checks remain separate acceptance requirements before release.
+The 13 answer-key corrections were checked against the question stems, options, and supplied clinical rationale; they have not undergone independent clinician review. This is a distribution, structural, and targeted duplicate-correction audit, not a completed clinical-content verification. The 20 replacement items remain `complete_draft` pending source-by-source verification. Remaining high-overlap clusters require manual semantic adjudication, and every clinical claim/reference still requires current-evidence review. No item has received independent clinician review. Those checks remain separate acceptance requirements before release.
 
