@@ -64,6 +64,10 @@
 - Reproductive: 1
 - Professional practice: 1
 
+## Correct-answer position balance
+
+A=5, B=5, C=5, D=5.
+
 ## Task distribution
 
 - history_taking_physical_examination: 3
