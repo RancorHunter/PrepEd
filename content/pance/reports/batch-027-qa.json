@@ -1,0 +1,40 @@
+{
+  "batch": 27,
+  "idRange": [
+    "PANCE-0541",
+    "PANCE-0560"
+  ],
+  "exam": 2,
+  "structural": {
+    "validJson": true,
+    "exactly20Questions": true,
+    "sequentialUniqueIds": true,
+    "fourPlausibleOptionsEach": true,
+    "oneKeyedAnswerEach": true,
+    "optionKeyMatchesCorrectAnswer": true,
+    "individualizedDistractorExplanations": 60,
+    "rationalePearlAndReferenceEach": true
+  },
+  "answerDistribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "overlays": {
+    "pediatric": 0,
+    "surgical": 0,
+    "exam2CumulativeAfterBatch027": {
+      "pediatric": 39,
+      "surgical": 30
+    },
+    "targets": {
+      "pediatric": "36–45/300",
+      "surgical": "24–30/300"
+    }
+  },
+  "evidenceReview": "Author-level review of clinical applicability, keyed answer, rationale, each displayed distractor, clinical pearl, and topic-matched professional guidance. Not independently clinician-reviewed.",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "duplicateReview": "Compared topics and clinical decisions against the reviewed recent batch inventory (Batches 023–026) and identified no direct repeat. Full-bank semantic duplicate screening remains outstanding.",
+  "limitations": "Some referenced guidance predates 2025; retain for stable recommendations but recheck currency and updates during final evidence audit."
+}
