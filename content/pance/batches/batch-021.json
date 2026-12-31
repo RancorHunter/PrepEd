@@ -387,37 +387,37 @@
   {
     "id": "PANCE-0432",
     "domain": "Endocrine",
-    "subcategory": "Hypercalcemia of malignancy—initial treatment",
-    "clinicalTask": "clinical_intervention",
+    "subcategory": "Parathyroid hormone physiology—renal and skeletal effects",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with metastatic cancer has calcium 14.2 mg/dL, confusion, and volume depletion. Initial treatment?",
+    "stem": "A patient develops hypocalcemia and an appropriate increase in parathyroid hormone secretion. Which combination of physiologic effects is expected?",
     "options": {
-      "A": "Oral calcium and vitamin D",
-      "B": "Thiazide diuretic",
-      "C": "Fluid restriction",
-      "D": "IV isotonic saline with prompt antiresorptive therapy; consider calcitonin for rapid temporary reduction"
+      "A": "Increased renal calcium reabsorption, increased phosphate excretion, and stimulation of calcitriol production",
+      "B": "Decreased renal calcium reabsorption and decreased calcitriol production",
+      "C": "Increased renal phosphate reabsorption and suppression of osteoclast activity",
+      "D": "Inhibition of intestinal calcium absorption and increased urinary calcium loss"
     },
-    "correctAnswer": "D",
-    "rationale": "Treat severe symptomatic hypercalcemia with IV volume repletion and antiresorptive therapy; calcitonin is a short-term bridge.",
+    "correctAnswer": "A",
+    "rationale": "Parathyroid hormone raises serum calcium by increasing renal calcium reabsorption, increasing renal phosphate excretion, stimulating renal 1-alpha-hydroxylase to increase calcitriol, and indirectly increasing bone resorption through osteoblast-lineage signaling to osteoclasts.",
     "distractorRationales": {
-      "A": "A: Calcium and vitamin D would worsen hypercalcemia.",
-      "B": "B: Thiazides reduce urinary calcium excretion and can worsen hypercalcemia.",
-      "C": "C: Fluid restriction worsens volume depletion and decreases renal calcium clearance."
+      "B": "PTH increases renal calcium reabsorption and stimulates calcitriol synthesis rather than suppressing either process.",
+      "C": "PTH promotes phosphate excretion and indirectly increases bone resorption rather than suppressing it.",
+      "D": "Calcitriol increases intestinal calcium absorption, and PTH conserves rather than increases urinary calcium."
     },
-    "clinicalPearl": "Severe symptomatic hypercalcemia requires prompt isotonic IV fluids and antiresorptive therapy; calcitonin can provide a rapid but temporary reduction while definitive therapy takes effect.",
+    "clinicalPearl": "PTH increases serum calcium while lowering serum phosphate through renal phosphate wasting and increased calcitriol synthesis.",
     "references": [
       {
-        "organization": "Endocrine Society",
-        "publicationDate": "2022",
-        "title": "Hypercalcemia of Malignancy",
-        "url": "https://academic.oup.com/jcem/article/107/3/805/638553"
+        "organization": "NCBI Bookshelf",
+        "publicationDate": "2024",
+        "title": "Physiology, Parathyroid Hormone",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK538340/"
       }
     ],
     "pediatric": false,
+    "surgical": false,
     "authoringStatus": "evidence_based_verified",
-    "clinicalReviewStatus": "not_independently_reviewed",
-    "surgical": false
+    "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0433",
@@ -457,37 +457,37 @@
   {
     "id": "PANCE-0434",
     "domain": "Eyes/Ears/Nose/Throat",
-    "subcategory": "Acute angle-closure glaucoma—emergency treatment",
-    "clinicalTask": "clinical_intervention",
+    "subcategory": "Vestibular neuritis—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 62-year-old has severe unilateral eye pain, halos, nausea, a fixed mid-dilated pupil, and markedly elevated intraocular pressure. Next step?",
+    "stem": "A 43-year-old develops continuous severe vertigo over several hours after a recent viral upper respiratory illness. The vertigo persists for 2 days and is worsened by head movement. There is unidirectional horizontal nystagmus, no hearing loss, and no focal neurologic deficit. Which diagnosis is most likely?",
     "options": {
-      "A": "Urgent pressure-lowering medication and emergent ophthalmology for definitive laser treatment",
-      "B": "Topical antibiotic drops and routine follow-up",
-      "C": "Patch the eye and reassess tomorrow",
-      "D": "Start topical corticosteroid alone"
+      "A": "Benign paroxysmal positional vertigo",
+      "B": "Ménière disease",
+      "C": "Vestibular neuritis",
+      "D": "Acute angle-closure glaucoma"
     },
-    "correctAnswer": "A",
-    "rationale": "Acute angle-closure glaucoma is an emergency: lower pressure now and arrange definitive urgent treatment.",
+    "correctAnswer": "C",
+    "rationale": "Vestibular neuritis causes acute sustained vertigo lasting days, often following a viral illness, without cochlear symptoms such as hearing loss. A focused neurologic and vestibular examination is essential to assess for central causes; a normal examination does not by itself exclude posterior circulation stroke when red flags are present.",
     "distractorRationales": {
-      "B": "B: Antibiotics do not treat elevated pressure or pupillary block.",
-      "C": "C: Delay risks permanent optic nerve injury and vision loss.",
-      "D": "D: Steroid monotherapy does not relieve pupillary block or rapidly lower pressure."
+      "A": "BPPV causes brief, position-triggered episodes lasting seconds, not continuous vertigo for days.",
+      "B": "Ménière disease causes episodic vertigo with fluctuating sensorineural hearing loss, tinnitus, and aural fullness.",
+      "D": "Acute angle-closure glaucoma causes painful red eye, visual halos, and elevated intraocular pressure rather than isolated sustained vestibular symptoms."
     },
-    "clinicalPearl": "Acute angle-closure glaucoma threatens vision; rapidly lower intraocular pressure and obtain emergent ophthalmology care.",
+    "clinicalPearl": "Continuous acute vestibular syndrome without hearing loss can suggest vestibular neuritis, but central causes must be assessed carefully.",
     "references": [
       {
-        "organization": "AAO",
-        "publicationDate": "2024",
-        "title": "Primary Angle-Closure Disease PPP",
-        "url": "https://www.aao.org/education/preferred-practice-pattern/primary-angle-closure-disease-ppp"
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery",
+        "publicationDate": "2020",
+        "title": "Clinical Practice Guideline: Ménière’s Disease",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/menieres-disease/"
       }
     ],
     "pediatric": false,
+    "surgical": false,
     "authoringStatus": "evidence_based_verified",
-    "clinicalReviewStatus": "not_independently_reviewed",
-    "surgical": false
+    "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0435",
