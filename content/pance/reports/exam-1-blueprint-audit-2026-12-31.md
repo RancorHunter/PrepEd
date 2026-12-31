@@ -109,6 +109,12 @@ The replacements retain the original 300-item inventory and all domain/task tota
 - `PANCE-0270`: updated to HHS OCR guidance on family disclosures; the stem now explicitly states the patient has refused disclosure.
 - These corrections improve source specificity and support the tested claims. The affected replacement items are marked `evidence_based_verified` after author-level claim, answer-key, rationale, distractor, source matching, and source-currency review; they remain `not_independently_reviewed`.
 
+### Additional reference-quality corrections
+- Completed organization, date/access-date, title, and URL metadata for references on `PANCE-0023`, `0046`, `0047`, `0093`, `0113`, `0120`, `0122`, `0133`, `0142`, and `0149`.
+- `PANCE-0090`: added HHS HIPAA guidance permitting limited disclosure to persons able to prevent a serious and imminent threat, alongside professional confidentiality ethics.
+- `PANCE-0110`: corrected the medical-error disclosure citation to AMA Code of Medical Ethics Opinion 8.6, *Promoting Patient Safety*.
+- `PANCE-0150`: replaced a generic elder-abuse page with AAFP 2022 clinician guidance and HHS 2024 reporting guidance; state-specific mandatory-reporting requirements remain explicit.
+
 ## Conclusion and limitations
 
 Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 25 replacement operations (affecting 24 unique question IDs) preserved the exact domain and clinical-task allocations.
