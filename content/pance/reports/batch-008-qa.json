@@ -1,6 +1,6 @@
 {
   "batch": 8,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-008.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0171",
     "PANCE-0190"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 19,
+    "pendingEvidenceVerification": 1,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -24,33 +24,33 @@
       "Dermatologic": 1,
       "Endocrine": 1,
       "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 1,
       "Genitourinary": 1,
       "Hematologic": 1,
       "Infectious diseases": 1,
       "Musculoskeletal": 2,
       "Neurologic": 1,
+      "Professional practice": 1,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 2,
       "Renal": 1,
-      "Reproductive": 2,
-      "Professional practice": 1,
-      "GI/nutrition": 1
+      "Reproductive": 2
     },
     "byTask": {
-      "pharmaceutical_therapeutics": 6,
-      "foundational_scientific_concepts": 2,
-      "most_likely_diagnosis": 6,
+      "clinical_intervention": 1,
       "diagnostic_laboratory_studies": 2,
-      "history_taking_physical_examination": 1,
+      "foundational_scientific_concepts": 2,
       "health_maintenance_prevention": 1,
-      "professional_practice": 1,
-      "clinical_intervention": 1
+      "history_taking_physical_examination": 1,
+      "most_likely_diagnosis": 6,
+      "pharmaceutical_therapeutics": 6,
+      "professional_practice": 1
     },
     "answerPositions": {
       "A": 5,
-      "B": 5,
+      "B": 6,
       "C": 5,
-      "D": 5
+      "D": 4
     }
   },
   "structuralChecks": {
@@ -66,21 +66,19 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
+    "correctAnswerCheckedForAll20": false,
+    "rationaleAndClinicalPearlCheckedForAll20": false,
+    "allThreeDistractorsCheckedForAll20": false,
+    "referencesMatchedToQuestionClaimsForAll20": false,
+    "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "PASS; similarity screen against 170 prior questions; all high-overlap items replaced and rechecked."
+    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication."
   },
   "semanticDuplicateScreen": {
-    "method": "Normalized stem and subcategory token-overlap similarity against all 170 prior questions; high-overlap items replaced and the full bank comparison rerun.",
-    "result": "No exact duplicate or high-overlap near-duplicate remains at the 0.48 review threshold.",
-    "crossBatchComparedAgainst": 170,
-    "maximumSimilarity": 0.469,
-    "reviewThreshold": 0.48
+    "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -88,27 +86,27 @@
       "Dermatologic": 1,
       "Endocrine": 1,
       "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 1,
       "Genitourinary": 1,
       "Hematologic": 1,
       "Infectious diseases": 1,
       "Musculoskeletal": 2,
       "Neurologic": 1,
+      "Professional practice": 1,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 2,
       "Renal": 1,
-      "Reproductive": 2,
-      "Professional practice": 1,
-      "GI/nutrition": 1
+      "Reproductive": 2
     },
     "batchTaskCounts": {
-      "pharmaceutical_therapeutics": 6,
-      "foundational_scientific_concepts": 2,
-      "most_likely_diagnosis": 6,
+      "clinical_intervention": 1,
       "diagnostic_laboratory_studies": 2,
-      "history_taking_physical_examination": 1,
+      "foundational_scientific_concepts": 2,
       "health_maintenance_prevention": 1,
-      "professional_practice": 1,
-      "clinical_intervention": 1
+      "history_taking_physical_examination": 1,
+      "most_likely_diagnosis": 6,
+      "pharmaceutical_therapeutics": 6,
+      "professional_practice": 1
     },
     "exam1RemainingDomainAllocation": {
       "Cardiovascular": 9,
@@ -317,16 +315,16 @@
     },
     {
       "id": "PANCE-0182",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Pulmonary",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "Acute COPD exacerbations are initially treated with short-acting bronchodilators; systemic corticosteroids are used for appropriate exacerbations as a short course.",
+      "verificationSummary": "A severe acute asthma exacerbation requires prompt inhaled SABA, often repeated or continuous, with inhaled ipratropium added for severe attacks and systemic corticosteroids given early. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "GOLD",
+          "organization": "Global Initiative for Asthma",
           "publicationDate": "2026",
-          "title": "Global Strategy for COPD",
-          "url": "https://goldcopd.org/2026-gold-report/"
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
         }
       ]
     },
