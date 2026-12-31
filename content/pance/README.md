@@ -53,7 +53,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Current inventory (2026-12-30)
 
-- **Cumulative inventory:** 460/460 evidence-based questions across twenty-two batches. Exam 1 is complete; Exam 2 has 160/300 questions.
+- **Cumulative inventory:** 480/480 evidence-based questions across twenty-three batches. Exam 1 is complete; Exam 2 has 180/300 questions.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 006 references:** 20/20 questions have topic-matched sources.
 - **Batch 006 duplicate screen:** no within-batch or cross-prior-130 duplicates/near-duplicates.
@@ -233,4 +233,13 @@ A post-commit audit found that the original 60 distractor explanations used a re
 - Exam 2 cumulative pediatric overlay: 27/300; surgical overlay: 23/300. Both remain below target; prioritize pediatric and surgical cases in upcoming batches.
 - Distractor explanations: 60/60 individualized; answer positions A=5, B=5, C=5, D=5.
 - QA: `content/pance/reports/batch-022-qa.json`; evidence audit: `content/pance/reports/batch-022-evidence-audit-2026-12-31.md`.
+- Independent clinician review and full-bank automated semantic duplicate scan have not occurred.
+
+
+### Exam 2 — Batch 023
+
+- Batch 023 contains 20/20 evidence-based questions, IDs `PANCE-0461`–`PANCE-0480`.
+- Exam 2 cumulative pediatric overlay: 30/300 (10.0%); surgical overlay: 27/300 (9.0%). Surgical coverage is within target; pediatric coverage remains below target and must be prioritized in the remaining 120 questions.
+- Distractor explanations: 60/60 individualized; answer positions A=5, B=5, C=5, D=5.
+- QA: `content/pance/reports/batch-023-qa.json`; evidence audit: `content/pance/reports/batch-023-evidence-audit-2026-12-31.md`.
 - Independent clinician review and full-bank automated semantic duplicate scan have not occurred.
