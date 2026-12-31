@@ -1,0 +1,425 @@
+{
+  "batch": 11,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-011.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0231",
+    "PANCE-0250"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 3,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 2,
+      "GI/nutrition": 1,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 1,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 2
+    },
+    "byTask": {
+      "health_maintenance_prevention": 5,
+      "history_taking_physical_examination": 7,
+      "pharmaceutical_therapeutics": 1,
+      "diagnostic_laboratory_studies": 1,
+      "clinical_intervention": 1,
+      "most_likely_diagnosis": 2,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 2
+    },
+    "answerPositions": {
+      "A": 20,
+      "B": 0,
+      "C": 0,
+      "D": 0
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Manual comparison against prior 230 questions by scenario, tested decision, task, and answer logic; no exact or substantially similar tested decision identified. No numeric lexical or embedding score generated."
+  },
+  "semanticDuplicateScreen": {
+    "method": "Manual comparison of scenarios, tested decisions, clinical tasks, and answer logic against all 230 previous items and within batch.",
+    "result": "No exact duplicate or substantially similar tested decision identified. Not a mathematical guarantee of semantic uniqueness.",
+    "crossBatchComparedAgainst": 230
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 2,
+      "GI/nutrition": 1,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 1,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 2
+    },
+    "batchTaskCounts": {
+      "health_maintenance_prevention": 5,
+      "history_taking_physical_examination": 7,
+      "pharmaceutical_therapeutics": 1,
+      "diagnostic_laboratory_studies": 1,
+      "clinical_intervention": 1,
+      "most_likely_diagnosis": 2,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 2
+    },
+    "exam1CumulativePediatric": 27,
+    "exam1RemainingPediatricRange": [
+      9,
+      18
+    ],
+    "exam1CumulativeSurgical": 24,
+    "exam1RemainingSurgicalRange": [
+      0,
+      6
+    ],
+    "exam1RemainingQuestionCount": 50
+  },
+  "items": [
+    {
+      "id": "PANCE-0231",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "The 2026 multisociety guideline recommends measuring Lp(a) in all adults at least once. Lp(a) is largely genetically determined and can identify inherited residual ASCVD risk not captured by a standard lipid panel.",
+      "sources": [
+        {
+          "organization": "ACC/AHA multisociety",
+          "publicationDate": "2026",
+          "title": "2026 Guideline on the Primary Prevention of Cardiovascular Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001498"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0232",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "The postural trigger and relief with sitting suggest orthostatic hypotension. Supine-to-standing blood pressure and heart-rate measurements directly assess the hemodynamic response; medication review and volume assessment help identify causes.",
+      "sources": [
+        {
+          "organization": "American Heart Association",
+          "publicationDate": "2024",
+          "title": "Orthostatic Hypotension in Adults With Hypertension: A Scientific Statement",
+          "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000236"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0233",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "A changing lesion with ABCDE warning features requires histopathologic evaluation. Complete excisional biopsy with narrow margins, when feasible, preserves assessment of Breslow thickness and other prognostic features.",
+      "sources": [
+        {
+          "organization": "ESMO",
+          "publicationDate": "2024",
+          "title": "Cutaneous Melanoma: ESMO Clinical Practice Guideline",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618628/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0234",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Food, calcium, and iron reduce levothyroxine absorption. Consistent administration on an empty stomach, typically 30–60 minutes before breakfast, and separating calcium or iron by about 4 hours can improve absorption and stabilize TSH.",
+      "sources": [
+        {
+          "organization": "American Thyroid Association",
+          "publicationDate": "2014; current guideline",
+          "title": "Guidelines for the Treatment of Hypothyroidism",
+          "url": "https://www.liebertpub.com/doi/10.1089/thy.2014.0028"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0235",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "The 2023 ESE guideline recommends a 1-mg overnight dexamethasone suppression test for most incidentalomas. For lesions not typical of benign lipid-rich adenomas, biochemical testing for pheochromocytoma is appropriate. Aldosterone-renin ratio is indicated with hypertension or unexplained hypokalemia.",
+      "sources": [
+        {
+          "organization": "European Society of Endocrinology",
+          "publicationDate": "2023",
+          "title": "Clinical Practice Guidelines on Adrenal Incidentalomas",
+          "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0236",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Initial treatment is sitting upright, leaning forward, and applying continuous compression to the soft cartilaginous portion of the nose. Pinching the bony bridge is ineffective; pressure should be sustained without repeated interruption.",
+      "sources": [
+        {
+          "organization": "AAO-HNSF",
+          "publicationDate": "2020",
+          "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/nosebleed-epistaxis/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0237",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "In children, acute bacterial sinusitis can be diagnosed clinically when nasal discharge of any quality, daytime cough, or both persist for more than 10 days without improvement. Other patterns include worsening after initial improvement or severe onset with high fever and purulent discharge.",
+      "sources": [
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2013; reaffirmed/current criteria",
+          "title": "Acute Bacterial Sinusitis in Children Aged 1 to 18 Years",
+          "url": "https://publications.aap.org/pediatrics/article/132/1/e262/31488/Clinical-Practice-Guideline-for-the-Diagnosis-and"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0238",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "USPSTF recommends screening average-risk asymptomatic adults from age 45 through 75. Acceptable strategies include annual FIT and colonoscopy every 10 years after a normal examination; intervals depend on the chosen test and findings.",
+      "sources": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2021; current recommendation",
+          "title": "Colorectal Cancer: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0239",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Sudden severe scrotal pain, a high-riding or transverse testis, and absent cremasteric reflex strongly suggest torsion. Salvage is time-dependent; immediate surgical evaluation is indicated and imaging must not delay treatment when suspicion is high.",
+      "sources": [
+        {
+          "organization": "American Urological Association",
+          "publicationDate": "Current online",
+          "title": "Medical Student Curriculum: Acute Scrotum",
+          "url": "https://www.auanet.org/education/auauniversity/medical-student-education/medical-student-curriculum/acute-scrotum"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0240",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Low ferritin and serum iron with increased TIBC and RDW are characteristic of iron-deficiency anemia. The source of iron deficiency should also be identified, considering menstrual and gastrointestinal blood loss and dietary factors.",
+      "sources": [
+        {
+          "organization": "American Gastroenterological Association",
+          "publicationDate": "2020",
+          "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
+          "url": "https://www.gastrojournal.org/article/S0016-5085(20)34847-2/fulltext"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0241",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "PrEP is appropriate for people who may be exposed to HIV and want additional prevention. HIV infection must be excluded before initiation, with regimen-specific baseline evaluation and periodic HIV testing during use; renal function and hepatitis B status are assessed when relevant.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2025; current online guidance",
+          "title": "Clinical Guidance for PrEP",
+          "url": "https://www.cdc.gov/hivnexus/hcp/prep/index.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0242",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Pain with overhead activity, relatively preserved passive range of motion, and weakness with resisted abduction or external rotation support rotator cuff pathology. The supraspinatus is commonly involved.",
+      "sources": [
+        {
+          "organization": "AAOS",
+          "publicationDate": "2025",
+          "title": "Management of Rotator Cuff Injuries: Clinical Practice Guideline",
+          "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/rotator-cuff-injuries/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0243",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Brief position-triggered episodes with transient torsional upbeating nystagmus on Dix-Hallpike are typical of posterior-canal BPPV.",
+      "sources": [
+        {
+          "organization": "AAO-HNSF",
+          "publicationDate": "2017; current guideline",
+          "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0244",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "GAD involves excessive, difficult-to-control worry about multiple domains occurring more days than not for at least 6 months, with associated symptoms such as restlessness, fatigue, impaired concentration, irritability, muscle tension, or sleep disturbance.",
+      "sources": [
+        {
+          "organization": "NIMH",
+          "publicationDate": "Current online",
+          "title": "Generalized Anxiety Disorder: What You Need to Know",
+          "url": "https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0245",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "USPSTF recommends annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years, provided they are candidates for and willing to undergo curative treatment.",
+      "sources": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2021; current recommendation",
+          "title": "Lung Cancer: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0246",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "A focused sleep history should assess witnessed apneas, daytime symptoms, comorbidities, and safety consequences such as drowsy driving. Questionnaires stratify risk but do not establish diagnosis; polysomnography or appropriate home sleep apnea testing is required.",
+      "sources": [
+        {
+          "organization": "AASM",
+          "publicationDate": "2017; current guideline",
+          "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+          "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.6506"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0247",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "Diabetic kidney disease involves metabolic and hemodynamic injury. Increased intraglomerular pressure and hyperfiltration stress the glomerular capillary wall and podocytes, promoting albuminuria and progressive glomerulosclerosis. Therapies that reduce intraglomerular pressure can slow progression.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0248",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "People who initiate HPV vaccination at age 15 or older should receive a 3-dose series. An interrupted series does not need to be restarted; administer remaining doses using recommended minimum intervals.",
+      "sources": [
+        {
+          "organization": "CDC/ACIP",
+          "publicationDate": "Current online",
+          "title": "HPV Vaccine Recommendations",
+          "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0249",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "Capacity is decision-specific and time-specific. Assess the patient's ability to communicate a choice, understand relevant information, appreciate how it applies personally, and reason about options. Refusal alone does not establish incapacity; orientation alone does not establish capacity.",
+      "sources": [
+        {
+          "organization": "AMA Code of Medical Ethics",
+          "publicationDate": "Current online",
+          "title": "Decisions for Adult Patients Who Lack Capacity",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/decisions-adult-patients-who-lack-capacity"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0250",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "Informed consent is a communication process, not merely a signature. The patient should understand the intervention, material risks and benefits, reasonable alternatives including no treatment, and decide voluntarily after questions are addressed.",
+      "sources": [
+        {
+          "organization": "AMA Code of Medical Ethics",
+          "publicationDate": "Current online",
+          "title": "Informed Consent",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        }
+      ]
+    }
+  ]
+}

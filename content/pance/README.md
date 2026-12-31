@@ -42,10 +42,11 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 008:** 20/20 evidence-verified, IDs `PANCE-0171`–`PANCE-0190`.
 - **Batch 009:** 20/20 evidence-verified, IDs `PANCE-0191`–`PANCE-0210`.
 - **Batch 010:** 20/20 evidence-verified, IDs `PANCE-0211`–`PANCE-0230`.
+- **Batch 011:** 20/20 evidence-verified, IDs `PANCE-0231`–`PANCE-0250`.
 
 ## Current inventory (2026-12-30)
 
-- **Cumulative inventory:** 230/230 evidence-verified across ten batches.
+- **Cumulative inventory:** 250/250 evidence-verified across eleven batches.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 006 references:** 20/20 questions have topic-matched sources.
 - **Batch 006 duplicate screen:** no within-batch or cross-prior-130 duplicates/near-duplicates.
@@ -77,11 +78,17 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 ### Exam 1 remaining allocation after Batch 010
 
-**70 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-010-qa.json`.
+**50 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-011-qa.json`. The reconciled category allocations are maintained in `content/pance/reports/batch-010-qa.json`.
 
-- Pediatric overlay: 24 completed; 12–21 more needed to finish within the 12–15% target.
-- Surgical overlay: 22 completed; 2–8 more needed to finish within the 8–10% target.
+- Pediatric overlay: 27 completed; 9–18 more needed to finish within the 12–15% target.
+- Surgical overlay: 24 completed; 0–6 more needed to finish within the 8–10% target.
 
+- **Batch 011 distractor explanations:** 60/60 individualized.
+- **Batch 011 references:** 20/20 questions have topic-matched sources.
+- **Batch 011 duplicate review:** manual comparison against all 230 prior questions; no exact or substantially similar tested decision identified; no numeric similarity score generated.
+- **Batch 011 overlays:** 3 pediatric and 2 surgical items.
+- **Batch 011 QA register:** `content/pance/reports/batch-011-qa.json`.
+- **Batch 011 evidence report:** `content/pance/reports/batch-011-evidence-audit-2026-12-30.md`.
 - **Batch 010 distractor explanations:** 60/60 individualized.
 - **Batch 010 references:** 20/20 questions have topic-matched sources.
 - **Batch 010 duplicate review:** manual scenario/decision comparison against prior 210 questions; no numeric similarity scan run.
