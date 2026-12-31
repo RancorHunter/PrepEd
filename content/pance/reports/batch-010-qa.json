@@ -1,6 +1,6 @@
 {
   "batch": 10,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-010.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0211",
     "PANCE-0230"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 15,
+    "pendingEvidenceVerification": 5,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -27,25 +27,25 @@
       "Hematologic": 1,
       "Musculoskeletal": 2,
       "Neurologic": 2,
+      "Professional practice": 2,
       "Psychiatry/behavioral": 2,
       "Pulmonary": 2,
-      "Reproductive": 1,
       "Renal": 1,
-      "Professional practice": 2
+      "Reproductive": 1
     },
     "byTask": {
-      "history_taking_physical_examination": 3,
       "clinical_intervention": 5,
       "diagnostic_laboratory_studies": 1,
       "foundational_scientific_concepts": 2,
+      "history_taking_physical_examination": 3,
       "most_likely_diagnosis": 5,
       "pharmaceutical_therapeutics": 2,
       "professional_practice": 2
     },
     "answerPositions": {
-      "A": 5,
-      "B": 5,
-      "C": 5,
+      "A": 4,
+      "B": 7,
+      "C": 4,
       "D": 5
     }
   },
@@ -62,19 +62,19 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
+    "correctAnswerCheckedForAll20": false,
+    "rationaleAndClinicalPearlCheckedForAll20": false,
+    "allThreeDistractorsCheckedForAll20": false,
+    "referencesMatchedToQuestionClaimsForAll20": false,
+    "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual topic and tested-decision comparison against all 210 questions in batches 001–009; no exact or substantially similar tested decision identified."
+    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication."
   },
   "semanticDuplicateScreen": {
-    "method": "Manual review of all 20 scenarios and tested decisions against prior batch inventory (210 items) and within-batch. Checked diagnosis/decision, presentation, task, and answer logic; no numeric lexical or embedding score generated.",
-    "result": "No exact duplicate or substantially similar tested decision identified in the manual review. This is not a mathematical guarantee of semantic uniqueness.",
-    "crossBatchComparedAgainst": 210
+    "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -85,17 +85,17 @@
       "Hematologic": 1,
       "Musculoskeletal": 2,
       "Neurologic": 2,
+      "Professional practice": 2,
       "Psychiatry/behavioral": 2,
       "Pulmonary": 2,
-      "Reproductive": 1,
       "Renal": 1,
-      "Professional practice": 2
+      "Reproductive": 1
     },
     "batchTaskCounts": {
-      "history_taking_physical_examination": 3,
       "clinical_intervention": 5,
       "diagnostic_laboratory_studies": 1,
       "foundational_scientific_concepts": 2,
+      "history_taking_physical_examination": 3,
       "most_likely_diagnosis": 5,
       "pharmaceutical_therapeutics": 2,
       "professional_practice": 2
@@ -172,16 +172,16 @@
     },
     {
       "id": "PANCE-0213",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Endocrine",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "Hypercalcemic primary hyperparathyroidism is diagnosed by elevated albumin-adjusted serum calcium with elevated or inappropriately normal intact PTH on at least two occasions separated by at least 2 weeks. Secondary hyperparathyroidism generally occurs with normal or low calcium, while malignancy-associated hypercalcemia typically suppresses PTH.",
+      "verificationSummary": "Plasma free metanephrines or 24-hour urinary fractionated metanephrines are recommended initial biochemical tests for suspected pheochromocytoma or paraganglioma. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "Fifth International Workshop",
-          "publicationDate": "2022",
-          "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop",
-          "url": "https://asbmr.onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677"
+          "organization": "Endocrine Society",
+          "publicationDate": "2014",
+          "title": "Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline",
+          "url": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
         }
       ]
     },
@@ -202,16 +202,16 @@
     },
     {
       "id": "PANCE-0215",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Acute angle closure causes a rapid rise in intraocular pressure, producing severe ocular pain, blurred vision or halos, headache, nausea, conjunctival congestion, corneal edema, and a mid-dilated poorly reactive pupil. It is an ophthalmic emergency because untreated pressure elevation can cause permanent visual loss.",
+      "verificationSummary": "Contact lens wear, especially overnight use, increases risk of microbial keratitis. Claim-level source verification remains pending.",
       "sources": [
         {
           "organization": "American Academy of Ophthalmology",
-          "publicationDate": "2025",
-          "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
-          "url": "https://www.aaojournal.org/article/S0161-6420%2825%2900816-4/fulltext"
+          "publicationDate": "2024",
+          "title": "Bacterial Keratitis Preferred Practice Pattern",
+          "url": "https://www.aao.org/education/preferred-practice-pattern/bacterial-keratitis-ppp"
         }
       ]
     },
@@ -262,16 +262,16 @@
     },
     {
       "id": "PANCE-0219",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Musculoskeletal",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "The Ottawa Ankle Rules are positive with malleolar-zone pain plus posterior-edge or tip tenderness of either malleolus, or inability to bear weight for four steps. Ankle radiography is the appropriate initial imaging study when criteria are met.",
+      "verificationSummary": "A noncontact pivoting injury with a pop, rapid hemarthrosis, and subjective instability strongly suggests ACL rupture. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "American College of Radiology",
-          "publicationDate": "2020; current appropriateness criteria",
-          "title": "ACR Appropriateness Criteria: Acute Trauma to the Ankle",
-          "url": "https://acsearch.acr.org/docs/69436/Narrative/"
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2022",
+          "title": "Anterior Cruciate Ligament (ACL) Injuries",
+          "url": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/"
         }
       ]
     },
@@ -382,31 +382,31 @@
     },
     {
       "id": "PANCE-0227",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Reproductive",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "No clinical or imaging criterion, including Doppler flow alone, reliably excludes adnexal torsion. When torsion is suspected, timely diagnostic laparoscopy is indicated; detorsion and preservation of adnexal structures are recommended regardless of ovarian appearance when feasible.",
+      "verificationSummary": "Placenta previa with significant active hemorrhage and maternal or fetal instability requires urgent delivery, typically by cesarean, while maternal resuscitation proceeds. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "ACOG",
+          "organization": "American College of Obstetricians and Gynecologists",
           "publicationDate": "2019",
-          "title": "Adnexal Torsion in Adolescents: Committee Opinion No. 783",
-          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+          "title": "Placenta Accreta Spectrum and Placenta Previa: Clinical Guidance",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/07/placenta-accreta-spectrum"
         }
       ]
     },
     {
       "id": "PANCE-0228",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Renal",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Post-streptococcal glomerulonephritis typically develops after a latent period following group A streptococcal pharyngitis or skin infection. It causes an acute nephritic syndrome with edema, hypertension, hematuria, proteinuria, reduced urine output, and often low C3.",
+      "verificationSummary": "Hemolytic uremic syndrome classically follows Shiga toxin-producing bacterial gastroenteritis and is characterized by microangiopathic hemolytic anemia, thrombocytopenia, and acute kidney injury. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "CDC",
-          "publicationDate": "2025-08-05",
-          "title": "Clinical Guidelines for Post-Streptococcal Glomerulonephritis",
-          "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/post-streptococcal-glomerulonephritis.html"
+          "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+          "publicationDate": "2024",
+          "title": "Hemolytic Uremic Syndrome",
+          "url": "https://www.niddk.nih.gov/health-information/kidney-disease/hemolytic-uremic-syndrome"
         }
       ]
     },
