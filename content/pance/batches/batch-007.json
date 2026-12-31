@@ -507,31 +507,31 @@
     },
     {
       "domain": "Neurologic",
-      "subcategory": "Subarachnoid hemorrhage—clinical diagnosis",
+      "subcategory": "Guillain-Barré syndrome—clinical diagnosis",
       "clinicalTask": "most_likely_diagnosis",
       "population": "Adult",
       "difficulty": "moderate",
-      "stem": "A 46-year-old develops a sudden severe headache that reaches maximal intensity within seconds while lifting a heavy object. The patient vomits and has neck stiffness but no focal neurologic deficit. Which diagnosis must be urgently excluded?",
+      "stem": "A 36-year-old develops progressive symmetric weakness beginning in the feet and ascending to the legs over 4 days. Examination shows reduced deep-tendon reflexes and mild distal paresthesias. The patient had a diarrheal illness 2 weeks earlier. Which diagnosis is most likely?",
       "options": {
-        "A": "Tension-type headache",
-        "B": "Subarachnoid hemorrhage",
-        "C": "Medication-overuse headache",
-        "D": "Trigeminal neuralgia"
+        "A": "Myasthenia gravis",
+        "B": "Guillain-Barré syndrome",
+        "C": "Amyotrophic lateral sclerosis",
+        "D": "Multiple sclerosis"
       },
       "correctAnswer": "B",
-      "rationale": "A thunderclap headache reaching maximal intensity within seconds, especially with vomiting and meningismus, is concerning for subarachnoid hemorrhage. Immediate noncontrast head CT is the initial test; further evaluation, including lumbar puncture or vascular imaging, depends on timing and imaging results and clinical suspicion.",
+      "rationale": "Guillain-Barré syndrome is an acute immune-mediated polyradiculoneuropathy that typically causes progressive, symmetric ascending weakness with hyporeflexia or areflexia, often following an infection such as Campylobacter jejuni. Evaluate respiratory function and autonomic instability because deterioration can be rapid.",
       "distractorRationales": {
-        "A": "Tension-type headache is generally gradual and pressure-like, not a sudden maximal-at-onset thunderclap headache.",
-        "C": "Medication-overuse headache is a chronic or recurrent headache pattern related to frequent acute medication use.",
-        "D": "Trigeminal neuralgia causes brief electric facial pain, not a severe diffuse thunderclap headache."
+        "A": "Myasthenia gravis causes fatigable weakness, often ocular or bulbar, with preserved reflexes and no typical ascending sensory symptoms.",
+        "C": "ALS causes progressive upper and lower motor neuron findings over months, not an acute ascending areflexic neuropathy after infection.",
+        "D": "Multiple sclerosis causes central nervous system lesions with upper motor neuron or sensory findings separated in time and space, not the classic acute ascending peripheral neuropathy."
       },
-      "clinicalPearl": "A thunderclap headache is a neurologic emergency; urgently evaluate for subarachnoid hemorrhage even when the initial neurologic examination is nonfocal.",
+      "clinicalPearl": "Acute ascending symmetric weakness with areflexia after infection suggests GBS; monitor vital capacity and autonomic function urgently.",
       "references": [
         {
-          "organization": "American Heart Association/American Stroke Association",
-          "publicationDate": "2023",
-          "title": "Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
-          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436"
+          "organization": "National Institute of Neurological Disorders and Stroke",
+          "publicationDate": "2024",
+          "title": "Guillain-Barré Syndrome",
+          "url": "https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome"
         }
       ],
       "pediatric": false,
@@ -541,39 +541,39 @@
       "id": "PANCE-0165"
     },
     {
-      "id": "PANCE-0166",
       "domain": "Psychiatry/behavioral",
-      "subcategory": "Post-traumatic stress disorder—duration",
+      "subcategory": "Schizophrenia—clinical diagnosis and duration",
       "clinicalTask": "most_likely_diagnosis",
       "population": "Adult",
       "difficulty": "moderate",
-      "stem": "A 34-year-old witnessed a fatal workplace accident 4 months ago and has intrusive memories, nightmares, avoidance, negative beliefs, hypervigilance, and sleep disturbance with impairment. Diagnosis?",
+      "stem": "A 24-year-old has persistent auditory hallucinations, fixed persecutory delusions, disorganized speech, and declining social and occupational function. Symptoms have been present for 8 months, including an active phase lasting 6 weeks. There is no substance exposure or prominent mood episode. Which diagnosis is most likely?",
       "options": {
-        "D": "Post-traumatic stress disorder",
-        "A": "Acute stress disorder",
-        "B": "Adjustment disorder with depressed mood",
-        "C": "Specific phobia"
+        "A": "Brief psychotic disorder",
+        "B": "Schizophreniform disorder",
+        "C": "Schizophrenia",
+        "D": "Delusional disorder"
       },
-      "correctAnswer": "D",
-      "rationale": "PTSD requires characteristic trauma-related symptoms lasting more than one month with impairment.",
+      "correctAnswer": "C",
+      "rationale": "Schizophrenia requires at least 6 months of continuous disturbance, including at least 1 month of active-phase symptoms such as delusions, hallucinations, disorganized speech, or negative symptoms, with functional decline. Substance-induced and mood disorders must be excluded.",
       "distractorRationales": {
-        "A": "Acute stress disorder is limited to 3 days through 1 month after trauma.",
-        "B": "Adjustment disorder does not best explain the full trauma-related symptom clusters.",
-        "C": "Specific phobia does not explain intrusion, avoidance, negative cognition, and hyperarousal."
+        "A": "Brief psychotic disorder lasts at least 1 day but less than 1 month, followed by full return to baseline.",
+        "B": "Schizophreniform disorder lasts at least 1 month but less than 6 months.",
+        "D": "Delusional disorder involves delusions without the broader combination of prominent hallucinations, disorganized speech, and functional deterioration described."
       },
-      "clinicalPearl": "Acute stress disorder lasts 3 days to 1 month after trauma; PTSD persists longer than 1 month.",
+      "clinicalPearl": "Duration distinguishes schizophrenia from brief psychotic disorder and schizophreniform disorder; establish functional decline and exclude substances or mood episodes.",
       "references": [
         {
-          "organization": "U.S. Department of Veterans Affairs, National Center for PTSD",
-          "publicationDate": "Updated September 2026",
-          "title": "PTSD and DSM-5",
-          "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+          "organization": "American Psychiatric Association",
+          "publicationDate": "2022",
+          "title": "DSM-5-TR",
+          "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
         }
       ],
       "pediatric": false,
       "surgical": false,
       "authoringStatus": "evidence_based_verified",
-      "clinicalReviewStatus": "not_independently_reviewed"
+      "clinicalReviewStatus": "not_independently_reviewed",
+      "id": "PANCE-0166"
     },
     {
       "id": "PANCE-0167",
