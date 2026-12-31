@@ -386,36 +386,36 @@
   },
   {
     "id": "PANCE-0492",
-    "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Acute calculous cholecystitis—definitive management",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Neurologic",
+    "subcategory": "Myasthenia gravis—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A stable 44-year-old has fever, RUQ pain, leukocytosis, and ultrasound-confirmed acute calculous cholecystitis. The patient is an acceptable operative candidate. Preferred definitive management?",
+    "stem": "A 32-year-old has intermittent ptosis and diplopia that worsen late in the day and improve after rest. Pupils are normal, sensation is intact, and limb strength is normal between episodes. Which diagnosis best explains the presentation?",
     "options": {
-      "A": "Discharge with oral antibiotics and schedule surgery in 3 months for every patient",
-      "B": "Perform ERCP regardless of evidence of common bile duct obstruction",
-      "C": "Use percutaneous cholecystostomy as routine first-line therapy in an operable patient",
-      "D": "Early laparoscopic cholecystectomy during the index admission"
+      "A": "Multiple sclerosis",
+      "B": "Horner syndrome",
+      "C": "Botulism",
+      "D": "Myasthenia gravis"
     },
     "correctAnswer": "D",
-    "rationale": "For suitable operative candidates, WSES recommends early laparoscopic cholecystectomy as soon as possible, within 7 days of admission and 10 days of symptom onset where expertise is available.",
+    "rationale": "Fluctuating, fatigable ocular weakness with normal pupils and preserved sensation is characteristic of myasthenia gravis. Confirmatory testing may include acetylcholine-receptor antibodies and electrodiagnostic studies.",
     "distractorRationales": {
-      "A": "Routine discharge with delayed surgery is not preferred when early surgery is feasible.",
-      "B": "ERCP is for selected ductal stones/cholangitis, not uncomplicated gallbladder inflammation without duct obstruction.",
-      "C": "Percutaneous drainage is generally for patients unsuitable for surgery or needing temporizing source control."
+      "A": "Multiple sclerosis typically causes central nervous system lesions with additional neurologic signs and does not classically produce isolated fatigable ocular weakness.",
+      "B": "Horner syndrome causes ptosis with miosis and may include anhidrosis; it does not cause fatigable diplopia.",
+      "C": "Botulism can cause descending weakness and pupillary or autonomic abnormalities, often with an acute exposure history; this chronic fluctuating pattern is more typical of myasthenia."
     },
-    "clinicalPearl": "Assess for common duct stones, cholangitis, pancreatitis, and operative risk because these can alter sequencing.",
+    "clinicalPearl": "Fatigability and fluctuation are key clues to myasthenia gravis; normal pupils and sensation help distinguish it from other causes of weakness.",
     "references": [
       {
-        "organization": "WSES",
-        "publicationDate": "2020",
-        "title": "Updated Guidelines for Diagnosis and Treatment of Acute Calculus Cholecystitis",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643471/"
+        "organization": "Myasthenia Gravis Foundation of America",
+        "publicationDate": "2025",
+        "title": "Clinical Overview of Myasthenia Gravis",
+        "url": "https://myasthenia.org/Professionals/Clinical-Resources"
       }
     ],
     "pediatric": false,
-    "surgical": true,
+    "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
