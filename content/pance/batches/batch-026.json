@@ -1,102 +1,102 @@
 [
   {
     "id": "PANCE-0521",
-    "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Functional constipation with fecal impaction",
-    "clinicalTask": "pharmaceutical_therapeutics",
-    "population": "Pediatric",
+    "domain": "Cardiovascular",
+    "subcategory": "Stable angina—characterizing exertional chest discomfort",
+    "clinicalTask": "history_taking_physical_examination",
+    "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 7-year-old has chronic hard, painful stools, withholding behavior, and a palpable rectal stool mass. There are no alarm features suggesting an organic disorder. Which initial pharmacologic approach is most appropriate?",
+    "stem": "A 63-year-old reports intermittent substernal pressure when walking uphill. Which additional historical detail most strongly supports stable angina rather than a noncardiac cause?",
     "options": {
-      "A": "Begin maintenance-dose stimulant laxative alone without addressing the impaction",
-      "B": "Proceed directly to colonoscopy",
-      "C": "Use repeated phosphate enemas indefinitely as maintenance",
-      "D": "Treat the fecal impaction with an oral high-dose polyethylene glycol regimen, then begin maintenance therapy"
+      "A": "Episodes occur predictably with exertion and resolve within several minutes of rest",
+      "B": "Pain is sharp, lasts one second, and is reproducible with palpation",
+      "C": "Pain occurs only after swallowing and is accompanied by food sticking",
+      "D": "Discomfort is constant for several days without relation to activity"
     },
-    "correctAnswer": "D",
-    "rationale": "The 2026 ESPGHAN/NASPGHAN guideline emphasizes identifying and treating fecal impaction before maintenance therapy; high-dose PEG or an enema may be used for disimpaction, with PEG recommended for maintenance.",
+    "correctAnswer": "A",
+    "rationale": "Stable angina is typically pressure-like discomfort provoked by exertion or emotional stress and relieved by rest or nitroglycerin within minutes. Characterizing triggers, duration, radiation, associated dyspnea or diaphoresis, and progression helps identify ischemic symptoms and urgency.",
     "distractorRationales": {
-      "A": "Maintenance therapy alone may fail when a substantial fecal impaction remains; disimpaction should be addressed first.",
-      "C": "Enemas may be an option for disimpaction but are not recommended as routine long-term maintenance add-ons; repeated phosphate enemas also carry electrolyte risks.",
-      "B": "Colonoscopy is not indicated for typical functional constipation without alarm features or another specific indication."
+      "B": "Brief focal reproducible pain is more consistent with chest-wall pain than myocardial ischemia.",
+      "C": "Dysphagia and pain with swallowing suggest an esophageal disorder.",
+      "D": "Persistent unchanging pain over days is not the typical pattern of stable exertional angina and requires evaluation for other causes."
     },
-    "clinicalPearl": "After disimpaction, continue maintenance therapy and behavioral/toileting support to reduce recurrence.",
+    "clinicalPearl": "Ask about exertional threshold, relief with rest, radiation, associated symptoms, and any recent change in frequency or severity.",
     "references": [
       {
-        "organization": "ESPGHAN/NASPGHAN",
-        "publicationDate": "2026",
-        "title": "Guidelines for Treatment of Functional Constipation in Children Aged 0–18 Years",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13446596/"
+        "organization": "American College of Cardiology/American Heart Association",
+        "publicationDate": "2021",
+        "title": "Guideline for the Evaluation and Diagnosis of Chest Pain",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029"
       }
     ],
-    "pediatric": true,
+    "pediatric": false,
     "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0522",
-    "domain": "Pulmonary",
-    "subcategory": "Mild asthma in children aged 6–11 years",
-    "clinicalTask": "pharmaceutical_therapeutics",
-    "population": "Pediatric",
+    "domain": "Cardiovascular",
+    "subcategory": "Infective endocarditis—diagnostic evaluation",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An 8-year-old with confirmed asthma has symptoms once weekly, normal activity, and normal lung function between episodes. The family currently uses albuterol alone. Which change is consistent with GINA 2025 guidance?",
+    "stem": "A 48-year-old with a prosthetic aortic valve has 10 days of fever, malaise, and a new regurgitant murmur. There are no signs of hemodynamic instability. Which initial diagnostic approach is most appropriate before antimicrobial therapy?",
     "options": {
-      "A": "Continue SABA-only treatment indefinitely",
-      "B": "Start daily oral prednisone",
-      "C": "Begin a long-acting beta agonist as monotherapy",
-      "D": "Use a low-dose inhaled corticosteroid whenever SABA is taken"
+      "A": "Obtain one blood culture after starting broad-spectrum antibiotics",
+      "B": "Obtain multiple sets of blood cultures and perform transthoracic echocardiography, proceeding to transesophageal imaging when indicated",
+      "C": "Order an exercise stress test to provoke the murmur",
+      "D": "Use a normal chest radiograph to exclude endocarditis"
     },
-    "correctAnswer": "D",
-    "rationale": "GINA 2025 recommends that children aged 6–11 years with infrequent symptoms receive low-dose ICS whenever SABA is taken rather than SABA-only treatment, ensuring anti-inflammatory therapy accompanies reliever use.",
+    "correctAnswer": "B",
+    "rationale": "Suspected infective endocarditis requires microbiologic and imaging evaluation. In a stable patient, obtain at least three sets of peripheral blood cultures before antibiotics. TTE is generally first-line imaging; TEE is particularly important with prosthetic valves, nondiagnostic TTE, or persistent high suspicion. Treatment should not be delayed in an unstable patient.",
     "distractorRationales": {
-      "A": "SABA-only treatment leaves airway inflammation untreated and is not recommended by GINA for children 6–11 years.",
-      "B": "Daily systemic glucocorticoids are disproportionate and carry substantial toxicity for mild intermittent symptoms.",
-      "C": "LABA monotherapy is unsafe in asthma and must not be used without inhaled corticosteroid therapy."
+      "A": "Antibiotics before cultures can reduce microbiologic yield, and a single culture set is inadequate for evaluation.",
+      "C": "Exercise stress testing is not a diagnostic test for endocarditis and may be unsafe in active disease.",
+      "D": "A chest radiograph cannot exclude valvular infection or vegetation."
     },
-    "clinicalPearl": "Check inhaler technique, adherence, triggers, and the written asthma action plan at follow-up.",
+    "clinicalPearl": "In stable suspected endocarditis, obtain multiple blood-culture sets before antibiotics and use echocardiography; prosthetic-valve cases often require TEE.",
     "references": [
       {
-        "organization": "Global Initiative for Asthma",
-        "publicationDate": "2026",
-        "title": "Global Strategy for Asthma Management and Prevention, 2026 Update",
-        "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        "organization": "European Society of Cardiology",
+        "publicationDate": "2023",
+        "title": "2023 ESC Guidelines for the Management of Endocarditis",
+        "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
       }
     ],
-    "pediatric": true,
+    "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0523",
-    "domain": "Infectious Diseases",
-    "subcategory": "Early localized Lyme disease with erythema migrans",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Cardiovascular",
+    "subcategory": "Cardiac physiology—Frank-Starling mechanism",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 34-year-old develops an expanding, uniformly erythematous 12-cm lesion at the site of a tick bite in an endemic area. He has no neurologic, cardiac, or joint manifestations. What is the best next step?",
+    "stem": "A healthy adult receives a modest increase in venous return. Before any change in sympathetic tone, cardiac contractility, or afterload, stroke volume rises. Which mechanism best explains this response?",
     "options": {
-      "A": "Perform immediate lumbar puncture",
-      "B": "Wait for a positive Lyme antibody test before treating",
-      "C": "Give a single dose of IV ceftriaxone",
-      "D": "Treat clinically with an appropriate oral antibiotic such as doxycycline; serology is not required for a typical lesion"
+      "A": "Reduced end-diastolic fiber length decreases actin-myosin overlap",
+      "B": "Increased ventricular end-diastolic volume stretches myocardial fibers and increases force of contraction",
+      "C": "Increased afterload directly increases ejection fraction",
+      "D": "Reduced preload increases sarcomere length and stroke volume"
     },
-    "correctAnswer": "D",
-    "rationale": "A typical erythema migrans lesion in an epidemiologically plausible setting is a clinical diagnosis. Early serology may be negative, so treatment should not be delayed for testing.",
+    "correctAnswer": "B",
+    "rationale": "The Frank-Starling mechanism describes the increase in myocardial force and stroke volume that occurs as ventricular filling and end-diastolic fiber length increase within physiologic limits. It allows the heart to match output to venous return without requiring a change in intrinsic contractility.",
     "distractorRationales": {
-      "B": "Antibody testing has limited sensitivity early in localized infection and is not needed to diagnose a typical erythema migrans lesion.",
-      "C": "IV ceftriaxone is not indicated for uncomplicated early localized disease without neurologic or other severe manifestations.",
-      "A": "Lumbar puncture is not indicated without signs of central nervous system involvement."
+      "A": "Reduced end-diastolic fiber length decreases preload and does not explain the increased stroke volume.",
+      "C": "Increased afterload generally makes ejection more difficult and does not directly raise ejection fraction.",
+      "D": "Reduced preload shortens myocardial fibers and generally reduces stroke volume."
     },
-    "clinicalPearl": "Alternative oral regimens include amoxicillin or cefuroxime; select duration according to the current guideline and patient factors.",
+    "clinicalPearl": "The Frank-Starling mechanism links increased venous return to increased stroke volume through greater myocardial fiber stretch, not increased intrinsic contractility.",
     "references": [
       {
-        "organization": "IDSA/AAN/ACR",
-        "publicationDate": "2020",
-        "title": "Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
-        "url": "https://www.idsociety.org/practice-guideline/lyme-disease/"
+        "organization": "National Library of Medicine, NCBI Bookshelf",
+        "publicationDate": "2023",
+        "title": "Physiology, Cardiovascular",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK493197/"
       }
     ],
     "pediatric": false,
@@ -107,31 +107,31 @@
   {
     "id": "PANCE-0524",
     "domain": "Eyes/Ears/Nose/Throat",
-    "subcategory": "Uncomplicated acute otitis externa",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Hearing loss—history suggesting sudden sensorineural hearing loss",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
-    "difficulty": "easy",
-    "stem": "A 29-year-old swimmer has acute unilateral ear pain, canal edema, and pain with tragal movement. The tympanic membrane is intact and there are no systemic symptoms. Which treatment is preferred?",
+    "difficulty": "moderate",
+    "stem": "A 54-year-old reports that hearing in the left ear became markedly reduced over several hours yesterday. There is new unilateral tinnitus but no ear pain, drainage, or recent cerumen instrumentation. Which additional history is most important to obtain promptly?",
     "options": {
-      "A": "Oral amoxicillin for 10 days",
-      "B": "No treatment because symptoms usually resolve",
-      "C": "Routine systemic fluoroquinolone therapy",
-      "D": "Topical antibiotic ear drops, with or without a corticosteroid"
+      "A": "Whether the patient has seasonal allergic rhinitis",
+      "B": "Whether the patient has a remote history of motion sickness",
+      "C": "Whether there is associated vertigo, focal neurologic symptoms, recent infection, trauma, or ototoxic medication exposure",
+      "D": "Whether the patient prefers headphones or speakers"
     },
-    "correctAnswer": "D",
-    "rationale": "Topical therapy is first-line for uncomplicated diffuse acute otitis externa. Systemic antibiotics are reserved for extension beyond the canal, selected high-risk hosts, or inability to deliver topical treatment.",
+    "correctAnswer": "C",
+    "rationale": "Sudden unilateral hearing loss developing over 72 hours or less is an otologic emergency until sensorineural loss is excluded. Ask about vertigo, neurologic symptoms, trauma, infection, and ototoxic exposures while arranging urgent otoscopy, tuning-fork assessment, audiometry, and ENT evaluation. Time-sensitive treatment may be considered when sudden sensorineural hearing loss is confirmed.",
     "distractorRationales": {
-      "A": "Oral amoxicillin does not provide appropriate coverage or local treatment for uncomplicated external canal infection.",
-      "C": "Systemic antibiotics are not routinely indicated when infection is confined to the external canal.",
-      "B": "Appropriate topical treatment shortens symptoms and treats the infection; analgesia and keeping the ear dry are also important."
+      "A": "Allergic rhinitis may contribute to eustachian-tube dysfunction but does not explain the urgency of sudden unilateral hearing loss.",
+      "B": "Remote motion sickness does not meaningfully characterize the acute hearing-loss differential.",
+      "D": "Listening-device preference is unrelated to the acute diagnostic assessment."
     },
-    "clinicalPearl": "If the canal is obstructed, a wick can help deliver drops; avoid ototoxic drops if tympanic membrane integrity is uncertain.",
+    "clinicalPearl": "Sudden unilateral hearing loss warrants urgent assessment; do not assume it is cerumen or eustachian-tube dysfunction without distinguishing sensorineural from conductive loss.",
     "references": [
       {
-        "organization": "AAO-HNSF",
-        "publicationDate": "2014",
-        "title": "Clinical Practice Guideline: Acute Otitis Externa",
-        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/acute-otitis-externa/"
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "publicationDate": "2019",
+        "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/"
       }
     ],
     "pediatric": false,
@@ -142,31 +142,31 @@
   {
     "id": "PANCE-0525",
     "domain": "Eyes/Ears/Nose/Throat",
-    "subcategory": "Persistent allergic rhinitis",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Acute angle-closure glaucoma—clinical recognition",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
-    "difficulty": "easy",
-    "stem": "A 26-year-old has persistent nasal congestion, sneezing, and itchy eyes during pollen season. Symptoms interfere with sleep despite intermittent oral antihistamine use. Which medication is the most effective single-agent option for persistent nasal symptoms?",
+    "difficulty": "moderate",
+    "stem": "A 68-year-old develops sudden severe unilateral eye pain, blurred vision with colored halos, headache, nausea, and vomiting. The affected eye is red and the pupil is mid-dilated and poorly reactive. Which diagnosis is most likely?",
     "options": {
-      "A": "Long-term oral antibiotics",
-      "B": "Topical nasal decongestant for several months",
-      "C": "Intranasal corticosteroid used regularly with correct technique",
-      "D": "Systemic glucocorticoids as routine maintenance"
+      "A": "Viral conjunctivitis",
+      "B": "Acute angle-closure glaucoma",
+      "C": "Anterior blepharitis",
+      "D": "Chronic open-angle glaucoma"
     },
-    "correctAnswer": "C",
-    "rationale": "Intranasal corticosteroids are the preferred and most effective monotherapy for persistent allergic rhinitis, particularly for nasal congestion and overall nasal symptom control.",
+    "correctAnswer": "B",
+    "rationale": "Acute angle closure causes rapid obstruction of aqueous outflow and a sudden rise in intraocular pressure. Severe ocular pain, blurred vision, halos, headache, nausea, a red eye, and a mid-dilated poorly reactive pupil are characteristic. This is an ophthalmic emergency requiring immediate ophthalmology treatment to prevent permanent vision loss.",
     "distractorRationales": {
-      "A": "Allergic rhinitis is not a bacterial infection, so antibiotics provide no benefit and create avoidable harms.",
-      "B": "Prolonged topical decongestant use can cause rhinitis medicamentosa.",
-      "D": "Chronic systemic glucocorticoids have an unfavorable risk-benefit profile and are not routine allergic rhinitis maintenance therapy."
+      "A": "Viral conjunctivitis usually causes irritation and watery discharge, not severe pain, halos, or a fixed mid-dilated pupil.",
+      "C": "Blepharitis causes eyelid-margin inflammation and crusting rather than acute vision loss and markedly painful red eye.",
+      "D": "Chronic open-angle glaucoma is usually asymptomatic until gradual visual-field loss develops; it does not cause this acute syndrome."
     },
-    "clinicalPearl": "Aim the spray away from the nasal septum and use it consistently; maximal benefit may take several days.",
+    "clinicalPearl": "Severe painful red eye with halos, nausea, and a mid-dilated pupil is acute angle closure until proven otherwise; arrange emergency ophthalmic care.",
     "references": [
       {
-        "organization": "AAO-HNSF",
-        "publicationDate": "2015",
-        "title": "Clinical Practice Guideline: Allergic Rhinitis",
-        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/allergic-rhinitis/"
+        "organization": "American Academy of Ophthalmology",
+        "publicationDate": "2025",
+        "title": "Understanding Glaucoma: Symptoms, Causes, Diagnosis, Treatment",
+        "url": "https://www.aao.org/eye-health/treatments/what-is-glaucoma"
       }
     ],
     "pediatric": false,
@@ -176,67 +176,67 @@
   },
   {
     "id": "PANCE-0526",
-    "domain": "Cardiovascular",
-    "subcategory": "Lower-extremity peripheral artery disease—initial physiologic test",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "domain": "Genitourinary",
+    "subcategory": "Testicular torsion—acute scrotal pain diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 68-year-old smoker reports reproducible calf discomfort after walking two blocks that resolves within several minutes of rest. Pedal pulses are diminished. Which initial test is recommended to evaluate suspected lower-extremity peripheral artery disease?",
+    "stem": "A 19-year-old develops sudden severe unilateral testicular pain with nausea while resting. The affected testis is high-riding and has an absent cremasteric reflex. Which diagnosis is most likely?",
     "options": {
-      "A": "Resting ankle-brachial index",
-      "B": "Venous duplex ultrasound as the sole initial test",
-      "C": "Coronary angiography",
-      "D": "D-dimer"
+      "A": "Epididymitis",
+      "B": "Testicular torsion",
+      "C": "Hydrocele",
+      "D": "Varicocele"
     },
-    "correctAnswer": "A",
-    "rationale": "The resting ankle-brachial index is the recommended initial physiologic test in patients with history or examination findings suggestive of PAD. Exercise ABI can be used when resting ABI is normal or borderline despite exertional symptoms.",
+    "correctAnswer": "B",
+    "rationale": "Sudden severe unilateral scrotal pain, nausea, a high-riding testis, and absent cremasteric reflex strongly suggest spermatic-cord torsion. This is a time-critical surgical emergency. Obtain immediate urologic or surgical evaluation; imaging should not delay intervention when clinical suspicion is high.",
     "distractorRationales": {
-      "B": "Venous duplex evaluates venous thrombosis or insufficiency, not arterial perfusion as the initial PAD test.",
-      "C": "Coronary angiography does not diagnose lower-extremity PAD and is not indicated for isolated claudication evaluation.",
-      "D": "D-dimer is used in selected venous thromboembolism pathways and does not diagnose chronic arterial disease."
+      "A": "Epididymitis more often develops gradually and may be associated with urinary symptoms or epididymal tenderness; the cremasteric reflex is generally preserved.",
+      "C": "Hydrocele typically causes painless scrotal swelling and transillumination rather than abrupt severe pain.",
+      "D": "Varicocele causes a chronic dull ache or heaviness and a palpable 'bag of worms,' not an acute ischemic presentation."
     },
-    "clinicalPearl": "An ABI of 0.90 or less is abnormal; consider toe-brachial index when vessels are noncompressible.",
+    "clinicalPearl": "Treat suspected testicular torsion as a surgical emergency; time to detorsion is critical, and ultrasound must not delay definitive evaluation when suspicion is high.",
     "references": [
       {
-        "organization": "ACC/AHA multisociety",
-        "publicationDate": "2024",
-        "title": "Guideline for the Management of Lower Extremity Peripheral Artery Disease",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001251"
+        "organization": "American Urological Association",
+        "publicationDate": "2016",
+        "title": "The Acute Scrotum",
+        "url": "https://www.auanet.org/education/auauniversity/education-products-and-resources/pathology-for-urologists/the-acute-scrotum"
       }
     ],
     "pediatric": false,
-    "surgical": false,
+    "surgical": true,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0527",
-    "domain": "Cardiovascular",
-    "subcategory": "Chronic venous insufficiency with venous leg ulcer",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Musculoskeletal",
+    "subcategory": "Lumbar spinal stenosis—history of neurogenic claudication",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 71-year-old has a shallow medial-malleolar ulcer with surrounding hemosiderin deposition and edema. Arterial pulses are present and ABI is 1.02. Which intervention is central to treatment?",
+    "stem": "A 72-year-old reports bilateral buttock and posterior-thigh aching after standing or walking. Which additional historical feature most strongly supports lumbar spinal stenosis with neurogenic claudication?",
     "options": {
-      "A": "High-dose systemic glucocorticoids",
-      "B": "Long-term bed rest without leg elevation",
-      "C": "Routine arterial thrombolysis",
-      "D": "Graduated compression therapy with wound care and leg elevation"
+      "A": "Symptoms improve when sitting or bending forward over a shopping cart",
+      "B": "Symptoms occur only after meals and resolve after bowel movements",
+      "C": "Pain is relieved by standing still but worsens with lumbar flexion",
+      "D": "Pain is confined to one calf and resolves within two minutes of rest regardless of posture"
     },
-    "correctAnswer": "D",
-    "rationale": "Compression is a cornerstone of venous leg ulcer treatment when significant arterial insufficiency has been excluded. Wound care, mobility, and elevation support healing and reduce venous hypertension.",
+    "correctAnswer": "A",
+    "rationale": "Neurogenic claudication from lumbar spinal stenosis is typically provoked by standing or lumbar extension and relieved by sitting or flexion. Patients may describe improved walking tolerance while leaning forward. Vascular claudication is more tied to exertional demand and is not reliably relieved by spinal flexion.",
     "distractorRationales": {
-      "A": "Systemic glucocorticoids do not treat venous hypertension and can impair wound healing.",
-      "B": "Prolonged bed rest worsens immobility and does not correct venous hypertension.",
-      "C": "Thrombolysis is not indicated for a chronic venous ulcer without acute thrombosis."
+      "B": "Meal-related symptoms suggest a gastrointestinal process rather than neurogenic claudication.",
+      "C": "Lumbar flexion usually relieves, rather than worsens, symptoms from spinal stenosis.",
+      "D": "A reproducible calf-only exertional symptom relieved by simply stopping is more consistent with vascular claudication."
     },
-    "clinicalPearl": "Assess arterial perfusion before applying high-strength compression; mixed arterial-venous disease requires an individualized plan.",
+    "clinicalPearl": "Posture-dependent leg symptoms that improve with sitting or forward flexion suggest neurogenic claudication; check for progressive weakness and bowel or bladder red flags.",
     "references": [
       {
-        "organization": "Society for Vascular Surgery/American Venous Forum",
-        "publicationDate": "2014",
-        "title": "Management of Venous Leg Ulcers Clinical Practice Guidelines",
-        "url": "https://www.jvascsurg.org/article/S0741-5214(14)01251-2/fulltext"
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "publicationDate": "2021",
+        "title": "Lumbar Spinal Stenosis",
+        "url": "https://orthoinfo.aaos.org/en/diseases--conditions/lumbar-spinal-stenosis/"
       }
     ],
     "pediatric": false,
@@ -247,34 +247,34 @@
   {
     "id": "PANCE-0528",
     "domain": "Musculoskeletal",
-    "subcategory": "Chronic nonspecific low back pain without red flags",
-    "clinicalTask": "clinical_intervention",
-    "population": "Adult",
-    "difficulty": "easy",
-    "stem": "A 42-year-old has 4 months of nonradiating low back pain. Examination is reassuring, and there is no fever, trauma, cancer history, weight loss, progressive neurologic deficit, or bowel/bladder dysfunction. Which initial management is most appropriate?",
+    "subcategory": "Adolescent idiopathic scoliosis—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 13-year-old is noted to have uneven shoulders and a rib prominence during the forward-bend test. Standing spinal radiographs show a lateral spinal curvature measuring 18 degrees by the Cobb method, without congenital vertebral abnormality or neuromuscular disease. Which diagnosis is most likely?",
     "options": {
-      "A": "Immediate lumbar MRI for all patients with pain longer than 6 weeks",
-      "B": "Education to remain active and an individualized exercise-based program",
-      "C": "Prolonged bed rest and activity restriction",
-      "D": "Long-term opioid therapy as first-line treatment"
+      "A": "Scheuermann kyphosis",
+      "B": "Adolescent idiopathic scoliosis",
+      "C": "Spondylolysis",
+      "D": "Leg-length discrepancy without scoliosis"
     },
     "correctAnswer": "B",
-    "rationale": "For chronic low back pain without red flags, nonpharmacologic approaches such as exercise, multidisciplinary rehabilitation, mindfulness-based approaches, or cognitive behavioral therapy are recommended initial options. Routine imaging is not indicated without a specific concern.",
+    "rationale": "Adolescent idiopathic scoliosis is a three-dimensional spinal deformity with a Cobb angle of at least 10 degrees in an otherwise healthy adolescent after other causes are excluded. The forward-bend test may reveal rotational prominence; standing radiographs quantify the curve and guide observation or referral based on magnitude, growth remaining, and progression.",
     "distractorRationales": {
-      "A": "Imaging in the absence of red flags or progressive neurologic findings often does not improve outcomes and can lead to unnecessary downstream intervention.",
-      "C": "Prolonged bed rest promotes deconditioning and is not recommended.",
-      "D": "Long-term opioids are not first-line therapy because benefits are limited and harms are substantial."
+      "A": "Scheuermann disease causes structural thoracic kyphosis rather than a primary lateral curve with vertebral rotation.",
+      "C": "Spondylolysis is a stress injury of the pars interarticularis and typically presents with extension-related back pain.",
+      "D": "Leg-length discrepancy may cause pelvic obliquity but does not explain a structural Cobb-angle curve with trunk rotation."
     },
-    "clinicalPearl": "Reassess for new red flags or neurologic deficits; encourage gradual return to normal activity.",
+    "clinicalPearl": "A Cobb angle of at least 10 degrees defines scoliosis; management depends on curve size, skeletal maturity, and documented progression.",
     "references": [
       {
-        "organization": "American College of Physicians",
-        "publicationDate": "2017",
-        "title": "Noninvasive Treatments for Acute, Subacute, and Chronic Low Back Pain",
-        "url": "https://www.acpjournals.org/doi/10.7326/M16-2367"
+        "organization": "American Academy of Family Physicians",
+        "publicationDate": "2014",
+        "title": "Adolescent Idiopathic Scoliosis: Diagnosis and Management",
+        "url": "https://www.aafp.org/pubs/afp/issues/2014/0201/p193.html"
       }
     ],
-    "pediatric": false,
+    "pediatric": true,
     "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
@@ -282,31 +282,31 @@
   {
     "id": "PANCE-0529",
     "domain": "Musculoskeletal",
-    "subcategory": "Carpal tunnel syndrome—initial conservative treatment",
-    "clinicalTask": "clinical_intervention",
+    "subcategory": "Polymyalgia rheumatica—characteristic symptom history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
-    "difficulty": "easy",
-    "stem": "A 45-year-old has nocturnal paresthesias in the thumb, index, and middle fingers, with positive provocative testing and no thenar atrophy or objective weakness. Which initial treatment is reasonable?",
+    "difficulty": "moderate",
+    "stem": "A 74-year-old reports new bilateral shoulder and hip-girdle aching with morning stiffness lasting 90 minutes. Which additional history is most important because it may indicate an associated urgent complication?",
     "options": {
-      "A": "Nighttime neutral-position wrist splinting",
-      "B": "Immediate carpal tunnel release in every patient",
-      "C": "Continuous wrist flexion while sleeping",
-      "D": "Long-term oral antibiotics"
+      "A": "Whether pain improves with a warm shower",
+      "B": "Whether there is new headache, scalp tenderness, jaw claudication, or visual disturbance",
+      "C": "Whether symptoms are worse after prolonged typing",
+      "D": "Whether there is a remote history of ankle sprain"
     },
-    "correctAnswer": "A",
-    "rationale": "For mild-to-moderate carpal tunnel syndrome without motor deficit or thenar atrophy, neutral-position night splinting is a reasonable initial conservative treatment.",
+    "correctAnswer": "B",
+    "rationale": "Polymyalgia rheumatica causes bilateral shoulder and hip-girdle pain with prolonged morning stiffness in adults over 50. Ask specifically about giant cell arteritis symptoms—new headache, scalp tenderness, jaw claudication, and visual symptoms—because suspected GCA requires urgent evaluation and treatment to prevent vision loss.",
     "distractorRationales": {
-      "B": "Surgery is considered for severe disease, progressive deficit, or persistent symptoms despite conservative management; it is not mandatory initially for every mild case.",
-      "C": "Wrist flexion increases carpal tunnel pressure and can worsen median nerve compression.",
-      "D": "Carpal tunnel syndrome is a compressive neuropathy, not an infection."
+      "A": "Warmth may ease musculoskeletal stiffness but does not identify the dangerous associated condition.",
+      "C": "Typing-related symptoms suggest localized overuse and do not explain the proximal girdle syndrome or screen for GCA.",
+      "D": "A remote ankle sprain is not relevant to the characteristic PMR presentation or its urgent complication."
     },
-    "clinicalPearl": "Persistent sensory loss, thenar weakness/atrophy, or failure of conservative therapy warrants electrodiagnostic assessment and specialist discussion.",
+    "clinicalPearl": "Always screen for giant cell arteritis symptoms in suspected PMR; visual symptoms or jaw claudication require urgent action.",
     "references": [
       {
-        "organization": "AAOS",
-        "publicationDate": "2024",
-        "title": "Management of Carpal Tunnel Syndrome Clinical Practice Guideline",
-        "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/carpal-tunnel-syndrome/"
+        "organization": "American College of Rheumatology",
+        "publicationDate": "2022",
+        "title": "Polymyalgia Rheumatica",
+        "url": "https://rheumatology.org/patients/polymyalgia-rheumatica"
       }
     ],
     "pediatric": false,
@@ -316,32 +316,32 @@
   },
   {
     "id": "PANCE-0530",
-    "domain": "Musculoskeletal",
-    "subcategory": "Newly diagnosed rheumatoid arthritis—initial disease-modifying therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Anorexia nervosa—diagnostic history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 39-year-old has persistent symmetric MCP and PIP synovitis, prolonged morning stiffness, positive anti-CCP antibodies, and elevated inflammatory markers. Rheumatoid arthritis is diagnosed, with moderate disease activity and no contraindication to methotrexate. Which initial disease-modifying strategy is preferred?",
+    "stem": "A 20-year-old has lost 18% of body weight over 6 months and is markedly underweight. The patient restricts food intake, intensely fears gaining weight, and describes feeling 'too large' despite reassurance. Which additional history is most important when assessing medical risk?",
     "options": {
-      "A": "Chronic NSAID monotherapy",
-      "B": "Long-term prednisone monotherapy",
-      "C": "Start a conventional synthetic DMARD, typically methotrexate, with folate and appropriate monitoring",
-      "D": "Defer disease-modifying treatment until erosions appear"
+      "A": "Whether the patient has had syncope, palpitations, purging, laxative or diuretic use, and excessive exercise",
+      "B": "Whether the patient prefers sweet or savory foods",
+      "C": "Whether the patient has changed clothing style",
+      "D": "Whether the patient has a family history of seasonal allergies"
     },
-    "correctAnswer": "C",
-    "rationale": "ACR guidance supports methotrexate as the preferred initial conventional synthetic DMARD for many DMARD-naive patients with moderate-to-high disease activity, with treat-to-target reassessment and dose optimization.",
+    "correctAnswer": "A",
+    "rationale": "Anorexia nervosa involves restriction leading to significantly low body weight, intense fear of weight gain or persistent behavior preventing weight gain, and disturbance in body image or recognition of illness severity. Assessment must identify medical instability and compensatory behaviors, including syncope, palpitations, purging, laxative/diuretic use, and excessive exercise; obtain vital signs, orthostatic measurements, ECG, and relevant laboratory tests.",
     "distractorRationales": {
-      "A": "NSAIDs can reduce pain but do not prevent structural progression and are not disease-modifying monotherapy.",
-      "B": "Glucocorticoid monotherapy does not provide adequate long-term disease control and carries cumulative toxicity.",
-      "D": "Waiting for erosions delays disease-modifying treatment and risks irreversible joint damage."
+      "B": "Food preferences do not assess diagnostic criteria or potentially life-threatening medical complications.",
+      "C": "Clothing style does not determine nutritional status or medical stability.",
+      "D": "Seasonal allergy history is unrelated to the eating-disorder assessment."
     },
-    "clinicalPearl": "Check CBC, liver enzymes, renal function, hepatitis status, pregnancy potential, and vaccination needs before or during therapy; counsel that methotrexate is taken weekly, not daily.",
+    "clinicalPearl": "Assess vital-sign instability, orthostasis, electrolyte risk, ECG abnormalities, purging, and suicidality in suspected anorexia nervosa; low BMI alone does not capture severity.",
     "references": [
       {
-        "organization": "ACR",
-        "publicationDate": "2021",
-        "title": "Guideline for the Treatment of Rheumatoid Arthritis",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273041/"
+        "organization": "American Psychiatric Association",
+        "publicationDate": "2023",
+        "title": "Practice Guideline for the Treatment of Patients With Eating Disorders",
+        "url": "https://psychiatryonline.org/doi/book/10.1176/appi.books.9780890424865"
       }
     ],
     "pediatric": false,
@@ -351,32 +351,32 @@
   },
   {
     "id": "PANCE-0531",
-    "domain": "Endocrine",
-    "subcategory": "Overt hypothyroidism during pregnancy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Pulmonary",
+    "subcategory": "Bronchiectasis—history of chronic productive cough",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 9-week pregnant patient has fatigue, TSH 12 mIU/L, and a low free T4. She has no prior thyroid disease. What is the recommended treatment?",
+    "stem": "A 57-year-old reports years of daily cough producing large volumes of sputum and recurrent lower respiratory infections. Which additional history most supports bronchiectasis and helps identify an underlying cause?",
     "options": {
-      "A": "Begin levothyroxine promptly and monitor thyroid function during pregnancy",
-      "B": "Avoid treatment until after delivery",
-      "C": "Use radioactive iodine ablation",
-      "D": "Start liothyronine monotherapy"
+      "A": "A single episode of seasonal sneezing",
+      "B": "Childhood recurrent pneumonias, chronic sinus disease, prior tuberculosis, or aspiration",
+      "C": "Intermittent heartburn without cough",
+      "D": "A remote ankle fracture"
     },
-    "correctAnswer": "A",
-    "rationale": "Overt hypothyroidism during pregnancy should be treated with levothyroxine because untreated disease is associated with maternal and fetal complications. Thyroid function should be monitored and the dose adjusted to pregnancy-specific targets.",
+    "correctAnswer": "B",
+    "rationale": "Bronchiectasis commonly presents with chronic productive cough, daily sputum, recurrent infections, and sometimes hemoptysis. History should assess childhood infections, immunodeficiency, cystic fibrosis, ciliary dysfunction, prior tuberculosis, aspiration, and chronic sinus disease to identify treatable causes.",
     "distractorRationales": {
-      "B": "Deferring treatment leaves overt hypothyroidism untreated during a critical period of fetal development.",
-      "C": "Radioactive iodine is contraindicated during pregnancy and is not treatment for hypothyroidism.",
-      "D": "Levothyroxine (T4), not liothyronine monotherapy, is the standard replacement therapy in pregnancy."
+      "A": "Seasonal sneezing alone does not explain chronic large-volume sputum or recurrent lower respiratory infections.",
+      "C": "Reflux can contribute to cough or aspiration but isolated heartburn does not strongly support bronchiectasis.",
+      "D": "An ankle fracture is unrelated to chronic suppurative airway disease."
     },
-    "clinicalPearl": "Pregnancy often increases levothyroxine requirements; reassess TSH about every 4 weeks during the first half of pregnancy and after dose changes.",
+    "clinicalPearl": "Consider bronchiectasis with chronic daily sputum and recurrent infections; investigate underlying causes rather than treating each exacerbation in isolation.",
     "references": [
       {
-        "organization": "American Thyroid Association",
+        "organization": "European Respiratory Society",
         "publicationDate": "2017",
-        "title": "Guidelines for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum",
-        "url": "https://www.liebertpub.com/doi/10.1089/thy.2016.0457"
+        "title": "European Respiratory Society Guidelines for the Management of Adult Bronchiectasis",
+        "url": "https://erj.ersjournals.com/content/50/3/1700629"
       }
     ],
     "pediatric": false,
@@ -386,32 +386,32 @@
   },
   {
     "id": "PANCE-0532",
-    "domain": "Reproductive",
-    "subcategory": "Gestational diabetes—postpartum diabetes screening",
-    "clinicalTask": "health_maintenance_prevention",
+    "domain": "Pulmonary",
+    "subcategory": "Sarcoidosis—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 32-year-old is seen 8 weeks after a pregnancy complicated by gestational diabetes. She feels well and has no symptoms of hyperglycemia. Which test is recommended now?",
+    "stem": "A 34-year-old has persistent dry cough, exertional dyspnea, and fatigue. Chest radiography shows symmetric bilateral hilar lymphadenopathy. Biopsy of an accessible lymph node demonstrates nonnecrotizing granulomas; fungal and mycobacterial studies are negative. Which diagnosis is most likely?",
     "options": {
-      "A": "No further testing unless symptoms develop",
-      "B": "A 75-g, 2-hour oral glucose tolerance test",
-      "C": "Random urine glucose only",
-      "D": "Hemoglobin A1c alone during the immediate postpartum period as the preferred test"
+      "A": "Sarcoidosis",
+      "B": "Pulmonary edema",
+      "C": "Chronic obstructive pulmonary disease",
+      "D": "Lobar bacterial pneumonia"
     },
-    "correctAnswer": "B",
-    "rationale": "ADA recommends a 75-g 2-hour OGTT at 4–12 weeks postpartum after gestational diabetes. It is more sensitive than A1c in the early postpartum period, when altered red-cell turnover and pregnancy-related changes can affect A1c.",
+    "correctAnswer": "A",
+    "rationale": "Sarcoidosis is supported by a compatible clinical presentation, nonnecrotizing granulomatous inflammation, and exclusion of alternative granulomatous diseases. Symmetric bilateral hilar lymphadenopathy is a classic thoracic pattern. Diagnosis requires integrating clinical and histologic findings rather than relying on serum ACE alone.",
     "distractorRationales": {
-      "A": "Prior gestational diabetes confers substantial future type 2 diabetes risk, so postpartum screening is required even without symptoms.",
-      "C": "Urine glucose is not an adequate screening test for persistent dysglycemia.",
-      "D": "A1c alone is less reliable in the early postpartum period and is not the preferred test at 4–12 weeks."
+      "B": "Pulmonary edema causes vascular congestion and interstitial or alveolar opacities, not symmetric hilar adenopathy with granulomas.",
+      "C": "COPD is characterized by persistent airflow obstruction and does not explain granulomatous lymphadenitis.",
+      "D": "Lobar pneumonia generally produces focal air-space consolidation and acute infectious symptoms rather than this chronic granulomatous pattern."
     },
-    "clinicalPearl": "If postpartum testing is normal, continue lifelong screening for diabetes or prediabetes at least every 1–3 years.",
+    "clinicalPearl": "Diagnose sarcoidosis by compatible presentation, granulomatous inflammation when tissue is needed, and exclusion of infection or other causes; serum ACE is not diagnostic.",
     "references": [
       {
-        "organization": "American Diabetes Association",
-        "publicationDate": "2025",
-        "title": "Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2025",
-        "url": "https://diabetesjournals.org/care/article/48/Supplement_1/S306/157566/15-Management-of-Diabetes-in-Pregnancy"
+        "organization": "American Thoracic Society",
+        "publicationDate": "2020",
+        "title": "Diagnosis and Detection of Sarcoidosis: An Official ATS Clinical Practice Guideline",
+        "url": "https://www.atsjournals.org/doi/10.1164/rccm.202002-0251ST"
       }
     ],
     "pediatric": false,
@@ -421,32 +421,32 @@
   },
   {
     "id": "PANCE-0533",
-    "domain": "Reproductive",
-    "subcategory": "Suspected endometriosis with persistent dysmenorrhea",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Pulmonary",
+    "subcategory": "Ventilation-perfusion physiology—pulmonary embolism",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 27-year-old has progressive dysmenorrhea, deep dyspareunia, and cyclic pelvic pain. Pregnancy testing is negative, pelvic examination is otherwise reassuring, and she desires treatment. Which initial approach is reasonable when endometriosis is suspected?",
+    "stem": "A segmental pulmonary embolus blocks perfusion to a ventilated region of lung. What happens to the ventilation-perfusion ratio in the affected region?",
     "options": {
-      "A": "Require diagnostic laparoscopy before any treatment",
-      "B": "Prescribe prolonged broad-spectrum antibiotics",
-      "C": "Offer empiric hormonal suppression, such as combined hormonal contraception or a progestin, if not contraindicated",
-      "D": "Recommend hysterectomy as first-line treatment"
+      "A": "It approaches zero because ventilation stops while perfusion continues",
+      "B": "It increases because perfusion falls relative to ventilation, creating alveolar dead space",
+      "C": "It remains unchanged because ventilation and perfusion decrease equally",
+      "D": "It decreases because pulmonary blood flow increases"
     },
-    "correctAnswer": "C",
-    "rationale": "Current endometriosis guidance supports clinical diagnosis and empiric medical treatment for suspected endometriosis; hormonal therapy can be offered without requiring surgical confirmation when appropriate.",
+    "correctAnswer": "B",
+    "rationale": "Pulmonary embolism reduces perfusion to ventilated alveoli, increasing the local V/Q ratio and producing alveolar dead space. Blood flow is redistributed to other regions, and overall gas exchange may become inefficient, contributing to hypoxemia and an increased alveolar-arterial oxygen gradient.",
     "distractorRationales": {
-      "A": "Laparoscopy is not required before starting empiric treatment in a patient with a compatible presentation and no concerning alternative diagnosis.",
-      "B": "Endometriosis is not a bacterial infection, so antibiotics are not indicated.",
-      "D": "Hysterectomy is not first-line treatment and is inappropriate for many patients who desire future fertility."
+      "A": "A V/Q ratio approaching zero describes perfused but unventilated alveoli, as in a shunt, not an embolized ventilated region.",
+      "C": "Ventilation may continue while perfusion is abruptly reduced, so the ratio does not remain unchanged.",
+      "D": "The defining regional change is reduced perfusion, not increased blood flow."
     },
-    "clinicalPearl": "Use imaging to evaluate suspected endometrioma or deep disease and refer when symptoms persist, diagnosis is uncertain, or fertility concerns guide care.",
+    "clinicalPearl": "Pulmonary embolism creates high-V/Q dead-space regions; pneumonia or airway obstruction can create low-V/Q regions or shunt.",
     "references": [
       {
-        "organization": "ESHRE",
-        "publicationDate": "2022",
-        "title": "Guideline: Endometriosis",
-        "url": "https://www.eshre.eu/Guideline/Endometriosis"
+        "organization": "National Library of Medicine, NCBI Bookshelf",
+        "publicationDate": "2023",
+        "title": "Physiology, Respiratory Drive",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK482414/"
       }
     ],
     "pediatric": false,
@@ -456,35 +456,35 @@
   },
   {
     "id": "PANCE-0534",
-    "domain": "Reproductive",
-    "subcategory": "Postpartum contraception during breastfeeding",
-    "clinicalTask": "health_maintenance_prevention",
-    "population": "Adult",
+    "domain": "Renal",
+    "subcategory": "Nephrotic syndrome in children—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
     "difficulty": "moderate",
-    "stem": "A breastfeeding patient is 3 weeks postpartum and requests contraception. She has no contraindications to progestin-only methods and wishes to avoid estrogen. Which option is appropriate now?",
+    "stem": "A 6-year-old develops progressive periorbital edema followed by dependent edema and abdominal distention. Urinalysis shows 4+ protein with no hematuria; serum albumin is 1.8 g/dL and cholesterol is elevated. Which diagnosis best explains these findings?",
     "options": {
-      "A": "Combined estrogen-progestin contraception as the preferred immediate postpartum method for every patient",
-      "B": "A progestin-only contraceptive method, selected through shared decision-making",
-      "C": "No contraception is needed until menstruation resumes",
-      "D": "Copper IUD insertion is prohibited throughout breastfeeding"
+      "A": "Acute poststreptococcal glomerulonephritis",
+      "B": "Nephrotic syndrome",
+      "C": "Uncomplicated urinary tract infection",
+      "D": "Renal tubular acidosis"
     },
     "correctAnswer": "B",
-    "rationale": "Progestin-only contraceptive methods can generally be initiated in the early postpartum period, including during breastfeeding, after individualized assessment. Estrogen-containing combined methods are restricted in the early postpartum period because of venous thromboembolism risk and potential effects on lactation.",
+    "rationale": "Nephrotic syndrome is characterized by heavy proteinuria, hypoalbuminemia, edema, and often hyperlipidemia. In children, minimal change disease is a common cause. Evaluation should quantify proteinuria, assess renal function and complications, and follow current pediatric nephrotic-syndrome guidance.",
     "distractorRationales": {
-      "A": "Combined hormonal contraception is not the preferred immediate postpartum method because postpartum VTE risk is elevated and eligibility depends on timing and risk factors.",
-      "C": "Ovulation can precede the first postpartum menses, so pregnancy is possible before menstruation resumes.",
-      "D": "IUDs are compatible with breastfeeding; timing and postpartum expulsion/perforation considerations guide placement."
+      "A": "Poststreptococcal glomerulonephritis more often causes hematuria, hypertension, reduced complement, and a nephritic rather than predominantly nephrotic pattern.",
+      "C": "A urinary tract infection does not explain severe hypoalbuminemia, generalized edema, and heavy proteinuria.",
+      "D": "Renal tubular acidosis causes acid-base and electrolyte abnormalities, not the nephrotic pattern of protein loss and edema."
     },
-    "clinicalPearl": "Use the current U.S. Medical Eligibility Criteria and assess postpartum VTE risk, breastfeeding goals, and patient preference.",
+    "clinicalPearl": "In a child with edema and heavy proteinuria, assess serum albumin, renal function, blood pressure, and complications; distinguish nephrotic from nephritic features.",
     "references": [
       {
-        "organization": "CDC",
-        "publicationDate": "2024",
-        "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
-        "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm"
+        "organization": "KDIGO",
+        "publicationDate": "2025",
+        "title": "Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children",
+        "url": "https://kdigo.org/guidelines/nephrotic-syndrome-in-children/"
       }
     ],
-    "pediatric": false,
+    "pediatric": true,
     "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
@@ -492,31 +492,31 @@
   {
     "id": "PANCE-0535",
     "domain": "Renal",
-    "subcategory": "Acute kidney injury from volume depletion",
-    "clinicalTask": "clinical_intervention",
+    "subcategory": "Renal physiology—countercurrent multiplication",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 76-year-old has had 3 days of vomiting and poor oral intake. Blood pressure is 92/58 mm Hg, mucous membranes are dry, and creatinine has risen from 0.9 to 1.8 mg/dL. There is no pulmonary edema or known heart failure. What is the initial management?",
+    "stem": "A patient with intact renal function is able to produce concentrated urine during dehydration. Which nephron process is primarily responsible for generating the hyperosmotic medullary interstitium that permits water reabsorption from the collecting duct?",
     "options": {
-      "A": "Begin IV isotonic crystalloid resuscitation and reassess perfusion and urine output",
-      "B": "Give high-dose loop diuretics to force urine production",
-      "C": "Restrict all fluids",
-      "D": "Start dialysis immediately based only on the creatinine value"
+      "A": "Active sodium chloride reabsorption in the thick ascending limb, which is relatively impermeable to water",
+      "B": "Passive water reabsorption in the thick ascending limb",
+      "C": "Glucose secretion into the collecting duct",
+      "D": "Urea filtration without medullary recycling"
     },
     "correctAnswer": "A",
-    "rationale": "The presentation suggests prerenal AKI from hypovolemia. Restore intravascular volume with isotonic crystalloid while monitoring response, electrolytes, urine output, and potential alternative causes.",
+    "rationale": "The thick ascending limb actively reabsorbs sodium, potassium, and chloride while remaining relatively impermeable to water. This single effect, multiplied along the loop of Henle by countercurrent flow, establishes the medullary osmotic gradient. ADH then increases collecting-duct water permeability, allowing water to move into the hyperosmotic medulla.",
     "distractorRationales": {
-      "B": "Diuretics do not correct volume depletion and can worsen renal hypoperfusion; they are used for volume overload, not to treat AKI itself.",
-      "C": "Fluid restriction would worsen hypovolemia and renal perfusion.",
-      "D": "Dialysis is based on complications such as refractory hyperkalemia, acidosis, pulmonary edema, or uremic complications, not an isolated creatinine value."
+      "B": "The thick ascending limb is relatively impermeable to water; this separation of salt transport from water movement is central to countercurrent multiplication.",
+      "C": "Glucose is normally reabsorbed in the proximal tubule and does not generate the medullary osmotic gradient.",
+      "D": "Urea recycling contributes to inner medullary osmolality, but filtration alone without recycling does not explain countercurrent multiplication."
     },
-    "clinicalPearl": "Review nephrotoxic medications and assess for obstruction; reassess renal function after hemodynamic correction.",
+    "clinicalPearl": "The thick ascending limb is the nephron's major diluting segment and helps build the medullary gradient; ADH uses that gradient to concentrate urine.",
     "references": [
       {
-        "organization": "KDIGO",
-        "publicationDate": "2012",
-        "title": "Clinical Practice Guideline for Acute Kidney Injury",
-        "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+        "organization": "National Library of Medicine, NCBI Bookshelf",
+        "publicationDate": "2023",
+        "title": "Physiology, Kidney",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK538339/"
       }
     ],
     "pediatric": false,
@@ -526,67 +526,67 @@
   },
   {
     "id": "PANCE-0536",
-    "domain": "Renal",
-    "subcategory": "Recurrent calcium oxalate nephrolithiasis—dietary prevention",
-    "clinicalTask": "health_maintenance_prevention",
+    "domain": "Reproductive",
+    "subcategory": "Secondary amenorrhea—focused history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 48-year-old has recurrent calcium oxalate stones. A 24-hour urine collection shows low volume and elevated urinary calcium. Which dietary advice is appropriate to reduce recurrence?",
+    "stem": "A 27-year-old who previously had regular menses has had no menstrual period for 4 months. Which additional history is most useful in prioritizing the initial evaluation?",
     "options": {
-      "A": "Restrict dietary calcium to near zero",
-      "B": "Increase sodium intake to promote calcium excretion",
-      "C": "Maintain normal dietary calcium, reduce sodium, and increase fluid intake to produce at least 2.5 L of urine daily",
-      "D": "Avoid all fruits and vegetables"
+      "A": "Recent weight change, exercise intensity, stress, galactorrhea, headaches or visual symptoms, and symptoms of androgen excess",
+      "B": "Whether the patient prefers a morning appointment",
+      "C": "Whether the patient has a remote history of otitis externa",
+      "D": "Whether the patient has seasonal pollen allergies"
     },
-    "correctAnswer": "C",
-    "rationale": "Stone prevention includes sufficient fluid to achieve a urine volume of at least 2.5 L/day, normal dietary calcium intake, and sodium reduction. Low-calcium diets can increase intestinal oxalate absorption and stone risk.",
+    "correctAnswer": "A",
+    "rationale": "The history of secondary amenorrhea should assess pregnancy possibility, weight change, restrictive eating, intense exercise, stress, medications, galactorrhea, symptoms of thyroid dysfunction, headaches or visual-field changes, and androgen excess. These details help prioritize pregnancy testing and evaluation for hypothalamic, pituitary, ovarian, thyroid, or androgen-related causes.",
     "distractorRationales": {
-      "A": "Severe calcium restriction can increase oxalate absorption and is not recommended for routine calcium stone prevention.",
-      "B": "High sodium intake increases urinary calcium excretion and can promote calcium stone formation.",
-      "D": "A blanket restriction of fruits and vegetables is not evidence-based and may reduce beneficial dietary alkali."
+      "B": "Appointment preference does not contribute to the differential diagnosis.",
+      "C": "Remote otitis externa is unrelated to menstrual disruption.",
+      "D": "Seasonal allergies do not meaningfully narrow the causes of secondary amenorrhea."
     },
-    "clinicalPearl": "Use stone analysis and metabolic evaluation to individualize prevention; consider thiazide therapy for selected patients with persistent hypercalciuria.",
+    "clinicalPearl": "Exclude pregnancy first, then use weight/exercise history, galactorrhea, neurologic symptoms, thyroid features, and hyperandrogenism to guide secondary-amenorrhea testing.",
     "references": [
       {
-        "organization": "American Urological Association",
-        "publicationDate": "2026",
-        "title": "Medical Management of Kidney Stones: AUA Guideline (2026), Parts I and II",
-        "url": "https://www.auajournals.org/doi/10.1097/JU.0000000000005227"
+        "organization": "American Society for Reproductive Medicine",
+        "publicationDate": "2024",
+        "title": "Current Evaluation of Amenorrhea: A Committee Opinion",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea-a-committee-opinion-2024/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0537",
-    "domain": "Hematologic",
-    "subcategory": "Vitamin B12 deficiency with neurologic manifestations",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Reproductive",
+    "subcategory": "Preconception care—folic acid supplementation",
+    "clinicalTask": "health_maintenance_prevention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 63-year-old with a vegan diet has macrocytosis, paresthesias, impaired vibration sense, and a low serum vitamin B12 concentration. Which treatment is most appropriate?",
+    "stem": "A 26-year-old who could become pregnant is not currently using contraception and asks about routine prevention of neural tube defects. There is no prior pregnancy affected by a neural tube defect and no known high-risk condition. What is the recommended daily folic acid intake?",
     "options": {
-      "A": "Folate alone",
-      "B": "Vitamin B12 replacement promptly, using a route and regimen appropriate to severity and cause",
-      "C": "Iron therapy alone",
-      "D": "No treatment unless anemia becomes severe"
+      "A": "50 mcg",
+      "B": "100 mcg",
+      "C": "400–800 mcg",
+      "D": "5 mg for every person regardless of risk"
     },
-    "correctAnswer": "B",
-    "rationale": "Vitamin B12 deficiency with neurologic findings requires prompt B12 replacement to prevent potentially irreversible neurologic injury. Parenteral treatment is commonly used when neurologic manifestations or malabsorption are present; high-dose oral therapy may be appropriate in selected cases.",
+    "correctAnswer": "C",
+    "rationale": "The USPSTF recommends that all persons planning to or capable of pregnancy take a daily supplement containing 0.4–0.8 mg (400–800 mcg) of folic acid. Begin at least 1 month before conception and continue through the first 2–3 months of pregnancy. Higher-dose regimens are reserved for selected high-risk situations under clinician guidance.",
     "distractorRationales": {
-      "A": "Folate alone can improve megaloblastic anemia while allowing B12-related neurologic injury to progress.",
-      "C": "Iron does not correct cobalamin deficiency or its neurologic manifestations.",
-      "D": "Treatment should not be delayed because neurologic injury can occur even without severe anemia."
+      "A": "50 mcg is far below the recommended preventive dose.",
+      "B": "100 mcg is below the recommended 400–800 mcg daily amount.",
+      "D": "A 5-mg dose is not the routine recommendation for all people and may be considered only in selected high-risk circumstances."
     },
-    "clinicalPearl": "Investigate the cause, including dietary intake, pernicious anemia, gastrointestinal surgery, and malabsorption; monitor response and replace lifelong when the cause is irreversible.",
+    "clinicalPearl": "Recommend 400–800 mcg folic acid daily for anyone who could become pregnant, starting before conception; identify high-risk situations that need individualized dosing.",
     "references": [
       {
-        "organization": "NICE",
-        "publicationDate": "2024",
-        "title": "Vitamin B12 Deficiency in Over 16s: Diagnosis and Management (NG239)",
-        "url": "https://www.nice.org.uk/guidance/ng239"
+        "organization": "U.S. Preventive Services Task Force",
+        "publicationDate": "2023",
+        "title": "Folic Acid Supplementation to Prevent Neural Tube Defects: Preventive Medication",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/folic-acid-for-the-prevention-of-neural-tube-defects-preventive-medication"
       }
     ],
     "pediatric": false,
@@ -596,32 +596,32 @@
   },
   {
     "id": "PANCE-0538",
-    "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Diabetic gastroparesis—initial dietary management",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Hematologic",
+    "subcategory": "G6PD deficiency—oxidative hemolysis diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 55-year-old with longstanding diabetes has early satiety, postprandial fullness, and nausea. Gastric emptying scintigraphy confirms delayed emptying without mechanical obstruction. Which dietary approach is recommended as part of initial management?",
+    "stem": "A 25-year-old develops jaundice, dark urine, and fatigue 2 days after starting trimethoprim-sulfamethoxazole. Hemoglobin falls, reticulocyte count rises, and peripheral smear shows bite cells. Which diagnosis is most likely?",
     "options": {
-      "A": "Large high-fat meals twice daily",
-      "B": "A high-residue diet with large raw vegetable portions",
-      "C": "Small, frequent meals that are low in fat and small-particle in texture",
-      "D": "Routine total parenteral nutrition"
+      "A": "Warm autoimmune hemolytic anemia",
+      "B": "Glucose-6-phosphate dehydrogenase deficiency with oxidative hemolysis",
+      "C": "Iron deficiency anemia",
+      "D": "Aplastic anemia"
     },
-    "correctAnswer": "C",
-    "rationale": "The ACG gastroparesis guideline supports a small-particle diet, which is generally better tolerated and may improve symptoms and gastric emptying. Small, frequent, low-fat meals are commonly used.",
+    "correctAnswer": "B",
+    "rationale": "G6PD deficiency reduces the erythrocyte's ability to regenerate reduced glutathione and protect against oxidative stress. Infection, fava beans, and selected medications can precipitate acute hemolysis. Bite cells and Heinz bodies support oxidative damage; enzyme testing may be falsely normal during acute hemolysis and should be repeated after recovery if suspicion remains.",
     "distractorRationales": {
-      "A": "Large high-fat meals delay gastric emptying and commonly worsen symptoms.",
-      "B": "High-fiber, bulky foods may be poorly tolerated and can increase bezoar risk in gastroparesis.",
-      "D": "Parenteral nutrition is reserved for selected severe cases when oral or enteral nutrition is inadequate; it is not initial therapy."
+      "A": "Warm autoimmune hemolysis is usually associated with spherocytes and a positive direct antiglobulin test rather than a classic oxidant-triggered bite-cell pattern.",
+      "C": "Iron deficiency causes microcytic anemia and does not explain abrupt hemoglobinuria after an oxidant medication.",
+      "D": "Aplastic anemia causes reduced marrow production and reticulocytopenia, not an acute reticulocytosis with hemolysis."
     },
-    "clinicalPearl": "Optimize glycemic control, review medications that delay gastric emptying, and consider a prokinetic for persistent symptoms after shared decision-making.",
+    "clinicalPearl": "Suspect G6PD deficiency after oxidant exposure with acute hemolysis and bite cells; a normal enzyme assay during the episode may need repeat testing after recovery.",
     "references": [
       {
-        "organization": "ACG",
-        "publicationDate": "2022",
-        "title": "ACG Clinical Guideline: Gastroparesis",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9373497/"
+        "organization": "American Academy of Family Physicians",
+        "publicationDate": "2020",
+        "title": "Hemolytic Anemia: Evaluation and Differential Diagnosis",
+        "url": "https://www.aafp.org/pubs/afp/issues/2018/0915/p354.html"
       }
     ],
     "pediatric": false,
@@ -631,32 +631,32 @@
   },
   {
     "id": "PANCE-0539",
-    "domain": "Psychiatry/Behavioral",
-    "subcategory": "Alcohol use disorder—medication treatment",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Professional Practice",
+    "subcategory": "Conflict of interest—transparent disclosure and patient-centered recommendations",
+    "clinicalTask": "professional_practice",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 46-year-old with moderate alcohol use disorder wants medication to support abstinence. He is not using opioids, has no acute hepatitis or liver failure, and renal function is adequate. Which medication is an evidence-based option?",
+    "stem": "A clinician receives a substantial financial incentive from a device manufacturer and is considering recommending that device to a patient when clinically equivalent alternatives are available. What is the most appropriate professional response?",
     "options": {
-      "A": "Naltrexone, after confirming no current opioid use and reviewing liver status",
-      "B": "Disulfiram without discussing adherence or alcohol exposure",
-      "C": "Benzodiazepines indefinitely as maintenance treatment",
-      "D": "Naloxone daily as an alcohol craving medication"
+      "A": "Recommend the device without disclosure because it is FDA-cleared",
+      "B": "Allow the manufacturer to explain the recommendation directly to the patient",
+      "C": "Disclose the relevant financial relationship, base recommendations on the patient's clinical interests and evidence, and follow institutional conflict-of-interest policies",
+      "D": "Document the incentive only if the patient asks"
     },
-    "correctAnswer": "A",
-    "rationale": "Naltrexone is an evidence-based medication for alcohol use disorder and can reduce heavy drinking and support abstinence. It must not be started in a patient currently using opioids or with physiologic opioid dependence, and hepatic status should be reviewed.",
+    "correctAnswer": "C",
+    "rationale": "Clinical recommendations must be based on patient welfare and evidence, not personal financial benefit. Relevant conflicts should be disclosed and managed according to professional and institutional policies. Transparency does not eliminate the conflict, but it supports informed decision-making and accountability.",
     "distractorRationales": {
-      "B": "Disulfiram is an option for selected motivated patients with appropriate supervision, but it is not the best general first choice and requires counseling about alcohol exposure and adherence.",
-      "C": "Benzodiazepines are used for acute alcohol withdrawal, not indefinite maintenance treatment of alcohol use disorder.",
-      "D": "Naloxone reverses opioid overdose and does not treat alcohol cravings."
+      "A": "Regulatory clearance does not establish that a device is the best choice for a particular patient or remove the need to manage a financial conflict.",
+      "B": "Delegating the discussion to the manufacturer does not satisfy the clinician's responsibility to provide unbiased counseling.",
+      "D": "Disclosure should not depend on whether a patient knows to ask; the conflict must be proactively managed."
     },
-    "clinicalPearl": "Combine medication with behavioral treatment and ongoing follow-up; acamprosate is another option, particularly when hepatic disease limits naltrexone.",
+    "clinicalPearl": "Identify, disclose, and manage financial conflicts; recommendations should reflect patient-specific evidence and shared decision-making.",
     "references": [
       {
-        "organization": "NIAAA",
-        "publicationDate": "2023",
-        "title": "Treatment for Alcohol Problems: Finding and Getting Help",
-        "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/treatment-alcohol-problems-finding-and-getting-help"
+        "organization": "American Medical Association",
+        "publicationDate": "2024",
+        "title": "Conflicts of Interest in Patient Care",
+        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/conflicts-interest-patient-care"
       }
     ],
     "pediatric": false,
@@ -666,32 +666,32 @@
   },
   {
     "id": "PANCE-0540",
-    "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "GERD—correct proton pump inhibitor administration",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Professional Practice",
+    "subcategory": "Medical record correction—preserving an accurate audit trail",
+    "clinicalTask": "professional_practice",
     "population": "Adult",
-    "difficulty": "easy",
-    "stem": "A 51-year-old with typical heartburn and no alarm features has been prescribed once-daily omeprazole but takes it at bedtime after dinner. Symptoms remain bothersome. What counseling is most appropriate before escalating therapy?",
+    "difficulty": "moderate",
+    "stem": "A clinician discovers that a signed note contains an incorrect medication dose. The error is identified after the encounter has closed. What is the appropriate way to correct the record?",
     "options": {
-      "A": "Take omeprazole only when severe pain begins",
-      "B": "Take the PPI 30–60 minutes before breakfast consistently",
-      "C": "Take two doses together after the evening meal",
-      "D": "Stop the medication after every symptom-free day"
+      "A": "Delete the signed note and recreate it without indicating a correction",
+      "B": "Use the approved amendment or addendum process, clearly identify the correction and date, and preserve the original entry and audit trail",
+      "C": "Ask an administrative employee to change the note under the clinician's login",
+      "D": "Leave the error unchanged because the encounter is closed"
     },
     "correctAnswer": "B",
-    "rationale": "PPIs are most effective when taken consistently 30–60 minutes before a meal, typically before breakfast for once-daily dosing, because active proton pumps are best inhibited when stimulated by food.",
+    "rationale": "A signed medical record should be corrected through the organization's approved amendment or addendum process. The correction must be attributable, dated, transparent, and preserve the original documentation and audit trail. Shared credentials or covert alteration undermine record integrity.",
     "distractorRationales": {
-      "A": "On-demand use may be suitable for selected patients after control, but it is not the preferred administration strategy for an initial therapeutic trial in persistent symptoms.",
-      "C": "Taking doses together after a meal does not optimize pump inhibition and increases exposure without a clear indication.",
-      "D": "Intermittent stopping prevents a consistent therapeutic trial and may lead to recurrent symptoms."
+      "A": "Deleting or silently replacing a signed note destroys the audit trail and may constitute falsification.",
+      "C": "Another person should not alter documentation under the clinician's credentials; entries must be attributable to the actual author.",
+      "D": "Leaving a clinically meaningful error uncorrected can propagate unsafe information into future care."
     },
-    "clinicalPearl": "Reassess adherence and timing before labeling GERD as refractory; dysphagia, bleeding, weight loss, or persistent vomiting warrants further evaluation.",
+    "clinicalPearl": "Correct signed records with a dated, attributable addendum that preserves the original entry; never backdate, overwrite, or share login credentials.",
     "references": [
       {
-        "organization": "ACG",
-        "publicationDate": "2022",
-        "title": "ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8754510/"
+        "organization": "American Health Information Management Association",
+        "publicationDate": "2023",
+        "title": "Amendments in the Legal Health Record",
+        "url": "https://www.ahima.org/"
       }
     ],
     "pediatric": false,
