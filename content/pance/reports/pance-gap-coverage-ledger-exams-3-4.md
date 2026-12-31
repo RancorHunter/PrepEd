@@ -160,3 +160,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Clostridioides difficile infection | Written | PANCE-0698 |
 | Informed refusal | Written | PANCE-0699 |
 | Screening test specificity | Written | PANCE-0700 |
+
+
+## Written in Exam 3 Batch 035
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Thoracic aortic aneurysm surveillance | Written | PANCE-0701 |
+| Lung abscess | Written | PANCE-0702 |
+| Acute upper gastrointestinal bleeding | Written | PANCE-0703 |
+| Thyroid storm | Written | PANCE-0704 |
+| Nephrolithiasis—calcium oxalate prevention | Written | PANCE-0705 |
+| Transverse myelitis | Written | PANCE-0706 |
+| Osteonecrosis of the femoral head | Written | PANCE-0707 |
+| von Willebrand disease | Written | PANCE-0708 |
+| Cutaneous squamous cell carcinoma | Written | PANCE-0709 |
+| Tardive dyskinesia | Written | PANCE-0710 |
+| Uveitis | Written | PANCE-0711 |
+| Gestational trophoblastic disease | Written | PANCE-0712 |
+| Pediatric diabetic ketoacidosis | Written | PANCE-0713 |
+| Pediatric growth faltering | Written | PANCE-0714 |
+| Pediatric congenital heart disease—coarctation | Written | PANCE-0715 |
+| Latent tuberculosis infection | Written | PANCE-0716 |
+| HIV opportunistic infection prophylaxis | Written | PANCE-0717 |
+| Mandatory reporting of suspected child abuse | Written | PANCE-0718 |
+| Number needed to treat | Written | PANCE-0719 |
+| Rh(D) alloimmunization prevention | Written | PANCE-0720 |
