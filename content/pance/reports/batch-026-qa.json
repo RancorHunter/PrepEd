@@ -55,5 +55,27 @@
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "A targeted lexical similarity comparison against the full current Exam 2 inventory identified several repeated clinical decisions. The following were replaced with different tested decisions: Batch 024 PANCE-0491 (OCD overlap) and PANCE-0494 (renal autoregulation overlap) and PANCE-0499 (Bell palsy overlap); Batch 025 PANCE-0501 (suicide-risk interview overlap), PANCE-0502 (acne overlap), PANCE-0507 (AAA screening overlap), PANCE-0508 (hypertension confirmation overlap), and PANCE-0509 (melanoma overlap); Batch 026 PANCE-0525 (angle-closure glaucoma overlap), PANCE-0526 (testicular torsion overlap), PANCE-0529 (PMR history overlap), PANCE-0533 (V/Q physiology overlap), and PANCE-0540 (medical-record correction overlap). The current automated lexical scan found no high-similarity pair involving these corrected items at the review threshold; a full manual semantic duplicate audit remains outstanding.",
   "replacement": "All 20 items in Batch 026 were substantively replaced while preserving IDs PANCE-0521–PANCE-0540 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, health maintenance, and professional-practice decisions; it removes the prior batch's concentration in pharmacotherapy and intervention.",
-  "authoringStatus": "complete_draft"
+  "authoringStatus": "complete_draft",
+  "referenceCurrencyUpdates": [
+    {
+      "id": "PANCE-0525",
+      "change": "Updated anterior uveitis reference to the AAO's 2025 diagnostic guidance.",
+      "status": "specific current AAO source confirmed."
+    },
+    {
+      "id": "PANCE-0526",
+      "change": "Updated testicular cancer reference to the AUA guideline amended in 2023.",
+      "status": "AUA guidance confirms a solid testicular mass is managed as malignant until proven otherwise and recommends ultrasound and tumor markers."
+    },
+    {
+      "id": "PANCE-0531",
+      "change": "Updated bronchiectasis reference from the 2017 ERS guideline to the 2025 ERS adult bronchiectasis guideline.",
+      "status": "2025 guideline identified and confirmed."
+    },
+    {
+      "id": "PANCE-0538",
+      "change": "Updated G6PD deficiency reference from an older AAFP review to the current Merck Manual Professional topic.",
+      "status": "source confirms oxidant-triggered hemolysis and false-negative enzyme testing during acute hemolysis."
+    }
+  ]
 }
