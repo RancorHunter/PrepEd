@@ -169,6 +169,13 @@ Counts were recomputed from all 300 current records in Batches 015–029 after t
 - Batch 026: updated anterior uveitis (AAO 2025), testicular cancer (AUA 2023 amendment), adult bronchiectasis (ERS 2025), and G6PD deficiency (current Merck Manual Professional topic).
 - The source pages/guidelines were located and the reference fields were fetched back from GitHub. These updates improve source specificity and currency but do not replace claim-by-claim verification of every option, answer key, or rationale.
 
+### Batch 027 evidence verification — 2026-12-31
+- All 20 items `PANCE-0541`–`PANCE-0560` received author-level answer-key, rationale, distractor, topic-matched source, and source-currency verification.
+- Completed metadata for 12 previously generic/current-only references; updated acute otitis externa to the AAO-HNSF guideline and gout diagnosis to EULAR 2018 recommendations.
+- Clarified the gout rationale: classic podagra is strongly suggestive, but synovial-fluid monosodium urate crystals provide definitive confirmation and serum urate alone is insufficient.
+- Added DSM-5-TR diagnostic criteria to the bipolar I item.
+- The 20 questions are marked `evidence_based_verified`; all remain `not_independently_reviewed`.
+
 ### Additional source corrections in Batches 015–016
 - `PANCE-0305`: added the 2021 Pituitary Society consensus for Cushing disease diagnosis alongside the Endocrine Society screening guideline.
 - `PANCE-0340`: replaced the generic AHIMA homepage with the AHIMA EHR amendments toolkit and CMS documentation-integrity guidance.
