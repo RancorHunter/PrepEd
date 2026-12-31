@@ -430,39 +430,39 @@
       "clinicalReviewStatus": "not_independently_reviewed"
     },
     {
-      "id": "PANCE-0223",
       "domain": "Psychiatry/behavioral",
-      "subcategory": "Delirium—acute fluctuating inattention",
+      "subcategory": "Brief psychotic disorder—clinical diagnosis",
       "clinicalTask": "most_likely_diagnosis",
       "population": "Adult",
       "difficulty": "moderate",
-      "stem": "An 83-year-old hospitalized with a urinary infection becomes acutely disoriented over several hours. Attention fluctuates, the patient cannot sustain a conversation, and symptoms are worse at night. Family reports normal cognition before admission. Which diagnosis is most likely?",
+      "stem": "A 29-year-old develops abrupt delusions, auditory hallucinations, and disorganized speech after a major acute stressor. Symptoms have lasted 10 days and caused marked functional disruption. There is no substance exposure or mood episode, and the patient returns fully to baseline by the end of the month. Which diagnosis best fits this course?",
       "options": {
-        "A": "Delirium",
-        "B": "Major neurocognitive disorder with gradual progression",
-        "C": "Persistent depressive disorder",
-        "D": "Schizophrenia with chronic psychosis"
+        "A": "Schizophrenia",
+        "B": "Schizophreniform disorder",
+        "C": "Brief psychotic disorder",
+        "D": "Delusional disorder"
       },
-      "correctAnswer": "A",
-      "rationale": "Delirium is an acute and often fluctuating disturbance in attention and awareness, developing over hours to days and commonly triggered by infection, medications, metabolic abnormalities, or hospitalization. A previously normal baseline and rapid fluctuating change favor delirium over chronic neurocognitive or primary psychiatric disorders.",
+      "correctAnswer": "C",
+      "rationale": "Brief psychotic disorder involves one or more psychotic symptoms lasting at least 1 day but less than 1 month, followed by full return to the premorbid level of functioning. A marked stressor may be present, but the duration and complete recovery distinguish it from longer psychotic disorders.",
       "distractorRationales": {
-        "B": "Major neurocognitive disorder generally progresses gradually rather than causing an abrupt fluctuating change over hours.",
-        "C": "Persistent depressive disorder is chronic and does not explain acute fluctuating attention and awareness in a medically ill inpatient.",
-        "D": "Schizophrenia is a primary psychotic disorder and does not account for the acute fluctuating inattention and altered awareness."
+        "A": "Schizophrenia requires at least 6 months of continuous disturbance and usually functional decline.",
+        "B": "Schizophreniform disorder lasts at least 1 month but less than 6 months and does not require full recovery within a month.",
+        "D": "Delusional disorder is characterized by persistent delusions and does not explain the acute polymorphic psychotic syndrome with full recovery."
       },
-      "clinicalPearl": "Acute fluctuating inattention in a medically ill older adult is delirium until another cause is established.",
+      "clinicalPearl": "Psychosis lasting at least 1 day but less than 1 month with full return to baseline supports brief psychotic disorder.",
       "references": [
         {
-          "organization": "NICE",
-          "publicationDate": "2010; amended 2023",
-          "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care (CG103)",
-          "url": "https://www.nice.org.uk/guidance/cg103"
+          "organization": "American Psychiatric Association",
+          "publicationDate": "2022",
+          "title": "DSM-5-TR",
+          "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
         }
       ],
       "pediatric": false,
       "surgical": false,
       "authoringStatus": "evidence_based_verified",
-      "clinicalReviewStatus": "not_independently_reviewed"
+      "clinicalReviewStatus": "not_independently_reviewed",
+      "id": "PANCE-0223"
     },
     {
       "id": "PANCE-0224",
