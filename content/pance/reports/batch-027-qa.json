@@ -16,17 +16,17 @@
     "rationalePearlAndReferenceEach": true
   },
   "answerDistribution": {
-    "A": 5,
-    "B": 5,
+    "A": 4,
+    "B": 6,
     "C": 5,
     "D": 5
   },
   "overlays": {
     "pediatric": 0,
     "surgical": 0,
-    "exam2CumulativeAfterBatch027": {
+    "exam2CumulativeAfterBatch": {
       "pediatric": 39,
-      "surgical": 30
+      "surgical": 28
     },
     "targets": {
       "pediatric": "36–45/300",
@@ -36,5 +36,11 @@
   "evidenceReview": "Author-level review of clinical applicability, keyed answer, rationale, each displayed distractor, clinical pearl, and topic-matched professional guidance. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Compared topics and clinical decisions against the reviewed recent batch inventory (Batches 023–026) and identified no direct repeat. Full-bank semantic duplicate screening remains outstanding.",
-  "limitations": "Some referenced guidance predates 2025; retain for stable recommendations but recheck currency and updates during final evidence audit."
+  "limitations": "Some referenced guidance predates 2025; retain for stable recommendations but recheck currency and updates during final evidence audit.",
+  "correctiveAudit": {
+    "duplicateRemediation": [
+      "PANCE-0544 replaced repeated OSA diagnostic-testing decision with psoriasis examination item",
+      "PANCE-0553 replaced repeated knee-OA management decision with rotator-cuff examination item"
+    ]
+  }
 }
