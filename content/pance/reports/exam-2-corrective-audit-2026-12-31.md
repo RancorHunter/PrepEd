@@ -118,3 +118,7 @@ Task distribution remains a major unresolved defect. The next correction phase m
 5. Complete independent clinician review and integrated exam/runtime validation.
 
 **Disposition:** Exam 2 remains populated but is not release-verified. The structural and targeted corrective changes above do not resolve the remaining blueprint imbalance or substitute for independent clinician review.
+
+## Structural metadata reconciliation — 2026-12-31
+
+The missing item-level status fields identified during the Exam 2 structural pass have been normalized in Batches 027–029. All 60 questions in those batches now contain both `authoringStatus` and `clinicalReviewStatus`; all 60 are explicitly marked `not_independently_reviewed`. Batch 027 and Batch 029 retain `evidence_based_verified` where their item-level evidence audit documents the checks; Batch 028 items lacking that evidence state are marked `complete_draft` rather than overstating verification. This resolves the missing-field defect only; it does not resolve Exam 2's blueprint task/domain imbalance, full-bank semantic overlap, or source-currency review.
