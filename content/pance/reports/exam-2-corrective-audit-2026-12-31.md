@@ -10,6 +10,11 @@
 
 ## Corrections completed
 
+### Batch 025 reference currency review — 2026-12-31
+- `PANCE-0519`: replaced the 2013 Endocrine Society PCOS citation with the 2023 international evidence-based PCOS guideline.
+- `PANCE-0512`: made the source status explicit: the 2018 USPSTF statement remains the final USPSTF recommendation while its update is in progress; the 2024 USPSTF document is a draft, and HRSA's 2026 cervical-screening update has a 2027 plan-year effective date. These sources are separately labelled to avoid presenting draft/future guidance as the current USPSTF final statement.
+- Both reference changes were fetched and verified in Batch 025. They are citation currency corrections, not independent confirmation of all clinical content. Neither item is independently clinician-reviewed.
+
 ### Batch 026 reference currency review — 2026-12-31
 - `PANCE-0522`: updated the cited asthma strategy from GINA 2025 to the official GINA 2026 Strategy Report.
 - `PANCE-0536`: updated the cited kidney-stone guideline from the 2014 AUA guidance to the 2026 AUA Medical Management of Kidney Stones guideline (Parts I and II).
