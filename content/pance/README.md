@@ -68,6 +68,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300); all 300 source citations have completed source-currency review.
 - **Exam 2:** 300/300 populated (PANCE-0301–PANCE-0600); all eight clinical-task distributions match targets. Small content-domain deviations are recorded transparently in the cross-exam audit; no unsupported relabeling was used.
 - **Cross-exam audit:** `content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md`; manual adjudication of the listed high-overlap clusters is complete. Six Batch 029 replacements and three additional confirmed duplicate replacements are documented. Exam 2 task totals match targets.
+- **Exam 3 allocation plan:** `content/pance/reports/exam-3-blueprint-allocation-plan-2026-12-31.md`. Exam 3's 300-item domain quotas offset Exam 2's four one-item deficits and four one-item excesses, returning the combined Exams 1–3 distribution to the proportional 900-item target. No surplus questions are needed; Exam 3 remains a 300-question exam.
 - **Exam 1 overlays:** pediatric 40/300 (13.33%); surgical 26/300 (8.67%).
 - **Exam 2 overlays after direct recount:** pediatric 39/300 (13.00%; target 36–45); surgical 25/300 (8.33%; target 24–30).
 - **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
