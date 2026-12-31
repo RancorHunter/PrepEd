@@ -11,7 +11,7 @@
 
 ## Exam 2 overlays
 - Pediatric: 3 this batch; cumulative 23/300.
-- Surgical: 0 this batch; cumulative 18/300.
+- Surgical: 3 this batch; cumulative 21/300.
 - Targets: pediatric 36–45; surgical 24–30. Both remain below target.
 
 ## Evidence and limitations
