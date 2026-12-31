@@ -14,7 +14,7 @@ Batch 014 adds exactly 20 questions, IDs PANCE-0281 through PANCE-0300, completi
 ### Blueprint completion
 - Domains: Cardiovascular 3; Endocrine 1; EENT 2; GI/nutrition 1; Hematologic 1; Musculoskeletal 1; Neurologic 2; Psychiatry/behavioral 3; Pulmonary 3; Reproductive 2; Professional practice 1.
 - Tasks: history/examination 6; most likely diagnosis 2; health maintenance/prevention 6; foundational science 5; professional practice 1.
-- Pediatric overlay: 40/300 (13.33%), within NCCPA 12–15% range.
+- Pediatric overlay: 41/300 (13.67%), within NCCPA 12–15% range.
 - Surgical overlay: 26/300 (8.67%), within NCCPA 8–10% range.
 
 ### Source set

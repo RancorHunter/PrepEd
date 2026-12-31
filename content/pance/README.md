@@ -83,7 +83,7 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 **Exam 1 is complete at exactly 300 questions** (`PANCE-0001`–`PANCE-0300`). The final allocation is recorded in `content/pance/reports/batch-014-qa.json`.
 
-- Pediatric overlay: 40/300 (13.33%), within the NCCPA 12–15% target.
+- Pediatric overlay: 41/300 (13.67%), within the NCCPA 12–15% target.
 - Surgical overlay: 26/300 (8.67%), within the NCCPA 8–10% target.
 - Direct recount found 30 pediatric items among the 280 questions before Batch 014; Batch 013 QA had reported 29. Batch 014 records the reconciled cumulative count of 40.
 
@@ -148,6 +148,6 @@ All work remains confined to `feat/pance-question-bank` and the separate PANCE c
 - **Batch 014 distractor explanations:** 60/60 individualized.
 - **Batch 014 references:** 20/20 questions have topic-matched sources.
 - **Batch 014 duplicate review:** manual topic and clinical-decision comparison against prior 280 questions; no repeated clinical decision identified.
-- **Batch 014 overlays:** 10 pediatric and 1 surgical item.
+- **Batch 014 overlays:** 11 pediatric and 1 surgical item.
 - **Batch 014 QA register:** `content/pance/reports/batch-014-qa.json`.
 - **Batch 014 evidence report:** `content/pance/reports/batch-014-evidence-audit-2026-12-30.md`.
