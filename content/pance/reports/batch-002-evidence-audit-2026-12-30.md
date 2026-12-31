@@ -102,7 +102,7 @@ Batch 001 + Batch 002 = 70 questions. The remaining 230-question Exam 1 allocati
 | Musculoskeletal | 18 |
 | Neurologic | 15 |
 | Psychiatry/behavioral | 16 |
-| Pulmonary | 20 |
+| Pulmonary | 19 |
 | Renal | 10 |
 | Reproductive | 16 |
 | Professional practice | 16 |
