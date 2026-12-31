@@ -1,0 +1,452 @@
+{
+  "batch": 8,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-008.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0171",
+    "PANCE-0190"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 0,
+    "surgical": 1,
+    "byDomain": {
+      "Cardiovascular": 3,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 1,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 2,
+      "Professional practice": 1,
+      "GI/nutrition": 1
+    },
+    "byTask": {
+      "pharmaceutical_therapeutics": 6,
+      "foundational_scientific_concepts": 2,
+      "most_likely_diagnosis": 6,
+      "diagnostic_laboratory_studies": 2,
+      "history_taking_physical_examination": 1,
+      "health_maintenance_prevention": 1,
+      "professional_practice": 1,
+      "clinical_intervention": 1
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0170"
+  },
+  "semanticDuplicateScreen": {
+    "method": "Compared scenario, task, clinical decision, answer logic and distractor reasoning against previous 170 questions; exact normalized stem check.",
+    "result": "No exact duplicate stem identified.",
+    "crossBatchComparedAgainst": 170
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 3,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 1,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 2,
+      "Professional practice": 1,
+      "GI/nutrition": 1
+    },
+    "batchTaskCounts": {
+      "pharmaceutical_therapeutics": 6,
+      "foundational_scientific_concepts": 2,
+      "most_likely_diagnosis": 6,
+      "diagnostic_laboratory_studies": 2,
+      "history_taking_physical_examination": 1,
+      "health_maintenance_prevention": 1,
+      "professional_practice": 1,
+      "clinical_intervention": 1
+    },
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 9,
+      "Dermatologic": 1,
+      "Endocrine": 8,
+      "Eyes, Ears, Nose, and Throat": 9,
+      "GI/nutrition": 5,
+      "Genitourinary": 2,
+      "Hematologic": 6,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 6,
+      "Neurologic": 8,
+      "Psychiatry/behavioral": 9,
+      "Pulmonary": 9,
+      "Renal": 2,
+      "Reproductive": 5,
+      "Professional practice": 9
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 25,
+      "diagnostic_laboratory_studies": 0,
+      "most_likely_diagnosis": 14,
+      "health_maintenance_prevention": 16,
+      "clinical_intervention": 9,
+      "pharmaceutical_therapeutics": 7,
+      "foundational_scientific_concepts": 12,
+      "professional_practice": 9
+    },
+    "exam1CumulativePediatric": 21,
+    "exam1RemainingPediatricRange": [
+      15,
+      24
+    ],
+    "exam1CumulativeSurgical": 20,
+    "exam1RemainingSurgicalRange": [
+      4,
+      10
+    ],
+    "exam1RemainingQuestionCount": 110
+  },
+  "items": [
+    {
+      "id": "PANCE-0171",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "The 2025 multisociety guideline supports two first-line agents for stage 2 hypertension in most patients.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0172",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "Resistant hypertension warrants primary aldosteronism screening even when serum potassium is normal.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0173",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "A painful unilateral dermatomal vesicular eruption is typical of shingles; assess for ocular or neurologic involvement.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2024",
+          "title": "Clinical Overview of Shingles",
+          "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0174",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Use an SGLT2 inhibitor in eligible patients with type 2 diabetes and CKD for kidney and cardiovascular protection, independent of glucose-lowering need.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD Evaluation and Management",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0175",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "This is an ophthalmic emergency requiring immediate pressure-lowering treatment and urgent ophthalmology.",
+      "sources": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "Current online guidance",
+          "title": "What Is Angle-Closure Glaucoma?",
+          "url": "https://www.aao.org/eye-health/diseases/what-is-angle-closure-glaucoma"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0176",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Nitrofurantoin, TMP-SMX when local resistance and patient factors permit, and fosfomycin are common first-line options.",
+      "sources": [
+        {
+          "organization": "IDSA",
+          "publicationDate": "2010; current online guideline",
+          "title": "Uncomplicated Cystitis and Pyelonephritis",
+          "url": "https://www.idsociety.org/practice-guideline/uncomplicated-cystitis-and-pyelonephritis-uti/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0177",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Ferritin is the most useful initial marker of iron stores; interpret cautiously when inflammation is present.",
+      "sources": [
+        {
+          "organization": "AAFP",
+          "publicationDate": "2013; clinical review",
+          "title": "Iron Deficiency Anemia: Evaluation and Management",
+          "url": "https://www.aafp.org/pubs/afp/issues/2013/0115/p98.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0178",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Treat high-risk, severe, progressive, or hospitalized patients with influenza antivirals as soon as possible; do not use the 48-hour cutoff to withhold therapy.",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2025–2026",
+          "title": "Influenza Antiviral Medications: Summary for Clinicians",
+          "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0179",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Weak painful resisted abduction with preserved passive motion suggests rotator cuff pathology, especially supraspinatus.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific guidance",
+          "url": "https://www.aafp.org/pubs/afp/issues/2016/0515/p649.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0180",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Typical aura evolves gradually, is fully reversible, and generally lasts 5–60 minutes.",
+      "sources": [
+        {
+          "organization": "International Headache Society",
+          "publicationDate": "2018; current classification",
+          "title": "ICHD-3: Migraine with Aura",
+          "url": "https://ichd-3.org/1-migraine/1-2-migraine-with-aura/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0181",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "A single manic episode establishes bipolar I disorder; hospitalization or marked impairment supports mania.",
+      "sources": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific guidance",
+          "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0182",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Adults and adolescents with asthma should receive ICS-containing treatment; avoid SABA-only management.",
+      "sources": [
+        {
+          "organization": "GINA",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/gina-reports/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0183",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "COPD diagnosis requires compatible clinical context and post-bronchodilator FEV1/FVC below 0.70.",
+      "sources": [
+        {
+          "organization": "GOLD",
+          "publicationDate": "2026",
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD",
+          "url": "https://goldcopd.org/2026-gold-report/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0184",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "Classify CKD by both GFR category and albuminuria category; persistent abnormalities for at least 3 months establish chronicity.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD Evaluation and Management",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0185",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "For average-risk women, USPSTF recommends biennial mammography from age 40 through 74.",
+      "sources": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2024",
+          "title": "Breast Cancer: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0186",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "Use out-of-office BP measurement to confirm suspected hypertension and identify white-coat or masked hypertension.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0187",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "New hypertension warrants baseline labs and ECG; tailor additional testing to history and suspected secondary causes.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0188",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Do not start a gluten-free diet before testing; assess total IgA to avoid missing disease in IgA deficiency.",
+      "sources": [
+        {
+          "organization": "NIDDK",
+          "publicationDate": "Current online guidance",
+          "title": "Celiac Disease: Diagnosis",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0189",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "Obtain culture and use a targeted 5–7-day regimen; assess promptly for pyelonephritis if fever or flank pain develops.",
+      "sources": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2023",
+          "title": "Urinary Tract Infections in Pregnant Individuals",
+          "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0190",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "New urinary retention, saddle anesthesia, or progressive bilateral weakness are emergency red flags for cauda equina syndrome.",
+      "sources": [
+        {
+          "organization": "AAFP",
+          "publicationDate": "2024",
+          "title": "Acute Low Back Pain: Evaluation and Management",
+          "url": "https://www.aafp.org/pubs/afp/issues/2024/0300/acute-low-back-pain.html"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 8,
+  "batchSize": 20,
+  "questionIdRange": [
+    "PANCE-0171",
+    "PANCE-0190"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "PANCE-0171",
+      "domain": "Cardiovascular",
+      "subcategory": "Stage 2 hypertension—initial therapy",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 58-year-old has confirmed untreated BP averaging 164/96 mm Hg on repeated standardized office and home measurements. No compelling comorbidity or contraindication is present. Which initial strategy is generally appropriate?",
+      "options": {
+        "A": "Begin two first-line antihypertensive agents from different classes, preferably in a single-pill combination",
+        "B": "Start a beta blocker as monotherapy in every patient",
+        "C": "Use clonidine as routine first-line monotherapy",
+        "D": "Delay medication for six months despite persistent stage 2 hypertension"
+      },
+      "correctAnswer": "A",
+      "rationale": "The 2025 multisociety guideline supports two first-line agents for stage 2 hypertension in most patients.",
+      "distractorRationales": {
+        "B": "Beta blockers are reserved for specific indications rather than routine first-line use.",
+        "C": "Clonidine is not preferred routine first-line therapy and can cause rebound hypertension.",
+        "D": "Persistent stage 2 hypertension warrants timely medication plus lifestyle measures."
+      },
+      "clinicalPearl": "The 2025 multisociety guideline supports two first-line agents for stage 2 hypertension in most patients.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0172",
+      "domain": "Cardiovascular",
+      "subcategory": "Primary aldosteronism—resistant hypertension",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 49-year-old has BP above goal despite three complementary antihypertensives including a diuretic. Potassium is normal. Which screening test is appropriate for primary aldosteronism?",
+      "options": {
+        "B": "Plasma aldosterone-to-renin ratio",
+        "A": "24-hour urinary catecholamines as the routine first screen",
+        "C": "Serum cortisol after dexamethasone as the only screen",
+        "D": "Renal artery ultrasound alone"
+      },
+      "correctAnswer": "B",
+      "rationale": "Resistant hypertension warrants primary aldosteronism screening even when serum potassium is normal.",
+      "distractorRationales": {
+        "A": "Catecholamines evaluate suspected pheochromocytoma, not primary aldosteronism.",
+        "C": "Dexamethasone suppression evaluates hypercortisolism.",
+        "D": "Renal artery imaging does not screen for autonomous aldosterone production."
+      },
+      "clinicalPearl": "Resistant hypertension warrants primary aldosteronism screening even when serum potassium is normal.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0173",
+      "domain": "Dermatologic",
+      "subcategory": "Herpes zoster—dermatomal vesicles",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 66-year-old develops burning pain followed by grouped vesicles confined to a unilateral thoracic dermatome that do not cross the midline. Most likely diagnosis?",
+      "options": {
+        "C": "Herpes zoster",
+        "A": "Impetigo",
+        "B": "Allergic contact dermatitis",
+        "D": "Disseminated herpes simplex"
+      },
+      "correctAnswer": "C",
+      "rationale": "A painful unilateral dermatomal vesicular eruption is typical of shingles; assess for ocular or neurologic involvement.",
+      "distractorRationales": {
+        "A": "Impetigo produces superficial erosions and honey-colored crust, not a painful dermatomal eruption.",
+        "B": "Contact dermatitis follows exposure distribution and is often pruritic rather than neuropathic.",
+        "D": "Disseminated HSV does not characteristically follow one unilateral dermatome."
+      },
+      "clinicalPearl": "A painful unilateral dermatomal vesicular eruption is typical of shingles; assess for ocular or neurologic involvement.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2024",
+          "title": "Clinical Overview of Shingles",
+          "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0174",
+      "domain": "Endocrine",
+      "subcategory": "Diabetic kidney disease—SGLT2 inhibitor",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 59-year-old with type 2 diabetes has eGFR 52 and urine albumin-creatinine ratio 420 mg/g despite maximally tolerated ACE inhibitor. Which medication class provides kidney and cardiovascular protection?",
+      "options": {
+        "D": "An SGLT2 inhibitor with demonstrated kidney benefit",
+        "A": "A sulfonylurea selected solely to lower A1C",
+        "B": "A thiazolidinedione as the preferred kidney-protective drug",
+        "C": "A DPP-4 inhibitor as a substitute for renin-angiotensin blockade"
+      },
+      "correctAnswer": "D",
+      "rationale": "Use an SGLT2 inhibitor in eligible patients with type 2 diabetes and CKD for kidney and cardiovascular protection, independent of glucose-lowering need.",
+      "distractorRationales": {
+        "A": "Sulfonylureas lower glucose but do not provide the established kidney protection of SGLT2 inhibitors.",
+        "B": "Thiazolidinediones do not provide comparable kidney outcome benefit and can cause fluid retention.",
+        "C": "DPP-4 inhibitors do not replace ACE inhibitor/ARB or SGLT2 kidney-protective therapy."
+      },
+      "clinicalPearl": "Use an SGLT2 inhibitor in eligible patients with type 2 diabetes and CKD for kidney and cardiovascular protection, independent of glucose-lowering need.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD Evaluation and Management",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0175",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Acute angle-closure glaucoma",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "hard",
+      "stem": "A 68-year-old develops sudden severe unilateral eye pain, blurred vision with halos, headache, nausea, and a mid-dilated poorly reactive pupil. The eye is injected and the cornea hazy. Diagnosis?",
+      "options": {
+        "A": "Acute angle-closure glaucoma",
+        "B": "Viral conjunctivitis",
+        "C": "Anterior uveitis",
+        "D": "Retinal detachment"
+      },
+      "correctAnswer": "A",
+      "rationale": "This is an ophthalmic emergency requiring immediate pressure-lowering treatment and urgent ophthalmology.",
+      "distractorRationales": {
+        "B": "Conjunctivitis causes surface irritation and discharge without a fixed mid-dilated pupil or acute pressure crisis.",
+        "C": "Uveitis causes photophobia and ciliary flush but not the classic pressure crisis.",
+        "D": "Retinal detachment typically causes flashes, floaters, and a curtain-like defect without painful red eye."
+      },
+      "clinicalPearl": "This is an ophthalmic emergency requiring immediate pressure-lowering treatment and urgent ophthalmology.",
+      "references": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "Current online guidance",
+          "title": "What Is Angle-Closure Glaucoma?",
+          "url": "https://www.aao.org/eye-health/diseases/what-is-angle-closure-glaucoma"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0176",
+      "domain": "Genitourinary",
+      "subcategory": "Uncomplicated cystitis—first-line therapy",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 26-year-old nonpregnant woman has dysuria and frequency without fever, flank pain, or vaginal symptoms. Urinalysis supports acute uncomplicated cystitis; renal function is normal. Which is an appropriate first-line option?",
+      "options": {
+        "B": "Nitrofurantoin for 5 days",
+        "A": "Ciprofloxacin for 14 days as routine first-line therapy",
+        "C": "Amoxicillin empirically regardless of local resistance",
+        "D": "Single-dose fluconazole"
+      },
+      "correctAnswer": "B",
+      "rationale": "Nitrofurantoin, TMP-SMX when local resistance and patient factors permit, and fosfomycin are common first-line options.",
+      "distractorRationales": {
+        "A": "Fluoroquinolones are generally reserved when alternatives are unsuitable because of collateral damage and adverse effects.",
+        "C": "Empiric amoxicillin is unreliable because of common E. coli resistance.",
+        "D": "Fluconazole treats susceptible fungal infection, not bacterial cystitis."
+      },
+      "clinicalPearl": "Nitrofurantoin, TMP-SMX when local resistance and patient factors permit, and fosfomycin are common first-line options.",
+      "references": [
+        {
+          "organization": "IDSA",
+          "publicationDate": "2010; current online guideline",
+          "title": "Uncomplicated Cystitis and Pyelonephritis",
+          "url": "https://www.idsociety.org/practice-guideline/uncomplicated-cystitis-and-pyelonephritis-uti/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0177",
+      "domain": "Hematologic",
+      "subcategory": "Iron deficiency anemia—iron studies",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 34-year-old with fatigue has hemoglobin 9.8 g/dL, MCV 71 fL, and elevated RDW. Which laboratory pattern most strongly supports iron deficiency anemia?",
+      "options": {
+        "C": "Low ferritin with low serum iron and increased total iron-binding capacity",
+        "A": "High ferritin with low total iron-binding capacity",
+        "B": "Normal ferritin with elevated serum iron",
+        "D": "Elevated vitamin B12 and methylmalonic acid"
+      },
+      "correctAnswer": "C",
+      "rationale": "Ferritin is the most useful initial marker of iron stores; interpret cautiously when inflammation is present.",
+      "distractorRationales": {
+        "A": "Inflammation-related anemia often has normal or elevated ferritin and reduced TIBC.",
+        "B": "This pattern is opposite the usual iron-deficiency profile.",
+        "D": "B12 deficiency is typically macrocytic."
+      },
+      "clinicalPearl": "Ferritin is the most useful initial marker of iron stores; interpret cautiously when inflammation is present.",
+      "references": [
+        {
+          "organization": "AAFP",
+          "publicationDate": "2013; clinical review",
+          "title": "Iron Deficiency Anemia: Evaluation and Management",
+          "url": "https://www.aafp.org/pubs/afp/issues/2013/0115/p98.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0178",
+      "domain": "Infectious diseases",
+      "subcategory": "Influenza—high-risk antiviral treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 72-year-old with COPD presents 4 days after onset of fever, myalgias, and cough during documented influenza circulation. Molecular testing is positive for influenza A. Which management is appropriate?",
+      "options": {
+        "D": "Start oseltamivir promptly despite presentation beyond 48 hours",
+        "A": "Withhold antivirals because 48 hours have elapsed",
+        "B": "Give antibiotics as the only treatment",
+        "C": "Use amantadine for routine influenza A treatment"
+      },
+      "correctAnswer": "D",
+      "rationale": "Treat high-risk, severe, progressive, or hospitalized patients with influenza antivirals as soon as possible; do not use the 48-hour cutoff to withhold therapy.",
+      "distractorRationales": {
+        "A": "High-risk and progressive patients may benefit from antiviral treatment even after 48 hours.",
+        "B": "Antibiotics do not treat influenza virus unless bacterial coinfection is suspected.",
+        "C": "Amantadine is not recommended because of widespread resistance."
+      },
+      "clinicalPearl": "Treat high-risk, severe, progressive, or hospitalized patients with influenza antivirals as soon as possible; do not use the 48-hour cutoff to withhold therapy.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2025–2026",
+          "title": "Influenza Antiviral Medications: Summary for Clinicians",
+          "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0179",
+      "domain": "Musculoskeletal",
+      "subcategory": "Rotator cuff tear—supraspinatus",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 61-year-old has shoulder pain after lifting a heavy object. Active abduction is weak and painful, but passive range of motion is nearly full. Empty-can testing reproduces pain and weakness. Which structure is most likely injured?",
+      "options": {
+        "A": "Supraspinatus tendon",
+        "B": "Glenoid labrum",
+        "C": "Long head of the biceps tendon alone",
+        "D": "Acromioclavicular ligament"
+      },
+      "correctAnswer": "A",
+      "rationale": "Weak painful resisted abduction with preserved passive motion suggests rotator cuff pathology, especially supraspinatus.",
+      "distractorRationales": {
+        "B": "Labral pathology more often causes deep joint pain, catching, or instability.",
+        "C": "Biceps tendinopathy causes anterior shoulder pain and pain with resisted elbow flexion/supination.",
+        "D": "AC pathology produces focal superior shoulder tenderness and cross-body adduction pain."
+      },
+      "clinicalPearl": "Weak painful resisted abduction with preserved passive motion suggests rotator cuff pathology, especially supraspinatus.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific guidance",
+          "url": "https://www.aafp.org/pubs/afp/issues/2016/0515/p649.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0180",
+      "domain": "Neurologic",
+      "subcategory": "Migraine with typical visual aura",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 28-year-old experiences scintillating zigzag lights that gradually expand over 15 minutes, resolve within 30 minutes, and are followed by unilateral throbbing headache with nausea and photophobia. Most likely diagnosis?",
+      "options": {
+        "B": "Migraine with typical visual aura",
+        "A": "Transient ischemic attack",
+        "C": "Cluster headache",
+        "D": "Acute bacterial sinusitis"
+      },
+      "correctAnswer": "B",
+      "rationale": "Typical aura evolves gradually, is fully reversible, and generally lasts 5–60 minutes.",
+      "distractorRationales": {
+        "A": "TIA symptoms are usually sudden negative deficits rather than gradually spreading positive visual phenomena; atypical first episodes still need assessment.",
+        "C": "Cluster headache causes severe orbital pain with autonomic features, not typical visual aura.",
+        "D": "Sinusitis does not explain a stereotyped reversible visual aura followed by migraine features."
+      },
+      "clinicalPearl": "Typical aura evolves gradually, is fully reversible, and generally lasts 5–60 minutes.",
+      "references": [
+        {
+          "organization": "International Headache Society",
+          "publicationDate": "2018; current classification",
+          "title": "ICHD-3: Migraine with Aura",
+          "url": "https://ichd-3.org/1-migraine/1-2-migraine-with-aura/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0181",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Bipolar I disorder—manic episode",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 30-year-old has 9 days of elevated and irritable mood, markedly decreased need for sleep, pressured speech, grandiosity, and risky spending. Symptoms cause severe occupational impairment and require hospitalization. No substance cause is identified. Diagnosis?",
+      "options": {
+        "C": "Bipolar I disorder, current manic episode",
+        "A": "Bipolar II disorder",
+        "B": "Cyclothymic disorder",
+        "D": "Persistent depressive disorder"
+      },
+      "correctAnswer": "C",
+      "rationale": "A single manic episode establishes bipolar I disorder; hospitalization or marked impairment supports mania.",
+      "distractorRationales": {
+        "A": "Bipolar II requires hypomania and major depressive episodes without a manic episode.",
+        "B": "Cyclothymia involves chronic subthreshold mood symptoms and does not meet full manic episode criteria.",
+        "D": "Persistent depressive disorder is a chronic depressive condition."
+      },
+      "clinicalPearl": "A single manic episode establishes bipolar I disorder; hospitalization or marked impairment supports mania.",
+      "references": [
+        {
+          "organization": "Clinical reference",
+          "publicationDate": "Current online guidance",
+          "title": "Topic-specific guidance",
+          "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0182",
+      "domain": "Pulmonary",
+      "subcategory": "Asthma—ICS-containing controller",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 24-year-old has asthma symptoms on 4 days each week and wakes at night twice monthly. They use albuterol alone. Spirometry shows reversible airflow obstruction. Which treatment strategy is preferred in current GINA guidance?",
+      "options": {
+        "D": "An ICS-containing regimen, such as as-needed low-dose ICS-formoterol",
+        "A": "SABA-only treatment indefinitely",
+        "B": "Daily long-acting beta agonist without inhaled corticosteroid",
+        "C": "Oral prednisone every day as maintenance"
+      },
+      "correctAnswer": "D",
+      "rationale": "Adults and adolescents with asthma should receive ICS-containing treatment; avoid SABA-only management.",
+      "distractorRationales": {
+        "A": "SABA-only therapy leaves airway inflammation untreated and increases exacerbation risk.",
+        "B": "LABA monotherapy in asthma is unsafe without ICS.",
+        "C": "Chronic oral corticosteroids carry substantial harms and are reserved for selected severe disease."
+      },
+      "clinicalPearl": "Adults and adolescents with asthma should receive ICS-containing treatment; avoid SABA-only management.",
+      "references": [
+        {
+          "organization": "GINA",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/gina-reports/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0183",
+      "domain": "Pulmonary",
+      "subcategory": "COPD—spirometric diagnosis",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 68-year-old former smoker has chronic exertional dyspnea and cough. Post-bronchodilator spirometry shows FEV1/FVC 0.62. Which diagnosis is supported?",
+      "options": {
+        "A": "Chronic obstructive pulmonary disease",
+        "B": "Restrictive lung disease",
+        "C": "Asthma is proven solely by the fixed ratio",
+        "D": "Normal age-related spirometry"
+      },
+      "correctAnswer": "A",
+      "rationale": "COPD diagnosis requires compatible clinical context and post-bronchodilator FEV1/FVC below 0.70.",
+      "distractorRationales": {
+        "B": "Restriction is characterized by reduced lung volumes, not an obstructive ratio.",
+        "C": "A fixed post-bronchodilator ratio below 0.70 supports persistent obstruction but does not alone establish asthma.",
+        "D": "An FEV1/FVC of 0.62 is below the diagnostic threshold for persistent obstruction."
+      },
+      "clinicalPearl": "COPD diagnosis requires compatible clinical context and post-bronchodilator FEV1/FVC below 0.70.",
+      "references": [
+        {
+          "organization": "GOLD",
+          "publicationDate": "2026",
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD",
+          "url": "https://goldcopd.org/2026-gold-report/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0184",
+      "domain": "Renal",
+      "subcategory": "CKD classification—GFR and albuminuria",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient has eGFR 58 mL/min/1.73 m² on measurements four months apart and urine albumin-creatinine ratio 420 mg/g. How is the CKD category described?",
+      "options": {
+        "B": "G3a A3",
+        "A": "G1 A1",
+        "C": "G2 A2",
+        "D": "G4 A1"
+      },
+      "correctAnswer": "B",
+      "rationale": "Classify CKD by both GFR category and albuminuria category; persistent abnormalities for at least 3 months establish chronicity.",
+      "distractorRationales": {
+        "A": "G1 requires eGFR at least 90 and A1 albuminuria below 30 mg/g.",
+        "C": "G2 requires eGFR 60–89 and A2 is 30–300 mg/g.",
+        "D": "G4 requires eGFR 15–29; A1 is not consistent with this albuminuria."
+      },
+      "clinicalPearl": "Classify CKD by both GFR category and albuminuria category; persistent abnormalities for at least 3 months establish chronicity.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for CKD Evaluation and Management",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0185",
+      "domain": "Reproductive",
+      "subcategory": "Breast cancer screening—average risk",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A healthy 52-year-old woman has average breast cancer risk and no breast symptoms. Under the 2024 USPSTF recommendation, what screening schedule is recommended?",
+      "options": {
+        "C": "Biennial mammography from ages 40 through 74",
+        "A": "Annual breast MRI beginning at age 30",
+        "B": "Mammography every 5 years",
+        "D": "No screening until age 65"
+      },
+      "correctAnswer": "C",
+      "rationale": "For average-risk women, USPSTF recommends biennial mammography from age 40 through 74.",
+      "distractorRationales": {
+        "A": "MRI is not routine screening for average-risk women and is used in selected high-risk settings.",
+        "B": "Five-year intervals are too long for the recommended schedule.",
+        "D": "USPSTF recommends screening beginning at age 40, not 65."
+      },
+      "clinicalPearl": "For average-risk women, USPSTF recommends biennial mammography from age 40 through 74.",
+      "references": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2024",
+          "title": "Breast Cancer: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0186",
+      "domain": "Professional practice",
+      "subcategory": "Hypertension—confirm out-of-office",
+      "clinicalTask": "professional_practice",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 44-year-old has repeated office blood pressures around 148/92 mm Hg but no symptoms or acute target-organ injury. Home readings have not been obtained. Before labeling sustained hypertension, what is the best next step when feasible?",
+      "options": {
+        "D": "Confirm with validated home blood pressure monitoring or ambulatory blood pressure monitoring",
+        "A": "Diagnose based on one elevated office measurement",
+        "B": "Order coronary angiography",
+        "C": "Start emergency IV antihypertensive therapy"
+      },
+      "correctAnswer": "D",
+      "rationale": "Use out-of-office BP measurement to confirm suspected hypertension and identify white-coat or masked hypertension.",
+      "distractorRationales": {
+        "A": "A single office measurement is insufficient; out-of-office readings help identify white-coat hypertension.",
+        "B": "Coronary angiography is not a diagnostic test for hypertension.",
+        "C": "There is no hypertensive emergency or acute target-organ injury to justify IV treatment."
+      },
+      "clinicalPearl": "Use out-of-office BP measurement to confirm suspected hypertension and identify white-coat or masked hypertension.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0187",
+      "domain": "Cardiovascular",
+      "subcategory": "New hypertension—baseline evaluation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 55-year-old has newly confirmed hypertension. Which baseline assessment is recommended to evaluate cardiovascular risk and target-organ involvement?",
+      "options": {
+        "A": "Electrolytes and creatinine/eGFR, lipid profile, glucose or A1C, TSH, urinalysis and urine albumin-creatinine ratio, CBC, and 12-lead ECG",
+        "B": "Troponin and D-dimer only",
+        "C": "Routine coronary angiography and cardiac MRI",
+        "D": "No laboratory or ECG evaluation is needed"
+      },
+      "correctAnswer": "A",
+      "rationale": "New hypertension warrants baseline labs and ECG; tailor additional testing to history and suspected secondary causes.",
+      "distractorRationales": {
+        "B": "Troponin and D-dimer are not routine baseline tests for uncomplicated newly diagnosed hypertension.",
+        "C": "Invasive coronary angiography and cardiac MRI are not routine initial hypertension workup.",
+        "D": "Baseline evaluation helps identify comorbidity, secondary causes, and target-organ damage."
+      },
+      "clinicalPearl": "New hypertension warrants baseline labs and ECG; tailor additional testing to history and suspected secondary causes.",
+      "references": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.05.007"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0188",
+      "domain": "GI/nutrition",
+      "subcategory": "Celiac disease—initial serology",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 33-year-old has chronic diarrhea, bloating, iron deficiency, and weight loss. Symptoms worsen after wheat-containing meals. Which initial serologic test is preferred while the patient continues eating gluten?",
+      "options": {
+        "B": "IgA tissue transglutaminase with total serum IgA",
+        "A": "Anti-mitochondrial antibody",
+        "C": "Serum gastrin",
+        "D": "Fecal occult blood test alone"
+      },
+      "correctAnswer": "B",
+      "rationale": "Do not start a gluten-free diet before testing; assess total IgA to avoid missing disease in IgA deficiency.",
+      "distractorRationales": {
+        "A": "Anti-mitochondrial antibody evaluates primary biliary cholangitis.",
+        "C": "Gastrin is used in selected evaluation of hypergastrinemia and ulcer syndromes.",
+        "D": "FOBT alone cannot diagnose celiac disease."
+      },
+      "clinicalPearl": "Do not start a gluten-free diet before testing; assess total IgA to avoid missing disease in IgA deficiency.",
+      "references": [
+        {
+          "organization": "NIDDK",
+          "publicationDate": "Current online guidance",
+          "title": "Celiac Disease: Diagnosis",
+          "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0189",
+      "domain": "Reproductive",
+      "subcategory": "Pregnancy—acute cystitis",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 25-year-old at 18 weeks' gestation has dysuria and frequency. Urine culture grows susceptible E. coli; she is afebrile with no flank pain. Which management is appropriate?",
+      "options": {
+        "C": "Treat with a pregnancy-appropriate targeted oral antibiotic for 5–7 days based on culture",
+        "A": "No treatment because symptoms are common in pregnancy",
+        "B": "Fluoroquinolone as routine first choice",
+        "D": "Single-dose doxycycline"
+      },
+      "correctAnswer": "C",
+      "rationale": "Obtain culture and use a targeted 5–7-day regimen; assess promptly for pyelonephritis if fever or flank pain develops.",
+      "distractorRationales": {
+        "A": "Symptomatic cystitis in pregnancy should be treated to reduce progression and complications.",
+        "B": "Fluoroquinolones are generally avoided in pregnancy when safer alternatives are available.",
+        "D": "Doxycycline is not a preferred pregnancy regimen."
+      },
+      "clinicalPearl": "Obtain culture and use a targeted 5–7-day regimen; assess promptly for pyelonephritis if fever or flank pain develops.",
+      "references": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2023",
+          "title": "Urinary Tract Infections in Pregnant Individuals",
+          "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0190",
+      "domain": "Musculoskeletal",
+      "subcategory": "Cauda equina syndrome—emergency response",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "hard",
+      "stem": "A 42-year-old with acute low back pain develops new urinary retention, saddle anesthesia, and bilateral leg weakness. What is the appropriate next step?",
+      "options": {
+        "D": "Emergency MRI of the lumbosacral spine and urgent surgical evaluation",
+        "A": "Routine physical therapy and follow-up in 6 weeks",
+        "B": "Plain radiographs only",
+        "C": "Oral NSAID and discharge without further evaluation"
+      },
+      "correctAnswer": "D",
+      "rationale": "New urinary retention, saddle anesthesia, or progressive bilateral weakness are emergency red flags for cauda equina syndrome.",
+      "distractorRationales": {
+        "A": "These findings suggest cauda equina syndrome, requiring urgent evaluation rather than routine conservative care.",
+        "B": "Plain films cannot adequately evaluate cauda equina compression.",
+        "C": "Analgesia alone risks permanent neurologic injury from delayed decompression."
+      },
+      "clinicalPearl": "New urinary retention, saddle anesthesia, or progressive bilateral weakness are emergency red flags for cauda equina syndrome.",
+      "references": [
+        {
+          "organization": "AAFP",
+          "publicationDate": "2024",
+          "title": "Acute Low Back Pain: Evaluation and Management",
+          "url": "https://www.aafp.org/pubs/afp/issues/2024/0300/acute-low-back-pain.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ]
+}
