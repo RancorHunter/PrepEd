@@ -1,40 +1,52 @@
 # Batch 029 Evidence Audit — 2026-12-31
 
-20 questions, PANCE-0581–PANCE-0600. This batch completes Exam 2 (PANCE-0301–PANCE-0600).
+## Scope and actual inventory
 
-## Item-level evidence review
-- 0581: CDC HEADS UP concussion guidance — graduated return to learning and separate stepwise return-to-sport protocol.
-- 0582: CDC pediatric outpatient antibiotic guidance — pediatric bacterial sinusitis criteria and watchful waiting up to 3 days for persistent uncomplicated symptoms with follow-up.
-- 0583: AAO-HNSF 2025 adult sinusitis guideline — offer watchful waiting for uncomplicated ABRS when follow-up is assured; amoxicillin with or without clavulanate if antibiotics are used.
-- 0584: USPSTF 2021 — annual LDCT for eligible adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years.
-- 0585: American Headache Society clinical resources — high-flow oxygen and subcutaneous sumatriptan as acute cluster headache options.
-- 0586: European Academy of Neurology 2019 — carbamazepine or oxcarbazepine first-line for trigeminal neuralgia.
-- 0587: ACR 2020 gout guideline — NSAIDs, colchicine, or glucocorticoids as first-line flare treatments, selected by patient factors.
-- 0588: ADA Standards 2025 — address secondary causes and lifestyle; consider pharmacotherapy for severe hypertriglyceridemia to reduce pancreatitis risk.
-- 0589: USPSTF 2022 — initiate statin for primary prevention in adults 40–75 with a risk factor and 10-year CVD risk ≥10%.
-- 0590: Endocrine Society 2011 — evaluate pregnancy, prolactin, medications, and secondary causes including hypothyroidism.
-- 0591: GINA 2025 — prompt inhaled rapid bronchodilator, oxygen for hypoxemia, and systemic corticosteroids for significant exacerbations.
-- 0592: GOLD 2025 — prednisone-equivalent 40 mg daily for 5 days for COPD exacerbations requiring systemic steroids.
-- 0593: USPSTF 2019 — one-time ultrasound screening for AAA in men aged 65–75 who have ever smoked.
-- 0594: AAD 2024 acne guideline — topical retinoid plus benzoyl peroxide for mild-to-moderate acne; avoid antibiotic monotherapy.
-- 0595: AAD contact dermatitis guidance — allergen avoidance and site-appropriate topical corticosteroid.
-- 0596: CDC HCV testing guidance — HCV RNA confirms current infection after reactive antibody.
-- 0597: ACOG Practice Bulletin 233 — oral iron is initial therapy for most uncomplicated iron deficiency anemia in pregnancy.
-- 0598: CDC 2025 adult immunization schedule — universal hepatitis B vaccination for adults aged 19–59.
-- 0599: EULAR 2017 fibromyalgia recommendations — education, exercise, and individualized multimodal care.
-- 0600: CDC pregnancy immunization guidance — Tdap during every pregnancy, preferably at 27–36 weeks.
+- Exam 2, PANCE-0581–PANCE-0600 (20 questions); completes the Exam 2 inventory.
+- All 20 records currently carry `evidence_based_verified`.
+- This report reflects the current batch contents after six replacement questions in Batch 029 and the subsequent 2026 source refreshes. Earlier item descriptions for PANCE-0584, 0585, 0587, and 0592 were stale and are superseded below.
 
-## Structural and blueprint audit
-- Exactly 20 sequential unique questions; four options A–D and one keyed answer each.
-- 60 individualized, option-specific distractor explanations.
-- Every question includes a clinical rationale, clinical pearl, and topic-matched reference.
-- Answer distribution: A=5, B=6, C=5, D=4.
-- Pediatric overlay: 2 questions; Exam 2 cumulative 41/300 (13.67%), within 12–15% target.
-- Surgical overlay: 0 questions; Exam 2 cumulative 30/300 (10.00%), at the 8–10% target ceiling.
-- Recent-batch comparison (025–028) found no exact repeat of the tested decision. Full-bank semantic duplicate screening remains outstanding.
-- Independent clinician review remains outstanding; clinicalReviewStatus is not independently reviewed.
+## Item-level source review
 
-## Currency and limitations
-Current sources include CDC pediatric sinusitis and adult immunization materials, AAO-HNSF adult sinusitis 2025, GINA 2025, GOLD 2025, and ADA Standards 2025. Some stable recommendations cite older specialty guidance (hyperprolactinemia and fibromyalgia); these remain flagged for final currency review. Content-only commit; no merge or deployment.
+| ID | Tested topic | Reference basis |
+|---|---|---|
+| 0581 | Concussion return-to-learn and return-to-play | CDC HEADS UP guidance (2024) |
+| 0582 | Pediatric acute bacterial sinusitis and observation option | CDC pediatric outpatient antibiotic guidance (2025) |
+| 0583 | Adult acute bacterial rhinosinusitis initial management | AAO-HNSF adult sinusitis guideline update (2025) |
+| 0584 | Screening asymptomatic adults for OSA | USPSTF final recommendation (2022) |
+| 0585 | Initial symptomatic pharmacotherapy for Parkinson disease | AAN practice-guideline summary (2021) |
+| 0586 | Trigeminal neuralgia first-line pharmacotherapy | European Academy of Neurology guideline (2019) |
+| 0587 | Initial pharmacologic fracture prevention in primary osteoporosis | ACP living clinical guideline (2023) |
+| 0588 | Severe hypertriglyceridemia and pancreatitis-risk reduction | ADA Standards of Care (2026) and 2026 ACC/AHA multisociety dyslipidemia guideline |
+| 0589 | Statin initiation for primary prevention | 2026 ACC/AHA dyslipidemia guideline and AHA PREVENT risk calculator |
+| 0590 | Initial evaluation of hyperprolactinemia | Endocrine Society clinical practice guideline (2011), still the current published guideline |
+| 0591 | Objective confirmation of variable airflow limitation in asthma | GINA strategy (2026) |
+| 0592 | Screening asymptomatic adults for COPD | USPSTF final recommendation (2022) |
+| 0593 | One-time abdominal aortic aneurysm screening | USPSTF final recommendation (2019), still current |
+| 0594 | Topical therapy for mild localized hidradenitis suppurativa | AAD clinical guideline (2026) |
+| 0595 | Allergic contact dermatitis initial management | AAD clinical guidance (2024) |
+| 0596 | HIV diagnostic algorithm after reactive fourth-generation assay | CDC STI Treatment Guidelines (2021) and CDC/APHL technical update (2023) |
+| 0597 | Oral iron treatment for iron-deficiency anemia in pregnancy | ACOG Practice Bulletin 233 (2021) |
+| 0598 | Universal age-based adult hepatitis B vaccination | CDC hepatitis B vaccination guidance reviewed November 5, 2026 |
+| 0599 | Fibromyalgia initial nonpharmacologic management | EULAR recommendations (2017) and AAFP clinical review (2023) |
+| 0600 | Tdap during every pregnancy | CDC tetanus-vaccine recommendations (updated September 2026) and CDC pregnancy-vaccination guidance (2026) |
 
-Exam 2 is complete at 300/300. Exam 3 begins with PANCE-0601.
+## Structural verification
+
+- 20/20 sequential unique IDs.
+- 20/20 have four answer options and a valid answer key.
+- 60/60 individualized distractor rationales.
+- 20/20 have rationale, clinical pearl, and reference.
+- Answer distribution: A=5, B=5, C=6, D=4.
+- All 20 have `evidence_based_verified` authoring status and `not_independently_reviewed` clinical-review status.
+
+## Exam 2 cumulative overlays after Batch 029
+
+- Pediatric: 39/300 (13.00%).
+- Surgical: 25/300 (8.33%).
+
+These values supersede the earlier incorrect cumulative figures of 41 pediatric and 28 surgical items.
+
+## Limitations
+
+This is author-level source and content verification, not independent clinician review. The cross-exam high-overlap clusters are manually adjudicated in `cross-exam-duplicate-audit-2026-12-31.md`. Exam 3 has not been started. No release approval, merge, or deployment is claimed.
