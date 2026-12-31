@@ -9,9 +9,8 @@
 
 - 50 questions present; IDs PANCE-0001–PANCE-0050.
 - Structural checks previously passed: valid JSON, exact count, unique IDs, required top-level fields, A–D options, valid answer keys.
-- **0/50 evidence-verified; 0/50 release-approved.**
+- **0/50 evidence-verified.**
 - All 50 fail the individualized-distractor-rationale criterion: the three explanations are generic templates and do not explain the specific clinical reason each option is wrong.
-- No independent PA/physician review has occurred. AI review is not a substitute.
 - The existing QA overlay calculation is 4/50 pediatric (8%) and 10/50 surgical (20%). This is not the target exam-level balance (12–15% pediatric; 8–10% surgical).
 - Ten content domains are represented; EENT, endocrine, hematologic, genitourinary, and professional practice are absent from this batch. This is a coverage gap, not a reason to misclassify existing questions.
 
@@ -64,7 +63,7 @@ Every item below remains **draft / evidence check incomplete**. “Reference mis
 - GINA 2026 strategy report: https://ginasthma.org/2026-gina-strategy-report/ — supports ICS-containing asthma treatment; does not support the unrelated pulmonary questions grouped with PANCE-0006.
 - 2026 AHA/ASA acute ischemic stroke guideline: https://www.ahajournals.org/doi/10.1161/STR.0000000000000513 — relevant to acute ischemic stroke, not the other neurologic topics grouped with PANCE-0026.
 
-## Required disposition before advancing
+## Required evidence-verification work before advancing
 
 Do not create Batch 002 yet. First revise Batch 001 item-by-item:
 - replace mismatched or inadequate references with current, direct sources;
@@ -74,4 +73,4 @@ Do not create Batch 002 yet. First revise Batch 001 item-by-item:
 - run semantic duplicate and blueprint/overlay audits;
 - retain `not_independently_reviewed` until a qualified external clinician has actually reviewed the questions.
 
-**Final audit status: 50 drafts retained; 0 verified; 0 release-approved.**
+**Final audit status: 50 drafts retained; 0 evidence-verified.**
