@@ -156,6 +156,7 @@ Counts were recomputed from the current 300 records in Batches 015–029 after t
 
 ### Current source updates in Batches 024–026
 - Batch 024: updated references for scarlet fever (CDC 2026), mastoiditis (specific AAP 2023 book chapter), hematuria risk history (AUA/SUFU 2025 amendment), acute renal colic imaging (ACR 2023), axial spondyloarthritis referral (specific ASAS recommendation), alpha-1 antitrypsin deficiency (Canadian Thoracic Society 2024), HPV catch-up vaccination (current CDC recommendations), and preconception diabetes care (ADA 2026).
+- Batch 025: retained the 2023 international PCOS guideline and clarified cervical-screening final versus draft guidance; updated HCM physiology (PANCE-0505) to the 2026 reaffirmed multisociety guideline.
 - Batch 026: updated anterior uveitis (AAO 2025), testicular cancer (AUA 2023 amendment), adult bronchiectasis (ERS 2025), and G6PD deficiency (current Merck Manual Professional topic).
 - The source pages/guidelines were located and the reference fields were fetched back from GitHub. These updates improve source specificity and currency but do not replace claim-by-claim verification of every option, answer key, or rationale.
 
