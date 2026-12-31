@@ -12,7 +12,7 @@
 |---|---|---|
 | 0541 | Heart-failure symptom history | AHA current online heart-failure warning-sign guidance |
 | 0542 | Infective endocarditis diagnosis | AHA 2025 infective-endocarditis guidance |
-| 0543 | Personal/familial melanoma risk history | AAD melanoma clinical guideline (2026) |
+| 0543 | Personal/familial melanoma risk history | AAD primary cutaneous melanoma guideline (2019; update planned 2027–2028) plus AAD melanoma risk-factor page updated March 2026 |
 | 0544 | Herpes-zoster dermatomal distribution | CDC clinical overview of shingles |
 | 0545 | Retinal detachment diagnosis | AAO retinal-detachment guidance (2025) |
 | 0546 | Acute otitis externa examination | AAO-HNSF acute otitis externa guideline (2014), still the published specialty guideline |
@@ -31,7 +31,7 @@
 | 0559 | Mandatory public-health reporting | HHS OCR HIPAA/public-health disclosure guidance (2024) |
 | 0560 | Professional boundaries with personal social media | AMA professional-social-media guidance (2024) |
 
-Older sources were retained where they remain the applicable final issuing-body guidance. The cervical-screening item explicitly identifies the 2018 USPSTF recommendation as final while the update remains in progress.
+Older sources were retained where they remain the applicable final issuing-body guidance. The cervical-screening item explicitly identifies the 2018 USPSTF recommendation as final while the update remains in progress. The AAD melanoma guideline remains the active published guideline; AAD lists its update for 2027–2028, and the personal-history risk statement is additionally supported by its 2026 melanoma risk-factor page.
 
 ## Structural verification
 
