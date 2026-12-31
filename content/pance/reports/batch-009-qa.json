@@ -38,12 +38,12 @@
     },
     "byTask": {
       "history_taking_physical_examination": 3,
-      "health_maintenance_prevention": 4,
-      "most_likely_diagnosis": 3,
-      "pharmaceutical_therapeutics": 2,
+      "pharmaceutical_therapeutics": 3,
+      "most_likely_diagnosis": 5,
       "clinical_intervention": 2,
       "foundational_scientific_concepts": 3,
-      "professional_practice": 3
+      "health_maintenance_prevention": 2,
+      "professional_practice": 2
     },
     "answerPositions": {
       "A": 5,
@@ -99,12 +99,12 @@
     },
     "batchTaskCounts": {
       "history_taking_physical_examination": 3,
-      "health_maintenance_prevention": 4,
-      "most_likely_diagnosis": 3,
-      "pharmaceutical_therapeutics": 2,
+      "pharmaceutical_therapeutics": 3,
+      "most_likely_diagnosis": 5,
       "clinical_intervention": 2,
       "foundational_scientific_concepts": 3,
-      "professional_practice": 3
+      "health_maintenance_prevention": 2,
+      "professional_practice": 2
     },
     "exam1RemainingDomainAllocation": {
       "Cardiovascular": 7,
@@ -126,12 +126,12 @@
     "exam1RemainingTaskAllocation": {
       "history_taking_physical_examination": 22,
       "diagnostic_laboratory_studies": 0,
-      "most_likely_diagnosis": 11,
-      "health_maintenance_prevention": 13,
-      "clinical_intervention": 8,
-      "pharmaceutical_therapeutics": 5,
-      "foundational_scientific_concepts": 9,
-      "professional_practice": 6
+      "most_likely_diagnosis": 6,
+      "health_maintenance_prevention": 14,
+      "clinical_intervention": 7,
+      "pharmaceutical_therapeutics": 4,
+      "foundational_scientific_concepts": 6,
+      "professional_practice": 7
     },
     "exam1CumulativePediatric": 21,
     "exam1RemainingPediatricRange": [
@@ -165,7 +165,7 @@
       "id": "PANCE-0192",
       "status": "evidence_based_verified",
       "domain": "Cardiovascular",
-      "clinicalTask": "health_maintenance_prevention",
+      "clinicalTask": "pharmaceutical_therapeutics",
       "verificationSummary": "For uncomplicated acute pericarditis, first-line treatment generally combines an NSAID or aspirin with colchicine; exercise restriction is advised until clinical remission. Gastroprotection may be appropriate with NSAID therapy.",
       "sources": [
         {
@@ -300,7 +300,7 @@
       "id": "PANCE-0201",
       "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
-      "clinicalTask": "professional_practice",
+      "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Adhesive capsulitis causes painful restriction of both active and passive glenohumeral motion, especially external rotation; diabetes is a recognized associated condition.",
       "sources": [
         {
@@ -405,7 +405,7 @@
       "id": "PANCE-0208",
       "status": "evidence_based_verified",
       "domain": "Reproductive",
-      "clinicalTask": "health_maintenance_prevention",
+      "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Cyclic pelvic pain, dysmenorrhea, deep dyspareunia, dyschezia, and infertility are characteristic symptoms of endometriosis. A normal examination does not exclude the diagnosis; clinical assessment can support empiric management and imaging when indicated.",
       "sources": [
         {
