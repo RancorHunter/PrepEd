@@ -1,0 +1,441 @@
+{
+  "batch": 12,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-012.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0251",
+    "PANCE-0270"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 0,
+    "surgical": 0,
+    "byDomain": {
+      "Cardiovascular": 2,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 2,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Reproductive": 1,
+      "Professional practice": 2
+    },
+    "byTask": {
+      "history_taking_physical_examination": 6,
+      "pharmaceutical_therapeutics": 3,
+      "health_maintenance_prevention": 4,
+      "most_likely_diagnosis": 2,
+      "foundational_scientific_concepts": 2,
+      "clinical_intervention": 1,
+      "professional_practice": 2
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Manual review of topics/scenarios; no duplicate clinical decision identified. Lexical screen not run."
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 2,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 1,
+      "Reproductive": 1,
+      "Professional practice": 2
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 6,
+      "pharmaceutical_therapeutics": 3,
+      "health_maintenance_prevention": 4,
+      "most_likely_diagnosis": 2,
+      "foundational_scientific_concepts": 2,
+      "clinical_intervention": 1,
+      "professional_practice": 2
+    },
+    "exam1CumulativePediatric": 27,
+    "exam1RemainingPediatricRange": [
+      9,
+      18
+    ],
+    "exam1CumulativeSurgical": 24,
+    "exam1RemainingSurgicalRange": [
+      0,
+      6
+    ],
+    "exam1RemainingQuestionCount": 30,
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 4,
+      "Dermatologic": 0,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 3,
+      "GI/nutrition": 2,
+      "Genitourinary": 0,
+      "Hematologic": 2,
+      "Infectious diseases": 0,
+      "Musculoskeletal": 2,
+      "Neurologic": 3,
+      "Psychiatry/behavioral": 4,
+      "Pulmonary": 4,
+      "Renal": 0,
+      "Reproductive": 2,
+      "Professional practice": 2
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 10,
+      "diagnostic_laboratory_studies": 0,
+      "most_likely_diagnosis": 3,
+      "health_maintenance_prevention": 7,
+      "clinical_intervention": 2,
+      "pharmaceutical_therapeutics": 0,
+      "foundational_scientific_concepts": 6,
+      "professional_practice": 2
+    }
+  },
+  "items": [
+    {
+      "id": "PANCE-0251",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "New exertional pressure with jaw radiation and diaphoresis is concerning for ischemia. New, progressive, prolonged, or rest symptoms warrant urgent ACS evaluation; resolution does not exclude unstable angina or infarction.",
+      "sources": [
+        {
+          "organization": "ACC/AHA",
+          "publicationDate": "2025",
+          "title": "Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0252",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "For ACS patients without high bleeding risk, DAPT with aspirin and an oral P2Y12 inhibitor is the default for at least 12 months. High-intensity statin therapy is recommended for all ACS patients; individualize for bleeding risk and other factors.",
+      "sources": [
+        {
+          "organization": "ACC/AHA/ACEP/NAEMSP/SCAI",
+          "publicationDate": "2025",
+          "title": "Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0253",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "ADA recommends a comprehensive foot evaluation at least annually: skin and deformity inspection, neurologic testing for loss of protective sensation using a 10-g monofilament or Ipswich touch test plus another modality, and vascular assessment including pulses.",
+      "sources": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Retinopathy, Neuropathy, and Foot Care",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S261/163919/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0254",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "SGLT2 inhibitors can precipitate ketoacidosis with modest glucose elevation. High-anion-gap metabolic acidosis with ketonemia establishes DKA physiology despite glucose below the usual marked hyperglycemia threshold.",
+      "sources": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Pharmacologic Approaches to Glycemic Treatment",
+          "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S009"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0255",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Sudden unilateral hearing loss with normal otoscopy and Weber lateralization to the unaffected ear suggests sensorineural loss in the symptomatic ear. It is time-sensitive; prompt audiometry and specialist assessment avoid delaying treatment options.",
+      "sources": [
+        {
+          "organization": "AAO-HNSF",
+          "publicationDate": "2019; current guideline",
+          "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0256",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Acute pancreatitis is diagnosed when at least two of three criteria are present: characteristic pain, amylase or lipase at least three times the upper limit of normal, or characteristic imaging. This patient meets the first two. Early CT is not routinely needed when diagnosis is clear.",
+      "sources": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2024",
+          "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+          "url": "https://webfiles.gi.org/links/journals/AJG-Clinical-Guidelines-Highlights-Acute-Pancreatitis-2024-FINAL.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0257",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "Cirrhotic fibrosis and regenerative nodules increase intrahepatic vascular resistance. Elevated portal pressure drives blood through collateral pathways, including gastroesophageal veins, producing varices that can bleed.",
+      "sources": [
+        {
+          "organization": "AASLD",
+          "publicationDate": "Current practice guidance",
+          "title": "Portal Hypertension and Varices in Cirrhosis",
+          "url": "https://www.aasld.org/practice-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0258",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "Pregnant patients should be screened with a urine culture early in pregnancy, generally at the first prenatal visit or 12–16 weeks. Detection and treatment reduce pyelonephritis risk; routine repeated screening after a negative culture is not generally recommended for low-risk patients.",
+      "sources": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2023",
+          "title": "Urinary Tract Infections in Pregnant Individuals",
+          "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2023/08/urinary-tract-infections-in-pregnant-individuals"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0259",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Acute chest syndrome is a new pulmonary infiltrate accompanied by fever and/or respiratory symptoms such as cough, chest pain, tachypnea, or hypoxemia in a patient with sickle cell disease. It is potentially life-threatening.",
+      "sources": [
+        {
+          "organization": "American Society of Hematology",
+          "publicationDate": "2020; current guideline resources",
+          "title": "ASH Guidelines for Sickle Cell Disease",
+          "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/sickle-cell-disease"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0260",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "TTP is caused by severe ADAMTS13 deficiency, usually acquired through an autoantibody or inherited. Ultra-large von Willebrand factor multimers persist and promote platelet aggregation in small vessels, causing thrombocytopenia, microangiopathic hemolysis, and ischemic organ injury.",
+      "sources": [
+        {
+          "organization": "ISTH",
+          "publicationDate": "2020; current guideline",
+          "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
+          "url": "https://www.isth.org/page/guidelines"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0261",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Erythema migrans typically appears several days after an infected tick bite and expands, often exceeding 5 cm. It may be uniformly erythematous rather than a classic bull's-eye; in a compatible exposure setting diagnosis is clinical.",
+      "sources": [
+        {
+          "organization": "IDSA/AAN/ACR",
+          "publicationDate": "2020; current guideline",
+          "title": "Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
+          "url": "https://www.idsociety.org/practice-guideline/lyme-disease/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0262",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "In suspected sepsis or septic shock, obtain cultures before antimicrobials when this does not cause substantial delay. Antimicrobial therapy and resuscitation must begin promptly; cultures should never postpone urgently needed antibiotics in an unstable patient.",
+      "sources": [
+        {
+          "organization": "Surviving Sepsis Campaign",
+          "publicationDate": "2021; current international guideline",
+          "title": "International Guidelines for Management of Sepsis and Septic Shock 2021",
+          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0263",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "The Lachman test assesses anterior tibial translation and endpoint integrity and is a sensitive maneuver for ACL injury. A noncontact pivot, pop, and rapid hemarthrosis further support ACL rupture.",
+      "sources": [
+        {
+          "organization": "AAOS",
+          "publicationDate": "2022; current guideline",
+          "title": "Management of Anterior Cruciate Ligament Injuries Clinical Practice Guideline",
+          "url": "https://www.aaos.org/quality/quality-programs/acute-acl-injury/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0264",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "ACR recommends colchicine, NSAIDs, or glucocorticoids as first-line anti-inflammatory treatment for gout flares, selected according to patient factors and preferences. Urate-lowering therapy is a separate long-term strategy.",
+      "sources": [
+        {
+          "organization": "American College of Rheumatology",
+          "publicationDate": "2020; current guideline",
+          "title": "2020 ACR Guideline for the Management of Gout",
+          "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41247"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0265",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Transient focal deficits can represent TIA even when examination has normalized. TIA warns of near-term stroke risk and requires urgent evaluation. Precise onset and last-known-well time, symptom character, vascular risk factors, medications, and associated features guide the acute pathway.",
+      "sources": [
+        {
+          "organization": "American Heart Association",
+          "publicationDate": "2023",
+          "title": "Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000418"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0266",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "USPSTF recommends screening adults, including pregnant and postpartum persons, for depression. Positive screens require diagnostic evaluation and access to evidence-based care; screening is most effective when supported by systems for treatment and follow-up.",
+      "sources": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2023",
+          "title": "Depression and Suicide Risk in Adults: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-depression-suicide-risk-adults"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0267",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "GINA recommends ICS-containing treatment for adults and adolescents rather than SABA-only therapy. Preferred Track 1 uses low-dose ICS-formoterol as reliever at Steps 1–2, with intensity adjusted to control and exacerbation risk.",
+      "sources": [
+        {
+          "organization": "Global Initiative for Asthma",
+          "publicationDate": "2025",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2025-gina-strategy-report/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0268",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "For average-risk adults aged 30–65, USPSTF accepts cytology every 3 years, high-risk HPV testing alone every 5 years, or cotesting every 5 years. High-risk histories require individualized pathways.",
+      "sources": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2018; final recommendation currently in force",
+          "title": "Cervical Cancer: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0269",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "HIPAA generally grants individuals a right to inspect and obtain copies of protected health information in a designated record set. A covered entity generally must act within 30 calendar days; one extension of up to 30 additional days is permitted with written notice.",
+      "sources": [
+        {
+          "organization": "U.S. Department of Health and Human Services",
+          "publicationDate": "Current online",
+          "title": "Individuals’ Right under HIPAA to Access their Health Information",
+          "url": "https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0270",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "Ethical error disclosure prioritizes patient safety, truthful communication, and follow-up. Explain what is known, acknowledge uncertainty, describe immediate care and monitoring, and comply with safety reporting. Documentation must remain accurate.",
+      "sources": [
+        {
+          "organization": "AMA Code of Medical Ethics",
+          "publicationDate": "Current online",
+          "title": "Disclosure of Errors",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/disclosure-errors"
+        }
+      ]
+    }
+  ]
+}
