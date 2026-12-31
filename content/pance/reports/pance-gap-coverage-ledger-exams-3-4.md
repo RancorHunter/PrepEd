@@ -108,3 +108,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Wet age-related macular degeneration | Written | PANCE-0658 |
 | Bipolar I disorder—acute mania | Written | PANCE-0659 |
 | Negative likelihood ratio—post-test odds | Written | PANCE-0660 |
+
+
+## Written in Exam 3 Batch 033
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Hodgkin lymphoma | Written | PANCE-0661 |
+| Hemophilia A | Written | PANCE-0662 |
+| Aplastic anemia | Written | PANCE-0663 |
+| Warm autoimmune hemolytic anemia | Written | PANCE-0664 |
+| Sjögren syndrome | Written | PANCE-0665 |
+| Giant cell arteritis with visual symptoms | Written | PANCE-0666 |
+| Ectopic pregnancy with hemodynamic instability | Written | PANCE-0667 |
+| Preterm prelabor rupture of membranes | Written | PANCE-0668 |
+| Postpartum endometritis | Written | PANCE-0669 |
+| Infantile hypertrophic pyloric stenosis | Written | PANCE-0670 |
+| Juvenile idiopathic arthritis | Written | PANCE-0671 |
+| Idiopathic intracranial hypertension | Written | PANCE-0672 |
+| Pulmonary arterial hypertension | Written | PANCE-0673 |
+| Acute uncomplicated diverticulitis | Written | PANCE-0674 |
+| Distal renal tubular acidosis | Written | PANCE-0675 |
+| Stevens-Johnson syndrome/toxic epidermal necrolysis | Written | PANCE-0676 |
+| Acute epiglottitis | Written | PANCE-0677 |
+| Severe alcohol withdrawal | Written | PANCE-0678 |
+| Decision-making capacity | Written | PANCE-0679 |
+| Acute mesenteric ischemia | Written | PANCE-0680 |
