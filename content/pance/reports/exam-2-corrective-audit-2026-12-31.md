@@ -10,8 +10,14 @@
 
 ## Corrections completed
 
-### Batch 024 reference currency review — 2026-12-31
-- `PANCE-0490`: replaced the GINA 2025 citation with the official GINA 2026 Strategy Report. The reference was fetched and verified in the committed batch. The item's exact Track 1 treatment recommendation still requires claim-level verification against the 2026 report.
+### Batch 024 full replacement — 2026-12-31
+- Replaced all 20 prior questions while preserving IDs `PANCE-0481`–`PANCE-0500` and the 300-question inventory.
+- New topics: Lyme exposure history, scarlet fever, infectious mononucleosis, HCM family history, acute mastoiditis, gross hematuria risk history, renal colic, inflammatory back pain, carpal tunnel sensory distribution, OCD history and diagnosis, hemoptysis history, alpha-1 antitrypsin deficiency, renal autoregulation, infertility history, HPV catch-up vaccination, preconception diabetes care, beta-thalassemia trait, Bell palsy, and coronary perfusion physiology.
+- Actual task distribution: history/examination 8; most-likely diagnosis 8; foundational science 2; health maintenance/prevention 2.
+- Actual medical-content domains: Infectious Diseases 3; Cardiovascular 2; EENT 1; Genitourinary 2; Musculoskeletal 2; Psychiatry/Behavioral 2; Pulmonary 2; Renal 1; Reproductive 3; Hematologic 1; Neurologic 1.
+- Pediatric overlay: 3; surgical overlay: 0. Answer keys: A=12, B=8, C=0, D=0.
+- All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, reference, and authoring/review status. All remain `not_independently_reviewed`.
+- The replacement batch was fetched back from GitHub and structurally rechecked. Full source-by-source claim verification and full-bank semantic duplicate review remain open.
 
 ### Batch 025 full replacement — 2026-12-31
 - Replaced all 20 prior questions while preserving IDs `PANCE-0501`–`PANCE-0520` and the 300-question inventory.
@@ -90,47 +96,47 @@ The full-bank semantic duplicate audit remains open. These replacements do not e
 
 ## Recount after Batch 028 replacement
 
-Counts below were recomputed from the current 300 question records in Batches 015–029 after the Batch 026 replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
+Counts below were recomputed from the current 300 question records in Batches 015–029 after the Batch 024 replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
 
 ### Medical-content domains
 
 | NCCPA domain | Current | Approx. target |
 |---|---:|---:|
-| Cardiovascular | 31 | 33 |
+| Cardiovascular | 33 | 33 |
 | Dermatologic | 12 | 12 |
-| Endocrine | 19 | 18 |
-| Eyes/Ears/Nose/Throat | 18 | 18 |
+| Endocrine | 17 | 18 |
+| Eyes/Ears/Nose/Throat | 17 | 18 |
 | Gastrointestinal/Nutrition | 27 | 24 |
 | Genitourinary | 12 | 12 |
 | Hematologic | 15 | 15 |
-| Infectious Diseases | 25 | 21 |
-| Musculoskeletal | 23 | 24 |
+| Infectious Diseases | 21 | 21 |
+| Musculoskeletal | 22 | 24 |
 | Neurologic | 21 | 21 |
 | Professional Practice | 20 | 18 |
-| Psychiatry/Behavioral | 20 | 21 |
-| Pulmonary | 25 | 27 |
-| Renal | 14 | 15 |
-| Reproductive | 18 | 21 |
+| Psychiatry/Behavioral | 21 | 21 |
+| Pulmonary | 26 | 27 |
+| Renal | 15 | 15 |
+| Reproductive | 21 | 21 |
 | **Total** | **300** | **300** |
 
 ### Clinical-task distribution
 
 | Clinical task | Current | Approx. target |
 |---|---:|---:|
-| History taking / physical examination | 32 | 48 |
-| Diagnostic / laboratory studies | 34 | 30 |
-| Most likely diagnosis | 41 | 54 |
-| Health maintenance / prevention | 26 | 33 |
-| Clinical intervention | 78 | 48 |
-| Pharmaceutical therapeutics | 59 | 45 |
-| Foundational scientific concepts | 15 | 24 |
+| History taking / physical examination | 40 | 48 |
+| Diagnostic / laboratory studies | 29 | 30 |
+| Most likely diagnosis | 47 | 54 |
+| Health maintenance / prevention | 25 | 33 |
+| Clinical intervention | 75 | 48 |
+| Pharmaceutical therapeutics | 52 | 45 |
+| Foundational scientific concepts | 17 | 24 |
 | Professional practice | 15 | 18 |
 | **Total** | **300** | **300** |
 
-Counts were recomputed from the current 300 question records in Batches 015–029 after the Batch 026 replacement. The last two replacement batches increased history/examination, diagnosis, foundational-science, and professional-practice coverage while reducing intervention and pharmacotherapy excess. Health-maintenance remains underrepresented and requires deliberate additions; task balance remains incomplete.
+Counts were recomputed from the current 300 records in Batches 015–029 after the Batch 024 replacement. History/examination, diagnosis, and science coverage improved; health maintenance and professional practice remain under target. Clinical intervention remains the largest excess and must be reduced through substantive content replacement, not metadata relabeling.
 
 ### Overlay counts
-- Pediatric: 41/300 (13.67%) — within the 12–15% planning range.
+- Pediatric: 40/300 (13.33%) — within the 12–15% planning range.
 - Surgical: 29/300 (9.67%) — within the 8–10% planning range.
 
 ### Structural recount
