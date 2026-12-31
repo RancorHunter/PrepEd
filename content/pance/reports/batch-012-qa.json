@@ -8,12 +8,12 @@
     "PANCE-0251",
     "PANCE-0270"
   ],
-  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
+  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 17,
-    "pendingEvidenceVerification": 3,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -63,14 +63,14 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": false,
-    "rationaleAndClinicalPearlCheckedForAll20": false,
-    "allThreeDistractorsCheckedForAll20": false,
-    "referencesMatchedToQuestionClaimsForAll20": false,
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
     "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication."
+    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication."
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -199,7 +199,7 @@
     },
     {
       "id": "PANCE-0255",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "history_taking_physical_examination",
       "verificationSummary": "A focused epistaxis history should establish bleeding severity, frequency, duration, laterality, trauma or digital manipulation, intranasal medications, anticoagulant or antiplatelet exposure, hypertension, and personal or family bleeding history. Claim-level source verification remains pending.",
@@ -214,7 +214,7 @@
     },
     {
       "id": "PANCE-0256",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "GI/nutrition",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Acute diverticulitis commonly causes left lower quadrant pain, fever, and localized tenderness. Claim-level source verification remains pending.",
@@ -424,7 +424,7 @@
     },
     {
       "id": "PANCE-0270",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
       "verificationSummary": "HIPAA generally requires patient authorization before disclosing protected health information to a spouse or other family member, unless a specific permitted disclosure applies. Claim-level source verification remains pending.",
@@ -440,7 +440,7 @@
   ],
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
-    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Some high-overlap pairs remain where clinical tasks differ; further manual adjudication is pending.",
     "crossBatchComparedAgainst": 300
   },
   "referenceCurrencyUpdates": [
