@@ -2,31 +2,31 @@
   {
     "id": "PANCE-0481",
     "domain": "Infectious Diseases",
-    "subcategory": "Febrile infant 29–60 days",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "subcategory": "Lyme disease—exposure and symptom history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Pediatric",
     "difficulty": "moderate",
-    "stem": "A well-appearing, term 35-day-old infant has a rectal temperature of 38.2°C without a focal source. Which initial evaluation follows the AAP pathway?",
+    "stem": "A 10-year-old from an endemic region presents with fever and a new expanding skin lesion. Which additional history most helps assess early Lyme disease and the need for broader evaluation?",
     "options": {
-      "A": "Urinalysis/urine culture as indicated, blood culture, and inflammatory markers; use risk results to guide CSF testing and disposition",
-      "B": "Obtain a chest radiograph and discharge without laboratory evaluation",
-      "C": "Perform lumbar puncture and give parenteral antibiotics in every well-appearing infant",
-      "D": "Observe at home without evaluation because the infant is older than 28 days"
+      "A": "Recent outdoor exposure in wooded or brush areas, tick attachment, lesion expansion, and neurologic or cardiac symptoms",
+      "B": "A remote history of otitis externa",
+      "C": "Whether the child has seasonal food preferences",
+      "D": "Whether the rash itches after hot showers"
     },
     "correctAnswer": "A",
-    "rationale": "The 29–60-day pathway includes urine assessment, blood culture, and inflammatory markers. CSF testing and disposition depend on risk stratification; this pathway excludes ill-appearing and medically complex infants.",
+    "rationale": "In an endemic area, outdoor exposure and an expanding erythema migrans-like lesion support early Lyme disease; a remembered tick bite is not required. Ask about multiple lesions, facial weakness, meningitic symptoms, palpitations, syncope, and joint swelling to identify dissemination or carditis.",
     "distractorRationales": {
-      "B": "A chest radiograph does not evaluate the principal occult bacterial risks in this age group.",
-      "C": "A lumbar puncture and parenteral antibiotics are not mandatory for every well-appearing infant in this age group.",
-      "D": "Infants older than 28 days still require age-specific evaluation for invasive bacterial infection."
+      "B": "A remote external-ear infection does not meaningfully change the likelihood of Lyme disease.",
+      "C": "Food preferences are unrelated to tick exposure or Lyme manifestations.",
+      "D": "Pruritus after heat exposure is nonspecific and does not establish tick-borne infection."
     },
-    "clinicalPearl": "Use only for well-appearing term infants without exclusion criteria.",
+    "clinicalPearl": "Do not require a recalled tick bite when the exposure setting and expanding erythema migrans lesion are characteristic; screen for neurologic and cardiac manifestations.",
     "references": [
       {
-        "organization": "AAP",
-        "publicationDate": "2021",
-        "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
-        "url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228/180223/Clinical-Practice-Guideline-for-the-Management-of"
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2024",
+        "title": "Clinical Signs and Symptoms of Lyme Disease",
+        "url": "https://www.cdc.gov/lyme/hcp/clinical-signs/index.html"
       }
     ],
     "pediatric": true,
@@ -36,32 +36,32 @@
   },
   {
     "id": "PANCE-0482",
-    "domain": "Eyes/Ears/Nose/Throat",
-    "subcategory": "Bilateral acute otitis media aged 6–23 months",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Infectious Diseases",
+    "subcategory": "Scarlet fever—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Pediatric",
     "difficulty": "moderate",
-    "stem": "An 18-month-old has bilateral acute otitis media with bulging tympanic membranes and effusions. There is no penicillin allergy, recent amoxicillin use, or purulent conjunctivitis. What is preferred?",
+    "stem": "An 8-year-old has fever, sore throat, tender anterior cervical nodes, tonsillar exudates, and a fine rough-textured rash that began on the trunk. The tongue is erythematous with prominent papillae. Which diagnosis is most likely?",
     "options": {
-      "A": "Observe without planned reassessment",
-      "B": "High-dose amoxicillin with analgesia",
-      "C": "Use topical otic antibiotic drops as sole treatment",
-      "D": "Place tympanostomy tubes immediately for this first episode"
+      "A": "Roseola",
+      "B": "Scarlet fever due to group A streptococcal infection",
+      "C": "Hand-foot-and-mouth disease",
+      "D": "Kawasaki disease"
     },
     "correctAnswer": "B",
-    "rationale": "Antibiotics are recommended for bilateral AOM in children 6–23 months; amoxicillin is first-line when no modifier favors another agent.",
+    "rationale": "Scarlet fever is caused by toxin-producing group A Streptococcus and presents with streptococcal pharyngitis plus a blanching sandpaper-like rash and strawberry tongue. Confirm group A streptococcal pharyngitis with an appropriate rapid antigen test or culture according to age and testing guidance.",
     "distractorRationales": {
-      "A": "Observation is an option for selected nonsevere unilateral disease, not bilateral AOM in this age group.",
-      "C": "Topical drops alone do not treat middle-ear infection when the tympanic membrane is intact.",
-      "D": "Tympanostomy is not immediate routine treatment for a first uncomplicated episode."
+      "A": "Roseola typically causes several days of high fever followed by a rash as fever resolves, without exudative pharyngitis or a sandpaper rash.",
+      "C": "Hand-foot-and-mouth disease causes oral lesions and vesicles on the hands and feet rather than the classic scarlatiniform eruption.",
+      "D": "Kawasaki disease requires prolonged fever with characteristic mucocutaneous findings and does not typically cause exudative pharyngitis."
     },
-    "clinicalPearl": "Treat pain in every child; recent amoxicillin or purulent conjunctivitis may favor amoxicillin-clavulanate.",
+    "clinicalPearl": "A sandpaper rash and strawberry tongue accompanying streptococcal pharyngitis suggest scarlet fever; confirm GAS infection and treat to prevent complications.",
     "references": [
       {
-        "organization": "AAP",
-        "publicationDate": "2013",
-        "title": "The Diagnosis and Management of Acute Otitis Media",
-        "url": "https://eqipp.aap.org/courses/antibiotics/mn/clinical-guide/popups/table-4"
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2024",
+        "title": "Clinical Guidance for Scarlet Fever",
+        "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/scarlet-fever.html"
       }
     ],
     "pediatric": true,
@@ -71,102 +71,32 @@
   },
   {
     "id": "PANCE-0483",
-    "domain": "Psychiatry/Behavioral",
-    "subcategory": "ADHD diagnosis across settings",
-    "clinicalTask": "diagnostic_laboratory_studies",
-    "population": "Pediatric",
-    "difficulty": "moderate",
-    "stem": "A 9-year-old has distractibility and impulsivity reported by both parent and teacher, with impairment at home and school. What is required to establish ADHD?",
-    "options": {
-      "A": "Use a single computerized attention test as the diagnostic standard",
-      "B": "Diagnose based on teacher report alone",
-      "C": "DSM-5 symptoms and impairment in more than one major setting, using parent and school information and assessing alternative causes/comorbidities",
-      "D": "Obtain brain MRI to demonstrate the diagnosis"
-    },
-    "correctAnswer": "C",
-    "rationale": "AAP requires DSM-5 criteria and evidence of symptoms and impairment in more than one major setting, informed by parents and school personnel.",
-    "distractorRationales": {
-      "A": "A computerized attention test alone does not establish the clinical diagnosis.",
-      "B": "Teacher-only symptoms do not establish cross-setting impairment.",
-      "D": "Neuroimaging is not part of routine ADHD diagnosis."
-    },
-    "clinicalPearl": "Assess learning disorders, anxiety, depression, sleep disorders, and other comorbidities.",
-    "references": [
-      {
-        "organization": "AAP",
-        "publicationDate": "2019",
-        "title": "Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of ADHD in Children and Adolescents",
-        "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/81590/Clinical-Practice-Guideline-for-the-Diagnosis"
-      }
-    ],
-    "pediatric": true,
-    "surgical": false,
-    "authoringStatus": "evidence_based_verified",
-    "clinicalReviewStatus": "not_independently_reviewed"
-  },
-  {
-    "id": "PANCE-0484",
-    "domain": "Genitourinary",
-    "subcategory": "Persistent cryptorchidism—referral timing",
-    "clinicalTask": "health_maintenance_prevention",
-    "population": "Pediatric",
-    "difficulty": "moderate",
-    "stem": "A 7-month-old boy, corrected for gestational age, has a unilateral undescended testis present since birth. What is the next step?",
-    "options": {
-      "A": "Continue observation until puberty",
-      "B": "Obtain scrotal ultrasound before referral",
-      "C": "Begin hormonal therapy as routine first-line treatment",
-      "D": "Refer now to an appropriate surgical specialist for timely evaluation"
-    },
-    "correctAnswer": "D",
-    "rationale": "Referral is recommended if descent has not occurred by 6 months corrected age because later spontaneous descent is unlikely.",
-    "distractorRationales": {
-      "A": "Waiting until puberty delays evaluation and appropriate treatment.",
-      "B": "Ultrasound is not a prerequisite for referral and rarely changes management.",
-      "C": "Hormonal therapy is not routine first-line treatment to induce descent."
-    },
-    "clinicalPearl": "Bilateral nonpalpable testes in a phenotypic male newborn warrant immediate specialist assessment for a possible disorder of sex development.",
-    "references": [
-      {
-        "organization": "AUA",
-        "publicationDate": "2014",
-        "title": "Evaluation and Treatment of Cryptorchidism: AUA Guideline",
-        "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Cryptorchidism.pdf"
-      }
-    ],
-    "pediatric": true,
-    "surgical": false,
-    "authoringStatus": "evidence_based_verified",
-    "clinicalReviewStatus": "not_independently_reviewed"
-  },
-  {
-    "id": "PANCE-0485",
     "domain": "Infectious Diseases",
-    "subcategory": "Initial nonfulminant C. difficile infection",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Infectious mononucleosis—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 67-year-old develops watery diarrhea after clindamycin; stool testing confirms an initial nonfulminant C. difficile infection. Preferred treatment when available?",
+    "stem": "A 19-year-old has 8 days of fever, marked fatigue, exudative pharyngitis, posterior cervical lymphadenopathy, and splenomegaly. Which diagnosis is most likely?",
     "options": {
-      "A": "Fidaxomicin",
-      "B": "Oral metronidazole as preferred first-line therapy in all adults",
-      "C": "IV vancomycin",
-      "D": "Loperamide monotherapy"
+      "A": "Epstein-Barr virus infectious mononucleosis",
+      "B": "Acute bacterial sinusitis",
+      "C": "Peritonsillar abscess",
+      "D": "Uncomplicated allergic rhinitis"
     },
     "correctAnswer": "A",
-    "rationale": "IDSA/SHEA suggests fidaxomicin over standard-course oral vancomycin for an initial episode because sustained response is improved and recurrence reduced; oral vancomycin remains acceptable.",
+    "rationale": "Infectious mononucleosis commonly presents in adolescents and young adults with fever, fatigue, exudative pharyngitis, posterior cervical lymphadenopathy, and sometimes splenomegaly. Heterophile antibody testing or EBV-specific serology can support diagnosis when clinically appropriate; assess for airway compromise and splenic complications.",
     "distractorRationales": {
-      "B": "Metronidazole is no longer preferred over fidaxomicin or oral vancomycin for routine adult initial CDI.",
-      "C": "IV vancomycin does not achieve adequate intraluminal colonic concentrations.",
-      "D": "Antimotility monotherapy does not eradicate infection and may be unsafe in active colitis."
+      "B": "Sinusitis does not explain posterior cervical lymphadenopathy and splenomegaly with exudative pharyngitis.",
+      "C": "A peritonsillar abscess usually causes unilateral severe throat pain, trismus, muffled voice, and uvular deviation.",
+      "D": "Allergic rhinitis causes sneezing, itching, and watery rhinorrhea, not fever, exudative pharyngitis, and splenomegaly."
     },
-    "clinicalPearl": "Stop the inciting antibiotic when possible and assess severity, hydration, and recurrence risk.",
+    "clinicalPearl": "Posterior cervical lymphadenopathy with fatigue, exudative pharyngitis, and splenomegaly suggests EBV; counsel against contact sports while splenic enlargement is present.",
     "references": [
       {
-        "organization": "IDSA/SHEA",
-        "publicationDate": "2021",
-        "title": "Clinical Practice Guideline Update for Clostridioides difficile Infection",
-        "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/"
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2024",
+        "title": "About Infectious Mononucleosis",
+        "url": "https://www.cdc.gov/epstein-barr/about/mononucleosis.html"
       }
     ],
     "pediatric": false,
@@ -175,33 +105,103 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0486",
-    "domain": "Endocrine",
-    "subcategory": "Primary aldosteronism screening",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "id": "PANCE-0484",
+    "domain": "Cardiovascular",
+    "subcategory": "Hypertrophic cardiomyopathy—family and exertional symptom history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 46-year-old has hypertension despite three medications and potassium 3.3 mEq/L. Which initial screening test is appropriate?",
+    "stem": "A 28-year-old is referred after a systolic murmur is heard during a sports physical. Which family-history question is most important when evaluating possible hypertrophic cardiomyopathy?",
     "options": {
-      "A": "Twenty-four-hour urinary catecholamines alone",
-      "B": "Measure plasma aldosterone and renin and calculate the aldosterone-to-renin ratio",
-      "C": "Dexamethasone suppression test as the only screen",
-      "D": "Proceed directly to adrenalectomy without biochemical testing"
+      "A": "Whether a first-degree relative had unexplained sudden death, unexplained syncope, or a known cardiomyopathy",
+      "B": "Whether relatives have seasonal allergies",
+      "C": "Whether a grandparent had uncomplicated osteoarthritis",
+      "D": "Whether a sibling has migraine without aura"
     },
-    "correctAnswer": "B",
-    "rationale": "Screening uses aldosterone and renin with the ratio; potassium and interfering medications affect interpretation.",
+    "correctAnswer": "A",
+    "rationale": "Hypertrophic cardiomyopathy may be inherited and can present with exertional symptoms, murmur, or sudden cardiac events. A three-generation family history should identify HCM, unexplained sudden death, unexplained syncope, and premature cardiac events. A positive family history supports ECG and cardiac imaging and may prompt genetic counseling.",
     "distractorRationales": {
-      "A": "Urinary catecholamines evaluate suspected pheochromocytoma, not primary aldosteronism.",
-      "C": "Dexamethasone suppression evaluates cortisol autonomy, not aldosterone excess.",
-      "D": "Adrenalectomy requires biochemical confirmation and subtype assessment."
+      "B": "Atopy does not identify inherited cardiomyopathy or sudden-death risk.",
+      "C": "Osteoarthritis is not relevant to the inherited cardiac differential.",
+      "D": "Migraine without aura does not meaningfully assess familial HCM risk."
     },
-    "clinicalPearl": "Correct hypokalemia when feasible because it can suppress aldosterone and produce a falsely low result.",
+    "clinicalPearl": "In suspected HCM, obtain a detailed three-generation family history, especially unexplained sudden death and cardiomyopathy.",
     "references": [
       {
-        "organization": "Endocrine Society",
+        "organization": "American Heart Association/American College of Cardiology",
+        "publicationDate": "2026",
+        "title": "2026 Guideline for the Management of Hypertrophic Cardiomyopathy",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.10.060"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0485",
+    "domain": "Eyes/Ears/Nose/Throat",
+    "subcategory": "Acute mastoiditis—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 6-year-old with recent acute otitis media develops persistent fever, worsening ear pain, postauricular erythema and swelling, and outward displacement of the pinna. Which diagnosis is most likely?",
+    "options": {
+      "A": "Otitis externa",
+      "B": "Acute mastoiditis",
+      "C": "Uncomplicated otitis media with effusion",
+      "D": "Cerumen impaction"
+    },
+    "correctAnswer": "B",
+    "rationale": "Acute mastoiditis is a complication of acute otitis media characterized by postauricular erythema, swelling, tenderness, and displacement of the pinna. It requires urgent hospital-level evaluation, imaging when indicated, and prompt antimicrobial and otolaryngology management because of potential intracranial complications.",
+    "distractorRationales": {
+      "A": "Otitis externa primarily causes external canal inflammation and pain with tragal manipulation, not postauricular swelling and pinna displacement.",
+      "C": "Otitis media with effusion is generally not associated with fever, progressive pain, or postauricular inflammatory changes.",
+      "D": "Cerumen impaction does not cause fever, postauricular swelling, or displacement of the pinna."
+    },
+    "clinicalPearl": "Postauricular swelling and pinna displacement after otitis media are red flags for mastoiditis and require urgent evaluation.",
+    "references": [
+      {
+        "organization": "American Academy of Pediatrics",
+        "publicationDate": "2023",
+        "title": "Acute Mastoiditis: Clinical Report",
+        "url": "https://publications.aap.org/pediatrics"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0486",
+    "domain": "Genitourinary",
+    "subcategory": "Gross hematuria—risk-factor and symptom history",
+    "clinicalTask": "history_taking_physical_examination",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 64-year-old reports one episode of painless visible blood in the urine. Which additional history is most important for risk stratification and directing evaluation?",
+    "options": {
+      "A": "Smoking history, occupational aromatic-amine exposure, prior pelvic radiation, anticoagulant use, and irritative urinary symptoms",
+      "B": "Whether the patient drinks coffee in the morning",
+      "C": "A remote history of seasonal allergic rhinitis",
+      "D": "Whether the patient prefers to void sitting or standing"
+    },
+    "correctAnswer": "A",
+    "rationale": "Painless gross hematuria warrants evaluation for urinary tract malignancy and other significant pathology. Smoking, occupational chemical exposure, prior pelvic radiation, age, prior urologic disease, anticoagulants, and associated urinary symptoms help characterize risk but anticoagulation does not eliminate the need for evaluation.",
+    "distractorRationales": {
+      "B": "Caffeine may affect urinary frequency but does not meaningfully risk-stratify gross hematuria.",
+      "C": "Allergic rhinitis is unrelated to urinary bleeding.",
+      "D": "Voiding position does not help identify the causes or risk factors for gross hematuria."
+    },
+    "clinicalPearl": "Do not attribute visible hematuria solely to anticoagulants; characterize malignancy risk and arrange appropriate urologic evaluation.",
+    "references": [
+      {
+        "organization": "American Urological Association",
         "publicationDate": "2025",
-        "title": "Primary Aldosteronism Clinical Practice Guideline",
-        "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
+        "title": "Microhematuria Guideline",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/microhematuria"
       }
     ],
     "pediatric": false,
@@ -211,32 +211,32 @@
   },
   {
     "id": "PANCE-0487",
-    "domain": "Infectious Diseases",
-    "subcategory": "Latent syphilis of unknown duration",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Genitourinary",
+    "subcategory": "Nephrolithiasis—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An asymptomatic adult has reactive treponemal and nontreponemal tests, with no evidence establishing acquisition within the preceding year. No neurologic, ocular, or otic findings. Recommended regimen?",
+    "stem": "A 39-year-old develops sudden severe left flank pain radiating toward the groin with nausea and microscopic hematuria. The patient cannot find a comfortable position. Which diagnosis is most likely?",
     "options": {
-      "A": "One dose of benzathine penicillin G 2.4 million units IM",
-      "B": "Seven days of oral doxycycline for every patient",
-      "C": "Benzathine penicillin G 2.4 million units IM weekly for three doses",
-      "D": "No treatment because the patient is asymptomatic"
+      "A": "Acute pyelonephritis",
+      "B": "Ureteral calculus causing renal colic",
+      "C": "Acute appendicitis",
+      "D": "Lumbar muscle strain"
     },
-    "correctAnswer": "C",
-    "rationale": "Without evidence of recent acquisition, latent infection is late latent or unknown duration; the recommended adult regimen is three weekly doses.",
+    "correctAnswer": "B",
+    "rationale": "Ureteral stones classically cause abrupt, severe colicky flank pain radiating toward the groin, often with nausea and hematuria. Imaging choice depends on pregnancy status, age, prior stone history, and clinical context; assess for fever, infection, solitary kidney, and renal impairment because obstruction with infection is an emergency.",
     "distractorRationales": {
-      "A": "A single dose is the early latent regimen, which is not established here.",
-      "B": "A short doxycycline course is not the recommended alternative regimen for late latent disease.",
-      "D": "Latent syphilis requires treatment despite absence of symptoms."
+      "A": "Pyelonephritis more often causes fever, urinary symptoms, and costovertebral-angle tenderness rather than severe colicky pain radiating to the groin.",
+      "C": "Appendicitis usually causes abdominal pain migrating to the right lower quadrant and does not explain classic renal colic with hematuria.",
+      "D": "Muscle strain is generally related to movement or palpation and does not usually cause hematuria or colicky groin-radiating pain."
     },
-    "clinicalPearl": "Neurologic, ocular, or otic symptoms change evaluation and treatment.",
+    "clinicalPearl": "Flank-to-groin colicky pain with hematuria suggests ureterolithiasis; fever or sepsis with obstruction requires urgent decompression.",
     "references": [
       {
-        "organization": "CDC",
-        "publicationDate": "2021",
-        "title": "STI Treatment Guidelines: Latent Syphilis",
-        "url": "https://www.cdc.gov/std/treatment-guidelines/latent-syphilis.htm"
+        "organization": "American Urological Association",
+        "publicationDate": "2026",
+        "title": "Medical Management of Kidney Stones",
+        "url": "https://www.auajournals.org/doi/10.1097/JU.0000000000005227"
       }
     ],
     "pediatric": false,
@@ -246,32 +246,32 @@
   },
   {
     "id": "PANCE-0488",
-    "domain": "Infectious Diseases",
-    "subcategory": "HIV nonoccupational PEP within 72 hours",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Musculoskeletal",
+    "subcategory": "Inflammatory back pain—history suggesting axial spondyloarthritis",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient presents 30 hours after substantial-risk sexual exposure to a source with HIV and unknown viral suppression. What should be done?",
+    "stem": "A 29-year-old reports chronic low-back and buttock pain beginning before age 40. Which additional historical pattern most supports inflammatory back pain from axial spondyloarthritis?",
     "options": {
-      "A": "Wait for all baseline laboratory results before prescribing",
-      "B": "Start HIV PrEP for 30 days instead",
-      "C": "Reassure that prophylaxis is ineffective after 24 hours",
-      "D": "Start a recommended 28-day nPEP regimen immediately; do not delay the first dose for pending tests"
+      "A": "Morning stiffness that improves with exercise, does not improve with rest, and may awaken the patient during the second half of the night",
+      "B": "Pain only after lifting heavy objects, resolving completely within 24 hours",
+      "C": "Pain that is consistently relieved by prolonged bed rest",
+      "D": "Brief pain only with direct pressure over the paraspinal muscles"
     },
-    "correctAnswer": "D",
-    "rationale": "CDC recommends nPEP as soon as possible and no later than 72 hours after substantial-risk exposure; give 28 days and do not delay for pending laboratory results.",
+    "correctAnswer": "A",
+    "rationale": "Inflammatory back pain typically begins before age 40, has insidious onset, improves with exercise, does not improve with rest, and may cause night pain that improves on getting up. Ask about alternating buttock pain, uveitis, psoriasis, inflammatory bowel disease, and family history to assess axial spondyloarthritis.",
     "distractorRationales": {
-      "A": "Waiting for all baseline results can forfeit time-sensitive prophylaxis.",
-      "B": "PrEP is a pre-exposure/ongoing prevention strategy, not the postexposure regimen for this event.",
-      "C": "Thirty hours is within the recommended 72-hour initiation window."
+      "B": "Acute pain after lifting with rapid resolution is more consistent with mechanical strain.",
+      "C": "Improvement with prolonged rest is more typical of mechanical pain than inflammatory back pain.",
+      "D": "Localized reproducible tenderness suggests a muscular source and does not describe the inflammatory pattern."
     },
-    "clinicalPearl": "Obtain baseline HIV/STI studies and arrange follow-up testing while initiating medication promptly.",
+    "clinicalPearl": "In young adults with chronic back pain, ask about morning stiffness, exercise response, night pain, uveitis, psoriasis, and inflammatory bowel disease.",
     "references": [
       {
-        "organization": "CDC",
-        "publicationDate": "2025",
-        "title": "Antiretroviral Postexposure Prophylaxis After Nonoccupational Exposure to HIV",
-        "url": "https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm"
+        "organization": "Assessment of SpondyloArthritis International Society",
+        "publicationDate": "2024",
+        "title": "Axial Spondyloarthritis: Clinical Features and Diagnosis",
+        "url": "https://www.asas-group.org/"
       }
     ],
     "pediatric": false,
@@ -281,32 +281,32 @@
   },
   {
     "id": "PANCE-0489",
-    "domain": "Infectious Diseases",
-    "subcategory": "Oral tenofovir-based PrEP renal assessment",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "domain": "Musculoskeletal",
+    "subcategory": "Carpal tunnel syndrome—symptom history and distribution",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with negative HIV testing requests daily oral tenofovir disoproxil fumarate/emtricitabine for PrEP. Which baseline assessment is required?",
+    "stem": "A 46-year-old reports hand numbness that wakes the patient at night and improves by shaking the hands. Which symptom distribution most strongly supports median neuropathy at the carpal tunnel?",
     "options": {
-      "A": "Assess kidney function using estimated creatinine clearance",
-      "B": "Obtain a screening brain MRI",
-      "C": "Measure serum troponin",
-      "D": "Perform lumbar puncture"
+      "A": "Little finger and ulnar half of the ring finger",
+      "B": "Thumb, index, middle, and radial half of the ring finger",
+      "C": "Entire hand including the dorsal forearm",
+      "D": "Only the dorsal thumb web space"
     },
-    "correctAnswer": "A",
-    "rationale": "Before oral tenofovir-based PrEP, assess renal function; for F/TDF calculate estimated creatinine clearance using Cockcroft–Gault.",
+    "correctAnswer": "B",
+    "rationale": "Carpal tunnel syndrome results from median nerve compression at the wrist and typically causes paresthesia in the thumb, index, middle, and radial half of the ring finger. Symptoms are often nocturnal and may improve by shaking the hand. Thenar weakness or atrophy suggests more advanced neuropathy.",
     "distractorRationales": {
-      "B": "Brain MRI is not part of routine PrEP initiation.",
-      "C": "Troponin does not assess tenofovir renal safety or PrEP eligibility.",
-      "D": "Lumbar puncture is not indicated in an asymptomatic HIV-negative patient."
+      "A": "The little finger and ulnar half of the ring finger are supplied by the ulnar nerve.",
+      "C": "Diffuse hand and forearm symptoms suggest a more proximal or generalized process rather than isolated median neuropathy at the wrist.",
+      "D": "The dorsal first web space is primarily supplied by the superficial radial nerve."
     },
-    "clinicalPearl": "Confirm HIV-negative status and screen for STIs; formulation choice depends on renal function and exposure route.",
+    "clinicalPearl": "Map sensory symptoms carefully; nocturnal paresthesia in the median-nerve distribution is characteristic of carpal tunnel syndrome.",
     "references": [
       {
-        "organization": "CDC",
-        "publicationDate": "2025",
-        "title": "Clinical Guidance for PrEP",
-        "url": "https://www.cdc.gov/hivnexus/hcp/prep/"
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "publicationDate": "2024",
+        "title": "Carpal Tunnel Syndrome",
+        "url": "https://orthoinfo.aaos.org/en/diseases--conditions/carpal-tunnel-syndrome/"
       }
     ],
     "pediatric": false,
@@ -316,67 +316,67 @@
   },
   {
     "id": "PANCE-0490",
-    "domain": "Pulmonary",
-    "subcategory": "Mild asthma preferred initial reliever/controller",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Obsessive-compulsive disorder—clinical history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 24-year-old adult has confirmed asthma with symptoms once or twice weekly and no current exacerbation. Under GINA 2025 Track 1, preferred initial treatment?",
+    "stem": "A 32-year-old spends several hours each day checking locks and appliances because of recurrent intrusive fears that a family member will be harmed. The patient recognizes that the rituals are excessive but feels unable to resist them. Which additional history best clarifies the diagnosis and severity?",
     "options": {
-      "A": "Short-acting beta agonist alone as needed",
-      "B": "Low-dose inhaled corticosteroid-formoterol as needed",
-      "C": "Daily oral prednisone",
-      "D": "Long-term oral theophylline monotherapy"
+      "A": "Whether the thoughts are intrusive and unwanted, whether rituals are performed to reduce distress, and how much time and functional impairment they cause",
+      "B": "Whether the patient has seasonal allergies",
+      "C": "Whether the patient prefers a fixed work schedule",
+      "D": "Whether the patient has occasional ordinary worries before travel"
     },
-    "correctAnswer": "B",
-    "rationale": "GINA prefers as-needed low-dose ICS-formoterol for adults and adolescents with infrequent symptoms, providing anti-inflammatory treatment with relief.",
+    "correctAnswer": "A",
+    "rationale": "OCD involves obsessions—recurrent intrusive, unwanted thoughts or urges—and/or compulsions—repetitive behaviors or mental acts performed to reduce distress or prevent a feared event. Symptoms are time-consuming or cause clinically significant distress or impairment. Assess insight, avoidance, depression, suicidality, and functional impact.",
     "distractorRationales": {
-      "A": "SABA-only treatment leaves airway inflammation untreated and is not preferred.",
-      "C": "Daily systemic glucocorticoids are disproportionate and toxic for mild asthma.",
-      "D": "Theophylline monotherapy is not a preferred contemporary initial strategy."
+      "B": "Allergy history does not characterize obsessions, compulsions, or functional impairment.",
+      "C": "A preference for routine is not sufficient to diagnose OCD without intrusive obsessions or compulsions.",
+      "D": "Ordinary situational worry does not meet OCD criteria unless it is intrusive, persistent, and linked to compulsions or significant impairment."
     },
-    "clinicalPearl": "Reassess inhaler technique, adherence, triggers, symptom control, and exacerbation risk.",
+    "clinicalPearl": "Differentiate OCD from ordinary worry by assessing intrusive unwanted obsessions, compulsive neutralizing behaviors, time burden, distress, and impairment.",
     "references": [
       {
-        "organization": "Global Initiative for Asthma",
-        "publicationDate": "2026",
-        "title": "Global Strategy for Asthma Management and Prevention, 2026 Update",
-        "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        "organization": "American Psychiatric Association",
+        "publicationDate": "2022",
+        "title": "DSM-5-TR",
+        "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "complete_draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0491",
-    "domain": "Hematologic",
-    "subcategory": "Iron-deficiency anemia in an adult man",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Obsessive-compulsive disorder—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 62-year-old man has microcytic anemia, low ferritin, and low transferrin saturation without an obvious non-GI cause. Recommended evaluation?",
+    "stem": "A patient reports recurrent unwanted contamination thoughts and washes hands for several hours daily to reduce anxiety. The behavior is distressing, interferes with work, and is recognized as excessive. Which diagnosis is most likely?",
     "options": {
-      "A": "Start iron and omit evaluation for a source because he is asymptomatic",
-      "B": "Obtain bone marrow biopsy as the routine first test",
-      "C": "Bidirectional endoscopy with upper endoscopy and colonoscopy",
-      "D": "Use fecal occult blood testing and perform endoscopy only if positive"
+      "A": "Obsessive-compulsive disorder",
+      "B": "Delusional disorder",
+      "C": "Generalized anxiety disorder",
+      "D": "Illness anxiety disorder"
     },
-    "correctAnswer": "C",
-    "rationale": "AGA strongly recommends bidirectional endoscopy in men with iron-deficiency anemia, even when asymptomatic, to assess GI causes including malignancy and occult blood loss.",
+    "correctAnswer": "A",
+    "rationale": "The combination of intrusive unwanted obsessions and repetitive compulsions performed to reduce distress, consuming substantial time and impairing function, is characteristic of OCD. Insight may vary, but the patient in this vignette recognizes the behavior as excessive.",
     "distractorRationales": {
-      "A": "Iron replacement alone does not identify a potentially important underlying lesion.",
-      "B": "Bone marrow biopsy is not the routine initial test when iron deficiency is established.",
-      "D": "A negative stool occult-blood test does not replace recommended endoscopic evaluation."
+      "B": "Delusional disorder involves fixed false beliefs rather than intrusive unwanted thoughts with ritualized neutralizing behavior.",
+      "C": "Generalized anxiety disorder involves excessive worry across multiple domains but does not require compulsive rituals.",
+      "D": "Illness anxiety disorder centers on fear of having or acquiring serious illness, not contamination obsessions with repetitive washing."
     },
-    "clinicalPearl": "Interpret ferritin in clinical context and investigate further if endoscopy is unrevealing.",
+    "clinicalPearl": "OCD requires obsessions, compulsions, or both that are time-consuming or cause significant distress or impairment; assess insight and comorbid depression.",
     "references": [
       {
-        "organization": "AGA",
-        "publicationDate": "2020",
-        "title": "Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
-        "url": "https://www.cghjournal.org/article/S0016-5085(20)34847-2/fulltext"
+        "organization": "American Psychiatric Association",
+        "publicationDate": "2022",
+        "title": "DSM-5-TR",
+        "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
       }
     ],
     "pediatric": false,
@@ -386,32 +386,32 @@
   },
   {
     "id": "PANCE-0492",
-    "domain": "Neurologic",
-    "subcategory": "Myasthenia gravis—clinical diagnosis",
-    "clinicalTask": "most_likely_diagnosis",
+    "domain": "Pulmonary",
+    "subcategory": "Hemoptysis—history for severity and source",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 32-year-old has intermittent ptosis and diplopia that worsen late in the day and improve after rest. Pupils are normal, sensation is intact, and limb strength is normal between episodes. Which diagnosis best explains the presentation?",
+    "stem": "A 58-year-old reports coughing up blood-streaked sputum twice this week. Which additional history is most important to determine urgency and guide the differential diagnosis?",
     "options": {
-      "A": "Multiple sclerosis",
-      "B": "Horner syndrome",
-      "C": "Botulism",
-      "D": "Myasthenia gravis"
+      "A": "Estimated amount and rate of bleeding, respiratory compromise, anticoagulant use, smoking history, tuberculosis exposure, and constitutional symptoms",
+      "B": "Whether the patient has a remote history of ankle sprain",
+      "C": "Whether the patient prefers cold beverages",
+      "D": "Whether the patient has occasional seasonal sneezing"
     },
-    "correctAnswer": "D",
-    "rationale": "Fluctuating, fatigable ocular weakness with normal pupils and preserved sensation is characteristic of myasthenia gravis. Confirmatory testing may include acetylcholine-receptor antibodies and electrodiagnostic studies.",
+    "correctAnswer": "A",
+    "rationale": "Hemoptysis assessment begins with severity, airway and hemodynamic stability, and distinguishing true lower-respiratory bleeding from upper-airway or gastrointestinal sources. Smoking, tuberculosis exposure, anticoagulation, infection symptoms, weight loss, and prior lung disease guide evaluation. Life-threatening bleeding or respiratory compromise requires emergency stabilization.",
     "distractorRationales": {
-      "A": "Multiple sclerosis typically causes central nervous system lesions with additional neurologic signs and does not classically produce isolated fatigable ocular weakness.",
-      "B": "Horner syndrome causes ptosis with miosis and may include anhidrosis; it does not cause fatigable diplopia.",
-      "C": "Botulism can cause descending weakness and pupillary or autonomic abnormalities, often with an acute exposure history; this chronic fluctuating pattern is more typical of myasthenia."
+      "B": "A remote ankle sprain does not help determine the source or severity of hemoptysis.",
+      "C": "Beverage preference is not relevant to the hemoptysis differential.",
+      "D": "Seasonal sneezing may cause minor nasal bleeding but does not adequately assess lower-respiratory bleeding or serious causes."
     },
-    "clinicalPearl": "Fatigability and fluctuation are key clues to myasthenia gravis; normal pupils and sensation help distinguish it from other causes of weakness.",
+    "clinicalPearl": "First assess airway, breathing, hemodynamic stability, and bleeding volume; then evaluate infection, malignancy, bronchiectasis, and medication-related causes.",
     "references": [
       {
-        "organization": "Myasthenia Gravis Foundation of America",
-        "publicationDate": "2025",
-        "title": "Clinical Overview of Myasthenia Gravis",
-        "url": "https://myasthenia.org/Professionals/Clinical-Resources"
+        "organization": "American College of Radiology",
+        "publicationDate": "2020",
+        "title": "ACR Appropriateness Criteria: Hemoptysis",
+        "url": "https://acsearch.acr.org/docs/70941/Narrative/"
       }
     ],
     "pediatric": false,
@@ -421,32 +421,32 @@
   },
   {
     "id": "PANCE-0493",
-    "domain": "Endocrine",
-    "subcategory": "Adrenal incidentaloma—cortisol autonomy screen",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "domain": "Pulmonary",
+    "subcategory": "Alpha-1 antitrypsin deficiency—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 58-year-old has a 2.4-cm adrenal incidentaloma and no overt Cushing features. Which initial hormonal test screens for autonomous cortisol secretion?",
+    "stem": "A 39-year-old nonsmoker has progressive dyspnea and fixed airflow obstruction. CT shows basilar-predominant panacinar emphysema, and the patient's parent developed emphysema at a young age. Which diagnosis should be suspected?",
     "options": {
-      "A": "A 1-mg overnight dexamethasone suppression test",
-      "B": "Random serum cortisol at noon as the sole test",
-      "C": "Measure urine metanephrines as a test for cortisol excess",
-      "D": "Perform immediate adrenal biopsy"
+      "A": "Alpha-1 antitrypsin deficiency",
+      "B": "Typical smoking-related centrilobular emphysema",
+      "C": "Acute pulmonary embolism",
+      "D": "Idiopathic pulmonary arterial hypertension"
     },
     "correctAnswer": "A",
-    "rationale": "ESE/ENSAT recommends a 1-mg overnight dexamethasone suppression test for most patients with adrenal incidentaloma, with selected exceptions such as frail patients with limited life expectancy.",
+    "rationale": "Alpha-1 antitrypsin deficiency should be considered in patients with COPD or emphysema at a young age, especially without substantial smoking exposure, with basilar-predominant panacinar emphysema or family history. Confirm with serum alpha-1 antitrypsin level and genotype or phenotype testing; levels can be influenced by inflammation.",
     "distractorRationales": {
-      "B": "A random noon cortisol is not an appropriate screening test.",
-      "C": "Metanephrines assess catecholamine excess, not cortisol autonomy.",
-      "D": "Adrenal biopsy is not routine hormonal assessment and is generally discouraged."
+      "B": "Smoking-related emphysema is more often centrilobular and upper-lobe predominant and is less likely in a young nonsmoker.",
+      "C": "Pulmonary embolism causes acute or subacute vascular obstruction and does not explain chronic panacinar emphysema.",
+      "D": "Pulmonary arterial hypertension does not produce the described emphysematous CT pattern."
     },
-    "clinicalPearl": "Interpret post-dexamethasone cortisol with clinical context and assess other hormone excess as indicated.",
+    "clinicalPearl": "Test for alpha-1 antitrypsin deficiency in adults with COPD or emphysema, particularly when disease is early-onset, basilar-predominant, or familial.",
     "references": [
       {
-        "organization": "ESE/ENSAT",
-        "publicationDate": "2023",
-        "title": "Clinical Practice Guidelines on the Management of Adrenal Incidentalomas",
-        "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
+        "organization": "Alpha-1 Foundation",
+        "publicationDate": "2016",
+        "title": "The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult",
+        "url": "https://journal.copdfoundation.org/jcopdf/id/1115/The-Diagnosis-and-Management-of-Alpha-1-Antitrypsin-Deficiency-in-the-Adult"
       }
     ],
     "pediatric": false,
@@ -456,32 +456,32 @@
   },
   {
     "id": "PANCE-0494",
-    "domain": "Musculoskeletal",
-    "subcategory": "Polymyalgia rheumatica initial therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Renal",
+    "subcategory": "Renal autoregulation—myogenic response and tubuloglomerular feedback",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 73-year-old has bilateral shoulder/hip aching, prolonged morning stiffness, elevated ESR/CRP, and no objective weakness. No symptoms suggest GCA. Initial treatment?",
+    "stem": "A healthy adult experiences a brief increase in systemic arterial pressure. Despite the change, renal blood flow and glomerular filtration rate remain relatively stable over a physiologic range. Which mechanisms primarily maintain this stability?",
     "options": {
-      "A": "Give prednisone 80 mg daily indefinitely",
-      "B": "Individualized low-dose oral glucocorticoid, generally prednisone 12.5–25 mg daily, followed by taper",
-      "C": "Use long-term NSAID monotherapy as standard disease-modifying treatment",
-      "D": "Start methotrexate monotherapy without glucocorticoids"
+      "A": "Renal sympathetic activation and complete afferent arteriolar dilation",
+      "B": "Afferent arteriolar myogenic constriction and tubuloglomerular feedback",
+      "C": "Efferent arteriolar paralysis and increased Bowman capsule pressure",
+      "D": "Reduced sodium delivery to the macula densa causing permanent afferent dilation"
     },
     "correctAnswer": "B",
-    "rationale": "EULAR/ACR supports individualized initial prednisone-equivalent dosing of 12.5–25 mg daily, using the minimum effective dose and tapering to response and toxicity.",
+    "rationale": "Renal autoregulation maintains relatively stable renal blood flow and GFR through the afferent arteriole's myogenic response to stretch and tubuloglomerular feedback. Increased pressure promotes afferent constriction; increased distal sodium chloride delivery signals the macula densa to adjust afferent tone and renin release.",
     "distractorRationales": {
-      "A": "Very high-dose prednisone is not recommended for uncomplicated PMR; suspected GCA is a different emergency.",
-      "C": "NSAIDs are not recommended as standard disease-control monotherapy.",
-      "D": "Methotrexate may be a steroid-sparing adjunct in selected cases, not routine initial monotherapy."
+      "A": "Sympathetic activation may alter renal perfusion but is not the primary intrinsic autoregulatory mechanism maintaining stability during ordinary pressure changes.",
+      "C": "Afferent and efferent arteriolar tone, not paralysis, helps regulate glomerular pressure; increased Bowman space pressure opposes filtration.",
+      "D": "Increased distal sodium delivery, not reduced delivery, activates tubuloglomerular feedback that tends to constrict the afferent arteriole."
     },
-    "clinicalPearl": "Ask about headache, jaw claudication, scalp tenderness, and visual symptoms because GCA changes urgency and dosing.",
+    "clinicalPearl": "The renal myogenic response and macula-densa tubuloglomerular feedback stabilize renal blood flow and GFR across a range of perfusion pressures.",
     "references": [
       {
-        "organization": "EULAR/ACR",
-        "publicationDate": "2015",
-        "title": "Recommendations for the Management of Polymyalgia Rheumatica",
-        "url": "https://ard.bmj.com/content/74/10/1799.full"
+        "organization": "National Library of Medicine, NCBI Bookshelf",
+        "publicationDate": "2023",
+        "title": "Physiology, Renal Blood Flow",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK538296/"
       }
     ],
     "pediatric": false,
@@ -491,32 +491,32 @@
   },
   {
     "id": "PANCE-0495",
-    "domain": "Eyes/Ears/Nose/Throat",
-    "subcategory": "Acute bacterial rhinosinusitis diagnostic threshold",
-    "clinicalTask": "most_likely_diagnosis",
+    "domain": "Reproductive",
+    "subcategory": "Infertility—focused reproductive and sexual history",
+    "clinicalTask": "history_taking_physical_examination",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 39-year-old has purulent nasal drainage, obstruction, and facial pressure persisting 12 days without improvement. No orbital or neurologic complication. Most likely diagnosis?",
+    "stem": "A 31-year-old has been attempting pregnancy for 13 months without conception. Which additional history is most important in the initial infertility assessment?",
     "options": {
-      "A": "Assume uncomplicated viral rhinosinusitis because bacterial disease cannot be considered before 3 weeks",
-      "B": "Diagnose allergic rhinitis",
-      "C": "Acute bacterial rhinosinusitis",
-      "D": "Diagnose chronic rhinosinusitis after 12 days of symptoms"
+      "A": "Menstrual regularity, prior pregnancies, pelvic infection or surgery, endometriosis symptoms, sexual frequency and timing, and partner reproductive history",
+      "B": "Whether the patient prefers a particular brand of prenatal vitamin",
+      "C": "Whether the patient has a remote history of conjunctivitis",
+      "D": "Whether the patient has a family history of seasonal allergies"
     },
-    "correctAnswer": "C",
-    "rationale": "Persistent compatible symptoms for at least 10 days without improvement meet a clinical criterion for presumed acute bacterial rhinosinusitis.",
+    "correctAnswer": "A",
+    "rationale": "Infertility evaluation should assess both partners and include duration of attempts, menstrual regularity and ovulation, prior pregnancies, sexual practices, pelvic infection or surgery, endometriosis, medications, and relevant male reproductive history. Evaluation is generally initiated after 12 months of trying for patients younger than 35, earlier when risk factors are present.",
     "distractorRationales": {
-      "A": "Persistence beyond 10 days makes uncomplicated viral illness less likely under guideline criteria.",
-      "B": "Allergic rhinitis does not typically cause this persistent acute purulent pattern.",
-      "D": "Chronic rhinosinusitis requires symptoms for at least 12 weeks, not days."
+      "B": "Prenatal vitamin preference does not identify common ovulatory, tubal, uterine, or male-factor causes of infertility.",
+      "C": "Remote conjunctivitis is unrelated to the reproductive evaluation.",
+      "D": "Seasonal allergy history does not meaningfully guide infertility assessment."
     },
-    "clinicalPearl": "Avoid routine imaging in uncomplicated acute disease; image when complications or an alternative diagnosis are suspected.",
+    "clinicalPearl": "Evaluate both partners; assess ovulation, tubal and uterine factors, sexual history, and semen parameters rather than focusing only on the person seeking pregnancy.",
     "references": [
       {
-        "organization": "AAO-HNS",
-        "publicationDate": "2025",
-        "title": "Clinical Practice Guideline: Adult Sinusitis Update",
-        "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1002/ohn.1344"
+        "organization": "American Society for Reproductive Medicine",
+        "publicationDate": "2021",
+        "title": "Fertility Evaluation of Infertile Women: A Committee Opinion",
+        "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2021/"
       }
     ],
     "pediatric": false,
@@ -526,32 +526,32 @@
   },
   {
     "id": "PANCE-0496",
-    "domain": "Musculoskeletal",
-    "subcategory": "Acute gout flare with advanced CKD",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Reproductive",
+    "subcategory": "Human papillomavirus vaccination—catch-up prevention",
+    "clinicalTask": "health_maintenance_prevention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 70-year-old with stage 4 CKD has crystal-confirmed gout in one knee. NSAIDs are avoided and colchicine is high risk due to renal impairment and an interaction. Reasonable treatment?",
+    "stem": "A healthy 24-year-old has received one dose of HPV vaccine at age 12 but did not complete the series. There is no immunocompromising condition. What is the appropriate preventive recommendation?",
     "options": {
-      "A": "Start allopurinol alone for immediate pain relief",
-      "B": "Use high-dose indomethacin despite advanced kidney disease",
-      "C": "Give probenecid to rapidly resolve the current inflammation",
-      "D": "Intra-articular glucocorticoid after excluding joint infection"
+      "A": "Restart the entire series because the interval was prolonged",
+      "B": "Complete the age-appropriate HPV vaccine series; do not restart doses because of an extended interval",
+      "C": "No further vaccination because the patient is older than 18",
+      "D": "Use HPV antibody testing to determine whether another dose is needed"
     },
-    "correctAnswer": "D",
-    "rationale": "ACR supports glucocorticoids as first-line flare therapy when chosen by patient factors; intra-articular treatment is reasonable for a single joint when NSAIDs/colchicine are unsuitable.",
+    "correctAnswer": "B",
+    "rationale": "Catch-up HPV vaccination is recommended through age 26 for those not adequately vaccinated. Interrupted vaccine series do not need to be restarted; continue with the remaining doses using the age at initiation and immune status to determine the schedule. HPV testing is not used to decide whether to complete vaccination.",
     "distractorRationales": {
-      "A": "Allopurinol is urate-lowering prevention, not adequate acute anti-inflammatory monotherapy.",
-      "B": "NSAIDs can worsen kidney function and are generally avoided in advanced CKD when alternatives exist.",
-      "C": "Probenecid is urate-lowering therapy, not acute anti-inflammatory treatment, and is less useful in advanced renal impairment."
+      "A": "An extended interval does not require restarting a vaccine series; give the remaining indicated doses.",
+      "C": "Catch-up vaccination is recommended through age 26 for persons not adequately vaccinated.",
+      "D": "There is no recommended clinical antibody test to determine HPV vaccine completion."
     },
-    "clinicalPearl": "Exclude septic arthritis before injecting a glucocorticoid into an acutely inflamed joint.",
+    "clinicalPearl": "Complete catch-up HPV vaccination through age 26; do not restart an interrupted series, and use a three-dose schedule when the series began at age 15 or older or the patient is immunocompromised.",
     "references": [
       {
-        "organization": "ACR",
-        "publicationDate": "2020",
-        "title": "American College of Rheumatology Guideline for the Management of Gout",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10563586/"
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2025",
+        "title": "HPV Vaccine Recommendations",
+        "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html"
       }
     ],
     "pediatric": false,
@@ -561,32 +561,32 @@
   },
   {
     "id": "PANCE-0497",
-    "domain": "Infectious Diseases",
-    "subcategory": "Herpes zoster—early antiviral treatment",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "domain": "Reproductive",
+    "subcategory": "Preconception care—medication and chronic disease review",
+    "clinicalTask": "health_maintenance_prevention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 66-year-old develops a painful unilateral thoracic dermatomal vesicular eruption 36 hours ago. No dissemination or ocular involvement. Treatment?",
+    "stem": "A 30-year-old with type 1 diabetes plans to attempt pregnancy within 6 months. Which preconception intervention is most appropriate?",
     "options": {
-      "A": "Start an oral antiviral such as valacyclovir promptly",
-      "B": "Wait until all vesicles crust before treating",
-      "C": "Use topical antibiotics alone",
-      "D": "Give systemic corticosteroid monotherapy"
+      "A": "Review glycemic control, medication safety, complication screening, and folic acid supplementation before conception",
+      "B": "Stop insulin as soon as pregnancy is suspected",
+      "C": "Defer all medication review until the first prenatal visit",
+      "D": "Recommend conception immediately without assessing diabetes-related risks"
     },
     "correctAnswer": "A",
-    "rationale": "Antiviral therapy with valacyclovir, famciclovir, or acyclovir is most effective when begun within 72 hours of rash onset.",
+    "rationale": "Preconception care for diabetes should optimize glycemic control before conception, review medication safety, assess retinopathy, nephropathy, blood pressure and other complications, and begin folic acid. Early planning reduces maternal and fetal risks; insulin should not be stopped without an alternative treatment plan.",
     "distractorRationales": {
-      "B": "Waiting until crusting misses the period when antiviral treatment is most effective.",
-      "C": "Topical antibiotics do not treat varicella-zoster virus replication.",
-      "D": "Corticosteroid monotherapy does not treat the viral infection."
+      "B": "Insulin is essential for type 1 diabetes; stopping it can cause life-threatening ketoacidosis.",
+      "C": "Medication and complication review before conception is important because organogenesis begins early, often before pregnancy is recognized.",
+      "D": "Uncontrolled diabetes and unreviewed medications can increase pregnancy risks; preconception assessment is indicated."
     },
-    "clinicalPearl": "Provide analgesia and assess for ophthalmic involvement, dissemination, and immunocompromise.",
+    "clinicalPearl": "For planned pregnancy with pregestational diabetes, optimize glycemia and review medications and complications before conception rather than waiting for the first prenatal visit.",
     "references": [
       {
-        "organization": "CDC",
-        "publicationDate": "2024",
-        "title": "Clinical Overview of Shingles",
-        "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/index.html"
+        "organization": "American Diabetes Association",
+        "publicationDate": "2025",
+        "title": "Management of Diabetes in Pregnancy: Standards of Care in Diabetes",
+        "url": "https://diabetesjournals.org/care/issue/48/Supplement_1"
       }
     ],
     "pediatric": false,
@@ -596,32 +596,32 @@
   },
   {
     "id": "PANCE-0498",
-    "domain": "Genitourinary",
-    "subcategory": "BPH-associated acute urinary retention",
-    "clinicalTask": "clinical_intervention",
+    "domain": "Hematologic",
+    "subcategory": "Beta-thalassemia trait—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 72-year-old with lower urinary tract symptoms has painful inability to void and an 850-mL bladder scan. After catheterization, what improves success of a trial without catheter?",
+    "stem": "A 26-year-old is found to have persistent microcytosis on routine testing. Hemoglobin is mildly reduced, RBC count is relatively high, ferritin is normal, and the patient has no symptoms. Which diagnosis is most likely?",
     "options": {
-      "A": "Remove the catheter immediately without medication",
-      "B": "Start an oral alpha blocker and allow at least 3 days before trial without catheter",
-      "C": "Start finasteride alone and attempt a voiding trial in 2 hours",
-      "D": "Perform immediate prostatectomy in every patient"
+      "A": "Iron deficiency anemia",
+      "B": "Beta-thalassemia trait",
+      "C": "Anemia of chronic inflammation",
+      "D": "Aplastic anemia"
     },
     "correctAnswer": "B",
-    "rationale": "AUA recommends an alpha blocker before trial without catheter; newly treated patients should receive at least 3 days of therapy before the trial.",
+    "rationale": "Beta-thalassemia trait often causes lifelong microcytosis with mild anemia, a relatively high RBC count, and normal iron stores. Hemoglobin electrophoresis typically shows increased HbA2. Avoid empiric long-term iron unless iron deficiency is demonstrated.",
     "distractorRationales": {
-      "A": "Immediate removal without alpha blockade reduces the chance of successful voiding.",
-      "C": "Finasteride has a delayed effect and does not provide the immediate benefit needed before a voiding trial.",
-      "D": "Immediate prostatectomy is not required for every first episode; decompression and medical management are appropriate."
+      "A": "Iron deficiency usually lowers ferritin and often produces a lower RBC count; normal iron stores argue against it.",
+      "C": "Anemia of chronic inflammation is usually associated with chronic disease and altered iron indices, not the characteristic high RBC count and HbA2 pattern.",
+      "D": "Aplastic anemia causes pancytopenia and marrow failure rather than isolated stable microcytosis."
     },
-    "clinicalPearl": "Monitor for post-obstructive diuresis and renal impairment when indicated; arrange follow-up.",
+    "clinicalPearl": "Consider thalassemia trait when microcytosis is disproportionate to anemia, RBC count is preserved or high, and ferritin is normal; confirm with hemoglobin analysis.",
     "references": [
       {
-        "organization": "AUA",
-        "publicationDate": "2021",
-        "title": "Management of Lower Urinary Tract Symptoms Attributed to BPH",
-        "url": "https://www.auajournals.org/doi/full/10.1097/JU.0000000000002183"
+        "organization": "American Academy of Family Physicians",
+        "publicationDate": "2022",
+        "title": "Evaluation of Microcytosis",
+        "url": "https://www.aafp.org/pubs/afp/issues/2010/1101/p1117.html"
       }
     ],
     "pediatric": false,
@@ -631,32 +631,32 @@
   },
   {
     "id": "PANCE-0499",
-    "domain": "Musculoskeletal",
-    "subcategory": "Osteoporosis screening in women aged 65+",
-    "clinicalTask": "health_maintenance_prevention",
+    "domain": "Neurologic",
+    "subcategory": "Bell palsy—clinical diagnosis",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A healthy 67-year-old postmenopausal woman has no prior fragility fracture and has never been screened. Recommended approach?",
+    "stem": "A 42-year-old develops acute unilateral facial weakness involving the forehead, inability to close the eye fully, and flattening of the nasolabial fold. There are no limb deficits, aphasia, or other focal neurologic findings. Which diagnosis is most likely?",
     "options": {
-      "A": "Wait for a fracture before screening",
-      "B": "Obtain routine annual plain radiographs of the spine",
-      "C": "Screen for osteoporosis, generally with DXA bone mineral density testing",
-      "D": "Screen only if serum calcium is low"
+      "A": "Bell palsy",
+      "B": "Contralateral hemispheric stroke",
+      "C": "Trigeminal neuralgia",
+      "D": "Myasthenia gravis"
     },
-    "correctAnswer": "C",
-    "rationale": "USPSTF 2025 recommends screening women aged 65 years or older to prevent osteoporotic fractures; DXA is the standard screening test.",
+    "correctAnswer": "A",
+    "rationale": "Bell palsy is an acute peripheral seventh cranial nerve palsy causing weakness of the entire ipsilateral face, including the forehead and eye closure. A central lesion such as hemispheric stroke often spares forehead movement, although atypical findings or additional neurologic deficits require urgent stroke evaluation.",
     "distractorRationales": {
-      "A": "Screening is recommended before a first fracture in this age group.",
-      "B": "Plain radiographs are not the recommended screening test for osteoporosis.",
-      "D": "Serum calcium does not measure bone mineral density and is not a screening substitute."
+      "B": "A typical hemispheric stroke causes contralateral lower facial weakness with relative forehead sparing and may include other focal neurologic deficits.",
+      "C": "Trigeminal neuralgia causes episodic facial pain, not facial motor weakness.",
+      "D": "Myasthenia causes fatigable weakness and may affect ocular or bulbar muscles but does not typically cause an isolated acute unilateral whole-face palsy."
     },
-    "clinicalPearl": "For postmenopausal women younger than 65, use clinical risk assessment to identify those who should be screened.",
+    "clinicalPearl": "Acute whole-face weakness including forehead involvement supports a peripheral facial nerve palsy; assess carefully for atypical features and protect the cornea.",
     "references": [
       {
-        "organization": "USPSTF",
-        "publicationDate": "2025",
-        "title": "Osteoporosis to Prevent Fractures: Screening",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening"
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "publicationDate": "2013",
+        "title": "Clinical Practice Guideline: Bell's Palsy",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bells-palsy/"
       }
     ],
     "pediatric": false,
@@ -666,32 +666,32 @@
   },
   {
     "id": "PANCE-0500",
-    "domain": "Infectious Diseases",
-    "subcategory": "Pneumococcal vaccination in previously unvaccinated adult aged 50",
-    "clinicalTask": "health_maintenance_prevention",
+    "domain": "Cardiovascular",
+    "subcategory": "Coronary physiology—diastolic myocardial perfusion",
+    "clinicalTask": "foundational_scientific_concepts",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 52-year-old has no immunocompromising condition and has never received a pneumococcal conjugate vaccine. Which current CDC option is appropriate?",
+    "stem": "Why does most left ventricular myocardial perfusion occur during diastole rather than systole?",
     "options": {
-      "A": "Use PPSV23 alone as the only recommended option",
-      "B": "Defer pneumococcal vaccination until age 65",
-      "C": "Give PCV20 followed routinely by PPSV23 one year later",
-      "D": "Give PCV20 or PCV21 alone, or PCV15 followed by PPSV23 at the recommended interval"
+      "A": "Coronary arteries close during diastole because aortic pressure falls",
+      "B": "Myocardial contraction during systole compresses intramyocardial vessels, reducing left coronary flow until the ventricle relaxes",
+      "C": "The mitral valve directs blood into the coronary arteries during diastole",
+      "D": "Coronary flow is independent of aortic pressure and ventricular contraction"
     },
-    "correctAnswer": "D",
-    "rationale": "CDC recommends PCV vaccination for previously unvaccinated adults aged 50 or older; PCV20/21 complete the routine series, while PCV15 is followed by PPSV23.",
+    "correctAnswer": "B",
+    "rationale": "During left ventricular systole, high intramyocardial pressure compresses coronary microvasculature, particularly in the subendocardium. When the ventricle relaxes in diastole, this compression falls while aortic pressure remains sufficient to drive coronary perfusion. Tachycardia shortens diastole and can reduce coronary perfusion time.",
     "distractorRationales": {
-      "A": "PPSV23 alone is not the recommended initial strategy for this adult.",
-      "B": "Routine adult pneumococcal vaccination now begins at age 50 for previously unvaccinated adults.",
-      "C": "PPSV23 is not routinely added after PCV20 in the standard schedule."
+      "A": "Aortic diastolic pressure remains an important driving force for coronary perfusion; coronary arteries do not normally close during diastole.",
+      "C": "The mitral valve separates the left atrium and ventricle and does not direct blood into coronary arteries.",
+      "D": "Coronary flow depends on aortic pressure and is strongly affected by intramyocardial compression during the cardiac cycle."
     },
-    "clinicalPearl": "Check prior vaccine history and risk conditions before choosing the schedule.",
+    "clinicalPearl": "Left coronary perfusion is predominantly diastolic; tachycardia shortens diastole and can worsen myocardial oxygen supply-demand balance.",
     "references": [
       {
-        "organization": "CDC",
-        "publicationDate": "2026",
-        "title": "Pneumococcal Vaccine Recommendations for Adults",
-        "url": "https://www.cdc.gov/pneumococcal/hcp/vaccine-recommendations/"
+        "organization": "National Library of Medicine, NCBI Bookshelf",
+        "publicationDate": "2023",
+        "title": "Physiology, Coronary Circulation",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK482413/"
       }
     ],
     "pediatric": false,
