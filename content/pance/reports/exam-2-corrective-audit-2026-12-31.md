@@ -13,10 +13,14 @@
 ### Batch 024 reference currency review — 2026-12-31
 - `PANCE-0490`: replaced the GINA 2025 citation with the official GINA 2026 Strategy Report. The reference was fetched and verified in the committed batch. The item's exact Track 1 treatment recommendation still requires claim-level verification against the 2026 report.
 
-### Batch 025 reference currency review — 2026-12-31
-- `PANCE-0519`: replaced the 2013 Endocrine Society PCOS citation with the 2023 international evidence-based PCOS guideline.
-- `PANCE-0512`: made the source status explicit: the 2018 USPSTF statement remains the final USPSTF recommendation while its update is in progress; the 2024 USPSTF document is a draft, and HRSA's 2026 cervical-screening update has a 2027 plan-year effective date. These sources are separately labelled to avoid presenting draft/future guidance as the current USPSTF final statement.
-- Both reference changes were fetched and verified in Batch 025. They are citation currency corrections, not independent confirmation of all clinical content. Neither item is independently clinician-reviewed.
+### Batch 025 full replacement — 2026-12-31
+- Replaced all 20 prior questions while preserving IDs `PANCE-0501`–`PANCE-0520` and the 300-question inventory.
+- New topics: adolescent depression safety assessment, acne morphology, aortic stenosis symptom history, ECG confirmation of atrial fibrillation, hypertrophic cardiomyopathy physiology, peripheral arterial claudication, AAA screening, hypertension confirmation, melanoma recognition/biopsy, pediatric acute otitis media, male lower urinary tract symptom history, septic arthritis recognition, informed refusal, medical-error disclosure, qualified interpreter use, adolescent confidentiality and suicide safety, delirium, PTSD, mania-versus-hypomania history, and distal renal tubular acidosis physiology.
+- Actual task distribution: history/examination 6; most-likely diagnosis 7; foundational science 2; health maintenance/prevention 2; professional practice 3. The batch removes the previous concentration in intervention and pharmacotherapy.
+- Actual medical-content domains: Cardiovascular 6; Dermatologic 2; EENT 1; Genitourinary 1; Musculoskeletal 1; Professional Practice 4; Psychiatry/Behavioral 4; Renal 1.
+- Pediatric overlay: 3; surgical overlay: 1. Answer keys: A=5, B=8, C=4, D=3.
+- All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, reference, and authoring/review status. All remain `not_independently_reviewed`.
+- The replacement batch was fetched back from GitHub and structurally rechecked. Full source-by-source claim verification and full-bank semantic duplicate review remain open.
 
 ### Batch 026 reference currency review — 2026-12-31
 - `PANCE-0522`: updated the cited asthma strategy from GINA 2025 to the official GINA 2026 Strategy Report.
@@ -82,46 +86,44 @@ The full-bank semantic duplicate audit remains open. These replacements do not e
 
 ## Recount after Batch 028 replacement
 
-Counts below were recomputed from the 300 question records in Batches 015–029 after the Batch 027 replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
+Counts below were recomputed from the current 300 question records in Batches 015–029 after the Batch 025 replacement. Approximate targets use the 300-question proportional NCCPA blueprint allocation.
 
 ### Medical-content domains
 
 | NCCPA domain | Current | Approx. target |
 |---|---:|---:|
-| Cardiovascular | 27 | 33 |
-| Dermatologic | 10 | 12 |
-| Endocrine | 22 | 18 |
-| Eyes/Ears/Nose/Throat | 17 | 18 |
-| Gastrointestinal/Nutrition | 33 | 24 |
+| Cardiovascular | 30 | 33 |
+| Dermatologic | 12 | 12 |
+| Endocrine | 20 | 18 |
+| Eyes/Ears/Nose/Throat | 18 | 18 |
+| Gastrointestinal/Nutrition | 30 | 24 |
 | Genitourinary | 11 | 12 |
 | Hematologic | 15 | 15 |
 | Infectious Diseases | 26 | 21 |
 | Musculoskeletal | 23 | 24 |
 | Neurologic | 21 | 21 |
-| Professional Practice | 14 | 18 |
-| Psychiatry/Behavioral | 18 | 21 |
-| Pulmonary | 26 | 27 |
+| Professional Practice | 18 | 18 |
+| Psychiatry/Behavioral | 20 | 21 |
+| Pulmonary | 23 | 27 |
 | Renal | 14 | 15 |
-| Reproductive | 23 | 21 |
+| Reproductive | 19 | 21 |
 | **Total** | **300** | **300** |
-
-Domain distribution remains imbalanced. Gastrointestinal/Nutrition, Endocrine, and Infectious Diseases remain over target; Cardiovascular, Dermatologic, EENT, Hematologic, Musculoskeletal, Professional Practice, Psychiatry/Behavioral, Renal, and Reproductive remain under target.
 
 ### Clinical-task distribution
 
 | Clinical task | Current | Approx. target |
 |---|---:|---:|
-| History taking / physical examination | 20 | 48 |
-| Diagnostic / laboratory studies | 37 | 30 |
-| Most likely diagnosis | 27 | 54 |
-| Health maintenance / prevention | 29 | 33 |
-| Clinical intervention | 91 | 48 |
-| Pharmaceutical therapeutics | 76 | 45 |
-| Foundational scientific concepts | 10 | 24 |
-| Professional practice | 10 | 18 |
+| History taking / physical examination | 25 | 48 |
+| Diagnostic / laboratory studies | 35 | 30 |
+| Most likely diagnosis | 34 | 54 |
+| Health maintenance / prevention | 28 | 33 |
+| Clinical intervention | 84 | 48 |
+| Pharmaceutical therapeutics | 69 | 45 |
+| Foundational scientific concepts | 12 | 24 |
+| Professional practice | 13 | 18 |
 | **Total** | **300** | **300** |
 
-Task balance improved in the intended direction, but remains substantially deficient in history/examination, diagnosis, foundational science, and professional practice. Clinical intervention and pharmaceutical therapeutics remain heavily overrepresented. Future replacements must change the actual tested clinical decision, not merely relabel task metadata.
+Counts were recomputed from the current 300 records in Batches 015–029 after the Batch 025 replacement. The replacement improved the underrepresented history, diagnosis, science, health-maintenance, and professional-practice tasks and reduced intervention/pharmacotherapy excess, but task balance remains substantially incomplete. Future replacements must change the actual tested clinical decision, not merely relabel task metadata.
 
 ### Overlay counts
 - Pediatric: 41/300 (13.67%) — within the 12–15% planning range.
