@@ -92,6 +92,15 @@ A lexical similarity triage across all 300 question stems and subcategories iden
 
 The replacements retain the original 300-item inventory and all domain/task totals. Twenty replacement items are marked `complete_draft` pending claim-level source verification; none is represented as independently clinician-reviewed. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
 
+### Source corrections for replacement questions
+- `PANCE-0070`: corrected to AMA Opinion 1.2.8, *Gifts from Patients*.
+- `PANCE-0215`: updated to the AAO Bacterial Keratitis Preferred Practice Pattern (2023; published February 2024).
+- `PANCE-0227`: updated to the Merck Manual Professional placenta previa topic, last updated November 2026.
+- `PANCE-0243`: updated to the 2021 third-edition idiopathic normal-pressure hydrocephalus guideline.
+- `PANCE-0245`: updated to CDC adult pneumococcal vaccine recommendations updated February 2026.
+- `PANCE-0270`: updated to HHS OCR guidance on family disclosures; the stem now explicitly states the patient has refused disclosure.
+- These corrections improve source specificity and support the tested claims. The affected replacement items remain `complete_draft` until their full claim, answer-key, and distractor review is completed.
+
 ## Conclusion and limitations
 
 Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 20 duplicate corrections preserved the exact domain and clinical-task allocations.
