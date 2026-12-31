@@ -60,19 +60,23 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 026:** 20/20 evidence-based questions, IDs `PANCE-0521`–`PANCE-0540`.
 - **Batch 027:** 20/20 evidence-based questions, IDs `PANCE-0541`–`PANCE-0560`.
 - **Batch 028:** 20/20 evidence-based questions, IDs `PANCE-0561`–`PANCE-0580`.
+- **Batch 029:** 20/20 evidence-based questions, IDs `PANCE-0581`–`PANCE-0600`.
 
 ## Current inventory (2026-12-31)
 
-- **Cumulative inventory:** 580/1,200 evidence-based questions across 28 batches.
+- **Cumulative inventory:** 600/1,200 evidence-based questions across 29 batches.
 - **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300).
-- **Exam 2:** 280/300 complete (PANCE-0301–PANCE-0580); 20 questions remain.
+- **Exam 2:** 300/300 complete (PANCE-0301–PANCE-0600); Exam 2 is complete.
 - **Exam 1 overlays:** pediatric 41/300 (13.67%); surgical 26/300 (8.67%).
-- **Exam 2 overlays after Batch 028:** pediatric 39/300 (13.00%; target 36–45); surgical 30/300 (10.00%; target 24–30).
+- **Exam 2 overlays after Batch 029:** pediatric 41/300 (13.67%; target 36–45); surgical 30/300 (10.00%; target 24–30).
 - **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 025:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
 - **Batch 026:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 027:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 028:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
+- **Batch 029:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
+- **Batch 029 QA:** `content/pance/reports/batch-029-qa.json`.
+- **Batch 029 evidence audit:** `content/pance/reports/batch-029-evidence-audit-2026-12-31.md`.
 - **Batch 028 QA:** `content/pance/reports/batch-028-qa.json`.
 - **Batch 028 evidence audit:** `content/pance/reports/batch-028-evidence-audit-2026-12-31.md`.
 - **Batch 027 QA:** `content/pance/reports/batch-027-qa.json`.

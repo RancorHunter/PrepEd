@@ -1,0 +1,41 @@
+{
+  "batch": 29,
+  "idRange": [
+    "PANCE-0581",
+    "PANCE-0600"
+  ],
+  "exam": 2,
+  "structural": {
+    "validJson": true,
+    "exactly20Questions": true,
+    "sequentialUniqueIds": true,
+    "fourOptionsEach": true,
+    "oneKeyedAnswerEach": true,
+    "optionKeyMatchesCorrectAnswer": true,
+    "individualizedDistractorExplanations": 60,
+    "rationalePearlReferenceEach": true
+  },
+  "answerDistribution": {
+    "A": 5,
+    "B": 6,
+    "C": 5,
+    "D": 4
+  },
+  "overlays": {
+    "pediatric": 2,
+    "surgical": 0,
+    "exam2CumulativeAfterBatch029": {
+      "pediatric": 41,
+      "surgical": 30
+    },
+    "targets": {
+      "pediatric": "36–45/300",
+      "surgical": "24–30/300"
+    }
+  },
+  "evidenceReview": "Author-level review of each keyed answer, rationale, clinical pearl, distractor explanations, topic/task classification, and cited professional guidance. Not independently clinician-reviewed.",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "duplicateReview": "Compared with recent Batches 025–028; no exact repeated tested decision identified. Full-bank semantic duplicate screening remains outstanding.",
+  "currencyNotes": "Current 2025 CDC, GINA, GOLD, AAO-HNSF and ADA guidance used where available; several stable recommendations cite older specialty guidance and remain flagged for final currency review.",
+  "completion": "Completes Exam 2 at 300/300 questions. Exam 3 begins with PANCE-0601."
+}
