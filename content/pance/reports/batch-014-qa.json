@@ -1,0 +1,231 @@
+{
+  "batch": 14,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-014.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0281",
+    "PANCE-0300"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 10,
+    "surgical": 1
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Manual topic and clinical-decision comparison against the prior 280 questions; no repeated clinical decision identified."
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 3,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 2,
+      "GI/nutrition": 1,
+      "Hematologic": 1,
+      "Musculoskeletal": 1,
+      "Neurologic": 2,
+      "Psychiatry/behavioral": 3,
+      "Pulmonary": 3,
+      "Reproductive": 2,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 6,
+      "diagnostic_laboratory_studies": 0,
+      "most_likely_diagnosis": 2,
+      "health_maintenance_prevention": 6,
+      "clinical_intervention": 0,
+      "pharmaceutical_therapeutics": 0,
+      "foundational_scientific_concepts": 5,
+      "professional_practice": 1
+    },
+    "exam1CumulativePediatric": 40,
+    "exam1PediatricPercentage": 13.33,
+    "exam1CumulativeSurgical": 26,
+    "exam1SurgicalPercentage": 8.67,
+    "exam1RemainingQuestionCount": 0
+  },
+  "answerPositions": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "items": [
+    {
+      "id": "PANCE-0281",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Kawasaki disease—principal clinical features",
+      "source": "Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement"
+    },
+    {
+      "id": "PANCE-0282",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Acute rheumatic fever—preceding group A streptococcal infection",
+      "source": "Revision of the Jones Criteria for the Diagnosis of Acute Rheumatic Fever"
+    },
+    {
+      "id": "PANCE-0283",
+      "domain": "Cardiovascular",
+      "clinicalTask": "foundational_scientific_concepts",
+      "subcategory": "Cardiac tamponade—impaired ventricular filling physiology",
+      "source": "Cardiac Tamponade"
+    },
+    {
+      "id": "PANCE-0284",
+      "domain": "Endocrine",
+      "clinicalTask": "foundational_scientific_concepts",
+      "subcategory": "Glucagon—hepatic response to fasting",
+      "source": "Glucagon Physiology"
+    },
+    {
+      "id": "PANCE-0285",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Pediatric otitis media with effusion—hearing assessment in an at-risk child",
+      "source": "Clinical Practice Guideline: Otitis Media with Effusion (Update)"
+    },
+    {
+      "id": "PANCE-0286",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Amblyopia—routine preschool vision screening",
+      "source": "Vision in Children Ages 6 Months to 5 Years: Screening"
+    },
+    {
+      "id": "PANCE-0287",
+      "domain": "GI/nutrition",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Infant complementary feeding—iron-rich foods",
+      "source": "Health Supervision Visit, 6 Months"
+    },
+    {
+      "id": "PANCE-0288",
+      "domain": "Hematologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Hereditary hemochromatosis—iron overload diagnostic evaluation",
+      "source": "Back to Basics: Iron Overload Unmasked"
+    },
+    {
+      "id": "PANCE-0289",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "foundational_scientific_concepts",
+      "subcategory": "Slipped capital femoral epiphysis—physeal displacement mechanism",
+      "source": "Slipped Capital Femoral Epiphysis (SCFE)"
+    },
+    {
+      "id": "PANCE-0290",
+      "domain": "Neurologic",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Childhood absence epilepsy—brief behavioral arrest history",
+      "source": "Childhood Absence Epilepsy—Diagnostic Criteria"
+    },
+    {
+      "id": "PANCE-0291",
+      "domain": "Neurologic",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Epilepsy—injury prevention and seizure safety counseling",
+      "source": "Seizure Safety"
+    },
+    {
+      "id": "PANCE-0292",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Attention-deficit/hyperactivity disorder—cross-setting symptom history",
+      "source": "Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of ADHD in Children and Adolescents"
+    },
+    {
+      "id": "PANCE-0293",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Autism spectrum disorder—core diagnostic domains",
+      "source": "Identification, Evaluation, and Management of Children With Autism Spectrum Disorder"
+    },
+    {
+      "id": "PANCE-0294",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Adolescent substance use—routine screening and brief intervention",
+      "source": "Substance Use Screening, Brief Intervention, and Referral to Treatment"
+    },
+    {
+      "id": "PANCE-0295",
+      "domain": "Pulmonary",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Infant bronchiolitis—typical symptom progression",
+      "source": "Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis"
+    },
+    {
+      "id": "PANCE-0296",
+      "domain": "Pulmonary",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Tobacco dependence—behavioral and pharmacologic cessation support",
+      "source": "Tobacco Smoking Cessation in Adults, Including Pregnant Persons: Interventions"
+    },
+    {
+      "id": "PANCE-0297",
+      "domain": "Pulmonary",
+      "clinicalTask": "foundational_scientific_concepts",
+      "subcategory": "Alveolar ventilation—relationship to arterial carbon dioxide",
+      "source": "Arterial Blood Gases"
+    },
+    {
+      "id": "PANCE-0298",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Preconception care—folic acid for neural tube defect prevention",
+      "source": "Folic Acid Supplementation to Prevent Neural Tube Defects: Preventive Medication"
+    },
+    {
+      "id": "PANCE-0299",
+      "domain": "Reproductive",
+      "clinicalTask": "foundational_scientific_concepts",
+      "subcategory": "Menstrual cycle physiology—LH surge and luteal progesterone",
+      "source": "Physiology, Female Reproduction"
+    },
+    {
+      "id": "PANCE-0300",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "subcategory": "Professional boundaries—care of family members",
+      "source": "Guidelines for Ethical Conduct for the PA Profession"
+    }
+  ],
+  "notes": [
+    "Exam 1 is complete at exactly 300 questions, IDs PANCE-0001 through PANCE-0300.",
+    "Pediatric overlay is 40/300 (13.33%), within NCCPA's 12–15% range.",
+    "Surgical overlay is 26/300 (8.67%), within NCCPA's 8–10% range.",
+    "All 20 questions have item-specific answer rationales, three individualized distractor explanations, clinical pearls, and topic-matched references.",
+    "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed.",
+    "A direct recount found 30 pediatric questions in the 280-item bank before Batch 014; Batch 013 QA had reported 29. This batch reconciles the cumulative count to 40."
+  ]
+}

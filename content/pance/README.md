@@ -7,7 +7,7 @@ This is a separate PANCE bank. It does not modify or merge FNP, ANCC, Barkley, C
 - Governing blueprint: NCCPA PANCE Content Blueprint, effective January 2025.
 - Target: at least 1,200 unique questions.
 - Exam structure: four non-overlapping 300-question exams.
-- Batch size: 20 questions per batch from Batch 002 onward; Batch 013 is a 10-question completion installment at the user's explicit direction. Batch 001 is retained as the original 50-question legacy batch and is not split or renumbered.
+- Batch size: 20 questions per batch from Batch 002 onward; Batches 013 and 014 are 10- and 20-question completion installments. Batch 001 is retained as the original 50-question legacy batch and is not split or renumbered.
 - Stable IDs: PANCE-0001 onward.
 - Pediatric overlay: 12–15% of each 300-question exam.
 - Surgical overlay: 8–10% of each 300-question exam.
@@ -45,10 +45,11 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 011:** 20/20 evidence-verified, IDs `PANCE-0231`–`PANCE-0250`.
 - **Batch 012:** 20/20 evidence-verified, IDs `PANCE-0251`–`PANCE-0270`.
 - **Batch 013:** 10/10 evidence-verified, IDs `PANCE-0271`–`PANCE-0280`.
+- **Batch 014:** 20/20 evidence-verified, IDs `PANCE-0281`–`PANCE-0300`.
 
 ## Current inventory (2026-12-30)
 
-- **Cumulative inventory:** 280/280 evidence-verified across thirteen batches.
+- **Cumulative inventory:** 300/300 evidence-verified across fourteen batches. Exam 1 is complete.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 006 references:** 20/20 questions have topic-matched sources.
 - **Batch 006 duplicate screen:** no within-batch or cross-prior-130 duplicates/near-duplicates.
@@ -78,12 +79,13 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recounting the actual 70 question files against the 300-question NCCPA category targets shows the correct remaining Pulmonary allocation after Batch 002 was **19**. The Batch 002 QA register and evidence report are corrected accordingly. All other domain and task allocations are unchanged.
 
-### Exam 1 remaining allocation after Batch 013
+### Exam 1 completion after Batch 014
 
-**20 questions remain** to complete Exam 1. The reconciled category allocations are maintained in `content/pance/reports/batch-013-qa.json`.
+**Exam 1 is complete at exactly 300 questions** (`PANCE-0001`–`PANCE-0300`). The final allocation is recorded in `content/pance/reports/batch-014-qa.json`.
 
-- Pediatric overlay: 29 completed; 7–16 more needed to finish within the 12–15% target.
-- Surgical overlay: 25 completed; 0–5 more needed to finish within the 8–10% target.
+- Pediatric overlay: 40/300 (13.33%), within the NCCPA 12–15% target.
+- Surgical overlay: 26/300 (8.67%), within the NCCPA 8–10% target.
+- Direct recount found 30 pediatric items among the 280 questions before Batch 014; Batch 013 QA had reported 29. Batch 014 records the reconciled cumulative count of 40.
 
 - **Batch 013 distractor explanations:** 30/30 individualized.
 - **Batch 013 references:** 10/10 questions have topic-matched sources.
@@ -142,3 +144,10 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 - Evidence report: `content/pance/reports/batch-001-evidence-audit-2026-12-30.md`.
 
 All work remains confined to `feat/pance-question-bank` and the separate PANCE content paths. No CI, runtime integration, production deployment, or merge is claimed for these content batches.
+
+- **Batch 014 distractor explanations:** 60/60 individualized.
+- **Batch 014 references:** 20/20 questions have topic-matched sources.
+- **Batch 014 duplicate review:** manual topic and clinical-decision comparison against prior 280 questions; no repeated clinical decision identified.
+- **Batch 014 overlays:** 10 pediatric and 1 surgical item.
+- **Batch 014 QA register:** `content/pance/reports/batch-014-qa.json`.
+- **Batch 014 evidence report:** `content/pance/reports/batch-014-evidence-audit-2026-12-30.md`.
