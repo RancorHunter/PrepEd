@@ -57,16 +57,20 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 023:** 20/20 evidence-verified, IDs `PANCE-0461`–`PANCE-0480`.
 - **Batch 024:** 20/20 evidence-verified, IDs `PANCE-0481`–`PANCE-0500`.
 - **Batch 025:** 20/20 evidence-based questions, IDs `PANCE-0501`–`PANCE-0520`.
+- **Batch 026:** 20/20 evidence-based questions, IDs `PANCE-0521`–`PANCE-0540`.
 
 ## Current inventory (2026-12-31)
 
-- **Cumulative inventory:** 520/1,200 evidence-based questions across 25 batches.
+- **Cumulative inventory:** 540/1,200 evidence-based questions across 26 batches.
 - **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300).
-- **Exam 2:** 220/300 complete (PANCE-0301–PANCE-0520); 80 questions remain.
+- **Exam 2:** 240/300 complete (PANCE-0301–PANCE-0540); 60 questions remain.
 - **Exam 1 overlays:** pediatric 41/300 (13.67%); surgical 26/300 (8.67%).
-- **Exam 2 overlays after Batch 025:** pediatric 37/300 (12.33%; target 36–45); surgical 30/300 (10.00%; target 24–30).
+- **Exam 2 overlays after Batch 026:** pediatric 39/300 (13.00%; target 36–45); surgical 30/300 (10.00%; target 24–30).
 - **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 025:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
+- **Batch 026:** 20/20; 60/60 individualized distractor explanations; answer distribution A=6, B=7, C=6, D=1.
+- **Batch 026 QA:** `content/pance/reports/batch-026-qa.json`.
+- **Batch 026 evidence audit:** `content/pance/reports/batch-026-evidence-audit-2026-12-31.md`.
 - **Batch 025 QA:** `content/pance/reports/batch-025-qa.json`.
 - **Batch 025 evidence audit:** `content/pance/reports/batch-025-evidence-audit-2026-12-31.md`.
 - **Batch 024 QA:** `content/pance/reports/batch-024-qa.json`.
