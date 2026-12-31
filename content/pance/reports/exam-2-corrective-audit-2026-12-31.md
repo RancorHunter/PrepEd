@@ -43,8 +43,8 @@
 - Actual task distribution: history/examination 6; most-likely diagnosis 6; foundational science 3; health maintenance/prevention 4; professional practice 1.
 - Actual domains: EENT 3; musculoskeletal 2; neurologic 1; GI/Nutrition 2; infectious diseases 2; psychiatry/behavioral 1; cardiovascular 1; endocrine 2; dermatologic 1; renal 2; hematologic 1; professional practice 1; pulmonary 1.
 - Pediatric overlay: 3; surgical overlay: 4. Answer keys balanced A=5, B=5, C=5, D=5.
-- All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, and reference. All are marked `complete_draft` pending claim-level source verification and `not_independently_reviewed`.
-- The file was fetched back from GitHub and structurally rechecked.
+- All 20 have four options, one keyed answer, three distractor explanations, rationale, clinical pearl, and reference. Author-level answer-key, rationale, distractor, topic-matched source, and source-currency verification is complete; all are marked `evidence_based_verified` and `not_independently_reviewed`.
+- The file was fetched back from GitHub and structurally rechecked. Sources for rabies exposure, orbital compartment syndrome, adult sinusitis, aldosterone physiology, adult hepatitis B vaccination, and HIPAA law-enforcement disclosure were updated to current 2025–2026 guidance.
 
 ### Targeted semantic-duplicate corrections and answer-key balance — 2026-12-31
 - A full-inventory lexical similarity pass across all 300 current Exam 2 records flagged repeated or near-repeated clinical decisions. It was used as a triage tool, not treated as a definitive semantic audit.
