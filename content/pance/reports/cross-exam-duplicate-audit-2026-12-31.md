@@ -1,133 +1,146 @@
-# PANCE Exams 1–2: Cross-Exam Audit and Corrective Work — 2026-12-31
+# PANCE Exams 1–2: Final Audit Reconciliation — 2026-12-31
 
-## Scope
+## Scope and audit boundaries
 
 - Repository: `RancorHunter/PrepEd`
 - Branch: `feat/pance-question-bank`
-- Exam 1: `PANCE-0001`–`PANCE-0300`
-- Exam 2: `PANCE-0301`–`PANCE-0600`
+- Exam 1: `PANCE-0001`–`PANCE-0300`, Batches 001–014.
+- Exam 2: `PANCE-0301`–`PANCE-0600`, Batches 015–029.
 - Blueprint: NCCPA PANCE Content Blueprint effective January 2025.
-- This report records confirmed duplicate corrections and the remaining adjudication queue. It does not claim independent clinician review or release approval.
+- This is an author-level content, source-currency, structural, distribution, and targeted semantic-duplicate audit. It is not independent clinician review or release approval.
 
-## Exam 2 actual inventory and blueprint distribution
+## Inventory and structural reconciliation
 
-The 300 current Exam 2 records were recounted from Batches 015–029. IDs remain contiguous from PANCE-0301 through PANCE-0600, with 300 records.
+- Exam 1: 300 records; IDs contiguous and unique from PANCE-0001 through PANCE-0300.
+- Exam 2: 300 records; IDs contiguous and unique from PANCE-0301 through PANCE-0600.
+- Combined: 600 unique questions; no missing IDs in the two exam ranges.
+- Structural checks cover four answer options, a valid answer key, three option-specific distractor rationales, at least one reference, a clinical pearl, and required status fields.
+- The 80 questions in Batches 024–026 and 028 are currently marked `evidence_based_verified` in the branch. The earlier README/report statements calling them `complete_draft` were stale and have been corrected. All remain `not_independently_reviewed`.
 
-### Clinical tasks
+## Clinical-task distribution
 
-| Clinical task | Actual | 300-item target | Difference |
+The current records were recounted directly. Exam 2's actual task distribution **already matches all eight proportional targets exactly**. The earlier report of 64 clinical-intervention items and a 16-item excess was stale; after the already-committed content-based corrections to PANCE-0364 and PANCE-0405, the actual intervention count is 48. No additional task rebalancing or label manipulation is warranted.
+
+| Clinical task | Exam 1 | Exam 2 | Combined | 600-item target |
+|---|---:|---:|---:|---:|
+| History taking / physical examination | 48 | 48 | 96 | 96 |
+| Diagnostic / laboratory studies | 30 | 30 | 60 | 60 |
+| Most likely diagnosis | 54 | 54 | 108 | 108 |
+| Health maintenance / prevention | 33 | 33 | 66 | 66 |
+| Clinical intervention | 48 | 48 | 96 | 96 |
+| Pharmaceutical therapeutics | 45 | 45 | 90 | 90 |
+| Foundational scientific concepts | 24 | 24 | 48 | 48 |
+| Professional practice | 18 | 18 | 36 | 36 |
+| **Total** | **300** | **300** | **600** | **600** |
+
+## Medical-content domain distribution
+
+Domain labels were normalized across the two filesets (for example, EENT and Gastrointestinal/Nutrition naming variants). Exam 1 exactly matches its proportional targets. Exam 2 has one-item deviations in eight domains; these are retained rather than changing medically correct classifications to force arithmetic equality.
+
+| NCCPA domain | Exam 1 | Exam 2 | Combined | Combined target |
+|---|---:|---:|---:|---:|
+| Cardiovascular | 33 | 33 | 66 | 66 |
+| Dermatologic | 12 | 12 | 24 | 24 |
+| Endocrine | 18 | 18 | 36 | 36 |
+| Eyes/Ears/Nose/Throat | 18 | 17 | 35 | 36 |
+| Gastrointestinal/Nutrition | 24 | 23 | 47 | 48 |
+| Genitourinary | 12 | 13 | 25 | 24 |
+| Hematologic | 15 | 15 | 30 | 30 |
+| Infectious Diseases | 21 | 22 | 43 | 42 |
+| Musculoskeletal | 24 | 24 | 48 | 48 |
+| Neurologic | 21 | 20 | 41 | 42 |
+| Professional Practice | 18 | 19 | 37 | 36 |
+| Psychiatry/Behavioral | 21 | 21 | 42 | 42 |
+| Pulmonary | 27 | 27 | 54 | 54 |
+| Renal | 15 | 14 | 29 | 30 |
+| Reproductive | 21 | 22 | 43 | 42 |
+| **Total** | **300** | **300** | **600** | **600** |
+
+## Pediatric and surgical overlays
+
+| Overlay | Exam 1 | Exam 2 | Combined |
 |---|---:|---:|---:|
-| History taking / physical examination | 46 | 48 | -2 |
-| Diagnostic / laboratory studies | 30 | 30 | 0 |
-| Most likely diagnosis | 52 | 54 | -2 |
-| Health maintenance / prevention | 27 | 33 | -6 |
-| Clinical intervention | 64 | 48 | +16 |
-| Pharmaceutical therapeutics | 45 | 45 | 0 |
-| Foundational scientific concepts | 20 | 24 | -4 |
-| Professional practice | 16 | 18 | -2 |
-| **Total** | **300** | **300** | **0** |
+| Pediatric | 40/300 (13.33%) | 39/300 (13.00%) | 79/600 (13.17%) |
+| Surgical | 26/300 (8.67%) | 25/300 (8.33%) | 51/600 (8.50%) |
 
-Two additional task-classification corrections were made after item-level review: `PANCE-0364` is diagnostic/laboratory studies because it tests next-step imaging after a nondiagnostic ultrasound, and `PANCE-0405` is diagnostic/laboratory studies because it tests urinalysis and urine culture as the initial workup. The clinical-intervention excess is therefore 16 rather than 18. A 16-item task rebalance remains required; it must replace or genuinely reclassify decisions based on the question actually being tested, not alter labels to force the totals.
+Both exams remain within the bank's planning ranges: pediatric 12–15%, surgical 8–10%. The previous README/report figures of 41 pediatric and 40 pediatric / 29 surgical for Exams 1 and 2 respectively were not supported by the current question flags; the direct recount above supersedes them.
 
-### Medical-content domains
+## Exam 2 evidence and source-currency audit: 80 questions
 
-After correcting clear content-domain misclassifications found during this pass:
+Scope: Batches 024–026 and 028, IDs PANCE-0481–0540 and PANCE-0561–0580.
 
-| NCCPA domain | Actual | Approx. target |
-|---|---:|---:|
-| Cardiovascular | 33 | 33 |
-| Dermatologic | 12 | 12 |
-| Endocrine | 18 | 18 |
-| Eyes/Ears/Nose/Throat | 17 | 18 |
-| Gastrointestinal/Nutrition | 23 | 24 |
-| Genitourinary | 13 | 12 |
-| Hematologic | 15 | 15 |
-| Infectious Diseases | 22 | 21 |
-| Musculoskeletal | 24 | 24 |
-| Neurologic | 20 | 21 |
-| Professional Practice | 19 | 18 |
-| Psychiatry/Behavioral | 21 | 21 |
-| Pulmonary | 27 | 27 |
-| Renal | 14 | 15 |
-| Reproductive | 22 | 21 |
-| **Total** | **300** | **300** |
+- All 80 records currently carry `evidence_based_verified`; none carries `complete_draft`.
+- Structural check: 80/80 have four options, a valid key, three distractor rationales, references, and clinical pearls.
+- Source-currency review covered the 80 references and the question's tested claim. Older sources that remain the issuing body's current final guidance were retained; age alone was not treated as supersession.
+- Examples of older but still-current references in this set include the USPSTF 2018 ECG-screening recommendation, the AAP 2013 acute otitis media guideline, the AASM 2017 adult OSA diagnostic-testing guideline, and ICHD-3 (2018). The recommendations remain in force as of this audit date.
+- The 2026 HCM, GINA asthma, GOLD COPD, acute PE, and other newer sources in the set were retained as current.
+- The 80 records remain `not_independently_reviewed`; evidence-based authoring status is not a claim of independent clinician review.
 
-Corrections:
-- `PANCE-0360`: moved from Neurologic to Genitourinary; the item tests pediatric testicular torsion.
-- `PANCE-0598`: moved from Professional Practice to Infectious Diseases; the item tests universal adult hepatitis B vaccination.
-- `PANCE-0600`: moved from Professional Practice to Reproductive; the item tests Tdap during pregnancy.
+Additional Exam 2 source refreshes outside the 80-question scope:
+- PANCE-0346 and PANCE-0413: updated knee osteoarthritis references to the 2026 ACR guideline, which supersedes the 2019 ACR/Arthritis Foundation guidance.
+- PANCE-0365: updated acute ischemic stroke reference to the 2026 AHA/ASA guideline, superseding the 2019 source.
+- PANCE-0588: refreshed severe hypertriglyceridemia references and wording to ADA Standards of Care 2026 and the 2026 ACC/AHA dyslipidemia guideline.
+- PANCE-0599: retained EULAR recommendations and added the 2023 AAFP clinical review as current supporting guidance.
 
-The resulting domain deviations are small but should be retained in the final combined-exam reconciliation rather than hidden.
+## Exam 1 source-currency review
 
-### Overlays
+The source-currency screen for Exam 1 identified and corrected two superseded guideline sources affecting three question records:
 
-- Pediatric: 40/300 (13.33%).
-- Surgical: 29/300 (9.67%).
-- Both remain within the bank's planning ranges.
+- PANCE-0005 and PANCE-0213 cited the 2014 Endocrine Society pheochromocytoma/paraganglioma guideline, which was formally retired on December 2, 2022. The retired citation was removed. Current biochemical-assessment and diagnostic references were added, including the 2023 Endocrine Reviews biochemical assessment, the 2025 College of American Pathologists testing module, and the 2025 Japan Endocrine Society guideline (final 2026 publication).
+- PANCE-0018 cited the 2019 ACR/Arthritis Foundation osteoarthritis guideline, superseded by the ACR 2026 osteoarthritis guideline. Its reference was updated.
 
-The current README previously listed 41 pediatric and 28 surgical flags for Exam 2; the actual records in Batches 015–029 yield 40 and 29 respectively.
+Current-final versus pending-update decisions were documented rather than treating draft work as final guidance:
+- PANCE-0036: KDIGO 2012 remains the latest final AKI guideline; the KDIGO 2026 update was still a public-review draft at the time of this audit.
+- PANCE-0176: the IDSA uncomplicated-cystitis guideline remains the latest final guidance for its defined population; IDSA lists an update as in development. The newer complicated-UTI update does not replace this population-specific guidance.
+- PANCE-0043 and PANCE-0268: the 2018 USPSTF cervical-screening recommendation remains the final USPSTF statement while an update is in progress. The 2024 draft is not a final USPSTF recommendation; separate HRSA women's preventive-services changes take effect for plan years beginning in 2027.
+- PANCE-0286: the 2017 USPSTF preschool-vision recommendation remains the final statement while an update is in progress.
+- Other older sources were checked against issuing-body pages. Examples retained as current include AAP febrile-seizure, acute otitis media, pediatric sinusitis, and bronchiolitis guidance; IDSA skin/soft-tissue infection guidance; AUA cryptorchidism guidance; AASM OSA testing guidance; AAO-HNS BPPV/OME guidance; and ATA adult thyroid-nodule guidance. The 2025 ATA differentiated-thyroid-cancer update expressly does not replace the adult thyroid-nodule recommendations.
 
-## Confirmed duplicate-decision corrections in Batch 029
+This completes the Exam 1 source-currency review. It does not convert the remaining items into independently clinician-reviewed items or replace the need for a separate full clinical-claim audit.
 
-Six items were replaced while preserving IDs, domains, clinical-task categories, and overlay flags:
+## Manual cross-exam semantic duplicate adjudication
 
-| ID | Prior repeated decision | Replacement decision |
-|---|---|---|
-| PANCE-0584 | Lung-cancer screening eligibility repeated PANCE-0089 and PANCE-0592 | OSA population screening in asymptomatic adults |
-| PANCE-0585 | Cluster-headache acute treatment repeated PANCE-0144 and PANCE-0452 | Parkinson disease initial symptomatic pharmacotherapy |
-| PANCE-0587 | Acute gout flare pharmacotherapy repeated several prior gout-treatment items | Initial pharmacologic fracture prevention in primary osteoporosis |
-| PANCE-0592 | Lung-cancer screening eligibility repeated PANCE-0089 and PANCE-0584 | COPD screening in asymptomatic adults |
-| PANCE-0594 | Acne combination therapy repeated PANCE-0304 | Hidradenitis suppurativa topical therapy |
-| PANCE-0596 | HCV antibody-to-RNA confirmation repeated PANCE-0384 | HIV laboratory diagnostic algorithm after a reactive Ag/Ab assay |
+The previously listed high-overlap clusters were compared using the actual current stems, answer decisions, task, population, and learning objective. Similar disease names alone were not treated as duplicates.
 
-Evidence sources were checked for these replacements: USPSTF OSA screening (2022), AAN Parkinson dopaminergic therapy guideline (2021), ACP osteoporosis pharmacotherapy guideline (2023), USPSTF COPD screening (2022), AAD hidradenitis suppurativa guideline (current 2026 page), and CDC HIV diagnostic guidance / CDC-APHL laboratory testing update.
+| Cluster | Current item-level disposition |
+|---|---|
+| Major depressive disorder: PANCE-0031 / 0561 | Not duplicate: MDD diagnosis versus bulimia nervosa diagnosis. |
+| Mania / bipolar I: 0033 / 0551 / 0562 | Not duplicate: full manic episode versus cyclothymic disorder versus schizoaffective disorder longitudinal criteria. |
+| Parkinson disease: 0029 / 0566 | Not duplicate: Parkinson disease versus myasthenia gravis. |
+| Psoriasis: 0054 / 0575 | Not duplicate: plaque psoriasis versus pityriasis rosea. |
+| Delirium: 0145 / 0517 | Not duplicate: delirium versus acute stress disorder. |
+| PTSD: 0084 / 0518 | Not duplicate: PTSD versus illness anxiety disorder. |
+| Capacity / refusal: 0034 / 0379 / 0513 / 0559 / 0576 | Confirmed duplicate decision between 0034 and 0379; 0379 was replaced with medical-record late-entry integrity. 0513 is research voluntariness, 0559 public-health reporting, and 0576 HIPAA access. |
+| Informed consent: 0250 / 0357 / 0560 / 0577 | Not duplicate: 0250 tests procedure consent elements; the others test advance-care planning, social-media boundaries, and impaired-colleague response. |
+| Medical-error disclosure: 0110 / 0514 | Not duplicate: disclosure of an actual medication error versus internal reporting of a near miss. |
+| Interpreter / communication: 0130 / 0230 / 0515 | Not duplicate: qualified interpreter versus telehealth identity/location verification versus teach-back. |
+| Adolescent confidentiality: 0229 / 0516 | Not duplicate: routine confidential adolescent care versus a specific imminent-suicide safety exception. |
+| Melanoma: 0073 / 0173 / 0351 / 0415 / 0543 | 0173 is erythema nodosum and 0415 is dermatitis herpetiformis; 0351 tests biopsy technique. 0073 and the former 0543 both tested lesion evolution/recognition; 0543 was replaced with personal/familial melanoma-risk history. |
+| Acute angle-closure glaucoma: 0116 / 0434 / 0545 | Not duplicate: acute angle-closure crisis versus vestibular neuritis versus retinal detachment. |
+| Iron-deficiency anemia: 0046 / 0336 / 0366 / 0409 / 0443 / 0547 / 0597 | Not duplicate: iron-deficiency lab pattern, myeloma monoclonal-protein testing, adult-male occult GI blood-loss evaluation, warm AIHA, hereditary spherocytosis, sideroblastic anemia, and iron-deficiency treatment in pregnancy. |
+| Gout: 0016 / 0264 / 0327 / 0372 / 0413 / 0442 / 0549 / 0587 | Not duplicate after adjudication: acute gout pharmacotherapy, rheumatoid arthritis therapy, axial spondyloarthritis therapy, PMR therapy, knee OA therapy, septic arthritis therapy, gout diagnosis, and the Batch 029 replacement osteoporosis item. |
+| Cholecystitis: 0077 / 0356 / 0408 / 0449 / 0465 | Not duplicate: initial cholecystitis pharmacotherapy, mesenteric ischemia diagnosis, cholecystitis definitive management, perforated ulcer source control, and cholecystitis diagnosis. |
+| Appendicitis: 0014 / 0325 / 0364 / 0402 / 0448 | Not duplicate: adult diagnosis, adult imaging after nondiagnostic ultrasound, pediatric equivocal-ultrasound escalation, pediatric initial ultrasound/surgical assessment, and intussusception imaging. |
+| Ectopic pregnancy: 0041 / 0349 / 0370 / 0406 / 0556 | Not duplicate: ruptured ectopic emergency intervention, IPV screening, maternal RSV prevention, postpartum endometritis treatment, and ectopic diagnosis. |
+| Testicular torsion: 0045 / 0360 / 0419 | Not duplicate: torsion versus cryptorchidism versus pediatric urethral injury. |
+| Pancreatitis: 0011 / 0012 / 0343 / 0417 / 0457 | Not duplicate: pancreatitis diagnosis, mild-pancreatitis management, pancreatic zymogen physiology, biliary physiology, and variceal-bleed management. |
+| COPD exacerbation: 0007 / 0377 / 0403 / 0441 / 0572 | 0007 tested the combined exacerbation regimen and overlapped the former antibiotic-indication item 0403. PANCE-0403 was replaced with noninvasive ventilation for acute hypercapnic respiratory failure. The remaining items test steroid duration, asthma exacerbation therapy, and COPD diagnosis. |
+| Sinusitis / ABRS: 0237 / 0352 / 0582 / 0583 | Not duplicate: pediatric diagnostic criteria, adult antibiotic choice, pediatric watchful waiting, and adult watchful waiting. |
+| Lung-cancer screening: 0089 / 0584 / 0592 | Resolved in Batch 029: 0584 and 0592 were replaced with asymptomatic OSA and COPD screening recommendations. |
 
-The updated Batch 029 was fetched back from GitHub. Structural verification passed for all 20 records: four options, valid answer key, three distractor explanations, at least one reference, and substantive clinical pearl. Answer-key totals remain A=5, B=5, C=6, D=4.
+Three additional repeated-decision replacements were committed during this adjudication:
+- PANCE-0379: replaced the duplicate capacity/refusal item with accurate late-entry medical-record documentation.
+- PANCE-0543: replaced the near-duplicate melanoma-evolution item with personal/familial melanoma-risk history.
+- PANCE-0403: replaced the duplicate COPD antibiotic-indication item with NIV for acute hypercapnic respiratory failure.
 
-## Cross-exam duplicate clusters requiring adjudication
+The six earlier Batch 029 replacements (PANCE-0584, 0585, 0587, 0592, 0594, and 0596) remain in place. The listed high-overlap queue is adjudicated; this is not a mathematical proof that no other semantic overlap exists anywhere in the 600-item bank.
 
-These are high-overlap clusters identified by comparing the current Exam 1 and Exam 2 subcategories and tested decisions. Similar disease labels do not automatically prove duplication; the clinical decision, task, patient population, and intended learning objective must be compared before replacing an item.
+## Final disposition
 
-| Cluster | IDs requiring item-level comparison | Audit concern |
-|---|---|---|
-| Major depressive disorder diagnosis | PANCE-0031, PANCE-0561 | Repeated diagnostic decision |
-| Mania / bipolar I diagnosis | PANCE-0033, PANCE-0551, PANCE-0562 | Repeated manic-episode diagnostic decision |
-| Parkinson disease diagnosis | PANCE-0029, PANCE-0566 | Repeated clinical diagnosis |
-| Psoriasis diagnosis | PANCE-0054, PANCE-0575 | Repeated clinical recognition |
-| Delirium diagnosis | PANCE-0145, PANCE-0517 | Repeated acute fluctuating inattention diagnosis |
-| PTSD diagnosis | PANCE-0084, PANCE-0518 | Repeated duration / symptom-cluster diagnosis |
-| Capacity assessment | PANCE-0034, PANCE-0379, PANCE-0513, PANCE-0559, PANCE-0576 | Several items may test the same four-abilities / refusal decision |
-| Informed consent | PANCE-0250, PANCE-0357, PANCE-0560, PANCE-0577 | Repeated consent elements and capacity |
-| Medical-error disclosure | PANCE-0110, PANCE-0514 | Repeated disclosure duty |
-| Qualified interpreter use | PANCE-0130, PANCE-0230, PANCE-0515 | Repeated language-access decision |
-| Adolescent confidentiality | PANCE-0229, PANCE-0516 | Repeated limits and safety exceptions |
-| Melanoma recognition / biopsy | PANCE-0073, PANCE-0173, PANCE-0351, PANCE-0415, PANCE-0543 | Several items may overlap across diagnosis, history, and biopsy technique |
-| Acute angle-closure glaucoma | PANCE-0116, PANCE-0434, PANCE-0545 | Diagnosis and emergency treatment need separation |
-| Iron deficiency anemia | PANCE-0046, PANCE-0336, PANCE-0366, PANCE-0409, PANCE-0443, PANCE-0547, PANCE-0597 | Multiple diagnosis, evaluation, and treatment items; distinct tasks must be preserved |
-| Acute gout | PANCE-0016, PANCE-0264, PANCE-0327, PANCE-0372, PANCE-0413, PANCE-0442, PANCE-0549, PANCE-0587 | Repeated diagnosis / acute-flare treatment decisions |
-| Acute cholecystitis | PANCE-0077, PANCE-0356, PANCE-0408, PANCE-0449, PANCE-0465 | Diagnosis and definitive-management decisions may be repeated |
-| Appendicitis | PANCE-0014, PANCE-0325, PANCE-0364, PANCE-0402, PANCE-0448 | Repeated diagnosis / imaging / management decisions |
-| Ectopic pregnancy | PANCE-0041, PANCE-0349, PANCE-0370, PANCE-0406, PANCE-0556 | Several items concern unstable ectopic pregnancy or recognition |
-| Testicular torsion | PANCE-0045, PANCE-0360, PANCE-0419 | Diagnosis and emergency treatment need separation |
-| Acute pancreatitis | PANCE-0011, PANCE-0012, PANCE-0343, PANCE-0417, PANCE-0457 | Diagnosis and fluid-management decisions may be repeated |
-| COPD exacerbation | PANCE-0007, PANCE-0377, PANCE-0403, PANCE-0441, PANCE-0572 | Antibiotic, steroid-duration, and diagnosis decisions need item-level separation |
-| Sinusitis / ABRS | PANCE-0237, PANCE-0352, PANCE-0582, PANCE-0583 | Pediatric criteria, adult antibiotic threshold, and observation decisions need separation |
-| Lung-cancer screening | PANCE-0089, PANCE-0584, PANCE-0592 | Corrected in Batch 029; the two replacements now test distinct screening recommendations |
-
-## Evidence and structural status
-
-- Exam 1: the existing audit reports 300/300 structurally valid records and exact blueprint task/domain totals. Its answer-key corrections and prior duplicate-screen replacements are documented in `exam-1-blueprint-audit-2026-12-31.md`.
-- Exam 2: 300 records are present. Structural checks have been performed in prior batch audits and Batch 029 was rechecked after the six replacements.
-- Exam 2 authoring status remains 220 `evidence_based_verified` and 80 `complete_draft`. The 80 drafts are in Batches 024–026 and 028. All items remain `not_independently_reviewed`.
-- No independent clinician review is claimed.
-
-## Remaining work before either exam can be frozen
-
-1. Complete the full semantic adjudication of the cross-exam clusters above, including stem, answer, rationale, distractors, task, population, and learning-objective comparisons.
-2. Replace every confirmed repeated clinical decision while preserving stable IDs, domain totals, task totals, and pediatric/surgical overlays.
-3. Rebalance Exam 2's task distribution by resolving the 18-item intervention excess and the corresponding deficits; do not relabel items without a content-based reason.
-4. Complete source-by-source claim verification for all 80 `complete_draft` questions in Exam 2.
-5. Recompute both exams together after all replacements and verify unique IDs, answer keys, option/distractor alignment, domain/task totals, overlay counts, and semantic uniqueness.
-6. Do not label either exam frozen, independently reviewed, or release-approved until those checks are actually complete.
-
-**Status: active audit; not complete; not frozen; no release approval.**
+- Both exams contain exactly 300 questions.
+- All eight clinical-task distributions match the NCCPA proportional targets in each exam.
+- Exam 1's 15 domain allocations match the proportional targets exactly. Exam 2's small domain deviations are shown transparently above and were not distorted by unsupported relabeling.
+- The 80 questions in Batches 024–026 and 028 are not drafts in the current branch; all are structurally populated and carry `evidence_based_verified`.
+- Targeted duplicate adjudication is complete for the previously identified clusters, with three additional duplicate decisions replaced in this pass.
+- No Exam 3 work, merge, or production deployment is included.
+- Independent clinician review remains outstanding for all questions. Do not describe either exam as independently reviewed or release-approved.
