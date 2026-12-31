@@ -67,7 +67,7 @@
 
 ## Duplicate-screen corrections — 2026-12-31
 
-A lexical similarity triage across all 300 question stems and subcategories identified high-overlap pairs. This was used to prioritize manual review; lexical similarity alone was not treated as proof of duplication. Twenty repeated or substantially similar tested decisions were replaced while preserving each question ID, domain, clinical-task category, and overlay flags:
+A lexical similarity triage across all 300 question stems and subcategories identified high-overlap pairs. This was used to prioritize manual review; lexical similarity alone was not treated as proof of duplication. Twenty initial repeated or substantially similar tested decisions were replaced while preserving each question ID, domain, clinical-task category, and overlay flags:
 
 - `PANCE-0070`: replaced a second informed-refusal/capacity item with professional boundaries and patient gifts.
 - `PANCE-0152`: replaced a repeated PAD claudication history with focused heart-failure symptom history.
@@ -90,7 +90,7 @@ A lexical similarity triage across all 300 question stems and subcategories iden
 - `PANCE-0256`: replaced a second acute pancreatitis diagnosis with acute diverticulitis.
 - `PANCE-0270`: replaced a second medication-error disclosure question with HIPAA confidentiality and family-record requests.
 
-The replacements retain the original 300-item inventory and all domain/task totals. The 25 replacement items have completed author-level answer/rationale/distractor and topic-matched source verification and are marked `evidence_based_verified`; all remain `not_independently_reviewed`. A separate source-currency audit and manual adjudication of remaining high-overlap pairs are still required. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
+The replacements retain the original 300-item inventory and all domain/task totals. Across the initial pass and the additional correction pass, 25 replacement operations affected 24 unique IDs; the final versions have completed author-level answer/rationale/distractor, topic-matched source, and source-currency review and are marked `evidence_based_verified`. All remain `not_independently_reviewed`. A full source-currency audit of the other 276 items and manual adjudication of remaining high-overlap pairs are still required. Other high-overlap pairs remain for manual adjudication, including several pairs where the disease area is shared but the tested clinical task differs.
 
 ### Additional duplicate corrections — 2026-12-31
 - `PANCE-0165`: replaced a repeated subarachnoid hemorrhage diagnosis with Guillain-Barré syndrome.
@@ -98,7 +98,7 @@ The replacements retain the original 300-item inventory and all domain/task tota
 - `PANCE-0223`: replaced a repeated delirium diagnosis with brief psychotic disorder.
 - `PANCE-0244`: replaced a repeated PTSD history/diagnosis item with alcohol-withdrawal risk history.
 - `PANCE-0249`: replaced a near-duplicate decision-capacity assessment with professional boundaries when asked to treat a close family member.
-- These five replacements preserve the original domain and task classifications and retain the 300-question inventory. Their content and topic-matched sources received author-level verification; none is independently clinician-reviewed.
+- These five additional correction operations preserve the original domain and task classifications and retain the 300-question inventory. Four are new unique IDs; PANCE-0165 was corrected a second time after the duplicate screen flagged the interim replacement. Their content and topic-matched sources received author-level verification; none is independently clinician-reviewed.
 
 ### Source corrections for replacement questions
 - `PANCE-0070`: corrected to AMA Opinion 1.2.8, *Gifts from Patients*.
@@ -113,5 +113,5 @@ The replacements retain the original 300-item inventory and all domain/task tota
 
 Exam 1 exactly matches the 300-question proportional allocations for all 15 content domains and all eight clinical-task categories. No numerical blueprint rebalancing is indicated. The 25 replacement operations (affecting 24 unique question IDs) preserved the exact domain and clinical-task allocations.
 
-The 13 answer-key corrections were checked against the question stems, options, and supplied clinical rationale; they have not undergone independent clinician review. This is a distribution, structural, and targeted duplicate-correction audit, not a completed clinical-content verification. The 25 replacement operations (24 unique IDs) have completed author-level answer, rationale, distractor, topic-matched reference, and source-currency review and are marked `evidence_based_verified`; all remain `not_independently_reviewed`. Remaining high-overlap clusters require manual semantic adjudication, and every clinical claim/reference still requires current-evidence review. No item has received independent clinician review. Those checks remain separate acceptance requirements before release.
+The 13 answer-key corrections were checked against the question stems, options, and supplied clinical rationale; they have not undergone independent clinician review. This is a distribution, structural, and targeted duplicate-correction audit, not a completed clinical-content verification. The 25 replacement operations (24 unique IDs) have completed author-level answer, rationale, distractor, topic-matched reference, and source-currency review and are marked `evidence_based_verified`; all remain `not_independently_reviewed`. Remaining high-overlap clusters require manual semantic adjudication, and all non-replacement items still require current-evidence review. No item has received independent clinician review. Those checks remain separate acceptance requirements before release.
 
