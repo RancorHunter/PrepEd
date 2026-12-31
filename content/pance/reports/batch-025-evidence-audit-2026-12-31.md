@@ -1,43 +1,46 @@
-# Batch 025 Evidence Audit — 2026-12-31
+# Batch 025 Evidence and Source-Currency Audit — 2026-12-31
 
 ## Scope
-20 questions: PANCE-0501–PANCE-0520 (Exam 2). This is an author-level evidence audit, not independent clinician review.
+- Exam 2, Batch 25, 20 questions.
+- ID range: PANCE-0501–PANCE-0520.
+- Current branch authoring status: 20/20 `evidence_based_verified`.
+- Clinical review status: all 20 remain `not_independently_reviewed`.
 
-## Evidence checks
-- PANCE-0501: 2026 IDSA/PIDS pediatric CAP guidance; small uncomplicated parapneumonic effusion is observed; large, purulent, or respiratory-compromising effusions require drainage.
-- PANCE-0502: AAP GLAD-PC Part II, reaffirmed 2025; moderate adolescent depression requires active evidence-based treatment, monitoring, safety planning, and appropriate collaboration.
-- PANCE-0503: AAP 2023 obesity guideline; offer indicated pharmacotherapy to adolescents ≥12 years as adjunct to intensive health behavior treatment.
-- PANCE-0504–0506: 2026 multisociety acute PE guideline; risk-based disposition, age-adjusted D-dimer in selected low/intermediate probability patients (FEU), and LMWH preference for initial parenteral treatment in indicated categories.
-- PANCE-0507: 2025 AHA/ACC adult hypertension guideline; stage 2 hypertension generally warrants two first-line agents from different classes.
-- PANCE-0508–0509: KDIGO 2024 CKD guideline; SGLT2 inhibitor and selected finerenone use in type 2 diabetes with CKD, with eGFR/potassium safety criteria.
-- PANCE-0510: The Menopause Society 2023 nonhormone therapy position statement; selected SSRIs/SNRIs are evidence-based options when systemic hormone therapy is unsuitable.
-- PANCE-0511: USPSTF 2024 breast screening recommendation; biennial mammography ages 40–74 for average-risk women.
-- PANCE-0512: USPSTF cervical screening recommendation; item tests use of age-appropriate validated strategy and interval. Guideline update status should be rechecked before release.
-- PANCE-0513: AASM adult OSA diagnostic testing guideline; HSAT or polysomnography for appropriate uncomplicated adults; PSG for complicating conditions.
-- PANCE-0514: ACG 2024 acute pancreatitis guideline; early oral feeding as tolerated in mild disease.
-- PANCE-0515: ACG adult ulcerative colitis guideline; acute severe disease requires inpatient IV corticosteroids, VTE prophylaxis, infection assessment, and early surgical involvement.
-- PANCE-0516: ACG Barrett esophagus guideline; nondysplastic segment <3 cm generally surveilled every 5 years after high-quality baseline exam.
-- PANCE-0517: ACR/Arthritis Foundation OA guideline; first-CMC orthosis and exercise/self-management interventions.
-- PANCE-0518: AUA/SUFU 2024 idiopathic OAB guideline; behavioral interventions are appropriate initial treatment.
-- PANCE-0519: ACOG Practice Bulletin 193; suspected ruptured ectopic pregnancy with hemodynamic instability requires resuscitation and urgent operative management.
-- PANCE-0520: CANMAT/ISBD bipolar disorder guidance; acute mania with inability to maintain safety requires urgent psychiatric evaluation/higher level of care and antimanic treatment.
+## Item-level reference inventory
 
-## Structural audit
-- Exactly 20 sequential unique IDs.
-- Four options A–D per item; one keyed answer per item.
-- 60 individualized distractor rationales.
-- Each item has a full rationale, clinical pearl, and topic-matched reference.
-- Correct-answer distribution: A=5, B=6, C=5, D=4.
-- Pediatric overlay: 3 items (0501–0503); Exam 2 cumulative 37/300 (12.33%), within target.
-- Surgical overlay: 2 items (0515, 0519); Exam 2 cumulative 30/300 (10.00%), at upper target.
-- Duplicate review was a manual topic/scenario/decision comparison against recent reviewed inventory, not a full-bank semantic similarity scan.
-- No independent clinician review is claimed.
+| ID | Tested topic | Current reference(s) |
+|---|---|---|
+| PANCE-0501 | Social anxiety disorder—focused symptom history | American Psychiatric Association (2022): DSM-5-TR |
+| PANCE-0502 | Hidradenitis suppurativa—clinical diagnosis | American Academy of Dermatology (2024): Hidradenitis Suppurativa: Diagnosis and Treatment |
+| PANCE-0503 | Aortic stenosis—symptom history and severity clues | American College of Cardiology/American Heart Association (2020): 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease |
+| PANCE-0504 | Atrial fibrillation—confirming an irregular pulse | ACC/AHA/ACCP/HRS (2023): Guideline for the Diagnosis and Management of Atrial Fibrillation |
+| PANCE-0505 | Hypertrophic cardiomyopathy—dynamic outflow obstruction physiology | American Heart Association/American College of Cardiology (2026): 2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy |
+| PANCE-0506 | Peripheral arterial disease—intermittent claudication history | American Heart Association/American College of Cardiology (2024): Guideline for the Management of Lower Extremity Peripheral Artery Disease |
+| PANCE-0507 | Asymptomatic carotid artery stenosis—screening recommendation | U.S. Preventive Services Task Force (2021): Asymptomatic Carotid Artery Stenosis: Screening |
+| PANCE-0508 | Screening ECG in asymptomatic low-risk adults—preventive recommendation | U.S. Preventive Services Task Force (2018): Cardiovascular Disease Risk: Screening With Electrocardiography |
+| PANCE-0509 | Bullous pemphigoid—clinical diagnosis | American Academy of Dermatology (2024): Bullous Pemphigoid: Diagnosis and Treatment |
+| PANCE-0510 | Acute otitis media in children—diagnostic otoscopic criteria | American Academy of Pediatrics (2013): The Diagnosis and Management of Acute Otitis Media |
+| PANCE-0511 | Lower urinary tract symptoms in men—history to distinguish storage and voiding symptoms | American Urological Association (2026): Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline |
+| PANCE-0512 | Septic arthritis—recognizing an acute inflammatory monoarthritis | American Academy of Family Physicians (2021): Septic Arthritis: Diagnosis and Treatment |
+| PANCE-0513 | Research participation—voluntary informed consent and right to withdraw | U.S. Department of Health and Human Services, Office for Human Research Protections (2024): Informed Consent FAQs |
+| PANCE-0514 | Patient safety—internal reporting of a medication near miss | Agency for Healthcare Research and Quality (2024): Patient Safety Network: Reporting Patient Safety Events |
+| PANCE-0515 | Health literacy—assessing understanding with teach-back | Agency for Healthcare Research and Quality (2024): Health Literacy Universal Precautions Toolkit, 3rd Edition |
+| PANCE-0516 | Adolescent confidentiality—limits when safety is at risk | American Academy of Pediatrics (2024): Confidentiality in the Care of Adolescents |
+| PANCE-0517 | Acute stress disorder—clinical diagnosis and duration | American Psychiatric Association (2022): Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) |
+| PANCE-0518 | Illness anxiety disorder—clinical diagnosis | American Psychiatric Association (2022): Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition, Text Revision (DSM-5-TR) |
+| PANCE-0519 | Bipolar I disorder—distinguishing mania from hypomania | American Psychiatric Association (2022): DSM-5-TR |
+| PANCE-0520 | Renal tubular acidosis—normal anion gap metabolic acidosis physiology | National Institute of Diabetes and Digestive and Kidney Diseases (2024): Renal Tubular Acidosis |
 
-## Follow-up flags
-- PANCE-0512 uses the USPSTF 2018 cervical screening recommendation; verify against any newer final national guidance before release.
-- Several cited specialty guidelines predate 2025; recommendations were checked for continued applicability but should be rechecked during final currency review.
+## Structural and content checks
+- Structural validity: 20/20 records pass the four-option, valid-answer, three-distractor-rationale, rationale, clinical-pearl, and reference checks.
+- Answer-key distribution: A=4, B=5, C=6, D=5.
+- Task counts: history_taking_physical_examination=6; most_likely_diagnosis=7; foundational_scientific_concepts=2; health_maintenance_prevention=2; professional_practice=3.
+- Domain counts: Psychiatry/Behavioral=4; Dermatologic=2; Cardiovascular=6; Eyes/Ears/Nose/Throat=1; Genitourinary=1; Musculoskeletal=1; Professional Practice=4; Renal=1.
+- Source-currency review: all 20 item references checked for authority, topic match, and whether a newer final recommendation supersedes the cited source. Older sources were retained only where still the relevant current final guidance.
 
+## Cumulative Exam 2 overlays after Batch 25
+- Pediatric: 35/300 (11.67%).
+- Surgical: 24/300 (8.00%).
 
-## Final evidence/source-currency addendum — 2026-12-31
-
-This addendum supersedes any earlier draft-status, pending-verification, or cumulative-overlay statement in this file. The current branch contains 20/20 questions in this batch marked `evidence_based_verified`; all 20 have current, topic-matched source references following the source-currency review. Structural verification passed for all 20: four options, valid answer key, three individualized distractor rationales, reference, and clinical pearl. Current cumulative Exam 2 overlays after this batch are pediatric 35/300 and surgical 24/300. Every question remains `not_independently_reviewed`. The manual cross-exam duplicate-cluster adjudication is documented in `cross-exam-duplicate-audit-2026-12-31.md`. This author-level audit does not claim independent clinician review or release approval.
+## Limitations
+Author-level evidence and source-currency review only. Independent clinician review remains outstanding for every question. No release approval, merge, or deployment is claimed.
