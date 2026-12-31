@@ -1,0 +1,526 @@
+{
+  "batch": 2,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-002.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0051",
+    "PANCE-0070"
+  ],
+  "status": "evidence_based_verified",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 3,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 3,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 1,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 3,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 1
+    },
+    "byTask": {
+      "history_taking_physical_examination": 3,
+      "pharmaceutical_therapeutics": 3,
+      "foundational_scientific_concepts": 3,
+      "most_likely_diagnosis": 2,
+      "diagnostic_laboratory_studies": 3,
+      "clinical_intervention": 2,
+      "health_maintenance_prevention": 3,
+      "professional_practice": 1
+    },
+    "answerPositions": {
+      "A": 3,
+      "B": 8,
+      "C": 7,
+      "D": 2
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true,
+    "all20HaveBlueprintTaskAndDomain": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesExistAndMatchQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "PASS"
+  },
+  "semanticDuplicateScreen": {
+    "method": "Manual comparison of clinical presentation, diagnosis, decision tested, task, and distractor structure against all Batch 001 items and within Batch 002.",
+    "result": "No duplicate or substantially similar item identified.",
+    "crossBatchComparedAgainst": 50,
+    "relatedButDistinct": [
+      [
+        "PANCE-0054",
+        "PANCE-0048",
+        "Plaque psoriasis versus atopic dermatitis: distinct diagnoses and morphology."
+      ],
+      [
+        "PANCE-0060",
+        "PANCE-0046",
+        "ITP workup versus iron-deficiency anemia: distinct hematologic decisions."
+      ],
+      [
+        "PANCE-0062",
+        "PANCE-0019",
+        "Open-fracture infection prevention/debridement versus compartment-syndrome recognition."
+      ],
+      [
+        "PANCE-0065",
+        "PANCE-0006",
+        "Pediatric Step 2 controller choice versus adult general ICS-containing-treatment principle."
+      ]
+    ]
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 3,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 1,
+      "Musculoskeletal": 1,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 3,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 3,
+      "pharmaceutical_therapeutics": 3,
+      "foundational_scientific_concepts": 3,
+      "most_likely_diagnosis": 2,
+      "diagnostic_laboratory_studies": 3,
+      "clinical_intervention": 2,
+      "health_maintenance_prevention": 3,
+      "professional_practice": 1
+    },
+    "pediatric": 3,
+    "surgical": 2,
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 26,
+      "Dermatologic": 8,
+      "Endocrine": 16,
+      "Eyes, Ears, Nose, and Throat": 16,
+      "GI/nutrition": 17,
+      "Genitourinary": 9,
+      "Hematologic": 13,
+      "Infectious diseases": 15,
+      "Musculoskeletal": 18,
+      "Neurologic": 15,
+      "Psychiatry/behavioral": 16,
+      "Pulmonary": 20,
+      "Renal": 10,
+      "Reproductive": 16,
+      "Professional practice": 16
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 45,
+      "diagnostic_laboratory_studies": 20,
+      "most_likely_diagnosis": 38,
+      "health_maintenance_prevention": 28,
+      "clinical_intervention": 27,
+      "pharmaceutical_therapeutics": 35,
+      "foundational_scientific_concepts": 21,
+      "professional_practice": 16
+    },
+    "exam1CumulativePediatric": 7,
+    "exam1RemainingPediatricRange": [
+      29,
+      38
+    ],
+    "exam1CumulativeSurgical": 9,
+    "exam1RemainingSurgicalRange": [
+      15,
+      21
+    ]
+  },
+  "items": [
+    {
+      "id": "PANCE-0051",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "subcategory": "Hypertensive emergency—acute target-organ injury",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "A hypertensive emergency is severe blood-pressure elevation accompanied by acute target-organ injury. New pulmonary edema with hypoxemia indicates acute cardiac end-organ involvement and requires monitored urgent treatment.",
+      "sources": [
+        {
+          "organization": "ACC/AHA and collaborating societies",
+          "publicationDate": "2025",
+          "title": "2025 Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.05.007"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0052",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "subcategory": "Albuminuric diabetic chronic kidney disease—renin-angiotensin system blockade",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "An ACE inhibitor or ARB is recommended for patients with diabetes and CKD with moderately to severely increased albuminuria. Use one agent, titrate to the highest tolerated approved dose, and monitor blood pressure, creatinine, and potassium after initiation or dose escalation.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease—Executive Summary",
+          "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf"
+        },
+        {
+          "organization": "ACC/AHA and collaborating societies",
+          "publicationDate": "2025",
+          "title": "2025 Adult Hypertension Guideline",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.05.007"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0053",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "subcategory": "Renin-angiotensin-aldosterone system physiology",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "Angiotensin II is a potent arteriolar vasoconstrictor and stimulates aldosterone and vasopressin release. Aldosterone promotes distal sodium retention and potassium excretion; retained sodium promotes water retention and increases intravascular volume.",
+      "sources": [
+        {
+          "organization": "Merck Manual Professional Edition",
+          "publicationDate": "2026",
+          "title": "Hypertension—Renin-Angiotensin-Aldosterone System",
+          "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0054",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "subcategory": "Plaque psoriasis—clinical recognition in a child",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "Well-demarcated erythematous plaques with silvery scale on extensor surfaces and nail pitting are characteristic of plaque psoriasis. Diagnosis is usually clinical.",
+      "sources": [
+        {
+          "organization": "McGraw Hill Medical",
+          "publicationDate": "2025",
+          "title": "Current Medical Diagnosis & Treatment 2025: Psoriasis",
+          "url": "https://accessmedicine.mhmedical.com/content.aspx?bookid=3495&sectionid=288474071"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0055",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "subcategory": "Confirmation of diabetes mellitus by repeat A1C",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "In the absence of unequivocal symptomatic hyperglycemia, diabetes requires two abnormal diagnostic results. Two standardized laboratory A1C values at or above 6.5% confirm diabetes.",
+      "sources": [
+        {
+          "organization": "American Diabetes Association",
+          "publicationDate": "2026",
+          "title": "Standards of Care in Diabetes—2026: Diagnosis and Classification of Diabetes",
+          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0056",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Sudden sensorineural hearing loss—diagnostic confirmation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "The AAO-HNSF guideline recommends audiometric confirmation as soon as possible and within 14 days of symptom onset. Audiometry distinguishes sensorineural from conductive hearing loss.",
+      "sources": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2019",
+          "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
+          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599819859885"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0057",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "subcategory": "Perforated diverticulitis with generalized peritonitis",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Diffuse peritonitis from perforated diverticulitis requires urgent operative source control. The 2026 ASCRS guideline advises colectomy for diffuse peritonitis; resuscitation and broad-spectrum antibiotics are initiated promptly but do not replace surgery.",
+      "sources": [
+        {
+          "organization": "American Society of Colon and Rectal Surgeons",
+          "publicationDate": "2026",
+          "title": "Management of Left-Sided Colonic Diverticulitis: 2026 Guideline",
+          "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management_of_Left_Sided_Colonic_Diverticulitis__2026_"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0058",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "subcategory": "Average-risk colorectal cancer screening—starting age",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "The USPSTF recommends colorectal cancer screening for average-risk adults beginning at age 45 and continuing through age 75. Screening is intended for asymptomatic people.",
+      "sources": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2021",
+          "title": "Colorectal Cancer: Screening—Final Recommendation Statement",
+          "url": "https://uspstf.ahrq.gov/uspstf/recommendation/colorectal-cancer-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0059",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "subcategory": "Benign prostatic hyperplasia—history and physical findings",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "Progressive lower urinary tract symptoms with a symmetrically enlarged, smooth, nontender prostate are typical of benign prostatic hyperplasia. Urinalysis and appropriate prostate-cancer risk assessment remain part of evaluation.",
+      "sources": [
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "2025",
+          "title": "Benign Prostatic Hyperplasia",
+          "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia"
+        },
+        {
+          "organization": "American Urological Association",
+          "publicationDate": "2023",
+          "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline",
+          "url": "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/BPH%20Unabridged%2009-05-23%20Final.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0060",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "subcategory": "Immune thrombocytopenia—initial laboratory evaluation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "ITP is a diagnosis of exclusion. Initial evaluation includes CBC and expert peripheral-smear review to confirm true isolated thrombocytopenia and look for platelet clumping, schistocytes, blasts, or other abnormalities suggesting an alternative diagnosis. There is no single definitive antiplatelet antibody test.",
+      "sources": [
+        {
+          "organization": "American Society of Hematology",
+          "publicationDate": "2019",
+          "title": "American Society of Hematology 2019 Guidelines for Immune Thrombocytopenia",
+          "url": "https://ashpublications.org/bloodadvances/article/3/23/3829/429213/American-Society-of-Hematology-2019-guidelines-for"
+        },
+        {
+          "organization": "International Consensus Report",
+          "publicationDate": "2019",
+          "title": "Updated International Consensus Report on the Investigation and Management of Primary Immune Thrombocytopenia",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6880896/"
+        },
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "2026",
+          "title": "Immune Thrombocytopenia (ITP)",
+          "url": "https://www.merckmanuals.com/professional/hematology/thrombocytopenia-and-platelet-dysfunction/immune-thrombocytopenia-itp"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0061",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "subcategory": "Universal syphilis screening at the first prenatal visit",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "CDC guidance recommends serologic syphilis screening at the first prenatal care visit for all pregnant patients. Repeat testing at 28 weeks and delivery is indicated for patients at increased risk or in high-prevalence settings.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2021",
+          "title": "STI Treatment Guidelines: Syphilis During Pregnancy",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/syphilis-pregnancy.htm"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0062",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "subcategory": "Open tibial fracture—initial emergency management",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "An open fracture requires prompt IV antibiotics, sterile wound coverage, limb stabilization, and urgent orthopedic management for operative irrigation and debridement. AAOS guidance supports early antibiotics and debridement as soon as reasonable, ideally within 24 hours when feasible.",
+      "sources": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2022",
+          "title": "Prevention of Surgical Site Infections After Major Extremity Trauma Clinical Practice Guideline",
+          "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/dod/ssitrauma/ssitraumacpg.pdf"
+        },
+        {
+          "organization": "AAOS OrthoInfo",
+          "publicationDate": "2026",
+          "title": "Open Fractures",
+          "url": "https://www.orthoinfo.org/diseases--conditions/broken-bones/open-fractures/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0063",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "subcategory": "Acute stroke—time-critical history",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "The last-known-well time is essential for time-dependent reperfusion pathways and interpretation of treatment options. Acute focal deficits require immediate emergency stroke evaluation.",
+      "sources": [
+        {
+          "organization": "American Heart Association/American Stroke Association",
+          "publicationDate": "2026",
+          "title": "Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0064",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Adult depression screening in preventive care",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "The USPSTF recommends depression screening for adults, including pregnant and postpartum persons and older adults. Positive screens require diagnostic evaluation and, when appropriate, evidence-based treatment or referral. The recommendation does not establish a benefit for universal suicide-risk screening.",
+      "sources": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2023",
+          "title": "Depression and Suicide Risk in Adults: Screening",
+          "url": "https://uspstf.ahrq.gov/uspstf/recommendation/screening-depression-suicide-risk-adults"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0065",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "subcategory": "Controller therapy for asthma in children aged 6–11 years",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "For children aged 6–11 years with symptoms 3–4 days per week, GINA 2026 lists daily low-dose inhaled corticosteroid as preferred initial Step 2 treatment, with an appropriate reliever. SABA-only treatment is not recommended.",
+      "sources": [
+        {
+          "organization": "Global Initiative for Asthma",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention: 2026 Report",
+          "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0066",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "subcategory": "Pulmonary function testing—obstructive versus restrictive physiology",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "An FEV1/FVC below the lower limit of normal defines an obstructive ventilatory impairment. Restriction requires a reduced total lung capacity; a normal TLC argues against restriction.",
+      "sources": [
+        {
+          "organization": "European Respiratory Society/American Thoracic Society",
+          "publicationDate": "2022",
+          "title": "ERS/ATS Technical Standard on Interpretive Strategies for Routine Lung Function Tests",
+          "url": "https://publications.ersnet.org/content/erj/60/1/2101499"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0067",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "subcategory": "Obstructive sleep apnea—objective diagnostic testing",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "AASM recommends polysomnography or technically adequate home sleep apnea testing for uncomplicated adults with signs and symptoms indicating increased risk of moderate-to-severe OSA. Questionnaires and prediction tools cannot establish the diagnosis without objective testing.",
+      "sources": [
+        {
+          "organization": "American Academy of Sleep Medicine",
+          "publicationDate": "2017",
+          "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5337595/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0068",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "subcategory": "Distal renal tubular acidosis physiology",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "Distal (type 1) renal tubular acidosis results from impaired distal hydrogen-ion secretion. The kidney cannot appropriately acidify urine during systemic acidosis, so urine pH remains above 5.5; hypokalemia, hypercalciuria, hypocitraturia, and stones may occur.",
+      "sources": [
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "2026",
+          "title": "Renal Tubular Acidosis",
+          "url": "https://www.msdmanuals.com/professional/nephrology/renal-transport-abnormalities/renal-tubular-acidosis"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0069",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "subcategory": "Combined hormonal contraception in the early postpartum period",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "CDC U.S. MEC classifies combined hormonal contraception as category 4 for breastfeeding patients less than 21 days postpartum. Postpartum venous thromboembolism risk is highest in the first 3 weeks. Discuss an eligible progestin-only or nonhormonal method.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2024",
+          "title": "U.S. Medical Eligibility Criteria: Combined Hormonal Contraceptives",
+          "url": "https://www.cdc.gov/contraception/hcp/usmec/combined-hormonal-contraceptives.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0070",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "subcategory": "Informed refusal and decision-making capacity",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "A patient with decision-making capacity may refuse recommended treatment. The clinician should assess understanding and voluntariness, explain the diagnosis, proposed intervention, material risks and benefits, and alternatives including no treatment, answer questions, and document the decision.",
+      "sources": [
+        {
+          "organization": "American Medical Association",
+          "publicationDate": "2026",
+          "title": "Code of Medical Ethics: Informed Consent",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+        }
+      ]
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}
