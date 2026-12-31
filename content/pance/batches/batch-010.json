@@ -676,32 +676,32 @@
     },
     {
       "id": "PANCE-0230",
-      "domain": "Professional practice",
-      "subcategory": "Limited English proficiency—qualified interpreter use",
+      "domain": "Professional Practice",
+      "subcategory": "Telehealth—identity, location, privacy, and emergency planning",
       "clinicalTask": "professional_practice",
       "population": "Adult",
       "difficulty": "moderate",
-      "stem": "A patient with limited English proficiency is scheduled for a discussion of a new cancer diagnosis and treatment options. The patient's 12-year-old child offers to interpret. What is the most appropriate approach?",
+      "stem": "A clinician begins a video visit with a patient who is traveling away from the home address listed in the chart. Which action is most important before proceeding with the telehealth assessment?",
       "options": {
-        "D": "Arrange a qualified medical interpreter and speak directly to the patient",
-        "A": "Use the child because the patient has agreed",
-        "B": "Ask a bilingual staff member with no interpreter training to translate complex consent information",
-        "C": "Speak louder and use simplified English without an interpreter"
+        "A": "Confirm the patient's identity, current physical location, callback number, privacy, and a plan for emergency assistance if needed",
+        "B": "Assume the patient is at the address in the medical record",
+        "C": "Ask the patient to disable all privacy settings on the device",
+        "D": "Proceed without confirming identity because the video image is recognizable"
       },
-      "correctAnswer": "D",
-      "rationale": "For complex, high-stakes medical communication, a qualified medical interpreter supports accurate communication, informed decision-making, and patient autonomy. Clinicians should address the patient directly rather than relying on a child or an unqualified interpreter.",
+      "correctAnswer": "A",
+      "rationale": "At the start of a telehealth encounter, verify patient identity and current physical location, establish a reliable callback number, assess whether the patient can speak privately, and determine how emergency assistance can be accessed if needed. Location matters for emergency response and jurisdictional practice requirements.",
       "distractorRationales": {
-        "A": "A child's agreement does not make them an appropriate interpreter for high-stakes medical communication; use a qualified interpreter.",
-        "B": "Bilingual ability alone does not establish interpreter competence for complex consent and diagnosis discussions.",
-        "C": "Speaking louder or simplifying English does not ensure accurate communication and does not replace qualified interpretation."
+        "B": "The address in the chart may not be the patient's current location; emergency response depends on knowing where the patient is physically located.",
+        "C": "Patients should be encouraged to use a private, secure setting rather than disabling device privacy protections.",
+        "D": "Visual recognition alone is not a reliable identity verification process and does not establish the patient's location or emergency plan."
       },
-      "clinicalPearl": "Use a qualified medical interpreter for consequential clinical discussions; do not place interpretation responsibility on a child.",
+      "clinicalPearl": "For telehealth, confirm identity and current location, ensure privacy, and establish a callback and emergency plan before clinical assessment.",
       "references": [
         {
-          "organization": "American Medical Association",
-          "publicationDate": "Current online guidance (accessed 2026-12-31)",
-          "title": "Code of Medical Ethics: Medical Interpreter Services",
-          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/medical-interpreter-services"
+          "organization": "U.S. Department of Health and Human Services",
+          "publicationDate": "2024",
+          "title": "Telehealth Privacy and Security Tips for Patients and Providers",
+          "url": "https://telehealth.hhs.gov/providers/telehealth-policy/hipaa-for-telehealth-technology"
         }
       ],
       "pediatric": false,
