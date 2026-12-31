@@ -70,7 +70,8 @@
     "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication."
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
+    "replacementItemsSourceCurrencyReviewed": true
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -447,6 +448,10 @@
     {
       "id": "PANCE-0270",
       "note": "Updated to HHS OCR guidance on sharing health information with family and friends; stem now explicitly states the patient has refused disclosure."
+    },
+    {
+      "id": "PANCE-0255",
+      "note": "Updated epistaxis history reference to the AAO-HNSF 2020 Clinical Practice Guideline: Nosebleed."
     }
   ]
 }
