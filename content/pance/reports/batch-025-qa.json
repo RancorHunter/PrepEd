@@ -1,0 +1,38 @@
+{
+  "batch": 25,
+  "idRange": [
+    "PANCE-0501",
+    "PANCE-0520"
+  ],
+  "exam": 2,
+  "structural": {
+    "validJson": true,
+    "sequentialUniqueIds": true,
+    "fourOptionsEach": true,
+    "oneKeyedAnswerEach": true,
+    "distractorExplanations": 60,
+    "rationalePearlReferenceEach": true,
+    "optionKeyMatchesCorrectAnswer": true
+  },
+  "answerDistribution": {
+    "A": 5,
+    "B": 6,
+    "C": 5,
+    "D": 4
+  },
+  "overlays": {
+    "pediatric": 3,
+    "surgical": 2,
+    "exam2CumulativeAfterBatch025": {
+      "pediatric": 37,
+      "surgical": 30
+    },
+    "targets": {
+      "pediatric": "36–45/300",
+      "surgical": "24–30/300"
+    }
+  },
+  "evidenceReview": "Author-level item review against the cited professional guidance; scope, patient applicability, correct answer, rationale, each distractor explanation, and clinical pearl checked. Not independently clinician-reviewed.",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "duplicateReview": "Compared subcategory, vignette, and clinical decision against the recent reviewed inventory (Batches 019–024) and known earlier topic list; no direct repeated decision identified. No full-bank semantic duplicate scan."
+}

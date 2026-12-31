@@ -1,0 +1,702 @@
+[
+  {
+    "id": "PANCE-0501",
+    "domain": "Pediatrics",
+    "subcategory": "Pneumonia-associated small parapneumonic effusion",
+    "clinicalTask": "clinical_intervention",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A previously healthy 7-year-old hospitalized with community-acquired pneumonia has a small, free-flowing parapneumonic effusion on radiograph. She is comfortable on room air and improving on antibiotics. What is the preferred management?",
+    "options": {
+      "A": "Immediate video-assisted thoracoscopic surgery",
+      "B": "Observation with appropriate antimicrobial therapy and clinical monitoring",
+      "C": "Routine chest tube placement in every parapneumonic effusion",
+      "D": "Discharge without antibiotics because the effusion is small"
+    },
+    "correctAnswer": "B",
+    "rationale": "The 2026 IDSA/PIDS pediatric CAP update suggests observation rather than pleural drainage for small, uncomplicated parapneumonic effusions. Drainage is reserved for larger, purulent, or clinically consequential effusions.",
+    "distractorRationales": {
+      "A": "Surgical debridement is not indicated for a small uncomplicated effusion in a clinically improving child.",
+      "C": "Routine drainage exposes children to procedural risk without demonstrated benefit for small uncomplicated collections.",
+      "D": "The effusion does not remove the need to treat the underlying bacterial pneumonia."
+    },
+    "clinicalPearl": "Respiratory distress, large fluid volume, or frank pus changes the threshold toward drainage.",
+    "references": [
+      {
+        "organization": "IDSA/PIDS",
+        "publicationDate": "2026",
+        "title": "Guideline Update on Management of Community-Acquired Pneumonia in Children",
+        "url": "https://www.idsociety.org/practice-guideline/community-acquired-pneumonia-in-infants-and-children"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0502",
+    "domain": "Pediatrics",
+    "subcategory": "Adolescent major depression—moderate severity",
+    "clinicalTask": "clinical_intervention",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 16-year-old has 6 weeks of depressed mood, anhedonia, school decline, and a PHQ-A consistent with moderate depression. Suicide assessment finds no imminent risk. Which primary-care plan is most appropriate?",
+    "options": {
+      "A": "Provide active monitoring alone for 6 months without treatment",
+      "B": "Start a stimulant because school performance has declined",
+      "C": "Initiate evidence-based psychotherapy and/or an SSRI with close monitoring, safety planning, and mental-health collaboration",
+      "D": "Avoid discussing suicide because the patient denies intent"
+    },
+    "correctAnswer": "C",
+    "rationale": "GLAD-PC recommends evidence-based psychotherapy and/or medication for moderate or severe adolescent depression, with close monitoring, safety planning, outcome tracking, and consultation or comanagement when indicated.",
+    "distractorRationales": {
+      "A": "Active monitoring alone is appropriate for selected mild presentations, not persistent moderate depression with functional impairment.",
+      "B": "A decline in school performance does not establish ADHD or indicate stimulant treatment for depression.",
+      "D": "Suicide risk must be assessed directly and revisited; denial of intent does not eliminate the need for safety planning."
+    },
+    "clinicalPearl": "For adolescents started on antidepressants, monitor clinical response, adverse effects, activation, and suicidality closely.",
+    "references": [
+      {
+        "organization": "AAP/GLAD-PC",
+        "publicationDate": "2018; reaffirmed 2025",
+        "title": "Guidelines for Adolescent Depression in Primary Care: Part II",
+        "url": "https://publications.aap.org/pediatrics/article/141/3/e20174082/37654/Guidelines-for-Adolescent-Depression-in-Primary"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0503",
+    "domain": "Pediatrics",
+    "subcategory": "Adolescent obesity with comorbidity—adjunct pharmacotherapy",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 15-year-old has a BMI at the 98th percentile, hypertension, and persistent obesity despite participation in intensive family-based behavioral treatment. Which next step is consistent with current pediatric guidance?",
+    "options": {
+      "A": "Offer an age-appropriate anti-obesity medication as an adjunct to intensive health behavior treatment after shared decision-making",
+      "B": "Recommend a very-low-calorie diet without clinical supervision",
+      "C": "Defer all obesity treatment until adulthood",
+      "D": "Use thyroid hormone despite normal thyroid function"
+    },
+    "correctAnswer": "A",
+    "rationale": "AAP guidance recommends offering pharmacotherapy to adolescents aged 12 years and older with obesity as an adjunct to health behavior and lifestyle treatment, considering indications, risks, benefits, and patient preferences.",
+    "distractorRationales": {
+      "B": "Unsupervised severe caloric restriction risks nutritional and developmental harm and is not an evidence-based substitute for comprehensive care.",
+      "C": "Delaying treatment ignores current comorbidities and the opportunity for early intervention.",
+      "D": "Thyroid hormone is not an obesity treatment in a euthyroid adolescent."
+    },
+    "clinicalPearl": "Use a nonstigmatizing, family-centered approach and assess obesity-related comorbidities.",
+    "references": [
+      {
+        "organization": "AAP",
+        "publicationDate": "2023",
+        "title": "Clinical Practice Guideline for the Evaluation and Treatment of Children and Adolescents With Obesity",
+        "url": "https://publications.aap.org/pediatrics/article/151/2/e2022060640/190443/Clinical-Practice-Guideline-for-the-Evaluation"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0504",
+    "domain": "Pulmonary",
+    "subcategory": "Acute pulmonary embolism—risk-based disposition",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 58-year-old with confirmed acute pulmonary embolism is normotensive, has no right-ventricular dysfunction or biomarker elevation, and has a low clinical severity score with reliable follow-up. Which disposition is generally appropriate after assessment of bleeding risk and outpatient-treatment eligibility?",
+    "options": {
+      "A": "Mandatory ICU admission for every acute PE",
+      "B": "Systemic thrombolysis before anticoagulation",
+      "C": "No anticoagulation because blood pressure is normal",
+      "D": "Early discharge or outpatient management may be appropriate"
+    },
+    "correctAnswer": "D",
+    "rationale": "The 2026 multisociety PE guideline supports early discharge for appropriately selected symptomatic patients with low clinical severity (Category B), after confirming safe outpatient treatment and follow-up.",
+    "distractorRationales": {
+      "A": "ICU care is reserved for higher-risk presentations such as cardiopulmonary failure, not every stable low-risk PE.",
+      "B": "Thrombolysis is not routine for low-risk PE and adds major bleeding risk.",
+      "C": "Hemodynamic stability does not eliminate the indication for anticoagulation in acute PE without a contraindication."
+    },
+    "clinicalPearl": "Disposition integrates clinical severity, RV function, biomarkers, comorbidities, bleeding risk, and ability to obtain medication and follow-up.",
+    "references": [
+      {
+        "organization": "AHA/ACC and multisociety",
+        "publicationDate": "2026",
+        "title": "Guideline for Evaluation and Management of Acute Pulmonary Embolism in Adults",
+        "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0505",
+    "domain": "Cardiovascular",
+    "subcategory": "Suspected pulmonary embolism—age-adjusted D-dimer",
+    "clinicalTask": "diagnostic_laboratory_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 72-year-old with low-to-intermediate pretest probability for pulmonary embolism has no YEARS criteria. A high-sensitivity D-dimer is 680 μg/L FEU. Which interpretation is correct using the age-adjusted threshold?",
+    "options": {
+      "A": "The result is positive because the threshold is always 500 μg/L",
+      "B": "The result is below the age-adjusted threshold of 720 μg/L FEU and can exclude PE in this appropriately selected patient",
+      "C": "A D-dimer cannot be used in anyone older than 50 years",
+      "D": "Proceed directly to catheter pulmonary angiography"
+    },
+    "correctAnswer": "B",
+    "rationale": "For patients older than 50 with low or intermediate clinical probability, the age-adjusted FEU threshold is age multiplied by 10 μg/L. At age 72, 680 is below 720 and can exclude PE when the validated pathway and assay units apply.",
+    "distractorRationales": {
+      "A": "The fixed 500 threshold is not the age-adjusted cutoff for patients older than 50.",
+      "C": "Age-adjusted D-dimer strategies were developed to improve specificity in older adults.",
+      "D": "Invasive angiography is not the next step when a validated rule-out strategy excludes PE."
+    },
+    "clinicalPearl": "Confirm assay units; the age × 10 formula applies to fibrinogen-equivalent units (FEU), not every D-dimer reporting convention.",
+    "references": [
+      {
+        "organization": "AHA/ACC and multisociety",
+        "publicationDate": "2026",
+        "title": "Guideline for Evaluation and Management of Acute Pulmonary Embolism in Adults",
+        "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001415"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0506",
+    "domain": "Cardiovascular",
+    "subcategory": "Acute pulmonary embolism—initial anticoagulant selection",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A hospitalized patient with acute pulmonary embolism requires initial parenteral anticoagulation. Renal function is preserved and there is no anticipated urgent procedure or contraindication to low-molecular-weight heparin. Which agent is generally preferred over unfractionated heparin?",
+    "options": {
+      "A": "Aspirin",
+      "B": "Warfarin monotherapy without bridging",
+      "C": "Low-molecular-weight heparin",
+      "D": "Clopidogrel"
+    },
+    "correctAnswer": "C",
+    "rationale": "The 2026 multisociety PE guideline recommends LMWH over UFH for patients in specified hospitalized PE categories who require initial parenteral anticoagulation, reducing recurrent VTE and major bleeding.",
+    "distractorRationales": {
+      "A": "Aspirin is not adequate initial anticoagulation for acute PE.",
+      "B": "Warfarin has delayed onset and should not be used alone for immediate treatment of acute PE.",
+      "D": "Clopidogrel is an antiplatelet agent and does not replace therapeutic anticoagulation."
+    },
+    "clinicalPearl": "UFH may still be selected when rapid reversibility, severe renal impairment, or an imminent procedure makes it preferable.",
+    "references": [
+      {
+        "organization": "AHA/ACC and multisociety",
+        "publicationDate": "2026",
+        "title": "Guideline for Evaluation and Management of Acute Pulmonary Embolism in Adults",
+        "url": "https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0507",
+    "domain": "Cardiovascular",
+    "subcategory": "Stage 2 hypertension—initial pharmacologic treatment",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 54-year-old has repeated properly measured office blood pressures averaging 158/96 mm Hg and no acute target-organ injury. Which initial medication strategy is generally appropriate?",
+    "options": {
+      "A": "Start two first-line agents from different classes, alongside lifestyle measures and follow-up",
+      "B": "Use short-acting sublingual nifedipine to rapidly normalize the pressure",
+      "C": "Wait 2 years before considering medication",
+      "D": "Begin a beta blocker as mandatory monotherapy for every patient"
+    },
+    "correctAnswer": "A",
+    "rationale": "The 2025 AHA/ACC hypertension guideline recommends pharmacologic treatment for stage 2 hypertension and generally favors two first-line agents of different classes, ideally in a single-pill combination when appropriate.",
+    "distractorRationales": {
+      "B": "Rapid unsupervised lowering with short-acting sublingual nifedipine can cause harmful hypotension and ischemia.",
+      "C": "Persistent stage 2 hypertension warrants treatment rather than prolonged observation.",
+      "D": "Beta blockers are not universally preferred first-line agents absent a compelling indication."
+    },
+    "clinicalPearl": "Confirm measurement technique and assess for secondary causes, cardiovascular risk, and target-organ damage.",
+    "references": [
+      {
+        "organization": "AHA/ACC",
+        "publicationDate": "2025",
+        "title": "Guideline for the Prevention, Detection, Evaluation, and Management of High Blood Pressure in Adults",
+        "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000249"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0508",
+    "domain": "Renal",
+    "subcategory": "Chronic kidney disease with albuminuria—SGLT2 inhibitor",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 63-year-old with type 2 diabetes has an eGFR of 48 mL/min/1.73 m² and urine albumin-to-creatinine ratio of 420 mg/g despite maximally tolerated ACE-inhibitor therapy. Which additional medication class has kidney-protective benefit?",
+    "options": {
+      "A": "Chronic NSAID therapy",
+      "B": "A thiazolidinedione solely to lower albuminuria",
+      "C": "A loop diuretic in the absence of volume overload",
+      "D": "An SGLT2 inhibitor if no contraindication"
+    },
+    "correctAnswer": "D",
+    "rationale": "KDIGO recommends an SGLT2 inhibitor for adults with type 2 diabetes and CKD with eGFR at least 20 mL/min/1.73 m², with benefits extending beyond glucose lowering.",
+    "distractorRationales": {
+      "A": "Chronic NSAID exposure can worsen kidney function and is not renoprotective.",
+      "B": "Thiazolidinediones are not recommended as kidney-protective therapy for albuminuric CKD.",
+      "C": "Loop diuretics treat volume overload, not the underlying progressive kidney risk in an euvolemic patient."
+    },
+    "clinicalPearl": "A small early eGFR dip can occur after SGLT2 initiation and is not by itself a reason to stop therapy.",
+    "references": [
+      {
+        "organization": "KDIGO",
+        "publicationDate": "2024",
+        "title": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0509",
+    "domain": "Endocrine",
+    "subcategory": "Type 2 diabetes with CKD and persistent albuminuria—finerenone",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient with type 2 diabetes and albuminuric CKD remains at elevated renal and cardiovascular risk despite maximally tolerated renin-angiotensin system blockade and an SGLT2 inhibitor. eGFR is 52 and potassium is 4.4 mEq/L. Which additional therapy may reduce cardiorenal risk?",
+    "options": {
+      "A": "Dual ACE inhibitor and ARB therapy",
+      "B": "Finerenone with potassium and renal-function monitoring",
+      "C": "Routine potassium supplementation",
+      "D": "Stop renin-angiotensin system blockade"
+    },
+    "correctAnswer": "B",
+    "rationale": "A nonsteroidal mineralocorticoid receptor antagonist such as finerenone is recommended for selected adults with type 2 diabetes, CKD, persistent albuminuria, adequate eGFR, and normal potassium despite optimized standard care.",
+    "distractorRationales": {
+      "A": "Combining ACE inhibitors and ARBs increases hyperkalemia and acute kidney injury without improving outcomes.",
+      "C": "Potassium supplementation is not indicated with a normal potassium and can increase hyperkalemia risk.",
+      "D": "Stopping tolerated ACE inhibitor or ARB therapy removes established kidney and cardiovascular protection."
+    },
+    "clinicalPearl": "Check potassium before initiation and periodically thereafter; hyperkalemia is a key safety concern.",
+    "references": [
+      {
+        "organization": "KDIGO",
+        "publicationDate": "2024",
+        "title": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+        "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0510",
+    "domain": "Reproductive",
+    "subcategory": "Menopausal vasomotor symptoms—nonhormonal pharmacotherapy",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 52-year-old with bothersome menopausal hot flashes has a history of estrogen-receptor-positive breast cancer and wishes to avoid systemic hormone therapy. Which option is an evidence-based nonhormonal treatment to discuss?",
+    "options": {
+      "A": "Systemic estrogen plus progestogen without oncology discussion",
+      "B": "Testosterone as first-line treatment for hot flashes",
+      "C": "An SSRI/SNRI such as escitalopram or venlafaxine, after reviewing interactions and contraindications",
+      "D": "Long-term oral clonidine as the most effective first-line option"
+    },
+    "correctAnswer": "C",
+    "rationale": "Nonhormonal options for vasomotor symptoms include selected SSRIs/SNRIs, gabapentin, fezolinetant, and other evidence-based approaches. Systemic hormone therapy may be inappropriate in estrogen-sensitive malignancy.",
+    "distractorRationales": {
+      "A": "Systemic estrogen is generally avoided in patients with estrogen-sensitive breast cancer unless a specialist-led individualized decision supports otherwise.",
+      "B": "Testosterone is not an established first-line treatment for menopausal vasomotor symptoms.",
+      "D": "Clonidine has limited efficacy and is not among the preferred evidence-based options."
+    },
+    "clinicalPearl": "Review CYP-mediated interactions with tamoxifen when selecting an antidepressant; avoid strong CYP2D6 inhibitors when possible.",
+    "references": [
+      {
+        "organization": "The Menopause Society",
+        "publicationDate": "2023",
+        "title": "The 2023 Nonhormone Therapy Position Statement",
+        "url": "https://menopause.org/wp-content/uploads/professional/2023-nonhormone-therapy-position-statement.pdf"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0511",
+    "domain": "Reproductive",
+    "subcategory": "Average-risk breast cancer screening",
+    "clinicalTask": "health_maintenance_prevention",
+    "population": "Adult",
+    "difficulty": "easy",
+    "stem": "A healthy 46-year-old woman has no personal history of breast cancer, high-risk genetic variant, or prior chest radiation. According to the 2024 USPSTF recommendation, what screening is appropriate?",
+    "options": {
+      "A": "Biennial screening mammography",
+      "B": "Annual breast MRI beginning at age 25",
+      "C": "No screening until age 60",
+      "D": "Routine screening breast ultrasound instead of mammography"
+    },
+    "correctAnswer": "A",
+    "rationale": "The USPSTF recommends biennial screening mammography for women aged 40 through 74 years at average risk.",
+    "distractorRationales": {
+      "B": "Annual MRI is not the routine USPSTF screening recommendation for average-risk women.",
+      "C": "Screening begins at age 40 under the current recommendation, not age 60.",
+      "D": "Ultrasound is not a replacement for screening mammography in average-risk women."
+    },
+    "clinicalPearl": "Patients with high-risk history or genetic susceptibility need individualized pathways beyond the average-risk recommendation.",
+    "references": [
+      {
+        "organization": "USPSTF",
+        "publicationDate": "2024",
+        "title": "Breast Cancer: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0512",
+    "domain": "Reproductive",
+    "subcategory": "Cervical cancer screening—average-risk patient",
+    "clinicalTask": "health_maintenance_prevention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 32-year-old average-risk patient with a cervix has no history of cervical intraepithelial neoplasia or immunocompromise. Which statement about screening is correct under established U.S. guidance?",
+    "options": {
+      "A": "Annual Pap testing is required indefinitely",
+      "B": "Screening is unnecessary until age 50",
+      "C": "A normal HPV test means no further screening is ever needed",
+      "D": "Use an age-appropriate validated strategy such as primary high-risk HPV testing at the recommended interval or cytology/co-testing per the applicable guideline"
+    },
+    "correctAnswer": "D",
+    "rationale": "Average-risk cervical screening uses age-appropriate validated strategies and defined intervals; the choice among primary HPV testing, cytology, or cotesting depends on the governing guideline and availability.",
+    "distractorRationales": {
+      "A": "Annual cytology is not recommended for average-risk patients because it increases harms without corresponding benefit.",
+      "B": "Screening begins well before age 50 in average-risk adults.",
+      "C": "A negative test does not eliminate the need for future screening at the recommended interval."
+    },
+    "clinicalPearl": "Do not apply average-risk intervals to patients with prior high-grade lesions, cervical cancer, immunocompromise, or in-utero DES exposure.",
+    "references": [
+      {
+        "organization": "USPSTF",
+        "publicationDate": "2018",
+        "title": "Cervical Cancer: Screening",
+        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0513",
+    "domain": "Pulmonary",
+    "subcategory": "Obstructive sleep apnea—diagnostic testing",
+    "clinicalTask": "diagnostic_laboratory_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 49-year-old with obesity, loud snoring, witnessed apneas, and daytime sleepiness has a high pretest probability of moderate-to-severe obstructive sleep apnea. He has no significant cardiopulmonary disease or other complicating condition. Which diagnostic approach is appropriate?",
+    "options": {
+      "A": "Diagnose OSA from the Epworth Sleepiness Scale alone",
+      "B": "Home sleep apnea testing or in-laboratory polysomnography in an appropriate uncomplicated adult",
+      "C": "Obtain a routine chest radiograph as the definitive test",
+      "D": "Order an arterial blood gas and diagnose OSA from PaCO₂"
+    },
+    "correctAnswer": "B",
+    "rationale": "AASM supports either technically adequate home sleep apnea testing or polysomnography for uncomplicated adults with signs and symptoms indicating increased risk of moderate-to-severe OSA.",
+    "distractorRationales": {
+      "A": "Questionnaires and prediction tools cannot establish OSA without objective sleep testing.",
+      "C": "Chest radiography does not diagnose sleep-disordered breathing.",
+      "D": "PaCO₂ may help evaluate hypoventilation but does not establish obstructive sleep apnea."
+    },
+    "clinicalPearl": "Use in-laboratory polysomnography when significant cardiorespiratory disease, suspected hypoventilation, chronic opioid use, stroke, or severe insomnia complicates evaluation.",
+    "references": [
+      {
+        "organization": "AASM",
+        "publicationDate": "2017",
+        "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+        "url": "https://aasm.org/resources/clinicalguidelines/diagnostic-testing-osa.pdf"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0514",
+    "domain": "Gastrointestinal",
+    "subcategory": "Acute pancreatitis—early oral feeding",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 43-year-old admitted with mild acute pancreatitis has improving pain, no vomiting, and is hungry 18 hours after admission. What nutritional approach is preferred?",
+    "options": {
+      "A": "Keep the patient NPO until serum lipase normalizes",
+      "B": "Start total parenteral nutrition routinely",
+      "C": "Begin oral feeding as tolerated, often with a low-fat solid diet",
+      "D": "Delay all nutrition for at least 7 days"
+    },
+    "correctAnswer": "C",
+    "rationale": "For mild acute pancreatitis, early oral feeding as tolerated is preferred; patients do not need to wait for pancreatic enzyme normalization or begin with a prolonged clear-liquid progression.",
+    "distractorRationales": {
+      "A": "Lipase normalization is not a prerequisite for resuming oral intake.",
+      "B": "Parenteral nutrition is unnecessary when the patient can tolerate oral intake.",
+      "D": "Prolonged fasting is not beneficial in uncomplicated mild pancreatitis."
+    },
+    "clinicalPearl": "If oral intake is not tolerated in more severe disease, enteral nutrition is preferred over parenteral nutrition when feasible.",
+    "references": [
+      {
+        "organization": "ACG",
+        "publicationDate": "2024",
+        "title": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis",
+        "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.14.aspx"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0515",
+    "domain": "Gastrointestinal",
+    "subcategory": "Acute severe ulcerative colitis—initial inpatient therapy",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "hard",
+    "stem": "A 29-year-old with known ulcerative colitis is hospitalized with frequent bloody stools, tachycardia, anemia, and elevated inflammatory markers. Stool testing for C. difficile is negative and imaging shows no perforation. Which initial treatment is appropriate?",
+    "options": {
+      "A": "Hospital admission, IV corticosteroids, venous thromboembolism prophylaxis, and early colorectal surgical consultation",
+      "B": "High-dose loperamide monotherapy",
+      "C": "Immediate outpatient oral mesalamine only",
+      "D": "Empiric antimotility medication and discharge"
+    },
+    "correctAnswer": "A",
+    "rationale": "Acute severe ulcerative colitis requires inpatient assessment and IV corticosteroids, supportive care including VTE prophylaxis, exclusion of infection, and early surgical involvement. Response should be reassessed promptly for rescue therapy or colectomy.",
+    "distractorRationales": {
+      "B": "Antimotility monotherapy can worsen colonic dilation and does not treat severe mucosal inflammation.",
+      "C": "Outpatient oral mesalamine is inadequate for a systemically ill patient meeting criteria for acute severe disease.",
+      "D": "Discharge without stabilization and close reassessment risks toxic megacolon, perforation, and other complications."
+    },
+    "clinicalPearl": "Worsening dilation, perforation, uncontrolled hemorrhage, or failure of medical rescue therapy may require urgent colectomy.",
+    "references": [
+      {
+        "organization": "ACG",
+        "publicationDate": "2025",
+        "title": "Clinical Guideline: Ulcerative Colitis in Adults",
+        "url": "https://gi.org/guideline/ulcerative-colitis-in-adults/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": true,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0516",
+    "domain": "Gastrointestinal",
+    "subcategory": "Barrett esophagus—surveillance",
+    "clinicalTask": "health_maintenance_prevention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 61-year-old man with chronic GERD has biopsy-confirmed nondysplastic Barrett esophagus in a 2-cm segment. What is the usual surveillance approach?",
+    "options": {
+      "A": "Annual esophagectomy",
+      "B": "Repeat endoscopy every 3 months",
+      "C": "No further endoscopy under any circumstances",
+      "D": "Endoscopic surveillance at a guideline-based interval, generally every 5 years for nondysplastic segments shorter than 3 cm"
+    },
+    "correctAnswer": "D",
+    "rationale": "ACG recommends surveillance every 5 years for nondysplastic Barrett esophagus shorter than 3 cm and every 3 years for segments 3 cm or longer, assuming a high-quality baseline examination.",
+    "distractorRationales": {
+      "A": "Esophagectomy is not indicated for nondysplastic Barrett esophagus because procedural harms outweigh benefit.",
+      "B": "Three-month endoscopy is not the routine surveillance interval for nondysplastic disease.",
+      "C": "Nondysplastic Barrett esophagus carries ongoing progression risk and is generally surveilled."
+    },
+    "clinicalPearl": "Dysplasia requires expert pathology confirmation and a different management pathway, often including endoscopic eradication therapy.",
+    "references": [
+      {
+        "organization": "ACG",
+        "publicationDate": "2022",
+        "title": "Diagnosis and Management of Barrett's Esophagus: Updated ACG Guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10259184/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0517",
+    "domain": "Musculoskeletal",
+    "subcategory": "Hand osteoarthritis—initial nonpharmacologic care",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "easy",
+    "stem": "A 67-year-old has chronic first carpometacarpal and distal interphalangeal joint pain with radiographic osteoarthritis, without inflammatory features. Which initial nonpharmacologic intervention is recommended?",
+    "options": {
+      "A": "Prolonged immobilization of all finger joints",
+      "B": "Hand exercises and joint-protection strategies; consider a first-CMC orthosis for thumb-base symptoms",
+      "C": "Routine systemic glucocorticoids",
+      "D": "Urgent surgical fusion of all symptomatic joints"
+    },
+    "correctAnswer": "B",
+    "rationale": "ACR/Arthritis Foundation guidance strongly recommends first-CMC orthoses for first-CMC OA and supports exercise and self-management interventions for hand OA.",
+    "distractorRationales": {
+      "A": "Long-term immobilization promotes stiffness and loss of function rather than improving chronic hand OA.",
+      "C": "Systemic glucocorticoids are not routine treatment for degenerative hand OA and carry substantial adverse effects.",
+      "D": "Surgery is reserved for selected refractory disease, not initial management."
+    },
+    "clinicalPearl": "Topical NSAIDs may be considered before oral NSAIDs when medication is needed, balancing site, efficacy, and patient risk.",
+    "references": [
+      {
+        "organization": "ACR/Arthritis Foundation",
+        "publicationDate": "2019",
+        "title": "Guideline for Management of Osteoarthritis of the Hand, Hip, and Knee",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10518852/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0518",
+    "domain": "Genitourinary",
+    "subcategory": "Overactive bladder—initial behavioral treatment",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 59-year-old woman has urinary urgency, frequency, and urge incontinence. Urinalysis is negative and postvoid residual is low. She prefers to begin without medication. What is an appropriate initial treatment?",
+    "options": {
+      "A": "Indwelling urinary catheter",
+      "B": "Prophylactic antibiotics for recurrent UTI despite no infection",
+      "C": "Bladder training, timed voiding, and pelvic-floor muscle therapy with lifestyle modification",
+      "D": "Immediate intradetrusor botulinum toxin without prior conservative treatment"
+    },
+    "correctAnswer": "C",
+    "rationale": "Behavioral therapies such as bladder training, timed voiding, and pelvic-floor muscle training are appropriate first-line options for overactive bladder and align with patient preference.",
+    "distractorRationales": {
+      "A": "A catheter increases infection and other complications and is not treatment for uncomplicated OAB.",
+      "B": "Antibiotics do not treat OAB in the absence of infection.",
+      "D": "Botulinum toxin is an invasive option generally considered after discussion of less invasive treatments and risks."
+    },
+    "clinicalPearl": "Review fluid/caffeine intake, constipation, medications, and symptoms of incomplete emptying; obtain urinalysis in the initial evaluation.",
+    "references": [
+      {
+        "organization": "AUA/SUFU",
+        "publicationDate": "2024",
+        "title": "Guideline on the Diagnosis and Treatment of Idiopathic Overactive Bladder",
+        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/idiopathic-overactive-bladder"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0519",
+    "domain": "Reproductive",
+    "subcategory": "Ectopic pregnancy—hemodynamic instability",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "hard",
+    "stem": "A 27-year-old with a positive pregnancy test presents with severe unilateral pelvic pain, syncope, hypotension, and peritoneal signs. Bedside ultrasound shows free intraperitoneal fluid and no intrauterine pregnancy. What is the immediate management?",
+    "options": {
+      "A": "Urgent resuscitation and operative management for presumed ruptured ectopic pregnancy",
+      "B": "Outpatient serial hCG measurements",
+      "C": "Methotrexate as the sole immediate treatment despite instability",
+      "D": "Wait 48 hours for repeat ultrasound before intervening"
+    },
+    "correctAnswer": "A",
+    "rationale": "Hemodynamic instability and hemoperitoneum in a pregnant patient with no identified intrauterine pregnancy strongly suggest ruptured ectopic pregnancy. Resuscitation and urgent surgical management are required.",
+    "distractorRationales": {
+      "B": "Outpatient surveillance is unsafe in a patient with shock and suspected intra-abdominal hemorrhage.",
+      "C": "Methotrexate is for carefully selected stable patients without rupture; it does not control active hemorrhage.",
+      "D": "Delaying intervention risks fatal exsanguination."
+    },
+    "clinicalPearl": "Establish IV access, type and crossmatch, begin blood-product resuscitation as indicated, and involve gynecologic surgery immediately.",
+    "references": [
+      {
+        "organization": "ACOG",
+        "publicationDate": "2018",
+        "title": "Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
+      }
+    ],
+    "pediatric": false,
+    "surgical": true,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0520",
+    "domain": "Psychiatry/Behavioral Health",
+    "subcategory": "Acute mania in bipolar I disorder—treatment setting",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 34-year-old with bipolar I disorder has 8 days of markedly decreased need for sleep, pressured speech, grandiosity, impulsive spending, and escalating agitation. He cannot maintain safety at home. What is the most appropriate next step?",
+    "options": {
+      "A": "Treat with antidepressant monotherapy",
+      "B": "Arrange urgent psychiatric evaluation and a higher level of care; initiate an evidence-based antimanic agent as clinically appropriate",
+      "C": "Recommend caffeine and sleep deprivation to restore energy",
+      "D": "Wait several weeks for spontaneous resolution"
+    },
+    "correctAnswer": "B",
+    "rationale": "A manic episode with impaired judgment and inability to maintain safety requires urgent psychiatric assessment and often hospitalization. Acute treatment generally uses a mood stabilizer and/or an evidence-based antipsychotic, selected for patient factors.",
+    "distractorRationales": {
+      "A": "Antidepressant monotherapy can worsen mania and is not appropriate treatment for acute bipolar I mania.",
+      "C": "Stimulants and sleep deprivation can exacerbate manic symptoms.",
+      "D": "Untreated mania creates substantial risk of injury, financial harm, and further destabilization."
+    },
+    "clinicalPearl": "Assess suicidality, psychosis, substance use, medical mimics, medication adherence, and immediate risk to self or others.",
+    "references": [
+      {
+        "organization": "CANMAT/ISBD",
+        "publicationDate": "2018; guideline update 2023",
+        "title": "Guidelines for the Management of Patients With Bipolar Disorder",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5947163/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
+]
