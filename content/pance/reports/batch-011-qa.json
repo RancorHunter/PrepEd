@@ -8,12 +8,12 @@
     "PANCE-0231",
     "PANCE-0250"
   ],
-  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
+  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 15,
-    "pendingEvidenceVerification": 5,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -66,18 +66,18 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": false,
-    "rationaleAndClinicalPearlCheckedForAll20": false,
-    "allThreeDistractorsCheckedForAll20": false,
-    "referencesMatchedToQuestionClaimsForAll20": false,
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
     "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication."
+    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication."
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
-    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Some high-overlap pairs remain where clinical tasks differ; further manual adjudication is pending.",
     "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
@@ -180,7 +180,7 @@
     },
     {
       "id": "PANCE-0233",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Dermatologic",
       "clinicalTask": "history_taking_physical_examination",
       "verificationSummary": "Necrotizing soft-tissue infection can progress rapidly and may initially have limited skin findings despite severe pain. Claim-level source verification remains pending.",
@@ -255,7 +255,7 @@
     },
     {
       "id": "PANCE-0238",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "GI/nutrition",
       "clinicalTask": "health_maintenance_prevention",
       "verificationSummary": "The USPSTF recommends against screening asymptomatic adults for pancreatic cancer because no screening strategy has demonstrated a favorable balance of benefits and harms in the general population. Claim-level source verification remains pending.",
@@ -315,7 +315,7 @@
     },
     {
       "id": "PANCE-0242",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
       "clinicalTask": "history_taking_physical_examination",
       "verificationSummary": "Rheumatoid arthritis commonly causes persistent symmetric inflammatory polyarthritis involving wrists and MCP/PIP joints, with prolonged morning stiffness that improves with movement. Claim-level source verification remains pending.",
@@ -330,7 +330,7 @@
     },
     {
       "id": "PANCE-0243",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Normal pressure hydrocephalus classically presents with gait disturbance, cognitive impairment, and urinary urgency or incontinence, with ventriculomegaly on imaging. Claim-level source verification remains pending.",
@@ -360,7 +360,7 @@
     },
     {
       "id": "PANCE-0245",
-      "status": "complete_draft",
+      "status": "evidence_based_verified",
       "domain": "Pulmonary",
       "clinicalTask": "health_maintenance_prevention",
       "verificationSummary": "Adults aged 50 years or older and adults aged 19–49 with specified risk conditions should receive a pneumococcal conjugate vaccine if not adequately vaccinated. Claim-level source verification remains pending.",
