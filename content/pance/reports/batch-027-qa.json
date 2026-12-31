@@ -5,42 +5,51 @@
     "PANCE-0560"
   ],
   "exam": 2,
-  "structural": {
-    "validJson": true,
-    "exactly20Questions": true,
-    "sequentialUniqueIds": true,
-    "fourPlausibleOptionsEach": true,
-    "oneKeyedAnswerEach": true,
-    "optionKeyMatchesCorrectAnswer": true,
-    "individualizedDistractorExplanations": 60,
-    "rationalePearlAndReferenceEach": true
+  "inventory": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "idsSequential": true
+  },
+  "blueprint": {
+    "domains": {
+      "Cardiovascular": 2,
+      "Dermatologic": 2,
+      "Eyes/Ears/Nose/Throat": 2,
+      "Hematologic": 2,
+      "Musculoskeletal": 2,
+      "Psychiatry/Behavioral": 2,
+      "Renal": 2,
+      "Reproductive": 4,
+      "Professional Practice": 2
+    },
+    "clinicalTasks": {
+      "history_taking_physical_examination": 7,
+      "most_likely_diagnosis": 7,
+      "foundational_scientific_concepts": 3,
+      "health_maintenance_prevention": 1,
+      "professional_practice": 2
+    }
   },
   "answerDistribution": {
-    "A": 4,
-    "B": 6,
-    "C": 5,
-    "D": 5
+    "A": 7,
+    "B": 8,
+    "C": 5
   },
   "overlays": {
     "pediatric": 0,
-    "surgical": 0,
-    "exam2CumulativeAfterBatch": {
-      "pediatric": 39,
-      "surgical": 28
-    },
-    "targets": {
-      "pediatric": "36–45/300",
-      "surgical": "24–30/300"
-    }
+    "surgical": 0
   },
-  "evidenceReview": "Author-level review of clinical applicability, keyed answer, rationale, each displayed distractor, clinical pearl, and topic-matched professional guidance. Not independently clinician-reviewed.",
+  "structural": {
+    "validJson": true,
+    "exactly20Questions": true,
+    "fourOptionsEach": true,
+    "validAnswerKeyEach": true,
+    "threeDistractorExplanationsEach": true,
+    "rationalePearlReferenceEach": true
+  },
+  "authoringStatus": "complete_draft",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared topics and clinical decisions against the reviewed recent batch inventory (Batches 023–026) and identified no direct repeat. Full-bank semantic duplicate screening remains outstanding.",
-  "limitations": "Some referenced guidance predates 2025; retain for stable recommendations but recheck currency and updates during final evidence audit.",
-  "correctiveAudit": {
-    "duplicateRemediation": [
-      "PANCE-0544 replaced repeated OSA diagnostic-testing decision with psoriasis examination item",
-      "PANCE-0553 replaced repeated knee-OA management decision with rotator-cuff examination item"
-    ]
-  }
+  "evidenceReview": "New items were authored against topic-matched professional guidance and reviewed for internal clinical coherence, keyed-answer consistency, and distractor fit. This is author-level review only; not independently clinician-reviewed.",
+  "duplicateReview": "Batch 027 contains distinct tested decisions across its 20 items. Full-bank semantic duplicate screening remains outstanding.",
+  "limitations": "References and recommendations require source-by-source currency verification. The cervical screening item explicitly uses the currently published 2018 USPSTF recommendation and flags that an update is in progress. No independent clinician review is claimed."
 }
