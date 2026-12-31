@@ -1,0 +1,714 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 5,
+  "batchSize": 20,
+  "questionIdRange": [
+    "PANCE-0111",
+    "PANCE-0130"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "PANCE-0111",
+      "domain": "Cardiovascular",
+      "subcategory": "Hypertrophic cardiomyopathy—three-generation family history",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 16-year-old is evaluated after a parent is diagnosed with hypertrophic cardiomyopathy (HCM). The adolescent is asymptomatic. Which additional history is most important during the initial cardiovascular risk assessment?",
+      "options": {
+        "A": "Family history of seasonal allergic rhinitis",
+        "B": "The parent's daily caffeine intake",
+        "C": "A three-generation family history emphasizing HCM, unexplained sudden death, and premature cardiac events",
+        "D": "Remote history of uncomplicated otitis media"
+      },
+      "correctAnswer": "C",
+      "rationale": "The 2026 multisociety HCM guideline recommends a comprehensive three-generation family history during initial assessment. HCM diagnoses and unexplained sudden deaths help identify familial disease and guide screening and cascade genetic testing.",
+      "distractorRationales": {
+        "A": "Allergic rhinitis is not relevant to inherited cardiomyopathy risk.",
+        "B": "Caffeine intake does not replace assessment of inherited HCM and sudden-death history.",
+        "D": "Remote uncomplicated otitis media has no meaningful relationship to HCM risk."
+      },
+      "clinicalPearl": "Ask about HCM and unexplained sudden death across three generations; first-degree relatives also need ECG and echocardiographic screening.",
+      "references": [
+        {
+          "organization": "AHA/ACC and partner societies",
+          "publicationDate": "2026",
+          "title": "2026 Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0112",
+      "domain": "Cardiovascular",
+      "subcategory": "Lipoprotein(a)—once-in-adulthood ASCVD risk assessment",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 44-year-old without known ASCVD asks whether additional lipid testing is useful. Lipoprotein(a) has never been measured. What does the 2026 multisociety dyslipidemia guideline recommend?",
+      "options": {
+        "A": "Measure lipoprotein(a) at least once in adulthood for ASCVD risk assessment",
+        "B": "Measure it only after myocardial infarction",
+        "C": "Measure it monthly to track dietary changes",
+        "D": "Do not measure it because it has no independent ASCVD association"
+      },
+      "correctAnswer": "A",
+      "rationale": "The 2026 AHA/ACC multisociety guideline recommends measuring Lp(a) in all adults at least once. Levels ≥125 nmol/L (50 mg/dL) are risk-enhancing and can support more intensive LDL-C lowering and risk-factor management.",
+      "distractorRationales": {
+        "B": "The recommendation applies to all adults, not only secondary prevention.",
+        "C": "Lp(a) is largely genetically determined and is not a monthly diet-response marker.",
+        "D": "Elevated Lp(a) is specifically recognized as an ASCVD risk-enhancing factor."
+      },
+      "clinicalPearl": "Measure Lp(a) at least once in adulthood; ≥125 nmol/L (50 mg/dL) is risk-enhancing.",
+      "references": [
+        {
+          "organization": "AHA/ACC and partner societies",
+          "publicationDate": "2026",
+          "title": "2026 Guideline on the Management of Dyslipidemia",
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0113",
+      "domain": "Dermatologic",
+      "subcategory": "Plaque psoriasis—topical treatment of limited extensor disease",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 36-year-old has several well-demarcated erythematous plaques with silvery scale on the elbows and knees, involving less than 3% of body surface area. There is no facial, genital, or intertriginous involvement. Which initial topical treatment is appropriate?",
+      "options": {
+        "A": "Topical mupirocin",
+        "B": "Oral prednisone for 2 weeks",
+        "C": "Topical antifungal monotherapy",
+        "D": "A topical corticosteroid of appropriate potency for extensor skin"
+      },
+      "correctAnswer": "D",
+      "rationale": "For limited plaque psoriasis on nonintertriginous skin, topical corticosteroids are a recommended initial treatment. Potency and duration depend on site and severity; steroid-sparing agents can be used for longer-term management.",
+      "distractorRationales": {
+        "A": "Mupirocin treats susceptible bacterial skin infections, not plaque psoriasis.",
+        "B": "Systemic corticosteroids are not routine psoriasis therapy and withdrawal may precipitate severe flares.",
+        "C": "Antifungals treat fungal infections, not classic plaque psoriasis."
+      },
+      "clinicalPearl": "Use an appropriately potent topical corticosteroid for limited extensor plaque psoriasis.",
+      "references": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "Current online guideline",
+          "title": "Psoriasis Clinical Guideline—Topical Therapies",
+          "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0114",
+      "domain": "Endocrine",
+      "subcategory": "Diabetic ketoacidosis—most specific ketone measurement",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "difficult",
+      "stem": "A 27-year-old with type 1 diabetes presents with nausea, abdominal pain, tachypnea, glucose 238 mg/dL, bicarbonate 14 mEq/L, and an elevated anion gap. Which laboratory measurement most directly confirms the ketonemia component of diabetic ketoacidosis?",
+      "options": {
+        "A": "Urine glucose",
+        "B": "Serum beta-hydroxybutyrate",
+        "C": "Serum lactate",
+        "D": "Urine specific gravity"
+      },
+      "correctAnswer": "B",
+      "rationale": "The 2024 international consensus favors direct blood beta-hydroxybutyrate measurement for DKA ketonemia; ≥3.0 mmol/L supports this criterion. Urine nitroprusside detects acetoacetate rather than beta-hydroxybutyrate and can underestimate early ketonemia.",
+      "distractorRationales": {
+        "A": "Glucosuria reflects filtered glucose but does not establish ketonemia.",
+        "C": "Lactate can cause metabolic acidosis but is not the ketone criterion for DKA.",
+        "D": "Specific gravity estimates urine concentration and does not quantify circulating ketones."
+      },
+      "clinicalPearl": "Use blood beta-hydroxybutyrate when available; DKA requires diabetes/hyperglycemia, ketonemia, and metabolic acidosis.",
+      "references": [
+        {
+          "organization": "ADA, EASD, JBDS, AACE, and DTS",
+          "publicationDate": "2024",
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0115",
+      "domain": "Endocrine",
+      "subcategory": "Primary adrenal insufficiency—confirmatory testing in a stable patient",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 41-year-old has chronic fatigue, weight loss, salt craving, orthostatic hypotension, hyponatremia, hyperkalemia, and hyperpigmentation. The patient is clinically stable and not in adrenal crisis. Which test confirms suspected primary adrenal insufficiency?",
+      "options": {
+        "A": "Oral glucose tolerance test",
+        "B": "Water deprivation test",
+        "C": "Standard-dose corticotropin (ACTH) stimulation test",
+        "D": "Overnight dexamethasone suppression test"
+      },
+      "correctAnswer": "C",
+      "rationale": "The Endocrine Society recommends corticotropin stimulation to confirm primary adrenal insufficiency when the patient's condition permits. In suspected adrenal crisis, IV hydrocortisone must be given immediately without waiting for test results.",
+      "distractorRationales": {
+        "A": "Glucose tolerance testing evaluates dysglycemia, not adrenal reserve.",
+        "B": "Water deprivation testing evaluates diabetes insipidus.",
+        "D": "Dexamethasone suppression evaluates hypercortisolism, not cortisol deficiency."
+      },
+      "clinicalPearl": "Use corticotropin stimulation in stable suspected primary adrenal insufficiency; never delay crisis treatment for testing.",
+      "references": [
+        {
+          "organization": "Endocrine Society",
+          "publicationDate": "2016",
+          "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: Clinical Practice Guideline",
+          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0116",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Acute angle-closure crisis—clinical recognition",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 68-year-old develops sudden severe unilateral eye pain, blurred vision with colored halos, headache, nausea, and vomiting. Examination shows conjunctival injection, corneal haze, a shallow anterior chamber, and a mid-dilated poorly reactive pupil. Intraocular pressure is markedly elevated. Which diagnosis is most likely?",
+      "options": {
+        "A": "Acute primary angle-closure crisis",
+        "B": "Viral conjunctivitis",
+        "C": "Uncomplicated anterior uveitis",
+        "D": "Central retinal artery occlusion"
+      },
+      "correctAnswer": "A",
+      "rationale": "Abrupt ocular pain, halos, nausea/vomiting, corneal edema, shallow chamber, mid-dilated pupil, and markedly elevated IOP are characteristic of acute angle-closure crisis. This is an ophthalmic emergency requiring immediate pressure reduction and urgent ophthalmology management; laser peripheral iridotomy or another definitive intervention follows when appropriate.",
+      "distractorRationales": {
+        "B": "Viral conjunctivitis causes irritation and discharge, not markedly elevated IOP and a mid-dilated pupil.",
+        "C": "Uveitis may cause pain and photophobia, but the shallow chamber and high IOP indicate angle closure.",
+        "D": "Central retinal artery occlusion causes sudden painless monocular vision loss, not this painful high-pressure presentation."
+      },
+      "clinicalPearl": "Acute angle closure is an emergency: rapidly lower IOP and arrange urgent ophthalmologic definitive treatment.",
+      "references": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "2025",
+          "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+          "url": "https://www.aao.org/education/preferred-practice-pattern/primary-angle-closure-disease-ppp"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0117",
+      "domain": "GI/nutrition",
+      "subcategory": "Overt upper gastrointestinal bleeding—timing of endoscopy",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 59-year-old is admitted with melena and coffee-ground emesis. After IV access, fluid resuscitation, assessment of comorbidities, and stabilization of vital signs, the patient remains under hospital observation for overt upper GI bleeding. When should upper endoscopy generally be performed?",
+      "options": {
+        "A": "Only if recurrent bleeding occurs after discharge",
+        "B": "Immediately before any resuscitation",
+        "C": "After 72 hours in all cases",
+        "D": "Within 24 hours of presentation, after initial hemodynamic resuscitation"
+      },
+      "correctAnswer": "D",
+      "rationale": "The 2021 ACG guideline suggests endoscopy within 24 hours of presentation for patients admitted or observed for overt UGIB. Initial resuscitation and attention to comorbidities should occur first; routine endoscopy within 6–12 hours has not improved outcomes for most patients compared with early endoscopy.",
+      "distractorRationales": {
+        "A": "Hospitalized overt UGIB requires inpatient evaluation; waiting for recurrence is unsafe.",
+        "B": "Endoscopy should not precede necessary stabilization and resuscitation.",
+        "C": "A routine 72-hour delay is inconsistent with guideline recommendations and can delay diagnosis and hemostasis."
+      },
+      "clinicalPearl": "Resuscitate first, then arrange upper endoscopy within 24 hours for hospitalized overt UGIB.",
+      "references": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2021",
+          "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0118",
+      "domain": "Genitourinary",
+      "subcategory": "Acute urinary retention—initial evaluation",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 74-year-old man presents with painful inability to urinate for 10 hours and a palpable suprapubic bladder. He has lower urinary tract symptoms but no recent pelvic trauma or urologic surgery. Which additional initial assessment is most appropriate while preparing to relieve the retention?",
+      "options": {
+        "A": "Order PSA as the only immediate assessment",
+        "B": "Review prescription and OTC medications, perform a focused abdominal and neurologic examination, and assess postvoid residual/bladder volume",
+        "C": "Perform vigorous prostatic massage",
+        "D": "Obtain screening colonoscopy before addressing urinary symptoms"
+      },
+      "correctAnswer": "B",
+      "rationale": "Initial evaluation includes a focused history, prescription/OTC/herbal medication review, physical examination with neurologic assessment, and postvoid residual or bladder-volume measurement. Anticholinergic and sympathomimetic medications may contribute. Prompt bladder decompression is initial management once urethral access and contraindications are assessed.",
+      "distractorRationales": {
+        "A": "PSA does not establish the immediate degree or cause of retention and is not an adequate sole assessment.",
+        "C": "Prostatic massage is not routine retention assessment and may be harmful if acute bacterial prostatitis is present.",
+        "D": "Colonoscopy does not evaluate acute urinary retention and would delay care."
+      },
+      "clinicalPearl": "Assess medication contributors, neurologic status, and bladder volume; acute retention generally requires prompt complete decompression.",
+      "references": [
+        {
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2018",
+          "title": "Urinary Retention in Adults: Evaluation and Initial Management",
+          "url": "https://www.aafp.org/afp/2018/1015/p496"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0119",
+      "domain": "Hematologic",
+      "subcategory": "Newly diagnosed immune thrombocytopenia—observation threshold",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "difficult",
+      "stem": "A 52-year-old is newly diagnosed with primary immune thrombocytopenia after other causes have been excluded. Platelet count is 42,000/µL. The patient has scattered petechiae but no mucosal bleeding, instability, anticoagulant use, or planned procedure. According to the 2026 ASH guideline, which initial approach is preferred?",
+      "options": {
+        "A": "Immediate splenectomy",
+        "B": "Routine platelet transfusion to normalize the count",
+        "C": "Observation with education and follow-up rather than corticosteroids",
+        "D": "Prednisone for at least 3 months"
+      },
+      "correctAnswer": "C",
+      "rationale": "The 2026 ASH guideline recommends against corticosteroids and favors observation in adults with newly diagnosed ITP, platelets ≥30 × 10⁹/L, and no or minor mucocutaneous bleeding. Older age, anticoagulants, comorbidities, or an upcoming procedure may change the decision.",
+      "distractorRationales": {
+        "A": "Splenectomy is not initial treatment for a newly diagnosed stable patient with this platelet count.",
+        "B": "Platelet transfusion is generally reserved for life-threatening bleeding or urgent procedures, not routine normalization.",
+        "D": "Prolonged corticosteroid therapy increases toxicity and is specifically discouraged."
+      },
+      "clinicalPearl": "For newly diagnosed adult ITP with platelets ≥30 × 10⁹/L and only minor bleeding, observation is generally preferred.",
+      "references": [
+        {
+          "organization": "American Society of Hematology",
+          "publicationDate": "2026",
+          "title": "ASH Guidelines for Immune Thrombocytopenia: Initial and Second-Line Therapy for Adults",
+          "url": "https://ashpublications.org/bloodadvances/article/10/20/7076/570274/American-Society-of-Hematology-2026-guidelines-for"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0120",
+      "domain": "Infectious diseases",
+      "subcategory": "Invasive meningococcal disease—chemoprophylaxis for close contacts",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 21-year-old shared a dormitory room and had repeated direct exposure to oral secretions of a roommate just diagnosed with invasive meningococcal disease. The exposed student is asymptomatic and vaccinated. What is appropriate?",
+      "options": {
+        "A": "Provide prompt antimicrobial chemoprophylaxis because the student is a close contact, regardless of vaccination status",
+        "B": "No action because vaccination eliminates prophylaxis need",
+        "C": "Give prophylaxis only if fever develops",
+        "D": "Give a vaccine booster instead of antimicrobial prophylaxis"
+      },
+      "correctAnswer": "A",
+      "rationale": "CDC recommends antimicrobial chemoprophylaxis for close contacts of invasive meningococcal disease regardless of vaccination status. Close contacts include household members and people directly exposed to oral secretions. Recommended agents include rifampin, ceftriaxone, or ciprofloxacin when appropriate to age, pregnancy status, and local resistance guidance.",
+      "distractorRationales": {
+        "B": "Vaccination does not remove the recommendation after a qualifying close exposure.",
+        "C": "Prophylaxis is intended to prevent disease and should not wait for symptoms.",
+        "D": "Vaccination is not a substitute for indicated antimicrobial chemoprophylaxis."
+      },
+      "clinicalPearl": "Give chemoprophylaxis promptly to qualifying close contacts, even when vaccinated.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "Current online guidance",
+          "title": "Manual for the Surveillance of Vaccine-Preventable Diseases: Meningococcal Disease",
+          "url": "https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-8-meningococcal-disease.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0121",
+      "domain": "Infectious diseases",
+      "subcategory": "Latent syphilis of unknown duration—recommended regimen",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 39-year-old has reactive treponemal and nontreponemal tests but no symptoms of primary, secondary, or tertiary syphilis. There is no documented negative test or exposure within the preceding year, and no evidence of neurosyphilis. Which regimen is recommended for latent syphilis of unknown duration?",
+      "options": {
+        "A": "One oral dose of azithromycin",
+        "B": "A single IM dose of ceftriaxone",
+        "C": "Benzathine penicillin G 2.4 million units IM once",
+        "D": "Benzathine penicillin G 2.4 million units IM weekly for 3 doses"
+      },
+      "correctAnswer": "D",
+      "rationale": "CDC recommends benzathine penicillin G 2.4 million units IM weekly for three weeks (7.2 million units total) for late latent syphilis or unknown duration. A single dose is the recommended regimen for early latent disease, not unknown-duration infection.",
+      "distractorRationales": {
+        "A": "Azithromycin is not a recommended latent-syphilis regimen because of resistance and treatment failure concerns.",
+        "B": "A single ceftriaxone dose is not the CDC-recommended regimen for latent syphilis of unknown duration.",
+        "C": "One benzathine penicillin dose is the regimen for early latent syphilis; unknown duration requires three weekly doses."
+      },
+      "clinicalPearl": "Treat latent syphilis of unknown duration with benzathine penicillin G 2.4 million units IM weekly for 3 weeks.",
+      "references": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2021; current online guideline",
+          "title": "STI Treatment Guidelines: Latent Syphilis",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/latent-syphilis.htm"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0122",
+      "domain": "Musculoskeletal",
+      "subcategory": "Low back pain—red-flag history for malignancy",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 63-year-old reports 3 weeks of new low back pain without weakness, sensory loss, fever, trauma, or bowel or bladder symptoms. Which additional historical finding most strongly increases concern for spinal malignancy and changes the imaging decision?",
+      "options": {
+        "A": "Pain began after gardening and improves with rest",
+        "B": "A prior history of breast cancer",
+        "C": "Mild paraspinal tenderness after prolonged sitting",
+        "D": "Pain improves with walking and stretching"
+      },
+      "correctAnswer": "B",
+      "rationale": "A prior history of cancer is a major red flag for spinal malignancy in a patient with new back pain and warrants further diagnostic evaluation. In uncomplicated acute low back pain without red flags or prior management, routine initial imaging is usually not appropriate.",
+      "distractorRationales": {
+        "A": "A mechanical trigger and improvement with rest are more consistent with uncomplicated mechanical back pain.",
+        "C": "Mild paraspinal tenderness after sitting is common in mechanical pain and is not a specific malignancy red flag.",
+        "D": "Improvement with movement is compatible with mechanical pain and does not independently suggest malignancy."
+      },
+      "clinicalPearl": "Ask about prior cancer in new back pain; malignancy history changes the imaging threshold.",
+      "references": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "Current online criteria",
+          "title": "ACR Appropriateness Criteria: Low Back Pain",
+          "url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=141"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0123",
+      "domain": "Musculoskeletal",
+      "subcategory": "Pediatric acute hematogenous osteomyelitis—abscess source control",
+      "clinicalTask": "clinical_intervention",
+      "population": "Pediatric",
+      "difficulty": "difficult",
+      "stem": "A 9-year-old is hospitalized with acute hematogenous osteomyelitis of the femur. The child is stable and receiving appropriate IV antibiotics. MRI demonstrates a 2.6-cm subperiosteal abscess. According to the PIDS/IDSA guideline, which management should be recommended?",
+      "options": {
+        "A": "Stop antibiotics and observe without follow-up",
+        "B": "Use oral analgesics alone because the child is stable",
+        "C": "Consult orthopedics for debridement/drainage of the infected bone and substantial abscess while continuing antimicrobial therapy",
+        "D": "Delay source-control evaluation until the abscess exceeds 5 cm"
+      },
+      "correctAnswer": "C",
+      "rationale": "The 2021 PIDS/IDSA pediatric osteomyelitis guideline suggests debridement rather than medical therapy alone for a clinically stable child with a substantial abscess >2 cm. Sepsis or rapidly progressive infection warrants prompt debridement more strongly. Antimicrobial therapy remains necessary.",
+      "distractorRationales": {
+        "A": "Osteomyelitis requires antimicrobial therapy and monitoring; stopping treatment risks progression.",
+        "B": "Analgesia alone neither treats bone infection nor provides source control.",
+        "D": "The guideline's suggested threshold is >2 cm, not 5 cm; waiting risks inadequate source control."
+      },
+      "clinicalPearl": "In pediatric hematogenous osteomyelitis, a substantial abscess >2 cm supports debridement.",
+      "references": [
+        {
+          "organization": "Pediatric Infectious Diseases Society and Infectious Diseases Society of America",
+          "publicationDate": "2021",
+          "title": "Guideline on Diagnosis and Management of Acute Hematogenous Osteomyelitis in Pediatrics",
+          "url": "https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/"
+        }
+      ],
+      "pediatric": true,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0124",
+      "domain": "Neurologic",
+      "subcategory": "Bell palsy—clinical recognition of peripheral facial nerve palsy",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 46-year-old awakens with new left facial weakness that developed over several hours. The patient cannot wrinkle the left forehead, close the left eye tightly, or raise the left corner of the mouth. Limb strength, speech, sensation, coordination, and gait are normal. There are no ear vesicles or other focal neurologic findings. Which diagnosis is most likely?",
+      "options": {
+        "A": "Bell palsy",
+        "B": "Left hemispheric ischemic stroke",
+        "C": "Trigeminal neuralgia",
+        "D": "Myasthenia gravis"
+      },
+      "correctAnswer": "A",
+      "rationale": "Acute unilateral weakness involving upper and lower face, without other neurologic deficits or an alternative cause, is characteristic of peripheral facial nerve palsy (Bell palsy). A central hemispheric lesion classically spares forehead movement, although atypical findings require urgent stroke evaluation.",
+      "distractorRationales": {
+        "B": "A hemispheric stroke more often causes lower facial weakness with relative forehead sparing and may include other cortical findings.",
+        "C": "Trigeminal neuralgia causes brief severe facial pain, not persistent weakness of facial expression.",
+        "D": "Myasthenia causes fluctuating fatigable weakness, not a sudden fixed unilateral peripheral facial palsy."
+      },
+      "clinicalPearl": "Peripheral facial palsy affects the forehead and lower face on the same side; other focal deficits require urgent evaluation.",
+      "references": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2013",
+          "title": "Clinical Practice Guideline: Bell's Palsy",
+          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813505967"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0125",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Panic disorder—diagnostic criteria",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 29-year-old has experienced several abrupt episodes of intense fear with palpitations, sweating, trembling, chest tightness, and fear of dying. The episodes are unexpected. For 6 weeks, the patient has persistently worried about another attack and stopped using public transportation. Medical and substance-related causes have been excluded. Which diagnosis is most likely?",
+      "options": {
+        "A": "Generalized anxiety disorder",
+        "B": "Social anxiety disorder",
+        "C": "Adjustment disorder with anxiety",
+        "D": "Panic disorder"
+      },
+      "correctAnswer": "D",
+      "rationale": "Panic disorder involves recurrent unexpected panic attacks followed by at least one month of persistent concern about further attacks or their consequences and/or maladaptive behavioral change. The sustained worry and avoidance meet the post-attack criterion.",
+      "distractorRationales": {
+        "A": "GAD involves excessive worry across multiple life domains for at least 6 months, not recurrent unexpected panic attacks as the defining pattern.",
+        "B": "Social anxiety centers on fear of scrutiny or negative evaluation; these attacks are unexpected and not limited to social settings.",
+        "C": "Adjustment disorder requires symptoms linked to an identifiable stressor and does not best explain recurrent unexpected panic attacks with anticipatory concern."
+      },
+      "clinicalPearl": "Recurrent unexpected panic attacks plus ≥1 month of persistent concern or maladaptive behavior support panic disorder.",
+      "references": [
+        {
+          "organization": "National Institute for Health and Care Excellence",
+          "publicationDate": "2011; current online guideline",
+          "title": "Generalised Anxiety Disorder and Panic Disorder in Adults (CG113)",
+          "url": "https://www.nice.org.uk/guidance/cg113"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0126",
+      "domain": "Pulmonary",
+      "subcategory": "Adult bronchiectasis—airway-clearance management",
+      "clinicalTask": "clinical_intervention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 57-year-old with CT-confirmed non-cystic-fibrosis bronchiectasis has daily sputum production and recurrent infective exacerbations. The patient is clinically stable and has not been taught airway-clearance techniques. Which long-term intervention is recommended?",
+      "options": {
+        "A": "Routine long-term oral prednisone",
+        "B": "Teach individualized airway-clearance techniques, ideally with respiratory physiotherapy instruction",
+        "C": "Avoid airway clearance because it increases mucus retention",
+        "D": "Prescribe recombinant DNase as routine first-line therapy"
+      },
+      "correctAnswer": "B",
+      "rationale": "The 2025 ERS guideline strongly recommends that adults with bronchiectasis be taught airway-clearance techniques. A respiratory physiotherapist should individualize instruction when available. Mucoactive treatments may be considered if airway clearance fails; recombinant DNase is not recommended.",
+      "distractorRationales": {
+        "A": "Chronic systemic corticosteroids are not routine bronchiectasis therapy and carry substantial adverse effects.",
+        "C": "Airway clearance helps mobilize secretions and is a cornerstone of management.",
+        "D": "The 2025 ERS guideline suggests not offering recombinant DNase to adults with bronchiectasis."
+      },
+      "clinicalPearl": "Teach personalized airway-clearance techniques to adults with bronchiectasis; no single technique is proven superior.",
+      "references": [
+        {
+          "organization": "European Respiratory Society",
+          "publicationDate": "2025",
+          "title": "Clinical Practice Guideline for the Management of Adult Bronchiectasis",
+          "url": "https://publications.ersnet.org/content/erj/66/6/2501126.full"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0127",
+      "domain": "Pulmonary",
+      "subcategory": "Moderate-to-severe asthma exacerbation in an adolescent—systemic corticosteroid course",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 15-year-old with asthma presents with worsening wheeze and dyspnea. Repeated inhaled bronchodilator treatment is required, and the exacerbation is moderate. There is no anaphylaxis or inability to take oral medication. Which systemic corticosteroid regimen is consistent with GINA 2026 guidance for an adolescent?",
+      "options": {
+        "A": "No systemic corticosteroid in any moderate exacerbation",
+        "B": "A single intramuscular dose of long-acting corticosteroid is always preferred",
+        "C": "Oral prednisone/prednisolone 40–50 mg daily for 5–7 days",
+        "D": "Oral prednisone 1 mg/kg/day for 30 days"
+      },
+      "correctAnswer": "C",
+      "rationale": "GINA 2026 recommends prompt systemic corticosteroids for moderate or severe exacerbations. For adolescents, the usual oral prednisone/prednisolone course is 40–50 mg daily for 5–7 days; oral administration is preferred when feasible.",
+      "distractorRationales": {
+        "A": "Systemic corticosteroids should be given for moderate or severe exacerbations when indicated, particularly when repeated bronchodilator treatment is required.",
+        "B": "Oral corticosteroids are preferred when the patient can take them; IM treatment is not routinely superior.",
+        "D": "A 30-day course is unnecessarily prolonged and increases adverse effects; recommended courses are short."
+      },
+      "clinicalPearl": "For adolescents with moderate/severe exacerbation, use oral prednisone/prednisolone 40–50 mg daily for 5–7 days.",
+      "references": [
+        {
+          "organization": "Global Initiative for Asthma",
+          "publicationDate": "2026",
+          "title": "GINA 2026 Strategy Report—Management of Exacerbations",
+          "url": "https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0128",
+      "domain": "Renal",
+      "subcategory": "CKD and SGLT2 inhibition—tubuloglomerular feedback mechanism",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "difficult",
+      "stem": "A 62-year-old with CKD and urine albumin-to-creatinine ratio 420 mg/g begins an SGLT2 inhibitor. A small early, reversible eGFR decrease occurs without volume depletion or another sign of AKI. Which physiologic mechanism best explains the renoprotective effect?",
+      "options": {
+        "A": "Increased sodium delivery to the macula densa restores tubuloglomerular feedback and reduces intraglomerular pressure",
+        "B": "Direct stimulation of renin causes sustained efferent arteriolar constriction",
+        "C": "Increased glomerular filtration pressure prevents albuminuria",
+        "D": "Complete inhibition of renal glucose filtration increases intraglomerular pressure"
+      },
+      "correctAnswer": "A",
+      "rationale": "SGLT2 inhibition reduces proximal tubular glucose and sodium reabsorption, increasing sodium delivery to the macula densa. Restored tubuloglomerular feedback reduces intraglomerular pressure and hyperfiltration, producing a small early eGFR dip that is usually reversible. KDIGO recommends SGLT2 inhibitors for CKD with eGFR ≥20 and urine ACR ≥200 mg/g, or heart failure regardless of albuminuria.",
+      "distractorRationales": {
+        "B": "SGLT2 inhibitors do not protect the kidney by stimulating renin and sustained efferent vasoconstriction.",
+        "C": "The intended hemodynamic effect is to reduce, not increase, intraglomerular pressure.",
+        "D": "SGLT2 inhibitors reduce proximal tubular glucose reabsorption; they do not inhibit glomerular glucose filtration."
+      },
+      "clinicalPearl": "SGLT2 inhibitors restore tubuloglomerular feedback and lower intraglomerular pressure; a modest early eGFR dip is usually expected.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+          "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0129",
+      "domain": "Reproductive",
+      "subcategory": "Cervical cancer screening—average-risk patient aged 21–29 years",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 25-year-old patient with a cervix is asymptomatic, immunocompetent, and at average risk for cervical cancer. There is no history of high-grade cervical lesions or cervical cancer. Under the 2026 ACOG screening guidance, which approach is recommended?",
+      "options": {
+        "A": "Annual HPV testing",
+        "B": "No screening until age 30",
+        "C": "Primary HPV testing every 5 years beginning at age 25",
+        "D": "Cervical cytology (Pap test) every 3 years"
+      },
+      "correctAnswer": "D",
+      "rationale": "The 2026 ACOG average-risk guidance recommends cervical cytology every 3 years for patients aged 21–29. For ages 30–65, clinician-collected primary high-risk HPV testing every 5 years is preferred when available.",
+      "distractorRationales": {
+        "A": "Annual HPV testing is not the recommended routine interval for average-risk patients aged 21–29.",
+        "B": "Screening begins at age 21 for average-risk patients, not age 30.",
+        "C": "The 2026 guidance places primary HPV testing at 5-year intervals in the 30–65 age group, not as the routine approach for a 25-year-old."
+      },
+      "clinicalPearl": "For average-risk patients aged 21–29, use cervical cytology every 3 years under the 2026 ACOG guidance.",
+      "references": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2026",
+          "title": "Screening for Cervical Cancer—ACOG Guideline Summary",
+          "url": "https://www.guidelinecentral.com/guideline/5213580"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0130",
+      "domain": "Professional practice",
+      "subcategory": "Limited English proficiency—qualified medical interpreter",
+      "clinicalTask": "professional_practice",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient with limited English proficiency is being asked to consent to a nonemergency procedure. The patient's adult son offers to interpret, but the patient has not requested that arrangement. What should the clinical team do?",
+      "options": {
+        "A": "Proceed in English and ask the patient to sign",
+        "B": "Offer a qualified interpreter at no cost, ensuring accurate and confidential communication",
+        "C": "Require the son to interpret because he is family",
+        "D": "Use a minor child because interpretation is informal"
+      },
+      "correctAnswer": "B",
+      "rationale": "HHS Section 1557 language-access requirements call for meaningful access and an offer of a qualified interpreter when oral interpretation is required. Assistance must be accurate, timely, free, and protect privacy and independent decision-making. A covered entity must not require the patient to provide an interpreter or rely on an unqualified adult except in narrow emergencies.",
+      "distractorRationales": {
+        "A": "Proceeding without effective language assistance undermines informed consent and meaningful access.",
+        "C": "A family member may not be required to interpret; an unqualified adult should not replace a qualified interpreter for a nonemergency consent discussion.",
+        "D": "Use of minor children as interpreters is prohibited except as a temporary emergency measure when no qualified interpreter is immediately available."
+      },
+      "clinicalPearl": "Offer a qualified interpreter free of charge for important clinical discussions; do not require family members or children to interpret.",
+      "references": [
+        {
+          "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+          "publicationDate": "2024",
+          "title": "Language Access Provisions of the Final Rule Implementing Section 1557",
+          "url": "https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}

@@ -1,0 +1,492 @@
+{
+  "batch": 5,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-005.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0111",
+    "PANCE-0130"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 3,
+    "surgical": 2,
+    "byDomain": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 1,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 1
+    },
+    "byTask": {
+      "history_taking_physical_examination": 3,
+      "health_maintenance_prevention": 2,
+      "pharmaceutical_therapeutics": 4,
+      "diagnostic_laboratory_studies": 2,
+      "most_likely_diagnosis": 3,
+      "clinical_intervention": 4,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 1
+    },
+    "answerPositions": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    }
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0110"
+  },
+  "semanticDuplicateScreen": {
+    "method": "Compared each item with all 110 prior questions by topic, clinical presentation, tested decision, task, answer logic, and distractor structure; screened within batch.",
+    "result": "No duplicate or substantially similar item identified.",
+    "crossBatchComparedAgainst": 110,
+    "relatedButDistinct": [
+      [
+        "PANCE-0117",
+        "PANCE-0097",
+        "UGIB endoscopy timing versus endoscopic variceal ligation for confirmed esophageal varices."
+      ],
+      [
+        "PANCE-0118",
+        "PANCE-0059",
+        "Acute retention evaluation versus chronic LUTS/BPH recognition."
+      ],
+      [
+        "PANCE-0119",
+        "PANCE-0060",
+        "Treatment threshold in confirmed ITP versus initial diagnostic evaluation of thrombocytopenia."
+      ],
+      [
+        "PANCE-0120",
+        "PANCE-0025",
+        "Prophylaxis for exposed contacts versus acute management of suspected meningococcal disease."
+      ],
+      [
+        "PANCE-0121",
+        "PANCE-0061",
+        "Latent syphilis treatment versus prenatal syphilis screening."
+      ],
+      [
+        "PANCE-0127",
+        "PANCE-0065",
+        "Acute adolescent asthma exacerbation versus pediatric chronic controller selection."
+      ],
+      [
+        "PANCE-0128",
+        "PANCE-0052",
+        "SGLT2 mechanism versus RAAS blockade for albuminuric diabetic CKD."
+      ]
+    ]
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Dermatologic": 1,
+      "Endocrine": 2,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 1,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 1,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 3,
+      "health_maintenance_prevention": 2,
+      "pharmaceutical_therapeutics": 4,
+      "diagnostic_laboratory_studies": 2,
+      "most_likely_diagnosis": 3,
+      "clinical_intervention": 4,
+      "foundational_scientific_concepts": 1,
+      "professional_practice": 1
+    },
+    "pediatric": 3,
+    "surgical": 2,
+    "exam1RemainingDomainAllocation": {
+      "Cardiovascular": 20,
+      "Dermatologic": 5,
+      "Endocrine": 12,
+      "Eyes, Ears, Nose, and Throat": 13,
+      "GI/nutrition": 12,
+      "Genitourinary": 6,
+      "Hematologic": 10,
+      "Infectious diseases": 9,
+      "Musculoskeletal": 14,
+      "Neurologic": 12,
+      "Psychiatry/behavioral": 13,
+      "Pulmonary": 14,
+      "Renal": 6,
+      "Reproductive": 11,
+      "Professional practice": 13
+    },
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 35,
+      "diagnostic_laboratory_studies": 12,
+      "most_likely_diagnosis": 30,
+      "health_maintenance_prevention": 23,
+      "clinical_intervention": 17,
+      "pharmaceutical_therapeutics": 23,
+      "foundational_scientific_concepts": 17,
+      "professional_practice": 13
+    },
+    "exam1CumulativePediatric": 17,
+    "exam1RemainingPediatricRange": [
+      19,
+      28
+    ],
+    "exam1CumulativeSurgical": 15,
+    "exam1RemainingSurgicalRange": [
+      9,
+      15
+    ],
+    "exam1RemainingQuestionCount": 170
+  },
+  "items": [
+    {
+      "id": "PANCE-0111",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "2026 HCM guideline: obtain a three-generation family history for HCM and unexplained sudden death.",
+      "sources": [
+        {
+          "organization": "AHA/ACC and partner societies",
+          "publicationDate": "2026",
+          "title": "2026 Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0112",
+      "status": "evidence_based_verified",
+      "domain": "Cardiovascular",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "2026 dyslipidemia guideline: measure Lp(a) in all adults at least once for ASCVD risk assessment.",
+      "sources": [
+        {
+          "organization": "AHA/ACC and partner societies",
+          "publicationDate": "2026",
+          "title": "2026 Guideline on the Management of Dyslipidemia",
+          "url": "https://professional.heart.org/en/science-news/2026-guideline-on-the-management-of-dyslipidemia"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0113",
+      "status": "evidence_based_verified",
+      "domain": "Dermatologic",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "AAD guidance supports topical corticosteroids for limited plaque psoriasis on nonintertriginous skin.",
+      "sources": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "Current online guideline",
+          "title": "Psoriasis Clinical Guideline—Topical Therapies",
+          "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0114",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "2024 hyperglycemic-crises consensus: beta-hydroxybutyrate ≥3.0 mmol/L supports the ketonemia criterion for DKA.",
+      "sources": [
+        {
+          "organization": "ADA, EASD, JBDS, AACE, and DTS",
+          "publicationDate": "2024",
+          "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+          "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0115",
+      "status": "evidence_based_verified",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "verificationSummary": "Endocrine Society recommends corticotropin stimulation to confirm primary adrenal insufficiency when stable.",
+      "sources": [
+        {
+          "organization": "Endocrine Society",
+          "publicationDate": "2016",
+          "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: Clinical Practice Guideline",
+          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0116",
+      "status": "evidence_based_verified",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "AAO 2025 Preferred Practice Pattern identifies the acute angle-closure clinical pattern and need for emergency IOP reduction.",
+      "sources": [
+        {
+          "organization": "American Academy of Ophthalmology",
+          "publicationDate": "2025",
+          "title": "Primary Angle-Closure Disease Preferred Practice Pattern",
+          "url": "https://www.aao.org/education/preferred-practice-pattern/primary-angle-closure-disease-ppp"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0117",
+      "status": "evidence_based_verified",
+      "domain": "GI/nutrition",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "ACG 2021 UGIB guideline suggests endoscopy within 24 hours after initial resuscitation.",
+      "sources": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2021",
+          "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33929377/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0118",
+      "status": "evidence_based_verified",
+      "domain": "Genitourinary",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "AAFP urinary retention review: medication history, focused neurologic exam, and PVR/bladder volume are part of initial evaluation.",
+      "sources": [
+        {
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2018",
+          "title": "Urinary Retention in Adults: Evaluation and Initial Management",
+          "url": "https://www.aafp.org/afp/2018/1015/p496"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0119",
+      "status": "evidence_based_verified",
+      "domain": "Hematologic",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "ASH 2026 recommends observation in adults with new ITP, platelets ≥30 × 10⁹/L, and absent/minor mucocutaneous bleeding.",
+      "sources": [
+        {
+          "organization": "American Society of Hematology",
+          "publicationDate": "2026",
+          "title": "ASH Guidelines for Immune Thrombocytopenia: Initial and Second-Line Therapy for Adults",
+          "url": "https://ashpublications.org/bloodadvances/article/10/20/7076/570274/American-Society-of-Hematology-2026-guidelines-for"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0120",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "CDC recommends prompt chemoprophylaxis for close contacts of invasive meningococcal disease regardless of vaccination.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "Current online guidance",
+          "title": "Manual for the Surveillance of Vaccine-Preventable Diseases: Meningococcal Disease",
+          "url": "https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-8-meningococcal-disease.html"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0121",
+      "status": "evidence_based_verified",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "CDC recommends three weekly benzathine penicillin G doses for latent syphilis of unknown duration.",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2021; current online guideline",
+          "title": "STI Treatment Guidelines: Latent Syphilis",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/latent-syphilis.htm"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0122",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "history_taking_physical_examination",
+      "verificationSummary": "ACR low-back-pain criteria: prior malignancy is a red flag that changes imaging appropriateness.",
+      "sources": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "Current online criteria",
+          "title": "ACR Appropriateness Criteria: Low Back Pain",
+          "url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=141"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0123",
+      "status": "evidence_based_verified",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "PIDS/IDSA suggests debridement for pediatric osteomyelitis with substantial abscess >2 cm.",
+      "sources": [
+        {
+          "organization": "Pediatric Infectious Diseases Society and Infectious Diseases Society of America",
+          "publicationDate": "2021",
+          "title": "Guideline on Diagnosis and Management of Acute Hematogenous Osteomyelitis in Pediatrics",
+          "url": "https://www.idsociety.org/practice-guideline/bone-and-joint-infections---osteomyelitis/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0124",
+      "status": "evidence_based_verified",
+      "domain": "Neurologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "AAO-HNSF guideline supports clinical recognition of acute peripheral facial palsy; atypical findings need further evaluation.",
+      "sources": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2013",
+          "title": "Clinical Practice Guideline: Bell's Palsy",
+          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813505967"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0125",
+      "status": "evidence_based_verified",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "most_likely_diagnosis",
+      "verificationSummary": "NICE CG113: recurrent unexpected panic attacks plus ≥1 month concern or maladaptive behavior support panic disorder.",
+      "sources": [
+        {
+          "organization": "National Institute for Health and Care Excellence",
+          "publicationDate": "2011; current online guideline",
+          "title": "Generalised Anxiety Disorder and Panic Disorder in Adults (CG113)",
+          "url": "https://www.nice.org.uk/guidance/cg113"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0126",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "ERS 2025 guideline strongly recommends individualized airway-clearance techniques for adult bronchiectasis.",
+      "sources": [
+        {
+          "organization": "European Respiratory Society",
+          "publicationDate": "2025",
+          "title": "Clinical Practice Guideline for the Management of Adult Bronchiectasis",
+          "url": "https://publications.ersnet.org/content/erj/66/6/2501126.full"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0127",
+      "status": "evidence_based_verified",
+      "domain": "Pulmonary",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "verificationSummary": "GINA 2026 recommends short-course oral systemic corticosteroids for moderate/severe adolescent asthma exacerbations.",
+      "sources": [
+        {
+          "organization": "Global Initiative for Asthma",
+          "publicationDate": "2026",
+          "title": "GINA 2026 Strategy Report—Management of Exacerbations",
+          "url": "https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0128",
+      "status": "evidence_based_verified",
+      "domain": "Renal",
+      "clinicalTask": "foundational_scientific_concepts",
+      "verificationSummary": "KDIGO 2024: SGLT2 inhibition restores tubuloglomerular feedback and reduces intraglomerular pressure.",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+          "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0129",
+      "status": "evidence_based_verified",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "verificationSummary": "ACOG 2026: average-risk patients aged 21–29 receive cervical cytology every 3 years.",
+      "sources": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2026",
+          "title": "Screening for Cervical Cancer—ACOG Guideline Summary",
+          "url": "https://www.guidelinecentral.com/guideline/5213580"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0130",
+      "status": "evidence_based_verified",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "verificationSummary": "HHS Section 1557: offer a qualified interpreter free of charge; language assistance must be accurate, timely, and confidential.",
+      "sources": [
+        {
+          "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+          "publicationDate": "2024",
+          "title": "Language Access Provisions of the Final Rule Implementing Section 1557",
+          "url": "https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf"
+        }
+      ]
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}
