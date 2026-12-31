@@ -270,7 +270,7 @@
     "clinicalTask": "pharmaceutical_therapeutics",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 58-year-old has no history of cardiovascular disease but has hypertension, dyslipidemia, and an estimated 10-year ASCVD risk of 12%. Which preventive medication is recommended after discussion of benefits and harms?",
+    "stem": "A 58-year-old has no known atherosclerotic cardiovascular disease, an LDL cholesterol of 110 mg/dL, treated hypertension, and a 10-year PREVENT-ASCVD risk of 12%. Which preventive medication strategy is recommended after clinician-patient discussion?",
     "options": {
       "A": "Low- to moderate-dose aspirin for every patient",
       "B": "High-intensity anticoagulation",
@@ -278,19 +278,25 @@
       "D": "Daily fibrinolytic therapy"
     },
     "correctAnswer": "C",
-    "rationale": "For adults aged 40–75 years with at least one cardiovascular risk factor and an estimated 10-year CVD risk of at least 10%, USPSTF recommends initiating a statin for primary prevention after clinician-patient discussion.",
+    "rationale": "The 2026 ACC/AHA primary prevention guideline uses PREVENT-ASCVD rather than the older pooled-cohort equation. A 10-year PREVENT-ASCVD risk of 12% is high risk (at least 10%); initiate lipid-lowering therapy, generally a statin, after discussing expected benefit, adverse effects, and patient preferences.",
     "distractorRationales": {
       "A": "Routine aspirin for primary prevention is not recommended for everyone because bleeding harms can outweigh benefits; decisions are individualized in selected patients.",
       "B": "Anticoagulation is not indicated for primary ASCVD prevention in the absence of another indication such as atrial fibrillation or venous thromboembolism.",
       "D": "Fibrinolytics are emergency treatments for selected acute thrombotic events, not chronic preventive medications."
     },
-    "clinicalPearl": "A statin recommendation should accompany lifestyle counseling and assessment of overall risk, medication interactions, and patient preferences.",
+    "clinicalPearl": "Use the 2026 PREVENT-ASCVD equations for contemporary primary-prevention risk estimation; a 10-year risk of at least 10% is high risk and supports lipid-lowering therapy.",
     "references": [
       {
-        "organization": "USPSTF",
-        "publicationDate": "2022",
-        "title": "Statin Use for the Primary Prevention of Cardiovascular Disease in Adults",
-        "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/statin-use-in-adults-preventive-medication"
+        "organization": "ACC/AHA",
+        "publicationDate": "2026",
+        "title": "2026 Guideline on the Management of Dyslipidemia / Primary Prevention of ASCVD",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.08.038"
+      },
+      {
+        "organization": "American Heart Association",
+        "publicationDate": "2026",
+        "title": "PREVENT Cardiovascular Risk Calculator",
+        "url": "https://professional.heart.org/en/guidelines-and-statements/prevent-calculator"
       }
     ],
     "pediatric": false,
