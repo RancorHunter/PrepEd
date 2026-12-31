@@ -60,6 +60,10 @@ All 70 existing items were compared against Batch 003 by clinical presentation, 
 
 The sources were checked for topic fit and currency, prioritizing current professional-society guidance. Some items rely on established guidance with older publication dates (including NHLBI sickle-cell guidance and ACOG adolescent torsion guidance); their actual publication dates are shown. The ACOG gestational-diabetes source points to the relevant practice-bulletin topic; its original publication date is retained rather than implying a newly issued guideline. This is not an independent clinician review.
 
+## Exam 1 allocation after Batch 003
+
+Cumulative inventory is 90/300. Remaining medical-content allocation: {"Cardiovascular":24,"Dermatologic":7,"Endocrine":15,"Eyes, Ears, Nose, and Throat":15,"GI/nutrition":15,"Genitourinary":8,"Hematologic":12,"Infectious diseases":13,"Musculoskeletal":17,"Neurologic":14,"Psychiatry/behavioral":15,"Pulmonary":17,"Renal":9,"Reproductive":14,"Professional practice":15} (210 total). Remaining task allocation: {"history_taking_physical_examination":41,"diagnostic_laboratory_studies":18,"most_likely_diagnosis":35,"health_maintenance_prevention":26,"clinical_intervention":25,"pharmaceutical_therapeutics":31,"foundational_scientific_concepts":19,"professional_practice":15} (210 total). Pediatric overlays: 11/90 completed; 25–34 additional pediatric questions are required to finish Exam 1 within the 12–15% target. Surgical overlays: 11/90 completed; 13–19 additional surgical questions are required to finish within the 8–10% target.
+
 ## Final disposition
 
 **Batch 003 is evidence-verified: 20/20.** Each item has a sequential permanent ID, four answer options, one keyed answer, a complete rationale, three individualized distractor rationales, a clinical pearl, topic-matched references, NCCPA domain/task classifications, and pediatric/surgical overlay flags.
