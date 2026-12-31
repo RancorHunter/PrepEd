@@ -186,3 +186,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Mandatory reporting of suspected child abuse | Written | PANCE-0718 |
 | Number needed to treat | Written | PANCE-0719 |
 | Rh(D) alloimmunization prevention | Written | PANCE-0720 |
+
+
+## Written in Exam 3 Batch 036
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Sudden sensorineural hearing loss | Written | PANCE-0721 |
+| Cholesteatoma | Written | PANCE-0722 |
+| Peritonsillar abscess | Written | PANCE-0723 |
+| Acute pancreatitis—severity and initial management | Written | PANCE-0724 |
+| Barrett esophagus with dysplasia | Written | PANCE-0725 |
+| Acute cholangitis | Written | PANCE-0726 |
+| Myasthenic crisis | Written | PANCE-0727 |
+| Normal-pressure hydrocephalus | Written | PANCE-0728 |
+| Minimal change disease in a child | Written | PANCE-0729 |
+| Hyperkalemia with ECG changes | Written | PANCE-0730 |
+| Polycythemia vera | Written | PANCE-0731 |
+| Sickle cell acute chest syndrome | Written | PANCE-0732 |
+| Hypertrophic cardiomyopathy—exertional syncope | Written | PANCE-0733 |
+| Acute rheumatic fever | Written | PANCE-0734 |
+| Obstructive sleep apnea—diagnosis | Written | PANCE-0735 |
+| Primary hyperparathyroidism | Written | PANCE-0736 |
+| Hidradenitis suppurativa | Written | PANCE-0737 |
+| Obsessive-compulsive disorder | Written | PANCE-0738 |
+| Cauda equina syndrome—urgent decompression | Written | PANCE-0739 |
+| Informed consent and teach-back | Written | PANCE-0740 |
