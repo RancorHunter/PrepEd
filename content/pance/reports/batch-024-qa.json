@@ -11,39 +11,48 @@
     "fourOptionsEach": true,
     "oneKeyedAnswerEach": true,
     "distractorExplanations": 60,
-    "rationalePearlReferenceEach": true
+    "rationalePearlReferenceEach": true,
+    "optionKeyMatchesCorrectAnswer": true
   },
   "answerDistribution": {
-    "A": 5,
-    "B": 5,
-    "C": 5,
-    "D": 5
+    "A": 12,
+    "B": 8,
+    "C": 0,
+    "D": 0
+  },
+  "domainDistribution": {
+    "Cardiovascular": 2,
+    "Eyes/Ears/Nose/Throat": 1,
+    "Genitourinary": 2,
+    "Hematologic": 1,
+    "Infectious Diseases": 3,
+    "Musculoskeletal": 2,
+    "Neurologic": 1,
+    "Psychiatry/Behavioral": 2,
+    "Pulmonary": 2,
+    "Renal": 1,
+    "Reproductive": 3
+  },
+  "clinicalTaskDistribution": {
+    "foundational_scientific_concepts": 2,
+    "health_maintenance_prevention": 2,
+    "history_taking_physical_examination": 8,
+    "most_likely_diagnosis": 8
   },
   "overlays": {
-    "pediatric": 4,
+    "pediatric": 3,
     "surgical": 0,
     "exam2CumulativeAfterBatch": {
-      "pediatric": 34,
-      "surgical": 27
+      "pediatric": 40,
+      "surgical": 29
     },
     "targets": {
       "pediatric": "36–45/300",
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level review against cited professional guidance, including date and clinical applicability. Not independently clinician-reviewed.",
+  "evidenceReview": "Author-level review of each new vignette, keyed answer, rationale, distractor explanation, clinical pearl, and topic-matched reference. Source-by-source claim verification and independent clinician review remain outstanding.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Topic and clinical-decision comparison against reviewed recent inventory; no direct duplicate identified. No full-bank semantic duplicate scan.",
-  "correctiveAudit": {
-    "duplicateRemediation": [
-      "PANCE-0492 replaced repeated cholecystitis decision with myasthenia gravis diagnosis item"
-    ]
-  },
-  "referenceCurrencyUpdates": [
-    {
-      "id": "PANCE-0490",
-      "change": "Replaced GINA 2025 citation with the official GINA 2026 Strategy Report.",
-      "status": "reference updated; Track 1 recommendation and exact regimen still require item-level verification."
-    }
-  ]
+  "duplicateReview": "Replacement topics were compared against known repeated-decision clusters and recent inventory. A full-bank semantic duplicate scan remains outstanding.",
+  "replacement": "All 20 items in Batch 024 were substantively replaced while preserving IDs PANCE-0481–PANCE-0500 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, and health-maintenance decisions while removing seven infectious-disease items and older pharmacotherapy-heavy content."
 }
