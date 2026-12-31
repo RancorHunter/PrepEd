@@ -1,0 +1,714 @@
+{
+  "schemaVersion": "1.0.0",
+  "batchNumber": 3,
+  "batchSize": 20,
+  "questionIdRange": [
+    "PANCE-0071",
+    "PANCE-0090"
+  ],
+  "blueprintBasis": "NCCPA PANCE Content Blueprint effective January 2025",
+  "status": "evidence_based_verified",
+  "questions": [
+    {
+      "id": "PANCE-0071",
+      "domain": "Cardiovascular",
+      "subcategory": "Hypertrophic cardiomyopathy—risk-focused history and examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 19-year-old athlete has a systolic murmur. Which additional history finding most strongly raises concern for hypertrophic cardiomyopathy?",
+      "options": {
+        "A": "A first-degree relative died suddenly and unexpectedly at age 32",
+        "B": "A parent has uncomplicated hypertension diagnosed at age 60",
+        "C": "The patient had one episode of otitis media in childhood",
+        "D": "A grandparent developed osteoarthritis in later life"
+      },
+      "correctAnswer": "A",
+      "rationale": "A first-degree relative with premature sudden cardiac death is an important inherited-risk clue. Initial HCM assessment includes detailed cardiac and three-generation family history, physical examination, ECG, and echocardiography.",
+      "distractorRationales": {
+        "B": "Late-onset essential hypertension is common and is not the same inherited-risk signal.",
+        "C": "Remote otitis media has no meaningful association with inherited cardiomyopathy.",
+        "D": "Osteoarthritis in an older relative does not suggest familial HCM."
+      },
+      "clinicalPearl": "Ask about HCM, unexplained syncope, and premature sudden death across generations.",
+      "references": [
+        {
+          "organization": "AHA/ACC",
+          "publicationDate": "2024",
+          "title": "Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.014"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0072",
+      "domain": "Cardiovascular",
+      "subcategory": "Suspected infective endocarditis—initial microbiologic evaluation",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A stable 56-year-old with a prosthetic valve has fever and a new regurgitant murmur. He has not received antibiotics. What should be obtained before the first antimicrobial dose whenever feasible?",
+      "options": {
+        "B": "Obtain multiple sets of peripheral blood cultures",
+        "A": "Obtain a single blood culture after antibiotics",
+        "C": "Order a treadmill stress test",
+        "D": "Begin antibiotics and defer cultures until fever persists"
+      },
+      "correctAnswer": "B",
+      "rationale": "In a stable patient with suspected infective endocarditis, obtain multiple blood-culture sets before antimicrobial therapy to maximize microbiologic yield and guide targeted treatment. Echocardiography is first-line imaging but does not replace cultures.",
+      "distractorRationales": {
+        "A": "A single culture after antibiotics reduces yield and may miss bacteremia.",
+        "C": "Exercise stress testing has no role in initial suspected endocarditis and may be unsafe.",
+        "D": "Antibiotics before cultures can sterilize blood; do not delay treatment only when unstable."
+      },
+      "clinicalPearl": "Collect blood cultures before antibiotics in stable suspected endocarditis; never delay life-saving treatment in instability.",
+      "references": [
+        {
+          "organization": "American Heart Association",
+          "publicationDate": "2025",
+          "title": "Infective Endocarditis: Diagnosis, Antibiotic Therapy, and Management",
+          "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001466"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0073",
+      "domain": "Dermatologic",
+      "subcategory": "Cutaneous melanoma—clinical recognition",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 47-year-old reports a pigmented lesion that enlarged over 6 months. It is asymmetric, has an irregular border, several shades of brown and black, and differs from the patient's other nevi. Which diagnosis is most concerning?",
+      "options": {
+        "C": "Malignant melanoma",
+        "A": "Seborrheic keratosis",
+        "B": "Common acquired melanocytic nevus",
+        "D": "Basal cell carcinoma"
+      },
+      "correctAnswer": "C",
+      "rationale": "Evolution, asymmetry, border irregularity, color variation, and an outlier lesion are concerning for melanoma. A changing atypical pigmented lesion requires prompt dermatologic assessment and diagnostic biopsy.",
+      "distractorRationales": {
+        "A": "Seborrheic keratoses are often waxy or stuck-on and do not typically present as an evolving atypical melanocytic lesion.",
+        "B": "A common nevus is usually relatively symmetric and stable.",
+        "D": "Pigmented basal cell carcinoma may be dark but often has pearly/translucent features and does not best explain this melanocytic pattern."
+      },
+      "clinicalPearl": "The ugly-duckling lesion and evolution over time are important melanoma warning signs.",
+      "references": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "2024",
+          "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
+          "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0074",
+      "domain": "Endocrine",
+      "subcategory": "Thyroid storm—sequence of pharmacologic treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 34-year-old with Graves disease has fever, agitation, vomiting, atrial fibrillation, and heart failure. Thyroid storm is diagnosed. Which medication sequence is correct when giving a thionamide and inorganic iodine?",
+      "options": {
+        "D": "Give thionamide first, then iodine at least 1 hour later",
+        "A": "Give iodine first, then thionamide several hours later",
+        "B": "Give levothyroxine followed by iodine",
+        "C": "Give radioactive iodine immediately"
+      },
+      "correctAnswer": "D",
+      "rationale": "A thionamide (PTU or methimazole) is given before inorganic iodine. Giving iodine first can provide substrate for new thyroid hormone synthesis. Additional therapy includes beta blockade, glucocorticoids, supportive care, and treatment of the precipitant.",
+      "distractorRationales": {
+        "A": "Iodine before a thionamide can worsen hormone synthesis by supplying substrate.",
+        "B": "Thyroid hormone replacement is contraindicated in thyrotoxicosis.",
+        "C": "Radioactive iodine is not an acute treatment; its effect is delayed."
+      },
+      "clinicalPearl": "In thyroid storm, block new hormone synthesis with a thionamide before blocking release with iodine.",
+      "references": [
+        {
+          "organization": "Endotext",
+          "publicationDate": "2025",
+          "title": "Thyroid Storm",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK278927/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0075",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "subcategory": "Pediatric epiglottitis—immediate airway safety",
+      "clinicalTask": "clinical_intervention",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 4-year-old has high fever, drooling, muffled voice, inspiratory stridor, and sits leaning forward. The child is frightened but breathing spontaneously. What is the safest immediate approach?",
+      "options": {
+        "A": "Keep child calm/upright and summon experienced airway team",
+        "B": "Use tongue depressor to inspect posterior pharynx",
+        "C": "Lay child supine and obtain routine throat swab",
+        "D": "Discharge with oral antihistamine"
+      },
+      "correctAnswer": "A",
+      "rationale": "This presentation suggests acute epiglottitis with impending upper-airway obstruction. Avoid agitation and unmonitored oropharyngeal examination; maintain the position of comfort and arrange controlled airway management, with antibiotics after airway stabilization.",
+      "distractorRationales": {
+        "B": "A forced pharyngeal examination can precipitate complete airway obstruction.",
+        "C": "Supine positioning and routine throat swabbing increase distress and risk compromise.",
+        "D": "Drooling, toxicity, fever, and stridor are red flags for a life-threatening airway infection, not allergic rhinitis."
+      },
+      "clinicalPearl": "In suspected pediatric epiglottitis, do not agitate the child or force a throat examination; prioritize a controlled airway.",
+      "references": [
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2026",
+          "title": "Airways Obstruction: Pediatric Care Quick Reference",
+          "url": "https://publications.aap.org/pediatriccare/article-lookup/doi/10.1542/aap.ppcqr.396244"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0076",
+      "domain": "GI/nutrition",
+      "subcategory": "Crohn disease—recognition of characteristic pattern",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 26-year-old has chronic diarrhea, weight loss, right-lower-quadrant pain, and recurrent perianal fistulas. Ileocolonoscopy shows patchy ulceration separated by normal mucosa. Which diagnosis best fits?",
+      "options": {
+        "D": "Crohn disease",
+        "A": "Ulcerative colitis",
+        "B": "Irritable bowel syndrome",
+        "C": "Celiac disease"
+      },
+      "correctAnswer": "D",
+      "rationale": "Crohn disease can affect any GI segment and is characterized by segmental inflammation, transmural disease, and complications such as strictures and fistulas. Clinical, endoscopic, histologic, and imaging findings are considered together.",
+      "distractorRationales": {
+        "A": "Ulcerative colitis typically causes continuous mucosal inflammation beginning in the rectum and does not characteristically cause transmural fistulas.",
+        "B": "IBS does not cause visible ulceration, inflammatory weight loss, or fistulas.",
+        "C": "Celiac disease causes gluten-sensitive enteropathy, not skip lesions and perianal fistulizing disease."
+      },
+      "clinicalPearl": "Perianal fistulas and discontinuous transmural inflammation strongly favor Crohn disease.",
+      "references": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2025",
+          "title": "ACG Guideline Highlights: Management of Crohn’s Disease in Adults",
+          "url": "https://gi.org/wp-content/uploads/2018/04/ACG_CrohnsHighight2025.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0077",
+      "domain": "GI/nutrition",
+      "subcategory": "Acute calculous cholecystitis—initial inpatient treatment",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 42-year-old has fever, persistent RUQ pain, positive Murphy sign, leukocytosis, and ultrasound evidence of gallstones with gallbladder-wall thickening. Which initial medication approach is appropriate while arranging definitive surgical evaluation?",
+      "options": {
+        "B": "IV fluids, analgesia, and empiric IV antibiotics when infection suspected",
+        "A": "High-dose oral corticosteroid monotherapy",
+        "C": "Ursodeoxycholic acid as sole acute treatment",
+        "D": "Withhold analgesia until surgery"
+      },
+      "correctAnswer": "B",
+      "rationale": "Acute cholecystitis requires supportive care including IV fluids and analgesia; empiric antibiotics are appropriate when infection is suspected, selected by severity and local resistance. Early surgical consultation is needed because cholecystectomy is definitive for most suitable patients.",
+      "distractorRationales": {
+        "A": "Corticosteroid monotherapy does not treat the obstructive/infectious process.",
+        "C": "Ursodeoxycholic acid is not rapid acute treatment and does not replace supportive or definitive management.",
+        "D": "Pain control and resuscitation are immediate care and should not be withheld pending surgery."
+      },
+      "clinicalPearl": "Acute cholecystitis requires supportive care and timely surgical assessment; use antibiotics when infection is suspected.",
+      "references": [
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "2022",
+          "title": "ACR Appropriateness Criteria: Right Upper Quadrant Pain",
+          "url": "https://acsearch.acr.org/docs/69474/Narrative"
+        }
+      ],
+      "pediatric": false,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0078",
+      "domain": "Genitourinary",
+      "subcategory": "Acute epididymitis—history and physical examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 25-year-old sexually active man has gradually increasing unilateral scrotal pain over 2 days with dysuria and urethral discharge. Examination shows posterior epididymal tenderness and swelling. Which diagnosis is most likely, while urgent exclusion of torsion remains essential?",
+      "options": {
+        "C": "Acute epididymitis",
+        "A": "Testicular torsion",
+        "B": "Indirect inguinal hernia",
+        "D": "Hydrocele"
+      },
+      "correctAnswer": "C",
+      "rationale": "Gradual unilateral scrotal pain with epididymal tenderness and urethritis symptoms supports epididymitis. Torsion remains urgent to consider, especially with abrupt severe pain, a high-riding testis, or absent cremasteric reflex.",
+      "distractorRationales": {
+        "A": "Torsion more often presents with abrupt severe pain and is a time-critical emergency; the gradual inflammatory pattern favors epididymitis.",
+        "B": "Hernia may cause groin/scrotal swelling but does not explain focal epididymal tenderness with urethritis.",
+        "D": "Hydrocele typically causes painless fluid-related enlargement rather than acute inflammatory tenderness."
+      },
+      "clinicalPearl": "Do not miss torsion in acute scrotal pain; gradual inflammatory symptoms support epididymitis.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2021; current online guidance",
+          "title": "STI Treatment Guidelines: Epididymitis",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0079",
+      "domain": "Hematologic",
+      "subcategory": "Sickle cell disease—hydroxyurea in a child with recurrent pain",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "An 11-year-old with HbSS has had four vaso-occlusive pain episodes requiring acute-care visits in the past year. Which disease-modifying medication should be offered to reduce recurrent pain events?",
+      "options": {
+        "D": "Hydroxyurea",
+        "A": "Daily iron regardless of iron studies",
+        "B": "Chronic prophylactic warfarin",
+        "C": "Long-term oral prednisone"
+      },
+      "correctAnswer": "D",
+      "rationale": "Hydroxyurea is disease-modifying therapy for children and adults with sickle cell anemia. It increases fetal hemoglobin and reduces painful crises and other complications; monitor blood counts and adherence.",
+      "distractorRationales": {
+        "A": "Iron is prescribed for documented deficiency, not routinely, and does not prevent sickling events.",
+        "B": "Warfarin does not prevent vaso-occlusive crises and adds bleeding risk without another indication.",
+        "C": "Chronic systemic steroids are not preventive therapy for sickle-cell pain and cause significant adverse effects."
+      },
+      "clinicalPearl": "Hydroxyurea increases HbF and reduces vaso-occlusive events in sickle cell anemia.",
+      "references": [
+        {
+          "organization": "National Heart, Lung, and Blood Institute",
+          "publicationDate": "2014",
+          "title": "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report",
+          "url": "https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0080",
+      "domain": "Infectious diseases",
+      "subcategory": "Early localized Lyme disease—clinical recognition",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 38-year-old from an endemic region presents in July with a gradually expanding 11-cm erythematous lesion at a tick-bite site. It is not notably painful or pruritic; fatigue and myalgias are present. Which interpretation is best?",
+      "options": {
+        "A": "Erythema migrans; diagnose clinically",
+        "B": "Require positive acute Lyme IgM before treatment",
+        "C": "Rash excludes Lyme because larger than 5 cm",
+        "D": "Localized herpes zoster"
+      },
+      "correctAnswer": "A",
+      "rationale": "An expanding erythema migrans lesion with plausible exposure in an endemic area is sufficient for a clinical diagnosis of early localized Lyme disease. Early serology can be falsely negative, so treatment should not wait for acute antibody testing.",
+      "distractorRationales": {
+        "B": "Early serology may be falsely negative during the first weeks; classic erythema migrans is diagnosed clinically.",
+        "C": "An expanding lesion larger than 5 cm is characteristic, not exclusionary.",
+        "D": "Zoster typically causes grouped dermatomal vesicles with neuropathic pain, not a solitary expanding patch."
+      },
+      "clinicalPearl": "Treat a typical erythema migrans rash in an exposed patient without waiting for early serology.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2026-03-27",
+          "title": "Clinical Treatment of Erythema Migrans Rash",
+          "url": "https://www.cdc.gov/lyme/hcp/clinical-care/erythema-migrans-rash.html"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0081",
+      "domain": "Infectious diseases",
+      "subcategory": "Nonoccupational HIV postexposure prophylaxis—timing and duration",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient presents 30 hours after condomless receptive anal intercourse with a partner known to have HIV whose viral suppression status is unknown. The patient has no known HIV infection. What is recommended?",
+      "options": {
+        "B": "Start indicated nPEP promptly for 28 days",
+        "A": "Wait 2 weeks for HIV test before deciding",
+        "C": "Start prophylaxis only if acute HIV symptoms develop",
+        "D": "Give a single antiretroviral dose"
+      },
+      "correctAnswer": "B",
+      "rationale": "For substantial-risk exposure within 72 hours, initiate nPEP as soon as possible, ideally within 24 hours, without delaying the first dose for pending laboratory results. The recommended course is 28 days, with baseline assessment and follow-up testing.",
+      "distractorRationales": {
+        "A": "Waiting for a later test misses the time-sensitive prevention window; baseline testing should not delay the first dose.",
+        "C": "Symptoms are not required; nPEP is intended to prevent infection before symptoms.",
+        "D": "A single dose is inadequate; CDC recommends a complete 28-day regimen."
+      },
+      "clinicalPearl": "HIV nPEP is time-sensitive: start promptly, no later than 72 hours after a qualifying exposure, and complete 28 days.",
+      "references": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2025",
+          "title": "Antiretroviral Postexposure Prophylaxis: 2025 Recommendations",
+          "url": "https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0082",
+      "domain": "Musculoskeletal",
+      "subcategory": "Rotator cuff tear—focused physical examination",
+      "clinicalTask": "history_taking_physical_examination",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 59-year-old has shoulder pain and difficulty lifting objects overhead after a fall. Passive range of motion is nearly full, but active abduction is weak and painful. Which examination strategy best improves diagnostic accuracy for a rotator cuff tear?",
+      "options": {
+        "C": "Combine empty-can, external-rotation resistance, and lag tests",
+        "A": "Use abdominal reflex as sole test",
+        "B": "Assess only passive range of motion",
+        "D": "Diagnose tear from AC-joint tenderness alone"
+      },
+      "correctAnswer": "C",
+      "rationale": "A combination of targeted clinical tests improves diagnostic accuracy compared with a single maneuver. Empty-can/full-can, external-rotation resistance, and lag signs assess different cuff components; imaging is selected when needed to clarify diagnosis or guide management.",
+      "distractorRationales": {
+        "A": "The abdominal reflex does not evaluate rotator cuff function.",
+        "B": "Passive motion may identify stiffness but does not adequately assess active cuff strength or tendon integrity.",
+        "D": "AC-joint tenderness may indicate a separate disorder and cannot establish a cuff tear."
+      },
+      "clinicalPearl": "Combine several shoulder examination maneuvers; no single test reliably rules out every rotator cuff tear.",
+      "references": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2025",
+          "title": "Management of Rotator Cuff Injuries: Clinical Practice Guideline",
+          "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/rotator-cuff/rotator-cuff-2025/rotator-cuff-cpg.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0083",
+      "domain": "Neurologic",
+      "subcategory": "Myasthenia gravis—initial antibody testing",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 31-year-old has fluctuating ptosis and diplopia that worsen late in the day and improve after rest. Pupils are normal and sensation is intact. Which initial serologic test best supports the suspected diagnosis?",
+      "options": {
+        "B": "Serum acetylcholine-receptor antibodies",
+        "A": "Serum antinuclear antibody",
+        "C": "Anti-double-stranded DNA antibodies",
+        "D": "Creatine kinase as confirmatory test"
+      },
+      "correctAnswer": "B",
+      "rationale": "Acetylcholine-receptor antibody testing is a key initial serologic test for suspected myasthenia gravis. If negative despite a convincing presentation, additional antibodies (such as MuSK) and electrodiagnostic studies may be considered.",
+      "distractorRationales": {
+        "A": "ANA is nonspecific and does not establish myasthenia gravis.",
+        "C": "Anti-dsDNA supports lupus evaluation, not fatigable neuromuscular-junction weakness.",
+        "D": "CK may help evaluate myopathy but is not the confirmatory MG serology."
+      },
+      "clinicalPearl": "Fluctuating fatigable ocular or bulbar weakness with preserved sensation suggests a neuromuscular-junction disorder; start with AChR antibodies.",
+      "references": [
+        {
+          "organization": "Myasthenia Gravis Foundation of America",
+          "publicationDate": "2025",
+          "title": "Diagnosing Myasthenia Gravis",
+          "url": "https://myasthenia.org/understanding-mg/diagnosing-mg/"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0084",
+      "domain": "Psychiatry/behavioral",
+      "subcategory": "Posttraumatic stress disorder—duration and symptom clusters",
+      "clinicalTask": "most_likely_diagnosis",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 29-year-old witnessed a violent assault 10 weeks ago. Since then, the patient has intrusive memories, avoids reminders, has persistent negative mood and beliefs, and is hypervigilant with sleep disturbance and impaired work function. Which diagnosis best fits?",
+      "options": {
+        "D": "Posttraumatic stress disorder",
+        "A": "Acute stress disorder",
+        "B": "Adjustment disorder",
+        "C": "Panic disorder"
+      },
+      "correctAnswer": "D",
+      "rationale": "PTSD involves trauma-related intrusion, avoidance, negative cognition/mood, and arousal symptoms lasting more than 1 month and causing significant distress or impairment. The duration and clusters support PTSD.",
+      "distractorRationales": {
+        "A": "Acute stress disorder is limited to 3 days through 1 month after trauma.",
+        "B": "Adjustment disorder lacks the specific trauma-related symptom clusters described when full PTSD criteria are met.",
+        "C": "Panic disorder involves recurrent unexpected panic attacks, not this complete trauma-linked pattern."
+      },
+      "clinicalPearl": "PTSD requires a qualifying trauma, characteristic symptom clusters, impairment, and duration longer than 1 month.",
+      "references": [
+        {
+          "organization": "U.S. Department of Veterans Affairs",
+          "publicationDate": "2026",
+          "title": "Clinician-Administered PTSD Scale for DSM-5",
+          "url": "https://www.ptsd.va.gov/professional/assessment/adult-int/caps.asp"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0085",
+      "domain": "Pulmonary",
+      "subcategory": "COPD—spirometric diagnostic criterion",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 66-year-old with chronic cough and a 40-pack-year smoking history undergoes post-bronchodilator spirometry. Which result confirms persistent airflow obstruction consistent with COPD?",
+      "options": {
+        "C": "FEV1/FVC below 0.70",
+        "A": "FEV1/FVC 0.84",
+        "B": "FEV1/FVC 0.79",
+        "D": "FEV1/FVC 0.92"
+      },
+      "correctAnswer": "C",
+      "rationale": "GOLD requires post-bronchodilator FEV1/FVC below 0.70 to establish COPD in the appropriate clinical context. Symptoms and exposure prompt testing, but spirometry confirms persistent airflow obstruction.",
+      "distractorRationales": {
+        "A": "0.84 is above the GOLD diagnostic threshold.",
+        "B": "0.79 is above the fixed 0.70 threshold and does not confirm COPD.",
+        "D": "0.92 is clearly above the obstruction threshold."
+      },
+      "clinicalPearl": "COPD requires compatible clinical context plus post-bronchodilator FEV1/FVC below 0.70.",
+      "references": [
+        {
+          "organization": "GOLD",
+          "publicationDate": "2027",
+          "title": "GOLD 2027 Pocket Guide",
+          "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.0-15Nov2026_WMV.pdf"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0086",
+      "domain": "Renal",
+      "subcategory": "IgA nephropathy—timing of gross hematuria",
+      "clinicalTask": "foundational_scientific_concepts",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 12-year-old develops cola-colored urine on the same day as a sore throat and upper respiratory infection. There is mild proteinuria without edema or severe hypertension. Which pattern best explains this timing?",
+      "options": {
+        "A": "IgA nephropathy with synpharyngitic hematuria",
+        "B": "Poststreptococcal GN beginning same day as pharyngitis",
+        "C": "Minimal change disease causing isolated hematuria",
+        "D": "Renal papillary necrosis"
+      },
+      "correctAnswer": "A",
+      "rationale": "IgA nephropathy may cause visible hematuria during or within a day or two of an upper respiratory infection ('synpharyngitic' hematuria). Poststreptococcal GN more typically follows a latent interval.",
+      "distractorRationales": {
+        "B": "Poststreptococcal GN usually follows pharyngitis after a latent period of roughly 1–3 weeks.",
+        "C": "Minimal change disease classically presents with nephrotic-range proteinuria and edema, not isolated synpharyngitic hematuria.",
+        "D": "Papillary necrosis is associated with ischemic/toxic risks and does not explain infection-linked timing."
+      },
+      "clinicalPearl": "Hematuria concurrent with an upper respiratory infection suggests IgA nephropathy; delayed nephritic presentation suggests postinfectious GN.",
+      "references": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2025",
+          "title": "Clinical Practice Guideline for IgA Nephropathy and IgA Vasculitis",
+          "url": "https://kdigo.org/guidelines/igA-nephropathy/"
+        }
+      ],
+      "pediatric": true,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0087",
+      "domain": "Reproductive",
+      "subcategory": "Adolescent ovarian torsion—ovarian-preserving surgery",
+      "clinicalTask": "clinical_intervention",
+      "population": "Pediatric",
+      "difficulty": "moderate",
+      "stem": "A 15-year-old has sudden intermittent unilateral lower-abdominal pain with nausea and vomiting. Ultrasound shows an enlarged ovary, but arterial Doppler flow is detected. Clinical suspicion for torsion remains high. What is the best next step?",
+      "options": {
+        "D": "Urgent laparoscopy and detorsion with ovarian preservation",
+        "A": "Discharge because Doppler flow excludes torsion",
+        "B": "Observe 48 hours and repeat ultrasound",
+        "C": "Start oral contraceptives and routine follow-up"
+      },
+      "correctAnswer": "D",
+      "rationale": "Adnexal torsion is a surgical diagnosis. No clinical or imaging finding, including preserved Doppler flow, reliably excludes torsion. Timely laparoscopy and detorsion with preservation of the adnexa are recommended when possible.",
+      "distractorRationales": {
+        "A": "Doppler flow does not exclude torsion because dual blood supply or intermittent/incomplete torsion may preserve detectable flow.",
+        "B": "Delay risks ischemic injury and loss of ovarian function.",
+        "C": "Hormonal therapy does not correct torsion and routine follow-up is unsafe."
+      },
+      "clinicalPearl": "In suspected adolescent ovarian torsion, normal Doppler flow does not rule it out; urgent laparoscopy with detorsion is preferred.",
+      "references": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2019",
+          "title": "Adnexal Torsion in Adolescents: Committee Opinion No. 783",
+          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+        }
+      ],
+      "pediatric": true,
+      "surgical": true,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0088",
+      "domain": "Reproductive",
+      "subcategory": "Gestational diabetes—routine screening window",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 27-year-old with an uncomplicated singleton pregnancy has no known pregestational diabetes. At what gestational age should routine screening for gestational diabetes generally occur?",
+      "options": {
+        "B": "Screen at 24–28 weeks",
+        "A": "Screen at first visit for every patient",
+        "C": "Screen only after 36 weeks",
+        "D": "Screen only during labor"
+      },
+      "correctAnswer": "B",
+      "rationale": "For pregnant patients without known diabetes, routine screening generally occurs at 24–28 weeks. Earlier testing may be appropriate to identify previously unrecognized diabetes in selected at-risk patients but does not replace routine screening when indicated.",
+      "distractorRationales": {
+        "A": "Early testing is appropriate for selected patients at risk but is not the universal routine screening window.",
+        "C": "Screening after 36 weeks is too late for timely antenatal management.",
+        "D": "Intrapartum testing is not appropriate antenatal screening."
+      },
+      "clinicalPearl": "Routine gestational diabetes screening is performed at 24–28 weeks for patients not already diagnosed with diabetes.",
+      "references": [
+        {
+          "organization": "ACOG",
+          "publicationDate": "2018; current practice-bulletin topic",
+          "title": "Gestational Diabetes Mellitus",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/02/gestational-diabetes-mellitus"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0089",
+      "domain": "Pulmonary",
+      "subcategory": "Lung cancer—eligibility for annual low-dose CT screening",
+      "clinicalTask": "health_maintenance_prevention",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A 58-year-old currently smokes and has a 22-pack-year history. He has no symptoms of lung cancer. Which screening recommendation is appropriate under USPSTF guidance?",
+      "options": {
+        "C": "Annual low-dose CT",
+        "A": "Annual chest radiography",
+        "B": "No screening until symptoms",
+        "D": "Annual PET/CT"
+      },
+      "correctAnswer": "C",
+      "rationale": "USPSTF recommends annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within 15 years. Screening is for asymptomatic patients and should include shared decision-making and cessation support.",
+      "distractorRationales": {
+        "A": "Chest radiography has not demonstrated the mortality benefit of low-dose CT screening.",
+        "B": "Screening is intended for eligible asymptomatic people; waiting for symptoms defeats prevention.",
+        "D": "PET/CT is not the recommended screening test and adds unnecessary radiation and cost."
+      },
+      "clinicalPearl": "Use annual low-dose CT—not chest radiography—for eligible high-risk asymptomatic adults.",
+      "references": [
+        {
+          "organization": "USPSTF",
+          "publicationDate": "2021",
+          "title": "Lung Cancer: Screening—Final Recommendation Statement",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    },
+    {
+      "id": "PANCE-0090",
+      "domain": "Professional practice",
+      "subcategory": "Confidentiality—serious and imminent threat exception",
+      "clinicalTask": "professional_practice",
+      "population": "Adult",
+      "difficulty": "moderate",
+      "stem": "A patient tells a PA they intend to seriously injure a specifically identified coworker tomorrow and describes a credible plan. The patient refuses permission to disclose this information. Which response best reflects professional confidentiality obligations?",
+      "options": {
+        "D": "Protect identifiable person with minimum necessary disclosure",
+        "A": "Maintain absolute confidentiality in every circumstance",
+        "B": "Post the patient's identity publicly",
+        "C": "Disclose entire medical record to employer"
+      },
+      "correctAnswer": "D",
+      "rationale": "Confidentiality is core, but limited disclosure may be justified when there is a reasonable probability of serious harm to an identifiable person. Follow applicable law and policy, disclose only what is necessary, and notify the patient when feasible and safe.",
+      "distractorRationales": {
+        "A": "Confidentiality is not absolute; a credible serious threat may justify limited protective disclosure.",
+        "B": "Publicly posting private health information is not proportionate and violates confidentiality.",
+        "C": "A blanket release of the entire record to an employer exceeds the minimum necessary information."
+      },
+      "clinicalPearl": "For a credible serious threat to an identifiable person, follow law and policy and limit disclosure to what is necessary.",
+      "references": [
+        {
+          "organization": "American Medical Association",
+          "publicationDate": "Current online guidance",
+          "title": "Code of Medical Ethics: Confidentiality",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality"
+        }
+      ],
+      "pediatric": false,
+      "surgical": false,
+      "authoringStatus": "evidence_based_verified",
+      "clinicalReviewStatus": "not_independently_reviewed"
+    }
+  ],
+  "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf"
+}
