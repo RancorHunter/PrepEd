@@ -6,9 +6,9 @@
 - Evidence status: 20/20 marked `evidence_based_verified` after item-level checks of the keyed answer, clinical rationale, clinical pearl, all three distractor explanations, and the cited reference.
 - Distractor explanations: 60/60 individualized; no generic placeholders.
 - References: 20/20 topic-matched.
-- Answer positions after option balancing: A=5, B=6, C=4, D=5.
-- Pediatric overlay: 1 items in this batch.
-- Surgical overlay: 2 items in this batch (acute appendicitis requiring operative assessment; infected obstructed ureteral stone requiring urgent procedural decompression).
+- Answer positions after balancing: A=5, B=5, C=5, D=5.
+- Pediatric overlay: 2 items in this batch.
+- Surgical overlay: 2 items in this batch (acute appendicitis requiring surgical evaluation; infected obstructed ureteral stone requiring urgent procedural decompression).
 - Cross-batch duplicate review: compared tested clinical decision, patient scenario, and subcategory with Batches 001–015; no repeated decision identified.
 - Structural checks: valid JSON, sequential unique IDs, exactly four A–D options, valid answer key, three distractor rationales keyed to incorrect options, required fields, and references on every item.
 
