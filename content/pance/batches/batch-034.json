@@ -1,0 +1,722 @@
+[
+  {
+    "id": "PANCE-0681",
+    "domain": "Cardiovascular",
+    "subcategory": "Cardiac amyloidosis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Older adult with edema, restrictive physiology, thick ventricular walls, low-voltage ECG, biatrial enlargement, and apical-sparing strain. Diagnosis?",
+    "options": {
+      "A": "Cardiac amyloidosis",
+      "B": "Hypertrophic cardiomyopathy",
+      "C": "Constrictive pericarditis",
+      "D": "Dilated cardiomyopathy"
+    },
+    "correctAnswer": "A",
+    "rationale": "Amyloid infiltration causes restrictive physiology and voltage-mass discordance; apical sparing supports an infiltrative process.",
+    "distractorRationales": {
+      "A": "",
+      "B": "HCM more often has increased voltage and asymmetric hypertrophy.",
+      "C": "Constrictive disease is pericardial and does not explain the infiltrative myocardial strain pattern.",
+      "D": "Dilated cardiomyopathy causes chamber dilation and systolic dysfunction."
+    },
+    "clinicalPearl": "Low ECG voltage despite thick ventricular walls should prompt evaluation for cardiac amyloidosis.",
+    "references": [
+      {
+        "organization": "American College of Cardiology",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Cardiac amyloidosis",
+        "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2023/01/23/14/08/2023-acc-expert-consensus-decision-pathway-on-cardiac-amyloidosis"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0682",
+    "domain": "Pulmonary",
+    "subcategory": "Obesity hypoventilation syndrome",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Patient with BMI 44 has daytime somnolence, morning headaches, hypoxemia, and bicarbonate 31. Which test establishes daytime alveolar hypoventilation?",
+    "options": {
+      "B": "Arterial blood gas showing awake PaCO2 at least 45 mm Hg",
+      "A": "Overnight oximetry alone",
+      "C": "Chest radiograph",
+      "D": "D-dimer"
+    },
+    "correctAnswer": "B",
+    "rationale": "OHS requires obesity, sleep-disordered breathing, and awake PaCO2 ≥45 mm Hg after excluding other causes.",
+    "distractorRationales": {
+      "B": "",
+      "A": "Oximetry detects desaturation but cannot establish awake hypercapnia.",
+      "C": "Radiography may assess alternatives but does not diagnose hypoventilation.",
+      "D": "D-dimer evaluates thromboembolism, not chronic alveolar hypoventilation."
+    },
+    "clinicalPearl": "Confirm awake hypercapnia with arterial blood gas; assess for coexisting OSA.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Obesity hypoventilation syndrome",
+        "url": "https://www.thoracic.org/statements/resources/sleep-medicine/obesity-hypoventilation-syndrome.pdf"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0683",
+    "domain": "Gastrointestinal/Nutrition",
+    "subcategory": "Spontaneous bacterial peritonitis",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Cirrhosis with ascites, fever, and abdominal discomfort. Ascitic PMN count is 420/mm³. Immediate treatment?",
+    "options": {
+      "C": "Empiric IV third-generation cephalosporin and albumin when indicated",
+      "A": "Wait for culture before treatment",
+      "B": "Rifaximin alone",
+      "D": "Immediate laparotomy"
+    },
+    "correctAnswer": "C",
+    "rationale": "Ascitic PMN ≥250/mm³ establishes SBP; start empiric antibiotics promptly and give albumin to appropriate high-risk patients.",
+    "distractorRationales": {
+      "C": "",
+      "A": "Culture guides adjustment but treatment must not wait when PMN threshold is met.",
+      "B": "Rifaximin prevents hepatic encephalopathy and is not adequate SBP treatment.",
+      "D": "Laparotomy is not routine for spontaneous infection; assess for secondary peritonitis if atypical or refractory."
+    },
+    "clinicalPearl": "Treat SBP at PMN ≥250/mm³ before cultures finalize; assess renal function and albumin eligibility.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Spontaneous bacterial peritonitis",
+        "url": "https://www.aasld.org/practice-guidelines/management-ascites-cirrhosis-and-hepatorenal-syndrome"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0684",
+    "domain": "Endocrine",
+    "subcategory": "Central diabetes insipidus",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "After pituitary surgery, patient has polyuria, Na 153, serum osmolality 312, urine osmolality 90; urine concentrates after desmopressin. Diagnosis?",
+    "options": {
+      "D": "Central diabetes insipidus",
+      "A": "SIADH",
+      "B": "Primary polydipsia",
+      "C": "Nephrogenic diabetes insipidus"
+    },
+    "correctAnswer": "D",
+    "rationale": "Hyperosmolar plasma with dilute urine and response to desmopressin indicates deficient endogenous ADH.",
+    "distractorRationales": {
+      "D": "",
+      "A": "SIADH causes water retention and hypotonic hyponatremia.",
+      "B": "Primary polydipsia usually lowers serum sodium and osmolality.",
+      "C": "Nephrogenic DI does not substantially respond to desmopressin."
+    },
+    "clinicalPearl": "A substantial urine-osmolality rise after desmopressin supports central DI.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Central diabetes insipidus",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/diabetes-insipidus"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0685",
+    "domain": "Renal",
+    "subcategory": "Acute interstitial nephritis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "AKI 10 days after starting a PPI; urinalysis has sterile pyuria and WBC casts. No rash or eosinophilia. Diagnosis?",
+    "options": {
+      "A": "Drug-induced acute interstitial nephritis",
+      "B": "Acute tubular necrosis",
+      "C": "Prerenal azotemia",
+      "D": "Postrenal obstruction"
+    },
+    "correctAnswer": "A",
+    "rationale": "Drug-associated interstitial inflammation causes AKI, sterile pyuria, and WBC casts; the classic triad is often absent.",
+    "distractorRationales": {
+      "A": "",
+      "B": "ATN more typically has muddy brown granular casts and ischemic or nephrotoxic injury.",
+      "C": "Prerenal azotemia usually has bland sediment and responds to restored perfusion.",
+      "D": "Obstruction requires evidence of impaired drainage and does not explain WBC casts."
+    },
+    "clinicalPearl": "Do not require fever, rash, and eosinophilia to suspect medication-associated AIN.",
+    "references": [
+      {
+        "organization": "KDIGO",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Acute interstitial nephritis",
+        "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0686",
+    "domain": "Neurologic",
+    "subcategory": "Convulsive status epilepticus",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Adult has generalized convulsions continuously for 6 minutes; IV access available and glucose normal. First medication?",
+    "options": {
+      "B": "IV lorazepam",
+      "A": "IV levetiracetam",
+      "C": "IV phenytoin",
+      "D": "Oral valproate"
+    },
+    "correctAnswer": "B",
+    "rationale": "A benzodiazepine is first-line immediate therapy; give a longer-acting antiseizure load if seizures persist or recur.",
+    "distractorRationales": {
+      "B": "",
+      "A": "Levetiracetam is commonly second-line after adequate benzodiazepine.",
+      "C": "Phenytoin/fosphenytoin is a second-line option, not the first medication.",
+      "D": "Oral therapy is unsafe and unreliable during active convulsions."
+    },
+    "clinicalPearl": "Treat convulsive status promptly with a benzodiazepine, then load a longer-acting agent if needed.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Convulsive status epilepticus",
+        "url": "https://www.neurocriticalcare.org/Resources-Publications/Guidelines"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0687",
+    "domain": "Musculoskeletal",
+    "subcategory": "Acute compartment syndrome",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "After forearm fracture, patient has escalating pain, pain with passive finger extension, tense swelling, and paresthesia. Next step?",
+    "options": {
+      "C": "Immediate surgical evaluation for emergent fasciotomy",
+      "A": "Elevate well above heart and observe overnight",
+      "B": "Apply a tighter splint",
+      "D": "Wait for pulselessness"
+    },
+    "correctAnswer": "C",
+    "rationale": "Pain out of proportion and passive-stretch pain are early signs; urgent fasciotomy prevents irreversible ischemia.",
+    "distractorRationales": {
+      "C": "",
+      "A": "Excessive elevation can reduce perfusion pressure and observation risks necrosis.",
+      "B": "A constrictive splint worsens compartment pressure; loosen or remove it.",
+      "D": "Pulselessness is late; waiting delays limb-saving treatment."
+    },
+    "clinicalPearl": "Do not wait for pulselessness when clinical compartment syndrome is suspected.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Acute compartment syndrome",
+        "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": true,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0688",
+    "domain": "Hematologic",
+    "subcategory": "Antiphospholipid syndrome",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "32-year-old with unprovoked proximal DVT and recurrent early pregnancy losses has positive lupus anticoagulant. What additional criterion supports APS?",
+    "options": {
+      "D": "Persistent qualifying antiphospholipid antibody on repeat testing at least 12 weeks later",
+      "A": "Single elevated ANA titer",
+      "B": "Low serum ferritin",
+      "C": "Positive direct antiglobulin test"
+    },
+    "correctAnswer": "D",
+    "rationale": "APS requires a clinical event plus qualifying antibodies persistently positive on tests at least 12 weeks apart.",
+    "distractorRationales": {
+      "D": "",
+      "A": "ANA is nonspecific and is not an APS laboratory criterion.",
+      "B": "Ferritin assesses iron stores, not APS.",
+      "C": "Direct antiglobulin testing supports immune hemolysis, not APS criteria."
+    },
+    "clinicalPearl": "Transient antiphospholipid antibodies occur; confirm persistence at least 12 weeks apart.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Antiphospholipid syndrome",
+        "url": "https://www.eular.org/recommendations_management_of_antiphospholipid_syndrome"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0689",
+    "domain": "Dermatologic",
+    "subcategory": "Bullous pemphigoid",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Older adult has intensely pruritic tense bullae on trunk and flexures, no mucosal disease; subepidermal blister and linear IgG/C3 at basement membrane. Diagnosis?",
+    "options": {
+      "A": "Bullous pemphigoid",
+      "B": "Pemphigus vulgaris",
+      "C": "Dermatitis herpetiformis",
+      "D": "Bullous impetigo"
+    },
+    "correctAnswer": "A",
+    "rationale": "Tense pruritic bullae with subepidermal separation and linear basement-membrane IgG/C3 are characteristic.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Pemphigus causes flaccid bullae, suprabasal acantholysis, and intercellular fishnet IgG.",
+      "C": "Dermatitis herpetiformis has grouped vesicles and granular IgA at dermal papillae.",
+      "D": "Bullous impetigo is superficial staphylococcal infection with flaccid bullae."
+    },
+    "clinicalPearl": "Tense bullae and linear basement-membrane immunoreactants distinguish pemphigoid from pemphigus.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Bullous pemphigoid",
+        "url": "https://www.aad.org/public/diseases/a-z/bullous-pemphigoid-treatment"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0690",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Neuroleptic malignant syndrome",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Patient on high-potency antipsychotic develops fever, severe rigidity, altered mental status, autonomic instability, and elevated CK. Immediate management?",
+    "options": {
+      "B": "Stop antipsychotic and provide urgent supportive care, cooling, and IV fluids",
+      "A": "Continue antipsychotic and add SSRI",
+      "C": "Add dopamine agonist but continue antipsychotic",
+      "D": "Naloxone alone"
+    },
+    "correctAnswer": "B",
+    "rationale": "NMS is an emergency; stop dopamine antagonist and treat hyperthermia, rhabdomyolysis, and complications supportively.",
+    "distractorRationales": {
+      "B": "",
+      "A": "SSRI does not treat NMS and can complicate assessment of serotonergic toxicity.",
+      "C": "Selected severe cases may receive dopaminergic therapy, but the causative antipsychotic must be stopped.",
+      "D": "Naloxone reverses opioid toxicity and does not treat NMS."
+    },
+    "clinicalPearl": "Fever, rigidity, autonomic instability, and elevated CK after dopamine blockade indicate NMS.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Neuroleptic malignant syndrome",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK482282/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0691",
+    "domain": "Eyes/Ears/Nose/Throat",
+    "subcategory": "Acute angle-closure glaucoma",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Sudden severe unilateral eye pain, headache, nausea, halos, fixed mid-dilated pupil, and markedly elevated IOP. Action?",
+    "options": {
+      "C": "Urgent ophthalmology consultation and immediate pressure-lowering therapy",
+      "A": "Routine outpatient refraction",
+      "B": "Topical antibiotic alone",
+      "D": "Observe until tomorrow"
+    },
+    "correctAnswer": "C",
+    "rationale": "Acute angle closure threatens permanent vision loss and requires immediate IOP reduction and definitive ophthalmologic treatment.",
+    "distractorRationales": {
+      "C": "",
+      "A": "Refraction does not treat an emergency or elevated IOP.",
+      "B": "Antibiotics do not relieve pupillary block or reduce IOP.",
+      "D": "Delay risks irreversible optic-nerve injury."
+    },
+    "clinicalPearl": "Painful red eye with halos, nausea, and fixed mid-dilated pupil is an ophthalmic emergency.",
+    "references": [
+      {
+        "organization": "American Academy of Ophthalmology",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Acute angle-closure glaucoma",
+        "url": "https://www.aao.org/education/preferred-practice-pattern/primary-angle-closure-disease-ppp"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0692",
+    "domain": "Reproductive",
+    "subcategory": "Shoulder dystocia",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "During vaginal delivery, fetal head delivers then retracts against perineum; shoulders fail to deliver with gentle traction. First maneuver?",
+    "options": {
+      "D": "McRoberts maneuver with suprapubic pressure",
+      "A": "Fundal pressure",
+      "B": "Forceful downward traction on fetal head",
+      "C": "Vacuum extraction"
+    },
+    "correctAnswer": "D",
+    "rationale": "McRoberts positioning, often with suprapubic pressure, is the initial maneuver to release the impacted shoulder.",
+    "distractorRationales": {
+      "D": "",
+      "A": "Fundal pressure worsens impaction and increases injury risk.",
+      "B": "Excessive traction risks brachial plexus injury.",
+      "C": "Vacuum extraction is not used after the head has delivered and does not resolve shoulder impaction."
+    },
+    "clinicalPearl": "Use McRoberts and suprapubic pressure; never apply fundal pressure.",
+    "references": [
+      {
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Shoulder dystocia",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/05/shoulder-dystocia"
+      }
+    ],
+    "pediatric": false,
+    "surgical": true,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0693",
+    "domain": "Pediatrics",
+    "subcategory": "Meckel diverticulum",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Four-year-old has painless maroon rectal bleeding and iron-deficiency anemia without fever or tenderness. Most likely diagnosis?",
+    "options": {
+      "A": "Meckel diverticulum",
+      "B": "Anal fissure",
+      "C": "Intussusception",
+      "D": "Ulcerative colitis"
+    },
+    "correctAnswer": "A",
+    "rationale": "Ectopic gastric mucosa in Meckel diverticulum can cause painless bleeding in young children.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Anal fissure usually causes small bright-red blood with painful defecation.",
+      "C": "Intussusception usually causes episodic severe pain, vomiting, and sometimes currant-jelly stool.",
+      "D": "Ulcerative colitis causes chronic bloody diarrhea and urgency."
+    },
+    "clinicalPearl": "Painless lower-GI bleeding in a young child should prompt evaluation for Meckel diverticulum.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Meckel diverticulum",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK499960/"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0694",
+    "domain": "Pediatrics",
+    "subcategory": "Developmental dysplasia of the hip",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Six-week-old breech infant has asymmetric abduction and positive Ortolani maneuver. Preferred imaging?",
+    "options": {
+      "B": "Hip ultrasonography",
+      "A": "AP pelvic radiograph as sole initial study",
+      "C": "CT pelvis",
+      "D": "Lumbar MRI"
+    },
+    "correctAnswer": "B",
+    "rationale": "Ultrasound is preferred before femoral-head ossification; breech presentation is a major risk factor.",
+    "distractorRationales": {
+      "B": "",
+      "A": "Radiographs become more useful after femoral-head ossification, around 4–6 months.",
+      "C": "CT is not routine infant DDH imaging.",
+      "D": "Lumbar MRI does not evaluate hip stability or acetabular development."
+    },
+    "clinicalPearl": "Use ultrasound for suspected DDH in infants younger than approximately 4–6 months.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Developmental dysplasia of the hip",
+        "url": "https://www.healthychildren.org/English/health-issues/conditions/orthopedic/Pages/Developmental-Dysplasia-of-the-Hip.aspx"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0695",
+    "domain": "Pediatrics",
+    "subcategory": "Legg-Calvé-Perthes disease",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Seven-year-old boy has gradual limp, referred knee pain, limited hip internal rotation and abduction, no fever, normal inflammatory markers. Diagnosis?",
+    "options": {
+      "C": "Legg-Calvé-Perthes disease",
+      "A": "Slipped capital femoral epiphysis",
+      "B": "Septic arthritis",
+      "D": "Transient synovitis"
+    },
+    "correctAnswer": "C",
+    "rationale": "Perthes is avascular necrosis of femoral head, classically boys aged 4–8 with limp and restricted hip motion.",
+    "distractorRationales": {
+      "C": "",
+      "A": "SCFE typically affects adolescents and causes limited internal rotation with external rotation deformity.",
+      "B": "Septic arthritis is acute, often febrile, and causes severe pain or inability to bear weight.",
+      "D": "Transient synovitis is usually acute after viral illness and resolves over days to weeks."
+    },
+    "clinicalPearl": "Persistent limp in a 4–8-year-old with restricted hip motion suggests Perthes disease.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Legg-Calvé-Perthes disease",
+        "url": "https://orthoinfo.aaos.org/en/diseases--conditions/legg-calve-perthes-disease/"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0696",
+    "domain": "Pediatrics",
+    "subcategory": "IgA vasculitis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Six-year-old has palpable purpura on legs/buttocks, colicky abdominal pain, ankle arthralgia, and microscopic hematuria after URI. Diagnosis?",
+    "options": {
+      "D": "IgA vasculitis",
+      "A": "Immune thrombocytopenia",
+      "B": "Meningococcemia",
+      "C": "Kawasaki disease"
+    },
+    "correctAnswer": "D",
+    "rationale": "IgA vasculitis causes palpable purpura, abdominal pain, arthralgia, and possible renal involvement, often after infection.",
+    "distractorRationales": {
+      "D": "",
+      "A": "ITP causes thrombocytopenic purpura but not the characteristic abdominal and joint findings.",
+      "B": "Meningococcemia is an acute toxic febrile illness and may progress rapidly to shock.",
+      "C": "Kawasaki requires prolonged fever and mucocutaneous findings, not dependent palpable purpura."
+    },
+    "clinicalPearl": "Monitor blood pressure and urinalysis because nephritis can emerge after the rash.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "IgA vasculitis",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/iga-vasculitis"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0697",
+    "domain": "Infectious Diseases",
+    "subcategory": "Rocky Mountain spotted fever",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Patient in southeastern US has fever, severe headache, myalgias, and rash beginning wrists/ankles; tick exposure possible, serology pending. Treatment?",
+    "options": {
+      "A": "Start doxycycline immediately",
+      "B": "Wait for serology",
+      "C": "Start amoxicillin",
+      "D": "Corticosteroids alone"
+    },
+    "correctAnswer": "A",
+    "rationale": "RMSF can be fatal and early serology may be negative; treat on clinical suspicion without waiting.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Delay increases morbidity and mortality; early serology lacks sensitivity.",
+      "C": "Amoxicillin is not effective against Rickettsia rickettsii.",
+      "D": "Steroids do not treat the infection and delay appropriate antimicrobial therapy."
+    },
+    "clinicalPearl": "Do not delay doxycycline for suspected RMSF, including in children.",
+    "references": [
+      {
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Rocky Mountain spotted fever",
+        "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/index.html"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0698",
+    "domain": "Infectious Diseases",
+    "subcategory": "Clostridioides difficile infection",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Hospitalized adult develops watery diarrhea after clindamycin; toxigenic C. difficile positive, no shock, ileus, or megacolon. Initial therapy?",
+    "options": {
+      "B": "Oral fidaxomicin or oral vancomycin when unsuitable/unavailable",
+      "A": "IV vancomycin alone",
+      "C": "Loperamide monotherapy",
+      "D": "Metronidazole plus antimotility therapy"
+    },
+    "correctAnswer": "B",
+    "rationale": "Fidaxomicin is preferred for initial nonfulminant CDI when available; oral vancomycin is an accepted alternative.",
+    "distractorRationales": {
+      "B": "",
+      "A": "IV vancomycin does not provide therapeutic colonic luminal levels.",
+      "C": "Antimotility monotherapy does not treat infection and can worsen complications.",
+      "D": "Metronidazole is not preferred first-line for most adults; antimotility therapy is not routine monotherapy."
+    },
+    "clinicalPearl": "Use fidaxomicin or oral vancomycin for initial CDI; stop unnecessary inciting antibiotics.",
+    "references": [
+      {
+        "organization": "Infectious Diseases Society of America",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Clostridioides difficile infection",
+        "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0699",
+    "domain": "Professional Practice",
+    "subcategory": "Informed refusal",
+    "clinicalTask": "professional_practice",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Capacitated patient refuses recommended transfusion after explaining risks, benefits, and alternatives. Clinician believes refusal is unwise. Appropriate response?",
+    "options": {
+      "C": "Respect informed refusal, document discussion, and offer alternatives",
+      "A": "Obtain family permission to override",
+      "B": "Transfuse under implied consent",
+      "D": "Declare incapacity because choice is unwise"
+    },
+    "correctAnswer": "C",
+    "rationale": "A capacitated adult may refuse treatment; document understanding, voluntariness, risks, alternatives, and decision.",
+    "distractorRationales": {
+      "C": "",
+      "A": "Family cannot override a capacitated patient's decision.",
+      "B": "Implied consent applies when emergency consent cannot be obtained, not to a known capacitated refusal.",
+      "D": "Capacity is based on functional abilities, not agreement with clinician."
+    },
+    "clinicalPearl": "A capable patient's informed refusal must be respected even when clinicians disagree.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Informed refusal",
+        "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0700",
+    "domain": "Professional Practice",
+    "subcategory": "Screening test specificity",
+    "clinicalTask": "foundational_scientific_concepts",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A screening test has specificity 95%. Which interpretation is correct?",
+    "options": {
+      "D": "Among people without disease, 95% test negative",
+      "A": "Among people with disease, 95% test positive",
+      "B": "A positive result means 95% probability of disease",
+      "C": "The test detects 95% of the population"
+    },
+    "correctAnswer": "D",
+    "rationale": "Specificity is the proportion of disease-negative people who correctly test negative.",
+    "distractorRationales": {
+      "D": "",
+      "A": "That describes sensitivity, the true-positive rate among people with disease.",
+      "B": "That is positive predictive value, which depends on prevalence.",
+      "C": "Specificity is calculated within the disease-negative group, not the whole population."
+    },
+    "clinicalPearl": "Specificity reduces false positives; sensitivity reduces false negatives.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Screening test specificity",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557491/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
+]
