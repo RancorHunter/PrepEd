@@ -46,7 +46,10 @@
       "professional_practice": 3
     },
     "answerPositions": {
-      "A": 20
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
     }
   },
   "structuralChecks": {
@@ -69,10 +72,10 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual topic/scenario review against prior batch inventory; lexical screening not run in this batch."
+    "crossBatchDuplicateScreen": "Manual topic/scenario review against prior 190-question inventory; no numeric similarity scan run."
   },
   "semanticDuplicateScreen": {
-    "method": "Manual comparison of tested diagnosis/decision, scenario, task, and answer logic against the previously completed PANCE item inventory; exact ID and within-batch checks performed. No numeric semantic similarity score generated.",
+    "method": "Manual comparison of tested diagnosis/decision, scenario, task, and answer logic against the previously completed 190-question inventory; exact ID and within-batch checks performed. No numeric semantic similarity score generated.",
     "result": "No repeated tested decision or substantially similar vignette identified in the review performed.",
     "crossBatchComparedAgainst": 190
   },
@@ -149,7 +152,14 @@
       "domain": "Cardiovascular",
       "clinicalTask": "history_taking_physical_examination",
       "verificationSummary": "A three-generation cardiac family history can identify inherited HCM and relatives at risk for sudden cardiac death; exertional symptoms and a dynamic murmur warrant prompt cardiac evaluation.",
-      "sources": "AHA/ACC"
+      "sources": [
+        {
+          "organization": "AHA/ACC",
+          "publicationDate": "2026",
+          "title": "2026 AHA/ACC/AMSSM/HRS/PACES/SCMR Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060"
+        }
+      ]
     },
     {
       "id": "PANCE-0192",
@@ -157,7 +167,14 @@
       "domain": "Cardiovascular",
       "clinicalTask": "health_maintenance_prevention",
       "verificationSummary": "The 2026 multisociety primary-prevention guideline recommends measuring Lp(a) in all adults at least once to identify inherited risk that may refine preventive risk assessment.",
-      "sources": "ACC/AHA and partner societies"
+      "sources": [
+        {
+          "organization": "ACC/AHA and partner societies",
+          "publicationDate": "2026",
+          "title": "2026 Guideline on the Primary Prevention of Cardiovascular Disease",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.08.038"
+        }
+      ]
     },
     {
       "id": "PANCE-0193",
@@ -165,7 +182,14 @@
       "domain": "Dermatologic",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Well-demarcated erythematous plaques with silvery scale on extensor surfaces and nail pitting are characteristic of plaque psoriasis.",
-      "sources": "American Academy of Dermatology"
+      "sources": [
+        {
+          "organization": "American Academy of Dermatology",
+          "publicationDate": "Current online",
+          "title": "Psoriasis clinical guidance",
+          "url": "https://www.aad.org/public/diseases/psoriasis"
+        }
+      ]
     },
     {
       "id": "PANCE-0194",
@@ -173,7 +197,14 @@
       "domain": "Endocrine",
       "clinicalTask": "pharmaceutical_therapeutics",
       "verificationSummary": "Thionamide therapy blocks new thyroid hormone synthesis; iodine is administered after the thionamide to inhibit hormone release without providing substrate first. Glucocorticoids reduce peripheral T4-to-T3 conversion and treat relative adrenal insufficiency; beta blockade is used",
-      "sources": "American Thyroid Association"
+      "sources": [
+        {
+          "organization": "American Thyroid Association",
+          "publicationDate": "2016; current guideline",
+          "title": "2016 Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+          "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/"
+        }
+      ]
     },
     {
       "id": "PANCE-0195",
@@ -181,7 +212,14 @@
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Unilateral peritonsillar swelling, uvular deviation, trismus, and a muffled voice are classic for peritonsillar abscess.",
-      "sources": "American Academy of Family Physicians"
+      "sources": [
+        {
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2017; current review",
+          "title": "Peritonsillar Abscess",
+          "url": "https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html"
+        }
+      ]
     },
     {
       "id": "PANCE-0196",
@@ -189,7 +227,14 @@
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "clinical_intervention",
       "verificationSummary": "Adult epiglottitis can progress to complete airway obstruction. Avoid agitation and unnecessary pharyngeal manipulation; arrange expert airway management in a controlled environment while initiating appropriate hospital treatment.",
-      "sources": "Merck Manual Professional"
+      "sources": [
+        {
+          "organization": "Merck Manual Professional",
+          "publicationDate": "Current online",
+          "title": "Epiglottitis",
+          "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/oral-and-pharyngeal-disorders/epiglottitis"
+        }
+      ]
     },
     {
       "id": "PANCE-0197",
@@ -197,7 +242,14 @@
       "domain": "GI/nutrition",
       "clinicalTask": "clinical_intervention",
       "verificationSummary": "Colonic dilation with systemic toxicity in acute severe UC raises concern for toxic megacolon, a potentially life-threatening complication requiring urgent multidisciplinary and surgical assessment. Perforation, toxic megacolon, severe refractory hemorrhage, or medically refracto",
-      "sources": "American College of Gastroenterology"
+      "sources": [
+        {
+          "organization": "American College of Gastroenterology",
+          "publicationDate": "2025",
+          "title": "Updated ACG Guidelines to Manage Adult Ulcerative Colitis Patients",
+          "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/"
+        }
+      ]
     },
     {
       "id": "PANCE-0198",
@@ -205,7 +257,14 @@
       "domain": "Genitourinary",
       "clinicalTask": "pharmaceutical_therapeutics",
       "verificationSummary": "An alpha-1 blocker relaxes smooth muscle in the prostate and bladder neck and can improve urinary flow and the chance of a successful trial without catheter in men with acute retention related to BPH.",
-      "sources": "American Urological Association"
+      "sources": [
+        {
+          "organization": "American Urological Association",
+          "publicationDate": "2023 amendment; current online",
+          "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia",
+          "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline"
+        }
+      ]
     },
     {
       "id": "PANCE-0199",
@@ -213,7 +272,14 @@
       "domain": "Hematologic",
       "clinicalTask": "foundational_scientific_concepts",
       "verificationSummary": "Immune-mediated HIT occurs when antibodies recognize PF4-heparin complexes and activate platelets through Fc receptors, creating a highly prothrombotic state despite thrombocytopenia.",
-      "sources": "American Society of Hematology"
+      "sources": [
+        {
+          "organization": "American Society of Hematology",
+          "publicationDate": "2018; reviewed 2022",
+          "title": "ASH Guidelines for Management of Venous Thromboembolism: Heparin-Induced Thrombocytopenia",
+          "url": "https://www.hematology.org/resources/clinical-practice-guidelines/venous-thromboembolism-guidelines/heparin-induced-thrombocytopenia"
+        }
+      ]
     },
     {
       "id": "PANCE-0200",
@@ -221,7 +287,14 @@
       "domain": "Infectious diseases",
       "clinicalTask": "history_taking_physical_examination",
       "verificationSummary": "Erythema migrans expands over days and may have uniform erythema or central clearing; a typical lesion in an endemic setting is a clinical diagnosis. Early serology can be falsely negative, so testing should not delay treatment when the lesion is characteristic.",
-      "sources": "CDC"
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "2026-03-27",
+          "title": "Clinical Treatment of Erythema Migrans Rash",
+          "url": "https://www.cdc.gov/lyme/hcp/clinical-care/erythema-migrans-rash.html"
+        }
+      ]
     },
     {
       "id": "PANCE-0201",
@@ -229,7 +302,14 @@
       "domain": "Musculoskeletal",
       "clinicalTask": "professional_practice",
       "verificationSummary": "Treatment should incorporate tear characteristics, symptoms, functional goals, patient preferences, and evidence for nonoperative and operative options. A structured rehabilitation trial is reasonable for many patients, with reassessment and referral based on response and clinica",
-      "sources": "American Academy of Orthopaedic Surgeons"
+      "sources": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2025",
+          "title": "Management of Rotator Cuff Injuries: Clinical Practice Guideline",
+          "url": "https://www.aaos.org/quality/quality-programs/rotator-cuff"
+        }
+      ]
     },
     {
       "id": "PANCE-0202",
@@ -237,7 +317,14 @@
       "domain": "Neurologic",
       "clinicalTask": "foundational_scientific_concepts",
       "verificationSummary": "For selected patients with anterior-circulation proximal large-vessel occlusion, early endovascular thrombectomy improves functional outcomes and reduces mortality. IV thrombolysis eligibility should be assessed promptly; one treatment should not unnecessarily delay the other whe",
-      "sources": "AHA/ASA"
+      "sources": [
+        {
+          "organization": "AHA/ASA",
+          "publicationDate": "2026",
+          "title": "Guideline for the Early Management of Patients With Acute Ischemic Stroke",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+        }
+      ]
     },
     {
       "id": "PANCE-0203",
@@ -245,7 +332,14 @@
       "domain": "Neurologic",
       "clinicalTask": "health_maintenance_prevention",
       "verificationSummary": "The 2026 AAN/AHS guideline recommends offering preventive treatment to adults with at least four migraine days per month or substantial migraine-related disability. Selection should incorporate efficacy, tolerability, comorbidities, and patient preference.",
-      "sources": "AAN/AHS"
+      "sources": [
+        {
+          "organization": "AAN/AHS",
+          "publicationDate": "2026-08-31",
+          "title": "Pharmacologic Treatment for Migraine Prevention in Adults Practice Guideline Recommendations",
+          "url": "https://www.neurology.org/doi/full/10.1212/WNL.0000000000214881"
+        }
+      ]
     },
     {
       "id": "PANCE-0204",
@@ -253,7 +347,14 @@
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "A manic episode involves a distinct period of elevated, expansive, or irritable mood and increased energy lasting at least 1 week (or any duration if hospitalization is required), with associated symptoms and marked impairment. A manic episode establishes bipolar I disorder.",
-      "sources": "American Psychiatric Association"
+      "sources": [
+        {
+          "organization": "American Psychiatric Association",
+          "publicationDate": "2022; current practice guideline",
+          "title": "The American Psychiatric Association Practice Guideline for the Treatment of Patients With Bipolar Disorder",
+          "url": "https://psychiatryonline.org/doi/book/10.1176/appi.books.9780890426807"
+        }
+      ]
     },
     {
       "id": "PANCE-0205",
@@ -261,7 +362,14 @@
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "history_taking_physical_examination",
       "verificationSummary": "PTSD requires a qualifying traumatic exposure and symptom clusters involving intrusion, avoidance, negative alterations in cognition or mood, and arousal/reactivity, lasting more than 1 month and causing clinically significant distress or impairment.",
-      "sources": "VA/DoD"
+      "sources": [
+        {
+          "organization": "VA/DoD",
+          "publicationDate": "2023",
+          "title": "Clinical Practice Guideline for Management of Posttraumatic Stress Disorder and Acute Stress Disorder",
+          "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/"
+        }
+      ]
     },
     {
       "id": "PANCE-0206",
@@ -269,7 +377,14 @@
       "domain": "Pulmonary",
       "clinicalTask": "health_maintenance_prevention",
       "verificationSummary": "Symptoms and risk factors warrant clinical assessment and objective testing. A consumer app or questionnaire can support screening but cannot establish the diagnosis or determine severity.",
-      "sources": "American Academy of Sleep Medicine"
+      "sources": [
+        {
+          "organization": "American Academy of Sleep Medicine",
+          "publicationDate": "2017; current online",
+          "title": "Clinical Practice Guideline for Diagnostic Testing for Adult Obstructive Sleep Apnea",
+          "url": "https://aasm.org/clinical-resources/practice-standards/practice-guidelines/"
+        }
+      ]
     },
     {
       "id": "PANCE-0207",
@@ -277,7 +392,14 @@
       "domain": "Renal",
       "clinicalTask": "foundational_scientific_concepts",
       "verificationSummary": "ACE inhibitors and ARBs reduce angiotensin II-mediated efferent arteriolar constriction, lowering intraglomerular pressure and albuminuria; they are recommended for many patients with diabetes, hypertension, and albuminuria, with potassium and renal function monitoring.",
-      "sources": "KDIGO"
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
+          "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
+        }
+      ]
     },
     {
       "id": "PANCE-0208",
@@ -285,7 +407,14 @@
       "domain": "Reproductive",
       "clinicalTask": "health_maintenance_prevention",
       "verificationSummary": "HRSA announced updated cervical screening guidance allowing an option for self-collected samples for HPV testing in average-risk individuals aged 30–65; the updated guideline becomes effective for most plans beginning in 2027. Apply current implementation rules and follow-up path",
-      "sources": "Health Resources and Services Administration"
+      "sources": [
+        {
+          "organization": "Health Resources and Services Administration",
+          "publicationDate": "2026-01-05; effective for most plans 2027",
+          "title": "Women's Preventive Services Guidelines—Cervical Cancer Screening",
+          "url": "https://www.hrsa.gov/womens-guidelines"
+        }
+      ]
     },
     {
       "id": "PANCE-0209",
@@ -293,7 +422,14 @@
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
       "verificationSummary": "Informed consent is a communication and decision process, not merely a signed form. The patient needs understandable information about purpose, risks, benefits, alternatives, and expected outcomes and must be free from undue influence.",
-      "sources": "Agency for Healthcare Research and Quality"
+      "sources": [
+        {
+          "organization": "Agency for Healthcare Research and Quality",
+          "publicationDate": "Current online",
+          "title": "Making Informed Consent an Informed Choice",
+          "url": "https://www.ahrq.gov/health-literacy/professional-training/informed-choice/guide.html"
+        }
+      ]
     },
     {
       "id": "PANCE-0210",
@@ -301,7 +437,14 @@
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
       "verificationSummary": "Capacity is decision-specific and time-specific. A patient may make a choice clinicians consider unwise and still have capacity. Assess the patient's ability to understand relevant information, appreciate its application, reason about options, and communicate a stable choice; add",
-      "sources": "AHRQ"
+      "sources": [
+        {
+          "organization": "Agency for Healthcare Research and Quality",
+          "publicationDate": "Current online",
+          "title": "Making Informed Consent an Informed Choice",
+          "url": "https://www.ahrq.gov/health-literacy/professional-training/informed-choice/guide.html"
+        }
+      ]
     }
   ]
 }

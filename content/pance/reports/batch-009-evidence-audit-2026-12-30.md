@@ -3,22 +3,21 @@
 ## Scope
 - IDs: PANCE-0191–PANCE-0210 (exactly 20).
 - Branch: `feat/pance-question-bank`.
-- Evidence state: item-level evidence review recorded; independent clinician review has not been performed.
-
-## Review performed
-For each item, the keyed answer, clinical rationale, clinical pearl, three option-specific distractor explanations, blueprint domain/task, and cited source relevance were reviewed. Current guideline updates were prioritized where available, including the 2026 HCM, primary-prevention cardiovascular, ischemic stroke, migraine-prevention, and Lyme disease guidance; 2025 ulcerative-colitis and rotator-cuff guidance; and 2026 HRSA cervical-screening updates.
+- Evidence state: item-level answer, rationale, distractor, clinical pearl, source relevance, and blueprint mapping review recorded.
+- Independent clinician review has not been performed; `clinicalReviewStatus` remains `not_independently_reviewed`.
 
 ## Structural checks
-- 20 unique sequential IDs; 4 options per item; one keyed answer per item.
-- 60 individualized distractor rationales; 20 questions with references.
-- Answer-key position balance: A=20, B=0, C=0, D=0.
-- All items carry the required schema fields.
+- 20 unique sequential IDs; four A–D options per item; one keyed answer per item.
+- 60 individualized distractor rationales; 20 questions with topic-matched references.
+- Correct-answer positions: A=5, B=5, C=5, D=5.
+- All items carry the required question schema fields.
+
+## Evidence review
+References and claim alignment are documented per item in `batch-009.json` and `batch-009-qa.json`. Current 2026 guidance was used for HCM, primary cardiovascular prevention, acute ischemic stroke, migraine prevention, and early Lyme disease; 2025 guidance was used for ulcerative colitis and rotator cuff injuries; HRSA's updated cervical-screening recommendation is identified as taking effect for most plans beginning in 2027. Other sources are identified with their actual publication/review dates, including older guidelines that remain the cited online guidance.
 
 ## Duplicate review limitation
-The 20 scenarios and tested decisions were manually compared against the existing 190-question inventory and within this batch. No repeated tested decision or substantially similar vignette was identified in the review performed. A numeric lexical or embedding similarity scan was not run for this batch; this is not a mathematical guarantee of semantic uniqueness.
+The scenarios and tested decisions were manually compared against the existing 190-question inventory and within this batch. No repeated tested decision or substantially similar vignette was identified in that review. A numeric lexical or embedding similarity scan was not run for this batch; this is not a mathematical guarantee of semantic uniqueness.
 
-## Clinical review limitation
-`clinicalReviewStatus` remains `not_independently_reviewed`. Evidence-based authoring checks do not substitute for independent clinician review.
-
-## Sources
-The per-item references are embedded in `batch-009.json` and summarized in `batch-009-qa.json`. Source dates are stated per item; where a guideline is older but remains the current online guideline, that limitation is identified in its metadata.
+## Overlay
+- Pediatric: 0/20.
+- Surgical: 0/20.
