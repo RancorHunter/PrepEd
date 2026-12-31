@@ -13,8 +13,9 @@
     "oneKeyedAnswerEach": true,
     "optionKeyMatchesCorrectAnswer": true,
     "individualizedDistractorExplanations": 60,
-    "rationalePearlReferenceEach": true,
-    "topicSpecificClinicalPearls": 20
+    "rationalePearlAndReferenceEach": true,
+    "topicSpecificClinicalPearls": 20,
+    "allStatusFieldsPresent": true
   },
   "answerDistribution": {
     "A": 5,
@@ -22,11 +23,25 @@
     "C": 5,
     "D": 5
   },
+  "clinicalTaskDistribution": {
+    "most_likely_diagnosis": 7,
+    "history_taking_physical_examination": 8,
+    "foundational_scientific_concepts": 4,
+    "professional_practice": 1
+  },
+  "domainDistribution": {
+    "Cardiovascular": 1,
+    "Dermatologic": 1,
+    "Neurologic": 6,
+    "Professional Practice": 2,
+    "Psychiatry/Behavioral": 5,
+    "Pulmonary": 5
+  },
   "overlays": {
     "pediatric": 0,
     "surgical": 0,
     "exam2CumulativeAfterBatch": {
-      "pediatric": 39,
+      "pediatric": 41,
       "surgical": 28
     },
     "targets": {
@@ -34,22 +49,12 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level review of cited professional guidance and clinical applicability. Not independently clinician-reviewed.",
+  "evidenceReview": "Draft replacement set with references and author-level clinical rationale; item-level source claim verification remains open. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared against recent inventory (Batches 024–027); no exact repeated tested decision identified. Full-bank semantic duplicate screening remains outstanding.",
-  "limitations": "Older professional-society guidelines were retained where the relevant society still lists them as current or an update is in development; final source-by-source currency verification remains open.",
+  "duplicateReview": "New items have distinct clinical decisions within this batch; full Exam 2 semantic duplicate screening remains outstanding.",
+  "limitations": "All 20 replacement items are marked complete_draft pending source-by-source verification and detailed clinical review. Older references require currentness checks.",
   "correctiveAudit": {
-    "duplicateRemediation": [
-      "PANCE-0561 replaced repeated HFrEF foundational-therapy decision with Frank–Starling physiology item"
-    ],
-    "sourceCurrency": [
-      "PANCE-0570 updated to 2026 AGA/AASLD PBC guideline",
-      "PANCE-0572 updated to 2020 MG consensus update (published 2021)",
-      "PANCE-0574 updated to 2020 MPN guideline revision",
-      "PANCE-0579 updated to 2011 AAN essential tremor guideline",
-      "Exam 2 COPD references refreshed to GOLD 2026",
-      "PANCE-0589 updated to 2026 PREVENT-ASCVD framework",
-      "PANCE-0312 supplemented with 2026 ATS CAP guideline update"
-    ]
+    "replacement": "Replaced all 20 prior Batch 028 questions with new history/examination, most-likely-diagnosis, foundational-science, and professional-practice items to reduce overrepresentation of drug-selection and intervention tasks. Preserved IDs and pediatric/surgical overlays.",
+    "taskClassification": "PANCE-0577 informed-consent item classified as professional_practice; PANCE-0580 neuromuscular-junction physiology classified as foundational_scientific_concepts."
   }
 }
