@@ -1,0 +1,40 @@
+{
+  "batch": 28,
+  "idRange": [
+    "PANCE-0561",
+    "PANCE-0580"
+  ],
+  "exam": 2,
+  "structural": {
+    "validJson": true,
+    "exactly20Questions": true,
+    "sequentialUniqueIds": true,
+    "fourOptionsEach": true,
+    "oneKeyedAnswerEach": true,
+    "optionKeyMatchesCorrectAnswer": true,
+    "individualizedDistractorExplanations": 60,
+    "rationalePearlReferenceEach": true
+  },
+  "answerDistribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "overlays": {
+    "pediatric": 0,
+    "surgical": 0,
+    "exam2CumulativeAfterBatch028": {
+      "pediatric": 39,
+      "surgical": 30
+    },
+    "targets": {
+      "pediatric": "36–45/300",
+      "surgical": "24–30/300"
+    }
+  },
+  "evidenceReview": "Author-level review of cited professional guidance and clinical applicability. Not independently clinician-reviewed.",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "duplicateReview": "Compared against recent inventory (Batches 024–027); no exact repeated tested decision identified. Full-bank semantic duplicate screening remains outstanding.",
+  "limitations": "Several references predate 2025 and require final currency review."
+}
