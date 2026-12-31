@@ -16,15 +16,32 @@
   },
   "answerDistribution": {
     "A": 5,
-    "B": 6,
-    "C": 5,
-    "D": 4
+    "B": 8,
+    "C": 4,
+    "D": 3
+  },
+  "domainDistribution": {
+    "Cardiovascular": 6,
+    "Dermatologic": 2,
+    "Eyes/Ears/Nose/Throat": 1,
+    "Genitourinary": 1,
+    "Musculoskeletal": 1,
+    "Professional Practice": 4,
+    "Psychiatry/Behavioral": 4,
+    "Renal": 1
+  },
+  "clinicalTaskDistribution": {
+    "foundational_scientific_concepts": 2,
+    "health_maintenance_prevention": 2,
+    "history_taking_physical_examination": 6,
+    "most_likely_diagnosis": 7,
+    "professional_practice": 3
   },
   "overlays": {
     "pediatric": 3,
     "surgical": 1,
     "exam2CumulativeAfterBatch": {
-      "pediatric": 37,
+      "pediatric": 41,
       "surgical": 28
     },
     "targets": {
@@ -32,24 +49,8 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level item review against the cited professional guidance; scope, patient applicability, correct answer, rationale, each distractor explanation, and clinical pearl checked. Not independently clinician-reviewed.",
+  "evidenceReview": "Author-level review of each new vignette, keyed answer, rationale, distractor explanation, clinical pearl, and topic-matched reference. This does not establish source currency or independent clinician review; claim-level source verification remains open.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared subcategory, vignette, and clinical decision against the recent reviewed inventory (Batches 019–024) and known earlier topic list; no direct repeated decision identified. No full-bank semantic duplicate scan.",
-  "correctiveAudit": {
-    "duplicateRemediation": [
-      "PANCE-0519 replaced repeated unstable-ectopic-pregnancy decision with PCOS clinical-assessment item"
-    ]
-  },
-  "referenceCurrencyUpdates": [
-    {
-      "id": "PANCE-0519",
-      "change": "Replaced the superseded 2013 Endocrine Society PCOS citation with the 2023 international evidence-based PCOS guideline.",
-      "status": "citation updated; item recommendation and answer still require item-level verification."
-    },
-    {
-      "id": "PANCE-0512",
-      "change": "Clarified that the 2018 USPSTF cervical screening statement remains the final USPSTF recommendation while an update is in progress; added the 2024 USPSTF draft and 2026 HRSA guideline as separately labelled non-final/effective-later context.",
-      "status": "references updated; do not treat the draft or HRSA 2027-effective guidance as the current USPSTF final recommendation."
-    }
-  ]
+  "duplicateReview": "Replacement topics were compared against known repeated-decision clusters and recent inventory. A full-bank semantic duplicate scan remains outstanding.",
+  "replacement": "All 20 items in Batch 025 were substantively replaced while preserving IDs PANCE-0501–PANCE-0520 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, health maintenance, and professional-practice decisions; it removes 7 intervention and 7 pharmacotherapy items from the batch."
 }
