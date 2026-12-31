@@ -145,42 +145,6 @@
   },
   {
     "id": "PANCE-0625",
-    "domain": "Pulmonary",
-    "subcategory": "Pulmonary hypertension—right ventricular failure",
-    "clinicalTask": "most_likely_diagnosis",
-    "population": "Adult",
-    "difficulty": "moderate",
-    "stem": "A 52-year-old has progressive exertional dyspnea, syncope, elevated jugular venous pressure, loud P2, and peripheral edema. Echocardiography suggests marked right ventricular enlargement and elevated pulmonary pressures. Which test confirms pulmonary hypertension and characterizes its hemodynamics?",
-    "options": {
-      "A": "Right heart catheterization",
-      "B": "Exercise ECG",
-      "C": "CT pulmonary angiography alone",
-      "D": "Spirometry alone"
-    },
-    "correctAnswer": "A",
-    "rationale": "Right heart catheterization is required to confirm pulmonary hypertension, measure pulmonary artery pressures, wedge pressure, and pulmonary vascular resistance, and distinguish precapillary from postcapillary disease.",
-    "distractorRationales": {
-      "A": "",
-      "B": "Exercise ECG cannot establish pulmonary hemodynamics.",
-      "C": "CT angiography may identify thromboembolic disease but does not confirm or classify pulmonary hypertension.",
-      "D": "Spirometry helps evaluate lung disease but does not establish the hemodynamic diagnosis."
-    },
-    "clinicalPearl": "Echocardiography estimates probability; right heart catheterization confirms and classifies pulmonary hypertension.",
-    "references": [
-      {
-        "organization": "Authoritative clinical guideline or medical reference",
-        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Pulmonary hypertension—right ventricular failure",
-        "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Pulmonary-Hypertension"
-      }
-    ],
-    "pediatric": false,
-    "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
-  },
-  {
-    "id": "PANCE-0626",
     "domain": "Gastrointestinal/Nutrition",
     "subcategory": "Crohn disease—perianal fistulizing complication",
     "clinicalTask": "most_likely_diagnosis",
@@ -188,16 +152,16 @@
     "difficulty": "moderate",
     "stem": "A 28-year-old with chronic diarrhea, weight loss, and intermittent right lower quadrant pain reports drainage from an opening near the anus. Pelvic MRI demonstrates a complex perianal fistula. Colonoscopy shows patchy ileocolonic inflammation with skip lesions. Which diagnosis best explains the findings?",
     "options": {
-      "A": "Ulcerative colitis",
-      "B": "Crohn disease",
+      "A": "Crohn disease",
+      "B": "Ulcerative colitis",
       "C": "Irritable bowel syndrome",
       "D": "Microscopic colitis"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "rationale": "Crohn disease causes transmural, discontinuous inflammation and can produce strictures, abscesses, and fistulas. Perianal fistulizing disease with skip lesions strongly supports Crohn disease.",
     "distractorRationales": {
-      "A": "Ulcerative colitis is typically continuous and mucosal, beginning in the rectum; complex fistulas are atypical.",
-      "B": "",
+      "A": "",
+      "B": "Ulcerative colitis is typically continuous and mucosal, beginning in the rectum; complex fistulas are atypical.",
       "C": "IBS does not cause objective inflammatory lesions, weight loss, or fistulas.",
       "D": "Microscopic colitis causes chronic watery diarrhea with often normal-appearing colon and does not produce fistulas."
     },
@@ -216,7 +180,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0627",
+    "id": "PANCE-0626",
     "domain": "Gastrointestinal/Nutrition",
     "subcategory": "Acute mesenteric ischemia—urgent diagnostic approach",
     "clinicalTask": "diagnostic_studies",
@@ -225,16 +189,16 @@
     "stem": "A 74-year-old with atrial fibrillation develops sudden severe abdominal pain. The abdomen is initially soft with minimal tenderness, and lactate is elevated. Renal function is adequate for contrast. Which diagnostic study is most appropriate?",
     "options": {
       "A": "Abdominal ultrasound as the definitive test",
-      "B": "Colonoscopy before vascular imaging",
-      "C": "Urgent CT angiography of the abdomen and pelvis",
+      "B": "Urgent CT angiography of the abdomen and pelvis",
+      "C": "Colonoscopy before vascular imaging",
       "D": "Wait for peritoneal signs before imaging"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "B",
     "rationale": "Acute mesenteric ischemia often presents with pain out of proportion to examination findings. CT angiography is the preferred urgent diagnostic study when feasible and should not be delayed until peritonitis develops.",
     "distractorRationales": {
       "A": "Ultrasound is not sufficiently reliable to exclude acute mesenteric arterial occlusion.",
-      "B": "Colonoscopy is not the initial diagnostic test and may delay urgent vascular assessment.",
-      "C": "",
+      "B": "",
+      "C": "Colonoscopy is not the initial diagnostic test and may delay urgent vascular assessment.",
       "D": "Peritoneal signs can indicate advanced infarction; waiting risks irreversible bowel necrosis."
     },
     "clinicalPearl": "Severe abdominal pain out of proportion to early examination, especially with embolic risk, warrants immediate CT angiography.",
@@ -252,7 +216,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0628",
+    "id": "PANCE-0627",
     "domain": "Endocrine",
     "subcategory": "Primary hyperaldosteronism—screening test",
     "clinicalTask": "diagnostic_studies",
@@ -262,16 +226,16 @@
     "options": {
       "A": "Random serum cortisol alone",
       "B": "24-hour urinary catecholamines",
-      "C": "Serum TSH",
-      "D": "Plasma aldosterone-to-renin ratio"
+      "C": "Plasma aldosterone-to-renin ratio",
+      "D": "Serum TSH"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "C",
     "rationale": "Resistant hypertension and spontaneous hypokalemia warrant screening for primary aldosteronism using the aldosterone-to-renin ratio, with attention to medication effects and potassium status.",
     "distractorRationales": {
       "A": "Cortisol testing evaluates hypercortisolism and does not screen for aldosterone excess.",
       "B": "Catecholamine testing evaluates pheochromocytoma, not primary aldosteronism.",
-      "C": "TSH does not assess mineralocorticoid excess.",
-      "D": ""
+      "C": "",
+      "D": "TSH does not assess mineralocorticoid excess."
     },
     "clinicalPearl": "Correct hypokalemia and account for interfering antihypertensives when interpreting the aldosterone-to-renin ratio.",
     "references": [
@@ -288,7 +252,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0629",
+    "id": "PANCE-0628",
     "domain": "Endocrine",
     "subcategory": "Adrenal crisis—immediate treatment",
     "clinicalTask": "clinical_intervention",
@@ -296,18 +260,18 @@
     "difficulty": "moderate",
     "stem": "A 37-year-old with known primary adrenal insufficiency presents with vomiting, abdominal pain, profound weakness, blood pressure 78/44 mm Hg, sodium 124 mEq/L, potassium 5.8 mEq/L, and glucose 54 mg/dL. What is the immediate treatment?",
     "options": {
-      "A": "IV hydrocortisone and rapid isotonic fluid resuscitation, with dextrose as indicated",
-      "B": "Oral fludrocortisone only",
-      "C": "Fluid restriction and insulin",
-      "D": "Wait for serum cortisol and ACTH results before treatment"
+      "A": "Oral fludrocortisone only",
+      "B": "Fluid restriction and insulin",
+      "C": "Wait for serum cortisol and ACTH results before treatment",
+      "D": "IV hydrocortisone and rapid isotonic fluid resuscitation, with dextrose as indicated"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "D",
     "rationale": "Adrenal crisis is life-threatening and requires immediate parenteral hydrocortisone and isotonic saline; treat hypoglycemia with dextrose. Draw cortisol and ACTH first if this causes no delay.",
     "distractorRationales": {
-      "A": "",
-      "B": "Oral mineralocorticoid alone is inadequate in shock and vomiting; high-dose hydrocortisone provides glucocorticoid and sufficient mineralocorticoid activity acutely.",
-      "C": "Fluid restriction worsens hypovolemia; insulin would worsen hypoglycemia and is not indicated for the described electrolyte pattern.",
-      "D": "Treatment must not wait for confirmatory laboratory results in suspected adrenal crisis."
+      "A": "Oral mineralocorticoid alone is inadequate in shock and vomiting; high-dose hydrocortisone provides glucocorticoid and sufficient mineralocorticoid activity acutely.",
+      "B": "Fluid restriction worsens hypovolemia; insulin would worsen hypoglycemia and is not indicated for the described electrolyte pattern.",
+      "C": "Treatment must not wait for confirmatory laboratory results in suspected adrenal crisis.",
+      "D": ""
     },
     "clinicalPearl": "In a patient with adrenal insufficiency and shock, give stress-dose hydrocortisone and fluids immediately; do not delay for testing.",
     "references": [
@@ -324,7 +288,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0630",
+    "id": "PANCE-0629",
     "domain": "Renal",
     "subcategory": "Membranous nephropathy—nephrotic syndrome evaluation",
     "clinicalTask": "diagnostic_studies",
@@ -332,16 +296,16 @@
     "difficulty": "moderate",
     "stem": "A 56-year-old has edema, serum albumin 2.1 g/dL, and urine protein excretion of 7 g/day. Kidney biopsy shows thickened capillary walls with subepithelial immune deposits. Which antibody is most associated with primary membranous nephropathy?",
     "options": {
-      "A": "Anti-dsDNA antibody",
-      "B": "Anti-PLA2R antibody",
+      "A": "Anti-PLA2R antibody",
+      "B": "Anti-dsDNA antibody",
       "C": "Anti-GBM antibody",
       "D": "Anti-centromere antibody"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "A",
     "rationale": "Anti-PLA2R antibodies are associated with primary membranous nephropathy and can support diagnosis and disease monitoring in the appropriate clinical context. Evaluate for secondary causes as indicated.",
     "distractorRationales": {
-      "A": "Anti-dsDNA is associated with SLE and lupus nephritis.",
-      "B": "",
+      "A": "",
+      "B": "Anti-dsDNA is associated with SLE and lupus nephritis.",
       "C": "Anti-GBM antibodies cause anti-GBM disease with rapidly progressive glomerulonephritis and often pulmonary hemorrhage.",
       "D": "Anti-centromere antibodies are associated with limited systemic sclerosis."
     },
@@ -360,43 +324,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0631",
-    "domain": "Renal",
-    "subcategory": "Polycystic kidney disease—intracranial aneurysm counseling",
-    "clinicalTask": "clinical_intervention",
-    "population": "Adult",
-    "difficulty": "moderate",
-    "stem": "A 39-year-old with autosomal dominant polycystic kidney disease asks about screening for intracranial aneurysm. The patient's parent died from aneurysmal subarachnoid hemorrhage. What is the most appropriate recommendation?",
-    "options": {
-      "A": "Screen every patient with ADPKD using catheter angiography annually",
-      "B": "Reassure that ADPKD is unrelated to intracranial aneurysms",
-      "C": "Discuss screening with noncontrast time-of-flight MRA because of the strong family history",
-      "D": "Order routine lumbar puncture screening"
-    },
-    "correctAnswer": "C",
-    "rationale": "ADPKD is associated with intracranial aneurysms. Screening is particularly considered for patients with a personal or family history of aneurysm or subarachnoid hemorrhage; noncontrast MRA is commonly preferred to avoid contrast exposure.",
-    "distractorRationales": {
-      "A": "Routine annual invasive angiography is not recommended and carries procedural risk.",
-      "B": "ADPKD is associated with increased intracranial aneurysm prevalence, especially in those with relevant family history.",
-      "C": "",
-      "D": "Lumbar puncture does not screen for an asymptomatic aneurysm."
-    },
-    "clinicalPearl": "In ADPKD, family history of intracranial aneurysm or subarachnoid hemorrhage is an important reason to discuss noninvasive screening.",
-    "references": [
-      {
-        "organization": "Authoritative clinical guideline or medical reference",
-        "publicationDate": "Publication date and currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Polycystic kidney disease—intracranial aneurysm counseling",
-        "url": "https://kdigo.org/guidelines/autosomal-dominant-polycystic-kidney-disease-adpkd/"
-      }
-    ],
-    "pediatric": false,
-    "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
-  },
-  {
-    "id": "PANCE-0632",
+    "id": "PANCE-0630",
     "domain": "Neurologic",
     "subcategory": "Huntington disease—clinical syndrome",
     "clinicalTask": "most_likely_diagnosis",
@@ -405,17 +333,17 @@
     "stem": "A 46-year-old has progressive involuntary choreiform movements, irritability, impaired executive function, and a parent with a similar illness. Which genetic abnormality is responsible for the suspected disorder?",
     "options": {
       "A": "CTG repeat expansion in DMPK",
-      "B": "Mutation in the dystrophin gene",
-      "C": "Deletion of chromosome 22q11.2",
-      "D": "CAG trinucleotide repeat expansion in the HTT gene"
+      "B": "CAG trinucleotide repeat expansion in the HTT gene",
+      "C": "Mutation in the dystrophin gene",
+      "D": "Deletion of chromosome 22q11.2"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "rationale": "Huntington disease is an autosomal dominant neurodegenerative disorder caused by CAG repeat expansion in HTT on chromosome 4, producing chorea, psychiatric symptoms, and cognitive decline.",
     "distractorRationales": {
       "A": "CTG expansion in DMPK causes myotonic dystrophy type 1.",
-      "B": "Dystrophin mutations cause Duchenne or Becker muscular dystrophy.",
-      "C": "22q11.2 deletion causes DiGeorge/velocardiofacial syndrome.",
-      "D": ""
+      "B": "",
+      "C": "Dystrophin mutations cause Duchenne or Becker muscular dystrophy.",
+      "D": "22q11.2 deletion causes DiGeorge/velocardiofacial syndrome."
     },
     "clinicalPearl": "A family history of chorea with progressive psychiatric and executive changes should prompt consideration of Huntington disease and genetic counseling.",
     "references": [
@@ -432,7 +360,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0633",
+    "id": "PANCE-0631",
     "domain": "Neurologic",
     "subcategory": "Cauda equina syndrome—emergency management",
     "clinicalTask": "clinical_intervention",
@@ -440,17 +368,17 @@
     "difficulty": "moderate",
     "stem": "A 51-year-old with acute severe low back pain develops bilateral leg weakness, saddle anesthesia, urinary retention, and reduced anal tone. What is the most appropriate next step?",
     "options": {
-      "A": "Emergency MRI of the lumbar spine and immediate neurosurgical consultation",
-      "B": "Outpatient physical therapy and reassessment in two weeks",
-      "C": "Oral corticosteroids and routine follow-up",
+      "A": "Outpatient physical therapy and reassessment in two weeks",
+      "B": "Oral corticosteroids and routine follow-up",
+      "C": "Emergency MRI of the lumbar spine and immediate neurosurgical consultation",
       "D": "Lumbar radiographs only"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "Saddle anesthesia, urinary retention, and bilateral neurologic deficits indicate possible cauda equina syndrome. This requires emergency MRI and immediate surgical consultation because decompression may be time-sensitive.",
     "distractorRationales": {
-      "A": "",
-      "B": "Outpatient therapy risks permanent bladder, bowel, and motor deficits.",
-      "C": "Steroids do not substitute for urgent diagnosis and decompression when compressive cauda equina syndrome is present.",
+      "A": "Outpatient therapy risks permanent bladder, bowel, and motor deficits.",
+      "B": "Steroids do not substitute for urgent diagnosis and decompression when compressive cauda equina syndrome is present.",
+      "C": "",
       "D": "Plain radiographs cannot adequately assess neural compression or establish the diagnosis."
     },
     "clinicalPearl": "New urinary retention with saddle anesthesia is a spinal emergency; do not delay MRI and specialist assessment.",
@@ -468,7 +396,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0634",
+    "id": "PANCE-0632",
     "domain": "Musculoskeletal",
     "subcategory": "Septic arthritis—diagnostic aspiration",
     "clinicalTask": "diagnostic_studies",
@@ -477,17 +405,17 @@
     "stem": "A 62-year-old with diabetes has an acutely hot, swollen knee, fever, and inability to bear weight. Which action is most appropriate before antibiotics if the patient is hemodynamically stable and aspiration can be performed promptly?",
     "options": {
       "A": "Order serum uric acid and treat presumed gout without aspiration",
-      "B": "Urgent arthrocentesis for synovial cell count, Gram stain, and culture",
-      "C": "Inject intra-articular glucocorticoid",
-      "D": "Delay evaluation until blood cultures finalize"
+      "B": "Inject intra-articular glucocorticoid",
+      "C": "Delay evaluation until blood cultures finalize",
+      "D": "Urgent arthrocentesis for synovial cell count, Gram stain, and culture"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "rationale": "Septic arthritis is an emergency. Prompt arthrocentesis for synovial analysis and culture is essential; obtain blood cultures and begin empiric antibiotics after sampling when feasible, without delaying treatment in an unstable patient.",
     "distractorRationales": {
       "A": "Serum urate neither confirms nor excludes gout and cannot rule out joint infection.",
-      "B": "",
-      "C": "Intra-articular glucocorticoid is contraindicated until infection is excluded.",
-      "D": "Waiting for blood culture results delays joint diagnosis and treatment."
+      "B": "Intra-articular glucocorticoid is contraindicated until infection is excluded.",
+      "C": "Waiting for blood culture results delays joint diagnosis and treatment.",
+      "D": ""
     },
     "clinicalPearl": "A hot monoarthritis with fever requires urgent aspiration; crystals do not exclude concomitant septic arthritis.",
     "references": [
@@ -504,7 +432,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0635",
+    "id": "PANCE-0633",
     "domain": "Musculoskeletal",
     "subcategory": "Systemic sclerosis—renal crisis",
     "clinicalTask": "clinical_intervention",
@@ -512,17 +440,17 @@
     "difficulty": "moderate",
     "stem": "A 45-year-old with diffuse cutaneous systemic sclerosis develops abrupt severe hypertension, headache, rising creatinine, and microangiopathic hemolytic anemia. Which medication should be started promptly?",
     "options": {
-      "A": "High-dose glucocorticoids",
-      "B": "NSAID monotherapy",
-      "C": "An ACE inhibitor, such as captopril, with urgent inpatient management",
+      "A": "An ACE inhibitor, such as captopril, with urgent inpatient management",
+      "B": "High-dose glucocorticoids",
+      "C": "NSAID monotherapy",
       "D": "A calcium supplement alone"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "rationale": "Scleroderma renal crisis presents with abrupt hypertension and acute kidney injury, often with microangiopathic hemolysis. ACE inhibition should be initiated promptly and titrated, even if creatinine initially rises.",
     "distractorRationales": {
-      "A": "High-dose glucocorticoids are associated with increased risk of scleroderma renal crisis and are not treatment.",
-      "B": "NSAIDs can worsen renal perfusion and do not treat the underlying crisis.",
-      "C": "",
+      "A": "",
+      "B": "High-dose glucocorticoids are associated with increased risk of scleroderma renal crisis and are not treatment.",
+      "C": "NSAIDs can worsen renal perfusion and do not treat the underlying crisis.",
       "D": "Calcium supplementation has no role in treating acute renal crisis."
     },
     "clinicalPearl": "In systemic sclerosis with new severe hypertension and AKI, suspect renal crisis and start ACE inhibition urgently.",
@@ -540,7 +468,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0636",
+    "id": "PANCE-0634",
     "domain": "Hematologic",
     "subcategory": "Neutropenic fever—empiric antibiotic choice",
     "clinicalTask": "pharmaceutical_therapeutics",
@@ -549,17 +477,17 @@
     "stem": "A 58-year-old receiving induction chemotherapy has an oral temperature of 38.4°C and an absolute neutrophil count of 300/µL. The patient is hemodynamically stable. After obtaining blood cultures, which empiric therapy is most appropriate?",
     "options": {
       "A": "Oral amoxicillin alone",
-      "B": "Wait for culture results before antibiotics",
-      "C": "Topical antifungal therapy only",
-      "D": "Prompt IV antipseudomonal beta-lactam therapy, such as cefepime"
+      "B": "Prompt IV antipseudomonal beta-lactam therapy, such as cefepime",
+      "C": "Wait for culture results before antibiotics",
+      "D": "Topical antifungal therapy only"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "rationale": "Fever with profound neutropenia is an emergency. Obtain cultures promptly and administer empiric IV antipseudomonal therapy such as cefepime, piperacillin-tazobactam, or meropenem, guided by local resistance patterns and patient factors.",
     "distractorRationales": {
       "A": "Oral amoxicillin lacks adequate broad gram-negative and Pseudomonas coverage for high-risk febrile neutropenia.",
-      "B": "Antibiotics must not be delayed while awaiting culture results.",
-      "C": "Topical antifungals do not provide empiric systemic antibacterial coverage.",
-      "D": ""
+      "B": "",
+      "C": "Antibiotics must not be delayed while awaiting culture results.",
+      "D": "Topical antifungals do not provide empiric systemic antibacterial coverage."
     },
     "clinicalPearl": "In febrile neutropenia, cultures are obtained rapidly but empiric antipseudomonal antibiotics should be started urgently, ideally within an hour of triage.",
     "references": [
@@ -576,7 +504,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0637",
+    "id": "PANCE-0635",
     "domain": "Hematologic",
     "subcategory": "Hemolytic anemia—G6PD deficiency trigger",
     "clinicalTask": "most_likely_diagnosis",
@@ -584,17 +512,17 @@
     "difficulty": "moderate",
     "stem": "A 23-year-old develops jaundice and dark urine two days after taking an oxidant medication. Labs show anemia, elevated indirect bilirubin, low haptoglobin, and bite cells on smear. Which diagnosis is most likely?",
     "options": {
-      "A": "Glucose-6-phosphate dehydrogenase deficiency",
-      "B": "Hereditary spherocytosis",
-      "C": "Iron-deficiency anemia",
+      "A": "Hereditary spherocytosis",
+      "B": "Iron-deficiency anemia",
+      "C": "Glucose-6-phosphate dehydrogenase deficiency",
       "D": "Aplastic anemia"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "G6PD deficiency causes episodic oxidative hemolysis after triggers such as certain medications, infection, or fava beans. Bite cells and Heinz bodies support oxidative red-cell injury.",
     "distractorRationales": {
-      "A": "",
-      "B": "Hereditary spherocytosis produces spherocytes and chronic extravascular hemolysis, not classic oxidant-triggered bite cells.",
-      "C": "Iron deficiency causes microcytosis and low iron stores rather than acute hemolysis.",
+      "A": "Hereditary spherocytosis produces spherocytes and chronic extravascular hemolysis, not classic oxidant-triggered bite cells.",
+      "B": "Iron deficiency causes microcytosis and low iron stores rather than acute hemolysis.",
+      "C": "",
       "D": "Aplastic anemia causes marrow failure with pancytopenia, not isolated oxidative hemolysis."
     },
     "clinicalPearl": "Ask about recent drugs and infections in acute hemolysis; G6PD enzyme activity can be falsely normal during an acute episode and may need repeat testing.",
@@ -612,7 +540,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0638",
+    "id": "PANCE-0636",
     "domain": "Reproductive",
     "subcategory": "Placental abruption—maternal stabilization",
     "clinicalTask": "clinical_intervention",
@@ -621,17 +549,17 @@
     "stem": "A 30-year-old at 35 weeks' gestation presents with painful vaginal bleeding, uterine tenderness, frequent contractions, and a nonreassuring fetal heart tracing. Maternal blood pressure is falling. What is the most appropriate management?",
     "options": {
       "A": "Discharge after reassuring ultrasound because ultrasound excludes abruption",
-      "B": "Stabilize the mother, activate obstetric emergency response, and expedite delivery based on maternal-fetal status",
-      "C": "Perform digital cervical examination before stabilization",
-      "D": "Administer tocolysis and observe despite maternal instability"
+      "B": "Perform digital cervical examination before stabilization",
+      "C": "Administer tocolysis and observe despite maternal instability",
+      "D": "Stabilize the mother, activate obstetric emergency response, and expedite delivery based on maternal-fetal status"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "rationale": "Painful bleeding, uterine tenderness, contractions, and fetal compromise suggest placental abruption. Maternal resuscitation and urgent obstetric management are priorities; delivery is expedited when maternal or fetal status is unstable.",
     "distractorRationales": {
       "A": "Ultrasound has limited sensitivity and a negative study does not exclude abruption.",
-      "B": "",
-      "C": "Digital examination should not precede stabilization and placental location assessment when bleeding is present.",
-      "D": "Tocolysis is inappropriate in significant abruption with maternal instability and fetal compromise."
+      "B": "Digital examination should not precede stabilization and placental location assessment when bleeding is present.",
+      "C": "Tocolysis is inappropriate in significant abruption with maternal instability and fetal compromise.",
+      "D": ""
     },
     "clinicalPearl": "Placental abruption is primarily a clinical diagnosis; stabilize the mother and do not let a negative ultrasound delay urgent care.",
     "references": [
@@ -648,7 +576,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0639",
+    "id": "PANCE-0637",
     "domain": "Pediatrics",
     "subcategory": "Hirschsprung disease—diagnostic confirmation",
     "clinicalTask": "diagnostic_studies",
@@ -656,17 +584,17 @@
     "difficulty": "moderate",
     "stem": "A 3-week-old has abdominal distention, bilious vomiting, and failure to pass meconium in the first 48 hours after birth. Rectal examination produces explosive stool passage. Which test confirms the suspected diagnosis?",
     "options": {
-      "A": "Stool culture",
-      "B": "Serum sweat chloride",
-      "C": "Rectal suction biopsy demonstrating absence of ganglion cells",
+      "A": "Rectal suction biopsy demonstrating absence of ganglion cells",
+      "B": "Stool culture",
+      "C": "Serum sweat chloride",
       "D": "Upper GI endoscopy"
     },
-    "correctAnswer": "C",
+    "correctAnswer": "A",
     "rationale": "Hirschsprung disease is congenital aganglionosis of the distal bowel. Rectal suction biopsy demonstrating absent ganglion cells is the diagnostic standard; contrast enema can help define the transition zone.",
     "distractorRationales": {
-      "A": "Stool culture does not diagnose enteric aganglionosis.",
-      "B": "Sweat chloride evaluates cystic fibrosis and does not establish Hirschsprung disease.",
-      "C": "",
+      "A": "",
+      "B": "Stool culture does not diagnose enteric aganglionosis.",
+      "C": "Sweat chloride evaluates cystic fibrosis and does not establish Hirschsprung disease.",
       "D": "Endoscopy is not the confirmatory test for distal colonic aganglionosis."
     },
     "clinicalPearl": "Delayed meconium passage and explosive stool after rectal exam should raise suspicion for Hirschsprung disease; confirm with rectal biopsy.",
@@ -684,7 +612,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0640",
+    "id": "PANCE-0638",
     "domain": "Eyes/Ears/Nose/Throat",
     "subcategory": "Central retinal vein occlusion—funduscopic findings",
     "clinicalTask": "most_likely_diagnosis",
@@ -693,17 +621,17 @@
     "stem": "A 69-year-old with hypertension and diabetes develops painless unilateral blurred vision. Fundoscopy shows diffuse retinal hemorrhages in all quadrants, dilated tortuous veins, and optic disc edema. Which diagnosis is most likely?",
     "options": {
       "A": "Central retinal artery occlusion",
-      "B": "Retinal detachment",
-      "C": "Acute optic neuritis",
-      "D": "Central retinal vein occlusion"
+      "B": "Central retinal vein occlusion",
+      "C": "Retinal detachment",
+      "D": "Acute optic neuritis"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "B",
     "rationale": "CRVO classically causes painless monocular visual impairment with widespread retinal hemorrhages, venous dilation and tortuosity, and disc edema—the 'blood and thunder' appearance.",
     "distractorRationales": {
       "A": "CRAO causes sudden profound visual loss with retinal whitening and a cherry-red spot, not diffuse venous hemorrhages.",
-      "B": "Retinal detachment causes a detached retinal membrane and field defect, not the described hemorrhagic fundus pattern.",
-      "C": "Optic neuritis usually causes painful subacute visual loss and color desaturation, often with a normal disc in retrobulbar disease.",
-      "D": ""
+      "B": "",
+      "C": "Retinal detachment causes a detached retinal membrane and field defect, not the described hemorrhagic fundus pattern.",
+      "D": "Optic neuritis usually causes painful subacute visual loss and color desaturation, often with a normal disc in retrobulbar disease."
     },
     "clinicalPearl": "Painless monocular visual loss with four-quadrant hemorrhages suggests CRVO; assess vascular risk factors and urgently involve ophthalmology.",
     "references": [
@@ -720,7 +648,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0641",
+    "id": "PANCE-0639",
     "domain": "Psychiatry/Behavioral",
     "subcategory": "Serotonin syndrome—recognition and initial management",
     "clinicalTask": "clinical_intervention",
@@ -728,17 +656,17 @@
     "difficulty": "moderate",
     "stem": "A 35-year-old taking sertraline is prescribed linezolid and develops agitation, diaphoresis, diarrhea, tremor, inducible ankle clonus, and hyperreflexia. Temperature is 38.1°C. What is the best initial management?",
     "options": {
-      "A": "Stop serotonergic agents and provide supportive care with benzodiazepines as needed",
-      "B": "Continue both medications and give a dopamine agonist",
-      "C": "Treat with dantrolene as the only intervention",
+      "A": "Continue both medications and give a dopamine agonist",
+      "B": "Treat with dantrolene as the only intervention",
+      "C": "Stop serotonergic agents and provide supportive care with benzodiazepines as needed",
       "D": "Administer a stimulant to reverse sedation"
     },
-    "correctAnswer": "A",
+    "correctAnswer": "C",
     "rationale": "The combination of serotonergic exposure, clonus, hyperreflexia, and autonomic symptoms indicates serotonin syndrome. Stop causative agents, provide supportive care, control agitation with benzodiazepines, and escalate cooling and critical care for severe toxicity.",
     "distractorRationales": {
-      "A": "",
-      "B": "Continuing the interacting drugs worsens serotonergic toxicity.",
-      "C": "Dantrolene is associated with malignant hyperthermia treatment and is not the sole or standard initial therapy for serotonin syndrome.",
+      "A": "Continuing the interacting drugs worsens serotonergic toxicity.",
+      "B": "Dantrolene is associated with malignant hyperthermia treatment and is not the sole or standard initial therapy for serotonin syndrome.",
+      "C": "",
       "D": "Stimulants worsen agitation and autonomic activation."
     },
     "clinicalPearl": "Clonus and hyperreflexia after a serotonergic drug interaction strongly suggest serotonin syndrome; discontinue agents and support the patient.",
@@ -756,7 +684,7 @@
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
-    "id": "PANCE-0642",
+    "id": "PANCE-0640",
     "domain": "Professional Practice",
     "subcategory": "Screening test interpretation—positive predictive value",
     "clinicalTask": "diagnostic_studies",
@@ -765,17 +693,17 @@
     "stem": "A screening test is used in a population with very low disease prevalence. The test has high sensitivity and specificity, but many positive results are false positives. Which statement best explains this finding?",
     "options": {
       "A": "Sensitivity necessarily decreases when prevalence decreases",
-      "B": "Positive predictive value decreases as disease prevalence decreases",
-      "C": "Specificity is always zero in low-prevalence populations",
-      "D": "A positive screening result establishes the diagnosis regardless of prevalence"
+      "B": "Specificity is always zero in low-prevalence populations",
+      "C": "A positive screening result establishes the diagnosis regardless of prevalence",
+      "D": "Positive predictive value decreases as disease prevalence decreases"
     },
-    "correctAnswer": "B",
+    "correctAnswer": "D",
     "rationale": "Positive predictive value depends on both test characteristics and pretest probability. When prevalence is low, a larger proportion of positive results may be false positives, reducing PPV even when sensitivity and specificity are high.",
     "distractorRationales": {
       "A": "Sensitivity is the proportion of affected patients who test positive and is not inherently changed by prevalence.",
-      "B": "",
-      "C": "Specificity is the proportion of unaffected patients who test negative and does not become zero because prevalence is low.",
-      "D": "A positive screening test often requires confirmatory testing, especially in low-prevalence populations."
+      "B": "Specificity is the proportion of unaffected patients who test negative and does not become zero because prevalence is low.",
+      "C": "A positive screening test often requires confirmatory testing, especially in low-prevalence populations.",
+      "D": ""
     },
     "clinicalPearl": "Interpret screening results in context: low prevalence lowers PPV and increases the importance of confirmatory testing.",
     "references": [
