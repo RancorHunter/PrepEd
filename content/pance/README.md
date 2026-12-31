@@ -46,10 +46,11 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 012:** 20/20 evidence-verified, IDs `PANCE-0251`–`PANCE-0270`.
 - **Batch 013:** 10/10 evidence-verified, IDs `PANCE-0271`–`PANCE-0280`.
 - **Batch 014:** 20/20 evidence-verified, IDs `PANCE-0281`–`PANCE-0300`.
+- **Batch 015:** 20/20 evidence-verified, IDs `PANCE-0301`–`PANCE-0320`.
 
 ## Current inventory (2026-12-30)
 
-- **Cumulative inventory:** 300/300 evidence-verified across fourteen batches. Exam 1 is complete.
+- **Cumulative inventory:** 320/320 evidence-verified across fifteen batches. Exam 1 is complete; Exam 2 has begun.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
 - **Batch 006 references:** 20/20 questions have topic-matched sources.
 - **Batch 006 duplicate screen:** no within-batch or cross-prior-130 duplicates/near-duplicates.
@@ -85,7 +86,7 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 - Pediatric overlay: 41/300 (13.67%), within the NCCPA 12–15% target.
 - Surgical overlay: 26/300 (8.67%), within the NCCPA 8–10% target.
-- Direct recount found 30 pediatric items among the 280 questions before Batch 014; Batch 013 QA had reported 29. Batch 014 records the reconciled cumulative count of 40.
+- Direct recount found 30 pediatric items among the 280 questions before Batch 014; Batch 013 QA had reported 29. Batch 014 records the reconciled cumulative count of 41.
 
 - **Batch 013 distractor explanations:** 30/30 individualized.
 - **Batch 013 references:** 10/10 questions have topic-matched sources.
@@ -151,3 +152,13 @@ All work remains confined to `feat/pance-question-bank` and the separate PANCE c
 - **Batch 014 overlays:** 11 pediatric and 1 surgical item.
 - **Batch 014 QA register:** `content/pance/reports/batch-014-qa.json`.
 - **Batch 014 evidence report:** `content/pance/reports/batch-014-evidence-audit-2026-12-30.md`.
+
+
+### Exam 2 — Batch 015
+
+- Batch 015 contains 20/20 evidence-verified questions, IDs `PANCE-0301`–`PANCE-0320`.
+- Pediatric overlay: 1/300 (0.33%) at this early stage; future Exam 2 batches must bring the total into the 12–15% target.
+- Surgical overlay: 0/300 at this early stage; future Exam 2 batches must bring the total into the 8–10% target.
+- All 60 distractor explanations are individualized; all 20 questions have topic-matched references.
+- QA register: `content/pance/reports/batch-015-qa.json`.
+- Evidence report: `content/pance/reports/batch-015-evidence-audit-2026-12-30.md`.

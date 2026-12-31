@@ -1,0 +1,232 @@
+{
+  "batch": 15,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-015.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0301",
+    "PANCE-0320"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 1,
+    "surgical": 0
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Compared topic, clinical scenario, and tested decision against Batches 001–014; no repeated clinical decision identified."
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Professional practice": 1,
+      "Dermatologic": 1,
+      "Endocrine": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "GI/nutrition": 2,
+      "Genitourinary": 1,
+      "Hematologic": 1,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Psychiatry/behavioral": 1,
+      "Pulmonary": 2,
+      "Renal": 1,
+      "Reproductive": 1
+    },
+    "batchTaskCounts": {
+      "history_taking_physical_examination": 3,
+      "pharmaceutical_therapeutics": 3,
+      "professional_practice": 1,
+      "diagnostic_laboratory_studies": 2,
+      "health_maintenance_prevention": 2,
+      "most_likely_diagnosis": 4,
+      "clinical_intervention": 3,
+      "foundational_scientific_concepts": 2
+    },
+    "exam2CumulativePediatric": 1,
+    "exam2PediatricPercentage": 0.33,
+    "exam2CumulativeSurgical": 0,
+    "exam2SurgicalPercentage": 0
+  },
+  "answerPositions": {
+    "A": 4,
+    "B": 9,
+    "C": 6,
+    "D": 1
+  },
+  "items": [
+    {
+      "id": "PANCE-0301",
+      "domain": "Cardiovascular",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Heart failure with preserved ejection fraction—symptom history",
+      "source": "2023 ACC Expert Consensus Decision Pathway on Management of Heart Failure With Preserved Ejection Fraction"
+    },
+    {
+      "id": "PANCE-0302",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Heart failure with preserved ejection fraction—SGLT2 inhibitor therapy",
+      "source": "2023 ACC Expert Consensus Decision Pathway on Management of Heart Failure With Preserved Ejection Fraction"
+    },
+    {
+      "id": "PANCE-0303",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "subcategory": "Scope of practice—recognizing limits of individual competence",
+      "source": "Guidelines for Ethical Conduct for the PA Profession"
+    },
+    {
+      "id": "PANCE-0304",
+      "domain": "Dermatologic",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Acne vulgaris—initial combination topical therapy",
+      "source": "Guidelines of Care for the Management of Acne Vulgaris"
+    },
+    {
+      "id": "PANCE-0305",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Cushing syndrome—initial biochemical screening",
+      "source": "The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline"
+    },
+    {
+      "id": "PANCE-0306",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Viral conjunctivitis—symptom history and avoidance of unnecessary antibiotics",
+      "source": "Conjunctivitis Preferred Practice Pattern"
+    },
+    {
+      "id": "PANCE-0307",
+      "domain": "GI/nutrition",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Spontaneous bacterial peritonitis—ascitic fluid neutrophil threshold",
+      "source": "Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome: 2021 Practice Guidance"
+    },
+    {
+      "id": "PANCE-0308",
+      "domain": "GI/nutrition",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Irritable bowel syndrome—characteristic symptom history",
+      "source": "ACG Clinical Guideline: Management of Irritable Bowel Syndrome"
+    },
+    {
+      "id": "PANCE-0309",
+      "domain": "Genitourinary",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Prostate cancer screening—shared decision-making in average-risk men",
+      "source": "Prostate Cancer: Screening"
+    },
+    {
+      "id": "PANCE-0310",
+      "domain": "Hematologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Polycythemia vera—JAK2 mutation and suppressed erythropoietin",
+      "source": "Polycythemia Vera: 2024 Update on Diagnosis, Risk-Stratification, and Management"
+    },
+    {
+      "id": "PANCE-0311",
+      "domain": "Infectious diseases",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Herpes zoster prevention—recombinant zoster vaccine schedule",
+      "source": "Shingles Vaccination"
+    },
+    {
+      "id": "PANCE-0312",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Community-acquired pneumonia—outpatient antibiotic selection with comorbidities",
+      "source": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline"
+    },
+    {
+      "id": "PANCE-0313",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Polymyalgia rheumatica—clinical recognition",
+      "source": "Recognition and Management of Polymyalgia Rheumatica and Giant Cell Arteritis"
+    },
+    {
+      "id": "PANCE-0314",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Giant cell arteritis—immediate treatment with threatened vision",
+      "source": "Guideline for the Management of Giant Cell Arteritis and Takayasu Arteritis"
+    },
+    {
+      "id": "PANCE-0315",
+      "domain": "Neurologic",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Essential tremor—clinical recognition",
+      "source": "Consensus Statement on the Classification of Tremors"
+    },
+    {
+      "id": "PANCE-0316",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Chronic insomnia—first-line behavioral treatment",
+      "source": "Behavioral and Psychological Treatments for Chronic Insomnia Disorder in Adults: An AASM Clinical Practice Guideline"
+    },
+    {
+      "id": "PANCE-0317",
+      "domain": "Pulmonary",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Idiopathic pulmonary fibrosis—clinical and radiographic recognition",
+      "source": "Idiopathic Pulmonary Fibrosis (An Update) and Progressive Pulmonary Fibrosis in Adults: An Official ATS/ERS/JRS/ALAT Clinical Practice Guideline"
+    },
+    {
+      "id": "PANCE-0318",
+      "domain": "Pulmonary",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Obstructive sleep apnea—positive airway pressure treatment",
+      "source": "Treatment of Adult Obstructive Sleep Apnea with Positive Airway Pressure: An AASM Clinical Practice Guideline"
+    },
+    {
+      "id": "PANCE-0319",
+      "domain": "Renal",
+      "clinicalTask": "foundational_scientific_concepts",
+      "subcategory": "Calcium nephrolithiasis—protective role of urinary citrate",
+      "source": "Nephrolithiasis"
+    },
+    {
+      "id": "PANCE-0320",
+      "domain": "Reproductive",
+      "clinicalTask": "foundational_scientific_concepts",
+      "subcategory": "Menopause transition—declining ovarian follicle function and gonadotropins",
+      "source": "The Postmenopausal Women"
+    }
+  ],
+  "notes": [
+    "Batch 015 begins Exam 2 and contains exactly 20 questions, IDs PANCE-0301 through PANCE-0320.",
+    "Exam 2 cumulative pediatric overlay is 1/300 (0.33%) and surgical overlay is 0/300; remaining Exam 2 batches must supply the required overlay totals.",
+    "All 20 questions have item-specific answer rationales, three individualized distractor explanations, clinical pearls, and topic-matched references.",
+    "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed."
+  ]
+}
