@@ -32,7 +32,7 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level question construction and structural review completed. Claim-level source verification remains pending; all 20 are marked complete_draft. No independent clinician review has occurred.",
+  "evidenceReview": "All 20 replacement questions received author-level answer-key, rationale, distractor, topic-matched source, and source-currency verification. None has independent clinician review.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Replacement topics were compared with known repeated-decision clusters and recent inventory. Full-bank semantic duplicate review remains outstanding.",
   "correctiveAudit": {
@@ -60,7 +60,7 @@
       "Renal": 2
     },
     "answerPositionsBalanced": true,
-    "sourceVerificationPending": true
+    "sourceVerificationPending": false
   },
   "domainDistribution": {
     "Cardiovascular": 1,
@@ -84,5 +84,41 @@
     "most_likely_diagnosis": 6,
     "professional_practice": 1
   },
-  "authoringStatus": "complete_draft"
+  "authoringStatus": "evidence_based_verified",
+  "status": "EVIDENCE_VERIFIED_NOT_INDEPENDENTLY_REVIEWED",
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "independentClinicianReview": false
+  },
+  "referenceCurrencyUpdates": [
+    {
+      "id": "PANCE-0466",
+      "change": "Updated rabies exposure assessment to CDC's 2026 clinical screening guidance."
+    },
+    {
+      "id": "PANCE-0471",
+      "change": "Updated orbital compartment syndrome to AAO EyeWiki guidance updated July 2026."
+    },
+    {
+      "id": "PANCE-0472",
+      "change": "Updated chronic rhinosinusitis to the 2025 AAO-HNSF Adult Sinusitis guideline."
+    },
+    {
+      "id": "PANCE-0473",
+      "change": "Updated aldosterone physiology to the current NCBI Bookshelf renin-angiotensin system chapter."
+    },
+    {
+      "id": "PANCE-0475",
+      "change": "Updated adult hepatitis B vaccination to CDC's page reviewed November 2026."
+    },
+    {
+      "id": "PANCE-0476",
+      "change": "Updated law-enforcement disclosure to HHS's current HIPAA Privacy Rule summary."
+    }
+  ]
 }
