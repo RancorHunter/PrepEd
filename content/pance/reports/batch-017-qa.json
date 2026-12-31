@@ -1,0 +1,231 @@
+{
+  "batch": 17,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-017.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0341",
+    "PANCE-0360"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 3,
+    "surgical": 3
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Compared clinical decision, patient scenario, and tested concept against Batches 001–016; no repeated decision identified."
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Pulmonary": 1,
+      "Cardiovascular": 1,
+      "GI/nutrition": 2,
+      "Endocrine": 2,
+      "Infectious diseases": 2,
+      "Musculoskeletal": 1,
+      "Genitourinary": 1,
+      "Neurologic": 2,
+      "Reproductive": 1,
+      "Hematologic": 1,
+      "Dermatologic": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "Psychiatry/behavioral": 1,
+      "Renal": 1,
+      "Professional practice": 1,
+      "Pediatrics": 1
+    },
+    "batchTaskCounts": {
+      "clinical_intervention": 7,
+      "pharmaceutical_therapeutics": 6,
+      "diagnostic_laboratory_studies": 3,
+      "health_maintenance_prevention": 1,
+      "most_likely_diagnosis": 2,
+      "professional_practice": 1
+    },
+    "exam2CumulativePediatric": 6,
+    "exam2PediatricPercentage": 2,
+    "exam2CumulativeSurgical": 5,
+    "exam2SurgicalPercentage": 1.67
+  },
+  "answerPositions": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "items": [
+    {
+      "id": "PANCE-0341",
+      "domain": "Pulmonary",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Acute bronchiolitis—supportive management",
+      "source": "Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis"
+    },
+    {
+      "id": "PANCE-0342",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "HFrEF—four foundational medication classes",
+      "source": "2024 ACC Expert Consensus Decision Pathway for Treatment of Heart Failure With Reduced Ejection Fraction"
+    },
+    {
+      "id": "PANCE-0343",
+      "domain": "GI/nutrition",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Acute pancreatitis—initial fluid resuscitation",
+      "source": "American College of Gastroenterology Guidelines: Management of Acute Pancreatitis"
+    },
+    {
+      "id": "PANCE-0344",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Diabetes mellitus—diagnostic threshold and confirmation",
+      "source": "Standards of Care in Diabetes—2025: Diagnosis and Classification of Diabetes"
+    },
+    {
+      "id": "PANCE-0345",
+      "domain": "Infectious diseases",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Infective endocarditis—dental prophylaxis eligibility",
+      "source": "Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement"
+    },
+    {
+      "id": "PANCE-0346",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Knee osteoarthritis—initial nonpharmacologic management",
+      "source": "2019 ACR/Arthritis Foundation Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee"
+    },
+    {
+      "id": "PANCE-0347",
+      "domain": "Genitourinary",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Acute bacterial prostatitis—recognition and examination precautions",
+      "source": "EAU Guidelines on Urological Infections"
+    },
+    {
+      "id": "PANCE-0348",
+      "domain": "Neurologic",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Bell palsy—early corticosteroids and eye protection",
+      "source": "Evidence-based Guideline Update: Steroids and Antivirals for Bell Palsy"
+    },
+    {
+      "id": "PANCE-0349",
+      "domain": "Reproductive",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Ectopic pregnancy—unstable patient requires operative management",
+      "source": "ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy"
+    },
+    {
+      "id": "PANCE-0350",
+      "domain": "Hematologic",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Venous thromboembolism—initial anticoagulation for proximal DVT",
+      "source": "ASH 2020 Guidelines for Management of Venous Thromboembolism: Treatment of DVT and PE"
+    },
+    {
+      "id": "PANCE-0351",
+      "domain": "Dermatologic",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Melanoma—preferred biopsy technique for suspicious pigmented lesion",
+      "source": "Guidelines of Care for the Management of Primary Cutaneous Melanoma"
+    },
+    {
+      "id": "PANCE-0352",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Acute bacterial rhinosinusitis—antibiotic threshold and first-line choice",
+      "source": "IDSA Clinical Practice Guideline for Acute Bacterial Rhinosinusitis in Children and Adults"
+    },
+    {
+      "id": "PANCE-0353",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Generalized anxiety disorder—first-line pharmacotherapy and psychotherapy",
+      "source": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)"
+    },
+    {
+      "id": "PANCE-0354",
+      "domain": "Renal",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Acute kidney injury—prerenal azotemia pattern",
+      "source": "KDIGO Clinical Practice Guideline for Acute Kidney Injury"
+    },
+    {
+      "id": "PANCE-0355",
+      "domain": "Infectious diseases",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Cellulitis—nonpurulent outpatient antimicrobial selection",
+      "source": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections"
+    },
+    {
+      "id": "PANCE-0356",
+      "domain": "GI/nutrition",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Acute cholecystitis—definitive treatment in a suitable operative candidate",
+      "source": "Tokyo Guidelines 2018: Flowchart for the Management of Acute Cholecystitis"
+    },
+    {
+      "id": "PANCE-0357",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "subcategory": "Informed consent—capacity and surrogate involvement",
+      "source": "Informed Consent: Code of Medical Ethics Opinion 2.1.1"
+    },
+    {
+      "id": "PANCE-0358",
+      "domain": "Pediatrics",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Acute otitis media—observation eligibility in older children",
+      "source": "The Diagnosis and Management of Acute Otitis Media"
+    },
+    {
+      "id": "PANCE-0359",
+      "domain": "Endocrine",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Primary hyperparathyroidism—biochemical diagnosis",
+      "source": "The American Association of Endocrine Surgeons Guidelines for Definitive Management of Primary Hyperparathyroidism"
+    },
+    {
+      "id": "PANCE-0360",
+      "domain": "Neurologic",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Testicular torsion—time-critical pediatric surgical emergency",
+      "source": "EAU Guidelines on Paediatric Urology: Acute Scrotum"
+    }
+  ],
+  "notes": [
+    "Batch 017 contains exactly 20 questions, IDs PANCE-0341 through PANCE-0360.",
+    "Exam 2 cumulative pediatric overlay is 6/300 (2.00%) and surgical overlay is 5/300 (1.67%). Remaining Exam 2 batches must supply the overlay totals needed to reach pediatric 12–15% and surgical 8–10%.",
+    "All 60 distractor explanations are individualized; all 20 questions have topic-matched references.",
+    "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed."
+  ]
+}
