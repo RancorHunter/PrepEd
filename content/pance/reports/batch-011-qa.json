@@ -1,6 +1,6 @@
 {
   "batch": 11,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-011.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0231",
     "PANCE-0250"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIALLY_VERIFIED_PENDING_REPLACEMENT_SOURCE_REVIEW",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 15,
+    "pendingEvidenceVerification": 5,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -30,27 +30,27 @@
       "Infectious diseases": 1,
       "Musculoskeletal": 1,
       "Neurologic": 1,
+      "Professional practice": 2,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 2,
       "Renal": 1,
-      "Reproductive": 1,
-      "Professional practice": 2
+      "Reproductive": 1
     },
     "byTask": {
+      "clinical_intervention": 1,
+      "diagnostic_laboratory_studies": 1,
+      "foundational_scientific_concepts": 1,
       "health_maintenance_prevention": 5,
       "history_taking_physical_examination": 7,
-      "pharmaceutical_therapeutics": 1,
-      "diagnostic_laboratory_studies": 1,
-      "clinical_intervention": 1,
       "most_likely_diagnosis": 2,
-      "foundational_scientific_concepts": 1,
+      "pharmaceutical_therapeutics": 1,
       "professional_practice": 2
     },
     "answerPositions": {
-      "A": 5,
-      "B": 5,
-      "C": 5,
-      "D": 5
+      "A": 10,
+      "B": 7,
+      "C": 3,
+      "D": 0
     }
   },
   "structuralChecks": {
@@ -66,20 +66,19 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
+    "correctAnswerCheckedForAll20": false,
+    "rationaleAndClinicalPearlCheckedForAll20": false,
+    "allThreeDistractorsCheckedForAll20": false,
+    "referencesMatchedToQuestionClaimsForAll20": false,
+    "sourceCurrencyReviewedForAll20": false,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "A normalized-token Jaccard screen of new stems plus subcategories against the 230 prior questions initially flagged four overlaps. Those four items were replaced and the screen rerun; no remaining pair met the 0.48 review threshold. This lexical screen is not a guarantee of semantic uniqueness."
+    "withinBatchSemanticDuplicateScreen": "PARTIAL: replacement items received targeted duplicate triage; full manual review remains outstanding.",
+    "crossBatchDuplicateScreen": "Automated lexical similarity triage was run against the full 300-question Exam 1 inventory. High-similarity pairs were reviewed for replacement; remaining clusters require manual semantic adjudication."
   },
   "semanticDuplicateScreen": {
-    "method": "Initial normalized-token Jaccard review of each new stem plus subcategory against the full 250-item inventory flagged four same-topic overlaps. Replaced PANCE-0231, PANCE-0239, PANCE-0240, and PANCE-0244 with distinct clinical decisions, then reran the review.",
-    "result": "Replacement topics are resistance-exercise prevention, cryptorchidism referral, G6PD oxidative hemolysis, and PTSD recognition. No remaining pair met the 0.48 lexical review threshold.",
-    "crossBatchComparedAgainst": 230,
-    "lexicalReviewThreshold": 0.48
+    "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
+    "result": "20 selected repeated or substantially similar decisions were replaced with distinct clinical decisions. Remaining high-overlap pairs are documented for further manual adjudication.",
+    "crossBatchComparedAgainst": 300
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -93,20 +92,20 @@
       "Infectious diseases": 1,
       "Musculoskeletal": 1,
       "Neurologic": 1,
+      "Professional practice": 2,
       "Psychiatry/behavioral": 1,
       "Pulmonary": 2,
       "Renal": 1,
-      "Reproductive": 1,
-      "Professional practice": 2
+      "Reproductive": 1
     },
     "batchTaskCounts": {
+      "clinical_intervention": 1,
+      "diagnostic_laboratory_studies": 1,
+      "foundational_scientific_concepts": 1,
       "health_maintenance_prevention": 5,
       "history_taking_physical_examination": 7,
-      "pharmaceutical_therapeutics": 1,
-      "diagnostic_laboratory_studies": 1,
-      "clinical_intervention": 1,
       "most_likely_diagnosis": 2,
-      "foundational_scientific_concepts": 1,
+      "pharmaceutical_therapeutics": 1,
       "professional_practice": 2
     },
     "exam1CumulativePediatric": 27,
@@ -181,16 +180,16 @@
     },
     {
       "id": "PANCE-0233",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Dermatologic",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "A changing lesion with ABCDE warning features requires histopathologic evaluation. Complete excisional biopsy with narrow margins, when feasible, preserves assessment of Breslow thickness and other prognostic features.",
+      "verificationSummary": "Necrotizing soft-tissue infection can progress rapidly and may initially have limited skin findings despite severe pain. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "ESMO",
-          "publicationDate": "2024",
-          "title": "Cutaneous Melanoma: ESMO Clinical Practice Guideline",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7618628/"
+          "organization": "Infectious Diseases Society of America",
+          "publicationDate": "2014",
+          "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
+          "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
       ]
     },
@@ -256,16 +255,16 @@
     },
     {
       "id": "PANCE-0238",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "GI/nutrition",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "USPSTF recommends screening average-risk asymptomatic adults from age 45 through 75. Acceptable strategies include annual FIT and colonoscopy every 10 years after a normal examination; intervals depend on the chosen test and findings.",
+      "verificationSummary": "The USPSTF recommends against screening asymptomatic adults for pancreatic cancer because no screening strategy has demonstrated a favorable balance of benefits and harms in the general population. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "USPSTF",
-          "publicationDate": "2021; current recommendation",
-          "title": "Colorectal Cancer: Screening",
-          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening"
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2019",
+          "title": "Pancreatic Cancer: Screening",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/pancreatic-cancer-screening"
         }
       ]
     },
@@ -316,31 +315,31 @@
     },
     {
       "id": "PANCE-0242",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Musculoskeletal",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Pain with overhead activity, relatively preserved passive range of motion, and weakness with resisted abduction or external rotation support rotator cuff pathology. The supraspinatus is commonly involved.",
+      "verificationSummary": "Rheumatoid arthritis commonly causes persistent symmetric inflammatory polyarthritis involving wrists and MCP/PIP joints, with prolonged morning stiffness that improves with movement. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "AAOS",
-          "publicationDate": "2025",
-          "title": "Management of Rotator Cuff Injuries: Clinical Practice Guideline",
-          "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/rotator-cuff-injuries/"
+          "organization": "American College of Rheumatology",
+          "publicationDate": "2021",
+          "title": "Rheumatoid Arthritis",
+          "url": "https://rheumatology.org/patients/rheumatoid-arthritis"
         }
       ]
     },
     {
       "id": "PANCE-0243",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Neurologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Brief position-triggered episodes with transient torsional upbeating nystagmus on Dix-Hallpike are typical of posterior-canal BPPV.",
+      "verificationSummary": "Normal pressure hydrocephalus classically presents with gait disturbance, cognitive impairment, and urinary urgency or incontinence, with ventriculomegaly on imaging. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "AAO-HNSF",
-          "publicationDate": "2017; current guideline",
-          "title": "Clinical Practice Guideline: Benign Paroxysmal Positional Vertigo (Update)",
-          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bppv/"
+          "organization": "National Institute of Neurological Disorders and Stroke",
+          "publicationDate": "2024",
+          "title": "Normal Pressure Hydrocephalus",
+          "url": "https://www.ninds.nih.gov/health-information/disorders/normal-pressure-hydrocephalus"
         }
       ]
     },
@@ -361,16 +360,16 @@
     },
     {
       "id": "PANCE-0245",
-      "status": "evidence_based_verified",
+      "status": "complete_draft",
       "domain": "Pulmonary",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "USPSTF recommends annual low-dose CT for adults aged 50–80 with at least 20 pack-years who currently smoke or quit within the past 15 years, provided they are candidates for and willing to undergo curative treatment.",
+      "verificationSummary": "Adults aged 50 years or older and adults aged 19–49 with specified risk conditions should receive a pneumococcal conjugate vaccine if not adequately vaccinated. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "USPSTF",
-          "publicationDate": "2021; current recommendation",
-          "title": "Lung Cancer: Screening",
-          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening"
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2026",
+          "title": "Adult Immunization Schedule Notes—Pneumococcal Vaccination",
+          "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html"
         }
       ]
     },
