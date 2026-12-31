@@ -33,7 +33,7 @@
 All 20 questions were manually compared with the 210 previously committed questions by clinical topic, scenario, tested decision, and task. No exact duplicate or substantially similar tested decision was identified. No numeric lexical or embedding similarity scan was run; this is not a mathematical guarantee of semantic uniqueness.
 
 ## Blueprint reconciliation
-The updated QA register records the remaining 70-question Exam 1 allocation against the January 2025 NCCPA blueprint. Pediatric cumulative count is 23 and surgical cumulative count is 22. Remaining overlays are 13–22 pediatric and 2–8 surgical questions to stay within the respective target ranges.
+The updated QA register records the remaining 70-question Exam 1 allocation against the January 2025 NCCPA blueprint. Pediatric cumulative count is 24 and surgical cumulative count is 22. Remaining overlays are 12–21 pediatric and 2–8 surgical questions to stay within the respective target ranges.
 
 ## Review status
 The evidence-based verification state reflects documented source and content checks. It does not mean the questions have undergone independent clinician review, formal item analysis, or runtime exam testing.
