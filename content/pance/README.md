@@ -67,8 +67,9 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Cumulative inventory:** 600/1,200 authored questions across 29 batches; Exam 2 corrective audit remains in progress.
 - **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300).
 - **Exam 2:** 300/300 populated (PANCE-0301–PANCE-0600); not release-verified. Content-domain and task-distribution remediation remain open.
+- **Cross-exam duplicate audit:** `content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md`; six duplicate decisions corrected in Batch 029, with further semantic adjudication, task rebalancing, and 80 draft evidence audits still open.
 - **Exam 1 overlays:** pediatric 41/300 (13.67%); surgical 26/300 (8.67%).
-- **Exam 2 overlays after corrective replacements:** pediatric 41/300 (13.67%; target 36–45); surgical 28/300 (9.33%; target 24–30).
+- **Exam 2 overlays after corrective replacements:** pediatric 40/300 (13.33%; target 36–45); surgical 29/300 (9.67%; target 24–30).
 - **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 025:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
 - **Batch 026:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
