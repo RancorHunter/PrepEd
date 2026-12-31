@@ -7,7 +7,7 @@ Batch 015 adds exactly 20 questions, IDs PANCE-0301 through PANCE-0320, beginnin
 - 20/20 have exactly four A–D options and one keyed answer.
 - 60/60 individualized distractor rationales; no generic placeholders.
 - 20/20 have topic-matched references.
-- Correct-answer positions: A=4, B=9, C=6, D=1.
+- Correct-answer positions: A=5, B=5, C=5, D=5.
 - Domain counts: Cardiovascular 2; Professional practice 1; Dermatologic 1; Endocrine 1; Eyes, Ears, Nose, and Throat 1; GI/nutrition 2; Genitourinary 1; Hematologic 1; Infectious diseases 2; Musculoskeletal 2; Neurologic 1; Psychiatry/behavioral 1; Pulmonary 2; Renal 1; Reproductive 1.
 - Task counts: history_taking_physical_examination 3; pharmaceutical_therapeutics 3; professional_practice 1; diagnostic_laboratory_studies 2; health_maintenance_prevention 2; most_likely_diagnosis 4; clinical_intervention 3; foundational_scientific_concepts 2.
 - Pediatric overlay: 1/300 (0.33%) at this early Exam 2 stage; additional pediatric items are required in later batches.
