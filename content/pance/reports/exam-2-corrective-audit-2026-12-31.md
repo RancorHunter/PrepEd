@@ -42,7 +42,7 @@
 - Replaced the flagged items with distinct decisions: `PANCE-0491` (somatic symptom disorder), `PANCE-0494` (vasopressin/AQP2 renal physiology), `PANCE-0499` (trigeminal neuralgia diagnosis), `PANCE-0501` (social anxiety history), `PANCE-0502` (hidradenitis suppurativa), `PANCE-0507` (asymptomatic carotid screening recommendation), `PANCE-0508` (screening ECG recommendation), `PANCE-0509` (bullous pemphigoid), `PANCE-0525` (anterior uveitis), `PANCE-0526` (testicular germ-cell tumor), `PANCE-0529` (inflammatory myopathy history), `PANCE-0533` (oxygen-hemoglobin dissociation curve), and `PANCE-0540` (mandatory reporting of suspected child abuse).
 - The corrected items were fetched back and compared again against the 300-question inventory. Remaining high-overlap pairs include some questions that test distinct clinical decisions within the same disease area; each still requires human semantic review.
 - Answer positions in Batches 024–026 were rebalanced to exactly A=5, B=5, C=5, D=5 per batch. Option text and distractor-rationale labels were remapped together, and each corrected file was fetched back to verify one key and three corresponding distractor explanations.
-- This work does not constitute independent clinician review or complete item-level source verification.
+- All 60 newly authored items in Batches 024–026 are explicitly marked `complete_draft` and `not_independently_reviewed` pending claim-level source verification. This work does not constitute independent clinician review or complete item-level source verification.
 
 ### Batch 021 clinical pearls
 - Replaced all 20 boolean `clinicalPearl` values with topic-specific clinical guidance.
