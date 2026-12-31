@@ -55,21 +55,21 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 021:** 20/20 evidence-verified, IDs `PANCE-0421`–`PANCE-0440`.
 - **Batch 022:** 20/20 evidence-verified, IDs `PANCE-0441`–`PANCE-0460`.
 - **Batch 023:** 20/20 evidence-verified, IDs `PANCE-0461`–`PANCE-0480`.
-- **Batch 024:** 20/20 structurally populated; all 20 remain `complete_draft` pending item-level evidence verification, IDs `PANCE-0481`–`PANCE-0500`.
-- **Batch 025:** 20/20 structurally populated; all 20 remain `complete_draft` pending item-level evidence verification, IDs `PANCE-0501`–`PANCE-0520`.
-- **Batch 026:** 20/20 structurally populated; all 20 remain `complete_draft` pending item-level evidence verification, IDs `PANCE-0521`–`PANCE-0540`.
+- **Batch 024:** 20/20 `evidence_based_verified`, IDs `PANCE-0481`–`PANCE-0500`.
+- **Batch 025:** 20/20 `evidence_based_verified`, IDs `PANCE-0501`–`PANCE-0520`.
+- **Batch 026:** 20/20 `evidence_based_verified`, IDs `PANCE-0521`–`PANCE-0540`.
 - **Batch 027:** 20/20 evidence-based questions, IDs `PANCE-0541`–`PANCE-0560`.
-- **Batch 028:** 20/20 structurally populated; all 20 remain `complete_draft` pending item-level evidence verification, IDs `PANCE-0561`–`PANCE-0580`.
+- **Batch 028:** 20/20 `evidence_based_verified`, IDs `PANCE-0561`–`PANCE-0580`.
 - **Batch 029:** 20/20 evidence-based questions, IDs `PANCE-0581`–`PANCE-0600`.
 
 ## Current inventory (2026-12-31)
 
 - **Cumulative inventory:** 600/1,200 populated questions across 29 batches; Exams 1–2 editorial/evidence finalization remains in progress.
-- **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300).
-- **Exam 2:** 300/300 populated (PANCE-0301–PANCE-0600); not release-verified. Content-domain and task-distribution remediation remain open.
-- **Cross-exam duplicate audit:** `content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md`; six duplicate decisions corrected in Batch 029, two task misclassifications corrected, 16-item task rebalance and manual semantic adjudication remain open.
-- **Exam 1 overlays:** pediatric 41/300 (13.67%); surgical 26/300 (8.67%).
-- **Exam 2 overlays after corrective replacements:** pediatric 40/300 (13.33%; target 36–45); surgical 29/300 (9.67%; target 24–30).
+- **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300); all 300 source citations have completed source-currency review.
+- **Exam 2:** 300/300 populated (PANCE-0301–PANCE-0600); all eight clinical-task distributions match targets. Small content-domain deviations are recorded transparently in the cross-exam audit; no unsupported relabeling was used.
+- **Cross-exam audit:** `content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md`; manual adjudication of the listed high-overlap clusters is complete. Six Batch 029 replacements and three additional confirmed duplicate replacements are documented. Exam 2 task totals match targets.
+- **Exam 1 overlays:** pediatric 40/300 (13.33%); surgical 26/300 (8.67%).
+- **Exam 2 overlays after direct recount:** pediatric 39/300 (13.00%; target 36–45); surgical 25/300 (8.33%; target 24–30).
 - **Batch 024:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
 - **Batch 025:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=6, C=5, D=4.
 - **Batch 026:** 20/20; 60/60 individualized distractor explanations; answer distribution A=5, B=5, C=5, D=5.
@@ -89,8 +89,9 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 024 QA:** `content/pance/reports/batch-024-qa.json`.
 - **Batch 024 evidence audit:** `content/pance/reports/batch-024-evidence-audit-2026-12-31.md`.
 - Exam 2 corrective audit: `content/pance/reports/exam-2-corrective-audit-2026-12-31.md`.
-- Nine repeated clinical-decision pairs were replaced with distinct questions; broader semantic-overlap review remains outstanding.
-- Exam 2 task distribution remains outside blueprint targets (64 clinical-intervention items vs 48 target); 80 items across Batches 024–026 and 028 remain `complete_draft`; do not treat Exam 2 as release-ready.
+- Exam 2 evidence/source-currency audit (Batches 024–026 and 028): `content/pance/reports/exam-2-evidence-audit-2026-12-31.md`.
+- Three additional confirmed duplicates were replaced during manual adjudication: PANCE-0379, PANCE-0403, and PANCE-0543. The previously identified cluster queue is adjudicated; this is not a guarantee that no other semantic overlap exists.
+- Exam 2 task distribution now matches all eight proportional targets exactly. The 80 questions in Batches 024–026 and 028 are all marked `evidence_based_verified` and have a completed source-currency audit; all remain `not_independently_reviewed`.
 - Independent clinician review and full-bank semantic duplicate screening remain outstanding.
 - No merge or deployment is claimed.
 - **Batch 006 distractor explanations:** 60/60 individualized; zero generic placeholders.
@@ -126,9 +127,9 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 **Exam 1 is complete at exactly 300 questions** (`PANCE-0001`–`PANCE-0300`). The final allocation is recorded in `content/pance/reports/batch-014-qa.json`.
 
-- Pediatric overlay: 41/300 (13.67%), within the NCCPA 12–15% target.
+- Pediatric overlay: 40/300 (13.33%), within the bank's 12–15% planning range.
 - Surgical overlay: 26/300 (8.67%), within the NCCPA 8–10% target.
-- Direct recount found 30 pediatric items among the 280 questions before Batch 014; Batch 013 QA had reported 29. Batch 014 records the reconciled cumulative count of 41.
+- Direct recount of the current 300 question records yields 40 pediatric flags; this corrected the previously overstated cumulative figure of 41.
 
 - **Batch 013 distractor explanations:** 30/30 individualized.
 - **Batch 013 references:** 10/10 questions have topic-matched sources.
