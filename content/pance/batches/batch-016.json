@@ -533,31 +533,37 @@
   {
     "id": "PANCE-0336",
     "domain": "Hematologic",
-    "subcategory": "Iron deficiency anemia—confirmatory iron study pattern",
+    "subcategory": "Multiple myeloma—initial monoclonal protein testing",
     "clinicalTask": "diagnostic_laboratory_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 32-year-old with heavy menstrual bleeding has fatigue and microcytosis. Hemoglobin is 9.8 g/dL, MCV 71 fL, ferritin 7 ng/mL, serum iron is low, and total iron-binding capacity is elevated. Which diagnosis best explains this pattern?",
+    "stem": "A 71-year-old has persistent back pain, normocytic anemia, elevated creatinine, hypercalcemia, and increased total serum protein. Multiple myeloma is suspected. Which initial laboratory panel is most appropriate to evaluate for a monoclonal protein?",
     "options": {
-      "A": "Iron deficiency anemia",
-      "B": "Anemia of chronic inflammation",
-      "C": "Beta-thalassemia trait",
-      "D": "Sideroblastic anemia"
+      "A": "Serum ferritin and total iron-binding capacity only",
+      "B": "Serum protein electrophoresis, serum immunofixation, and serum free light-chain assay",
+      "C": "Hemoglobin electrophoresis alone",
+      "D": "Direct antiglobulin test and cold agglutinin titer"
     },
-    "correctAnswer": "A",
-    "rationale": "Low ferritin is highly supportive of depleted iron stores, and the combination of low serum iron with increased total iron-binding capacity is characteristic of iron deficiency anemia. The source of iron loss should be evaluated, including menstrual and gastrointestinal causes according to age and clinical context. Iron replacement and follow-up of hematologic response are indicated.",
+    "correctAnswer": "B",
+    "rationale": "Initial evaluation for suspected plasma-cell dyscrasia includes serum protein electrophoresis, serum immunofixation, and serum free light-chain assay to detect monoclonal immunoglobulin or light-chain disease. Additional evaluation includes CBC, calcium, creatinine, quantitative immunoglobulins, urine studies when indicated, bone marrow assessment, and appropriate skeletal imaging. No single serum test alone excludes myeloma.",
     "distractorRationales": {
-      "B": "Anemia of chronic inflammation commonly has low serum iron with normal or increased ferritin and decreased or normal TIBC.",
-      "C": "Thalassemia trait often has a disproportionately low MCV with a relatively preserved or increased RBC count and does not produce depleted ferritin unless iron deficiency coexists.",
-      "D": "Sideroblastic anemia is associated with impaired heme synthesis and often increased iron stores rather than low ferritin."
+      "A": "Iron studies evaluate iron deficiency and do not identify a monoclonal protein associated with plasma-cell disease.",
+      "C": "Hemoglobin electrophoresis evaluates hemoglobin variants and thalassemia, not monoclonal immunoglobulins.",
+      "D": "The direct antiglobulin test evaluates immune-mediated hemolysis and is not a screening panel for plasma-cell dyscrasia."
     },
-    "clinicalPearl": "Low ferritin with low serum iron and elevated TIBC is the classic iron-deficiency pattern; investigate the cause of iron loss.",
+    "clinicalPearl": "Use SPEP, serum immunofixation, and serum free light chains together when evaluating suspected multiple myeloma; a single negative test does not exclude disease.",
     "references": [
       {
-        "organization": "Merck Manual Professional",
-        "publicationDate": "2025",
-        "title": "Iron Deficiency Anemia",
-        "url": "https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
+        "organization": "International Myeloma Working Group",
+        "publicationDate": "2024",
+        "title": "IMWG Criteria for the Diagnosis of Multiple Myeloma and Initial Diagnostic Testing",
+        "url": "https://www.myeloma.org/international-myeloma-working-group-imwg-criteria-diagnosis-multiple-myeloma"
+      },
+      {
+        "organization": "National Institute for Health and Care Excellence",
+        "publicationDate": "2024",
+        "title": "Myeloma: Diagnosis and Management (NG35)",
+        "url": "https://www.nice.org.uk/guidance/ng35"
       }
     ],
     "pediatric": false,
