@@ -191,11 +191,11 @@ Counts were recomputed from all 300 current records in Batches 015–029 after t
 
 ## Remaining work
 
-1. Continue rebalancing Exam 2 through substantive replacement batches, prioritizing history/examination, most-likely-diagnosis, foundational-science, and professional-practice tasks.
-2. Reduce the overrepresentation of GI/Nutrition, Endocrine, and Infectious Diseases while filling underrepresented medical-content domains.
-3. Complete full-bank semantic comparison of remaining high-overlap clusters, including gout, iron-deficiency anemia, febrile-infant evaluation, hypertension confirmation, and prerenal AKI.
-4. Complete source-by-source currentness and claim verification for all 300 items, especially older specialty references and all new Batch 028 replacements.
+1. Continue substantive task rebalancing. Current counts versus 300-question targets: history/examination 46/48; diagnostic/laboratory studies 28/30; most-likely diagnosis 52/54; health maintenance/prevention 27/33; clinical intervention 66/48; pharmaceutical therapeutics 45/45; foundational science 20/24; professional practice 16/18.
+2. Preserve the current strong domain balance. Remaining small domain deviations are EENT 17/18, GI/Nutrition 23/24, Renal 14/15, and Professional Practice 21/18; other domains are at target. Do not continue reducing Endocrine or Infectious Diseases, which are now at target.
+3. Complete full-bank semantic comparison of remaining high-overlap clusters. Distinguish genuinely different clinical tasks from repeated decisions, and replace confirmed duplicates while preserving IDs and overlay totals.
+4. Complete source-by-source currentness and claim verification for all 300 items. Current authoring status: 220 `evidence_based_verified`, 80 `complete_draft` (Batches 024–026 and 028); none is independently clinician-reviewed.
 5. Independently clinician-review the questions before any release-readiness claim.
-6. Recompute Exam 1 and Exam 2 together before freezing either exam.
+6. Perform a cross-exam semantic duplicate audit across all 600 questions in Exams 1 and 2, then recompute both exams together before freezing either exam.
 
-**Status:** Exam 2 remains in active correction. It is not blueprint-balanced, fully evidence-verified, independently clinician-reviewed, frozen, or release-approved.
+**Status:** Exam 2 remains in active correction. Its domain distribution is close to target, but clinical-task distribution remains materially imbalanced, 80 items remain `complete_draft`, full-bank claim/source verification is incomplete, and no independent clinician review has occurred. It is not frozen or release-approved.
