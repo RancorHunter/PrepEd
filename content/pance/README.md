@@ -87,7 +87,7 @@ The Batch 002 QA allocation previously listed Pulmonary as 20 remaining; recount
 
 - **Batch 013 distractor explanations:** 30/30 individualized.
 - **Batch 013 references:** 10/10 questions have topic-matched sources.
-- **Batch 013 duplicate review:** manual topic/scenario comparison against prior 270 questions; no duplicate clinical decision identified.
+- **Batch 013 duplicate review:** normalized-token Jaccard screen against all 270 prior questions and within-batch pairs; three overlapping topics were replaced, and final maximum similarity was 0.2453 (below the 0.48 review threshold).
 - **Batch 013 overlays:** 2 pediatric and 1 surgical item.
 - **Batch 013 QA register:** `content/pance/reports/batch-013-qa.json`.
 - **Batch 013 evidence report:** `content/pance/reports/batch-013-evidence-audit-2026-12-30.md`.

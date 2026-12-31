@@ -40,7 +40,7 @@
     "sourceCurrencyReviewedForAll10": true,
     "blueprintDomainAndTaskMappingsReviewedForAll10": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual topic/scenario comparison against prior 270 items; no duplicate clinical decision identified. Numeric similarity screen not run."
+    "crossBatchDuplicateScreen": "Normalized-token Jaccard screen of subcategory plus stem against all 270 prior questions and within-batch pairs. Three overlapping topics (ITP, myasthenia gravis, and adult pneumococcal vaccination) were replaced with von Willebrand disease, trigeminal neuralgia, and pulmonary rehabilitation. Final maximum cross-batch score 0.2453; no pair at or above the 0.48 review threshold."
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -58,9 +58,9 @@
     "batchTaskCounts": {
       "history_taking_physical_examination": 4,
       "foundational_scientific_concepts": 1,
-      "health_maintenance_prevention": 2,
+      "health_maintenance_prevention": 1,
       "most_likely_diagnosis": 1,
-      "clinical_intervention": 1,
+      "clinical_intervention": 2,
       "professional_practice": 1
     },
     "exam1CumulativePediatric": 29,
@@ -73,7 +73,17 @@
       0,
       5
     ],
-    "exam1RemainingQuestionCount": 20
+    "exam1RemainingQuestionCount": 20,
+    "exam1RemainingTaskAllocation": {
+      "history_taking_physical_examination": 6,
+      "diagnostic_laboratory_studies": 0,
+      "most_likely_diagnosis": 2,
+      "health_maintenance_prevention": 6,
+      "clinical_intervention": 0,
+      "pharmaceutical_therapeutics": 0,
+      "foundational_scientific_concepts": 5,
+      "professional_practice": 1
+    }
   },
   "answerPositions": {
     "A": 3,
@@ -108,9 +118,18 @@
     },
     {
       "id": "PANCE-0275",
+      "status": "evidence_based_verified",
       "domain": "Hematologic",
       "clinicalTask": "most_likely_diagnosis",
-      "source": "ASH ITP Guideline Pocket Guide"
+      "verificationSummary": "Lifelong mucocutaneous bleeding, heavy menstrual bleeding, epistaxis, easy bruising, and post-dental bleeding suggest von Willebrand disease; normal PT and platelet count do not exclude it.",
+      "sources": [
+        {
+          "organization": "ASH/ISTH/NHF/WFH",
+          "publicationDate": "2021",
+          "title": "Guidelines on the Diagnosis of von Willebrand Disease",
+          "url": "https://ashpublications.org/bloodadvances/article/5/1/280/474888/"
+        }
+      ]
     },
     {
       "id": "PANCE-0276",
@@ -120,9 +139,18 @@
     },
     {
       "id": "PANCE-0277",
+      "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "history_taking_physical_examination",
-      "source": "NINDS Myasthenia Gravis"
+      "verificationSummary": "Recurrent brief unilateral electric-shock facial pain triggered by innocuous touch, chewing, or brushing teeth is characteristic of trigeminal neuralgia.",
+      "sources": [
+        {
+          "organization": "International Headache Society",
+          "publicationDate": "2018; current classification",
+          "title": "ICHD-3: Trigeminal Neuralgia",
+          "url": "https://ichd-3.org/13-painful-cranial-neuropathies-and-other-facial-pains/13-1-trigeminal-neuralgia/"
+        }
+      ]
     },
     {
       "id": "PANCE-0278",
@@ -132,9 +160,18 @@
     },
     {
       "id": "PANCE-0279",
+      "status": "evidence_based_verified",
       "domain": "Pulmonary",
-      "clinicalTask": "health_maintenance_prevention",
-      "source": "CDC Risk-based Pneumococcal Vaccination Recommendations"
+      "clinicalTask": "clinical_intervention",
+      "verificationSummary": "Pulmonary rehabilitation is indicated for symptomatic stable COPD and improves dyspnea, health status, and exercise tolerance.",
+      "sources": [
+        {
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "publicationDate": "2026",
+          "title": "GOLD 2026 Report: Pulmonary Rehabilitation, Self-Management and Integrative Care in COPD",
+          "url": "https://goldcopd.org/wp-content/uploads/2025/11/GOLD-REPORT-2026-v1.2-20Nov2025_WMV.pdf"
+        }
+      ]
     },
     {
       "id": "PANCE-0280",
