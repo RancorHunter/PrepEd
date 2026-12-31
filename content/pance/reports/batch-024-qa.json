@@ -55,5 +55,47 @@
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "A targeted lexical similarity comparison against the full current Exam 2 inventory identified several repeated clinical decisions. The following were replaced with different tested decisions: Batch 024 PANCE-0491 (OCD overlap) and PANCE-0494 (renal autoregulation overlap) and PANCE-0499 (Bell palsy overlap); Batch 025 PANCE-0501 (suicide-risk interview overlap), PANCE-0502 (acne overlap), PANCE-0507 (AAA screening overlap), PANCE-0508 (hypertension confirmation overlap), and PANCE-0509 (melanoma overlap); Batch 026 PANCE-0525 (angle-closure glaucoma overlap), PANCE-0526 (testicular torsion overlap), PANCE-0529 (PMR history overlap), PANCE-0533 (V/Q physiology overlap), and PANCE-0540 (medical-record correction overlap). The current automated lexical scan found no high-similarity pair involving these corrected items at the review threshold; a full manual semantic duplicate audit remains outstanding.",
   "replacement": "All 20 items in Batch 024 were substantively replaced while preserving IDs PANCE-0481–PANCE-0500 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, and health-maintenance decisions while removing seven infectious-disease items and older pharmacotherapy-heavy content.",
-  "authoringStatus": "complete_draft"
+  "authoringStatus": "complete_draft",
+  "referenceCurrencyUpdates": [
+    {
+      "id": "PANCE-0482",
+      "change": "Updated the scarlet-fever reference to CDC's 2026 clinical guidance.",
+      "status": "official source confirmed; item remains complete_draft pending claim-level review."
+    },
+    {
+      "id": "PANCE-0485",
+      "change": "Replaced a generic AAP landing-page citation with the 2023 AAP book chapter on mastoiditis.",
+      "status": "specific source located and fetched."
+    },
+    {
+      "id": "PANCE-0486",
+      "change": "Updated the hematuria risk-history reference to the AUA/SUFU 2025 guideline amendment.",
+      "status": "official guideline confirms smoking, occupational exposure, and prior gross hematuria as relevant risk features."
+    },
+    {
+      "id": "PANCE-0487",
+      "change": "Changed the nephrolithiasis diagnostic reference to the 2023 ACR acute flank pain/urolithiasis appropriateness criteria.",
+      "status": "official diagnostic imaging guidance confirmed."
+    },
+    {
+      "id": "PANCE-0488",
+      "change": "Replaced the generic ASAS homepage citation with the ASAS-endorsed early-referral recommendation for axial spondyloarthritis.",
+      "status": "specific source confirmed."
+    },
+    {
+      "id": "PANCE-0493",
+      "change": "Updated alpha-1 antitrypsin deficiency reference to the 2024 Canadian Thoracic Society clinical practice guideline.",
+      "status": "current guideline source confirmed."
+    },
+    {
+      "id": "PANCE-0496",
+      "change": "Updated HPV catch-up vaccination reference to CDC's current HPV vaccine recommendations.",
+      "status": "CDC confirms catch-up through age 26 and no restart for interrupted series."
+    },
+    {
+      "id": "PANCE-0497",
+      "change": "Updated preconception diabetes reference to ADA Standards of Care in Diabetes—2026.",
+      "status": "2026 recommendations support preconception counseling, A1c optimization, medication review, and complication assessment."
+    }
+  ]
 }
