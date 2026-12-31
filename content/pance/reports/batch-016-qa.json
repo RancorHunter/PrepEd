@@ -1,0 +1,230 @@
+{
+  "batch": 16,
+  "auditDate": "2026-12-30",
+  "branch": "feat/pance-question-bank",
+  "questionFile": "content/pance/batches/batch-016.json",
+  "questionCount": 20,
+  "idRange": [
+    "PANCE-0321",
+    "PANCE-0340"
+  ],
+  "status": "EVIDENCE_VERIFIED",
+  "counts": {
+    "authored": 20,
+    "structurallyValid": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
+    "distractorExplanationsSpecific": 60,
+    "genericDistractorExplanations": 0,
+    "questionsWithReferences": 20,
+    "pediatric": 1,
+    "surgical": 1
+  },
+  "structuralChecks": {
+    "validJson": true,
+    "exactly20": true,
+    "idsUnique": true,
+    "idsSequential": true,
+    "requiredFieldsPresent": true,
+    "fourOptionsAtoD": true,
+    "answerKeysValid": true,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
+    "all20HaveReferences": true
+  },
+  "evidenceChecks": {
+    "correctAnswerCheckedForAll20": true,
+    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "allThreeDistractorsCheckedForAll20": true,
+    "referencesMatchedToQuestionClaimsForAll20": true,
+    "sourceCurrencyReviewedForAll20": true,
+    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
+    "withinBatchSemanticDuplicateScreen": "PASS",
+    "crossBatchDuplicateScreen": "Manual topic, scenario, and tested-decision comparison against Batches 001–015; no repeated clinical decision identified."
+  },
+  "blueprintCoverage": {
+    "batchDomainCounts": {
+      "Cardiovascular": 2,
+      "Infectious diseases": 2,
+      "Pulmonary": 2,
+      "GI/nutrition": 1,
+      "Renal": 1,
+      "Musculoskeletal": 2,
+      "Neurologic": 1,
+      "Reproductive": 3,
+      "Psychiatry/behavioral": 1,
+      "Endocrine": 1,
+      "Hematologic": 1,
+      "Eyes, Ears, Nose, and Throat": 1,
+      "Genitourinary": 1,
+      "Professional practice": 1
+    },
+    "batchTaskCounts": {
+      "pharmaceutical_therapeutics": 8,
+      "health_maintenance_prevention": 2,
+      "diagnostic_laboratory_studies": 3,
+      "clinical_intervention": 4,
+      "most_likely_diagnosis": 1,
+      "history_taking_physical_examination": 1,
+      "professional_practice": 1
+    },
+    "exam2CumulativePediatric": 3,
+    "exam2PediatricPercentage": 1,
+    "exam2CumulativeSurgical": 1,
+    "exam2SurgicalPercentage": 0.33
+  },
+  "answerPositions": {
+    "A": 4,
+    "B": 8,
+    "C": 5,
+    "D": 3
+  },
+  "items": [
+    {
+      "id": "PANCE-0321",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Atrial fibrillation—stroke prevention and direct oral anticoagulant selection",
+      "source": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation"
+    },
+    {
+      "id": "PANCE-0322",
+      "domain": "Cardiovascular",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Chronic coronary disease—antianginal symptom control with beta blockade",
+      "source": "2023 AHA/ACC Guideline for the Management of Patients With Chronic Coronary Disease"
+    },
+    {
+      "id": "PANCE-0323",
+      "domain": "Infectious diseases",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Pneumococcal prevention—adult conjugate vaccine eligibility",
+      "source": "Recommended Vaccines for Adults: Pneumococcal"
+    },
+    {
+      "id": "PANCE-0324",
+      "domain": "Pulmonary",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Asthma—anti-inflammatory reliever strategy in adults and adolescents",
+      "source": "Global Strategy for Asthma Management and Prevention"
+    },
+    {
+      "id": "PANCE-0325",
+      "domain": "GI/nutrition",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Acute appendicitis—imaging after nondiagnostic ultrasound in an adult",
+      "source": "Diagnosis and Treatment of Acute Appendicitis: 2020 Update of the WSES Jerusalem Guidelines"
+    },
+    {
+      "id": "PANCE-0326",
+      "domain": "Renal",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Chronic kidney disease—SGLT2 inhibitor indication independent of diabetes",
+      "source": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease—Executive Summary"
+    },
+    {
+      "id": "PANCE-0327",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Acute gout flare—first-line anti-inflammatory options",
+      "source": "2020 American College of Rheumatology Guideline for the Management of Gout"
+    },
+    {
+      "id": "PANCE-0328",
+      "domain": "Neurologic",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Transient ischemic attack—urgent vascular and brain evaluation",
+      "source": "Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement"
+    },
+    {
+      "id": "PANCE-0329",
+      "domain": "Reproductive",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Pelvic inflammatory disease—outpatient empiric antimicrobial regimen",
+      "source": "Sexually Transmitted Infections Treatment Guidelines: Pelvic Inflammatory Disease"
+    },
+    {
+      "id": "PANCE-0330",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Breast cancer screening—average-risk mammography interval and age range",
+      "source": "Breast Cancer: Screening—Final Recommendation Statement"
+    },
+    {
+      "id": "PANCE-0331",
+      "domain": "Reproductive",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Preeclampsia with severe features—seizure prophylaxis and delivery timing",
+      "source": "Gestational Hypertension and Preeclampsia: Practice Bulletin No. 222"
+    },
+    {
+      "id": "PANCE-0332",
+      "domain": "Infectious diseases",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Febrile young infant—urinalysis evaluation at 29 to 60 days",
+      "source": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old"
+    },
+    {
+      "id": "PANCE-0333",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Rotator cuff disease—supraspinatus tear examination finding",
+      "source": "Management of Rotator Cuff Injuries: Evidence-Based Clinical Practice Guideline"
+    },
+    {
+      "id": "PANCE-0334",
+      "domain": "Psychiatry/behavioral",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Major depressive disorder—screening positive and suicide risk assessment",
+      "source": "Adult Outpatient Brief Suicide Safety Assessment Guide"
+    },
+    {
+      "id": "PANCE-0335",
+      "domain": "Endocrine",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Primary hypothyroidism—initial levothyroxine replacement monitoring",
+      "source": "Guidelines for the Treatment of Hypothyroidism"
+    },
+    {
+      "id": "PANCE-0336",
+      "domain": "Hematologic",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Iron deficiency anemia—confirmatory iron study pattern",
+      "source": "Iron Deficiency Anemia"
+    },
+    {
+      "id": "PANCE-0337",
+      "domain": "Eyes, Ears, Nose, and Throat",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Acute otitis externa—topical antimicrobial treatment",
+      "source": "Clinical Practice Guideline: Acute Otitis Externa"
+    },
+    {
+      "id": "PANCE-0338",
+      "domain": "Pulmonary",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "COPD—long-acting bronchodilator escalation for persistent dyspnea",
+      "source": "Global Strategy for the Diagnosis, Management, and Prevention of COPD"
+    },
+    {
+      "id": "PANCE-0339",
+      "domain": "Genitourinary",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Ureteral calculus—urgent decompression for infected obstruction",
+      "source": "EAU Guidelines on Urolithiasis"
+    },
+    {
+      "id": "PANCE-0340",
+      "domain": "Professional practice",
+      "clinicalTask": "professional_practice",
+      "subcategory": "Clinical documentation—late entries and correction of the medical record",
+      "source": "Amendments in the Legal Medical Record: Documentation Integrity Guidance"
+    }
+  ],
+  "notes": [
+    "Batch 016 contains exactly 20 questions, IDs PANCE-0321 through PANCE-0340.",
+    "Exam 2 cumulative pediatric overlay is 3/300 (1.00%); cumulative surgical overlay is 1/300 (0.33%). Remaining Exam 2 batches must supply the overlay totals needed to reach pediatric 12–15% and surgical 8–10%.",
+    "All 60 distractor explanations are individualized; all 20 questions have item-matched references.",
+    "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed."
+  ]
+}
