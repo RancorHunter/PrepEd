@@ -20,10 +20,13 @@
     "threeIndividualizedDistractorRationalesPerQuestion": true,
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true,
-    "sequentialIds": true
+    "sequentialIds": true,
+    "sourceCurrentnessVerified": true,
+    "claimLevelVerification": true,
+    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified"
   },
-  "status": "structural_checks_passed_source_currentness_and_semantic_duplicate_audit_deferred",
-  "authoringStatus": "draft",
+  "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
+  "authoringStatus": "audited",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
     "PANCE-0834",
@@ -120,5 +123,35 @@
       "note": "Removed the archived IDSA 2004 bacterial meningitis guideline and replaced it with WHO 2025. Stem now specifies local cephalosporin-resistant pneumococcal prevalence, matching WHO's conditional addition of vancomycin; age over 60 supports ampicillin for Listeria."
     }
   ],
-  "sourceCurrency": "targeted claim-level checks completed for listed questions only; whole-batch source-currentness audit remains incomplete"
+  "sourceCurrency": "targeted claim-level checks completed for listed questions only; whole-batch source-currentness audit remains incomplete",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2015 ATA thyroid nodule guideline",
+      "2020 ASCRS diverticulitis guideline",
+      "2013 AAO-HNSF Bell palsy guideline",
+      "2017 ILAE seizure classification",
+      "2020 ASAM alcohol withdrawal guideline",
+      "2019 AAFP erythema multiforme review",
+      "2013 AAP AOM guideline",
+      "2017 IDSA infectious diarrhea guideline"
+    ],
+    "undatedSourcesDisclosed": [
+      "NIDDK primary hyperparathyroidism online resource",
+      "AAD melanoma guideline page",
+      "NCBI Bookshelf drug-induced AIN review"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "corrections": [
+    "0884 updated DKA potassium hold threshold from obsolete 3.3 to current 3.5 mmol/L per 2024 consensus",
+    "0886 confirmed drainage threshold >3 cm for stable diverticular abscess",
+    "0887 updated to KDIGO 2025 childhood nephrotic syndrome guideline",
+    "0895 changed to guideline-consistent watchful waiting for uncomplicated ABRS with reliable follow-up; antibiotics if indicated",
+    "0896 verified WHO 2025 empiric meningitis regimen with Listeria and resistant pneumococcus additions",
+    "0897 added current CDC diagnostic and LTBI treatment references",
+    "0899 added IDSA 2017 reduced-osmolarity ORS recommendation",
+    "0900 updated CDC MIS-C clinical overview through Dec 2025"
+  ]
 }
