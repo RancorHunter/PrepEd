@@ -383,3 +383,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Myasthenia gravis—thymoma evaluation | Written | PANCE-0878 |
 | Guillain-Barré syndrome—respiratory monitoring | Written | PANCE-0879 |
 | Diagnostic test interpretation—spectrum effect | Written | PANCE-0880 |
+
+
+## Written in Exam 3 Batch 044
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Primary adrenal insufficiency | Written | PANCE-0881 |
+| Primary hyperparathyroidism | Written | PANCE-0882 |
+| Thyroid nodule—initial evaluation | Written | PANCE-0883 |
+| DKA—hypokalemia before insulin | Written | PANCE-0884 |
+| Acute appendicitis imaging | Written | PANCE-0885 |
+| Diverticulitis with abscess | Written | PANCE-0886 |
+| Minimal change disease in a child | Written | PANCE-0887 |
+| Drug-induced acute interstitial nephritis | Written | PANCE-0888 |
+| Subarachnoid hemorrhage—delayed negative CT | Written | PANCE-0889 |
+| Temporal lobe focal impaired-awareness seizure | Written | PANCE-0890 |
+| Bipolar I—acute mania | Written | PANCE-0891 |
+| Alcohol withdrawal—seizure prevention | Written | PANCE-0892 |
+| Suspicious melanoma—biopsy | Written | PANCE-0893 |
+| Erythema multiforme | Written | PANCE-0894 |
+| Acute bacterial rhinosinusitis | Written | PANCE-0895 |
+| Endocarditis—blood cultures before antibiotics | Written | PANCE-0896 |
+| Latent tuberculosis infection—positive IGRA | Written | PANCE-0897 |
+| Croup with stridor at rest | Written | PANCE-0898 |
+| Mild-to-moderate dehydration | Written | PANCE-0899 |
+| Kawasaki disease—coronary prevention | Written | PANCE-0900 |
