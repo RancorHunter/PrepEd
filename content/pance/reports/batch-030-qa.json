@@ -44,7 +44,7 @@
     "booleanOverlayFlags": true
   },
   "status": "Draft authoring; targeted source-currentness, keyed-claim, and distractor verification completed for all 20 questions.",
-  "sourceCurrency": "Targeted source-currentness and claim-level evidence verification completed for 20/20 questions; see batch-030-evidence-audit-2027-01-01.md. Explicit undated-source qualifications are recorded.",
+  "sourceCurrency": "Targeted source-currentness and claim-level evidence verification completed for 20/20 questions; source-level limitations and undated references are explicitly qualified in the evidence report.",
   "evidenceStatus": "complete targeted source/claim verification for 20/20 questions; not independent clinician review.",
   "distractorReview": "All 60 non-keyed distractor explanations individually rewritten and matched to the actual option; keyed options have no distractor explanation.",
   "auditReport": "content/pance/reports/batch-030-evidence-audit-2027-01-01.md",
@@ -53,6 +53,9 @@
     "Rewrote all 60 non-keyed distractor explanations after detecting incorrect option-to-rationale mappings.",
     "Replaced generic source placeholders with identifiable sources and explicit currentness metadata.",
     "Strengthened PANCE-0605 to specify IV pulse glucocorticoids for GCA with threatened vision.",
-    "Corrected malformed age text in PANCE-0620."
+    "Corrected malformed age text in PANCE-0620.",
+    "Removed blank distractorRationales properties for keyed answers so each question contains exactly three distractor mappings, rather than a fourth empty keyed-answer entry.",
+    "Expanded PANCE-0607 to include tranexamic acid and IV fluids as part of the WHO 2025 first-response postpartum hemorrhage bundle, in addition to uterine massage and IV oxytocin.",
+    "Clarified PANCE-0614 as a leading clinical pattern rather than definitive IgA nephropathy diagnosis; KDIGO 2025 requires kidney biopsy and recommends considering biopsy at proteinuria ≥0.5 g/day."
   ]
 }
