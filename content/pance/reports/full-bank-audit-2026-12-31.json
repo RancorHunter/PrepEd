@@ -1,5 +1,5 @@
 {
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
   "method": "Automated structural and exact-stem screening; not a substitute for clinical/source review.",
@@ -1581,7 +1581,7 @@
     },
     {
       "batch": 49,
-      "sha": "3108a27aa4ccb8c5bb8693a0ce29702ad4b1ef9c",
+      "sha": "4946091a401cf7cffaf4a5b0dce0f6424867d9a2",
       "count": 20,
       "first": "PANCE-0981",
       "last": "PANCE-1000",
@@ -1614,7 +1614,7 @@
     },
     {
       "batch": 50,
-      "sha": "38642b9f3b5c1e8f764a38d60e6a2c9ecc7f1904",
+      "sha": "e5e81cde959f69fd45c3234d874e964c8f414c28",
       "count": 20,
       "first": "PANCE-1001",
       "last": "PANCE-1020",
@@ -7936,8 +7936,8 @@
     {
       "id": "PANCE-0999",
       "batch": 49,
-      "topic": "Ovarian torsion",
-      "stem": "Patient with known ovarian cyst develops sudden severe unilateral pelvic pain and vomiting. Best next step?"
+      "topic": "Uterine rupture during trial of labor after cesarean",
+      "stem": "A patient undergoing a trial of labor after a prior cesarean suddenly develops persistent fetal bradycardia, vaginal bleeding, and loss of fetal station. Uterine rupture is suspected. What is the immediate management?"
     },
     {
       "id": "PANCE-1000",
@@ -19228,24 +19228,30 @@
     "report": "content/pance/reports/semantic-duplicate-adjudication-2026-12-31.md"
   },
   "regeneratedReferenceInventory": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "inventoryPath": "content/pance/reports/source-claim-verification-inventory-2026-12-31.json",
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1262,
-    "uniqueUrls": 991,
+    "referenceRecords": 1324,
+    "uniqueUrls": 1047,
     "missingUrls": 0,
-    "withoutVerifiedPublicationOrCurrentnessMetadata": 235,
-    "uniqueUrlsWithoutVerifiedMetadata": 215,
-    "pre2020ReferenceRecords": 149,
-    "uniquePre2020Urls": 120,
-    "questionLevelAuditsRecorded": 40,
-    "answerRationaleDistractorAuditsRecorded": 40,
-    "interpretation": "Blank publicationDate is metadata completeness, not total unverified currentness. Batches 034 and 035 have recorded complete targeted source, answer/rationale, and distractor reviews. The rest of the bank remains to be adjudicated."
+    "referencesWithoutPublicationDate": 316,
+    "pre2020ReferenceRecords": 224,
+    "uniquePre2020Urls": 166,
+    "questionLevelAuditsRecorded": 340,
+    "answerRationaleDistractorAuditsRecorded": 340,
+    "withoutVerifiedPublicationOrCurrentnessMetadata": null,
+    "uniqueUrlsWithoutVerifiedMetadata": null,
+    "priorBaselineWithoutVerifiedMetadata": {
+      "referenceRecords": 235,
+      "uniqueUrls": 215,
+      "asOf": "pre-batch-036 inventory; not yet fully regenerated"
+    },
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 050. Publication-date completeness counts both blank fields and non-date placeholders such as current online resources without displayed dates. Missing dates are not evidence of obsolescence. 340 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   },
   "sourceVerificationPass": {
-    "date": "2026-12-31",
-    "status": "PARTIAL — complete targeted source, answer/rationale, and distractor audits recorded for selected questions in batches 001–005, 008, 016, 017, and 031–035, 044, 045, 049, 051, 057, 058. The remaining questions have not been fully adjudicated.",
+    "date": "2027-01-01",
+    "status": "PARTIAL — targeted source, answer/rationale, and distractor audits recorded for selected batches; 340 questions have documented targeted checks. The remaining questions and references require source-by-source adjudication.",
     "directClaimLevelQuestionsReviewed": [
       "PANCE-0176",
       "PANCE-0327",
@@ -19259,7 +19265,47 @@
       "PANCE-1177",
       "PANCE-0036",
       "PANCE-0354",
-      "PANCE-0907"
+      "PANCE-0907",
+      "PANCE-0981",
+      "PANCE-0982",
+      "PANCE-0983",
+      "PANCE-0984",
+      "PANCE-0985",
+      "PANCE-0986",
+      "PANCE-0987",
+      "PANCE-0988",
+      "PANCE-0989",
+      "PANCE-0990",
+      "PANCE-0991",
+      "PANCE-0992",
+      "PANCE-0993",
+      "PANCE-0994",
+      "PANCE-0995",
+      "PANCE-0996",
+      "PANCE-0997",
+      "PANCE-0998",
+      "PANCE-0999",
+      "PANCE-1000",
+      "PANCE-1001",
+      "PANCE-1002",
+      "PANCE-1003",
+      "PANCE-1004",
+      "PANCE-1005",
+      "PANCE-1006",
+      "PANCE-1007",
+      "PANCE-1008",
+      "PANCE-1009",
+      "PANCE-1010",
+      "PANCE-1011",
+      "PANCE-1012",
+      "PANCE-1013",
+      "PANCE-1014",
+      "PANCE-1015",
+      "PANCE-1016",
+      "PANCE-1017",
+      "PANCE-1018",
+      "PANCE-1019",
+      "PANCE-1020"
     ],
     "additionalSourceStatusChecks": [
       "PANCE-0021",
@@ -19303,11 +19349,11 @@
       "PANCE-1188"
     ],
     "remainingSourceVerificationWorkload": {
-      "questionsWithoutRecordedCompleteSourceAndClaimAdjudication": 1120,
-      "referenceRecordsWithoutPublicationDateMetadata": 235,
-      "uniqueUrlsWithoutPublicationDateMetadata": 215,
-      "pre2020ReferenceRecords": 149,
-      "uniquePre2020Urls": 120,
+      "questionsWithoutRecordedCompleteSourceAndClaimAdjudication": 860,
+      "referenceRecordsWithoutPublicationDateMetadata": 316,
+      "uniqueUrlsWithoutPublicationDateMetadata": 287,
+      "pre2020ReferenceRecords": 224,
+      "uniquePre2020Urls": 166,
       "additionalCurrentnessAdjudicationRequiredForAllUndatedOrOlderSources": true
     },
     "independentClinicianReview": "not performed",
@@ -19401,6 +19447,30 @@
         ],
         "sourceCurrentnessAndClaimLevelAuditComplete": false,
         "qaPath": "content/pance/reports/batch-005-qa.json"
+      },
+      {
+        "batch": 49,
+        "questionRange": [
+          "PANCE-0981",
+          "PANCE-1000"
+        ],
+        "questionCount": 20,
+        "status": "targeted item-level audit recorded; 19 currentness records closed, PANCE-1000 source-status caveat open",
+        "sourceCurrentnessAndClaimLevelAuditComplete": false,
+        "qaPath": "content/pance/reports/batch-049-qa.json",
+        "evidenceReport": "content/pance/reports/batch-049-evidence-audit-2027-01-01.md"
+      },
+      {
+        "batch": 50,
+        "questionRange": [
+          "PANCE-1001",
+          "PANCE-1020"
+        ],
+        "questionCount": 20,
+        "status": "targeted item-level audit recorded; 19 currentness records closed, PANCE-1015 source-status caveat open",
+        "sourceCurrentnessAndClaimLevelAuditComplete": false,
+        "qaPath": "content/pance/reports/batch-050-qa.json",
+        "evidenceReport": "content/pance/reports/batch-050-evidence-audit-2027-01-01.md"
       }
     ],
     "targetedBatchQuestionIds": [
