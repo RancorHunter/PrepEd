@@ -725,3 +725,31 @@ Source currency and semantic duplicate screening remain deferred; no independent
 | Abdominal aortic aneurysm—one-time screening | Written | PANCE-1140 |
 
 Batch 056 adds cardiovascular, gastrointestinal, endocrine, infectious disease, neurologic, renal, dermatologic, EENT, reproductive, pediatric, preventive, and professional-practice coverage. Structural QA passed. Source currency and semantic duplicate screening remain deferred; independent clinician review has not been performed.
+
+
+## Written in Exam 4 Batch 057
+
+| Topic | Status | Saved question |
+|---|---|---|
+| TTP—ADAMTS13 deficiency | Written | PANCE-1141 |
+| DIC—consumptive coagulopathy | Written | PANCE-1142 |
+| Sjögren syndrome—lymphoma risk | Written | PANCE-1143 |
+| SLE—new seizure evaluation | Written | PANCE-1144 |
+| Inflammatory myopathy—EMG findings | Written | PANCE-1145 |
+| Gout—continue allopurinol during flare | Written | PANCE-1146 |
+| Occupational asthma—work-related pattern | Written | PANCE-1147 |
+| Asbestosis—pleural plaques and basal fibrosis | Written | PANCE-1148 |
+| Acute variceal hemorrhage—initial medication | Written | PANCE-1149 |
+| Diverticulitis—large pericolic abscess | Written | PANCE-1150 |
+| Celiac disease—IgA deficiency serology | Written | PANCE-1151 |
+| Acute mesenteric ischemia—arterial embolism | Written | PANCE-1152 |
+| Myasthenia gravis—initial antibody test | Written | PANCE-1153 |
+| Parkinson disease—psychosis medication review | Written | PANCE-1154 |
+| DDH—breech infant screening | Written | PANCE-1155 |
+| Kawasaki disease—IVIG and aspirin | Written | PANCE-1156 |
+| Pediatric septic arthritis—urgent aspiration | Written | PANCE-1157 |
+| Ectopic pregnancy—expectant management | Written | PANCE-1158 |
+| Postpartum preeclampsia—severe hypertension | Written | PANCE-1159 |
+| Orbital cellulitis—postseptal signs | Written | PANCE-1160 |
+
+Batch 057 adds hematologic, rheumatologic, pulmonary/occupational, gastrointestinal, neurologic, pediatric, reproductive, and ophthalmologic coverage. Structural QA passed. Source currency and semantic duplicate screening remain deferred; independent clinician review has not been performed.
