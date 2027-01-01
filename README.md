@@ -34,6 +34,15 @@ Bookmarks and subject-level progress are additional learner utilities. Subject c
 The historical product target is a catalog of **36 distinct nursing certification/exam products**, not 36 study modes. The current application has four product views: AANPCB FNP-C, ANCC FNP-BC, AACN CMC, and Barkley Prep. Of the historical 36 candidate exams, FNP-C and FNP-BC are active; 34 candidates remain unimplemented. CMC is an additional active exam product outside that historical list, and Barkley is a separate preparation bank. The inherited 36-card catalog was removed because it did not contain validated banks and blueprints; its displayed question counts were placeholders, not actual inventories. Add future exams only when each has an official blueprint, original question bank, eligibility mapping, exam settings, separate progress namespace, and regression tests. The nine study modes are shared across current products. See [the 36-exam product roadmap](36-exam-product-roadmap.md) for the candidate list and acceptance criteria.
 
 ## Question-bank architecture
+## PANCE question-bank development
+
+- Exam 1 and Exam 2: 600 questions (PANCE-0001–PANCE-0600).
+- Exam 3: 300 questions (PANCE-0601–PANCE-0900).
+- Exam 4: 40 questions currently authored (PANCE-0901–PANCE-0940); Batches 045–046.
+- Total authored inventory: 940 of 1,200 planned questions.
+- Active authoring branch: `feat/pance-question-bank`; no merge or production deployment is implied.
+- Batch-level structural QA is recorded separately. Source currency, full-bank duplicate screening, and final clinical audit remain outstanding; questions are not represented as independently clinician-reviewed.
+
 
 ### FNP-C / FNP-BC
 
