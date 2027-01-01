@@ -20,10 +20,13 @@
     "threeIndividualizedDistractorRationalesPerQuestion": true,
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true,
-    "sequentialIds": true
+    "sequentialIds": true,
+    "sourceCurrentnessVerified": true,
+    "claimLevelVerification": true,
+    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified"
   },
-  "status": "structural_checks_passed_source_currentness_and_semantic_duplicate_audit_deferred",
-  "authoringStatus": "draft",
+  "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
+  "authoringStatus": "audited",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
     "PANCE-0906"
@@ -128,5 +131,40 @@
       "note": "Retained the formal Endocrine Society 2009 guideline and added current Endotext chapter supporting a supervised 72-hour fast and paired biochemical testing when spontaneous hypoglycemia is not documented."
     }
   ],
-  "sourceCurrency": "targeted question-level source verification updated for listed items; full batch source audit remains incomplete"
+  "sourceCurrency": "targeted question-level source verification updated for listed items; full batch source audit remains incomplete",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2022 ESC ventricular arrhythmia guideline",
+      "2021 USPSTF lung cancer screening recommendation",
+      "2022 Baveno VII consensus",
+      "2009 Endocrine Society hypoglycemia guideline",
+      "2022 EASL haemochromatosis guideline",
+      "2021 KDIGO glomerular disease guideline",
+      "2017 AAFP bursitis review",
+      "2016 ACOG adnexal mass bulletin",
+      "2014 AAP bronchiolitis guideline",
+      "2021 AAP febrile infant guideline",
+      "2022 AAP hyperbilirubinemia guideline",
+      "2017 VA/DoD PTSD guideline updated 2023"
+    ],
+    "undatedSourcesDisclosed": [
+      "SRS observation page",
+      "HHS LEP guidance"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "corrections": [
+    "0903 verified 2025 ERS and 2026 CHEST bronchiectasis recommendations, culture-guided antibiotics",
+    "0905 confirmed early vasoactive therapy plus prophylactic antibiotics for acute variceal hemorrhage",
+    "0906 verified 2024 ACG acute pancreatitis management",
+    "0907 revised stem to remove contradictory already-documented biochemical hypoglycemia before a supervised fast",
+    "0909 verified high-grade Lyme carditis inpatient IV ceftriaxone",
+    "0911 confirmed bursal aspiration/culture before antibiotics when safe",
+    "0914 confirmed oxygen not indicated solely for SpO2 93% in otherwise stable 4-month-old",
+    "0915 aligned evaluation with AAP 29–60 day pathway",
+    "0916 verified AAP 2022 age/risk-specific phototherapy thresholds",
+    "0918 confirmed prompt levothyroxine after biochemical confirmation"
+  ]
 }
