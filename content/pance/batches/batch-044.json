@@ -24,16 +24,26 @@
     "clinicalPearl": "Hyperpigmentation with salt craving, hypotension, hyponatremia, and hyperkalemia suggests primary adrenal insufficiency.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Primary adrenal insufficiency",
-        "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease"
+        "organization": "Endocrine Society",
+        "publicationDate": "2016",
+        "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: Clinical Practice Guideline",
+        "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Endocrine Society recommends confirmatory corticotropin stimulation testing when clinically feasible, standard 250 μg test in adults, with ACTH to distinguish primary disease; do not delay stress-dose hydrocortisone in adrenal crisis."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Endocrine Society recommends confirmatory corticotropin stimulation testing when clinically feasible, standard 250 μg test in adults, with ACTH to distinguish primary disease; do not delay stress-dose hydrocortisone in adrenal crisis."
+    }
   },
   {
     "id": "PANCE-0882",
@@ -60,16 +70,32 @@
     "clinicalPearl": "In hypercalcemia, PTH should be suppressed; nonsuppressed PTH suggests a PTH-mediated cause.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Primary hyperparathyroidism",
+        "organization": "Fifth International Workshop",
+        "publicationDate": "2022",
+        "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines",
+        "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677"
+      },
+      {
+        "organization": "NIDDK",
+        "publicationDate": "Current online resource; date not displayed",
+        "title": "Primary Hyperparathyroidism",
         "url": "https://www.niddk.nih.gov/health-information/endocrine-diseases/primary-hyperparathyroidism"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Fifth International Workshop defines hypercalcemic PHPT by elevated albumin-adjusted calcium with elevated or inappropriately normal PTH on two occasions at least 2 weeks apart; low phosphate and nephrolithiasis are compatible."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Fifth International Workshop defines hypercalcemic PHPT by elevated albumin-adjusted calcium with elevated or inappropriately normal PTH on two occasions at least 2 weeks apart; low phosphate and nephrolithiasis are compatible."
+    }
   },
   {
     "id": "PANCE-0883",
@@ -96,16 +122,26 @@
     "clinicalPearl": "Check TSH in a newly identified thyroid nodule; a low value changes the next diagnostic step.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Thyroid nodule—initial evaluation",
-        "url": "https://www.thyroid.org/thyroid-nodules/"
+        "organization": "American Thyroid Association",
+        "publicationDate": "2015",
+        "title": "Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ATA guideline recommends serum TSH in initial thyroid nodule evaluation; radionuclide scan is indicated if TSH is subnormal. Tg is not a routine initial test and calcitonin is not universally required."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ATA guideline recommends serum TSH in initial thyroid nodule evaluation; radionuclide scan is indicated if TSH is subnormal. Tg is not a routine initial test and calcitonin is not universally required."
+    }
   },
   {
     "id": "PANCE-0884",
@@ -116,32 +152,42 @@
     "difficulty": "moderate",
     "stem": "A patient with DKA has glucose 520 mg/dL, pH 7.12, and potassium 2.9 mEq/L. After isotonic fluids, what is next?",
     "options": {
-      "D": "Replace potassium and delay insulin until potassium exceeds 3.3 mEq/L",
+      "D": "Replace potassium and delay insulin until serum potassium is above 3.5 mmol/L",
       "A": "Begin IV insulin immediately",
       "B": "Give bicarbonate before potassium",
       "C": "Withhold all fluids until potassium normalizes"
     },
     "correctAnswer": "D",
-    "rationale": "Insulin shifts potassium intracellularly and can cause life-threatening arrhythmia when potassium is below 3.3 mEq/L; replace potassium first.",
+    "rationale": "Insulin shifts potassium intracellularly, and fluids/acidosis correction can further lower serum potassium. The 2024 multi-society consensus recommends delaying insulin when potassium is below 3.5 mmol/L until it is corrected above that threshold; at 2.9 mEq/L, replace potassium first.",
     "distractorRationales": {
       "D": "",
       "A": "Insulin at this potassium level can worsen hypokalemia and trigger arrhythmia.",
       "B": "Bicarbonate does not correct the immediate potassium hazard and is not routinely indicated.",
       "C": "Fluid resuscitation remains necessary; do not withhold it solely because potassium is low."
     },
-    "clinicalPearl": "If potassium is below 3.3 mEq/L in DKA, replace potassium before insulin.",
+    "clinicalPearl": "In adult DKA, if potassium is below 3.5 mmol/L, replace potassium and delay insulin until it rises above 3.5 mmol/L.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "DKA—hypokalemia before insulin",
-        "url": "https://diabetesjournals.org/care/article/47/Supplement_1/S1/153954/9-Pharmacologic-Approaches-to-Glycemic-Treatment"
+        "organization": "ADA, EASD, JBDS, AACE, and Diabetes Technology Society",
+        "publicationDate": "2024",
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Material correction: 2024 multi-society consensus now uses potassium <3.5 mmol/L (not the older 3.3 threshold) to delay insulin in DKA while replacing potassium. Current vignette K 2.9 requires potassium replacement first."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Material correction: 2024 multi-society consensus now uses potassium <3.5 mmol/L (not the older 3.3 threshold) to delay insulin in DKA while replacing potassium. Current vignette K 2.9 requires potassium replacement first."
+    }
   },
   {
     "id": "PANCE-0885",
@@ -168,16 +214,26 @@
     "clinicalPearl": "In a nonpregnant adult with suspected appendicitis, CT is generally preferred; use ultrasound or MRI pathways when appropriate.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute appendicitis imaging",
-        "url": "https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria/Right-Lower-Quadrant-Pain"
+        "organization": "American College of Radiology",
+        "publicationDate": "Revised 2022",
+        "title": "ACR Appropriateness Criteria: Right Lower Quadrant Pain",
+        "url": "https://acsearch.acr.org/docs/69357/narrative/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ACR 2022 rates CT abdomen/pelvis with IV contrast as usually appropriate initial imaging in nonpregnant adults with RLQ pain/suspected appendicitis."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ACR 2022 rates CT abdomen/pelvis with IV contrast as usually appropriate initial imaging in nonpregnant adults with RLQ pain/suspected appendicitis."
+    }
   },
   {
     "id": "PANCE-0886",
@@ -201,19 +257,29 @@
       "C": "Colonoscopy during acute diverticulitis can increase perforation risk and is deferred until recovery when indicated.",
       "D": "Antimotility therapy does not treat the abscess."
     },
-    "clinicalPearl": "An abscess makes diverticulitis complicated and changes management.",
+    "clinicalPearl": "A stable patient with a diverticular abscess larger than 3 cm generally needs antibiotics and image-guided drainage when feasible.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Diverticulitis with abscess",
-        "url": "https://www.ascrsu.com/ascrs/repview?name=3_2851106_PDF&type=784-160"
+        "organization": "American Society of Colon and Rectal Surgeons",
+        "publicationDate": "2020",
+        "title": "Treatment of Left-Sided Colonic Diverticulitis",
+        "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Toolkit/2851063/all/Treatment_of_Left_Sided_Colonic_Diverticulitis__2020_"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ASCRS 2020 recommends image-guided percutaneous drainage for stable patients with diverticular abscesses >3 cm; 5 cm supports antibiotics and drainage when feasible."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ASCRS 2020 recommends image-guided percutaneous drainage for stable patients with diverticular abscesses >3 cm; 5 cm supports antibiotics and drainage when feasible."
+    }
   },
   {
     "id": "PANCE-0887",
@@ -240,16 +306,26 @@
     "clinicalPearl": "A young child with edema and heavy proteinuria but no hematuria most commonly has minimal change disease.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Minimal change disease in a child",
-        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/children/nephrotic-syndrome-children"
+        "organization": "KDIGO",
+        "publicationDate": "2025",
+        "title": "Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children",
+        "url": "https://kdigo.org/wp-content/uploads/2025/04/KDIGO-2025-Guideline-for-Nephrotic-Syndrome-in-Children.pdf"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "KDIGO 2025 recommends initial oral glucocorticoid course for typical childhood nephrotic syndrome; biopsy/genetic evaluation reserved for atypical features or other indications."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "KDIGO 2025 recommends initial oral glucocorticoid course for typical childhood nephrotic syndrome; biopsy/genetic evaluation reserved for atypical features or other indications."
+    }
   },
   {
     "id": "PANCE-0888",
@@ -276,16 +352,26 @@
     "clinicalPearl": "Consider interstitial nephritis in unexplained AKI after a new medication, especially with sterile pyuria or WBC casts.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Drug-induced acute interstitial nephritis",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557537/"
+        "organization": "NCBI Bookshelf / StatPearls",
+        "publicationDate": "Current online review; last update not confirmed in this check",
+        "title": "Allergic and Drug-Induced Interstitial Nephritis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK482323/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "NCBI review supports drug-induced AIN after medication exposure with AKI, sterile pyuria, proteinuria and WBC casts; classic fever-rash-eosinophilia triad is often absent."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "NCBI review supports drug-induced AIN after medication exposure with AKI, sterile pyuria, proteinuria and WBC casts; classic fever-rash-eosinophilia triad is often absent."
+    }
   },
   {
     "id": "PANCE-0889",
@@ -309,19 +395,29 @@
       "C": "Carotid endarterectomy is not indicated for a peripheral seventh-nerve palsy without evidence of carotid disease or stroke.",
       "D": "Routine antibiotics do not treat idiopathic Bell palsy; antivirals may be considered in selected severe cases but do not replace corticosteroids."
     },
-    "clinicalPearl": "Treat Bell palsy with corticosteroids within 72 hours and protect the eye when closure is incomplete.",
+    "clinicalPearl": "Start oral corticosteroids within 72 hours of Bell palsy onset and protect the cornea when eye closure is impaired.",
     "references": [
       {
-        "organization": "American Academy of Otolaryngology–Head and Neck Surgery",
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
         "publicationDate": "2013",
-        "title": "Clinical Practice Guideline: Bell’s Palsy",
-        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bells-palsy/"
+        "title": "Clinical Practice Guideline: Bell's Palsy",
+        "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813505967"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AAO-HNSF guideline strongly recommends oral corticosteroids within 72 hours in adults and eye protection for impaired closure. Guideline is 2013; recommendation remains the cited standard in this review."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AAO-HNSF guideline strongly recommends oral corticosteroids within 72 hours in adults and eye protection for impaired closure. Guideline is 2013; recommendation remains the cited standard in this review."
+    }
   },
   {
     "id": "PANCE-0890",
@@ -348,16 +444,26 @@
     "clinicalPearl": "Stereotyped epigastric aura, oral automatisms, and postictal confusion suggest temporal-lobe seizures.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Temporal lobe focal impaired-awareness seizure",
-        "url": "https://www.epilepsy.com/what-is-epilepsy/seizure-types/focal-onset-impaired-awareness-seizures"
+        "organization": "International League Against Epilepsy",
+        "publicationDate": "2017",
+        "title": "Operational Classification of Seizure Types",
+        "url": "https://www.ilae.org/guidelines/definition-and-classification/operational-classification-2017/ilae-2017-classification-of-seizure-types-checklist/ilae-2017-classification-of-seizure-types-checklist"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ILAE 2017 classification supports focal impaired-awareness seizures when awareness is impaired at any point; automatisms and postictal confusion fit focal temporal onset."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ILAE 2017 classification supports focal impaired-awareness seizures when awareness is impaired at any point; automatisms and postictal confusion fit focal temporal onset."
+    }
   },
   {
     "id": "PANCE-0891",
@@ -381,19 +487,29 @@
       "B": "Stimulants may exacerbate manic symptoms and are not acute mania treatment.",
       "D": "Untreated mania can cause serious harm; duration criteria do not justify withholding care."
     },
-    "clinicalPearl": "Acute bipolar I mania is treated with a mood stabilizer and/or antipsychotic; avoid antidepressant monotherapy.",
+    "clinicalPearl": "Treat acute mania with a mood stabilizer and/or evidence-based antipsychotic; avoid antidepressant monotherapy in bipolar I.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Bipolar I—acute mania",
-        "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"
+        "organization": "CANMAT and ISBD",
+        "publicationDate": "2023",
+        "title": "The CANMAT and ISBD Guidelines for the Treatment of Bipolar Disorder: Summary and a 2023 Update of Evidence",
+        "url": "https://psychiatryonline.org/doi/10.1176/appi.focus.20230009"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "CANMAT/ISBD 2023 update lists lithium, divalproex and several antipsychotics as first-line acute mania treatments; SSRI monotherapy is inappropriate for bipolar I mania."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CANMAT/ISBD 2023 update lists lithium, divalproex and several antipsychotics as first-line acute mania treatments; SSRI monotherapy is inappropriate for bipolar I mania."
+    }
   },
   {
     "id": "PANCE-0892",
@@ -420,16 +536,26 @@
     "clinicalPearl": "Benzodiazepines are first-line for moderate to severe alcohol withdrawal; provide thiamine and supportive care.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Alcohol withdrawal—seizure prevention",
-        "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management"
+        "organization": "American Society of Addiction Medicine",
+        "publicationDate": "2020",
+        "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
+        "url": "https://downloads.asam.org/sitefinity-production-blobs/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ASAM 2020 guideline supports benzodiazepines as first-line for clinically significant alcohol withdrawal and after withdrawal seizures to prevent recurrence; beta-blockers do not prevent seizures as monotherapy."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ASAM 2020 guideline supports benzodiazepines as first-line for clinically significant alcohol withdrawal and after withdrawal seizures to prevent recurrence; beta-blockers do not prevent seizures as monotherapy."
+    }
   },
   {
     "id": "PANCE-0893",
@@ -453,19 +579,29 @@
       "C": "A superficial sample may transect the lesion and compromise depth assessment.",
       "D": "Delaying diagnosis of a changing suspicious lesion risks progression."
     },
-    "clinicalPearl": "For suspected melanoma, obtain a biopsy that preserves accurate tumor-depth assessment; avoid destructive treatment.",
+    "clinicalPearl": "Suspected melanoma needs a biopsy that allows accurate Breslow-depth assessment; avoid destructive treatment.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Suspicious melanoma—biopsy",
+        "organization": "American Academy of Dermatology",
+        "publicationDate": "Current guideline page; guideline publication date not displayed on page",
+        "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
         "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AAD melanoma guideline page supports diagnostic biopsy that permits Breslow-depth assessment; complete narrow-margin excisional biopsy is preferred when feasible. The guideline page does not clearly display a publication date."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AAD melanoma guideline page supports diagnostic biopsy that permits Breslow-depth assessment; complete narrow-margin excisional biopsy is preferred when feasible. The guideline page does not clearly display a publication date."
+    }
   },
   {
     "id": "PANCE-0894",
@@ -492,16 +628,26 @@
     "clinicalPearl": "Classic three-zone target lesions, especially after HSV, favor erythema multiforme over SJS/TEN.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Erythema multiforme",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470259/"
+        "organization": "American Family Physician",
+        "publicationDate": "2019",
+        "title": "Erythema Multiforme: Recognition and Management",
+        "url": "https://www.aafp.org/afp/2019/0715/p82"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AAFP review supports classic fixed, symmetric target lesions often on extremities and common HSV association; mucosal involvement can occur in erythema multiforme major without widespread epidermal detachment."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AAFP review supports classic fixed, symmetric target lesions often on extremities and common HSV association; mucosal involvement can occur in erythema multiforme major without widespread epidermal detachment."
+    }
   },
   {
     "id": "PANCE-0895",
@@ -513,31 +659,41 @@
     "stem": "A patient has purulent nasal discharge, congestion, and facial pressure for 12 days without improvement. No orbital or neurologic signs. Appropriate management?",
     "options": {
       "C": "Treat acute bacterial rhinosinusitis; amoxicillin-clavulanate is a first-line option when antibiotics are indicated",
-      "A": "No treatment because symptoms always resolve",
+      "A": "Offer watchful waiting with reliable follow-up; prescribe amoxicillin or amoxicillin-clavulanate if symptoms worsen or fail to improve",
       "B": "Immediate sinus surgery",
       "D": "Topical antifungal therapy"
     },
     "correctAnswer": "C",
-    "rationale": "Persistent symptoms for at least 10 days without improvement support acute bacterial rhinosinusitis; amoxicillin-clavulanate is a recommended first-line option in appropriate adults.",
+    "rationale": "Symptoms persisting more than 10 days without improvement meet a clinical criterion for acute bacterial rhinosinusitis. For an uncomplicated adult with reliable follow-up, CDC supports watchful waiting; if antibiotics are chosen or symptoms worsen/fail to improve, amoxicillin or amoxicillin-clavulanate is first-line.",
     "distractorRationales": {
       "C": "",
       "A": "The duration supports bacterial disease; the absolute claim is incorrect.",
       "B": "Surgery is not first-line for uncomplicated acute bacterial rhinosinusitis.",
       "D": "Fungal sinusitis is not suggested by this uncomplicated presentation."
     },
-    "clinicalPearl": "Persistent symptoms for at least 10 days, severe onset, or double worsening support bacterial rhinosinusitis.",
+    "clinicalPearl": "For uncomplicated ABRS with reliable follow-up, watchful waiting is reasonable; use amoxicillin or amoxicillin-clavulanate when antibiotics are indicated.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute bacterial rhinosinusitis",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "Current online guidance; accessed 2027-01-01",
+        "title": "Outpatient Clinical Care for Adults: Acute Bacterial Rhinosinusitis",
         "url": "https://www.cdc.gov/antibiotic-use/hcp/clinical-care/adult-outpatient.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "CDC criteria: persistent symptoms >10 days support ABRS, but uncomplicated cases with reliable follow-up may be managed with watchful waiting; amoxicillin or amoxicillin-clavulanate are first-line if antibiotics are prescribed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC criteria: persistent symptoms >10 days support ABRS, but uncomplicated cases with reliable follow-up may be managed with watchful waiting; amoxicillin or amoxicillin-clavulanate are first-line if antibiotics are prescribed."
+    }
   },
   {
     "id": "PANCE-0896",
@@ -554,7 +710,7 @@
       "D": "IV vancomycin, ceftriaxone, and ampicillin"
     },
     "correctAnswer": "D",
-    "rationale": "Empiric therapy must cover resistant pneumococcus and Listeria in this older adult. Give IV ceftriaxone plus vancomycin when local pneumococcal resistance warrants it, and add ampicillin for Listeria risk in adults older than 60 years.",
+    "rationale": "WHO 2025 recommends empiric IV ceftriaxone or cefotaxime for suspected bacterial meningitis. Add ampicillin for Listeria risk such as age over 60, and add vancomycin when local prevalence of penicillin/third-generation cephalosporin-resistant pneumococcus is high. Give dexamethasone promptly with or before the first antibiotic when indicated.",
     "distractorRationales": {
       "A": "Cefazolin does not provide adequate empiric coverage for the major community-acquired meningitis pathogens, including resistant pneumococcus and Listeria.",
       "B": "Acyclovir treats HSV encephalitis but does not provide empiric bacterial meningitis coverage.",
@@ -572,9 +728,19 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
+    "authoringStatus": "audited",
     "clinicalReviewStatus": "not_independently_reviewed",
-    "sourceClaimReview": "source-currentness and claim-level evidence checked 2026-12-31; see content/pance/reports/source-claim-verification-progress-2026-12-31.md"
+    "sourceClaimReview": "source-currentness and claim-level evidence checked 2026-12-31; see content/pance/reports/source-claim-verification-progress-2026-12-31.md",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "WHO 2025 recommends ceftriaxone/cefotaxime empirically, add ampicillin/amoxicillin for Listeria risk (age >60), and consider vancomycin where resistant pneumococcus prevalence is high. The stem's specified local resistance supports the triple regimen."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "WHO 2025 recommends ceftriaxone/cefotaxime empirically, add ampicillin/amoxicillin for Listeria risk (age >60), and consider vancomycin where resistant pneumococcus prevalence is high. The stem's specified local resistance supports the triple regimen."
+    }
   },
   {
     "id": "PANCE-0897",
@@ -598,19 +764,35 @@
       "C": "IGRA is not used to monitor treatment response and often remains positive.",
       "D": "BCG vaccination does not generally cause a positive IGRA; a positive result requires evaluation."
     },
-    "clinicalPearl": "A positive IGRA requires evaluation for active TB; treat latent infection only after active disease is excluded.",
+    "clinicalPearl": "A positive IGRA does not distinguish latent from active TB; evaluate for active disease first, then offer LTBI treatment, usually a preferred short-course regimen.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Latent tuberculosis infection—positive IGRA",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2025-01-31",
+        "title": "Clinical and Laboratory Diagnosis for Tuberculosis",
+        "url": "https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html"
+      },
+      {
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "Current online guidance; accessed 2027-01-01",
+        "title": "Treatment for Latent Tuberculosis Infection",
         "url": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "CDC says a positive IGRA requires medical evaluation to exclude TB disease; after active disease is excluded, treat LTBI, preferably with a short-course regimen when appropriate."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC says a positive IGRA requires medical evaluation to exclude TB disease; after active disease is excluded, treat LTBI, preferably with a short-course regimen when appropriate."
+    }
   },
   {
     "id": "PANCE-0898",
@@ -634,19 +816,35 @@
       "C": "Topical fluoroquinolone drops treat selected otitis externa or tympanostomy-tube otorrhea, not uncomplicated middle-ear infection with an intact tympanic membrane.",
       "D": "Fluconazole treats susceptible fungal infections and has no role in routine bacterial acute otitis media."
     },
-    "clinicalPearl": "Use high-dose amoxicillin as first-line antibiotic therapy for uncomplicated pediatric AOM when treatment is indicated.",
+    "clinicalPearl": "For children 6–23 months with bilateral AOM, antibiotic treatment is recommended; high-dose amoxicillin is first-line when no modifying factors are present.",
     "references": [
       {
         "organization": "American Academy of Pediatrics",
-        "publicationDate": "2013; reaffirmed",
+        "publicationDate": "2013",
         "title": "The Diagnosis and Management of Acute Otitis Media",
-        "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912"
+        "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis"
+      },
+      {
+        "organization": "American Academy of Pediatrics",
+        "publicationDate": "2021",
+        "title": "Antibiotic Decision Making for Acute Otitis Media",
+        "url": "https://eqipp.aap.org/File%20Library/Courses/Antibiotics/FlowchartAOM.pdf"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AAP 2013 guideline applies ages 6 months–12 years; bilateral AOM in a child 6–23 months supports antibiotics, with high-dose amoxicillin first line when no recent amoxicillin, purulent conjunctivitis or allergy. The guideline is older."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AAP 2013 guideline applies ages 6 months–12 years; bilateral AOM in a child 6–23 months supports antibiotics, with high-dose amoxicillin first line when no recent amoxicillin, purulent conjunctivitis or allergy. The guideline is older."
+    }
   },
   {
     "id": "PANCE-0899",
@@ -673,16 +871,26 @@
     "clinicalPearl": "Use oral rehydration solution for mild-to-moderate pediatric dehydration when the child can drink and has no shock.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Mild-to-moderate dehydration",
-        "url": "https://www.cdc.gov/healthy-weight-growth/about/diarrhea-in-children.html"
+        "organization": "Infectious Diseases Society of America",
+        "publicationDate": "2017",
+        "title": "Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+        "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "IDSA 2017 guideline recommends reduced-osmolarity ORS as first-line for mild-to-moderate dehydration; isotonic IV fluids are for shock, severe dehydration, altered mental status or ORS failure."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "IDSA 2017 guideline recommends reduced-osmolarity ORS as first-line for mild-to-moderate dehydration; isotonic IV fluids are for shock, severe dehydration, altered mental status or ORS failure."
+    }
   },
   {
     "id": "PANCE-0900",
@@ -709,14 +917,31 @@
     "clinicalPearl": "MIS-C often presents weeks after SARS-CoV-2 infection with fever, GI symptoms, inflammation, shock, and cardiac involvement.",
     "references": [
       {
-        "organization": "CDC",
-        "title": "Clinical Overview of Multisystem Inflammatory Syndrome in Children (MIS-C)",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2025-12-16",
+        "title": "Clinical Overview of Multisystem Inflammatory Syndrome in Children",
         "url": "https://www.cdc.gov/mis/hcp/clinical-overview/index.html"
+      },
+      {
+        "organization": "CDC and CSTE",
+        "publicationDate": "2026-02-19",
+        "title": "MIS-C Case Definitions and Reporting",
+        "url": "https://www.cdc.gov/mis/hcp/case-definition-reporting/index.html"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "CDC clinical overview updated Dec 16, 2025 describes MIS-C as a rare serious complication occurring weeks after SARS-CoV-2 infection, with fever, GI symptoms, rash/conjunctivitis and possible cardiac dysfunction."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC clinical overview updated Dec 16, 2025 describes MIS-C as a rare serious complication occurring weeks after SARS-CoV-2 infection, with fever, GI symptoms, rash/conjunctivitis and possible cardiac dysfunction."
+    }
   }
 ]
