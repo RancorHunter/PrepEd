@@ -798,3 +798,13 @@ These counts do not establish that every dated source is current. All undated an
 - Manually adjudicated 20 additional similarity candidates as false positives after comparing full stems, answer keys, and tested clinical tasks. Reasons are stored pair-by-pair in full-bank-audit-2026-12-31.json; candidates include different diagnoses, different acuity/stages, and recognition-versus-management questions.
 - Confirmed one true duplicate pair, PANCE-0814/PANCE-0868, and resolved it by replacing PANCE-0814 with a hemorrhagic ovarian cyst management question.
 - Active unadjudicated candidate queue reduced to 27 pairs. This is partial semantic duplicate adjudication only; remaining candidates and full-bank semantic review remain outstanding.
+
+
+## Original topic coverage audit restored — 2027-01-01
+
+- Restored the original working taxonomy to the active branch: 15 official NCCPA medical-content categories, 164 official illustrative topic-area headings, and 89 expanded clinical topic clusters.
+- Clarified the topic-coverage rule: repeated subjects are expected when they assess different clinical presentations, decisions, stages, or tasks. A shared diagnosis or organ system is not a duplicate.
+- Manual topic-label review identified high-priority candidate gaps in EENT trauma/foreign bodies, head-and-neck neoplasms, non-C. difficile diarrhea/constipation/toxic ingestion, transfusion medicine, parasitic/travel/perinatal infections, and dialysis complications/access care.
+- Existing repeated coverage in substance use, endocrine neoplasia, PA scope/professional responsibilities, and nephrolithiasis is retained; those are not duplicate-removal targets merely because subjects recur.
+- The current question index lacks stable taxonomy IDs. Full coverage counts remain unverified until explicit primary/secondary topic IDs are mapped to questions and official illustrative headings.
+- Detailed report: `content/pance/reports/topic-coverage-audit-2027-01-01.md`.
