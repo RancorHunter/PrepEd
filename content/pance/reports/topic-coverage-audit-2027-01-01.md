@@ -1,3 +1,34 @@
+## Addendum — Batch 032 mapping (2027-01-01)
+
+Batch 032 (PANCE-0641–PANCE-0660) is mapped by primary tested clinical objective. All 20 records have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0641, PANCE-0657 | 2 |
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0642 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0643 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0644 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0645, PANCE-0646 | 2 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0647, PANCE-0648 | 2 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0649 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0650 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0651 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0652 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0653 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0654, PANCE-0655 | 2 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0656 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0658 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0659 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0660 | 1 |
+
+This batch covers constrictive pericarditis, myocarditis imaging, pulmonary sarcoidosis and conservative management of a small stable spontaneous pneumothorax; celiac serology and acute severe ulcerative colitis treatment; SIADH and pheochromocytoma preoperative alpha-before-beta blockade; rapidly progressive glomerulonephritis and ADPKD-associated intracranial aneurysm risk; Lewy body dementia and trigeminal neuralgia therapy; pediatric osteomyelitis; atypical HUS and DIC; HELLP syndrome delivery planning; Kawasaki disease coronary-risk reduction; wet macular degeneration; acute mania; and likelihood-ratio interpretation.
+
+PANCE-0660 tests diagnostic-test interpretation and is assigned to the nearest public-health/professional-responsibility cluster because the current taxonomy has no dedicated clinical epidemiology/biostatistics cluster. This is a traceability workaround, not a claim that likelihood ratios are professional-practice content.
+
+Across Batches 032–062, **620 of 1,260 questions** now have explicit primary taxonomy assignments; **640 remain**. Primary mapping does not establish adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated subjects remain appropriate when clinical scenarios and tested objectives differ.
+
+---
+
 ## Addendum — Batch 033 mapping (2027-01-01)
 
 Batch 033 (PANCE-0661–PANCE-0680) is mapped by primary tested clinical objective. All 20 records have a valid `topicInventoryId` and exactly one matching reverse association in the topic inventory.
