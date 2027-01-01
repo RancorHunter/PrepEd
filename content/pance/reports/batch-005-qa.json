@@ -1,6 +1,6 @@
 {
   "batch": 5,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-005.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0111",
     "PANCE-0130"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIAL_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 0,
+    "pendingEvidenceVerification": 20,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -66,14 +66,34 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
-    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0110"
+    "questionContentAndAll60DistractorExplanationsInspected": true,
+    "correctAnswerAndRationaleInspectedForAll20": true,
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0111",
+      "PANCE-0112",
+      "PANCE-0114",
+      "PANCE-0115",
+      "PANCE-0116",
+      "PANCE-0117",
+      "PANCE-0118",
+      "PANCE-0119",
+      "PANCE-0120",
+      "PANCE-0121",
+      "PANCE-0123",
+      "PANCE-0126",
+      "PANCE-0127",
+      "PANCE-0128",
+      "PANCE-0129",
+      "PANCE-0130"
+    ],
+    "remainingSourceChecks": [
+      "PANCE-0113",
+      "PANCE-0122",
+      "PANCE-0124",
+      "PANCE-0125"
+    ],
+    "sourceCurrencyReviewedForAll20": false,
+    "note": "All 20 stems, keyed answers, rationales, and distractor explanations were inspected. Official source-currentness/claim checks were completed for 16 items only. The HCM citation in PANCE-0071 was also corrected to the 2026 guideline, which supersedes the original 2024 guideline. The 2026 ACOG cervical-screening statement is now cited directly for PANCE-0129."
   },
   "semanticDuplicateScreen": {
     "method": "Compared each item with all 110 prior questions by topic, clinical presentation, tested decision, task, answer logic, and distractor structure; screened within batch.",
@@ -501,6 +521,70 @@
     {
       "id": "PANCE-0122",
       "note": "Completed source metadata for current ACR low-back-pain appropriateness criteria."
+    },
+    {
+      "id": "PANCE-0111",
+      "note": "The 2026 HCM guideline supersedes the original 2024 guideline. AHA/ACC reaffirmed the HCM guideline in December 2026 with one additional statement about cardiac myosin inhibitors; the three-generation family-history recommendation remains unchanged. The citation in Batch 003 PANCE-0071 was also replaced with the 2026 guideline."
+    },
+    {
+      "id": "PANCE-0112",
+      "note": "2026 AHA/ACC multisociety dyslipidemia guideline is the current source and recommends measuring Lp(a) at least once in all adults; ≥125 nmol/L is a risk-enhancing level."
+    },
+    {
+      "id": "PANCE-0114",
+      "note": "2024 international hyperglycemic-crises consensus remains current and favors blood beta-hydroxybutyrate for DKA ketonemia; ≥3.0 mmol/L supports the ketone criterion."
+    },
+    {
+      "id": "PANCE-0115",
+      "note": "Endocrine Society's official primary adrenal insufficiency guideline remains the current published formal guideline located; it recommends standard-dose corticotropin stimulation when the patient is stable enough for testing."
+    },
+    {
+      "id": "PANCE-0116",
+      "note": "AAO 2025 Primary Angle-Closure Disease Preferred Practice Pattern is current; the presentation supports acute primary angle-closure crisis and immediate pressure-lowering/urgent ophthalmology management."
+    },
+    {
+      "id": "PANCE-0117",
+      "note": "ACG 2021 upper GI bleeding guideline remains the current ACG guideline located; endoscopy within 24 hours after resuscitation is appropriate for most admitted patients with overt UGIB."
+    },
+    {
+      "id": "PANCE-0118",
+      "note": "Current AUA BPH guideline resource was reviewed; initial retention evaluation includes medication review, focused exam including neurologic assessment, and bladder/PVR assessment while prompt decompression is arranged. The 2018 AAFP article is retained as older supporting review."
+    },
+    {
+      "id": "PANCE-0119",
+      "note": "ASH 2026 adult ITP guideline directly recommends observation rather than corticosteroids for newly diagnosed adults with platelets ≥30 ×10^9/L and no/minor mucocutaneous bleeding, subject to modifiers such as age >60, anticoagulation, comorbidity, or planned procedure."
+    },
+    {
+      "id": "PANCE-0120",
+      "note": "CDC surveillance manual states close contacts receive chemoprophylaxis regardless of vaccination status; close contacts include household members and direct oral secretion exposure."
+    },
+    {
+      "id": "PANCE-0121",
+      "note": "CDC latent syphilis guideline remains current; unknown-duration infection requires benzathine penicillin G 2.4 million units IM weekly for three doses."
+    },
+    {
+      "id": "PANCE-0123",
+      "note": "PIDS/IDSA 2021 pediatric acute hematogenous osteomyelitis guideline remains the current guideline located and specifically suggests debridement for a clinically stable child with a substantial abscess >2 cm."
+    },
+    {
+      "id": "PANCE-0126",
+      "note": "ERS 2025 adult bronchiectasis guideline is current and strongly recommends teaching airway-clearance techniques; it recommends against recombinant DNase."
+    },
+    {
+      "id": "PANCE-0127",
+      "note": "GINA 2026 is the current report and supports oral prednisone/prednisolone 40–50 mg daily for 5–7 days for adolescent moderate/severe exacerbations."
+    },
+    {
+      "id": "PANCE-0128",
+      "note": "KDIGO 2024 recommends SGLT2 inhibition for adults with CKD, eGFR ≥20 and urine ACR ≥200 mg/g, and states the reversible early eGFR decline is generally not a reason to discontinue."
+    },
+    {
+      "id": "PANCE-0129",
+      "note": "Added the primary ACOG Committee Statement published 2026-04-24 (DOI 10.1097/AOG.0000000000006257) alongside the Guideline Central summary. ACOG recommends cytology every 3 years for average-risk patients aged 21–29."
+    },
+    {
+      "id": "PANCE-0130",
+      "note": "HHS 2024 Section 1557 language-access rule supports qualified interpreter access for limited-English-proficiency patients; the patient should not be required to supply an interpreter in a nonemergency consent encounter."
     }
   ]
 }
