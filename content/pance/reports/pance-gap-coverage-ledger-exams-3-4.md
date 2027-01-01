@@ -519,3 +519,31 @@ Batch 047 prioritizes previously uncredited pulmonary, dermatologic, psychiatric
 | Spinal epidural abscess | Written | PANCE-0980 |
 
 Structural QA passed. Source currency, semantic duplicate screening, and independent clinician review remain outstanding.
+
+
+## Written in Exam 4 Batch 049
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Adult coarctation of the aorta | Written | PANCE-0981 |
+| Prosthetic valve endocarditis | Written | PANCE-0982 |
+| Raynaud phenomenon—initial management | Written | PANCE-0983 |
+| Silicosis and tuberculosis risk | Written | PANCE-0984 |
+| Hypersensitivity pneumonitis | Written | PANCE-0985 |
+| Organic dust toxic syndrome | Written | PANCE-0986 |
+| Renal papillary necrosis | Written | PANCE-0987 |
+| Alport syndrome | Written | PANCE-0988 |
+| Testicular torsion | Written | PANCE-0989 |
+| Epididymitis in a sexually active young adult | Written | PANCE-0990 |
+| Osteoid osteoma | Written | PANCE-0991 |
+| Osteochondroma | Written | PANCE-0992 |
+| Sepsis—urinary source and obstruction | Written | PANCE-0993 |
+| Animal bite—cat bite prophylaxis | Written | PANCE-0994 |
+| Polycythemia vera—thrombosis prevention | Written | PANCE-0995 |
+| Chronic myeloid leukemia | Written | PANCE-0996 |
+| Illness anxiety disorder | Written | PANCE-0997 |
+| Delusional disorder | Written | PANCE-0998 |
+| Ovarian torsion | Written | PANCE-0999 |
+| Ectopic pregnancy—pregnancy of unknown location | Written | PANCE-1000 |
+
+Structural QA passed. Source currency, semantic duplicate screening, and independent clinician review remain outstanding.
