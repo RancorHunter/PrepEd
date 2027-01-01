@@ -1,0 +1,922 @@
+[
+  {
+    "id": "PANCE-1241",
+    "topicInventoryId": "PANCE-GASTR-007",
+    "domain": "Gastrointestinal/Nutrition",
+    "subcategory": "Acute diarrhea—when to obtain stool testing",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 29-year-old presents with acute diarrhea, fever, bloody stools, and severe abdominal cramping. Which diagnostic approach is recommended?",
+    "options": {
+      "A": "No testing because all acute diarrhea is viral",
+      "B": "Stool testing for invasive bacterial pathogens and STEC, including Shiga toxin detection",
+      "C": "Routine colonoscopy before stool studies",
+      "D": "Serum amylase and lipase only"
+    },
+    "correctAnswer": "B",
+    "rationale": "IDSA recommends stool testing for Salmonella, Shigella, Campylobacter, Yersinia, C. difficile, and STEC in patients with fever, bloody or mucoid stools, severe abdominal cramping/tenderness, or sepsis. Testing should detect Shiga toxin and distinguish E. coli O157 from non-O157 STEC.",
+    "distractorRationales": {
+      "A": "Fever and bloody diarrhea are indications for targeted stool testing.",
+      "C": "Colonoscopy is not the initial diagnostic test for acute infectious diarrhea.",
+      "D": "Pancreatic enzymes do not identify common invasive enteric pathogens."
+    },
+    "clinicalPearl": "Fever, bloody stool, severe cramping, or sepsis in acute diarrhea warrants targeted stool pathogen testing including STEC/Shiga toxin.",
+    "references": [
+      {
+        "organization": "Infectious Diseases Society of America",
+        "publicationDate": "2017",
+        "title": "Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
+        "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; publication age disclosed where applicable",
+      "claimAssessment": "IDSA recommends stool testing for Salmonella, Shigella, Campylobacter, Yersinia, C. difficile, and STEC in patients with fever, bloody or mucoid stools, severe abdominal cramping/tenderness, or sepsis. Testing should detect Shiga toxin and distinguish E. coli O157 from non-O157 STEC."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "IDSA recommends stool testing for Salmonella, Shigella, Campylobacter, Yersinia, C. difficile, and STEC in patients with fever, bloody or mucoid stools, severe abdominal cramping/tenderness, or sepsis. Testing should detect Shiga toxin and distinguish E. coli O157 from non-O157 STEC."
+    }
+  },
+  {
+    "id": "PANCE-1242",
+    "topicInventoryId": "PANCE-GASTR-007",
+    "domain": "Gastrointestinal/Nutrition",
+    "subcategory": "STEC infection—avoid antimotility medication",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 35-year-old with confirmed Shiga toxin-producing E. coli infection asks whether loperamide can be used for severe diarrhea. Which advice is best?",
+    "options": {
+      "A": "Avoid antimotility medication because it may increase the risk of hemolytic uremic syndrome",
+      "B": "Use high-dose loperamide to prevent dehydration",
+      "C": "Combine loperamide with an antibiotic",
+      "D": "Use diphenoxylate-atropine routinely"
+    },
+    "correctAnswer": "A",
+    "rationale": "CDC advises against antimotility medication in STEC infection because it can increase the risk of hemolytic uremic syndrome. Management emphasizes hydration and monitoring for complications; antibiotics should also be avoided in STEC because of potential HUS risk.",
+    "distractorRationales": {
+      "B": "Antimotility medication is specifically discouraged in STEC.",
+      "C": "Antibiotics and antimotility drugs can increase risk of complications in STEC.",
+      "D": "Diphenoxylate is also an antimotility agent and should be avoided."
+    },
+    "clinicalPearl": "Avoid antimotility agents and antibiotics in STEC; maintain hydration and monitor for HUS.",
+    "references": [
+      {
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2026-12-03",
+        "title": "Treatment of E. coli Infection",
+        "url": "https://www.cdc.gov/ecoli/treatment/index.html"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; publication age disclosed where applicable",
+      "claimAssessment": "CDC advises against antimotility medication in STEC infection because it can increase the risk of hemolytic uremic syndrome. Management emphasizes hydration and monitoring for complications; antibiotics should also be avoided in STEC because of potential HUS risk."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC advises against antimotility medication in STEC infection because it can increase the risk of hemolytic uremic syndrome. Management emphasizes hydration and monitoring for complications; antibiotics should also be avoided in STEC because of potential HUS risk."
+    }
+  },
+  {
+    "id": "PANCE-1243",
+    "topicInventoryId": "PANCE-GASTR-007",
+    "domain": "Gastrointestinal/Nutrition",
+    "subcategory": "Toxic alcohol ingestion—ethylene glycol",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "hard",
+    "stem": "A 42-year-old is found confused after drinking an unknown liquid from an unmarked container. Laboratory testing shows a high anion-gap metabolic acidosis, elevated osmolar gap, hypocalcemia, and calcium oxalate crystals in the urine. Which toxin is most likely?",
+    "options": {
+      "A": "Methanol",
+      "B": "Isopropanol",
+      "C": "Ethylene glycol",
+      "D": "Ethanol"
+    },
+    "correctAnswer": "C",
+    "rationale": "Ethylene glycol metabolism produces glycolic acid and oxalic acid, causing high anion-gap metabolic acidosis, hypocalcemia, and calcium oxalate crystal deposition with risk of acute kidney injury. Treat suspected poisoning urgently with fomepizole and consider hemodialysis based on severity and toxicology/nephrology guidance.",
+    "distractorRationales": {
+      "A": "Methanol classically causes visual toxicity and formate-associated acidosis, not calcium oxalate crystals.",
+      "B": "Isopropanol causes ketosis without the characteristic high anion-gap metabolic acidosis.",
+      "D": "Ethanol intoxication does not cause oxalate crystal nephropathy."
+    },
+    "clinicalPearl": "Ethylene glycol: high anion-gap acidosis plus hypocalcemia and calcium oxalate crystals.",
+    "references": [
+      {
+        "organization": "EXTRIP Workgroup",
+        "publicationDate": "2023",
+        "title": "Ethylene glycol poisoning: recommendations for the role of extracorporeal treatment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36765419/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; publication age disclosed where applicable",
+      "claimAssessment": "Ethylene glycol metabolism produces glycolic acid and oxalic acid, causing high anion-gap metabolic acidosis, hypocalcemia, and calcium oxalate crystal deposition with risk of acute kidney injury. Treat suspected poisoning urgently with fomepizole and consider hemodialysis based on severity and toxicology/nephrology guidance."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Ethylene glycol metabolism produces glycolic acid and oxalic acid, causing high anion-gap metabolic acidosis, hypocalcemia, and calcium oxalate crystal deposition with risk of acute kidney injury. Treat suspected poisoning urgently with fomepizole and consider hemodialysis based on severity and toxicology/nephrology guidance."
+    }
+  },
+  {
+    "id": "PANCE-1244",
+    "topicInventoryId": "PANCE-GASTR-007",
+    "domain": "Gastrointestinal/Nutrition",
+    "subcategory": "Toxic alcohol ingestion—methanol",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A 39-year-old develops headache, nausea, and blurred vision after consuming illicitly distilled alcohol. Laboratory testing reveals high anion-gap metabolic acidosis and an elevated osmolar gap. Which toxic metabolite is responsible for the visual injury?",
+    "options": {
+      "A": "Oxalic acid",
+      "B": "Formic acid",
+      "C": "Acetone",
+      "D": "Lactic acid"
+    },
+    "correctAnswer": "B",
+    "rationale": "Methanol is metabolized by alcohol dehydrogenase to formaldehyde and then formic acid. Formate causes metabolic acidosis and optic nerve/retinal toxicity, producing visual symptoms. Suspected methanol poisoning is an emergency requiring fomepizole and specialist-directed management, with dialysis in selected severe cases.",
+    "distractorRationales": {
+      "A": "Oxalic acid is associated with ethylene glycol poisoning.",
+      "C": "Acetone is associated with isopropanol metabolism and does not cause the classic optic toxicity.",
+      "D": "Lactic acid is not the characteristic toxic metabolite causing methanol-related visual injury."
+    },
+    "clinicalPearl": "Methanol produces formic acid, causing high-anion-gap acidosis and visual toxicity.",
+    "references": [
+      {
+        "organization": "EXTRIP Workgroup",
+        "publicationDate": "2023",
+        "title": "Methanol poisoning: recommendations for the role of extracorporeal treatment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36765418/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; publication age disclosed where applicable",
+      "claimAssessment": "Methanol is metabolized by alcohol dehydrogenase to formaldehyde and then formic acid. Formate causes metabolic acidosis and optic nerve/retinal toxicity, producing visual symptoms. Suspected methanol poisoning is an emergency requiring fomepizole and specialist-directed management, with dialysis in selected severe cases."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Methanol is metabolized by alcohol dehydrogenase to formaldehyde and then formic acid. Formate causes metabolic acidosis and optic nerve/retinal toxicity, producing visual symptoms. Suspected methanol poisoning is an emergency requiring fomepizole and specialist-directed management, with dialysis in selected severe cases."
+    }
+  },
+  {
+    "id": "PANCE-1245",
+    "topicInventoryId": "PANCE-HEMAT-005",
+    "domain": "Hematologic",
+    "subcategory": "ABO-incompatible transfusion—clerical check and investigation",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient develops fever and hypotension shortly after a red-cell transfusion begins. The transfusion is stopped. Which immediate investigative step is essential in addition to patient stabilization?",
+    "options": {
+      "A": "Restart the unit after symptoms resolve",
+      "B": "Discard the blood bag and tubing",
+      "C": "Give another unit from the same donor without testing",
+      "D": "Recheck patient and blood-product identification and notify the transfusion service for a hemolysis workup"
+    },
+    "correctAnswer": "D",
+    "rationale": "A suspected acute hemolytic transfusion reaction requires immediate patient/unit identification checks and prompt notification of the transfusion service. Retain the blood bag and tubing for investigation; obtain post-reaction samples and evaluate for hemolysis according to institutional protocol.",
+    "distractorRationales": {
+      "A": "The implicated unit must not be restarted.",
+      "B": "The bag and tubing are retained for investigation.",
+      "C": "A further transfusion without compatibility investigation is unsafe."
+    },
+    "clinicalPearl": "After suspected acute hemolytic reaction: verify patient/unit identity, notify blood bank, and retain bag/tubing for investigation.",
+    "references": [
+      {
+        "organization": "Australian Red Cross Lifeblood",
+        "publicationDate": "2025",
+        "title": "Management of suspected transfusion reactions",
+        "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; publication age disclosed where applicable",
+      "claimAssessment": "A suspected acute hemolytic transfusion reaction requires immediate patient/unit identification checks and prompt notification of the transfusion service. Retain the blood bag and tubing for investigation; obtain post-reaction samples and evaluate for hemolysis according to institutional protocol."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "A suspected acute hemolytic transfusion reaction requires immediate patient/unit identification checks and prompt notification of the transfusion service. Retain the blood bag and tubing for investigation; obtain post-reaction samples and evaluate for hemolysis according to institutional protocol."
+    }
+  },
+  {
+    "id": "PANCE-1246",
+    "topicInventoryId": "PANCE-HEMAT-005",
+    "domain": "Hematologic",
+    "subcategory": "Transfusion reaction—febrile nonhemolytic versus acute hemolysis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Thirty minutes after a red-cell transfusion begins, a patient develops a temperature increase of 1.2°C and chills but remains normotensive, without flank pain, dyspnea, or hemoglobinuria. The unit is stopped and evaluation finds no evidence of hemolysis or bacterial contamination. Which diagnosis is most likely?",
+    "options": {
+      "A": "Febrile nonhemolytic transfusion reaction",
+      "B": "Acute hemolytic transfusion reaction",
+      "C": "TACO",
+      "D": "TRALI"
+    },
+    "correctAnswer": "A",
+    "rationale": "A febrile nonhemolytic transfusion reaction is characterized by fever and/or chills during or shortly after transfusion without evidence of hemolysis or another cause. It is a diagnosis of exclusion; serious reactions must first be evaluated, and the transfusion should not be restarted until the cause is clarified under local protocol.",
+    "distractorRationales": {
+      "B": "Acute hemolysis is not supported by the absence of hemolysis and associated signs.",
+      "C": "There is no evidence of circulatory overload or pulmonary edema.",
+      "D": "There is no acute hypoxemia or noncardiogenic pulmonary edema."
+    },
+    "clinicalPearl": "Febrile nonhemolytic reaction is a diagnosis of exclusion after more serious transfusion reactions are assessed.",
+    "references": [
+      {
+        "organization": "Australian Red Cross Lifeblood",
+        "publicationDate": "2025",
+        "title": "Management of suspected transfusion reactions",
+        "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; publication age disclosed where applicable",
+      "claimAssessment": "A febrile nonhemolytic transfusion reaction is characterized by fever and/or chills during or shortly after transfusion without evidence of hemolysis or another cause. It is a diagnosis of exclusion; serious reactions must first be evaluated, and the transfusion should not be restarted until the cause is clarified under local protocol."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "A febrile nonhemolytic transfusion reaction is characterized by fever and/or chills during or shortly after transfusion without evidence of hemolysis or another cause. It is a diagnosis of exclusion; serious reactions must first be evaluated, and the transfusion should not be restarted until the cause is clarified under local protocol."
+    }
+  },
+  {
+    "id": "PANCE-1247",
+    "topicInventoryId": "PANCE-HEMAT-005",
+    "domain": "Hematologic",
+    "subcategory": "Hemolytic disease of fetus and newborn—maternal alloimmunization",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A pregnant patient has a positive red-cell antibody screen for anti-D and is Rh-negative. Which next step is most appropriate to assess fetal risk?",
+    "options": {
+      "A": "Assume the antibody is clinically insignificant because the patient is Rh-negative",
+      "B": "Repeat the antibody screen only after delivery",
+      "C": "Determine antibody specificity and titer/level, assess fetal antigen status when appropriate, and coordinate maternal-fetal medicine surveillance",
+      "D": "Administer Rh immune globulin to reverse established anti-D alloimmunization"
+    },
+    "correctAnswer": "C",
+    "rationale": "A clinically significant maternal red-cell alloantibody such as anti-D can cause fetal anemia and hemolytic disease. Determine antibody specificity and quantify the antibody; assess fetal antigen status and use maternal-fetal medicine surveillance (including middle cerebral artery Doppler when indicated). Rh immune globulin prevents sensitization and does not reverse established immune anti-D.",
+    "distractorRationales": {
+      "A": "Anti-D is clinically significant and may cause fetal hemolysis.",
+      "B": "Risk assessment and surveillance are needed during pregnancy, not after delivery only.",
+      "D": "Rh immune globulin does not treat established maternal anti-D alloimmunization."
+    },
+    "clinicalPearl": "Established maternal anti-D alloimmunization requires fetal-risk assessment and surveillance; RhIG is prophylaxis, not treatment.",
+    "references": [
+      {
+        "organization": "ACOG",
+        "publicationDate": "2018",
+        "title": "Practice Bulletin No. 192: Management of Alloimmunization During Pregnancy",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/management-of-alloimmunization-during-pregnancy"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "ACOG PB 192 (2018) identified as cited guidance; age disclosed; verify current reaffirmation/status before later reuse",
+      "claimAssessment": "A clinically significant maternal red-cell alloantibody such as anti-D can cause fetal anemia and hemolytic disease. Determine antibody specificity and quantify the antibody; assess fetal antigen status and use maternal-fetal medicine surveillance (including middle cerebral artery Doppler when indicated). Rh immune globulin prevents sensitization and does not reverse established immune anti-D."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "A clinically significant maternal red-cell alloantibody such as anti-D can cause fetal anemia and hemolytic disease. Determine antibody specificity and quantify the antibody; assess fetal antigen status and use maternal-fetal medicine surveillance (including middle cerebral artery Doppler when indicated). Rh immune globulin prevents sensitization and does not reverse established immune anti-D."
+    }
+  },
+  {
+    "id": "PANCE-1248",
+    "topicInventoryId": "PANCE-INFEC-006",
+    "domain": "Infectious Diseases",
+    "subcategory": "Strongyloidiasis—diagnostic testing",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient with remote residence in an endemic region has unexplained eosinophilia before planned immunosuppression. Stool ova-and-parasite examinations are negative, but clinical suspicion for chronic Strongyloides remains. Which test is most useful?",
+    "options": {
+      "A": "Blood culture",
+      "B": "Stool bacterial culture",
+      "C": "Strongyloides IgG serology",
+      "D": "Urine antigen for Giardia"
+    },
+    "correctAnswer": "C",
+    "rationale": "Strongyloides serology is useful for screening chronic infection, particularly before immunosuppression; stool microscopy has limited sensitivity in chronic low-burden infection. A negative single stool examination does not exclude disease. Testing strategy should be coordinated with infectious-disease/tropical-medicine expertise when exposure and urgency warrant.",
+    "distractorRationales": {
+      "A": "Blood cultures do not screen for chronic intestinal Strongyloides.",
+      "B": "Bacterial stool culture does not detect the helminth.",
+      "D": "Giardia antigen testing is unrelated."
+    },
+    "clinicalPearl": "A negative single stool O&P does not exclude chronic Strongyloides; serology is useful before immunosuppression.",
+    "references": [
+      {
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2024-02-16",
+        "title": "Clinical Care of Strongyloides",
+        "url": "https://www.cdc.gov/strongyloides/hcp/clinical-care/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Strongyloides serology is useful for screening chronic infection, particularly before immunosuppression; stool microscopy has limited sensitivity in chronic low-burden infection. A negative single stool examination does not exclude disease. Testing strategy should be coordinated with infectious-disease/tropical-medicine expertise when exposure and urgency warrant."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Strongyloides serology is useful for screening chronic infection, particularly before immunosuppression; stool microscopy has limited sensitivity in chronic low-burden infection. A negative single stool examination does not exclude disease. Testing strategy should be coordinated with infectious-disease/tropical-medicine expertise when exposure and urgency warrant."
+    }
+  },
+  {
+    "id": "PANCE-1249",
+    "topicInventoryId": "PANCE-INFEC-006",
+    "domain": "Infectious Diseases",
+    "subcategory": "Congenital syphilis—serologic follow-up",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A neonate was treated for congenital syphilis with a complete 10-day penicillin course. Which follow-up is recommended?",
+    "options": {
+      "A": "Repeat treponemal antibody monthly until negative",
+      "B": "No follow-up if the infant is clinically well",
+      "C": "Repeat lumbar puncture every month",
+      "D": "Perform clinical examinations and quantitative RPR/VDRL every 2–3 months until nonreactive"
+    },
+    "correctAnswer": "D",
+    "rationale": "CDC recommends thorough follow-up examinations and quantitative nontreponemal testing (RPR or VDRL) every 2–3 months until the test becomes nonreactive. Treponemal tests are not useful for monitoring response because passively transferred maternal antibodies can persist.",
+    "distractorRationales": {
+      "A": "Treponemal tests may remain reactive and are not used to monitor treatment response.",
+      "B": "Clinical wellness does not replace serologic follow-up.",
+      "C": "Routine monthly lumbar puncture is not recommended for every treated neonate."
+    },
+    "clinicalPearl": "After neonatal congenital syphilis treatment, follow quantitative RPR/VDRL every 2–3 months until nonreactive.",
+    "references": [
+      {
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2021-07-22",
+        "title": "Congenital Syphilis—STI Treatment Guidelines",
+        "url": "https://www.cdc.gov/std/treatment-guidelines/congenital-syphilis.htm"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "CDC recommends thorough follow-up examinations and quantitative nontreponemal testing (RPR or VDRL) every 2–3 months until the test becomes nonreactive. Treponemal tests are not useful for monitoring response because passively transferred maternal antibodies can persist."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC recommends thorough follow-up examinations and quantitative nontreponemal testing (RPR or VDRL) every 2–3 months until the test becomes nonreactive. Treponemal tests are not useful for monitoring response because passively transferred maternal antibodies can persist."
+    }
+  },
+  {
+    "id": "PANCE-1250",
+    "topicInventoryId": "PANCE-INFEC-006",
+    "domain": "Infectious Diseases",
+    "subcategory": "Malaria—repeat testing after negative initial smear",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A febrile traveler returned from a malaria-endemic region 2 weeks ago. The first thick and thin blood smears are negative, but clinical suspicion remains high. What is the next step?",
+    "options": {
+      "A": "Repeat thick and thin smears every 12–24 hours for a total of three sets",
+      "B": "Exclude malaria based on the single negative smear",
+      "C": "Order malaria IgG and defer further evaluation",
+      "D": "Repeat testing only if fever persists for 1 month"
+    },
+    "correctAnswer": "A",
+    "rationale": "Parasitemia may be below microscopy detection early in infection. When suspicion remains high after an initial negative smear, CDC recommends repeating thick and thin smears at 12–24-hour intervals for a total of three sets before ruling out malaria.",
+    "distractorRationales": {
+      "B": "A single negative smear does not exclude malaria when suspicion remains high.",
+      "C": "Serology is not used to diagnose acute malaria.",
+      "D": "Delaying repeat testing is unsafe because malaria can progress rapidly."
+    },
+    "clinicalPearl": "If suspicion remains high after a negative smear, repeat thick/thin smears every 12–24 hours for three sets.",
+    "references": [
+      {
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2026-08-17",
+        "title": "Clinical Guidance: Malaria Diagnosis and Treatment in the U.S.",
+        "url": "https://www.cdc.gov/malaria/hcp/clinical-guidance/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Parasitemia may be below microscopy detection early in infection. When suspicion remains high after an initial negative smear, CDC recommends repeating thick and thin smears at 12–24-hour intervals for a total of three sets before ruling out malaria."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Parasitemia may be below microscopy detection early in infection. When suspicion remains high after an initial negative smear, CDC recommends repeating thick and thin smears at 12–24-hour intervals for a total of three sets before ruling out malaria."
+    }
+  },
+  {
+    "id": "PANCE-1251",
+    "topicInventoryId": "PANCE-RENAL-005",
+    "domain": "Renal",
+    "subcategory": "Advanced CKD—dialysis for refractory volume overload",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient with advanced CKD has recurrent pulmonary edema and severe hypertension despite adherence to sodium restriction and maximal tolerated diuretic therapy. Which management should be considered?",
+    "options": {
+      "A": "Continue the same regimen indefinitely because eGFR alone determines dialysis",
+      "B": "Urgent nephrology assessment for dialysis initiation because volume status and blood pressure are medically refractory",
+      "C": "Stop all diuretics and encourage unrestricted fluids",
+      "D": "Wait until creatinine doubles"
+    },
+    "correctAnswer": "B",
+    "rationale": "KDIGO 2024 identifies inability to control volume status or blood pressure as a clinical indication to initiate dialysis. Decisions should reflect symptoms, signs, quality of life, preferences, GFR, and laboratory abnormalities rather than a single eGFR threshold.",
+    "distractorRationales": {
+      "A": "Dialysis initiation is based on clinical indications, not eGFR alone.",
+      "C": "This would worsen volume overload.",
+      "D": "Waiting for a creatinine threshold ignores refractory pulmonary edema and hypertension."
+    },
+    "clinicalPearl": "Medically refractory volume overload or hypertension in kidney failure is an indication to consider dialysis.",
+    "references": [
+      {
+        "organization": "Kidney Disease: Improving Global Outcomes",
+        "publicationDate": "2024",
+        "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of CKD",
+        "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "KDIGO 2024 identifies inability to control volume status or blood pressure as a clinical indication to initiate dialysis. Decisions should reflect symptoms, signs, quality of life, preferences, GFR, and laboratory abnormalities rather than a single eGFR threshold."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "KDIGO 2024 identifies inability to control volume status or blood pressure as a clinical indication to initiate dialysis. Decisions should reflect symptoms, signs, quality of life, preferences, GFR, and laboratory abnormalities rather than a single eGFR threshold."
+    }
+  },
+  {
+    "id": "PANCE-1252",
+    "topicInventoryId": "PANCE-RENAL-005",
+    "domain": "Renal",
+    "subcategory": "Hemodialysis access—suspected access infection",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient receiving hemodialysis has fever, chills during dialysis, erythema, and purulent drainage at the AV graft site. What is the most appropriate next step?",
+    "options": {
+      "A": "Continue dialysis through the graft and prescribe topical antibiotic ointment",
+      "B": "Assume access steal syndrome and arrange outpatient Doppler only",
+      "C": "Obtain blood cultures and urgent access/infectious-disease evaluation; initiate systemic antimicrobial management as indicated",
+      "D": "Apply a pressure dressing and observe for 2 weeks"
+    },
+    "correctAnswer": "C",
+    "rationale": "Fever and purulent drainage at an AV graft raise concern for access infection with possible bacteremia. Obtain blood cultures and urgently involve the dialysis access team; systemic antibiotics and source control are guided by severity, cultures, and access type. Do not dismiss systemic symptoms as a local skin issue.",
+    "distractorRationales": {
+      "A": "Continuing use without evaluation risks worsening infection and bacteremia.",
+      "B": "Steal syndrome causes distal ischemic symptoms, not purulent drainage and fever.",
+      "D": "Observation delays evaluation of a potentially serious vascular-access infection."
+    },
+    "clinicalPearl": "Fever plus purulent AV access drainage requires blood cultures and urgent access infection assessment.",
+    "references": [
+      {
+        "organization": "National Kidney Foundation",
+        "publicationDate": "2019",
+        "title": "KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update",
+        "url": "https://www.jrnjournal.org/article/S0272-6386%2819%2931137-0/fulltext"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Fever and purulent drainage at an AV graft raise concern for access infection with possible bacteremia. Obtain blood cultures and urgently involve the dialysis access team; systemic antibiotics and source control are guided by severity, cultures, and access type. Do not dismiss systemic symptoms as a local skin issue."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Fever and purulent drainage at an AV graft raise concern for access infection with possible bacteremia. Obtain blood cultures and urgently involve the dialysis access team; systemic antibiotics and source control are guided by severity, cultures, and access type. Do not dismiss systemic symptoms as a local skin issue."
+    }
+  },
+  {
+    "id": "PANCE-1253",
+    "topicInventoryId": "PANCE-RENAL-005",
+    "domain": "Renal",
+    "subcategory": "Hemodialysis access—outflow stenosis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient with an AV fistula reports prolonged bleeding after needle removal and increasingly difficult cannulation. The access has a strong pulsatile character and an abnormal thrill. Which complication should be suspected?",
+    "options": {
+      "A": "Dialysis disequilibrium syndrome",
+      "B": "Access outflow stenosis",
+      "C": "Acute glomerulonephritis",
+      "D": "Steal syndrome"
+    },
+    "correctAnswer": "B",
+    "rationale": "Prolonged post-dialysis bleeding, difficult cannulation, and abnormal access pulsatility/thrill can indicate outflow stenosis. Prompt access evaluation is needed to preserve patency and prevent thrombosis; assessment may include duplex ultrasound or fistulography as directed by the access team.",
+    "distractorRationales": {
+      "A": "Dialysis disequilibrium is a neurologic complication of rapid osmotic shifts.",
+      "C": "Glomerulonephritis does not cause these access findings.",
+      "D": "Steal syndrome causes distal hand ischemia, not prolonged bleeding and outflow findings."
+    },
+    "clinicalPearl": "Prolonged bleeding and difficult cannulation suggest AV access outflow stenosis; assess promptly to prevent thrombosis.",
+    "references": [
+      {
+        "organization": "National Kidney Foundation",
+        "publicationDate": "2019",
+        "title": "KDOQI Clinical Practice Guideline for Vascular Access: 2019 Update",
+        "url": "https://www.jrnjournal.org/article/S0272-6386%2819%2931137-0/fulltext"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Prolonged post-dialysis bleeding, difficult cannulation, and abnormal access pulsatility/thrill can indicate outflow stenosis. Prompt access evaluation is needed to preserve patency and prevent thrombosis; assessment may include duplex ultrasound or fistulography as directed by the access team."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Prolonged post-dialysis bleeding, difficult cannulation, and abnormal access pulsatility/thrill can indicate outflow stenosis. Prompt access evaluation is needed to preserve patency and prevent thrombosis; assessment may include duplex ultrasound or fistulography as directed by the access team."
+    }
+  },
+  {
+    "id": "PANCE-1254",
+    "topicInventoryId": "PANCE-HEMAT-005",
+    "domain": "Hematologic",
+    "subcategory": "RBC transfusion threshold—cardiac surgery",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A hemodynamically stable adult is recovering after cardiac surgery without active bleeding or ischemia. Hemoglobin is 7.4 g/dL. Which restrictive threshold may be selected under the 2023 AABB guideline?",
+    "options": {
+      "A": "10 g/dL",
+      "B": "9 g/dL",
+      "C": "8.5 g/dL",
+      "D": "7.5 g/dL"
+    },
+    "correctAnswer": "D",
+    "rationale": "The 2023 AABB guideline notes that clinicians may choose a hemoglobin threshold of 7.5 g/dL for patients undergoing cardiac surgery. The threshold is a decision aid, not an automatic order; symptoms, ongoing bleeding, hemodynamics, and clinical context matter.",
+    "distractorRationales": {
+      "A": "A routine 10-g/dL threshold is liberal and not recommended for most stable patients.",
+      "B": "A 9-g/dL threshold is not the suggested cardiac surgery threshold.",
+      "C": "An 8.5-g/dL threshold is not the AABB suggested threshold for cardiac surgery."
+    },
+    "clinicalPearl": "AABB 2023 allows a 7.5-g/dL restrictive threshold for cardiac surgery patients.",
+    "references": [
+      {
+        "organization": "Association for the Advancement of Blood and Biotherapies",
+        "publicationDate": "2023-10-12",
+        "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37824153/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "The 2023 AABB guideline notes that clinicians may choose a hemoglobin threshold of 7.5 g/dL for patients undergoing cardiac surgery. The threshold is a decision aid, not an automatic order; symptoms, ongoing bleeding, hemodynamics, and clinical context matter."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The 2023 AABB guideline notes that clinicians may choose a hemoglobin threshold of 7.5 g/dL for patients undergoing cardiac surgery. The threshold is a decision aid, not an automatic order; symptoms, ongoing bleeding, hemodynamics, and clinical context matter."
+    }
+  },
+  {
+    "id": "PANCE-1255",
+    "topicInventoryId": "PANCE-HEMAT-005",
+    "domain": "Hematologic",
+    "subcategory": "RBC transfusion threshold—orthopedic surgery",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A stable adult after total hip arthroplasty has a hemoglobin of 7.9 g/dL and no active bleeding. Which restrictive threshold may be selected under the 2023 AABB guideline?",
+    "options": {
+      "A": "8 g/dL for orthopedic surgery patients",
+      "B": "10 g/dL for all postoperative patients",
+      "C": "6 g/dL regardless of symptoms",
+      "D": "12 g/dL to improve wound healing"
+    },
+    "correctAnswer": "A",
+    "rationale": "AABB 2023 states that clinicians may choose an 8-g/dL threshold for patients undergoing orthopedic surgery or those with preexisting cardiovascular disease. Individualize the decision to symptoms, hemodynamics, bleeding, and patient context.",
+    "distractorRationales": {
+      "B": "A routine 10-g/dL threshold is not recommended.",
+      "C": "A 6-g/dL threshold is not the suggested orthopedic threshold.",
+      "D": "A 12-g/dL target is not evidence-based."
+    },
+    "clinicalPearl": "AABB 2023 permits an 8-g/dL restrictive threshold for orthopedic surgery.",
+    "references": [
+      {
+        "organization": "Association for the Advancement of Blood and Biotherapies",
+        "publicationDate": "2023-10-12",
+        "title": "Red Blood Cell Transfusion: 2023 AABB International Guidelines",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37824153/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "AABB 2023 states that clinicians may choose an 8-g/dL threshold for patients undergoing orthopedic surgery or those with preexisting cardiovascular disease. Individualize the decision to symptoms, hemodynamics, bleeding, and patient context."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AABB 2023 states that clinicians may choose an 8-g/dL threshold for patients undergoing orthopedic surgery or those with preexisting cardiovascular disease. Individualize the decision to symptoms, hemodynamics, bleeding, and patient context."
+    }
+  },
+  {
+    "id": "PANCE-1256",
+    "topicInventoryId": "PANCE-HEMAT-005",
+    "domain": "Hematologic",
+    "subcategory": "Maternal alloimmunization—Rh immune globulin limitation",
+    "clinicalTask": "patient_education",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A pregnant patient with established immune anti-D antibodies asks whether Rh immune globulin will remove the antibodies and protect the current fetus. Which response is correct?",
+    "options": {
+      "A": "Rh immune globulin reliably reverses established anti-D antibodies",
+      "B": "Rh immune globulin is given monthly to treat fetal anemia",
+      "C": "Rh immune globulin prevents sensitization in unsensitized patients; it does not reverse established anti-D alloimmunization",
+      "D": "Anti-D antibodies are not associated with fetal anemia"
+    },
+    "correctAnswer": "C",
+    "rationale": "Rh immune globulin is prophylaxis to prevent RhD sensitization in eligible unsensitized Rh-negative patients. It does not remove established maternal anti-D antibodies. Established alloimmunization requires antibody quantification, fetal antigen assessment when appropriate, and maternal-fetal medicine surveillance.",
+    "distractorRationales": {
+      "A": "RhIG does not reverse established immune anti-D.",
+      "B": "RhIG does not treat fetal anemia.",
+      "D": "Maternal anti-D can cause fetal hemolysis and anemia."
+    },
+    "clinicalPearl": "RhIG prevents sensitization; it does not treat established maternal anti-D alloimmunization.",
+    "references": [
+      {
+        "organization": "ACOG",
+        "publicationDate": "2018",
+        "title": "Practice Bulletin No. 192: Management of Alloimmunization During Pregnancy",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/management-of-alloimmunization-during-pregnancy"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Rh immune globulin is prophylaxis to prevent RhD sensitization in eligible unsensitized Rh-negative patients. It does not remove established maternal anti-D antibodies. Established alloimmunization requires antibody quantification, fetal antigen assessment when appropriate, and maternal-fetal medicine surveillance."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Rh immune globulin is prophylaxis to prevent RhD sensitization in eligible unsensitized Rh-negative patients. It does not remove established maternal anti-D antibodies. Established alloimmunization requires antibody quantification, fetal antigen assessment when appropriate, and maternal-fetal medicine surveillance."
+    }
+  },
+  {
+    "id": "PANCE-1257",
+    "topicInventoryId": "PANCE-EENT-005",
+    "domain": "EENT",
+    "subcategory": "Chemical ocular injury—pH endpoint",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient presents after an alkali splash to the eye. Copious irrigation has begun. Which finding should guide continuation of irrigation?",
+    "options": {
+      "A": "Stop after exactly 5 minutes regardless of pH",
+      "B": "Continue irrigation until ocular surface pH is near physiologic and remains stable after a pause, with reassessment for retained particulate matter",
+      "C": "Stop as soon as pain improves",
+      "D": "Continue only until visual acuity returns to baseline"
+    },
+    "correctAnswer": "B",
+    "rationale": "Chemical eye injury requires immediate copious irrigation, with repeated ocular-surface pH checks and re-evaluation after a pause to detect rebound from retained chemical. Evert the lids and remove particulate matter when safe. Pain relief or a fixed time alone is not an adequate endpoint.",
+    "distractorRationales": {
+      "A": "A fixed duration does not ensure chemical neutralization.",
+      "C": "Pain relief does not establish a safe ocular pH.",
+      "D": "Visual acuity is not the endpoint for irrigation."
+    },
+    "clinicalPearl": "Continue chemical eye irrigation until pH is physiologic and stable after a pause; check for retained particles.",
+    "references": [
+      {
+        "organization": "American Academy of Ophthalmology EyeWiki",
+        "publicationDate": "2026-12",
+        "title": "Chemical Injury of the Conjunctiva and Cornea",
+        "url": "https://eyewiki.aao.org/Chemical_%28alkali_and_acid%29_injury_of_the_conjunctiva_and_cornea"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Chemical eye injury requires immediate copious irrigation, with repeated ocular-surface pH checks and re-evaluation after a pause to detect rebound from retained chemical. Evert the lids and remove particulate matter when safe. Pain relief or a fixed time alone is not an adequate endpoint."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Chemical eye injury requires immediate copious irrigation, with repeated ocular-surface pH checks and re-evaluation after a pause to detect rebound from retained chemical. Evert the lids and remove particulate matter when safe. Pain relief or a fixed time alone is not an adequate endpoint."
+    }
+  },
+  {
+    "id": "PANCE-1258",
+    "topicInventoryId": "PANCE-EENT-005",
+    "domain": "EENT",
+    "subcategory": "Open-globe injury—embedded foreign object",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient presents after penetrating ocular trauma with a metal fragment protruding from the globe. Which action should be avoided?",
+    "options": {
+      "A": "Place a rigid protective shield without pressure",
+      "B": "Keep the patient NPO and arrange urgent ophthalmology care",
+      "C": "Control pain and nausea while avoiding pressure on the eye",
+      "D": "Remove the protruding object at bedside before transfer"
+    },
+    "correctAnswer": "D",
+    "rationale": "A protruding object should not be removed outside the operating room because it may be tamponading the wound; removal can worsen hemorrhage and extrusion of ocular contents. Shield without pressure, avoid manipulation/tonometry, keep NPO, and arrange emergent ophthalmology management.",
+    "distractorRationales": {
+      "A": "A rigid shield without pressure is appropriate.",
+      "B": "NPO status supports urgent operative care.",
+      "C": "Analgesia and antiemetics help avoid Valsalva and pressure increases."
+    },
+    "clinicalPearl": "Never remove an embedded object from a suspected open globe outside definitive ophthalmic surgery.",
+    "references": [
+      {
+        "organization": "American Academy of Ophthalmology EyeWiki",
+        "publicationDate": "2026-11",
+        "title": "Pre-Ophthalmologist Management of Eye Trauma",
+        "url": "https://eyewiki.aao.org/Pre-Ophthalmologist_Management_of_Eye_Trauma"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "A protruding object should not be removed outside the operating room because it may be tamponading the wound; removal can worsen hemorrhage and extrusion of ocular contents. Shield without pressure, avoid manipulation/tonometry, keep NPO, and arrange emergent ophthalmology management."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "A protruding object should not be removed outside the operating room because it may be tamponading the wound; removal can worsen hemorrhage and extrusion of ocular contents. Shield without pressure, avoid manipulation/tonometry, keep NPO, and arrange emergent ophthalmology management."
+    }
+  },
+  {
+    "id": "PANCE-1259",
+    "topicInventoryId": "PANCE-EENT-005",
+    "domain": "EENT",
+    "subcategory": "Auricular hematoma—follow-up",
+    "clinicalTask": "patient_education",
+    "population": "Adult",
+    "difficulty": "easy",
+    "stem": "A patient underwent drainage of an acute auricular hematoma with bolster placement. Which follow-up plan is most appropriate?",
+    "options": {
+      "A": "Reassess within 24–48 hours for reaccumulation and ensure specialist follow-up; avoid contact sports during healing",
+      "B": "No follow-up is necessary if swelling initially resolves",
+      "C": "Remove the bolster immediately at home",
+      "D": "Resume wrestling the same day"
+    },
+    "correctAnswer": "A",
+    "rationale": "Auricular hematoma can recur after drainage. Early reassessment within 24–48 hours and follow-up with an appropriate specialist help identify reaccumulation and prevent cartilage deformity. Avoid contact sports until healing is adequate.",
+    "distractorRationales": {
+      "B": "Reaccumulation can occur and requires reassessment.",
+      "C": "Bolster removal timing should be clinician-directed; premature removal risks recurrence.",
+      "D": "Contact sports can cause recurrent trauma and hematoma."
+    },
+    "clinicalPearl": "After auricular hematoma drainage, reassess early for recurrence and restrict contact sports during healing.",
+    "references": [
+      {
+        "organization": "Long et al.",
+        "publicationDate": "2025",
+        "title": "Managing Auricular Hematoma: An Emergency Medicine Narrative Review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39904638/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Auricular hematoma can recur after drainage. Early reassessment within 24–48 hours and follow-up with an appropriate specialist help identify reaccumulation and prevent cartilage deformity. Avoid contact sports until healing is adequate."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Auricular hematoma can recur after drainage. Early reassessment within 24–48 hours and follow-up with an appropriate specialist help identify reaccumulation and prevent cartilage deformity. Avoid contact sports until healing is adequate."
+    }
+  },
+  {
+    "id": "PANCE-1260",
+    "topicInventoryId": "PANCE-EENT-003",
+    "domain": "EENT",
+    "subcategory": "Nasal foreign body—button battery complication recognition",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A toddler had a nasal button battery removed after an unknown duration. Examination shows a gray necrotic area of the nasal septum. Which complication is the greatest concern?",
+    "options": {
+      "A": "Allergic rhinitis",
+      "B": "Acute otitis media",
+      "C": "Septal cartilage necrosis with possible perforation",
+      "D": "Benign nasal polyp"
+    },
+    "correctAnswer": "C",
+    "rationale": "Button batteries cause rapid electrochemical tissue injury and can result in mucosal necrosis, septal cartilage damage, and perforation. After removal, urgent ENT evaluation and follow-up are needed to assess tissue injury and delayed complications.",
+    "distractorRationales": {
+      "A": "Allergic rhinitis does not explain focal necrotic septal tissue.",
+      "B": "Otitis media is unrelated to the local battery injury.",
+      "D": "A polyp does not cause acute necrosis after battery exposure."
+    },
+    "clinicalPearl": "Nasal button batteries can cause septal necrosis and perforation even after removal; arrange ENT follow-up.",
+    "references": [
+      {
+        "organization": "Children's Health Queensland",
+        "publicationDate": "2025",
+        "title": "Ingested foreign body—Emergency management in children",
+        "url": "https://www.childrens.health.qld.gov.au/for-health-professionals/queensland-paediatric-emergency-care-qpec/queensland-paediatric-clinical-guidelines/foreign-body-ingested"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted claim checked against cited guidance; source age disclosed where applicable",
+      "claimAssessment": "Button batteries cause rapid electrochemical tissue injury and can result in mucosal necrosis, septal cartilage damage, and perforation. After removal, urgent ENT evaluation and follow-up are needed to assess tissue injury and delayed complications."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Button batteries cause rapid electrochemical tissue injury and can result in mucosal necrosis, septal cartilage damage, and perforation. After removal, urgent ENT evaluation and follow-up are needed to assess tissue injury and delayed complications."
+    }
+  }
+]
