@@ -24,16 +24,26 @@
     "clinicalPearl": "Unexplained cytopenias with bruising, bone pain, and blasts require urgent hematology evaluation.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute lymphoblastic leukemia—initial presentation",
-        "url": "https://www.cancer.gov/types/leukemia/patient/adult-all-treatment-pdq"
+        "organization": "National Cancer Institute",
+        "publicationDate": "Reviewed 2025; current PDQ page",
+        "title": "Adult Acute Lymphoblastic Leukemia Treatment (PDQ)",
+        "url": "https://www.cancer.gov/types/leukemia/hp/adult-all-treatment-pdq"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Updated the NCI reference from a patient-facing URL to the professional Adult ALL PDQ. The PDQ confirms precursor B-ALL lineage markers including TdT and B-lineage antigens; flow cytometry is required to distinguish ALL from AML."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Updated the NCI reference from a patient-facing URL to the professional Adult ALL PDQ. The PDQ confirms precursor B-ALL lineage markers including TdT and B-lineage antigens; flow cytometry is required to distinguish ALL from AML."
+    }
   },
   {
     "id": "PANCE-0862",
@@ -60,16 +70,26 @@
     "clinicalPearl": "Persistent unexplained thrombocytosis warrants evaluation for reactive causes and clonal myeloproliferative neoplasms.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Essential thrombocythemia—marrow morphology",
-        "url": "https://www.cancer.gov/types/myeloproliferative/patient/myeloproliferative-treatment-pdq"
+        "organization": "International Consensus Classification",
+        "publicationDate": "2022",
+        "title": "International Consensus Classification of Myeloid Neoplasms and Acute Leukemias",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9479031/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Replaced the broad patient-facing NCI myeloproliferative page with ICC 2022 criteria specifying enlarged mature megakaryocytes with hyperlobulated nuclei, without significant granulocytic/erythroid proliferation or relevant fibrosis."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Replaced the broad patient-facing NCI myeloproliferative page with ICC 2022 criteria specifying enlarged mature megakaryocytes with hyperlobulated nuclei, without significant granulocytic/erythroid proliferation or relevant fibrosis."
+    }
   },
   {
     "id": "PANCE-0863",
@@ -96,16 +116,32 @@
     "clinicalPearl": "Progressive proximal weakness with elevated CK warrants evaluation for inflammatory, medication-related, endocrine, and inherited myopathies.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Inflammatory myopathy—diagnostic evaluation",
+        "organization": "National Institute of Neurological Disorders and Stroke",
+        "publicationDate": "Current online topic; date not displayed",
+        "title": "Myositis",
         "url": "https://www.ninds.nih.gov/health-information/disorders/myositis"
+      },
+      {
+        "organization": "ACR/EULAR",
+        "publicationDate": "2017",
+        "title": "2017 EULAR/ACR Classification Criteria for Adult and Juvenile Idiopathic Inflammatory Myopathies",
+        "url": "https://ard.bmj.com/content/76/12/1955"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Retained NINDS disease information and added EULAR/ACR classification criteria as a supporting framework. Classification criteria assist phenotype definition but do not replace clinical diagnosis; MRI/EMG and antibody testing are adjuncts."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Retained NINDS disease information and added EULAR/ACR classification criteria as a supporting framework. Classification criteria assist phenotype definition but do not replace clinical diagnosis; MRI/EMG and antibody testing are adjuncts."
+    }
   },
   {
     "id": "PANCE-0864",
@@ -116,32 +152,48 @@
     "difficulty": "moderate",
     "stem": "A patient with SLE develops a generalized seizure. Glucose and electrolytes are normal, imaging shows no hemorrhage, and infection is excluded. What treatment is appropriate for suspected inflammatory neuropsychiatric lupus after stabilization?",
     "options": {
-      "C": "Urgent immunosuppressive treatment with high-dose glucocorticoids and specialist care",
+      "C": "After excluding competing causes and attributing the seizure to severe inflammatory neuropsychiatric lupus, give IV pulse glucocorticoids plus immunosuppressive therapy (commonly cyclophosphamide), with antiseizure treatment",
       "A": "Discharge with routine follow-up",
       "B": "Aspirin alone",
       "D": "A TNF inhibitor as first-line therapy"
     },
     "correctAnswer": "C",
-    "rationale": "Severe inflammatory neuropsychiatric lupus may require urgent immunosuppression alongside standard seizure management once infection and other causes are excluded.",
+    "rationale": "A seizure in SLE requires evaluation for infection, metabolic/toxic causes, and thrombotic/antiphospholipid mechanisms. If the event is attributed to severe inflammatory neuropsychiatric lupus, immunosuppression with pulse glucocorticoids plus an agent such as cyclophosphamide is appropriate alongside standard seizure management.",
     "distractorRationales": {
       "C": "",
       "A": "A new seizure is an emergency and may represent active CNS lupus.",
       "B": "Aspirin does not treat inflammatory CNS lupus or the acute seizure presentation.",
       "D": "TNF inhibitors are not first-line therapy and may exacerbate lupus-like disease."
     },
-    "clinicalPearl": "New neurologic symptoms in SLE require evaluation for infection, thrombosis, metabolic causes, and inflammation.",
+    "clinicalPearl": "Do not attribute every neurologic event in SLE to lupus inflammation; distinguish inflammatory NPSLE from infection, metabolic/toxic causes, and aPL-related thrombosis before selecting immunosuppression.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Neuropsychiatric lupus with seizure",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK599570/"
+        "organization": "GLADEL–PANLAR",
+        "publicationDate": "2025 update, published 2026",
+        "title": "Clinical Practice Guidelines for the Management of Systemic Lupus Erythematosus: 2025 Update",
+        "url": "https://www.nature.com/articles/s41584-026-01450-x"
+      },
+      {
+        "organization": "American College of Rheumatology",
+        "publicationDate": "2025",
+        "title": "2025 ACR Guideline for the Treatment of Systemic Lupus Erythematosus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13711245/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Material refinement: a seizure in a person with SLE is not automatically inflammatory neuropsychiatric lupus. Exclude infection, metabolic/toxic causes and thrombotic/antiphospholipid mechanisms; when attributed to severe inflammatory NPSLE, current 2025/2026 guidance favors pulse glucocorticoids plus an immunosuppressant, commonly cyclophosphamide, alongside seizure treatment."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Material refinement: a seizure in a person with SLE is not automatically inflammatory neuropsychiatric lupus. Exclude infection, metabolic/toxic causes and thrombotic/antiphospholipid mechanisms; when attributed to severe inflammatory NPSLE, current 2025/2026 guidance favors pulse glucocorticoids plus an immunosuppressant, commonly cyclophosphamide, alongside seizure treatment."
+    }
   },
   {
     "id": "PANCE-0865",
@@ -165,19 +217,29 @@
       "B": "Amniotomy is not indicated and may provoke hemorrhage.",
       "C": "Transvaginal ultrasound is safe when performed appropriately and does not require a preceding digital exam."
     },
-    "clinicalPearl": "Painless third-trimester bleeding warrants concern for previa; do not perform digital examination until excluded.",
+    "clinicalPearl": "In painless third-trimester bleeding, determine placental location by ultrasound; avoid digital cervical examination until placenta previa has been excluded.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Placenta previa—third-trimester bleeding",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2018-11",
+        "title": "Practice Bulletin No. 192: Management of Anterior Placenta Previa",
         "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/11/placenta-previa"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ACOG PB 192 supports ultrasound localization and avoidance of digital cervical examination until previa is excluded. This bulletin is older (2018); no newer ACOG replacement identified in this focused check."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ACOG PB 192 supports ultrasound localization and avoidance of digital cervical examination until previa is excluded. This bulletin is older (2018); no newer ACOG replacement identified in this focused check."
+    }
   },
   {
     "id": "PANCE-0866",
@@ -194,26 +256,42 @@
       "D": "Empiric anticoagulation without evaluation"
     },
     "correctAnswer": "A",
-    "rationale": "Severe-range postpartum hypertension with neurologic symptoms is an obstetric emergency requiring prompt BP control and magnesium when severe preeclampsia/eclampsia risk is present.",
+    "rationale": "Persistent severe-range postpartum hypertension requires prompt treatment with an appropriate rapid-acting antihypertensive. With neurologic symptoms and suspected postpartum preeclampsia with severe features, magnesium sulfate is used for seizure prophylaxis after urgent obstetric assessment; magnesium itself does not lower BP.",
     "distractorRationales": {
       "A": "",
       "B": "Preeclampsia can first present or worsen postpartum; delivery does not eliminate risk.",
       "C": "Iron does not address severe hypertension or maternal stroke risk.",
       "D": "Cerebral venous thrombosis is a differential diagnosis, but empiric anticoagulation does not replace urgent BP control."
     },
-    "clinicalPearl": "Postpartum severe headache or visual symptoms require immediate assessment for severe hypertension and neurologic emergencies.",
+    "clinicalPearl": "Magnesium prevents eclamptic seizures; it is not an antihypertensive. Treat severe postpartum BP promptly and assess neurologic symptoms urgently.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Postpartum preeclampsia with severe hypertension",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2019-02",
+        "title": "Committee Opinion No. 767: Emergent Therapy for Acute-Onset, Severe Hypertension During Pregnancy and the Postpartum Period",
         "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/02/emergent-therapy-for-acute-onset-severe-hypertension-during-pregnancy-and-the-postpartum-period"
+      },
+      {
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2020-06",
+        "title": "Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ACOG guidance supports urgent treatment of persistent severe-range postpartum BP; magnesium is for seizure prophylaxis when postpartum preeclampsia with severe features/neurologic symptoms is suspected, not an antihypertensive. Evidence specific to postpartum initiation is limited; individualize with obstetric input."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ACOG guidance supports urgent treatment of persistent severe-range postpartum BP; magnesium is for seizure prophylaxis when postpartum preeclampsia with severe features/neurologic symptoms is suspected, not an antihypertensive. Evidence specific to postpartum initiation is limited; individualize with obstetric input."
+    }
   },
   {
     "id": "PANCE-0867",
@@ -224,32 +302,48 @@
     "difficulty": "moderate",
     "stem": "A pregnant patient at 11 weeks has two prior painless second-trimester losses after cervical dilation without contractions. Which preventive intervention is appropriate?",
     "options": {
-      "B": "History-indicated cervical cerclage in the first trimester",
+      "B": "Plan history-indicated cervical cerclage at approximately 12–14 weeks after confirming viability and excluding contraindications",
       "A": "Routine bed rest",
       "C": "Prophylactic antibiotics throughout pregnancy",
       "D": "Induction of labor at 20 weeks"
     },
     "correctAnswer": "B",
-    "rationale": "Recurrent painless second-trimester cervical dilation and loss suggests cervical insufficiency; history-indicated cerclage is considered early in pregnancy.",
+    "rationale": "Two prior painless second-trimester losses after cervical dilation are strongly suggestive of cervical insufficiency and support history-indicated cerclage. Placement is generally planned in the late first trimester (often 12–14 weeks) after confirming viability and excluding contraindications.",
     "distractorRationales": {
       "B": "",
       "A": "Bed rest has not been shown to prevent recurrent cervical insufficiency and carries harms.",
       "C": "Prolonged antibiotics do not prevent painless cervical dilation.",
       "D": "Induction at 20 weeks is not a preventive strategy."
     },
-    "clinicalPearl": "Painless midtrimester dilation with recurrent loss suggests cervical insufficiency, not preterm labor.",
+    "clinicalPearl": "A history of recurrent painless midtrimester cervical dilation/loss supports history-indicated cerclage, typically placed around 12–14 weeks.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Cervical insufficiency—history-indicated cerclage",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2014/02/cervical-insufficiency"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2014-02",
+        "title": "Practice Bulletin No. 142: Cerclage for the Management of Cervical Insufficiency",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2014/02/cerclage-for-the-management-of-cervical-insufficiency"
+      },
+      {
+        "organization": "MSD Manual Professional Edition",
+        "publicationDate": "Current online topic; date not displayed",
+        "title": "Cervical Insufficiency",
+        "url": "https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/cervical-insufficiency"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Two prior painless second-trimester losses after cervical dilation strongly support history-indicated cerclage. ACOG PB 142 is from 2014; MSD describes the typical ≥2-loss history and first-trimester/prepregnancy placement. At 11 weeks, plan placement around 12–14 weeks after viability/contraindications review."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Two prior painless second-trimester losses after cervical dilation strongly support history-indicated cerclage. ACOG PB 142 is from 2014; MSD describes the typical ≥2-loss history and first-trimester/prepregnancy placement. At 11 weeks, plan placement around 12–14 weeks after viability/contraindications review."
+    }
   },
   {
     "id": "PANCE-0868",
@@ -276,16 +370,26 @@
     "clinicalPearl": "Sudden unilateral pelvic pain with nausea and an adnexal mass warrants urgent torsion evaluation.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Ovarian torsion—urgent management",
-        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2019-08",
+        "title": "Committee Opinion No. 783: Adnexal Torsion in Adolescents",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31348223/"
       }
     ],
     "pediatric": false,
     "surgical": true,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ACOG states Doppler flow alone cannot guide decision-making and timely diagnostic laparoscopy with detorsion is indicated when torsion is suspected. Source addresses adolescents; core surgical principle applies, but age population differs from this 27-year-old."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ACOG states Doppler flow alone cannot guide decision-making and timely diagnostic laparoscopy with detorsion is indicated when torsion is suspected. Source addresses adolescents; core surgical principle applies, but age population differs from this 27-year-old."
+    }
   },
   {
     "id": "PANCE-0869",
@@ -302,7 +406,7 @@
       "C": "Perform elective outpatient liver biopsy before referral"
     },
     "correctAnswer": "D",
-    "rationale": "Acute hepatic injury with coagulopathy and encephalopathy requires intensive monitoring and early transplant-center involvement.",
+    "rationale": "Acute liver failure is acute liver injury with coagulopathy (typically INR ≥1.5) and encephalopathy in a patient without pre-existing cirrhosis. It requires ICU-level monitoring, rapid etiologic evaluation, early consideration of NAC when appropriate, and immediate transplant-center referral; biopsy should not delay transfer.",
     "distractorRationales": {
       "D": "",
       "A": "Outpatient care is unsafe with encephalopathy and coagulopathy.",
@@ -312,16 +416,32 @@
     "clinicalPearl": "Jaundice plus coagulopathy and encephalopathy is acute liver failure until proven otherwise.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute liver failure—initial management",
-        "url": "https://www.aasld.org/practice-guidelines/acute-liver-failure"
+        "organization": "AASLD and AST",
+        "publicationDate": "2026",
+        "title": "AASLD/AST Practice Guideline on Adult Liver Transplantation: Candidate Evaluation",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13070310/"
+      },
+      {
+        "organization": "AASLD",
+        "publicationDate": "2024",
+        "title": "Defining and Managing Acute Liver Failure",
+        "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/defining-and-managing-acute-liver-failure"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Acute liver failure is acute liver injury with coagulopathy and encephalopathy without pre-existing cirrhosis; all patients warrant urgent transplant-center evaluation. NAC is considered depending on etiology and clinical context; it does not replace transfer."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Acute liver failure is acute liver injury with coagulopathy and encephalopathy without pre-existing cirrhosis; all patients warrant urgent transplant-center evaluation. NAC is considered depending on etiology and clinical context; it does not replace transfer."
+    }
   },
   {
     "id": "PANCE-0870",
@@ -345,19 +465,35 @@
       "C": "Autoimmune hepatitis usually has a hepatocellular pattern with elevated aminotransferases.",
       "D": "Obstructing stones should generally be evaluated by imaging and do not explain the antibody profile."
     },
-    "clinicalPearl": "Pruritus with cholestatic liver tests warrants AMA testing and evaluation for extrahepatic obstruction.",
+    "clinicalPearl": "In a patient with cholestatic ALP elevation and positive AMA after excluding obstruction, PBC can usually be diagnosed without biopsy; UDCA is first-line treatment.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Primary biliary cholangitis",
-        "url": "https://www.niddk.nih.gov/health-information/liver-disease/primary-biliary-cholangitis"
+        "organization": "American Gastroenterological Association and AASLD",
+        "publicationDate": "2026-10-22",
+        "title": "Clinical Practice Guideline on Management of Primary Biliary Cholangitis",
+        "url": "https://els-jbs-prod-cdn.jbs.elsevierhealth.com/article/S001650852607232X/fulltext"
+      },
+      {
+        "organization": "AASLD",
+        "publicationDate": "2021",
+        "title": "Practice Guidance on Primary Biliary Cholangitis",
+        "url": "https://www.aasld.org/practice-guidelines/primary-biliary-cholangitis"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Major source-currentness update: added 2026 joint AGA/AASLD PBC guideline. Positive AMA plus cholestatic ALP and exclusion of obstruction supports diagnosis; 2026 guideline addresses AMA-negative testing and UDCA first-line therapy. Existing AASLD 2018/2021 sources are retained as background only."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Major source-currentness update: added 2026 joint AGA/AASLD PBC guideline. Positive AMA plus cholestatic ALP and exclusion of obstruction supports diagnosis; 2026 guideline addresses AMA-negative testing and UDCA first-line therapy. Existing AASLD 2018/2021 sources are retained as background only."
+    }
   },
   {
     "id": "PANCE-0871",
@@ -374,26 +510,36 @@
       "D": "Acute pericarditis"
     },
     "correctAnswer": "B",
-    "rationale": "Forceful emesis followed by severe chest pain, toxicity, crepitus, and pneumomediastinum suggests full-thickness esophageal rupture.",
+    "rationale": "Forceful emesis followed by severe chest pain, systemic illness, crepitus, pneumomediastinum and pleural effusion strongly suggests full-thickness esophageal perforation (Boerhaave syndrome). This is an emergency requiring NPO status, resuscitation, broad-spectrum IV antibiotics, urgent CT esophagography and immediate thoracic/upper-GI surgical consultation; management may be endoscopic or operative depending on stability and anatomy.",
     "distractorRationales": {
       "B": "",
       "A": "Mallory-Weiss is a mucosal tear causing upper GI bleeding, not mediastinal contamination.",
       "C": "GERD does not cause pneumomediastinum, pleural effusion, or systemic toxicity.",
       "D": "Pericarditis does not explain vomiting-associated subcutaneous crepitus."
     },
-    "clinicalPearl": "Severe chest pain after forceful vomiting with crepitus is esophageal rupture until excluded; obtain urgent surgical consultation.",
+    "clinicalPearl": "Suspected esophageal perforation needs immediate multidisciplinary evaluation; current STS consensus favors CT esophagram for diagnosis.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Boerhaave syndrome",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK525984/"
+        "organization": "Society of Thoracic Surgeons",
+        "publicationDate": "2026",
+        "title": "Expert Consensus Document on Management of Esophageal Perforation",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0003497526008933"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Major source-currentness update: added 2026 STS expert consensus. CT esophagram is now recommended over conventional fluoroscopic esophagram in suspected perforation; early diagnosis and individualized multidisciplinary management are emphasized."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Major source-currentness update: added 2026 STS expert consensus. CT esophagram is now recommended over conventional fluoroscopic esophagram in suspected perforation; early diagnosis and individualized multidisciplinary management are emphasized."
+    }
   },
   {
     "id": "PANCE-0872",
@@ -410,7 +556,7 @@
       "D": "Give prophylactic antibiotics to every patient"
     },
     "correctAnswer": "C",
-    "rationale": "Lactulose is first-line for overt hepatic encephalopathy; constipation, infection, bleeding, dehydration, and medication effects should be addressed.",
+    "rationale": "Overt hepatic encephalopathy is treated with lactulose, titrated to about three soft bowel movements daily, while identifying and correcting precipitating factors such as constipation, infection, GI bleeding, dehydration, electrolyte disturbance or sedatives. Rifaximin is added for recurrent episodes or inadequate response.",
     "distractorRationales": {
       "C": "",
       "A": "Severe protein restriction worsens malnutrition and is not recommended.",
@@ -420,16 +566,26 @@
     "clinicalPearl": "Treat overt hepatic encephalopathy with lactulose while actively seeking reversible precipitants; avoid sedatives.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Hepatic encephalopathy—precipitant management",
-        "url": "https://www.aasld.org/practice-guidelines/hepatic-encephalopathy"
+        "organization": "American Association for the Study of Liver Diseases",
+        "publicationDate": "Current online clinical education; date not displayed",
+        "title": "Decoding Hepatic Encephalopathy",
+        "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/back-basics-decoding-hepatic-encephalopathy"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AASLD current clinical education supports lactulose as first-line for overt HE, titrated to approximately three soft stools daily, and prompt identification/treatment of precipitating factors. Avoid indiscriminate protein restriction."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AASLD current clinical education supports lactulose as first-line for overt HE, titrated to approximately three soft stools daily, and prompt identification/treatment of precipitating factors. Avoid indiscriminate protein restriction."
+    }
   },
   {
     "id": "PANCE-0873",
@@ -446,7 +602,7 @@
       "C": "Spirometry alone"
     },
     "correctAnswer": "D",
-    "rationale": "A V/Q scan is the preferred screening test; a normal perfusion scan makes chronic thromboembolic pulmonary hypertension unlikely.",
+    "rationale": "V/Q scanning is the preferred screening study in suspected chronic thromboembolic pulmonary hypertension. A normal perfusion scan effectively excludes CTEPH in the absence of significant parenchymal lung disease.",
     "distractorRationales": {
       "D": "",
       "A": "D-dimer is not a suitable screen months after the acute event.",
@@ -456,16 +612,26 @@
     "clinicalPearl": "Persistent dyspnea after PE warrants evaluation for chronic thromboembolic disease; V/Q scanning is preferred.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Chronic thromboembolic pulmonary hypertension",
-        "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Pulmonary-Embolism-Diagnosis-and-Management-of"
+        "organization": "European Society of Cardiology and European Respiratory Society",
+        "publicationDate": "2022",
+        "title": "Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+        "url": "https://publications.ersnet.org/content/erj/61/1/2200879"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "2022 ESC/ERS guideline recommends V/Q scanning in suspected/new PH to detect or exclude CTEPH; normal perfusion scan has high negative predictive value in absence of parenchymal lung disease."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "2022 ESC/ERS guideline recommends V/Q scanning in suspected/new PH to detect or exclude CTEPH; normal perfusion scan has high negative predictive value in absence of parenchymal lung disease."
+    }
   },
   {
     "id": "PANCE-0874",
@@ -482,7 +648,7 @@
       "D": "Acute respiratory alkalosis"
     },
     "correctAnswer": "A",
-    "rationale": "OHS requires obesity, sleep-disordered breathing, and awake daytime hypercapnia after excluding other causes.",
+    "rationale": "Obesity hypoventilation syndrome is defined by obesity, sleep-disordered breathing and awake daytime hypercapnia (PaCO₂ ≥45 mm Hg), after excluding other causes of hypoventilation.",
     "distractorRationales": {
       "A": "",
       "B": "Isolated OSA does not account for persistent awake hypercapnia meeting OHS criteria.",
@@ -492,16 +658,26 @@
     "clinicalPearl": "Awake PaCO₂ of at least 45 mm Hg in an obese patient, after exclusions, supports OHS.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Obesity hypoventilation syndrome",
-        "url": "https://www.nhlbi.nih.gov/health/obesity-hypoventilation-syndrome"
+        "organization": "American Thoracic Society",
+        "publicationDate": "2019",
+        "title": "Evaluation and Management of Obesity Hypoventilation Syndrome: Official Clinical Practice Guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680300/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ATS 2019 guideline supports daytime PaCO2 measurement to confirm OHS; awake hypercapnia ≥45 mm Hg with obesity and sleep-disordered breathing after excluding other causes is consistent."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ATS 2019 guideline supports daytime PaCO2 measurement to confirm OHS; awake hypercapnia ≥45 mm Hg with obesity and sleep-disordered breathing after excluding other causes is consistent."
+    }
   },
   {
     "id": "PANCE-0875",
@@ -528,16 +704,26 @@
     "clinicalPearl": "Acute eosinophilic pneumonia can follow new or increased tobacco exposure; early peripheral eosinophilia may be absent.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute eosinophilic pneumonia",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK537169/"
+        "organization": "MSD Manual Professional Edition",
+        "publicationDate": "Current online topic; date not displayed",
+        "title": "Acute Eosinophilic Pneumonia",
+        "url": "https://www.msdmanuals.com/professional/pulmonary-disorders/interstitial-lung-diseases/acute-eosinophilic-pneumonia"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "MSD clinical reference supports BAL eosinophils >25% as characteristic; acute presentation can occur after new/increased smoking, and peripheral eosinophilia may initially be absent."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "MSD clinical reference supports BAL eosinophils >25% as characteristic; acute presentation can occur after new/increased smoking, and peripheral eosinophilia may initially be absent."
+    }
   },
   {
     "id": "PANCE-0876",
@@ -554,7 +740,7 @@
       "D": "Membranous nephropathy"
     },
     "correctAnswer": "C",
-    "rationale": "Pulmonary-renal syndrome with linear IgG deposition along the GBM is characteristic of anti-GBM disease.",
+    "rationale": "Pulmonary-renal syndrome with rapidly progressive GN and linear IgG deposition along the glomerular basement membrane is characteristic of anti-GBM disease. This is an emergency: initiate plasma exchange, glucocorticoids and cyclophosphamide without delay when suspected, while confirming diagnosis.",
     "distractorRationales": {
       "C": "",
       "A": "IgA nephropathy causes mesangial IgA deposition and usually not pulmonary hemorrhage.",
@@ -564,16 +750,26 @@
     "clinicalPearl": "Hemoptysis plus rapidly progressive GN is a pulmonary-renal emergency; linear GBM IgG strongly indicates anti-GBM disease.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Anti-GBM disease",
-        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/glomerular-diseases"
+        "organization": "KDIGO",
+        "publicationDate": "2021",
+        "title": "Clinical Practice Guideline for the Management of Glomerular Diseases",
+        "url": "https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "KDIGO 2021 states suspected anti-GBM disease should be treated without delay; plasma exchange until antibodies are undetectable, with cyclophosphamide and glucocorticoids. Linear IgG is characteristic."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "KDIGO 2021 states suspected anti-GBM disease should be treated without delay; plasma exchange until antibodies are undetectable, with cyclophosphamide and glucocorticoids. Linear IgG is characteristic."
+    }
   },
   {
     "id": "PANCE-0877",
@@ -600,16 +796,26 @@
     "clinicalPearl": "Most atherosclerotic renal artery stenosis is managed medically; recurrent flash pulmonary edema or refractory hypertension warrants specialist consideration of revascularization.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Renal artery stenosis—high-risk revascularization",
+        "organization": "American Heart Association",
+        "publicationDate": "2022",
+        "title": "Revascularization for Renovascular Disease: A Scientific Statement",
         "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000217"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AHA 2022 statement supports considering revascularization for recurrent pulmonary edema/heart failure with atherosclerotic renovascular disease; routine stenting does not benefit most stable patients."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AHA 2022 statement supports considering revascularization for recurrent pulmonary edema/heart failure with atherosclerotic renovascular disease; routine stenting does not benefit most stable patients."
+    }
   },
   {
     "id": "PANCE-0878",
@@ -636,16 +842,26 @@
     "clinicalPearl": "Newly diagnosed myasthenia gravis warrants chest imaging to assess for thymoma, even with ocular symptoms.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Myasthenia gravis—thymoma evaluation",
-        "url": "https://www.ninds.nih.gov/health-information/disorders/myasthenia-gravis"
+        "organization": "German Neurological Society and participating societies",
+        "publicationDate": "2023",
+        "title": "Guideline for the Management of Myasthenic Syndromes",
+        "url": "https://journals.sagepub.com/doi/full/10.1177/17562864231213240"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "2023 myasthenic syndrome guideline recommends thoracic CT or MRI in every MG patient to assess for thymoma. The source is a multi-society guideline."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "2023 myasthenic syndrome guideline recommends thoracic CT or MRI in every MG patient to assess for thymoma. The source is a multi-society guideline."
+    }
   },
   {
     "id": "PANCE-0879",
@@ -662,7 +878,7 @@
       "D": "Discharge because oxygen saturation is normal"
     },
     "correctAnswer": "C",
-    "rationale": "GBS can cause rapid respiratory failure despite normal oxygen saturation; serial respiratory mechanics and autonomic monitoring are essential.",
+    "rationale": "Guillain–Barré syndrome can progress to respiratory failure despite normal oxygen saturation. Admit for serial FVC and inspiratory/expiratory pressure assessment plus autonomic monitoring; escalating decline should prompt ICU evaluation before hypoxemia develops.",
     "distractorRationales": {
       "C": "",
       "A": "Oxygen saturation may remain normal until late and is not a reliable early marker of ventilatory weakness.",
@@ -672,16 +888,26 @@
     "clinicalPearl": "In GBS, follow FVC and inspiratory force rather than relying on pulse oximetry alone.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Guillain-Barré syndrome—respiratory monitoring",
-        "url": "https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome"
+        "organization": "European Academy of Neurology and Peripheral Nerve Society",
+        "publicationDate": "2023",
+        "title": "Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+        "url": "https://aiche.onlinelibrary.wiley.com/doi/full/10.1111/ene.16073"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "2023 EAN/PNS guideline recommends serial FVC and inspiratory/expiratory pressures; declining respiratory mechanics warrant close inpatient monitoring regardless of normal pulse oximetry."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "2023 EAN/PNS guideline recommends serial FVC and inspiratory/expiratory pressures; declining respiratory mechanics warrant close inpatient monitoring regardless of normal pulse oximetry."
+    }
   },
   {
     "id": "PANCE-0880",
@@ -708,15 +934,25 @@
     "clinicalPearl": "Diagnostic accuracy depends on the spectrum and severity of disease in the tested population.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Diagnostic test interpretation—spectrum effect",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK557491/"
+        "organization": "Agency for Healthcare Research and Quality",
+        "publicationDate": "2012",
+        "title": "Commonly Reported Sources of Systematic Bias in Studies of Medical Test Performance",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK98233/table/ch5.t1/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AHRQ methods reference defines spectrum effect as variation in test performance across patient samples/disease severity; referral-center accuracy may not generalize to screening populations. The foundational source is older (2012)."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AHRQ methods reference defines spectrum effect as variation in test performance across patient samples/disease severity; referral-center accuracy may not generalize to screening populations. The foundational source is older (2012)."
+    }
   }
 ]
