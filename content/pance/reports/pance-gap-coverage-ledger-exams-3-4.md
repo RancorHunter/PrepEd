@@ -55,6 +55,31 @@ Statuses: **Written** means a question is saved in a batch file; **Assigned** me
 | Serotonin syndrome | Written | PANCE-0639 |
 | Positive predictive value / low prevalence | Written | PANCE-0640 |
 
+## Written in Exam 3 Batch 038
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Chronic venous insufficiency | Written | PANCE-0761 |
+| Cardiogenic shock after MI | Written | PANCE-0762 |
+| Pemphigus vulgaris | Written | PANCE-0763 |
+| Myxedema coma | Written | PANCE-0764 |
+| Acute mastoiditis | Written | PANCE-0765 |
+| Spontaneous bacterial peritonitis | Written | PANCE-0766 |
+| Achalasia confirmation | Written | PANCE-0767 |
+| Beta-thalassemia trait | Written | PANCE-0768 |
+| Human monocytic ehrlichiosis | Written | PANCE-0769 |
+| Cryptococcal meningitis | Written | PANCE-0770 |
+| Polymyalgia rheumatica | Written | PANCE-0771 |
+| Acute compartment syndrome | Written | PANCE-0772 |
+| Cluster headache | Written | PANCE-0773 |
+| Behavioral-variant frontotemporal dementia | Written | PANCE-0774 |
+| Cystic fibrosis confirmation | Written | PANCE-0775 |
+| Atherosclerotic renal artery stenosis | Written | PANCE-0776 |
+| Ectopic pregnancy recurrence risk | Written | PANCE-0777 |
+| Alcohol withdrawal treatment | Written | PANCE-0778 |
+| Decision-making capacity—appreciation | Written | PANCE-0779 |
+| Infantile hypertrophic pyloric stenosis | Written | PANCE-0780 |
+
 ## Remaining gap-candidate checklist
 
 The following topics remain **Not yet covered** in the Exam 3–4 production ledger unless subsequently assigned or written in a later batch. Do not infer coverage from broad domain representation.
