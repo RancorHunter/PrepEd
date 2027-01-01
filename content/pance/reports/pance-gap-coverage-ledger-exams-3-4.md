@@ -263,3 +263,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Cervical cancer screening—age 30 to 65 | Written | PANCE-0758 |
 | Bipolar I disorder—acute mania | Written | PANCE-0759 |
 | Diagnostic test—positive predictive value | Written | PANCE-0760 |
+
+
+## Written in Exam 3 Batch 039
+
+| Topic | Status | Saved question |
+|---|---|---|
+| CML diagnosis | Written | PANCE-0781 |
+| CLL observation | Written | PANCE-0782 |
+| Tumor lysis syndrome | Written | PANCE-0783 |
+| Hereditary spherocytosis | Written | PANCE-0784 |
+| Axial spondyloarthritis | Written | PANCE-0785 |
+| Inflammatory myopathy evaluation | Written | PANCE-0786 |
+| Endometriosis treatment | Written | PANCE-0787 |
+| Leiomyoma fertility preservation | Written | PANCE-0788 |
+| Postmenopausal bleeding | Written | PANCE-0789 |
+| Ménière disease | Written | PANCE-0790 |
+| Vestibular neuritis | Written | PANCE-0791 |
+| Retropharyngeal abscess airway | Written | PANCE-0792 |
+| Laryngeal carcinoma | Written | PANCE-0793 |
+| Rosacea treatment | Written | PANCE-0794 |
+| Pressure injury stage 1 | Written | PANCE-0795 |
+| Autism spectrum recognition | Written | PANCE-0796 |
+| ADHD diagnosis | Written | PANCE-0797 |
+| DDH infant evaluation | Written | PANCE-0798 |
+| Minor consent—STI services | Written | PANCE-0799 |
+| Acute limb ischemia | Written | PANCE-0800 |
