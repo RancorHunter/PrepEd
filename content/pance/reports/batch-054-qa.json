@@ -21,10 +21,11 @@
     "answerKeysBalanced": true,
     "threeIndividualizedDistractorRationalesEach": true,
     "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true
+    "httpsReferencesPresent": true,
+    "sourceCurrentnessAndClaimLevelReview": true
   },
-  "evidenceStatus": "Source currency and item-level verification pending deferred full-bank audit.",
-  "clinicalReviewStatus": "Not independently clinician-reviewed.",
+  "evidenceStatus": "Targeted source-currentness and claim-level verification completed for all 20 questions; one older guideline source caveat disclosed for PANCE-1083.",
+  "clinicalReviewStatus": "AI-assisted audit only; not independently clinician-reviewed.",
   "topics": [
     {
       "id": "PANCE-1081",
@@ -106,5 +107,19 @@
       "id": "PANCE-1100",
       "topic": "Papilledema—raised intracranial pressure"
     }
+  ],
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "fullyClosed": 20,
+    "openItems": [],
+    "olderSourceQualifications": [
+      "PANCE-1083 ASH ITP guideline (2019); no replacement identified in this pass"
+    ],
+    "independentClinicalReview": "not performed"
+  },
+  "corrections": [
+    "PANCE-1082 sex specified to align with EASL sex-specific transferrin saturation threshold",
+    "PANCE-1089 rationale clarified for attached placenta and timing of uterotonics"
   ]
 }
