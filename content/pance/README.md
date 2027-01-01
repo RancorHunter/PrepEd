@@ -321,5 +321,5 @@ A post-commit audit found that the original 60 distractor explanations used a re
 
 - Batch 040 contains 20 questions, IDs `PANCE-0801`–`PANCE-0820`.
 - Structural checks: 20 unique sequential IDs; answer positions A=5, B=5, C=5, D=5; four options and one keyed answer per item; three individualized distractor rationales and a clinical pearl per item; HTTPS references.
-- Pediatric overlay: 6; surgical overlay: 6.
+- Pediatric overlay: 7; surgical overlay: 8.
 - QA: `content/pance/reports/batch-040-qa.json`. Source currentness and full-bank semantic duplicate screening remain deferred; questions are draft and not independently clinician-reviewed.
