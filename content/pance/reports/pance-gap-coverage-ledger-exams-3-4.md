@@ -627,3 +627,29 @@ Batch 050 prioritizes previously underrepresented GI/nutrition, neurologic, rena
 - PANCE-1060: Opioid safety—naloxone co-prescribing — written; structural QA passed.
 
 Source currency and semantic duplicate screening remain deferred; no independent clinician review has been performed.
+
+
+## Exam 4 — Batch 053 (written)
+
+- PANCE-1061: Essential thrombocythemia—acquired vWF syndrome — written; structural QA passed.
+- PANCE-1062: Multiple myeloma—spinal cord compression — written; structural QA passed.
+- PANCE-1063: Antiphospholipid syndrome—obstetric morbidity — written; structural QA passed.
+- PANCE-1064: Systemic sclerosis—renal crisis — written; structural QA passed.
+- PANCE-1065: Placenta previa—third-trimester bleeding — written; structural QA passed.
+- PANCE-1066: Shoulder dystocia—initial maneuver — written; structural QA passed.
+- PANCE-1067: Pediatric IBD—growth failure — written; structural QA passed.
+- PANCE-1068: Pediatric celiac disease—confirmation — written; structural QA passed.
+- PANCE-1069: Slipped capital femoral epiphysis—unstable — written; structural QA passed.
+- PANCE-1070: Prosthetic joint infection—initial sampling — written; structural QA passed.
+- PANCE-1071: Optic neuritis—typical demyelinating presentation — written; structural QA passed.
+- PANCE-1072: Myasthenia gravis—impending crisis — written; structural QA passed.
+- PANCE-1073: Occupational asthma—objective confirmation — written; structural QA passed.
+- PANCE-1074: Hypersensitivity pneumonitis—antigen avoidance — written; structural QA passed.
+- PANCE-1075: IgA nephropathy—synpharyngitic hematuria — written; structural QA passed.
+- PANCE-1076: Drug-induced acute interstitial nephritis — written; structural QA passed.
+- PANCE-1077: Central retinal artery occlusion—emergency — written; structural QA passed.
+- PANCE-1078: Retinal detachment—urgent referral — written; structural QA passed.
+- PANCE-1079: Babesiosis—severe disease — written; structural QA passed.
+- PANCE-1080: Decision-making capacity—delirium — written; structural QA passed.
+
+Source currency and semantic duplicate screening remain deferred; no independent clinical review has been performed.
