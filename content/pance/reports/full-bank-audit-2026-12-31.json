@@ -10350,10 +10350,10 @@
       "referenceCount": 24,
       "refs": [
         {
-          "organization": "AHA/ACC",
-          "publicationDate": "2024; reaffirmed 2026",
-          "title": "Guideline for the Management of Hypertrophic Cardiomyopathy",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.014",
+          "organization": "AHA/ACC and partner societies",
+          "publicationDate": "2026",
+          "title": "2026 Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060",
           "id": "PANCE-0071"
         },
         {
@@ -10845,6 +10845,13 @@
           "publicationDate": "2026",
           "title": "Screening for Cervical Cancer—ACOG Guideline Summary",
           "url": "https://www.guidelinecentral.com/guideline/5213580",
+          "id": "PANCE-0129"
+        },
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2026-04-24",
+          "title": "Screening for Cervical Cancer: ACOG Committee Statement",
+          "url": "https://doi.org/10.1097/AOG.0000000000006257",
           "id": "PANCE-0129"
         },
         {
@@ -19204,7 +19211,7 @@
     "inventoryPath": "content/pance/reports/source-claim-verification-inventory-2026-12-31.json",
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1258,
+    "referenceRecords": 1259,
     "uniqueUrls": 992,
     "missingUrls": 0,
     "withoutVerifiedPublicationOrCurrentnessMetadata": 466,
@@ -19351,6 +19358,23 @@
         ],
         "sourceCurrentnessAndClaimLevelAuditComplete": false,
         "qaPath": "content/pance/reports/batch-004-qa.json"
+      },
+      {
+        "batch": 5,
+        "questionRange": [
+          "PANCE-0111",
+          "PANCE-0130"
+        ],
+        "questionCount": 20,
+        "status": "partial",
+        "questionContentAndDistractorsInspected": 20,
+        "officialSourceStatusChecks": 16,
+        "sourceCorrections": [
+          "PANCE-0071 HCM source supersession",
+          "PANCE-0129 primary ACOG 2026 source added"
+        ],
+        "sourceCurrentnessAndClaimLevelAuditComplete": false,
+        "qaPath": "content/pance/reports/batch-005-qa.json"
       }
     ]
   }
