@@ -1,0 +1,722 @@
+[
+  {
+    "id": "PANCE-0821",
+    "domain": "Hematologic",
+    "subcategory": "APL molecular diagnosis",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient has pancytopenia, DIC, and abnormal promyelocytes with Auer rods. Which molecular lesion is characteristic?",
+    "options": {
+      "A": "PML::RARA fusion from t(15;17)",
+      "B": "BCR::ABL1 fusion",
+      "C": "JAK2 V617F mutation",
+      "D": "MYC rearrangement"
+    },
+    "correctAnswer": "A",
+    "rationale": "APL is defined by PML::RARA and is associated with severe coagulopathy.",
+    "distractorRationales": {
+      "A": "",
+      "B": "BCR::ABL1 characterizes CML, not APL.",
+      "C": "JAK2 V617F is associated with Philadelphia-negative myeloproliferative neoplasms.",
+      "D": "MYC rearrangement is associated with Burkitt lymphoma and other aggressive B-cell neoplasms."
+    },
+    "clinicalPearl": "Suspected APL is an emergency; start ATRA promptly while confirmation proceeds.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "APL molecular diagnosis",
+        "url": "https://www.cancer.gov/types/leukemia/hp/adult-aml-treatment-pdq"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0822",
+    "domain": "Hematologic",
+    "subcategory": "Febrile neutropenia",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient receiving induction chemotherapy has fever 38.6°C and ANC 300/µL. Blood cultures have been obtained. Next step?",
+    "options": {
+      "A": "Wait for culture results",
+      "B": "Prompt empiric IV antipseudomonal antibiotics",
+      "C": "Oral amoxicillin alone",
+      "D": "G-CSF as sole acute treatment"
+    },
+    "correctAnswer": "B",
+    "rationale": "Fever with severe neutropenia requires prompt broad-spectrum IV antibiotics after cultures.",
+    "distractorRationales": {
+      "A": "Febrile neutropenia can progress rapidly; antibiotics should not await cultures.",
+      "B": "",
+      "C": "Oral amoxicillin lacks appropriate broad antipseudomonal coverage for high-risk febrile neutropenia.",
+      "D": "G-CSF does not replace immediate empiric antimicrobial therapy."
+    },
+    "clinicalPearl": "Do not delay empiric antipseudomonal antibiotics while awaiting cultures.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Febrile neutropenia",
+        "url": "https://www.idsociety.org/practice-guideline/neutropenic-patients-with-cancer/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0823",
+    "domain": "Hematologic",
+    "subcategory": "ITP with major bleeding",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient with ITP has persistent epistaxis and oral blood blisters; platelets are 4,000/µL. Best acute treatment?",
+    "options": {
+      "A": "Observation alone",
+      "B": "Aspirin",
+      "C": "IV corticosteroids and IVIG, with platelet transfusion for life-threatening bleeding",
+      "D": "Immediate elective splenectomy"
+    },
+    "correctAnswer": "C",
+    "rationale": "Severe ITP bleeding requires rapid immune therapy with corticosteroids and IVIG; platelet transfusion is added for life-threatening bleeding.",
+    "distractorRationales": {
+      "A": "Observation is inappropriate with active significant mucosal bleeding and profound thrombocytopenia.",
+      "B": "Aspirin impairs platelet function and can worsen bleeding.",
+      "C": "",
+      "D": "Splenectomy is not the immediate stabilization strategy for acute severe bleeding."
+    },
+    "clinicalPearl": "For critical ITP bleeding, combine rapid immune therapy with platelet support.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "ITP with major bleeding",
+        "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0824",
+    "domain": "Hematologic",
+    "subcategory": "Heparin-induced thrombocytopenia",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "On day 7 of heparin, platelets fall from 240,000 to 92,000/µL and a new DVT is found. Best immediate management?",
+    "options": {
+      "A": "Continue heparin and add warfarin",
+      "B": "Stop heparin but provide no anticoagulation",
+      "C": "Transfuse platelets routinely and continue heparin",
+      "D": "Stop all heparin and begin a non-heparin anticoagulant"
+    },
+    "correctAnswer": "D",
+    "rationale": "The timing, platelet fall, and new thrombosis suggest HIT; stop every heparin source and initiate a non-heparin anticoagulant.",
+    "distractorRationales": {
+      "A": "Continuing heparin perpetuates HIT; warfarin should not be started before platelet recovery.",
+      "B": "HIT is prothrombotic and requires therapeutic non-heparin anticoagulation unless contraindicated.",
+      "C": "Routine platelet transfusion is generally avoided, and heparin must be discontinued.",
+      "D": ""
+    },
+    "clinicalPearl": "HIT is prothrombotic: stop heparin and anticoagulate with a non-heparin agent.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Heparin-induced thrombocytopenia",
+        "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0825",
+    "domain": "Musculoskeletal",
+    "subcategory": "GCA with visual symptoms",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "An older adult has temporal headache, jaw claudication, elevated ESR, and transient monocular vision loss. Biopsy is being arranged. Immediate action?",
+    "options": {
+      "A": "Start high-dose glucocorticoids without waiting for biopsy",
+      "B": "Wait for biopsy confirmation",
+      "C": "Low-dose aspirin alone",
+      "D": "Treat as migraine with a triptan"
+    },
+    "correctAnswer": "A",
+    "rationale": "Suspected GCA with visual ischemia requires immediate high-dose glucocorticoids; biopsy can follow.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Treatment delay risks irreversible blindness when visual symptoms suggest ischemia.",
+      "C": "Aspirin alone does not suppress the vascular inflammation threatening vision.",
+      "D": "The age, jaw claudication, inflammatory markers, and visual symptoms indicate GCA, not primary migraine."
+    },
+    "clinicalPearl": "Treat suspected GCA immediately when vision is threatened; do not wait for biopsy.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "GCA with visual symptoms",
+        "url": "https://www.rheumatology.org/Practice-Quality/Clinical-Support/Clinical-Practice-Guidelines"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0826",
+    "domain": "Musculoskeletal",
+    "subcategory": "Rheumatoid arthritis initial DMARD",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient has symmetric MCP/PIP synovitis, prolonged morning stiffness, and positive anti-CCP antibodies. Symptoms persist despite NSAIDs. Preferred initial conventional DMARD?",
+    "options": {
+      "A": "Long-term prednisone monotherapy",
+      "B": "Methotrexate with folic acid",
+      "C": "Acetaminophen alone",
+      "D": "Allopurinol"
+    },
+    "correctAnswer": "B",
+    "rationale": "Methotrexate is the preferred anchor conventional DMARD for many patients with active RA; folic acid reduces toxicity.",
+    "distractorRationales": {
+      "A": "Glucocorticoids may be short-term bridging but are not appropriate long-term DMARD monotherapy.",
+      "B": "",
+      "C": "Analgesia does not prevent erosive damage or control inflammation.",
+      "D": "Allopurinol lowers urate and is used for gout, not RA."
+    },
+    "clinicalPearl": "Start a DMARD early in active RA; NSAIDs do not prevent structural damage.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Rheumatoid arthritis initial DMARD",
+        "url": "https://www.rheumatology.org/Practice-Quality/Clinical-Support/Clinical-Practice-Guidelines"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0827",
+    "domain": "Musculoskeletal",
+    "subcategory": "Lupus nephritis classification",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient with SLE develops edema, hypertension, proteinuria, rising creatinine, dysmorphic RBCs, and RBC casts. Which test classifies nephritis and guides immunosuppression?",
+    "options": {
+      "A": "Repeat ANA titer alone",
+      "B": "Plain abdominal radiograph",
+      "C": "Kidney biopsy",
+      "D": "Serum uric acid alone"
+    },
+    "correctAnswer": "C",
+    "rationale": "Renal biopsy identifies histologic class and activity/chronicity, guiding prognosis and therapy.",
+    "distractorRationales": {
+      "A": "ANA supports SLE diagnosis but does not classify renal histology or determine nephritis treatment.",
+      "B": "A plain radiograph cannot characterize glomerular inflammation or lupus nephritis class.",
+      "C": "",
+      "D": "Uric acid does not establish lupus nephritis class or guide immunosuppression."
+    },
+    "clinicalPearl": "Suspected active lupus nephritis generally requires renal biopsy to guide class-specific treatment.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Lupus nephritis classification",
+        "url": "https://kdigo.org/guidelines/lupus-nephritis/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0828",
+    "domain": "Reproductive",
+    "subcategory": "Ruptured ectopic pregnancy",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient with positive pregnancy test has severe pelvic pain, syncope, hypotension, and free intraperitoneal fluid. Next step?",
+    "options": {
+      "A": "Outpatient methotrexate",
+      "B": "Serial hCG in 48 hours",
+      "C": "Expectant management and repeat ultrasound",
+      "D": "Immediate resuscitation and emergency operative management"
+    },
+    "correctAnswer": "D",
+    "rationale": "Hemodynamic instability with suspected ruptured ectopic pregnancy requires resuscitation and immediate surgical control of hemorrhage.",
+    "distractorRationales": {
+      "A": "Methotrexate is inappropriate in suspected rupture and hemodynamic instability.",
+      "B": "Serial testing is unsafe when rupture and hemorrhagic shock are suspected.",
+      "C": "Observation risks ongoing intraperitoneal hemorrhage in an unstable patient.",
+      "D": ""
+    },
+    "clinicalPearl": "An unstable patient with suspected ectopic rupture needs emergency operative management, not methotrexate.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Ruptured ectopic pregnancy",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0829",
+    "domain": "Reproductive",
+    "subcategory": "Preeclampsia with severe features",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "At 34 weeks, a patient has BP 168/112, severe headache, and visual scotomata. Which management is indicated?",
+    "options": {
+      "A": "Stabilize BP, administer magnesium sulfate, and proceed to delivery after stabilization",
+      "B": "Expectant outpatient monitoring until 39 weeks",
+      "C": "Magnesium sulfate alone without delivery plan",
+      "D": "Tocolysis to prolong pregnancy several weeks"
+    },
+    "correctAnswer": "A",
+    "rationale": "At or beyond 34 weeks, preeclampsia with severe features warrants delivery after stabilization.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Severe features at 34 weeks require delivery after stabilization, not outpatient expectant care.",
+      "C": "Magnesium prevents seizures but does not treat placental disease or replace delivery.",
+      "D": "Prolonging pregnancy in severe preeclampsia at this gestation increases maternal and fetal risk."
+    },
+    "clinicalPearl": "For severe preeclampsia at 34 weeks or later, stabilize the mother and deliver.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Preeclampsia with severe features",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0830",
+    "domain": "Reproductive",
+    "subcategory": "Postpartum hemorrhage from atony",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Ten minutes after vaginal delivery, a patient has brisk bleeding and a boggy enlarged uterus. Placenta appears complete. Initial management?",
+    "options": {
+      "A": "Immediate hysterectomy before uterotonics",
+      "B": "Uterine massage and oxytocin while initiating hemorrhage resuscitation",
+      "C": "Methotrexate",
+      "D": "Observe because placenta is complete"
+    },
+    "correctAnswer": "B",
+    "rationale": "Uterine atony is the most common cause of postpartum hemorrhage; begin massage and oxytocin while resuscitating.",
+    "distractorRationales": {
+      "A": "Hysterectomy is reserved for uncontrolled hemorrhage after appropriate medical and procedural measures.",
+      "B": "",
+      "C": "Methotrexate does not treat acute uterine atony.",
+      "D": "A boggy uterus with brisk bleeding indicates atony and requires immediate intervention."
+    },
+    "clinicalPearl": "A boggy postpartum uterus with bleeding is atony until proven otherwise; massage and oxytocin promptly.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Postpartum hemorrhage from atony",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/10/postpartum-hemorrhage"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0831",
+    "domain": "Reproductive",
+    "subcategory": "PPROM at 30 weeks",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "At 30 weeks, a patient has confirmed PPROM without fever, uterine tenderness, labor, or fetal compromise. Appropriate management?",
+    "options": {
+      "A": "Immediate delivery in every case",
+      "B": "Frequent digital cervical examinations",
+      "C": "Expectant inpatient management with latency antibiotics, corticosteroids, and surveillance",
+      "D": "Discharge without surveillance or antibiotics"
+    },
+    "correctAnswer": "C",
+    "rationale": "Stable PPROM before 34 weeks is managed expectantly with latency antibiotics, corticosteroids, and surveillance.",
+    "distractorRationales": {
+      "A": "Without infection, labor, abruption, or fetal compromise, selected patients before 34 weeks may be managed expectantly.",
+      "B": "Repeated digital exams increase ascending infection risk and should be avoided when possible.",
+      "C": "",
+      "D": "PPROM carries infection and prematurity risks and requires structured monitoring and indicated treatment."
+    },
+    "clinicalPearl": "PPROM before 34 weeks without infection or fetal compromise is generally managed expectantly.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "PPROM at 30 weeks",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/03/prelabor-rupture-of-membranes"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0832",
+    "domain": "Pediatrics",
+    "subcategory": "Pyloric stenosis",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 5-week-old has progressive nonbilious projectile vomiting, remains hungry after emesis, and has a palpable olive. Expected laboratory pattern?",
+    "options": {
+      "A": "Hyperchloremic metabolic acidosis",
+      "B": "Hyperkalemic respiratory alkalosis",
+      "C": "High-anion-gap metabolic acidosis",
+      "D": "Hypochloremic, hypokalemic metabolic alkalosis"
+    },
+    "correctAnswer": "D",
+    "rationale": "Repeated gastric acid loss causes hypochloremic metabolic alkalosis; volume depletion and renal potassium loss can produce hypokalemia.",
+    "distractorRationales": {
+      "A": "Loss of gastric hydrochloric acid causes alkalosis rather than hyperchloremic acidosis.",
+      "B": "Vomiting-related volume and chloride loss typically causes metabolic alkalosis, not respiratory alkalosis.",
+      "C": "High-anion-gap acidosis suggests lactic acidosis or ketoacidosis, not pyloric obstruction.",
+      "D": ""
+    },
+    "clinicalPearl": "Projectile nonbilious emesis in early infancy with a palpable olive suggests pyloric stenosis.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Pyloric stenosis",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK555931/"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0833",
+    "domain": "Pediatrics",
+    "subcategory": "DDH imaging in young infant",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 6-week-old infant has a positive Ortolani maneuver. Preferred imaging at this age?",
+    "options": {
+      "A": "Hip ultrasonography",
+      "B": "AP pelvic radiograph",
+      "C": "CT of the pelvis",
+      "D": "MRI under sedation"
+    },
+    "correctAnswer": "A",
+    "rationale": "Ultrasound visualizes cartilaginous femoral head and acetabular structures before ossification makes radiographs more useful.",
+    "distractorRationales": {
+      "A": "",
+      "B": "The femoral head is largely cartilaginous at this age, limiting radiographic assessment.",
+      "C": "CT exposes an infant to radiation and is not preferred initial imaging.",
+      "D": "MRI is not the routine initial study for a young infant with suspected DDH."
+    },
+    "clinicalPearl": "Use hip ultrasound in young infants; radiographs become more useful after femoral head ossification.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "DDH imaging in young infant",
+        "url": "https://www.aap.org/en/patient-care/developmental-dysplasia-of-the-hip/"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0834",
+    "domain": "Pediatrics",
+    "subcategory": "Kawasaki disease",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 3-year-old has 6 days of fever, nonpurulent conjunctivitis, cracked lips, cervical lymphadenopathy, and swollen erythematous hands. Treatment to reduce coronary complications?",
+    "options": {
+      "A": "Amoxicillin alone",
+      "B": "IV immune globulin and aspirin",
+      "C": "Corticosteroids as sole therapy in every patient",
+      "D": "Observation until fever resolves"
+    },
+    "correctAnswer": "B",
+    "rationale": "IVIG given promptly with aspirin reduces risk of coronary artery abnormalities.",
+    "distractorRationales": {
+      "A": "Kawasaki disease is a systemic vasculitis, not a bacterial infection treated with amoxicillin.",
+      "B": "",
+      "C": "Steroids may be added in selected high-risk cases but are not universal sole initial therapy.",
+      "D": "Untreated Kawasaki disease increases risk of coronary artery aneurysms."
+    },
+    "clinicalPearl": "Treat Kawasaki disease with IVIG and aspirin; obtain echocardiography to assess coronary arteries.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Kawasaki disease",
+        "url": "https://www.heart.org/en/health-topics/kawasaki-disease"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0835",
+    "domain": "Pediatrics",
+    "subcategory": "Developmental language delay",
+    "clinicalTask": "health_maintenance",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 24-month-old uses five single words, does not combine two words, and inconsistently responds to speech. Best next step?",
+    "options": {
+      "A": "Reassure and wait until school entry",
+      "B": "Diagnose autism solely from limited vocabulary",
+      "C": "Refer for hearing evaluation and early intervention while arranging developmental assessment",
+      "D": "Eliminate screen exposure as the only intervention"
+    },
+    "correctAnswer": "C",
+    "rationale": "Hearing impairment and developmental disorders must be assessed; early intervention should not await final etiology.",
+    "distractorRationales": {
+      "A": "Significant language delay warrants early assessment and intervention rather than prolonged watchful waiting.",
+      "B": "Language delay alone is insufficient to diagnose autism; broader social communication assessment is needed.",
+      "C": "",
+      "D": "Reducing passive screen exposure does not replace hearing evaluation and early intervention."
+    },
+    "clinicalPearl": "For speech delay, assess hearing and refer to early intervention promptly.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Developmental language delay",
+        "url": "https://www.cdc.gov/ncbddd/actearly/milestones/index.html"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0836",
+    "domain": "Renal",
+    "subcategory": "Poststreptococcal glomerulonephritis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 9-year-old develops edema, hypertension, cola-colored urine, and RBC casts 2 weeks after impetigo. C3 is low. Most likely diagnosis?",
+    "options": {
+      "A": "IgA nephropathy",
+      "B": "Minimal change disease",
+      "C": "Hemolytic uremic syndrome",
+      "D": "Poststreptococcal glomerulonephritis"
+    },
+    "correctAnswer": "D",
+    "rationale": "Latent interval after streptococcal infection, nephritic sediment, hypertension, and low complement support poststreptococcal GN.",
+    "distractorRationales": {
+      "A": "IgA nephropathy typically causes hematuria during or within days of mucosal infection, not after a latent interval.",
+      "B": "Minimal change disease causes nephrotic proteinuria and edema, not typically nephritic hematuria with RBC casts.",
+      "C": "HUS usually features microangiopathic hemolytic anemia, thrombocytopenia, and AKI.",
+      "D": ""
+    },
+    "clinicalPearl": "Nephritic syndrome 1–3 weeks after streptococcal infection with low C3 suggests poststreptococcal GN.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Poststreptococcal glomerulonephritis",
+        "url": "https://www.niddk.nih.gov/health-information/kidney-disease/children/post-infectious-glomerulonephritis"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0837",
+    "domain": "Infectious Diseases",
+    "subcategory": "Rocky Mountain spotted fever",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A patient in June has fever, severe headache, and rash beginning on wrists and ankles and spreading centrally after a tick bite. Treatment?",
+    "options": {
+      "A": "Doxycycline immediately, without waiting for confirmation",
+      "B": "Amoxicillin while awaiting serology",
+      "C": "Wait for serologic confirmation",
+      "D": "Single-dose azithromycin"
+    },
+    "correctAnswer": "A",
+    "rationale": "RMSF is treated with doxycycline in adults and children; treatment should not await serology.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Amoxicillin is not effective RMSF therapy and delays appropriate treatment.",
+      "C": "Early serology may be negative; delay increases risk of severe disease and death.",
+      "D": "Azithromycin is not recommended definitive therapy for RMSF."
+    },
+    "clinicalPearl": "Treat suspected RMSF empirically with doxycycline immediately, regardless of age.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Rocky Mountain spotted fever",
+        "url": "https://www.cdc.gov/rocky-mountain-spotted-fever/hcp/clinical-care/index.html"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0838",
+    "domain": "Eyes/Ears/Nose/Throat",
+    "subcategory": "Orbital cellulitis from sinusitis",
+    "clinicalTask": "clinical_intervention",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A child with sinusitis develops fever, proptosis, painful restricted eye movements, and reduced visual acuity. Next step?",
+    "options": {
+      "A": "Outpatient antihistamine and reassessment in 72 hours",
+      "B": "Urgent admission, IV antibiotics, contrast imaging, and ENT/ophthalmology consultation",
+      "C": "Topical antibiotic eye drops alone",
+      "D": "Warm compresses without systemic treatment"
+    },
+    "correctAnswer": "B",
+    "rationale": "Postseptal orbital infection threatens vision and requires urgent imaging, IV antibiotics, and specialist evaluation.",
+    "distractorRationales": {
+      "A": "Proptosis and impaired eye movement/vision suggest postseptal disease requiring emergency care.",
+      "B": "",
+      "C": "Topical drops do not treat orbital cellulitis or an abscess arising from sinus infection.",
+      "D": "Supportive measures alone are inadequate for orbital cellulitis with visual compromise."
+    },
+    "clinicalPearl": "Proptosis, painful/restricted eye movements, or visual change in sinusitis is an orbital emergency.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Orbital cellulitis from sinusitis",
+        "url": "https://www.aao.org/eye-health/diseases/what-is-orbital-cellulitis"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0839",
+    "domain": "Professional Practice",
+    "subcategory": "Mandatory reporting of suspected child abuse",
+    "clinicalTask": "professional_practice",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "A child has injuries in different stages of healing and a history inconsistent with examination. The caregiver refuses further evaluation. Clinician's obligation?",
+    "options": {
+      "A": "Wait until abuse is proven beyond doubt",
+      "B": "Confront suspected perpetrator and investigate independently first",
+      "C": "Promptly report reasonable suspicion to child-protection authorities and ensure immediate safety",
+      "D": "Discharge without action because caregiver refused"
+    },
+    "correctAnswer": "C",
+    "rationale": "Clinicians are mandated reporters when reasonable suspicion exists; definitive proof is not required.",
+    "distractorRationales": {
+      "A": "Mandatory reporting is generally triggered by reasonable suspicion, not proof beyond doubt.",
+      "B": "Independent investigation or confrontation can compromise safety and does not replace mandated reporting.",
+      "C": "",
+      "D": "Caregiver refusal does not remove the duty to report suspected abuse and protect the child."
+    },
+    "clinicalPearl": "Report reasonable suspicion promptly; clinicians do not need to prove abuse before reporting.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Mandatory reporting of suspected child abuse",
+        "url": "https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0840",
+    "domain": "Professional Practice",
+    "subcategory": "Informed consent and material risks",
+    "clinicalTask": "professional_practice",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Before elective surgery, a competent patient asks about a serious but uncommon complication that could permanently impair function. Appropriate disclosure?",
+    "options": {
+      "A": "Disclose only risks occurring in more than 10% of patients",
+      "B": "Avoid serious-risk discussion to prevent anxiety",
+      "C": "Provide a form without opportunity for questions",
+      "D": "Discuss material risks a reasonable patient would consider important, plus benefits and reasonable alternatives"
+    },
+    "correctAnswer": "D",
+    "rationale": "Informed consent requires disclosure of material risks, benefits, and alternatives supporting voluntary decision-making.",
+    "distractorRationales": {
+      "A": "Materiality is not determined by a fixed frequency threshold; a rare severe outcome may be important.",
+      "B": "Withholding material risks undermines informed decision-making and valid consent.",
+      "C": "A signed form alone does not establish meaningful disclosure or understanding.",
+      "D": ""
+    },
+    "clinicalPearl": "A rare but severe complication may be material; consent is a communication process, not merely a signature.",
+    "references": [
+      {
+        "organization": "Clinical guideline or authoritative medical reference",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Informed consent and material risks",
+        "url": "https://www.ama-assn.org/delivering-care/ethics/informed-consent"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
+]
