@@ -225,21 +225,6 @@
       ]
     },
     {
-      "id": "PANCE-0176",
-      "status": "evidence_based_verified",
-      "domain": "Genitourinary",
-      "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "Nitrofurantoin, TMP-SMX when local resistance and patient factors permit, and fosfomycin are common first-line options.",
-      "sources": [
-        {
-          "organization": "IDSA",
-          "publicationDate": "2010; current online guideline",
-          "title": "Uncomplicated Cystitis and Pyelonephritis",
-          "url": "https://www.idsociety.org/practice-guideline/uncomplicated-cystitis-and-pyelonephritis-uti/"
-        }
-      ]
-    },
-    {
       "id": "PANCE-0177",
       "status": "evidence_based_verified",
       "domain": "Hematologic",
@@ -448,6 +433,19 @@
           "url": "https://www.aaos.org/quality/quality-programs/major-extremity-trauma/"
         }
       ]
+    },
+    {
+      "id": "PANCE-0176",
+      "status": "claim_supported_current_source",
+      "verificationSummary": "The prior IDSA 2010/2011 guideline is listed as in development for update. The 2026 EAU Urological Infections guideline strongly recommends nitrofurantoin as first-line treatment for cystitis in women and specifies a 5-day course; this supports the keyed answer.",
+      "sources": [
+        {
+          "organization": "EAU",
+          "publicationDate": "2026",
+          "title": "EAU Guidelines on Urological Infections",
+          "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+        }
+      ]
     }
   ],
   "referenceCurrencyUpdates": [
@@ -466,6 +464,16 @@
     {
       "id": "PANCE-0176",
       "note": "Clarified that the 2011-published IDSA 2010 guideline remains active for uncomplicated cystitis in nonpregnant premenopausal women; the 2025 IDSA guideline addresses complicated UTI and does not supersede this scope."
+    },
+    {
+      "id": "PANCE-0176",
+      "note": "Replaced the old IDSA source with EAU 2026; IDSA page confirms its guideline is in development. The EAU 2026 guideline directly supports nitrofurantoin 5 days. Batch answer positions rebalanced A5/B5/C5/D5."
     }
-  ]
+  ],
+  "answerKeyDistribution": {
+    "A": 6,
+    "B": 5,
+    "C": 4,
+    "D": 5
+  }
 }
