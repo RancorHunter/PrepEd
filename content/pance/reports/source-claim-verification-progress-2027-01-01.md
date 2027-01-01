@@ -10,8 +10,8 @@
 |---|---:|
 | Questions | 1200 |
 | Batches | 59 |
-| Reference records | 1393 |
-| Unique reference URLs | 1073 |
+| Reference records | 1395 |
+| Unique reference URLs | 1074 |
 | References without URLs | 0 |
 | References without verified publication-date metadata | 244 |
 | Unique URLs without verified publication-date metadata | 221 |
@@ -51,6 +51,7 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 - Completed Batch 010 (PANCE-0211–PANCE-0230): 20/20 source-currentness and claim checks; corrected stale QA mappings for cervical myelopathy and telehealth, and updated sources for aortic stenosis, Achilles rupture, placenta previa, HUS and telehealth.
 - Completed Batch 012 (PANCE-0251–PANCE-0270): 20/20 source-currentness and claim checks; updated ASCRS 2026, AASLD 2024/2025, ISTH 2025, Surviving Sepsis 2026, GINA 2026 and cervical-screening recommendations, and corrected the RA QA mapping.
 - Completed Batch 014 (PANCE-0281–PANCE-0300): rechecked 20/20 source-currentness and exact claims; added CDC/WHO 2024–2025 rheumatic fever guidance, ESC/ACC 2025 pericardial guidance, AAO-HNSF 2022 tympanostomy update and AAP 2026 adolescent SBIRT guidance. Explicitly qualified older or update-in-progress USPSTF and AAP recommendations.
+- Completed Batch 015 (PANCE-0301–PANCE-0320): rechecked 20/20 source-currentness and exact claims; updated HFpEF to ACC 2026, PA ethics to AAPA 2024–2025, and clarified that the 2025/2026 ATS CAP update does not replace the 2019 outpatient antibiotic-regimen recommendation.
 
 - Completed source-currentness reconciliation for Batches 008–011 (79 new question audits; PANCE-0176 was already in the prior register).
 - Updated ASAM alcohol withdrawal to 2026, added ESC/EACTS 2025 valvular guidance, AO Spine 2025 cervical myelopathy guidance, and ACOEM 2026 Achilles diagnostic recommendations.
