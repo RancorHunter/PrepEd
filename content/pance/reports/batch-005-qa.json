@@ -8,7 +8,7 @@
     "PANCE-0111",
     "PANCE-0130"
   ],
-  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
+  "status": "EVIDENCE_VERIFIED",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -92,7 +92,16 @@
     ],
     "remainingSourceChecks": [],
     "sourceCurrencyReviewedForAll20": true,
-    "note": "All 20 questions received targeted source-to-claim verification and all 60 non-keyed distractor explanations were reviewed. Source-age and update-status qualifications are explicitly disclosed; this is not independent clinician review."
+    "note": "All 20 questions, keyed-answer claims, rationales, and all 60 distractor explanations were checked. Final four source checks were closed 2027-01-01: AAD topical psoriasis guidance (2019 AAD-NPF guideline remains posted); ACR low-back-pain red-flag criteria (2021); AAO-HNSF Bell's palsy guideline (2013) with update in development and update evidence review posted 2026-12-14; NICE CG113 (2011, last updated 2020 and reviewed 2026-09-11, update needed but no development scheduled).",
+    "olderSourceQualifications": [
+      "PANCE-0113: AAD-NPF topical psoriasis guideline (2019); current AAD guideline page retains topical corticosteroid recommendation.",
+      "PANCE-0115: Endocrine Society primary adrenal insufficiency guideline (2016); no replacement identified in this audit.",
+      "PANCE-0117: ACG upper-GI bleeding guideline (2021); current source checked.",
+      "PANCE-0118: AAFP urinary-retention review (2018); age disclosed; current AUA resource also reviewed.",
+      "PANCE-0122: ACR low-back-pain appropriateness criteria (2021); current online narrative checked.",
+      "PANCE-0124: AAO-HNSF Bell's palsy guideline (2013); official update in development.",
+      "PANCE-0125: NICE CG113 (2011; last updated 2020; reviewed 2026-09-11; update needed but no development scheduled)."
+    ]
   },
   "semanticDuplicateScreen": {
     "method": "Compared each item with all 110 prior questions by topic, clinical presentation, tested decision, task, answer logic, and distractor structure; screened within batch.",
@@ -241,11 +250,11 @@
       "status": "evidence_based_verified",
       "domain": "Dermatologic",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "AAD guidance supports topical corticosteroids for limited plaque psoriasis on nonintertriginous skin.",
+      "verificationSummary": "AAD topical-therapy guidance recommends topical corticosteroids for plaque psoriasis outside intertriginous areas. The 2019 AAD-NPF topical-therapy guideline remains posted on the current AAD guideline page.",
       "sources": [
         {
           "organization": "American Academy of Dermatology",
-          "publicationDate": "Current online clinical guideline; accessed 2027-01-01",
+          "publicationDate": "2019 AAD-NPF topical-therapy guideline; current AAD guideline page accessed 2027-01-01",
           "title": "Psoriasis Clinical Guideline—Topical Therapies",
           "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
         }
@@ -382,7 +391,7 @@
       "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "ACR low-back-pain criteria: prior malignancy is a red flag that changes imaging appropriateness.",
+      "verificationSummary": "ACR Appropriateness Criteria identify prior cancer as a red flag for possible spinal malignancy in low-back pain and support imaging when malignancy is suspected; routine imaging is not appropriate for uncomplicated acute low-back pain.",
       "sources": [
         {
           "organization": "American College of Radiology",
@@ -412,7 +421,7 @@
       "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "AAO-HNSF guideline supports clinical recognition of acute peripheral facial palsy; atypical findings need further evaluation.",
+      "verificationSummary": "The published AAO-HNSF 2013 Bell's palsy guideline remains the official posted guideline; an update is in development, with update evidence review posted 2026-12-14. The described pattern supports peripheral facial palsy.",
       "sources": [
         {
           "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
@@ -433,7 +442,7 @@
       "status": "evidence_based_verified",
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "NICE CG113: recurrent unexpected panic attacks plus ≥1 month concern or maladaptive behavior support panic disorder.",
+      "verificationSummary": "NICE CG113 remains the published adult panic-disorder guideline (2011, last updated 2020; reviewed 2026-09-11 and judged to need an update, with no development scheduled). The current recommendations support CBT/selected antidepressants and advise against benzodiazepines.",
       "sources": [
         {
           "organization": "MSD Manual Professional Edition",
@@ -624,5 +633,8 @@
     "Added official AAO-HNSF Bell palsy update-development status dated December 14, 2026.",
     "Updated panic disorder diagnosis to current DSM-5-TR-based guidance and recorded NICE CG113 review/update status.",
     "Updated psoriasis and low-back-pain source records."
-  ]
+  ],
+  "sourceCurrency": "All 20 source records and claims reviewed; older guideline dates and active update status explicitly qualified.",
+  "overall": "structural checks pass; targeted source-currentness and claim-level evidence verification complete for all 20; independent clinician review remains outstanding",
+  "evidenceStatus": "Targeted source-currentness and claim-level verification recorded for all 20 questions."
 }
