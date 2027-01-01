@@ -38,8 +38,8 @@ The historical product target is a catalog of **36 distinct nursing certificatio
 
 - Exam 1 and Exam 2: 600 questions (PANCE-0001–PANCE-0600).
 - Exam 3: 300 questions (PANCE-0601–PANCE-0900).
-- Exam 4: 80 questions currently authored (PANCE-0901–PANCE-0980); Batches 045–048.
-- Total authored inventory: 980 of 1,200 planned questions.
+- Exam 4: 100 questions currently authored (PANCE-0901–PANCE-1000); Batches 045–049.
+- Total authored inventory: 1,000 of 1,200 planned questions.
 - Active authoring branch: `feat/pance-question-bank`; no merge or production deployment is implied.
 - Batch-level structural QA is recorded separately. Source currency, full-bank duplicate screening, and final clinical audit remain outstanding; questions are not represented as independently clinician-reviewed.
 
