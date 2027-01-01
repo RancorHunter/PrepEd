@@ -54,3 +54,31 @@ These examples demonstrate why topic repetition is acceptable:
 ## Limitations
 
 This is the first restored coverage audit and prioritization pass, not a completed question-to-topic mapping. No cluster is declared adequate solely from a lexical hit. The expanded taxonomy still requires qualified PA subject-matter review. Independent clinician review has not been performed.
+
+
+## Addendum — Batches 061–062 (2027-01-01)
+
+The prior coverage snapshot above predates Batches 061–062 and must not be read as the current bank size or current mapping state. The active bank now contains **1,260 questions** (PANCE-0001–PANCE-1260). The two newest batches each contain exactly 20 questions and explicitly assign a primary taxonomy ID to every item. This is a partial mapping improvement, not completion of the full-bank crosswalk.
+
+### Newly mapped primary clusters
+
+| Taxonomy cluster | Newly mapped questions | Count | Coverage added |
+|---|---|---:|---|
+| PANCE-INFEC-006 | PANCE-1221–1228, PANCE-1248–1250 | 11 | Strongyloidiasis, congenital syphilis, malaria prevention/testing |
+| PANCE-RENAL-005 | PANCE-1229–1232, PANCE-1251–1253 | 7 | Dialysis indications and hemodialysis access complications |
+| PANCE-HEMAT-005 | PANCE-1233–1235, PANCE-1245–1247, PANCE-1254–1256 | 9 | RBC transfusion thresholds, transfusion reactions, maternal alloimmunization |
+| PANCE-EENT-005 | PANCE-1236–1238, PANCE-1257–1259 | 6 | Nasal/auricular trauma and ocular chemical/penetrating injuries |
+| PANCE-EENT-003 | PANCE-1239–1240, PANCE-1260 | 3 | Nasal foreign bodies, button-battery injury and complication |
+| PANCE-GASTR-007 | PANCE-1241–1244 | 4 | Infectious diarrhea/STEC and toxic alcohol ingestion |
+
+Counts above are primary-tag assignments, not proof that every condition named in each cluster or all 164 illustrative headings are adequately covered. The 40 question IDs are explicitly represented in the corresponding associatedQuestionIds arrays in data/pance/topic-inventory.json.
+
+### Current mapping status and next work
+
+- **40/1,260 questions** in Batches 061–062 have explicit primary taxonomy IDs; the earlier 1,220 questions still require item-by-item primary-cluster mapping and validation.
+- Secondary cluster tags are not yet systematically recorded. A question spanning multiple clusters must retain its primary objective and may receive a secondary ID only when genuinely warranted.
+- The six mapped clusters above should not be treated as complete solely because they now have associated IDs; each still needs condition-level and clinical-task coverage checks against its conditionsAndConcepts and clinicalTasks.
+- Continue the 89-cluster mapping before claiming any cluster is uncovered or adequate. Use the original question stem, answer, rationale, and task—not just the free-text topic label—to assign coverage.
+- Preserve repeated subjects when they test different clinical decisions. Do not remove questions to reduce repetition.
+
+This addendum corrects the previous statement that associatedQuestionIds remain wholly unpopulated. They are populated for the 40 questions above only; the full-bank mapping remains incomplete. The 164-heading traceability layer and qualified PA subject-matter review also remain outstanding.
