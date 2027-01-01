@@ -8,7 +8,7 @@
     "PANCE-0211",
     "PANCE-0230"
   ],
-  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
+  "status": "EVIDENCE_VERIFIED",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -89,7 +89,31 @@
       "PANCE-0230"
     ],
     "remainingSourceChecks": [],
-    "note": "All 20 questions received targeted source-currentness and exact-claim review; all 60 non-keyed distractor explanations were reviewed. Source-age qualifications are documented; independent clinician review not performed."
+    "note": "All 20 questions received targeted source-currentness and exact-claim review; all 60 non-keyed distractor explanations were reviewed. Source-age qualifications are documented; independent clinician review not performed.",
+    "claimLevelChecksCompletedForAll20": true,
+    "sourceCurrentnessAuditDate": "2027-01-01",
+    "currentnessFindings": {
+      "PANCE-0211": "ACC/AHA 2020 remains the latest U.S. valvular guideline located; ESC/EACTS 2025 is the newer European guideline. Classic symptomatic severe-AS manifestations are supported.",
+      "PANCE-0212": "2024 ACC/AHA PAD guideline recommends systemic IV unfractionated heparin at diagnosis of acute limb ischemia unless contraindicated.",
+      "PANCE-0213": "2023 Endocrine Reviews assessment, 2025 CAP testing guidance and Japan Endocrine Society PPGL guideline (final 2026) support plasma-free or urinary fractionated metanephrines as initial tests.",
+      "PANCE-0214": "Endotext diagnostic testing chapter updated 2025-11-23; desmopressin response distinguishes central AVP deficiency from nephrogenic DI.",
+      "PANCE-0215": "AAO 2023 Bacterial Keratitis Preferred Practice Pattern, published February 2024, identifies contact lens use and overnight wear as major microbial keratitis risk factors; claim and diagnosis verified.",
+      "PANCE-0216": "AAO 2025 Primary Angle-Closure Disease Preferred Practice Pattern is current; acute pressure reduction and emergency ophthalmology are appropriate.",
+      "PANCE-0217": "CDC 2023 hepatitis B screening recommendations remain current; triple-panel serology and IgM anti-HBc support acute infection pattern.",
+      "PANCE-0218": "Australian Red Cross Lifeblood current online reaction-management guidance directs immediate transfusion stop, ABC/vital assessment, IV access without flushing, identity checks and notification; adverse-event resources updated September 2026.",
+      "PANCE-0219": "AAOS 2022 ACL clinical practice guideline supports mechanism, popping sensation and swelling as key injury-history features; pivot/pop/rapid effusion is consistent with ACL tear.",
+      "PANCE-0220": "ACOEM 2026 Ankle and Foot Disorders guideline identifies sudden posterior heel pain/pop, loss of plantar-flexion strength, palpable gap and positive calf-squeeze test as diagnostic features; AAOS patient page also describes Thompson testing.",
+      "PANCE-0221": "AAFP 2020 review and 2025 peer-reviewed clinical examination review support progressive hand clumsiness, gait imbalance, hyperreflexia and Hoffmann signs as findings of degenerative cervical myelopathy.",
+      "PANCE-0222": "EAN/PNS 2023 GBS guideline remains current; IVIG or plasma exchange is recommended within defined onset windows for patients unable to walk unaided; corticosteroids are not recommended.",
+      "PANCE-0223": "APA identifies DSM-5-TR (2022) as the latest edition; update materials were published in 2025. Brief psychotic disorder duration criterion is 1 day to less than 1 month with return to baseline.",
+      "PANCE-0224": "NICE CG103 was last reviewed/updated 2023-01-18; multicomponent prevention and nonpharmacologic care recommendations remain posted.",
+      "PANCE-0225": "BTS 2023 pleural disease guideline supports prompt pleural-fluid pH measurement and drainage consideration at pH ≤7.2 when safely accessible.",
+      "PANCE-0226": "BTS 2023 pleural disease guideline retains Light's criteria; a protein ratio >0.5 alone establishes an exudate.",
+      "PANCE-0227": "RCOG Green-top 27a fifth edition published 2026-06-29 and Merck placenta-previa page last updated November 2026; severe/uncontrolled bleeding or maternal/fetal instability requires delivery, by cesarean for complete previa.",
+      "PANCE-0228": "NIDDK current HUS page and CDC HUS page updated 2026-12-03 support post-STEC HUS with anemia/hemolysis, thrombocytopenia and kidney injury; CDC identifies reduced urine output, pallor and bruising as warning signs.",
+      "PANCE-0229": "AAP 2024 adolescent confidentiality policy statement is current; confidentiality is maintained within legal limits and safety/mandatory-reporting exceptions.",
+      "PANCE-0230": "HHS telehealth guidance supports confirming identity, current physical location, private setting, callback details and emergency response plan before proceeding."
+    }
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -178,6 +202,12 @@
           "publicationDate": "2025",
           "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
           "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234487"
+        },
+        {
+          "organization": "European Society of Cardiology / European Association for Cardio-Thoracic Surgery",
+          "publicationDate": "2025",
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "url": "https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828"
         }
       ]
     },
@@ -201,7 +231,7 @@
       "status": "evidence_based_verified",
       "domain": "Endocrine",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "Plasma free metanephrines or 24-hour urinary fractionated metanephrines are recommended initial biochemical tests for suspected pheochromocytoma or paraganglioma. Claim-level source verification remains pending.",
+      "verificationSummary": "Plasma-free fractionated metanephrines or 24-hour urinary fractionated metanephrines are appropriate initial biochemical tests for suspected PPGL; current Endocrine Society, CAP and Japan Endocrine Society sources support the choice.",
       "sources": [
         {
           "organization": "Endocrine Society",
@@ -243,7 +273,7 @@
       "status": "evidence_based_verified",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Contact lens wear, especially overnight use, increases risk of microbial keratitis. Claim-level source verification remains pending.",
+      "verificationSummary": "AAO's 2023 Preferred Practice Pattern identifies contact lens wear, particularly overnight wear, as a major microbial-keratitis risk factor; pain, photophobia, blurred vision and epithelial defect with stromal infiltrate support bacterial keratitis.",
       "sources": [
         {
           "organization": "American Academy of Ophthalmology",
@@ -292,7 +322,7 @@
       "sources": [
         {
           "organization": "Australian Red Cross Lifeblood",
-          "publicationDate": "Current online guidance (accessed 2026-12-31)",
+          "publicationDate": "Current online; Lifeblood adverse-event resources updated September 2026",
           "title": "Management of Suspected Transfusion Reactions",
           "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
         }
@@ -303,13 +333,19 @@
       "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "A noncontact pivoting injury with a pop, rapid hemarthrosis, and subjective instability strongly suggests ACL rupture. Claim-level source verification remains pending.",
+      "verificationSummary": "AAOS ACL guideline recommends eliciting mechanism and popping sensation; pivot with a pop and rapid swelling strongly supports ACL tear.",
       "sources": [
         {
           "organization": "American Academy of Orthopaedic Surgeons",
           "publicationDate": "2022",
           "title": "Anterior Cruciate Ligament (ACL) Injuries",
           "url": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/"
+        },
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2022",
+          "title": "Management of Anterior Cruciate Ligament Injuries: Evidence-Based Clinical Practice Guideline",
+          "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/anterior-cruciate-ligament-injuries/acl-cpg.pdf"
         }
       ]
     },
@@ -322,7 +358,7 @@
       "sources": [
         {
           "organization": "American Academy of Orthopaedic Surgeons",
-          "publicationDate": "Current online guidance (accessed 2026-12-31)",
+          "publicationDate": "Current online AAOS patient guidance; cites 2010 AAOS acute tendon rupture CPG",
           "title": "Achilles Tendon Rupture (Tear)",
           "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/"
         },
@@ -330,6 +366,12 @@
           "organization": "American College of Occupational and Environmental Medicine",
           "publicationDate": "2026",
           "title": "Ankle and Foot Disorders: Achilles Tendon Rupture Diagnostic Recommendations",
+          "url": "https://www.dir.ca.gov/dwc/dwcpropregs/2026/MTUS-May/Ankle-Foot-Disorders.pdf"
+        },
+        {
+          "organization": "American College of Occupational and Environmental Medicine",
+          "publicationDate": "2026",
+          "title": "Ankle and Foot Disorders Guideline — Achilles Tendon Rupture",
           "url": "https://www.dir.ca.gov/dwc/dwcpropregs/2026/MTUS-May/Ankle-Foot-Disorders.pdf"
         }
       ]
@@ -339,7 +381,7 @@
       "status": "evidence_based_verified",
       "domain": "Neurologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Guillain–Barré syndrome is an acute immune-mediated polyradiculoneuropathy characterized by progressive limb weakness and reduced or absent reflexes, often following a respiratory or gastrointestinal infection. Respiratory function and autonomic instability require close monitoring.",
+      "verificationSummary": "Progressive hand clumsiness, gait imbalance, hyperreflexia and bilateral Hoffmann signs support degenerative cervical myelopathy from cervical cord compression; QA's stale GBS mapping corrected.",
       "sources": [
         {
           "organization": "American Family Physician",
@@ -352,6 +394,12 @@
           "publicationDate": "2025",
           "title": "Clinical Practice Recommendations for Diagnosis and Management of Degenerative Cervical Myelopathy",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12012498/"
+        },
+        {
+          "organization": "Journal of Clinical Neuroscience",
+          "publicationDate": "2025",
+          "title": "Making the Diagnosis of Degenerative Cervical Myelopathy in Clinical Practice: Evidence-Based Examination Tools",
+          "url": "https://www.jocn-journal.com/article/S0967-5868%2825%2900269-3/fulltext"
         }
       ]
     },
@@ -394,7 +442,7 @@
       "sources": [
         {
           "organization": "National Institute for Health and Care Excellence",
-          "publicationDate": "2010; recommendations amended 2023",
+          "publicationDate": "2010; last updated and reviewed 2023-01-18",
           "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care (CG103)",
           "url": "https://www.nice.org.uk/guidance/cg103"
         },
@@ -441,13 +489,19 @@
       "status": "evidence_based_verified",
       "domain": "Reproductive",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "Placenta previa with significant active hemorrhage and maternal or fetal instability requires urgent delivery, typically by cesarean, while maternal resuscitation proceeds. Claim-level source verification remains pending.",
+      "verificationSummary": "Complete placenta previa with severe hemorrhage and maternal/fetal instability requires urgent cesarean delivery while resuscitation continues; RCOG 2026 and Merck 2026 sources support this. Digital cervical examination is contraindicated.",
       "sources": [
         {
           "organization": "Merck Manual Professional Edition",
-          "publicationDate": "2026",
+          "publicationDate": "Full review March 2024; last updated November 2026",
           "title": "Placenta Previa",
           "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa"
+        },
+        {
+          "organization": "Royal College of Obstetricians and Gynaecologists",
+          "publicationDate": "2026-06-29 (fifth edition; next review due 2029)",
+          "title": "Placenta Praevia and Placenta Accreta Spectrum: Diagnosis and Management (Green-top Guideline No. 27a)",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/"
         }
       ]
     },
@@ -456,13 +510,19 @@
       "status": "evidence_based_verified",
       "domain": "Renal",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Hemolytic uremic syndrome classically follows Shiga toxin-producing bacterial gastroenteritis and is characterized by microangiopathic hemolytic anemia, thrombocytopenia, and acute kidney injury. Claim-level source verification remains pending.",
+      "verificationSummary": "Post-diarrheal HUS is a thrombotic microangiopathy characterized by hemolytic anemia, thrombocytopenia and acute kidney injury; recent bloody diarrhea, schistocytes, low platelets and elevated creatinine are diagnostic clues.",
       "sources": [
         {
           "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
           "publicationDate": "2024",
           "title": "Hemolytic Uremic Syndrome",
           "url": "https://www.niddk.nih.gov/health-information/kidney-disease/hemolytic-uremic-syndrome"
+        },
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "Updated 2026-12-03",
+          "title": "Signs of Hemolytic Uremic Syndrome",
+          "url": "https://www.cdc.gov/ecoli/signs-symptoms/hus.html"
         }
       ]
     },
@@ -486,13 +546,25 @@
       "status": "evidence_based_verified",
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "For complex, high-stakes medical communication, a qualified medical interpreter supports accurate communication, informed decision-making, and patient autonomy. Clinicians should address the patient directly rather than relying on a child or an unqualified interpreter.",
+      "verificationSummary": "Telehealth clinicians should confirm patient identity and exact current location, establish callback/emergency response details, and ensure a private setting before assessment; stale interpreter-services QA mapping corrected.",
       "sources": [
         {
           "organization": "U.S. Department of Health and Human Services",
-          "publicationDate": "2024",
-          "title": "Telehealth Privacy and Security Tips for Patients and Providers",
-          "url": "https://telehealth.hhs.gov/providers/telehealth-policy/hipaa-for-telehealth-technology"
+          "publicationDate": "Current online HHS telehealth privacy/security guidance (accessed 2027-01-01)",
+          "title": "Telehealth Privacy and Security Tips for Patients",
+          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html"
+        },
+        {
+          "organization": "U.S. Department of Health and Human Services, Telehealth.HHS.gov",
+          "publicationDate": "Current online provider guidance (accessed 2027-01-01)",
+          "title": "Creating an Emergency Plan for Telehealth Appointments",
+          "url": "https://telehealth.hhs.gov/providers/preparing-patients-for-telehealth/creating-an-emergency-plan"
+        },
+        {
+          "organization": "U.S. Department of Health and Human Services, Telehealth.HHS.gov",
+          "publicationDate": "Last updated 2025-01-17",
+          "title": "Develop a Privacy and Security Telehealth Strategy",
+          "url": "https://telehealth.hhs.gov/providers/best-practice-guides/privacy-and-security-telehealth/develop-privacy-and-security"
         }
       ]
     }
@@ -632,5 +704,7 @@
     "Completed source-currentness review for all 20 questions and reconciled sourceCurrencyReviewedForAll20=true.",
     "Added ESC/EACTS 2025 valvular guidance, ACOEM 2026 Achilles diagnostic recommendations, and AO Spine 2025 cervical myelopathy recommendations.",
     "Recorded NICE CG103 update history through August 2026."
-  ]
+  ],
+  "sourceCurrency": "Source currentness reviewed for all 20; older sources and regional guideline differences explicitly qualified.",
+  "overall": "structural and targeted evidence checks pass; source-currentness reviewed for all 20; full semantic duplicate adjudication remains separate"
 }
