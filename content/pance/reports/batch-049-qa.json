@@ -18,15 +18,42 @@
   "threeIndividualizedDistractorRationalesPerQuestion": true,
   "clinicalPearlsPresent": true,
   "httpsReferencesPresent": true,
-  "pediatricCount": 0,
+  "pediatricCount": 2,
   "surgicalCount": 2,
   "structuralValidation": "passed",
-  "sourceCurrency": "targeted claim-level checks completed for listed questions only; whole-batch source-currentness audit remains incomplete",
+  "sourceCurrency": "targeted source-currentness and claim-level verification completed for 19 questions; PANCE-1000 clinical claim checked but formal ACOG guideline reaffirmation/update status remains open",
   "independentClinicalReview": "not performed",
   "referenceCurrencyUpdates": [
     {
       "id": "PANCE-0989",
       "note": "Added current IDSA SSTI guideline as a current authoritative source for immediate broad-spectrum therapy and urgent surgical consultation/source control in necrotizing infection; retained WSES 2018 consensus."
     }
-  ]
+  ],
+  "authoringStatus": "audited_with_one_source_status_open",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": false,
+    "questionsAudited": 20,
+    "fullyClosed": 19,
+    "openItems": [
+      "PANCE-1000: confirm current ACOG Practice Bulletin No. 193 reaffirmation/replacement status"
+    ],
+    "corrections": [
+      "PANCE-0991/0992 population and pediatric flags corrected",
+      "PANCE-0995 option/key mismatch corrected",
+      "PANCE-0997 DSM-5-TR duration added",
+      "PANCE-0999 duplicate torsion item replaced with uterine-rupture emergency",
+      "PANCE-0993 updated to EAU 2025 urolithiasis guidance"
+    ],
+    "olderSourcesDisclosed": [
+      "IDSA 2014 skin and soft tissue infection guideline",
+      "ACOG Practice Bulletin No. 193 (2018)",
+      "NCCN MPN guideline version 1.2025",
+      "ATS/JRS/ALAT hypersensitivity pneumonitis guideline (2020)"
+    ],
+    "undatedSourcesDisclosed": [
+      "NIDDK Alport Syndrome online page",
+      "AAOS OrthoInfo pages for osteoid osteoma and osteochondroma"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  }
 }
