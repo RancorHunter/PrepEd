@@ -21,9 +21,40 @@
   "pediatricCount": 0,
   "surgicalCount": 1,
   "structuralValidation": "passed",
-  "sourceCurrency": "not verified; deferred full-bank source audit",
+  "sourceCurrency": "targeted source-currentness and claim-level verification completed for all 20 questions",
   "independentClinicalReview": "not performed",
   "notes": [
     "Prioritized remaining pulmonary, dermatologic, psychiatric, reproductive, and professional-practice gap candidates."
+  ],
+  "authoringStatus": "audited",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2017 NICE eating-disorder guideline",
+      "2021 NICE heavy menstrual bleeding guideline",
+      "2020 AUA BCC guideline not date-displayed",
+      "2020 AUA advance directive? no",
+      "2016 AHRQ? no",
+      "2020 AAD psoriasis guideline",
+      "2013? ATS COPD? 2020 ATS and 2024 ERS"
+    ],
+    "undatedSourcesDisclosed": [
+      "NIOSH asbestos/beryllium resources",
+      "AAD vitiligo/alopecia/BCC pages",
+      "NHS 2026 vasculitis guidance date verified",
+      "AHRQ MATCH toolkit"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified",
+  "corrections": [
+    "0942 updated to NICE 2025 trauma guidance; open thoracostomy preferred when expertise available, followed by chest drain",
+    "0948 added 2025 EADV consensus and 2026 NHS vasculitis workup",
+    "0952 added mood episodes for majority of illness duration to schizoaffective vignette",
+    "0953 added >6-month persistent symptom duration for somatic symptom disorder",
+    "0955 replaced superseded 2018 ACOG reference with April 2026 PMB guidance and expanded most-patients TVUS plus sampling",
+    "0956 clarified systemic MHT avoidance in estrogen-sensitive breast cancer and nonhormonal options",
+    "0960 documented differing ATS 2020 and ERS 2024 opioid recommendations; individualized monitored trial only"
   ]
 }
