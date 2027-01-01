@@ -7829,24 +7829,36 @@
     },
     {
       "batch": 20,
-      "sha": "a4a79f2de65d3195bc74a92b205b3deb83fc4045",
+      "sha": "pending",
       "questionCount": 20,
       "questions": [
         {
           "id": "PANCE-0401",
           "domain": "Neurologic",
-          "topic": "Acute ischemic stroke—IV thrombolysis",
+          "topic": "Anticoagulant-associated intracerebral hemorrhage—factor Xa inhibitor reversal",
           "task": "clinical_intervention",
-          "stem": "Disabling aphasia and arm weakness began 90 minutes ago; CT excludes hemorrhage, glucose is normal, and no contraindication exists. Next step?",
+          "stem": "A 76-year-old taking apixaban for atrial fibrillation presents with sudden headache, vomiting, and hemiparesis. CT shows an acute intraparenchymal hemorrhage. The last apixaban dose was taken this morning. In the United States in 2027, which reversal strategy is appropriate?",
           "answer": "D",
-          "answerText": "Administer IV thrombolysis promptly",
-          "rationale": "Eligible patients with disabling ischemic deficits within 4.5 hours should receive prompt IV thrombolysis after hemorrhage is excluded. Alteplase or tenecteplase may be used; advanced imaging should not delay treatment.",
+          "answerText": "Stop apixaban and promptly administer 4-factor prothrombin complex concentrate (or activated PCC) per institutional protocol",
+          "rationale": "Anticoagulation should be stopped and rapidly reversed in anticoagulant-associated spontaneous intracerebral hemorrhage. Although the 2022 AHA/ASA guideline discussed andexanet alfa as a specific factor Xa reversal agent, it is no longer FDA-licensed or commercially available in the United States after December 2025; 4-factor PCC or activated PCC may be considered for factor Xa inhibitor-associated ICH. Do not delay reversal while waiting for a drug level when recent clinically significant exposure is likely.",
           "refs": [
             {
               "organization": "AHA/ASA",
+              "publicationDate": "2022",
+              "title": "Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+              "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000407"
+            },
+            {
+              "organization": "U.S. Food and Drug Administration",
+              "publicationDate": "2025",
+              "title": "Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+              "url": "https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication"
+            },
+            {
+              "organization": "U.S. Food and Drug Administration",
               "publicationDate": "2026",
-              "title": "Acute Ischemic Stroke Guideline",
-              "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+              "title": "Permanent Discontinuations—Andexxa",
+              "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/cber-regulated-products-permanent-discontinuations"
             }
           ]
         },
@@ -7889,18 +7901,18 @@
         {
           "id": "PANCE-0404",
           "domain": "Cardiovascular",
-          "topic": "HFrEF—foundational therapy",
-          "task": "pharmaceutical_therapeutics",
-          "stem": "A stable patient has symptomatic HFrEF, LVEF 30%, eGFR 68, potassium 4.3, and is euvolemic on furosemide alone. Best survival strategy?",
+          "topic": "HFrEF—primary-prevention implantable cardioverter-defibrillator eligibility",
+          "task": "clinical_intervention",
+          "stem": "A 59-year-old with nonischemic dilated cardiomyopathy has an LVEF of 30% and NYHA class II symptoms despite chronic guideline-directed medical therapy. There has been no recent myocardial infarction, and meaningful survival beyond 1 year is expected. Which intervention reduces the risk of sudden cardiac death?",
           "answer": "D",
-          "answerText": "ARNI (or ACEi/ARB), evidence-based beta blocker, MRA, and SGLT2 inhibitor",
-          "rationale": "Foundational HFrEF therapy includes ARNI (or ACEi/ARB), evidence-based beta blocker, MRA, and SGLT2 inhibitor. Loop diuretics relieve congestion but do not replace mortality-reducing treatment.",
+          "answerText": "Offer an implantable cardioverter-defibrillator for primary prevention",
+          "rationale": "For patients with nonischemic dilated cardiomyopathy or ischemic heart disease at least 40 days after MI, LVEF 35% or less, NYHA class II or III symptoms on chronic guideline-directed medical therapy, and expected meaningful survival greater than 1 year, an ICD is recommended for primary prevention of sudden cardiac death.",
           "refs": [
             {
               "organization": "AHA/ACC/HFSA",
               "publicationDate": "2022",
-              "title": "Heart Failure Guideline",
-              "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063"
+              "title": "Guideline for the Management of Heart Failure",
+              "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2021.12.012"
             }
           ]
         },
@@ -7930,13 +7942,13 @@
           "stem": "A patient has ongoing heavy bleeding after vaginal delivery. The placenta has not delivered despite active third-stage management, and uterine atony is not the primary finding. What is the appropriate next intervention?",
           "answer": "D",
           "answerText": "Arrange prompt manual removal of the retained placenta with appropriate analgesia/anesthesia and hemorrhage readiness",
-          "rationale": "A retained placenta with ongoing hemorrhage requires prompt manual removal in an appropriate setting with analgesia/anesthesia and readiness to manage hemorrhage; do not delay source control.",
+          "rationale": "Ongoing postpartum hemorrhage with retained placenta requires immediate first-response hemorrhage care, including uterine massage, uterotonic therapy, tranexamic acid, IV fluids, examination, and escalation, together with prompt manual removal of the retained placenta under appropriate analgesia/anesthesia. Do not delay source control.",
           "refs": [
             {
-              "organization": "American College of Obstetricians and Gynecologists",
-              "publicationDate": "2017; reaffirmed",
-              "title": "Practice Bulletin: Postpartum Hemorrhage",
-              "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/10/postpartum-hemorrhage"
+              "organization": "World Health Organization",
+              "publicationDate": "2025",
+              "title": "Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/"
             }
           ]
         },
@@ -7961,36 +7973,48 @@
         {
           "id": "PANCE-0408",
           "domain": "Gastrointestinal/Nutrition",
-          "topic": "Acute cholecystitis—management",
+          "topic": "Mild gallstone pancreatitis—timing of cholecystectomy",
           "task": "clinical_intervention",
-          "stem": "A patient has persistent RUQ pain, fever, Murphy sign, gallstones, wall thickening, and pericholecystic fluid. Management?",
+          "stem": "A 46-year-old is hospitalized with mild acute biliary pancreatitis. Pain and lipase are improving, oral intake is tolerated, and there is no pancreatic necrosis, cholangitis, or persistent common bile duct obstruction. When should definitive gallbladder surgery generally occur?",
           "answer": "D",
-          "answerText": "Supportive care, antibiotics as indicated, early surgical consultation for cholecystectomy",
-          "rationale": "Findings support acute calculous cholecystitis. Provide fluids, analgesia, appropriate antibiotics, and early laparoscopic cholecystectomy when suitable. ERCP is reserved for ductal obstruction or cholangitis.",
+          "answerText": "Perform laparoscopic cholecystectomy during the same admission, preferably before discharge",
+          "rationale": "For mild acute biliary pancreatitis, early laparoscopic cholecystectomy during the index hospitalization, preferably before discharge, reduces recurrent gallstone-related events. Routine ERCP is not indicated in the absence of cholangitis or persistent biliary obstruction.",
           "refs": [
             {
-              "organization": "Tokyo Guidelines",
-              "publicationDate": "2018",
-              "title": "Acute Cholecystitis",
-              "url": "https://www.jshbps.jp/modules/en/index.php?content_id=47"
+              "organization": "American College of Gastroenterology",
+              "publicationDate": "2024",
+              "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
             }
           ]
         },
         {
           "id": "PANCE-0409",
           "domain": "Hematologic",
-          "topic": "Warm autoimmune hemolytic anemia—diagnostic testing",
+          "topic": "Acquired hemophilia A—diagnostic evaluation of isolated prolonged aPTT",
           "task": "diagnostic_laboratory_studies",
-          "stem": "A 42-year-old presents with fatigue, jaundice, and dark urine. Hemoglobin is reduced, reticulocyte count and indirect bilirubin are elevated, LDH is high, and haptoglobin is low. Which test is most useful to evaluate suspected warm autoimmune hemolytic anemia?",
+          "stem": "A 71-year-old with no personal or family bleeding history develops spontaneous extensive ecchymoses and a deep muscle hematoma. Platelet count and PT/INR are normal, but aPTT is markedly prolonged. Which test combination best confirms the suspected acquired coagulation inhibitor?",
           "answer": "B",
-          "answerText": "Direct antiglobulin (direct Coombs) test",
-          "rationale": "The direct antiglobulin test detects immunoglobulin or complement bound to erythrocytes and supports autoimmune hemolysis in a patient with laboratory evidence of hemolysis. Warm autoimmune hemolytic anemia is commonly IgG-mediated. Additional evaluation should assess medications, lymphoproliferative disease, autoimmune conditions, and other secondary causes.",
+          "answerText": "Factor VIII activity plus a factor VIII inhibitor assay (Bethesda or Nijmegen-modified Bethesda); a time-dependent mixing study may support but cannot establish the diagnosis",
+          "rationale": "Acquired hemophilia A should be suspected in new-onset bleeding without a prior bleeding history and an otherwise unexplained isolated prolonged aPTT. Confirm with factor VIII activity and inhibitor quantification using a Bethesda-based assay or anti-factor VIII immunoassay. Factor VIII inhibitors are often time- and temperature-dependent; an immediate mixing study alone can miss the inhibitor and should not be used to rule out the disorder.",
           "refs": [
             {
               "organization": "American Society of Hematology",
-              "publicationDate": "2024",
-              "title": "Autoimmune Hemolytic Anemia",
-              "url": "https://www.hematology.org/education/patients/anemia/autoimmune-hemolytic-anemia"
+              "publicationDate": "2023",
+              "title": "Diagnosis and Laboratory Monitoring of Acquired Hemophilia A",
+              "url": "https://ashpublications.org/hematology/article-pdf/2023/1/11/2313155/11platton.pdf"
+            },
+            {
+              "organization": "International Recommendations",
+              "publicationDate": "2020",
+              "title": "International Recommendations on the Diagnosis and Treatment of Acquired Hemophilia A",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327664/"
+            },
+            {
+              "organization": "Swiss Society of Hematology",
+              "publicationDate": "2025",
+              "title": "How to Diagnose and Treat Acquired Hemophilia: Consensus Statement",
+              "url": "https://www.sgh-ssh.ch/wp-content/uploads/How-to-diagnose-and-treat-acquired-hemophilia_v3.pdf"
             }
           ]
         },
@@ -8033,18 +8057,18 @@
         {
           "id": "PANCE-0412",
           "domain": "Neurologic",
-          "topic": "Simple febrile seizure—evaluation",
-          "task": "most_likely_diagnosis",
-          "stem": "A healthy 20-month-old has a generalized seizure lasting 3 minutes with fever, returns to baseline, no focal deficit or recurrence. Approach?",
+          "topic": "Infantile epileptic spasms syndrome—recognition and urgent treatment",
+          "task": "clinical_intervention",
+          "stem": "A 7-month-old has clusters of brief symmetric flexor movements involving the trunk and arms, often shortly after awakening. The caregiver reports loss of previously acquired rolling and social engagement. EEG demonstrates hypsarrhythmia. There is no known tuberous sclerosis complex. Which treatment approach is most appropriate?",
           "answer": "C",
-          "answerText": "Simple febrile seizure; evaluate fever source, educate caregivers; no routine EEG/imaging",
-          "rationale": "A brief generalized seizure in a healthy child aged 6–60 months without recurrence in 24 hours and with return to baseline is simple febrile seizure. Focus on fever source; routine EEG, imaging, and chronic antiseizure medication are not indicated.",
+          "answerText": "Urgently initiate hormonal therapy with high-dose prednisolone or ACTH and arrange prompt specialist follow-up",
+          "rationale": "The presentation is infantile epileptic spasms syndrome, a time-sensitive epileptic encephalopathy associated with developmental regression. Treatment should begin promptly after diagnosis. Hormonal therapy with high-dose prednisolone or ACTH is a first-line option; vigabatrin is particularly preferred for spasms associated with tuberous sclerosis complex. Treatment response should be assessed clinically and with EEG.",
           "refs": [
             {
-              "organization": "AAP",
-              "publicationDate": "2011; reaffirmed",
-              "title": "Febrile Seizures Guideline",
-              "url": "https://publications.aap.org/pediatrics/article/127/2/389/65045"
+              "organization": "German-Speaking Society of Neuropediatrics",
+              "publicationDate": "2022",
+              "title": "Treatment of Infantile Spasm Syndrome: Interdisciplinary Guideline",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9643068/"
             }
           ]
         },
@@ -8061,26 +8085,32 @@
             {
               "organization": "American College of Rheumatology",
               "publicationDate": "2026",
-              "title": "Osteoarthritis Clinical Practice Guideline",
-              "url": "https://rheumatology.org/osteoarthritis-guideline"
+              "title": "Osteoarthritis Clinical Practice Guideline Update",
+              "url": "https://rheumatology.org/press-releases/american-college-of-rheumatology-updates-osteoarthritis-guidance-reinforcing-personalized-comprehensive-care"
             }
           ]
         },
         {
           "id": "PANCE-0414",
           "domain": "Musculoskeletal",
-          "topic": "Rheumatoid arthritis—early DMARD treatment",
-          "task": "pharmaceutical_therapeutics",
-          "stem": "A patient has 4 months of symmetric MCP/PIP synovitis, prolonged morning stiffness, and positive anti-CCP. Strategy?",
+          "topic": "Calcium pyrophosphate crystal arthritis—synovial fluid diagnosis",
+          "task": "diagnostic_laboratory_studies",
+          "stem": "A 76-year-old develops an acutely painful, warm, swollen knee. Arthrocentesis shows inflammatory synovial fluid. Compensated polarized-light microscopy identifies rhomboid-shaped crystals with weak positive birefringence. Which diagnosis is most likely?",
           "answer": "A",
-          "answerText": "Start DMARD, commonly methotrexate if appropriate, with treat-to-target follow-up",
-          "rationale": "Persistent inflammatory small-joint synovitis with anti-CCP supports RA. Early DMARD therapy, commonly methotrexate when appropriate, reduces progression; monitor toward remission or low disease activity.",
+          "answerText": "Acute calcium pyrophosphate crystal arthritis",
+          "rationale": "Calcium pyrophosphate crystals are typically rhomboid or rod-shaped and weakly positively birefringent or sometimes nonbirefringent. Synovial fluid crystal analysis supports CPP crystal arthritis. Crystal identification does not exclude concomitant septic arthritis; Gram stain and culture should still be assessed when clinically indicated.",
           "refs": [
             {
-              "organization": "ACR",
-              "publicationDate": "2021",
-              "title": "Rheumatoid Arthritis Guideline",
-              "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24596"
+              "organization": "American College of Rheumatology/European Alliance of Associations for Rheumatology",
+              "publicationDate": "2023",
+              "title": "Classification Criteria for Calcium Pyrophosphate Deposition Disease",
+              "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.42619"
+            },
+            {
+              "organization": "MSD Manual Professional Edition",
+              "publicationDate": "2025",
+              "title": "Calcium Pyrophosphate Deposition Disease",
+              "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/calcium-pyrophosphate-deposition-disease"
             }
           ]
         },
@@ -8104,19 +8134,19 @@
         },
         {
           "id": "PANCE-0416",
-          "domain": "Pulmonary",
-          "topic": "Tension pneumothorax—immediate management",
+          "domain": "Emergency Medicine",
+          "topic": "Anaphylaxis—first-line emergency pharmacotherapy",
           "task": "clinical_intervention",
-          "stem": "A patient has sudden dyspnea, hypotension, hypoxemia, absent unilateral breath sounds, and distended neck veins. Immediate action?",
+          "stem": "Within minutes of receiving an antibiotic, a patient develops generalized urticaria, wheezing, throat tightness, and hypotension. What is the immediate first-line treatment?",
           "answer": "C",
-          "answerText": "Immediate pleural decompression followed by definitive drainage",
-          "rationale": "Hemodynamic instability with unilateral absent breath sounds and obstructive shock indicates tension pneumothorax. Decompress immediately without waiting for imaging, then provide definitive drainage.",
+          "answerText": "Intramuscular epinephrine in the anterolateral thigh",
+          "rationale": "Anaphylaxis is a clinical emergency. Intramuscular epinephrine in the anterolateral thigh is first-line treatment and should be given promptly; repeat dosing may be required. Airway support, oxygen, IV crystalloid for hypotension, and additional therapies are adjuncts, not substitutes for epinephrine.",
           "refs": [
             {
-              "organization": "BTS",
+              "organization": "AAAAI/ACAAI Joint Task Force",
               "publicationDate": "2023",
-              "title": "Pleural Disease Guideline",
-              "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+              "title": "Anaphylaxis: A 2023 Practice Parameter Update",
+              "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist-Resources/Statements%20and%20Practice%20Parameters/Anaphylaxis-Practice-Paramaters-2023.pdf"
             }
           ]
         },
@@ -8141,18 +8171,18 @@
         {
           "id": "PANCE-0418",
           "domain": "Reproductive",
-          "topic": "Prenatal care—gestational diabetes screening",
+          "topic": "Gestational diabetes—postpartum diabetes screening",
           "task": "health_maintenance_prevention",
-          "stem": "A 31-year-old with no known diabetes has an uncomplicated pregnancy and is now 26 weeks' gestation. Which preventive screening is routinely recommended at this stage?",
+          "stem": "A 32-year-old is seen 6 weeks after delivery. Gestational diabetes was diagnosed during pregnancy and managed with diet. Which test is recommended now to assess for persistent diabetes or prediabetes?",
           "answer": "C",
-          "answerText": "Screening for gestational diabetes",
-          "rationale": "Screening for gestational diabetes is routinely performed at 24 to 28 weeks in pregnant patients not already known to have diabetes. Identifying hyperglycemia allows treatment to reduce maternal and fetal complications. Earlier testing may be appropriate when risk factors or suspected preexisting diabetes are present.",
+          "answerText": "A 75-g oral glucose tolerance test using nonpregnancy diagnostic criteria",
+          "rationale": "The ADA recommends screening individuals with recent gestational diabetes at 4–12 weeks postpartum using a 75-g oral glucose tolerance test and nonpregnancy diagnostic criteria. The OGTT is preferred over A1c during this period because pregnancy-related red-cell turnover and delivery blood loss can make A1c less reliable. Lifelong screening every 1–3 years is recommended thereafter.",
           "refs": [
             {
-              "organization": "American College of Obstetricians and Gynecologists",
-              "publicationDate": "2024",
-              "title": "Screening for Gestational and Pregestational Diabetes in Pregnancy",
-              "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin"
+              "organization": "American Diabetes Association",
+              "publicationDate": "2026",
+              "title": "Standards of Care in Diabetes—2026: Management of Diabetes in Pregnancy",
+              "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
             }
           ]
         },
@@ -8177,22 +8207,24 @@
         {
           "id": "PANCE-0420",
           "domain": "Cardiovascular",
-          "topic": "Atrial fibrillation—stroke prevention",
-          "task": "pharmaceutical_therapeutics",
-          "stem": "A 73-year-old man with nonvalvular AF, hypertension, and diabetes has no mechanical valve, significant mitral stenosis, or contraindication. Preferred stroke prevention?",
+          "topic": "Pre-excited atrial fibrillation—avoidance of AV-nodal blockers",
+          "task": "clinical_intervention",
+          "stem": "A 28-year-old with known Wolff-Parkinson-White syndrome presents with palpitations. ECG shows an irregular, wide-complex tachycardia with varying QRS morphology. The patient is currently hemodynamically stable. Which medication should be avoided because it may accelerate conduction over the accessory pathway and precipitate ventricular fibrillation?",
           "answer": "B",
-          "answerText": "Oral anticoagulant, generally a DOAC after renal and bleeding assessment",
-          "rationale": "Age 65–74, hypertension, and diabetes yield CHA₂DS₂-VASc 3 in a man, supporting anticoagulation. A DOAC is generally preferred in eligible nonvalvular AF; aspirin or clopidogrel alone is inadequate.",
+          "answerText": "Diltiazem",
+          "rationale": "This is pre-excited atrial fibrillation. AV-nodal blocking drugs—including diltiazem, verapamil, beta blockers, digoxin, adenosine, and amiodarone—can increase conduction through the accessory pathway and precipitate ventricular fibrillation or hemodynamic deterioration. In a stable patient, procainamide or ibutilide may be used; perform synchronized cardioversion if instability develops.",
           "refs": [
             {
-              "organization": "AHA/ACC",
+              "organization": "AHA/ACC/ACCP/HRS",
               "publicationDate": "2023",
-              "title": "Atrial Fibrillation Guideline",
+              "title": "Guideline for the Diagnosis and Management of Atrial Fibrillation",
               "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193"
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted answer, rationale, distractor, clinical-pearl and source-claim audit completed for all 20 questions; nine semantic duplicates replaced",
+      "sourceAuditSummary": "20/20 questions checked; 9 duplicate tested decisions replaced; 60 distractor explanations reconciled; Andexxa US withdrawal reflected in factor Xa inhibitor ICH reversal question; WHO 2025 PPH guidance and 2026 ACR OA update incorporated."
     },
     {
       "batch": 21,
@@ -32981,8 +33013,8 @@
     "referencesWithoutPublicationDate": 253,
     "pre2020ReferenceRecords": 233,
     "uniquePre2020Urls": 170,
-    "questionLevelAuditsRecorded": 520,
-    "answerRationaleDistractorAuditsRecorded": 520,
+    "questionLevelAuditsRecorded": 540,
+    "answerRationaleDistractorAuditsRecorded": 540,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -32990,7 +33022,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from current per-question inventory snapshots through Batch 059. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 520 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from current per-question inventory snapshots. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 540 questions have recorded targeted answer/rationale/distractor checks; 660 questions still lack a recorded targeted audit. Full source-by-source adjudication remains in progress; independent clinician review has not been performed."
   },
   "lastContentSynchronization": {
     "date": "2027-01-01",
@@ -33000,9 +33032,10 @@
       11,
       17,
       18,
-      19
+      19,
+      20
     ],
-    "questionRecordsSynchronized": 150,
-    "note": "150 unique question records synchronized from current batch files 001, 009, 011, 017, 018, and 019; Batch 019 includes semantic duplicate replacements and distractor-rationale cleanup."
+    "questionRecordsSynchronized": 170,
+    "note": "170 unique question records synchronized from current batch files 001, 009, 011, 017, 018, 019, and 020. Batch 020 includes nine semantic duplicate replacements and refreshed source records."
   }
 }
