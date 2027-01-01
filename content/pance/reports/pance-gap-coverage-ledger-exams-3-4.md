@@ -310,3 +310,24 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Decision-making capacity: appreciation | Written | PANCE-0818 |
 | Necrotizing soft tissue infection | Written | PANCE-0819 |
 | Testicular torsion | Written | PANCE-0820 |
+
+| APL molecular diagnosis | Written | PANCE-0821 |
+| Febrile neutropenia | Written | PANCE-0822 |
+| ITP with major bleeding | Written | PANCE-0823 |
+| Heparin-induced thrombocytopenia | Written | PANCE-0824 |
+| GCA with visual symptoms | Written | PANCE-0825 |
+| Rheumatoid arthritis initial DMARD | Written | PANCE-0826 |
+| Lupus nephritis classification | Written | PANCE-0827 |
+| Ruptured ectopic pregnancy | Written | PANCE-0828 |
+| Preeclampsia with severe features | Written | PANCE-0829 |
+| Postpartum hemorrhage from atony | Written | PANCE-0830 |
+| PPROM at 30 weeks | Written | PANCE-0831 |
+| Pyloric stenosis | Written | PANCE-0832 |
+| DDH imaging in young infant | Written | PANCE-0833 |
+| Kawasaki disease | Written | PANCE-0834 |
+| Developmental language delay | Written | PANCE-0835 |
+| Poststreptococcal glomerulonephritis | Written | PANCE-0836 |
+| Rocky Mountain spotted fever | Written | PANCE-0837 |
+| Orbital cellulitis from sinusitis | Written | PANCE-0838 |
+| Mandatory reporting of suspected child abuse | Written | PANCE-0839 |
+| Informed consent and material risks | Written | PANCE-0840 |
