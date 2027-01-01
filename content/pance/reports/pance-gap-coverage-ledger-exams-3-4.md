@@ -601,3 +601,29 @@ Batch 050 prioritizes previously underrepresented GI/nutrition, neurologic, rena
 | HCM family screening | Written | PANCE-1038 |
 | Marfan aortic root surveillance | Written | PANCE-1039 |
 | Pulmonary hypertension confirmation | Written | PANCE-1040 |
+
+
+## Exam 4 — Batch 052 (written)
+
+- PANCE-1041: Sickle cell disease—recurrent acute chest syndrome — written; structural QA passed.
+- PANCE-1042: Immune TTP—caplacizumab — written; structural QA passed.
+- PANCE-1043: Hemophilia A—acute hemarthrosis — written; structural QA passed.
+- PANCE-1044: Iron deficiency anemia—reticulocyte response — written; structural QA passed.
+- PANCE-1045: SLE—hydroxychloroquine retinal screening — written; structural QA passed.
+- PANCE-1046: Rheumatoid arthritis—atlantoaxial instability — written; structural QA passed.
+- PANCE-1047: Polymyalgia rheumatica—initial treatment — written; structural QA passed.
+- PANCE-1048: Gout—indication for urate-lowering therapy — written; structural QA passed.
+- PANCE-1049: Ruptured ectopic pregnancy—hemodynamic instability — written; structural QA passed.
+- PANCE-1050: Postpartum hemorrhage—tranexamic acid — written; structural QA passed.
+- PANCE-1051: Magnesium toxicity during preeclampsia treatment — written; structural QA passed.
+- PANCE-1052: Pediatric appendicitis—nondiagnostic ultrasound — written; structural QA passed.
+- PANCE-1053: Intussusception—peritonitis or perforation — written; structural QA passed.
+- PANCE-1054: Developmental dysplasia of hip—imaging after 6 months — written; structural QA passed.
+- PANCE-1055: Neonatal early-onset sepsis—symptomatic infant — written; structural QA passed.
+- PANCE-1056: Parkinson disease—end-of-dose wearing-off — written; structural QA passed.
+- PANCE-1057: Myasthenia gravis—thymoma evaluation — written; structural QA passed.
+- PANCE-1058: Vitamin B12 deficiency—subacute combined degeneration — written; structural QA passed.
+- PANCE-1059: Alpha-1 antitrypsin deficiency—hepatic involvement — written; structural QA passed.
+- PANCE-1060: Opioid safety—naloxone co-prescribing — written; structural QA passed.
+
+Source currency and semantic duplicate screening remain deferred; no independent clinician review has been performed.
