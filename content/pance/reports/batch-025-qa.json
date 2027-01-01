@@ -49,24 +49,40 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level evidence and source-currency review completed for all 20 items; current branch authoringStatus is evidence_based_verified for 20/20. Not independently clinician-reviewed.",
+  "evidenceReview": "Author-level source-currentness and claim-level review completed for all 20 items, including keyed answers, rationales, clinical pearls, and all 60 distractor explanations. Four substantive corrections were made: adult population metadata for PANCE-0501; 2026 AAD/HSF guideline citation for PANCE-0502; updated SANJO diagnostic guidance and calibrated emergency wording for PANCE-0512; and a complete nine-symptom acute-stress-disorder vignette for PANCE-0517. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Manual cross-exam semantic duplicate adjudication completed for the previously identified clusters; see content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md. This does not establish that no other semantic overlap exists in the full 600-item bank.",
   "replacement": "All 20 items in Batch 025 were substantively replaced while preserving IDs PANCE-0501–PANCE-0520 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, health maintenance, and professional-practice decisions; it removes 7 intervention and 7 pharmacotherapy items from the batch.",
   "authoringStatus": "evidence_based_verified",
   "referenceCurrencyUpdates": [
     {
-      "id": "PANCE-0505",
-      "change": "Updated the HCM physiology citation from the 2024 guideline to the 2026 reaffirmed multisociety HCM guideline.",
-      "status": "2026 guideline replaces the 2024 citation and adds one update; underlying physiology recommendations remain otherwise unchanged. Final audit: item is evidence_based_verified after author-level claim/source review; not independently clinician-reviewed."
+      "id": "PANCE-0501",
+      "change": "Corrected population overlay from Pediatric to Adult; the 24-year-old vignette was inconsistent with the overlay.",
+      "status": "Structural metadata correction; no clinical answer change."
+    },
+    {
+      "id": "PANCE-0502",
+      "change": "Replaced 2024 AAD patient-facing page with the 2026 joint AAD-Hidradenitis Suppurativa Foundation guideline page.",
+      "status": "Current 2026 AAD/HSF guideline confirms characteristic recurrent painful nodules, abscesses, and tunnels in skin folds; diagnosis-focused claim retained."
+    },
+    {
+      "id": "PANCE-0512",
+      "change": "Replaced 2021 AAFP review with 2023 EBJIS SANJO guideline; revised rationale to state that clinical findings cannot independently confirm or exclude septic arthritis and to clarify aspiration/culture before antibiotics when stable.",
+      "status": "Updated to a topic-specific international guideline; antibiotics should not be delayed in sepsis or septic shock."
+    },
+    {
+      "id": "PANCE-0517",
+      "change": "Expanded stem to explicitly describe at least nine DSM-5-TR qualifying symptoms; previous stem listed too few explicit symptoms to demonstrate the diagnostic threshold.",
+      "status": "Diagnostic answer remains acute stress disorder; criteria threshold now represented in the vignette."
     }
   ],
-  "limitations": "All 20 items remain not_independently_reviewed. No independent clinician review, release approval, merge, or deployment is claimed.",
+  "limitations": "All 20 items remain not_independently_reviewed. PANCE-0508 cites the still-current USPSTF 2018 low-risk ECG screening recommendation; the date is old, but no replacement final recommendation was identified in this audit. PANCE-0510 retains the AAP 2013 AOM guideline; its diagnostic criteria remain reproduced in current AAP educational guidance. No independent clinician review, release approval, merge, or deployment is claimed.",
   "sourceCurrencyAudit": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "itemsReviewed": 20,
     "itemsWithCurrentTopicMatchedSources": 20,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
-  }
+  },
+  "limits": "All 20 items remain not_independently_reviewed. No independent clinician review, release approval, merge, or deployment is claimed."
 }
