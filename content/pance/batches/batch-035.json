@@ -107,31 +107,32 @@
   {
     "id": "PANCE-0704",
     "domain": "Endocrine",
-    "subcategory": "Thyroid storm",
+    "subcategory": "Severe symptomatic hypercalcemia—initial stabilization",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with untreated Graves disease presents with fever, delirium, vomiting, atrial fibrillation, and heart failure. Which treatment sequence is appropriate?",
+    "stem": "A patient with primary hyperparathyroidism presents with confusion, dehydration, constipation, and serum calcium of 15.4 mg/dL. What is the initial treatment priority?",
     "options": {
-      "D": "Give a beta-blocker and thionamide, then iodine at least 1 hour after the thionamide, plus glucocorticoids and supportive care",
-      "A": "Give iodine before thionamide as the only specific therapy",
-      "B": "Start levothyroxine and observe",
-      "C": "Treat with radioactive iodine during the acute crisis"
+      "A": "Restrict oral and IV fluids",
+      "B": "Give a thiazide diuretic",
+      "C": "Begin oral calcium supplementation",
+      "D": "Start isotonic IV saline and monitor volume status and electrolytes"
     },
     "correctAnswer": "D",
-    "rationale": "Thyroid storm requires multimodal urgent therapy; thionamide blocks new hormone synthesis before iodine is given to block release.",
+    "rationale": "Severe symptomatic hypercalcemia requires prompt isotonic IV hydration to restore volume and increase renal calcium excretion; additional agents such as calcitonin or an IV bisphosphonate may be used depending on cause and response.",
     "distractorRationales": {
-      "D": "",
-      "A": "Iodine before thionamide can provide substrate for new hormone synthesis.",
-      "B": "Levothyroxine worsens thyrotoxicosis and observation is unsafe.",
-      "C": "Radioactive iodine is not an acute treatment and is inappropriate during unstable crisis."
+      "A": "Fluid restriction worsens dehydration and reduces renal calcium clearance.",
+      "B": "Thiazides reduce urinary calcium excretion and can worsen hypercalcemia.",
+      "C": "Additional calcium is contraindicated in a patient with severe hypercalcemia.",
+      "D": ""
     },
-    "clinicalPearl": "In thyroid storm, administer thionamide before iodine and add beta-blockade, steroids, and supportive care.",
+    "clinicalPearl": "Begin severe symptomatic hypercalcemia management with isotonic IV saline while evaluating and treating the underlying cause.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Thyroid storm",
-        "url": "https://www.thyroid.org/thyroid-storm/"
+        "organization": "Society for Endocrinology",
+        "publicationDate": "2016",
+        "title": "Emergency Management of Acute Hypercalcaemia in Adult Patients",
+        "url": "https://www.endocrinology.org/clinical-practice/clinical-guidance/emergency-management-of-acute-hypercalcaemia-in-adult-patients/"
       }
     ],
     "pediatric": false,
