@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated through Batch 058; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 059; full-bank source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -32052,7 +32052,7 @@
     },
     {
       "batch": 59,
-      "sha": "9f0e3c155c4e083ac6ad4b6b20858210c2356b86",
+      "sha": "4a0562c3a55c11f206bd1404e382c3dfd5b0c84b",
       "questionCount": 20,
       "questions": [
         {
@@ -32071,7 +32071,24 @@
               "title": "Multiple Endocrine Neoplasia Type 2 (MEN2) PDQ",
               "url": "https://www.cancer.gov/publications/pdq/information-summaries/genetics/men2-hp-pdq"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Thyroglobulin is primarily used in differentiated thyroid cancer follow-up and is not the key medullary marker.",
+            "B": "",
+            "C": "Radioactive iodine uptake does not adequately characterize medullary carcinoma or assess MEN2-associated pheochromocytoma.",
+            "D": "Missing pheochromocytoma can cause life-threatening perioperative instability."
+          },
+          "clinicalPearl": "Before medullary thyroid cancer surgery, evaluate for MEN2 and exclude pheochromocytoma.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Medullary thyroid carcinoma is a C-cell tumor associated with RET-related MEN2. Before surgery, measure calcitonin and exclude pheochromocytoma (and assess for other MEN2 manifestations) to prevent perioperative catecholamine crisis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Medullary thyroid carcinoma is a C-cell tumor associated with RET-related MEN2. Before surgery, measure calcitonin and exclude pheochromocytoma (and assess for other MEN2 manifestations) to prevent perioperative catecholamine crisis."
+          }
         },
         {
           "id": "PANCE-1182",
@@ -32089,7 +32106,24 @@
               "title": "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline",
               "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Adrenalectomy requires subtype evaluation and is not selected from a screening ratio alone.",
+            "C": "Thyroid hormone does not confirm or treat autonomous aldosterone secretion.",
+            "D": "Metanephrines assess catecholamine excess, not primary aldosteronism."
+          },
+          "clinicalPearl": "An elevated aldosterone-renin ratio usually requires confirmatory testing before subtype-directed treatment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 guideline uses the aldosterone-renin ratio as a screening test; suppression testing is used in patients with an intermediate probability of lateralizing disease when results will guide subtype evaluation and treatment. The stem's 'when appropriate' qualifier is important."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 guideline uses the aldosterone-renin ratio as a screening test; suppression testing is used in patients with an intermediate probability of lateralizing disease when results will guide subtype evaluation and treatment. The stem's 'when appropriate' qualifier is important."
+          }
         },
         {
           "id": "PANCE-1183",
@@ -32107,7 +32141,24 @@
               "title": "Renal Cell Cancer Treatment (PDQ)—Health Professional Version",
               "url": "https://www.cancer.gov/types/kidney/hp/kidney-treatment-pdq"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Bladder urothelial carcinoma typically presents with painless hematuria and does not classically cause EPO-mediated erythrocytosis.",
+            "C": "Angiomyolipoma is a benign fat-containing renal lesion and is not a typical EPO-producing tumor.",
+            "D": "Pyelonephritis causes acute infectious symptoms, not a solid enhancing cortical mass with paraneoplastic erythrocytosis."
+          },
+          "clinicalPearl": "RCC can produce erythropoietin and present with paraneoplastic erythrocytosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Renal cell carcinoma may produce erythropoietin and cause paraneoplastic erythrocytosis; a solid enhancing renal cortical mass with elevated EPO is consistent."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Renal cell carcinoma may produce erythropoietin and cause paraneoplastic erythrocytosis; a solid enhancing renal cortical mass with elevated EPO is consistent."
+          }
         },
         {
           "id": "PANCE-1184",
@@ -32125,7 +32176,24 @@
               "title": "EAU Guidelines on Urolithiasis",
               "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Outpatient care is unsafe in sepsis with obstruction.",
+            "C": "Antibiotics and drainage must not be delayed while waiting for spontaneous passage.",
+            "D": "Thiazides may prevent selected recurrent calcium stones but do not treat infected obstruction."
+          },
+          "clinicalPearl": "Sepsis plus an obstructed urinary tract requires immediate antibiotics and drainage.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "An infected obstructed collecting system is a urologic emergency requiring immediate IV antibiotics and urgent decompression by stent or nephrostomy; definitive stone treatment follows stabilization."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "An infected obstructed collecting system is a urologic emergency requiring immediate IV antibiotics and urgent decompression by stent or nephrostomy; definitive stone treatment follows stabilization."
+          }
         },
         {
           "id": "PANCE-1185",
@@ -32143,7 +32211,24 @@
               "title": "Progressive Supranuclear Palsy",
               "url": "https://www.ninds.nih.gov/health-information/disorders/progressive-supranuclear-palsy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Idiopathic Parkinson disease more often begins with asymmetric bradykinesia and rest tremor; early recurrent falls and vertical gaze palsy suggest an atypical parkinsonian syndrome.",
+            "B": "Dementia with Lewy bodies is characterized by cognitive fluctuations, visual hallucinations, REM sleep behavior disorder, and parkinsonism rather than prominent early vertical gaze palsy.",
+            "C": "",
+            "D": "Essential tremor causes action/postural tremor and does not explain axial rigidity, supranuclear gaze palsy, or early backward falls."
+          },
+          "clinicalPearl": "Early falls and vertical supranuclear gaze palsy are important red flags for progressive supranuclear palsy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Early recurrent backward falls, vertical supranuclear gaze palsy, axial rigidity and poor levodopa response are characteristic of PSP."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Early recurrent backward falls, vertical supranuclear gaze palsy, axial rigidity and poor levodopa response are characteristic of PSP."
+          }
         },
         {
           "id": "PANCE-1186",
@@ -32156,12 +32241,29 @@
           "rationale": "Myotonic dystrophy type 1 can cause progressive conduction-system disease and arrhythmias. Regular ECG and cardiac assessment are indicated even in patients without symptoms.",
           "refs": [
             {
-              "organization": "Myotonic Dystrophy Foundation",
-              "publicationDate": "2018",
-              "title": "Consensus-based Care Recommendations for Adults with Myotonic Dystrophy Type 1",
-              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6294540/"
+              "organization": "Myotonic Dystrophy Foundation; GeneReviews",
+              "publicationDate": "2022 cardiac recommendations; GeneReviews revised 2024",
+              "title": "Cardiac Care Recommendations for Adults With Myotonic Dystrophy Type 1; Myotonic Dystrophy Type 1",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301691/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "There is no universal indication for immediate annual colonoscopy based solely on DM1.",
+            "B": "",
+            "C": "Anticoagulation is based on a separate indication such as atrial fibrillation or thromboembolism, not DM1 alone.",
+            "D": "Waiting for syncope can miss clinically important asymptomatic conduction disease."
+          },
+          "clinicalPearl": "DM1 requires proactive cardiac conduction surveillance, not symptom-triggered evaluation alone.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "DM1 can cause progressive conduction-system disease and arrhythmias. Baseline and periodic ECG/cardiac evaluation are recommended even in asymptomatic patients; symptom-triggered evaluation alone is insufficient."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "DM1 can cause progressive conduction-system disease and arrhythmias. Baseline and periodic ECG/cardiac evaluation are recommended even in asymptomatic patients; symptom-triggered evaluation alone is insufficient."
+          }
         },
         {
           "id": "PANCE-1187",
@@ -32179,7 +32281,24 @@
               "title": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)",
               "url": "https://www.nice.org.uk/guidance/cg113"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Benzodiazepines may provide short-term symptom relief in selected circumstances but are not preferred long-term monotherapy because of dependence, tolerance, and withdrawal risks.",
+            "B": "",
+            "C": "Antipsychotics are not first-line treatment for uncomplicated panic disorder and expose the patient to unnecessary metabolic and neurologic adverse effects.",
+            "D": "Persistent recurrent attacks and avoidance cause functional impairment; reassurance alone does not provide an evidence-based treatment plan."
+          },
+          "clinicalPearl": "CBT and SSRIs are first-line treatments for panic disorder; avoid relying on chronic benzodiazepines.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NICE supports CBT and an SSRI for panic disorder; chronic benzodiazepine monotherapy is not preferred due dependence, tolerance and withdrawal risks. The guideline remains posted as active; age disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "NICE supports CBT and an SSRI for panic disorder; chronic benzodiazepine monotherapy is not preferred due dependence, tolerance and withdrawal risks. The guideline remains posted as active; age disclosed."
+          }
         },
         {
           "id": "PANCE-1188",
@@ -32197,7 +32316,24 @@
               "title": "Obsessive-Compulsive Disorder and Body Dysmorphic Disorder: Treatment (CG31)",
               "url": "https://www.nice.org.uk/guidance/cg31"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Benzodiazepines do not address the core obsession-compulsion cycle and are not an evidence-based primary psychotherapy or long-term monotherapy for OCD.",
+            "C": "Supportive counseling may help engagement but does not provide the structured exposure and ritual-prevention methods shown to reduce OCD symptoms.",
+            "D": "Avoidance reinforces obsessive fears and maintains compulsions rather than helping the patient learn to tolerate distress without rituals."
+          },
+          "clinicalPearl": "Exposure and response prevention is a core CBT approach for OCD; SSRIs are common pharmacologic treatment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NICE recommends CBT including exposure and response prevention as an evidence-based treatment for OCD. The guideline remains active and was reviewed in 2024; original publication date disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "NICE recommends CBT including exposure and response prevention as an evidence-based treatment for OCD. The guideline remains active and was reviewed in 2024; original publication date disclosed."
+          }
         },
         {
           "id": "PANCE-1189",
@@ -32215,7 +32351,24 @@
               "title": "Clinical Practice Guideline for the Management of Substance Use Disorders",
               "url": "https://www.healthquality.va.gov/guidelines/MH/sud/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Benzodiazepines are used for acute alcohol withdrawal when indicated, not as chronic relapse-prevention therapy because of dependence and overdose risks.",
+            "C": "Disulfiram is an option for selected informed patients with appropriate supervision, not a mandatory first-line treatment for everyone; adherence and safety limitations matter.",
+            "D": "Naloxone reverses opioid overdose and does not treat alcohol use disorder or prevent alcohol relapse."
+          },
+          "clinicalPearl": "After withdrawal, offer evidence-based alcohol use disorder treatment such as naltrexone or acamprosate when appropriate, alongside psychosocial support.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Naltrexone is an evidence-based relapse-prevention medication for alcohol use disorder when opioid use and significant acute hepatic contraindications are absent; combine medication with psychosocial treatment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Naltrexone is an evidence-based relapse-prevention medication for alcohol use disorder when opioid use and significant acute hepatic contraindications are absent; combine medication with psychosocial treatment."
+          }
         },
         {
           "id": "PANCE-1190",
@@ -32233,7 +32386,24 @@
               "title": "The American Psychiatric Association Practice Guideline for the Treatment of Patients With Schizophrenia",
               "url": "https://psychiatryonline.org/doi/10.1176/appi.books.9780890424841"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Benztropine treats selected extrapyramidal symptoms and does not treat psychosis.",
+            "B": "",
+            "C": "Diphenhydramine is not an antipsychotic treatment and chronic use adds anticholinergic harm.",
+            "D": "Treatment resistance is an indication to consider clozapine rather than abandon pharmacotherapy."
+          },
+          "clinicalPearl": "After two adequate antipsychotic failures, evaluate for clozapine with required safety monitoring.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Clozapine should be considered for treatment-resistant schizophrenia after inadequate response to two adequate antipsychotic trials, with required ANC and adverse-effect monitoring."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Clozapine should be considered for treatment-resistant schizophrenia after inadequate response to two adequate antipsychotic trials, with required ANC and adverse-effect monitoring."
+          }
         },
         {
           "id": "PANCE-1191",
@@ -32251,7 +32421,24 @@
               "title": "S2k Guidelines on the Management of Paraneoplastic Pemphigus/Paraneoplastic Autoimmune Multiorgan Syndrome",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10806824/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Bullous pemphigoid typically causes tense pruritic bullae and usually lacks severe refractory mucositis.",
+            "B": "",
+            "C": "Dermatitis herpetiformis causes intensely pruritic grouped vesicles, often on extensor surfaces, and is associated with celiac disease.",
+            "D": "Pemphigus foliaceus causes superficial flaccid bullae and crusted erosions but usually spares mucous membranes."
+          },
+          "clinicalPearl": "Severe refractory stomatitis with a polymorphous blistering eruption and an underlying lymphoproliferative neoplasm suggests paraneoplastic pemphigus.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Paraneoplastic pemphigus is associated with lymphoproliferative neoplasms and presents with severe refractory mucositis and polymorphous blistering/lichenoid skin disease."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Paraneoplastic pemphigus is associated with lymphoproliferative neoplasms and presents with severe refractory mucositis and polymorphous blistering/lichenoid skin disease."
+          }
         },
         {
           "id": "PANCE-1192",
@@ -32269,7 +32456,24 @@
               "title": "Pyoderma Gangrenosum",
               "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/pyoderma-gangrenosum"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Venous ulcers usually occur in the gaiter region with edema, hemosiderin changes, and shallow irregular wounds; pathergy and a rapidly undermined violaceous border are not typical.",
+            "B": "Arterial ulcers are usually distal, punched-out, and associated with poor perfusion and diminished pulses rather than pathergy and inflammatory bowel disease.",
+            "C": "",
+            "D": "Cellulitis causes diffuse erythema, warmth, and tenderness but does not usually produce a rapidly expanding undermined ulcer that worsens after minor trauma."
+          },
+          "clinicalPearl": "Suspect pyoderma gangrenosum when a painful ulcer has a violaceous undermined border and pathergy; avoid unnecessary debridement.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Rapidly progressive painful ulceration with a violaceous undermined border and pathergy, especially with inflammatory bowel disease, supports pyoderma gangrenosum; exclude infection and avoid unnecessary debridement."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Rapidly progressive painful ulceration with a violaceous undermined border and pathergy, especially with inflammatory bowel disease, supports pyoderma gangrenosum; exclude infection and avoid unnecessary debridement."
+          }
         },
         {
           "id": "PANCE-1193",
@@ -32287,7 +32491,24 @@
               "title": "Acute Otitis Media and Mastoiditis Clinical Guideline",
               "url": "https://www.rch.org.au/clinicalguide/guideline_index/Acute_otitis_media/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Topical drops do not adequately treat infection involving the mastoid air cells and surrounding tissues.",
+            "B": "Antihistamines do not treat bacterial mastoiditis, and outpatient observation risks intracranial or local complications.",
+            "C": "",
+            "D": "An intact tympanic membrane does not exclude mastoiditis; fever, postauricular swelling, and pinna displacement require urgent treatment."
+          },
+          "clinicalPearl": "Postauricular swelling and pinna displacement after AOM suggest mastoiditis; admit for IV antibiotics and urgent ENT evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Postauricular swelling, erythema, tenderness and pinna displacement after AOM indicate acute mastoiditis requiring hospital assessment, IV antibiotics and urgent ENT review. Corrected population metadata to pediatric."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Postauricular swelling, erythema, tenderness and pinna displacement after AOM indicate acute mastoiditis requiring hospital assessment, IV antibiotics and urgent ENT review. Corrected population metadata to pediatric."
+          }
         },
         {
           "id": "PANCE-1194",
@@ -32305,7 +32526,24 @@
               "title": "Unraveling the Mystery of Optic Disc Edema",
               "url": "https://www.aao.org/eyenet/article/unraveling-the-mystery-of-optic-disc-edema"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CRVO produces diffuse retinal hemorrhages, venous tortuosity, and disc edema rather than an isolated sectoral optic neuropathy with an altitudinal defect.",
+            "B": "Optic neuritis more often causes painful eye movement, dyschromatopsia, and central visual loss, typically in a younger patient.",
+            "C": "",
+            "D": "Retinal detachment often causes flashes, floaters, or a curtain-like field defect with a detached retina on examination."
+          },
+          "clinicalPearl": "Sudden painless monocular loss with sectoral disc edema and an altitudinal defect suggests NAION; always assess for arteritic ischemic optic neuropathy when clinically indicated.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Sudden painless monocular visual loss with sectoral optic-disc edema and an altitudinal field defect in a patient with vascular risk factors supports NAION; evaluate for arteritic ischemia when clinically indicated."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Sudden painless monocular visual loss with sectoral optic-disc edema and an altitudinal field defect in a patient with vascular risk factors supports NAION; evaluate for arteritic ischemia when clinically indicated."
+          }
         },
         {
           "id": "PANCE-1195",
@@ -32323,7 +32561,24 @@
               "title": "Endometriosis: Diagnosis and Management (NG73)",
               "url": "https://www.nice.org.uk/guidance/ng73"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CA-125 lacks adequate sensitivity and specificity for diagnosing endometriosis and should not be used as a diagnostic test.",
+            "B": "CT is not the preferred initial imaging study for suspected endometriosis; transvaginal ultrasound is more appropriate for pelvic assessment.",
+            "C": "",
+            "D": "Laparoscopy is not required in every patient before initial management; imaging and empiric treatment can proceed together, with further evaluation for persistent symptoms."
+          },
+          "clinicalPearl": "A normal pelvic examination or ultrasound does not rule out endometriosis; use transvaginal ultrasound and assess symptoms longitudinally.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NICE recommends transvaginal ultrasound for suspected endometriosis to identify endometriomas, deep disease and alternative pathology; normal examination or imaging does not exclude superficial disease."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "NICE recommends transvaginal ultrasound for suspected endometriosis to identify endometriomas, deep disease and alternative pathology; normal examination or imaging does not exclude superficial disease."
+          }
         },
         {
           "id": "PANCE-1196",
@@ -32341,7 +32596,24 @@
               "title": "Heavy Menstrual Bleeding: Assessment and Management (NG88)",
               "url": "https://www.nice.org.uk/guidance/ng88"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Adenomyosis typically causes heavy painful menses and a heterogeneous enlarged myometrium rather than a discrete intracavitary lesion.",
+            "B": "Endometriosis causes extrauterine endometrial-like implants and pelvic pain; it does not explain a focal intracavitary polypoid lesion.",
+            "C": "A purely intramural leiomyoma is located within the myometrium and does not have the characteristic focal endometrial lesion with a feeding vessel.",
+            "D": ""
+          },
+          "clinicalPearl": "Consider endometrial polyp in persistent intermenstrual bleeding with a focal intracavitary lesion; hysteroscopy allows directed assessment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "A focal intracavitary lesion with intermenstrual bleeding suggests an endometrial polyp; outpatient hysteroscopy is appropriate for direct visualization and targeted biopsy/removal when indicated."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "A focal intracavitary lesion with intermenstrual bleeding suggests an endometrial polyp; outpatient hysteroscopy is appropriate for direct visualization and targeted biopsy/removal when indicated."
+          }
         },
         {
           "id": "PANCE-1197",
@@ -32359,7 +32631,24 @@
               "title": "Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency: Clinical Practice Guideline",
               "url": "https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Fludrocortisone is part of ongoing mineralocorticoid replacement but alone does not rapidly replace cortisol or correct shock and hypoglycemia.",
+            "B": "Treatment must not wait for confirmatory testing when an infant has a suspected adrenal crisis; obtain samples if feasible without delaying hydrocortisone and resuscitation.",
+            "C": "Fluid restriction worsens hypovolemia, and potassium supplementation is dangerous in an infant who is already hyperkalemic.",
+            "D": ""
+          },
+          "clinicalPearl": "Treat suspected neonatal adrenal crisis immediately with parenteral hydrocortisone and isotonic fluid resuscitation; confirm CAH after stabilization.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Salt-wasting neonatal adrenal crisis requires immediate parenteral hydrocortisone, isotonic saline and dextrose as needed; obtain diagnostic samples if feasible but never delay resuscitation. Guideline age disclosed; no replacement identified."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Salt-wasting neonatal adrenal crisis requires immediate parenteral hydrocortisone, isotonic saline and dextrose as needed; obtain diagnostic samples if feasible but never delay resuscitation. Guideline age disclosed; no replacement identified."
+          }
         },
         {
           "id": "PANCE-1198",
@@ -32377,7 +32666,24 @@
               "title": "Adolescent Idiopathic Scoliosis: Diagnosis and Treatment",
               "url": "https://www.srs.org/Patients/Diagnosis-And-Treatment/Adolescent-Idiopathic-Scoliosis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CT angiography evaluates vascular structures and does not adequately assess the spinal cord or neural axis in this presentation.",
+            "B": "Neurologic abnormalities and persistent night pain are red flags; this is not an uncomplicated adolescent idiopathic scoliosis presentation.",
+            "C": "Delayed radiographic surveillance alone risks missing an underlying neural-axis abnormality suggested by the atypical curve and neurologic examination.",
+            "D": ""
+          },
+          "clinicalPearl": "Obtain MRI when scoliosis is accompanied by neurologic findings, atypical curve pattern, or concerning pain.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Neurologic abnormalities, atypical left thoracic curve and persistent night pain are red flags warranting MRI of the neural axis rather than routine observation alone."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Neurologic abnormalities, atypical left thoracic curve and persistent night pain are red flags warranting MRI of the neural axis rather than routine observation alone."
+          }
         },
         {
           "id": "PANCE-1199",
@@ -32395,7 +32701,24 @@
               "title": "Reporting Incompetent or Unethical Behaviors by Colleagues—Opinion 9.4.2",
               "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/reporting-incompetent-or-unethical-behaviors-colleagues"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting until a patient is harmed fails the duty to protect patients when there is a credible and immediate safety risk.",
+            "B": "Informal discussion or gossip does not activate the safeguards needed to prevent unsafe care and may breach confidentiality.",
+            "C": "A patient's medical record is not an appropriate place to document a colleague's impairment; use established reporting and patient-safety processes.",
+            "D": ""
+          },
+          "clinicalPearl": "Protect patients first, report credible impairment concerns through proper channels, and keep documentation factual and appropriately located.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Physicians have an ethical duty to protect patients from unsafe practice and report credible impairment through appropriate institutional/regulatory channels; documentation should be factual and in appropriate reporting systems."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Physicians have an ethical duty to protect patients from unsafe practice and report credible impairment through appropriate institutional/regulatory channels; documentation should be factual and in appropriate reporting systems."
+          }
         },
         {
           "id": "PANCE-1200",
@@ -32410,12 +32733,36 @@
             {
               "organization": "Agency for Healthcare Research and Quality",
               "publicationDate": "2024",
-              "title": "Patient Safety and Quality Improvement: Test Result Communication and Follow-up",
+              "title": "Patient Safety Primer: Closing the Loop on Test Result Communication",
               "url": "https://psnet.ahrq.gov/primer/closing-loop-communication"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Laboratory notification to the ordering clinician does not ensure that the patient has been informed or evaluated; responsibility for follow-up remains with the clinical team.",
+            "B": "A critical potassium abnormality may cause life-threatening arrhythmia and cannot safely wait until a routine appointment.",
+            "C": "An unconfirmed portal message may not be seen promptly; urgent results require direct communication and confirmation of receipt and action.",
+            "D": ""
+          },
+          "clinicalPearl": "A test result is not safely managed until a responsible clinician acts and the patient receives and understands the plan.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Critical result management requires timely communication, a clear actionable plan, confirmation that the patient/responsible clinician received the information, and documentation of follow-up."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Critical result management requires timely communication, a clear actionable plan, confirmation that the patient/responsible clinician received the information, and documentation of follow-up."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit completed for all 20 questions",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "openSourceStatusIds": [],
+        "independentClinicalReview": "not performed"
+      }
     }
   ],
   "inventorySummary": {
@@ -32425,10 +32772,10 @@
     "uniqueUrls": 1024,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 252,
-    "pre2020ReferenceRecords": 231,
-    "uniquePre2020Urls": 167,
-    "questionLevelAuditsRecorded": 500,
-    "answerRationaleDistractorAuditsRecorded": 500,
+    "pre2020ReferenceRecords": 230,
+    "uniquePre2020Urls": 166,
+    "questionLevelAuditsRecorded": 520,
+    "answerRationaleDistractorAuditsRecorded": 520,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -32436,6 +32783,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 058. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 500 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 059. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 520 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
