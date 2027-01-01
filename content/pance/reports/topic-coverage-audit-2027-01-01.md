@@ -663,3 +663,34 @@ Batch 039 (PANCE-0781–PANCE-0800) is mapped by primary tested clinical objecti
 The batch covers myeloid/lymphoid malignancy recognition and management, red-cell membrane disease, inflammatory axial and muscle disease, endometriosis/fibroid/postmenopausal bleeding care, vestibular syndromes, pediatric deep-neck infection and airway priority, laryngeal neoplasm evaluation, inflammatory facial dermatosis, pressure injury staging, neurodevelopmental assessment, infant hip evaluation, adolescent confidential STI care, and acute limb ischemia. Tumor lysis syndrome is assigned to hematologic malignancy because the scenario is a treatment complication of lymphoma; its renal/electrolyte consequences are clinically important but not the primary tested objective.
 
 Across Batches 039–062, **480 of 1,260 questions** now have explicit primary taxonomy assignments; **780 remain**. Mapping does not establish adequate condition-level coverage or complete coverage of all 164 illustrative headings. Repeated subjects remain acceptable where questions test different clinical decisions.
+
+
+## Addendum — Batch 038 mapping (2027-01-01)
+
+Batch 038 (PANCE-0761–PANCE-0780) is mapped by primary tested clinical objective. All 20 records have valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0761, PANCE-0776 | 2 |
+| PANCE-CARDI-004 — Hypertension, hypotension, and shock | PANCE-0762 | 1 |
+| PANCE-DERMA-003 — Vesiculobullous and severe drug reactions | PANCE-0763 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0764 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0765 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0766 | 1 |
+| PANCE-GASTR-001 — Esophageal and gastric disorders | PANCE-0767 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0768 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0769 | 1 |
+| PANCE-INFEC-005 — Fungal, mycobacterial, and opportunistic infections | PANCE-0770 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0771 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0772 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0773 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0774 | 1 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0775 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0777 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0778 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0779 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0780 | 1 |
+
+Mapping notes: acute cardiogenic shock is assigned to the shock cluster; renal artery stenosis is assigned to the vascular disorders cluster, consistent with prior vascular/renovascular mappings. Cystic fibrosis is assigned to the thoracic congenital/airway cluster because the taxonomy has no dedicated multisystem genetic disease category. These nearest-fit assignments should not be read as exhaustive coverage of all related manifestations.
+
+Across Batches 038–062, **500 of 1,260 questions** now have explicit primary taxonomy assignments; **760 remain**. This primary mapping does not establish adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated subjects remain acceptable when scenarios or tested decisions differ.
