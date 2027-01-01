@@ -1,6 +1,6 @@
 {
   "batch": 7,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-007.json",
   "questionCount": 20,
@@ -8,7 +8,7 @@
     "PANCE-0151",
     "PANCE-0170"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -66,40 +66,37 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "correctAnswerAndRationaleCheckedForAll20": true,
     "allThreeDistractorsCheckedForAll20": true,
     "referencesMatchedToQuestionClaimsForAll20": true,
     "sourceCurrencyReviewedForAll20": true,
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0151",
+      "PANCE-0152",
+      "PANCE-0153",
+      "PANCE-0154",
+      "PANCE-0155",
+      "PANCE-0156",
+      "PANCE-0157",
+      "PANCE-0158",
+      "PANCE-0159",
+      "PANCE-0160",
+      "PANCE-0161",
+      "PANCE-0162",
+      "PANCE-0163",
+      "PANCE-0164",
+      "PANCE-0165",
+      "PANCE-0166",
+      "PANCE-0167",
+      "PANCE-0168",
+      "PANCE-0169",
+      "PANCE-0170"
+    ],
+    "remainingSourceChecks": [],
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
-    "topicSourceMetadataReconciled": true,
-    "replacementItemsSourceCurrencyReviewed": true,
-    "sourceCurrentnessAuditDate": "2027-01-01",
-    "claimLevelChecksCompletedForAll20": true,
-    "currentnessFindings": {
-      "PANCE-0151": "ADA Standards of Care 2026 current; cardiovascular benefit agents are recommended for type 2 diabetes with established ASCVD independent of A1C.",
-      "PANCE-0152": "HFSA official guideline index lists 2022 ACC/AHA/HFSA as the latest joint HF guideline; symptoms and signs of congestion remain appropriate history targets.",
-      "PANCE-0153": "2024 ACC/AHA multisociety lower-extremity PAD guideline is current; resting ABI is initial physiologic test and TBI is used for noncompressible vessels.",
-      "PANCE-0154": "AAFP 2019 clinical review remains a useful source for classic target lesions and common HSV trigger; no newer formal EM guideline located in this pass. Age disclosed.",
-      "PANCE-0155": "ADA Standards of Care 2026 current; GLP-1-based therapy is preferred to insulin in many adults without severe hyperglycemia or crisis, with individualized exceptions.",
-      "PANCE-0156": "CDC clinical guidance published Nov 18, 2025; current as accessed 2027-01-01.",
-      "PANCE-0157": "WSES 2022 acute mesenteric ischemia guideline remains the current formal guideline located; clinical claim is consistent with classic presentation.",
-      "PANCE-0158": "WSES 2022 acute mesenteric ischemia guideline remains the current formal guideline located; emergency resuscitation and urgent revascularization/source control are supported.",
-      "PANCE-0159": "AAFP 2020 review supplemented with EAU 2025 and IDSA 2025 cUTI guidance; fever, flank pain/CVA tenderness and urinalysis support pyelonephritis; urine culture is recommended.",
-      "PANCE-0160": "ISTH 2020 diagnostic guideline remains relevant for immune TTP diagnostic strategy; 2025 focused update changed selected congenital TTP treatment recommendations and did not change iTTP recommendations.",
-      "PANCE-0161": "CDC clinical guidance published Nov 18, 2025; penicillin or amoxicillin remain preferred for confirmed GAS pharyngitis.",
-      "PANCE-0162": "CDC adult pneumococcal vaccine guidance updated Feb 25, 2026; PCV15/20/21 options and subsequent PPSV23 after PCV15 confirmed.",
-      "PANCE-0163": "ACR Low Back Pain Appropriateness Criteria remain dated 2021; current criteria state initial imaging is usually not appropriate for acute uncomplicated low-back pain without red flags.",
-      "PANCE-0164": "2025 ACOEM/California MTUS elbow disorders guideline supports aspiration and fluid analysis for suspected septic olecranon bursitis.",
-      "PANCE-0165": "NINDS GBS patient/clinician information dated 2024 remains current online; classic progressive symmetric weakness and areflexia claim supported.",
-      "PANCE-0166": "DSM-5-TR (2022) remains the current APA diagnostic manual edition as accessed 2027-01-01.",
-      "PANCE-0167": "CDC adult RSV vaccine guidance updated Feb 24, 2026; one dose for adults ≥75 and adults 50–74 at increased risk; not annual.",
-      "PANCE-0168": "NCBI Bookshelf physiology and 2022 Comprehensive Physiology review confirm proximal tubular SGLT2/SGLT1 glucose reabsorption; source date metadata reconciled.",
-      "PANCE-0169": "USPSTF final recommendation published Jan 14, 2025; screening recommended for postmenopausal women under 65 at increased fracture risk after clinical risk assessment.",
-      "PANCE-0170": "AHRQ MATCH toolkit is an older resource (created 2012; page last reviewed July 2022); core medication reconciliation and transition-of-care principles remain applicable. Age disclosed."
-    }
+    "withinBatchSemanticDuplicateScreen": "PASS for this batch; broader semantic adjudication remains separate.",
+    "crossBatchDuplicateScreen": "Existing automated lexical triage remains separate from source verification.",
+    "note": "All 20 questions received targeted source-currentness and exact-claim review; all 60 non-keyed distractor explanations were reviewed. Source-age qualifications are documented; independent clinician review not performed."
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -536,5 +533,20 @@
     }
   ],
   "sourceCurrency": "Source currency reviewed for all 20; older sources and limited-scope updates explicitly qualified.",
-  "overall": "structural and targeted evidence checks pass; source-currentness reviewed for all 20; full semantic duplicate adjudication remains separate"
+  "overall": "structural and targeted evidence checks pass; source-currentness reviewed for all 20; full semantic duplicate adjudication remains separate",
+  "sourceCurrentnessQualifications": [
+    "PANCE-0152: AHA/ACC/HFSA heart failure guideline is from 2022; no superseding US multisociety guideline identified.",
+    "PANCE-0154: AAFP review is from 2019; MSD Manual September 2026 review added.",
+    "PANCE-0157/0158: WSES 2022 supplemented by ESVS 2025 mesenteric vascular guideline.",
+    "PANCE-0159: AAFP 2020 supplemented by EAU 2025 urological infection guideline.",
+    "PANCE-0160: ISTH diagnostic guideline is from 2020; 2025 focused update addresses treatment, not replacement diagnostic criteria.",
+    "PANCE-0163: ACR low-back-pain criteria are from 2021; remain current in this pass.",
+    "PANCE-0166: DSM-5-TR 2022 remains current diagnostic classification source.",
+    "PANCE-0170: AHRQ MATCH toolkit is from 2021; no replacement identified."
+  ],
+  "evidenceReport": "content/pance/reports/batch-007-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed source-currentness review for all 20 questions and reconciled sourceCurrencyReviewedForAll20=true.",
+    "Updated acute mesenteric ischemia to ESVS 2025, pyelonephritis to EAU 2025, erythema multiforme to MSD September 2026, and renal glucose handling to ASN 2025."
+  ]
 }
