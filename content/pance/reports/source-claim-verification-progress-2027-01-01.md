@@ -125,3 +125,15 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Added `batch-025-evidence-audit-2027-01-01.md` and reconciled `batch-025-qa.json`.
 - The machine-readable full-bank inventory has not been regenerated after Batches 020–025. Do not infer an authoritative full-bank audited-question total from the earlier 891 count or provisional arithmetic.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
+
+## Continued evidence verification — Batch 026
+
+- **Batch 026 (PANCE-0521–PANCE-0540):** reviewed all 20 current questions for source fit/currentness, keyed answer, rationale, clinical pearl, and all 60 distractor explanations. Confirmed sequential unique IDs, four options per item, three nonempty distractor explanations mapped only to incorrect options, and balanced answer distribution A5/B5/C5/D5.
+- Updated **PANCE-0521** with the 2023 ACC/AHA multimodality appropriate-use criteria alongside the 2021 chest-pain guideline; the 2023 criteria define likely anginal symptoms by exertional/emotional provocation and relief with rest/nitroglycerin.
+- Updated **PANCE-0522** to the 2026 AHA infective-endocarditis scientific statement. The rationale now avoids a rigid culture-set number and emphasizes multiple blood-culture sets before antibiotics when clinically safe, plus TEE for suspected prosthetic-valve infection even when TTE is negative or inconclusive.
+- Qualified **PANCE-0540** to reflect that mandatory-reporting statutes and reporting procedures vary by jurisdiction; the clinician must follow applicable law and institutional policy.
+- Confirmed current topic-matched guidance for **PANCE-0531** (ERS adult bronchiectasis guideline, 2025) and **PANCE-0534** (KDIGO pediatric nephrotic-syndrome guideline, 2025).
+- Older sources remain explicitly dated for **PANCE-0524** (AAO-HNS sudden-hearing-loss guideline, 2019), **PANCE-0532** (ATS sarcoidosis guideline, 2020), and **PANCE-0526** (AUA testicular-cancer guideline amended 2023); they are not represented as newly issued guidance.
+- Added `batch-026-evidence-audit-2027-01-01.md` and reconciled `batch-026-qa.json`.
+- The machine-readable full-bank inventory has not been regenerated after Batches 020–026. Do not infer an authoritative full-bank audited-question total from the earlier 891 count or provisional arithmetic.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
