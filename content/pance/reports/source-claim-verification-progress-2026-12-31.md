@@ -440,3 +440,34 @@ The machine-readable inventory was refreshed from all 59 batch snapshots:
 The prior baseline of 235 reference records / 215 unique URLs without verified publication/currentness metadata is retained as a historical figure only. Its current value has **not** been recomputed by source-by-source adjudication; missing publication dates are not equivalent to unverified currentness. The current inventory explicitly leaves those two fields unset rather than presenting an inferred count as verified.
 
 **Overall status remains partial.** The 56 targeted question audits do not imply that all 1,200 questions or all 1,263 reference records have been verified. Independent clinician review has not been performed.
+
+
+## Continued targeted audits — Batches 049–050 (2027-01-01)
+
+### Batch 049 — PANCE-0981–PANCE-1000
+- 20/20 items received keyed-answer, rationale, distractor, clinical-pearl and source checks.
+- 19/20 source-currentness records closed; **PANCE-1000** remains open only for confirmation of ACOG Practice Bulletin No. 193 reaffirmation/replacement status.
+- Corrected the PANCE-0995 option/key mismatch, adolescent population flags for PANCE-0991/0992, illness-anxiety duration in PANCE-0997, and a probable ovarian-torsion semantic duplicate at PANCE-0999 (replaced with a uterine-rupture emergency).
+- See `content/pance/reports/batch-049-evidence-audit-2027-01-01.md` and `batch-049-qa.json`.
+
+### Batch 050 — PANCE-1001–PANCE-1020
+- 20/20 items received keyed-answer, rationale, distractor, clinical-pearl and source checks.
+- 19/20 source-currentness records closed; **PANCE-1015** remains open only for confirmation of ACOG Practice Bulletin No. 193 reaffirmation/replacement status.
+- Replaced generic/unspecific sources with the 2023 ASCRS/SAGES ERAS guideline, 2025 EAU urolithiasis guidance, 2020 ISTH TTP guideline, 2024 Canadian Thoracic Society AATD guideline, 2023 SANJO guideline, and other item-specific sources. Added the 2023 Menopause Society nonhormone position statement to PANCE-1013.
+- See `content/pance/reports/batch-050-evidence-audit-2027-01-01.md` and `batch-050-qa.json`.
+
+### Regenerated inventory after Batch 050
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1,324 |
+| Unique reference URLs | 1,047 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata (blank or non-date placeholder) | 316 |
+| Pre-2020 reference records | 224 |
+| Unique pre-2020 URLs | 166 |
+| Questions with recorded targeted source/claim review | 340 |
+| Questions still without a recorded targeted source/claim review | 860 |
+
+These are inventory metadata counts, not a determination that every dated source is current. The 316 records without publication-date metadata and 224 pre-2020 records require individual status adjudication. The two remaining source-status caveats in Batches 049–050 are not treated as fully closed. Full-bank source-currentness and claim-level verification remains partial. Independent clinician review has not been performed.
