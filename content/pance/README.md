@@ -118,7 +118,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 ## Continued source audit — 2027-01-01
 
 - Batch 049 (PANCE-0981–1000): 20 targeted item audits and source-status checks closed. ACOG Practice Bulletin No. 193 was confirmed reaffirmed in 2025 for PANCE-1000.
-- Batch 050 (PANCE-1001–1020): 20 targeted item audits recorded; 19 source-status checks closed, with PANCE-1015's ACOG guideline reaffirmation/replacement status still open.
+- Batch 050 (PANCE-1001–1020): 20 targeted item audits and source-status checks closed. ACOG Practice Bulletin No. 193 was confirmed reaffirmed in 2025 for PANCE-1015; SASGOG's ectopic-pregnancy review was updated March 2026.
 - Regenerated source inventory through Batch 050: 1,324 reference records across 1,047 unique URLs; 316 records lack a verified publication date; 224 reference records predate 2020; 340 questions have targeted answer/rationale/distractor checks recorded.
 - Full-bank source-currentness verification remains partial. These counts do not imply that all dated references are current. Independent clinician review has not been performed.
 
@@ -277,7 +277,7 @@ These counts do not establish that every dated source is current. All undated an
 
 - 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
 - Updated PANCE-1143 to the 2025 BSR Sjögren disease guideline, PANCE-1144 to the 2025 GLADEL–PANLAR SLE guideline update, PANCE-1154 to the 2024 German Society of Neurology Parkinson guideline, and PANCE-1155 to AAOS 2022 DDH appropriate-use criteria.
-- One source-status caveat remains: PANCE-1158's ACOG Practice Bulletin No. 193 reaffirmation/replacement status was not confirmed.
+- PANCE-1158's ACOG Practice Bulletin No. 193 status was confirmed reaffirmed in 2025; SASGOG's ectopic-pregnancy review (minor revision March 2026) was added for current claim-level support.
 - Batch evidence report: `content/pance/reports/batch-057-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-057-qa.json`.
 
 ### Regenerated inventory through Batch 057
