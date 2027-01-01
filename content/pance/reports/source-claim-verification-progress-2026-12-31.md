@@ -64,3 +64,13 @@ This is a targeted evidence-verification pass, **not a completed audit of all 1,
 The direct claim-level checks above do not imply that all distractor rationales and every citation in the bank have been rechecked. The remaining references must be reviewed individually against the exact stem, keyed answer, rationale, and distractor explanations. Any source with an active update process must be revisited when the final update is published.
 
 **Status: partial. Full source-currentness and claim-level evidence verification remains outstanding. Independent clinician review is separate and has not been performed.**
+
+### Additional official-source status confirmations
+
+- The IDSA A–Z index explicitly lists the 2014 skin and soft-tissue infection guideline as **Current**. Its necrotizing fasciitis/Fournier section recommends prompt surgical consultation and broad empiric antimicrobial treatment; this directly supports PANCE-0989.
+- The 2015 ATA adult thyroid nodule guideline remains listed in ATA's professional guideline resources. The 2025 ATA guideline is specifically for differentiated thyroid cancer and does not replace the 2015 guideline's initial thyroid-nodule ultrasound/FNA recommendations relevant to PANCE-0134 and PANCE-0272.
+- The ATA guideline index continues to list the 2016 hyperthyroidism/thyrotoxicosis guideline. The 2026 ATA guideline is specifically for thyroid disease in preconception, pregnancy, and postpartum, so it does not supersede the nonpregnant adult thyroid-storm source.
+- The Endocrine Society continues to publish its 2016 primary adrenal insufficiency guideline resource and 2011 hyperprolactinemia guideline resource. No superseding guideline was identified in this pass; the adrenal-crisis and initial hyperprolactinemia evaluation claims remain aligned with those resources.
+- AAP's 2013 acute otitis media and 2011 simple febrile seizure clinical practice guideline pages remain available from the issuing organization. No newer replacement was identified in this pass; their age and scope remain limitations to consider during final clinician review.
+
+These status checks do not close the outstanding 466-reference metadata backlog and do not constitute verification of all question distractor claims.
