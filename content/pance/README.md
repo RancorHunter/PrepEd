@@ -156,7 +156,7 @@ These counts do not establish that every dated source is current. All undated an
 - Corrected adolescent metadata for PANCE-1043.
 - Updated PANCE-1045 to the 2025 AAO hydroxychloroquine screening revision (published 2026), PANCE-1047 to the 2026 BSR PMR guideline, and PANCE-1050 to WHO 2025 postpartum hemorrhage guidance.
 - Batch evidence report: `content/pance/reports/batch-052-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-052-qa.json`.
-- One source-status caveat remains: PANCE-1049's ACOG Practice Bulletin No. 193 reaffirmation/replacement status was not confirmed.
+- PANCE-1049: ACOG Practice Bulletin No. 193 was confirmed reaffirmed in 2025; SASGOG's March 2026-reviewed ectopic-pregnancy guidance added.
 
 ### Regenerated inventory through Batch 052
 
@@ -180,7 +180,7 @@ These counts do not establish that every dated source is current. All undated an
 - 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
 - Clarified the APS obstetric history and corrected distractor rationale mapping for PANCE-1065, PANCE-1070 and PANCE-1079.
 - Updated PANCE-1065/1066 to the 2025 AAFP late-pregnancy bleeding review (corrected 2026), and PANCE-1075 to KDIGO 2025 IgA nephropathy guidance.
-- Three older-source qualifications remain open: PANCE-1067 (2014 ESPGHAN criteria), PANCE-1070 (2013 IDSA PJI guideline), and PANCE-1080 (2018 AAFP capacity review).
+- PANCE-1067: 2014 Porto criteria remain latest formal ESPGHAN criteria identified (age disclosed); PANCE-1070 updated to AAOS 2021/EBJIS 2021 after identifying IDSA 2013 as archived; PANCE-1080 supplemented with 2024 peer-reviewed capacity literature. All source-status checks closed.
 - Batch evidence report: `content/pance/reports/batch-053-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-053-qa.json`.
 
 ### Regenerated inventory through Batch 053
