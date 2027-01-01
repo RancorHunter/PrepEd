@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "Refreshed after complete Batch 001–002 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
+  "status": "Refreshed after complete Batch 001–003 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
   "batches": [
     {
       "batch": 1,
@@ -1455,7 +1455,7 @@
     },
     {
       "batch": 3,
-      "sha": "fff2931bf6a1e1d0eeeef688e35be1bfccff0f68",
+      "sha": "6a126de6aed4d0da664082685d6928bf9c41e72b",
       "questionCount": 20,
       "questions": [
         {
@@ -1506,8 +1506,8 @@
           "refs": [
             {
               "organization": "American Academy of Dermatology",
-              "publicationDate": "2024",
-              "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
+              "publicationDate": "Current AAD clinical guideline; accessed 2027-01-01",
+              "title": "Melanoma Clinical Guideline",
               "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma"
             }
           ]
@@ -1520,8 +1520,14 @@
           "stem": "A 34-year-old with Graves disease has fever, agitation, vomiting, atrial fibrillation, and heart failure. Thyroid storm is diagnosed. Which medication sequence is correct when giving a thionamide and inorganic iodine?",
           "answer": "D",
           "answerText": "Give thionamide first, then iodine at least 1 hour later",
-          "rationale": "A thionamide (PTU or methimazole) is given before inorganic iodine. Giving iodine first can provide substrate for new thyroid hormone synthesis. Additional therapy includes beta blockade, glucocorticoids, supportive care, and treatment of the precipitant.",
+          "rationale": "Give a thionamide (PTU or methimazole) before inorganic iodine; wait at least one hour after the thionamide before administering iodide to avoid providing substrate for new hormone synthesis. The 2026 joint endocrine consensus explicitly retains this sequence. Add beta blockade when appropriate, glucocorticoids, supportive care, and treatment of the precipitating cause.",
           "refs": [
+            {
+              "organization": "European Thyroid Association / British Thyroid Association / Society for Endocrinology and partner societies",
+              "publicationDate": "2026",
+              "title": "Management of Thyroid Emergencies: Joint Consensus Statement on Management of Thyroid Storm",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13506520/"
+            },
             {
               "organization": "Endotext",
               "publicationDate": "2025",
@@ -1718,13 +1724,19 @@
           "stem": "A 31-year-old has fluctuating ptosis and diplopia that worsen late in the day and improve after rest. Pupils are normal and sensation is intact. Which initial serologic test best supports the suspected diagnosis?",
           "answer": "B",
           "answerText": "Serum acetylcholine-receptor antibodies",
-          "rationale": "Acetylcholine-receptor antibody testing is a key initial serologic test for suspected myasthenia gravis. If negative despite a convincing presentation, additional antibodies (such as MuSK) and electrodiagnostic studies may be considered.",
+          "rationale": "Acetylcholine-receptor antibody testing is the first-line serologic investigation for suspected autoimmune myasthenia gravis. If negative despite a convincing presentation, test MuSK antibodies and consider additional antibodies and electrodiagnostic studies.",
           "refs": [
             {
-              "organization": "Myasthenia Gravis Foundation of America",
-              "publicationDate": "2025",
-              "title": "Diagnosing Myasthenia Gravis",
-              "url": "https://myasthenia.org/understanding-mg/diagnosing-mg/"
+              "organization": "Association of British Neurologists",
+              "publicationDate": "2025-09-12",
+              "title": "Autoimmune Myasthenia Gravis Management Guidelines (2025 Update)",
+              "url": "https://pn.bmj.com/content/25/5/422"
+            },
+            {
+              "organization": "NCBI Bookshelf",
+              "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+              "title": "Myasthenia Gravis",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK559331/"
             }
           ]
         },
@@ -1741,8 +1753,14 @@
             {
               "organization": "U.S. Department of Veterans Affairs, National Center for PTSD",
               "publicationDate": "2026-09",
-              "title": "PTSD and DSM-5",
+              "title": "PTSD and DSM-5/DSM-5-TR Diagnostic Criteria",
               "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+            },
+            {
+              "organization": "VA/DoD",
+              "publicationDate": "2023",
+              "title": "Clinical Practice Guideline for Management of Posttraumatic Stress Disorder and Acute Stress Disorder",
+              "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/"
             }
           ]
         },
@@ -1790,13 +1808,19 @@
           "stem": "A 15-year-old has sudden intermittent unilateral lower-abdominal pain with nausea and vomiting. Ultrasound shows an enlarged ovary, but arterial Doppler flow is detected. Clinical suspicion for torsion remains high. What is the best next step?",
           "answer": "D",
           "answerText": "Urgent laparoscopy and detorsion with ovarian preservation",
-          "rationale": "Adnexal torsion is a surgical diagnosis. No clinical or imaging finding, including preserved Doppler flow, reliably excludes torsion. Timely laparoscopy and detorsion with preservation of the adnexa are recommended when possible.",
+          "rationale": "Adnexal torsion is a surgical diagnosis. No clinical or imaging finding, including preserved arterial Doppler flow, reliably excludes torsion. Urgent laparoscopy with detorsion and ovarian preservation is recommended when possible; do not delay for repeat imaging when clinical suspicion remains high.",
           "refs": [
             {
-              "organization": "ACOG",
-              "publicationDate": "2019",
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2019; reaffirmed 2021",
               "title": "Adnexal Torsion in Adolescents: Committee Opinion No. 783",
               "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+            },
+            {
+              "organization": "American Academy of Pediatrics",
+              "publicationDate": "2025",
+              "title": "Factors Associated With Delay in Care for Children and Adolescents With Adnexal Torsion",
+              "url": "https://publications.aap.org/pediatrics/article/155/3/e2024069823/201011/Factors-Associated-With-Delay-in-Care-for-Children"
             }
           ]
         },
@@ -1861,8 +1885,13 @@
           ]
         }
       ],
-      "sourceAuditStatus": "PARTIAL_SOURCE_VERIFICATION",
-      "sourceAuditSummary": "All 20 stems, keyed answers, rationales, and distractor explanations inspected; 15 official source/claim checks completed. PANCE-0071 citation corrected to 2026 HCM guideline superseding original 2024 guideline."
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all 20 questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-003-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 4,
@@ -31370,14 +31399,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1345,
-    "uniqueUrls": 1039,
+    "referenceRecords": 1349,
+    "uniqueUrls": 1042,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 232,
+    "referencesWithoutPublicationDate": 234,
     "pre2020ReferenceRecords": 228,
     "uniquePre2020Urls": 165,
-    "questionLevelAuditsRecorded": 625,
-    "answerRationaleDistractorAuditsRecorded": 625,
+    "questionLevelAuditsRecorded": 645,
+    "answerRationaleDistractorAuditsRecorded": 645,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31385,7 +31414,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Regenerated from current batch JSON files. 625 questions have recorded targeted source/claim/rationale/distractor checks; 575 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain explicitly listed in per-batch evidence reports.",
-    "uniqueUrlsWithoutPublicationDate": 210
+    "interpretation": "Regenerated from current batch JSON files. 645 questions have recorded targeted source/claim/rationale/distractor checks; 555 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain explicitly listed in per-batch evidence reports.",
+    "uniqueUrlsWithoutPublicationDate": 211
   }
 }
