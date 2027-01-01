@@ -17,13 +17,15 @@
   "surgicalCount": 2,
   "structuralChecks": {
     "fourOptions": true,
+    "validAnswerKeys": true,
     "threeIndividualizedDistractorRationales": true,
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true,
-    "sequentialIds": true
+    "sequentialIds": true,
+    "classificationPresent": true
   },
-  "status": "draft",
-  "sourceVerification": "deferred_to_comprehensive_end_of_project_audit",
+  "status": "Draft authoring; targeted source-currentness, keyed-claim, and distractor verification completed for all 20 questions.",
+  "sourceVerification": "Targeted source-currentness and claim-level evidence verification completed for 20/20 questions; see batch-038-evidence-audit-2027-01-01.md. Older and undated sources are qualified in the report.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
     "PANCE-0772"
@@ -109,5 +111,13 @@
       "id": "PANCE-0780",
       "topic": "Infantile hypertrophic pyloric stenosis"
     }
+  ],
+  "evidenceStatus": "complete targeted source/claim verification for 20/20 questions; not independent clinician review.",
+  "auditReport": "content/pance/reports/batch-038-evidence-audit-2027-01-01.md",
+  "overall": "structural checks and targeted source/claim verification pass for all 20 questions; semantic duplicate adjudication is tracked separately; independent clinical review not performed.",
+  "corrections": [
+    "Updated myxedema coma to the 2026 joint ETA/BTA/Society for Endocrinology/Welsh Endocrine and Diabetes Society consensus statement.",
+    "Supplemented pediatric mastoiditis sources with Children's Mercy 2026 pathway.",
+    "Recorded the July 2025 CFF review finding that the 2017 CF diagnostic guideline required no update."
   ]
 }
