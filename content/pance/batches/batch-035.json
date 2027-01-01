@@ -24,15 +24,41 @@
     "clinicalPearl": "For an asymptomatic AAA around 4.0–4.9 cm, use periodic ultrasound surveillance rather than immediate repair.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Thoracic aortic aneurysm surveillance",
-        "url": "https://www.societyforvascularsurgery.org/clinical-practice-guidelines/"
+        "organization": "Society for Vascular Surgery",
+        "publicationDate": "2018 guideline; current SVS online recommendation page accessed 2026-12-31",
+        "title": "Patients with Abdominal Aortic Aneurysm (AAA): Surveillance and Repair Recommendations",
+        "url": "https://vascular.org/node/87"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "SVS guideline recommendations currently posted; 4.0–4.9 cm surveillance every 12 months. No newer replacement identified in this check.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "Society for Vascular Surgery",
+      "claimAssessment": "An asymptomatic 4.2-cm AAA in a man is generally surveilled with ultrasound at 12-month intervals; repair is considered at larger diameter, rapid growth, or symptoms. Vascular referral at diagnosis is also recommended."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "An asymptomatic 4.2-cm AAA in a man is generally surveilled with ultrasound at 12-month intervals; repair is considered at larger diameter, rapid growth, or symptoms. Vascular referral at diagnosis is also recommended.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "B": {
+        "status": "reviewed",
+        "finding": "Immediate repair at 4.2 cm is not routine for an asymptomatic man without other high-risk features."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Surveillance is required because growth can occur before symptoms develop."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Monthly CTA is excessive and adds radiation/contrast without guideline support."
+      }
+    }
   },
   {
     "id": "PANCE-0702",
@@ -59,15 +85,41 @@
     "clinicalPearl": "Foul sputum and an air-fluid cavity after aspiration suggest lung abscess; cover anaerobic oral flora.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Lung abscess",
+        "organization": "NCBI Bookshelf",
+        "publicationDate": "Current online clinical review; accessed 2026-12-31",
+        "title": "Lung Abscess",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK555920/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Current online clinical review accessed on audit date; no dedicated major-society lung-abscess guideline located in this pass.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "NCBI Bookshelf",
+      "claimAssessment": "Aspiration-related lung abscess is often polymicrobial with oral anaerobes and streptococci; ampicillin-sulbactam is an appropriate empiric option. Reassess response and consider prolonged treatment/drainage for failure or complications."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Aspiration-related lung abscess is often polymicrobial with oral anaerobes and streptococci; ampicillin-sulbactam is an appropriate empiric option. Reassess response and consider prolonged treatment/drainage for failure or complications.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Azithromycin monotherapy does not reliably cover the mixed anaerobic/oral flora expected in aspiration-related abscess."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Oseltamivir treats influenza, not bacterial lung abscess."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Vancomycin alone lacks adequate anaerobic and gram-negative oral flora coverage."
+      }
+    }
   },
   {
     "id": "PANCE-0703",
@@ -94,15 +146,41 @@
     "clinicalPearl": "In acute GI hemorrhage, stabilize circulation before endoscopic diagnosis and treatment.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Acute upper gastrointestinal bleeding",
-        "url": "https://www.acg.gi.org/clinical-guidelines/"
+        "organization": "American College of Gastroenterology",
+        "publicationDate": "2021",
+        "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
+        "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2021 ACG guideline located; no replacement identified in this check.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American College of Gastroenterology",
+      "claimAssessment": "With hematemesis and hypotension, immediate hemodynamic resuscitation, monitoring, laboratory evaluation, and blood products when clinically indicated precede endoscopy. Restrictive transfusion threshold is generally recommended after initial stabilization, individualized for shock/comorbidity."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "With hematemesis and hypotension, immediate hemodynamic resuscitation, monitoring, laboratory evaluation, and blood products when clinically indicated precede endoscopy. Restrictive transfusion threshold is generally recommended after initial stabilization, individualized for shock/comorbidity.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Oral iron does not resuscitate acute hemorrhage or treat shock."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "Colonoscopy is not the initial procedure for hematemesis; stabilize and arrange upper endoscopy."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "NSAIDs increase mucosal injury and bleeding risk."
+      }
+    }
   },
   {
     "id": "PANCE-0704",
@@ -138,7 +216,32 @@
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2016 Society for Endocrinology emergency guidance remains the located society protocol; no newer replacement identified in this check.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "Society for Endocrinology",
+      "claimAssessment": "Confusion, dehydration, and calcium 15.4 mg/dL represent severe symptomatic hypercalcemia. Start isotonic IV saline promptly with careful monitoring; calcitonin/IV bisphosphonate may be added according to cause and response."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Confusion, dehydration, and calcium 15.4 mg/dL represent severe symptomatic hypercalcemia. Start isotonic IV saline promptly with careful monitoring; calcitonin/IV bisphosphonate may be added according to cause and response.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Fluid restriction worsens volume depletion and impairs renal calcium excretion."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "Thiazides reduce urinary calcium excretion and may worsen hypercalcemia."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Calcium supplementation is contraindicated in severe hypercalcemia."
+      }
+    }
   },
   {
     "id": "PANCE-0705",
@@ -149,13 +252,13 @@
     "difficulty": "moderate",
     "stem": "A patient with recurrent calcium oxalate stones has normal serum calcium and a 24-hour urine showing low volume and hypercalciuria. Which preventive advice is most appropriate?",
     "options": {
-      "A": "Increase fluid intake to produce at least 2–2.5 L urine daily and reduce dietary sodium while maintaining normal dietary calcium",
+      "A": "Increase fluid intake to produce at least 2.5 L urine daily and reduce dietary sodium while maintaining normal dietary calcium",
       "B": "Restrict dietary calcium to near zero",
       "C": "Increase sodium intake to reduce urinary calcium",
       "D": "Avoid all fruits and vegetables"
     },
     "correctAnswer": "A",
-    "rationale": "High urine volume reduces supersaturation; sodium restriction lowers calciuria, while normal dietary calcium binds oxalate in the gut.",
+    "rationale": "The 2026 AUA guideline recommends sufficient water to produce at least 2.5 L urine daily; limiting sodium reduces urinary calcium, while normal dietary calcium helps bind oxalate in the gut.",
     "distractorRationales": {
       "A": "",
       "B": "Severe calcium restriction can increase intestinal oxalate absorption and stone risk.",
@@ -165,15 +268,41 @@
     "clinicalPearl": "For calcium oxalate stones, increase urine volume, reduce sodium, and maintain normal dietary calcium.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Nephrolithiasis—calcium oxalate prevention",
+        "organization": "American Urological Association",
+        "publicationDate": "2026",
+        "title": "Medical Management of Kidney Stones: AUA Guideline (2026 update)",
         "url": "https://www.auanet.org/guidelines-and-quality/guidelines/kidney-stones-medical-management-guideline"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2026 AUA update supersedes reliance on the older 2014 guideline; current recommendation retains urine output goal ≥2.5 L/day and sodium limitation with normal dietary calcium.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Urological Association",
+      "claimAssessment": "Recurrent calcium-stone formers should drink sufficient water to produce at least 2.5 L urine daily, limit sodium, and maintain normal dietary calcium (approximately 1,000–1,200 mg/day in adults). Avoid severe calcium restriction."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Recurrent calcium-stone formers should drink sufficient water to produce at least 2.5 L urine daily, limit sodium, and maintain normal dietary calcium (approximately 1,000–1,200 mg/day in adults). Avoid severe calcium restriction.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "B": {
+        "status": "reviewed",
+        "finding": "Severe dietary calcium restriction can increase intestinal oxalate absorption and stone risk."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "High sodium intake increases urinary calcium excretion."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Broad fruit/vegetable avoidance is not indicated; fruits and vegetables may contribute dietary citrate and alkali."
+      }
+    }
   },
   {
     "id": "PANCE-0706",
@@ -200,15 +329,41 @@
     "clinicalPearl": "A sensory level plus bilateral weakness and sphincter dysfunction localizes to the spinal cord.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Transverse myelitis",
+        "organization": "National Institute of Neurological Disorders and Stroke",
+        "publicationDate": "Current online clinical resource; accessed 2026-12-31",
+        "title": "Transverse Myelitis",
         "url": "https://www.ninds.nih.gov/health-information/disorders/transverse-myelitis"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Current NINDS clinical information accessed on audit date.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "National Institute of Neurological Disorders and Stroke",
+      "claimAssessment": "Subacute bilateral motor, sensory-level, and autonomic dysfunction with an intramedullary spinal cord lesion supports transverse myelitis after excluding compression and evaluating inflammatory/infectious causes. Longitudinally extensive lesions require consideration of NMOSD and other etiologies."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Subacute bilateral motor, sensory-level, and autonomic dysfunction with an intramedullary spinal cord lesion supports transverse myelitis after excluding compression and evaluating inflammatory/infectious causes. Longitudinally extensive lesions require consideration of NMOSD and other etiologies.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Cauda equina is a nerve-root syndrome with saddle sensory changes/lower motor neuron findings, not an intramedullary cord lesion."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Peripheral polyneuropathy generally causes distal peripheral deficits without a discrete truncal sensory level."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Myasthenia causes fatigable motor weakness without sensory loss or bladder dysfunction."
+      }
+    }
   },
   {
     "id": "PANCE-0707",
@@ -235,15 +390,41 @@
     "clinicalPearl": "A normal radiograph does not exclude early osteonecrosis; MRI is the preferred early test.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Osteonecrosis of the femoral head",
-        "url": "https://orthoinfo.aaos.org/en/diseases--conditions/osteonecrosis-of-the-hip/"
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "publicationDate": "2019",
+        "title": "Management of Osteonecrosis of the Femoral Head: AAOS/ARCO Clinical Practice Guideline",
+        "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/external-quality-products/arco/arco-management-of-nontraumatic-osteonecrosis-ot-the-femoral-head.pdf"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2019 CPG remains the located AAOS/ARCO guidance; it explicitly recommends MRI for diagnosis and pre-collapse disease.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Academy of Orthopaedic Surgeons",
+      "claimAssessment": "MRI is the recommended sensitive imaging test for femoral-head osteonecrosis when radiographs are normal and clinical suspicion remains high, particularly with glucocorticoid exposure."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "MRI is the recommended sensitive imaging test for femoral-head osteonecrosis when radiographs are normal and clinical suspicion remains high, particularly with glucocorticoid exposure.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Early radiographs may be normal; repeating them after 24 hours will not detect early marrow changes reliably."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "DEXA measures bone mineral density and does not diagnose focal femoral-head osteonecrosis."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Lumbar CT does not image the femoral head and is not the appropriate study."
+      }
+    }
   },
   {
     "id": "PANCE-0708",
@@ -270,15 +451,41 @@
     "clinicalPearl": "Recurrent mucosal bleeding with normal platelet count suggests VWD; confirm with VWF antigen/activity and factor VIII testing.",
     "references": [
       {
-        "organization": "American Society of Hematology",
-        "title": "von Willebrand disease",
-        "url": "https://www.hematology.org/education/patients/anemia/ von-willebrand-disease"
+        "organization": "American Society of Hematology / ISTH / NHF / WFH",
+        "publicationDate": "2021",
+        "title": "ASH ISTH NHF WFH 2021 Guidelines on the Diagnosis of von Willebrand Disease",
+        "url": "https://ashpublications.org/bloodadvances/article/5/1/280/474888/ASH-ISTH-NHF-WFH-2021-guidelines-on-the-diagnosis"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2021 multi-society guideline located; no replacement identified in this check.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Society of Hematology / ISTH / NHF / WFH",
+      "claimAssessment": "Lifelong mucocutaneous bleeding with normal platelet count and usually normal PT supports VWD; aPTT can be mildly prolonged when factor VIII is reduced. Confirm with VWF antigen, platelet-dependent VWF activity, and factor VIII activity."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Lifelong mucocutaneous bleeding with normal platelet count and usually normal PT supports VWD; aPTT can be mildly prolonged when factor VIII is reduced. Confirm with VWF antigen, platelet-dependent VWF activity, and factor VIII activity.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Hemophilia A more typically causes deep tissue/joint bleeding and is less likely in a young woman with lifelong mucocutaneous bleeding."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "ITP requires thrombocytopenia, absent here."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Vitamin K deficiency generally prolongs PT first and does not explain lifelong mucocutaneous bleeding."
+      }
+    }
   },
   {
     "id": "PANCE-0709",
@@ -305,15 +512,41 @@
     "clinicalPearl": "High-risk invasive SCC, particularly on the lip, requires definitive treatment with margin assessment.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Cutaneous squamous cell carcinoma",
+        "organization": "American Academy of Dermatology",
+        "publicationDate": "2018",
+        "title": "Guidelines of Care for the Management of Cutaneous Squamous Cell Carcinoma",
         "url": "https://www.aad.org/member/clinical-quality/guidelines/scc"
       }
     ],
     "pediatric": false,
     "surgical": true,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2018 AAD guideline remains the located formal guideline; lip location and invasive features classify as high-risk, for which margin-controlled surgery is appropriate.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Academy of Dermatology",
+      "claimAssessment": "Invasive SCC on the lip is high risk. Definitive excision with histologic margin assessment is required; Mohs is often considered for high-risk anatomic sites/features."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Invasive SCC on the lip is high risk. Definitive excision with histologic margin assessment is required; Mohs is often considered for high-risk anatomic sites/features.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "B": {
+        "status": "reviewed",
+        "finding": "Antifungal therapy does not treat biopsy-proven invasive SCC."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Invasive SCC does not reliably regress and may metastasize."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Destructive cryotherapy without histologic margin assessment is inappropriate for invasive high-risk SCC."
+      }
+    }
   },
   {
     "id": "PANCE-0710",
@@ -340,15 +573,41 @@
     "clinicalPearl": "Persistent oro-buccal-lingual movements after chronic dopamine blockade suggest tardive dyskinesia; consider a VMAT2 inhibitor.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Tardive dyskinesia",
-        "url": "https://www.ninds.nih.gov/health-information/disorders/tardive-dyskinesia"
+        "organization": "American Psychiatric Association",
+        "publicationDate": "2020",
+        "title": "The American Psychiatric Association Practice Guideline for the Treatment of Patients With Schizophrenia (Third Edition)",
+        "url": "https://psychiatryonline.org/doi/book/10.1176/appi.books.9780890424841"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2020 APA guideline includes VMAT2 inhibitors for moderate-to-severe or disabling tardive dyskinesia; FDA-approved valbenazine/deutetrabenazine remain evidence-based options.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Psychiatric Association",
+      "claimAssessment": "For functionally significant tardive dyskinesia, a VMAT2 inhibitor such as valbenazine is evidence-based. Review ongoing dopamine receptor blocker exposure and psychiatric stability."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "For functionally significant tardive dyskinesia, a VMAT2 inhibitor such as valbenazine is evidence-based. Review ongoing dopamine receptor blocker exposure and psychiatric stability.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Benztropine and other anticholinergics may worsen tardive dyskinesia and are not first-line treatment."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Increasing antipsychotic dose may mask movements transiently but does not treat TD and can worsen exposure-related adverse effects."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Levodopa increases dopaminergic activity and is not a TD treatment."
+      }
+    }
   },
   {
     "id": "PANCE-0711",
@@ -376,6 +635,7 @@
     "references": [
       {
         "organization": "American Academy of Ophthalmology",
+        "publicationDate": "Current online disease review; accessed 2026-12-31",
         "title": "Uveitis",
         "url": "https://www.aao.org/education/disease-review/uveitis"
       }
@@ -383,7 +643,32 @@
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Current AAO educational review accessed on audit date; not a substitute for specialist assessment.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Academy of Ophthalmology",
+      "claimAssessment": "Anterior uveitis requires prompt ophthalmology evaluation. Topical corticosteroid and cycloplegic treatment is common after infectious keratitis has been excluded and under ophthalmologist direction."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Anterior uveitis requires prompt ophthalmology evaluation. Topical corticosteroid and cycloplegic treatment is common after infectious keratitis has been excluded and under ophthalmologist direction.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Topical anesthetics can cause corneal toxicity and are not safe for unsupervised home use."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "Antibiotics alone do not treat noninfectious anterior chamber inflammation."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Delay risks synechiae, elevated IOP, and vision complications."
+      }
+    }
   },
   {
     "id": "PANCE-0712",
@@ -411,14 +696,40 @@
     "references": [
       {
         "organization": "American College of Obstetricians and Gynecologists",
-        "title": "Gestational trophoblastic disease",
+        "publicationDate": "2021",
+        "title": "Gestational Trophoblastic Disease: ACOG Clinical Guidance",
         "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2021/03/gestational-trophoblastic-disease"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "ACOG clinical guidance published 2021; current replacement not identified in this check.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American College of Obstetricians and Gynecologists",
+      "claimAssessment": "Markedly elevated beta-hCG and diffuse cystic intrauterine tissue without embryo are characteristic of complete hydatidiform mole; diagnosis is confirmed by pathology and managed with evacuation and serial hCG follow-up."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Markedly elevated beta-hCG and diffuse cystic intrauterine tissue without embryo are characteristic of complete hydatidiform mole; diagnosis is confirmed by pathology and managed with evacuation and serial hCG follow-up.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Ectopic pregnancy is extrauterine and does not explain a diffuse intrauterine molar pattern."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "Missed abortion does not typically produce the markedly elevated hCG and classic cystic molar ultrasound appearance."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Placenta previa concerns placental implantation location and does not explain molar tissue."
+      }
+    }
   },
   {
     "id": "PANCE-0713",
@@ -445,15 +756,41 @@
     "clinicalPearl": "In pediatric DKA, start fluids first, assess potassium, then use IV insulin infusion without a bolus.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Pediatric diabetic ketoacidosis",
+        "organization": "International Society for Pediatric and Adolescent Diabetes",
+        "publicationDate": "2022",
+        "title": "ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic Ketoacidosis and Hyperglycemic Hyperosmolar State",
         "url": "https://www.ispad.org/page/ISPADGuidelines"
       }
     ],
     "pediatric": true,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "2022 ISPAD guideline remains the located pediatric DKA consensus; no newer replacement identified in this check.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "International Society for Pediatric and Adolescent Diabetes",
+      "claimAssessment": "After initial fluid therapy and potassium assessment, start continuous IV insulin (typically after the first hour of fluids); do not give an insulin bolus in pediatric DKA. Insulin must be delayed if potassium is dangerously low."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "After initial fluid therapy and potassium assessment, start continuous IV insulin (typically after the first hour of fluids); do not give an insulin bolus in pediatric DKA. Insulin must be delayed if potassium is dangerously low.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "B": {
+        "status": "reviewed",
+        "finding": "An IV insulin bolus before fluids is not recommended and can increase risk of rapid osmotic shifts."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Fluid resuscitation is essential and must not be withheld until glucose normalizes."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Routine bicarbonate is not recommended and may increase risk of hypokalemia/cerebral injury; reserve only for exceptional indications."
+      }
+    }
   },
   {
     "id": "PANCE-0714",
@@ -481,14 +818,40 @@
     "references": [
       {
         "organization": "American Academy of Pediatrics",
-        "title": "Pediatric growth faltering",
-        "url": "https://www.aap.org/en/patient-care/newborn-and-infant-nutrition/"
+        "publicationDate": "2025",
+        "title": "Clinical Practice Guideline for Diagnosis and Management of Faltering Weight",
+        "url": "https://publications.aap.org/pediatrics/article/157/4/e2025075764/206901/Clinical-Practice-Guideline-for-Diagnosis-and"
       }
     ],
     "pediatric": true,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "New 2025 AAP clinical practice guideline supersedes reliance on older general growth-faltering resources.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Academy of Pediatrics",
+      "claimAssessment": "2025 AAP guideline recommends thorough history, physical/developmental evaluation, family/social/medical history, and feeding/growth assessment; routine broad testing is not recommended without focal findings. The selected initial assessment is appropriate."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "2025 AAP guideline recommends thorough history, physical/developmental evaluation, family/social/medical history, and feeding/growth assessment; routine broad testing is not recommended without focal findings. The selected initial assessment is appropriate.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Immediate broad genetic testing is not first-line without syndromic features or focal clues."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Brain MRI is not indicated for isolated weight faltering with normal development and no neurologic signs."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Thyroid-only testing prematurely narrows the evaluation and misses common nutritional/feeding and social causes."
+      }
+    }
   },
   {
     "id": "PANCE-0715",
@@ -516,14 +879,40 @@
     "references": [
       {
         "organization": "Centers for Disease Control and Prevention",
-        "title": "Pediatric congenital heart disease—coarctation",
+        "publicationDate": "Current online clinical information; accessed 2026-12-31",
+        "title": "Coarctation of the Aorta",
         "url": "https://www.cdc.gov/heart-defects/about/coarctation-of-the-aorta.html"
       }
     ],
     "pediatric": true,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Current CDC clinical information accessed on audit date.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "Centers for Disease Control and Prevention",
+      "claimAssessment": "Coarctation causes upper-extremity hypertension with weak/delayed lower-extremity pulses and lower leg pressure; confirm with four-extremity pressures and echocardiography."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Coarctation causes upper-extremity hypertension with weak/delayed lower-extremity pulses and lower leg pressure; confirm with four-extremity pressures and echocardiography.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "PDA more often causes continuous murmur and bounding pulses, not the classic arm-leg pressure gradient."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "ASD typically causes fixed split S2 and right-sided volume overload."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Tetralogy typically causes cyanosis and right ventricular outflow obstruction, not isolated upper-body hypertension with radiofemoral delay."
+      }
+    }
   },
   {
     "id": "PANCE-0716",
@@ -550,15 +939,41 @@
     "clinicalPearl": "A positive IGRA requires exclusion of active TB before selecting a preventive latent-TB regimen.",
     "references": [
       {
-        "organization": "Centers for Disease Control and Prevention",
-        "title": "Latent tuberculosis infection",
-        "url": "https://www.cdc.gov/tb/hcp/treatment/latent-tuberculosis-infection.html"
+        "organization": "Centers for Disease Control and Prevention / National Tuberculosis Coalition of America",
+        "publicationDate": "2025-04-17",
+        "title": "Latent TB Infection Treatment Regimens Table",
+        "url": "https://www.cdc.gov/tb/hcp/education/latent-tb-infection-treatment-table.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "CDC page updated April 17, 2025; short-course rifamycin-based 3- or 4-month regimens preferred when interactions permit.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "Centers for Disease Control and Prevention / National Tuberculosis Coalition of America",
+      "claimAssessment": "After excluding active TB, offer an accepted LTBI regimen; select based on drug interactions, comorbidities, and pregnancy. Short-course rifamycin-based regimens are preferred for most eligible patients."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "After excluding active TB, offer an accepted LTBI regimen; select based on drug interactions, comorbidities, and pregnancy. Short-course rifamycin-based regimens are preferred for most eligible patients.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Azithromycin is not an LTBI regimen."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "Asymptomatic LTBI can progress to active TB; preventive treatment is indicated for appropriate patients."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Active TB multidrug therapy is not prescribed indiscriminately for latent infection."
+      }
+    }
   },
   {
     "id": "PANCE-0717",
@@ -567,7 +982,7 @@
     "clinicalTask": "health_maintenance",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with HIV has a CD4 count of 145 cells/mm³ and positive Toxoplasma IgG. Which prophylaxis is indicated to prevent Pneumocystis jirovecii pneumonia and toxoplasmosis?",
+    "stem": "A patient with HIV who has not yet started antiretroviral therapy has a CD4 count of 145 cells/mm³ and positive Toxoplasma IgG. Which medication is indicated now for primary prophylaxis against Pneumocystis jirovecii pneumonia?",
     "options": {
       "A": "Trimethoprim-sulfamethoxazole",
       "B": "Azithromycin alone",
@@ -575,7 +990,7 @@
       "D": "Acyclovir"
     },
     "correctAnswer": "A",
-    "rationale": "TMP-SMX is preferred prophylaxis for PCP at CD4 <200 and also protects against toxoplasmosis in seropositive patients when CD4 is <100; at 145, PCP prophylaxis is indicated, not toxoplasma-specific threshold.",
+    "rationale": "For a patient not yet on ART with CD4 <200 cells/mm³, NIH recommends PCP prophylaxis with TMP-SMX. Toxoplasma primary prophylaxis is generally indicated in seropositive patients when CD4 is <100 cells/mm³, not at 145.",
     "distractorRationales": {
       "A": "",
       "B": "Azithromycin is used for MAC prophylaxis in selected patients and does not prevent PCP or toxoplasmosis.",
@@ -585,15 +1000,41 @@
     "clinicalPearl": "At CD4 <200, provide PCP prophylaxis with TMP-SMX; toxoplasma prophylaxis is added at CD4 <100 when IgG positive.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "HIV opportunistic infection prophylaxis",
-        "url": "https://clinicalinfo.hiv.gov/en/guidelines/adult-and-adolescent-opportunistic-infection"
+        "organization": "U.S. Department of Health and Human Services / NIH",
+        "publicationDate": "Current online Adult and Adolescent Opportunistic Infection Guidelines; accessed 2026-12-31",
+        "title": "Pneumocystis Pneumonia: Adult and Adolescent OIs — Primary Prophylaxis",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Current NIH OI guideline page accessed on audit date. PCP prophylaxis threshold depends on ART status/viral load; Toxoplasma primary prophylaxis is indicated for seropositive patients at CD4 <100 cells/mm³.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "U.S. Department of Health and Human Services / NIH",
+      "claimAssessment": "Corrected the stem to specify the patient is not yet on ART and asks only for PCP prophylaxis. At CD4 145, TMP-SMX is indicated for PCP prevention. Positive Toxoplasma IgG does not make toxoplasma prophylaxis indicated at CD4 145; the usual threshold is <100."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Corrected the stem to specify the patient is not yet on ART and asks only for PCP prophylaxis. At CD4 145, TMP-SMX is indicated for PCP prevention. Positive Toxoplasma IgG does not make toxoplasma prophylaxis indicated at CD4 145; the usual threshold is <100.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "B": {
+        "status": "reviewed",
+        "finding": "Azithromycin alone is used for selected MAC prophylaxis circumstances and does not prevent PCP."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Fluconazole prevents selected fungal infections and does not prevent PCP."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Acyclovir prevents herpesvirus disease, not PCP."
+      }
+    }
   },
   {
     "id": "PANCE-0718",
@@ -604,7 +1045,7 @@
     "difficulty": "moderate",
     "stem": "A clinician has reasonable suspicion that a child is being physically abused. The caregiver denies abuse and requests that the clinician keep the concern confidential. What is the clinician's duty?",
     "options": {
-      "B": "Make a report to the appropriate child-protection authority according to state law; reasonable suspicion is sufficient",
+      "B": "Report promptly to the appropriate child-protection authority when the applicable jurisdiction's statutory reporting threshold is met; proof or caregiver permission is not required",
       "A": "Wait until abuse is proven beyond doubt",
       "C": "Ask the caregiver to authorize a report",
       "D": "Document privately but do not report unless the child confirms abuse"
@@ -613,22 +1054,48 @@
     "rationale": "Mandatory reporting laws generally require reporting reasonable suspicion; proof is not required and caregiver consent is not needed.",
     "distractorRationales": {
       "B": "",
-      "A": "Waiting for proof can expose the child to continued harm and violates reporting duties.",
+      "A": "Waiting for proof can delay protection and is not the reporting standard in most jurisdictions.",
       "C": "Caregiver authorization is not required for a legally mandated report.",
       "D": "Documentation alone does not satisfy mandatory reporting obligations."
     },
     "clinicalPearl": "Report reasonable suspicion of child abuse according to applicable state law; do not investigate independently or wait for proof.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Mandatory reporting of suspected child abuse",
+        "organization": "U.S. Department of Health and Human Services, Children's Bureau",
+        "publicationDate": "Current online state-by-state resource; accessed 2026-12-31",
+        "title": "Mandatory Reporting of Child Abuse and Neglect",
         "url": "https://www.childwelfare.gov/topics/safety-and-risk/mandated-reporting/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Current federal state-by-state reporting resource accessed on audit date; statutory thresholds and reporter duties vary by jurisdiction.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "U.S. Department of Health and Human Services, Children's Bureau",
+      "claimAssessment": "A clinician must follow the applicable jurisdiction's mandated-reporting law. The question should say report when the statutory threshold (commonly reasonable suspicion) is met; proof or caregiver authorization is not required."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Clarified that the clinician must follow the applicable jurisdiction's statutory threshold, which commonly uses reasonable suspicion; exact statutory language varies by state.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Waiting for proof can delay protection and is not the statutory reporting standard in most jurisdictions."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Caregiver permission is not required for a mandated report."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Documentation alone does not fulfill a mandatory reporting duty when the legal threshold is met."
+      }
+    }
   },
   {
     "id": "PANCE-0719",
@@ -655,15 +1122,41 @@
     "clinicalPearl": "Calculate NNT as 1 divided by absolute risk reduction, using proportions rather than percentages.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "title": "Number needed to treat",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK430867/"
+        "organization": "NCBI Bookshelf",
+        "publicationDate": "Current online clinical reference; accessed 2026-12-31",
+        "title": "Quantitative Synthesis—An Update: Number Needed to Treat",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK519365/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Current online clinical reference accessed on audit date; NNT calculation is a stable statistical definition.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "NCBI Bookshelf",
+      "claimAssessment": "ARR = 0.20−0.15 = 0.05; NNT = 1/0.05 = 20 over the stated one-year horizon."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "ARR = 0.20−0.15 = 0.05; NNT = 1/0.05 = 20 over the stated one-year horizon.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Five percentage points is the ARR, not the NNT."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "NNT 10 would require ARR 0.10."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "NNT 25 corresponds to ARR 0.04, not the 0.05 in this question."
+      }
+    }
   },
   {
     "id": "PANCE-0720",
@@ -691,13 +1184,39 @@
     "references": [
       {
         "organization": "American College of Obstetricians and Gynecologists",
-        "title": "Rh(D) alloimmunization prevention",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/10/prevention-of-rh-d-alloimmunization"
+        "publicationDate": "2017; guideline summary page updated 2026-09-01",
+        "title": "Prevention of Rh D Alloimmunization",
+        "url": "https://www.guidelinecentral.com/guideline/308447/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "ACOG 2017 recommendation remains posted; summary page updated September 2026. Offer anti-D at 28 weeks and within 72 hours postpartum if newborn is RhD-positive and mother is unsensitized.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American College of Obstetricians and Gynecologists",
+      "claimAssessment": "Unsensitized RhD-negative pregnant patients should receive routine RhIG at 28 weeks and postpartum within 72 hours if the infant is RhD-positive; additional sensitizing events require separate prophylaxis."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted evidence check",
+      "finding": "Unsensitized RhD-negative pregnant patients should receive routine RhIG at 28 weeks and postpartum within 72 hours if the infant is RhD-positive; additional sensitizing events require separate prophylaxis.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Waiting for fetal anemia is too late; prophylaxis prevents alloimmunization."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "RhIG is indicated for unsensitized RhD-negative patients, not Rh-positive patients."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Sensitization can affect the current pregnancy and future pregnancies; prophylaxis is not deferred."
+      }
+    }
   }
 ]
