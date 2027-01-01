@@ -99,3 +99,8 @@ The 2026 KDIGO AKI update is still a public-review draft; it is documented as a 
 - All 50 answer/rationale claims and cited sources received targeted checks.
 - No answer-key changes were needed in this pass.
 - Independent clinician review has not been performed.
+
+
+## Post-audit correction — PANCE-0007 (2027-01-01)
+
+A focused recheck against the final **GOLD 2027** report identified stale antibiotic wording in the original rationale and distractor A. The prior two-of-four cardinal-symptom rule was replaced: GOLD 2027 indicates antibiotics when sputum is purulent, when a prior positive sputum bacterial culture is documented, or when invasive/noninvasive mechanical ventilation is required. The vignette's purulent sputum therefore supports antibiotics. The correct answer remains unchanged. The rationale, distractor A, clinical pearl, and item-level evidence metadata were corrected in `batch-001.json`. The report's earlier summary of this item should be read with this correction.
