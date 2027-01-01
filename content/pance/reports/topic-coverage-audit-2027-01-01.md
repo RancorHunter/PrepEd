@@ -1,3 +1,35 @@
+## Addendum — Batch 033 mapping (2027-01-01)
+
+Batch 033 (PANCE-0661–PANCE-0680) is mapped by primary tested clinical objective. All 20 records have a valid `topicInventoryId` and exactly one matching reverse association in the topic inventory.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0661 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0662 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0663, PANCE-0664 | 2 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0665, PANCE-0666 | 2 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0667 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0668, PANCE-0669 | 2 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0670 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0671 | 1 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0672 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0673 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0674 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0675 | 1 |
+| PANCE-DERMA-003 — Vesiculobullous and severe drug reactions | PANCE-0676 | 1 |
+| PANCE-EENT-004 — Oropharyngeal, laryngeal, and salivary disorders | PANCE-0677 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0678 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0679 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0680 | 1 |
+
+This batch covers Hodgkin lymphoma, hemophilia A factor identification, aplastic anemia, warm autoimmune hemolysis, Sjögren syndrome, Takayasu arteritis, unstable ectopic pregnancy, PPROM, postpartum endometritis, pyloric stenosis, juvenile idiopathic arthritis and uveitis screening, idiopathic intracranial hypertension, pulmonary hypertension confirmation, selective non-antibiotic management of uncomplicated diverticulitis, distal renal tubular acidosis, SJS/TEN emergency management, pediatric epiglottitis airway safety, severe alcohol withdrawal, decision-making capacity, and acute mesenteric ischemia recognition. Repeated hematologic, reproductive, and inflammatory clusters are retained because the questions test distinct diagnoses, complications, or management decisions.
+
+PANCE-0665 (Sjögren syndrome) and PANCE-0666 (Takayasu arteritis) are assigned to the nearest systemic inflammatory/rheumatologic cluster. PANCE-0672 (idiopathic intracranial hypertension) is assigned to the intracranial-emergency cluster. These are primary traceability assignments, not evidence that each condition is fully represented by its broader cluster.
+
+Across Batches 033–062, **600 of 1,260 questions** now have explicit primary taxonomy assignments; **660 remain**. Primary mapping does not establish adequate condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the coverage target; repeated subjects remain acceptable when clinical scenarios and tested objectives differ.
+
+---
+
 ## Addendum — Batch 034 mapping (2027-01-01)
 
 Batch 034 (PANCE-0681–PANCE-0700) is mapped by primary tested clinical objective. All 20 questions now have a primary `topicInventoryId` and exactly one matching reverse association.
