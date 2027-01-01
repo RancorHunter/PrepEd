@@ -177,31 +177,32 @@
   {
     "id": "PANCE-1126",
     "domain": "Endocrine",
-    "subcategory": "Pheochromocytoma—preoperative alpha blockade",
+    "subcategory": "Acromegaly—pituitary macroadenoma with visual field compromise",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with pheochromocytoma is scheduled for adrenalectomy. Which preoperative medication sequence is appropriate?",
+    "stem": "A 44-year-old has progressive acral enlargement, elevated IGF-1, failure of growth hormone suppression after oral glucose, and a pituitary macroadenoma compressing the optic chiasm with bitemporal field loss. What is the preferred initial treatment?",
     "options": {
-      "A": "Begin alpha blockade, then add beta blockade only if needed",
-      "B": "Begin beta blockade alone",
-      "C": "Avoid blockade until surgery",
-      "D": "Use a thiazide alone"
+      "A": "Transsphenoidal resection of the pituitary adenoma",
+      "B": "Observation with repeat MRI in 2 years",
+      "C": "Radiotherapy as the immediate first-line treatment",
+      "D": "Bilateral adrenalectomy"
     },
     "correctAnswer": "A",
-    "rationale": "Alpha blockade controls catecholamine-mediated vasoconstriction. Add beta blockade for tachycardia only after adequate alpha blockade.",
+    "rationale": "Transsphenoidal surgery is generally first-line treatment for a resectable GH-secreting pituitary adenoma, particularly with optic chiasm compression and visual field deficits. Persistent biochemical disease after surgery can be treated with medical therapy such as a somatostatin receptor ligand.",
     "distractorRationales": {
-      "B": "Beta blockade before adequate alpha blockade leaves alpha-mediated vasoconstriction unopposed and can precipitate severe hypertension or catecholamine crisis.",
-      "C": "Proceeding to adrenalectomy without preoperative adrenergic preparation increases the risk of dangerous intraoperative hemodynamic instability.",
-      "D": "A thiazide may treat selected hypertension but does not block catecholamine-mediated alpha-adrenergic vasoconstriction."
+      "A": "",
+      "B": "Observation is inappropriate when a pituitary macroadenoma is compressing the optic chiasm and causing visual field loss; delay risks permanent visual impairment.",
+      "C": "Radiotherapy has a delayed effect and is generally reserved for selected persistent or refractory disease when surgery and medical therapy are insufficient or unsuitable.",
+      "D": "Bilateral adrenalectomy does not treat a GH-secreting pituitary adenoma and would not relieve optic chiasm compression."
     },
-    "clinicalPearl": "Never initiate beta blockade before alpha blockade in pheochromocytoma.",
+    "clinicalPearl": "Acromegaly with a resectable pituitary adenoma and visual field compromise requires prompt pituitary-center and neurosurgical evaluation; surgery is usually the initial treatment.",
     "references": [
       {
-        "organization": "Japan Endocrine Society",
-        "publicationDate": "2025 (published 2026)",
-        "title": "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/"
+        "organization": "Pituitary Society / International Acromegaly Consensus Group",
+        "publicationDate": "2025",
+        "title": "Consensus on Acromegaly Therapeutic Outcomes: An Update",
+        "url": "https://www.nature.com/articles/s41574-025-01148-2"
       }
     ],
     "pediatric": false,
