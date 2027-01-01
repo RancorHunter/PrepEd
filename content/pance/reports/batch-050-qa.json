@@ -44,8 +44,29 @@
     "pharmaceutical_therapeutics": 3,
     "health_maintenance": 3
   },
-  "evidenceStatus": "Source currency and item-level evidence verification remain pending deferred full-bank audit.",
-  "duplicateStatus": "Semantic duplicate screening deferred to full-bank audit.",
+  "evidenceStatus": "Targeted source-currentness and claim-level verification completed for 19 questions; PANCE-1015 clinical claim checked but formal ACOG Practice Bulletin No. 193 reaffirmation/replacement status remains open.",
+  "duplicateStatus": "Targeted within-batch semantic review completed; no obvious duplicates identified. Cross-bank duplicate screening remains incomplete.",
   "clinicalReviewStatus": "not independently clinician-reviewed",
-  "notes": "Structural authoring QA only; this report does not certify source currency or clinical review."
+  "notes": "Structural authoring QA only; this report does not certify source currency or clinical review.",
+  "authoringStatus": "audited_with_one_source_status_open",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": false,
+    "questionsAudited": 20,
+    "fullyClosed": 19,
+    "openItems": [
+      "PANCE-1015: confirm current ACOG Practice Bulletin No. 193 reaffirmation/replacement status"
+    ],
+    "olderSourcesDisclosed": [
+      "IDSA 2015 native vertebral osteomyelitis guideline",
+      "IDSA/SHEA 2017 fulminant CDI recommendation",
+      "AAP/AAO 2018 ROP screening statement",
+      "ACOG Practice Bulletin No. 193 (2018)"
+    ],
+    "undatedSourcesDisclosed": [
+      "NIDDK short bowel syndrome online resource",
+      "NINDS Lambert-Eaton online resource",
+      "NIDDK diabetes insipidus online resource"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  }
 }
