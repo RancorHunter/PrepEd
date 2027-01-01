@@ -347,3 +347,30 @@ Batch 050 (PANCE-1001–PANCE-1020) has been mapped by primary tested clinical o
 This batch adds short-bowel malabsorption, autoimmune pancreatitis and postoperative ileus; neuromuscular diagnosis and acute deterioration management; stone composition and nephrogenic diabetes insipidus; microbiologic diagnosis and fulminant infection treatment; sickle-cell and thrombotic microangiopathy emergencies; reproductive medication/contraception and ectopic-pregnancy management; occupational and inherited pulmonary disease; rheumatic-fever recurrence prevention; septic-joint intervention; and neonatal retinal screening. Repeated pulmonary, neurologic, and hematologic subjects remain because the questions test distinct tasks.
 
 Across Batches 050–062, **260 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,000 questions remain to be mapped. This is not a declaration of adequate topic or 164-heading coverage; condition-level and clinical-task coverage still require separate review.
+
+
+## Addendum — Batch 049 mapping (2027-01-01)
+
+Batch 049 (PANCE-0981–PANCE-1000) has been mapped by the primary clinical objective in each item. All 20 records have valid `topicInventoryId` values and matching reverse associations in the topic inventory.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0981, PANCE-0982 | 2 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0983 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0984, PANCE-0985, PANCE-0986 | 3 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0987, PANCE-0988 | 2 |
+| PANCE-GENIT-004 — Bladder, penile, and urethral disorders | PANCE-0989 | 1 |
+| PANCE-GENIT-005 — Male reproductive infections and sexual health | PANCE-0990 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0991, PANCE-0992 | 2 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0993 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0994 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0995 | 1 |
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0996 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0997 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0998 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0999 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-1000 | 1 |
+
+This batch includes adult congenital and prosthetic-valve disease, peripheral vasospasm, occupational lung disease, hereditary and analgesic-associated renal disease, male genitourinary emergencies and STI treatment, benign bone neoplasms, infected urinary obstruction, bite prophylaxis, myeloproliferative and leukemic disorders, psychiatric diagnoses, and obstetric emergencies/early pregnancy evaluation. Osteoid osteoma and osteochondroma are assigned to the closest musculoskeletal cluster because the current taxonomy has no dedicated bone-neoplasm cluster; this is a taxonomy-granularity gap, not evidence that those conditions are fully represented. Fournier gangrene is likewise assigned to the closest male genitourinary cluster and should be explicitly represented in the condition-level traceability review.
+
+Across Batches 049–062, **280 of 1,260 questions** now have explicit primary taxonomy assignments. The other 980 questions remain to be mapped. These primary associations do not establish adequate coverage of every condition, clinical task, or the 164 illustrative headings.
