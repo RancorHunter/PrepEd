@@ -294,3 +294,6 @@ All 20 records had their generic placeholder citations replaced with named sourc
 | Unique pre-2020 URLs | 113 |
 
 The outstanding metadata-unverified and pre-2020 records remain to be adjudicated individually. A current web page without an explicit publication date is recorded as a current online resource with the access date, not treated as a newly published guideline.
+
+
+**Counting caveat:** The 274 figure is the number of reference records whose `publicationDate` field remains blank after replacing generic citations and adding access-date metadata to current online resources. It is a metadata-completeness measure, not a count of all references whose currentness has been verified. Every reference with a populated date still needs individual status adjudication and question-claim matching unless explicitly documented in the targeted verification sections. The full currentness/claim audit remains incomplete.
