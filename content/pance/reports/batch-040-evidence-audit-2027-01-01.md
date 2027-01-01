@@ -23,3 +23,9 @@
 ## Limitations
 
 This is an item-level source and duplicate correction, not full-bank source adjudication or independent clinician review.
+
+
+## Batch-wide distractor-map normalization
+
+- Removed blank keyed-answer placeholder entries from all remaining affected questions in Batch 040: PANCE-0801, PANCE-0802, PANCE-0803, PANCE-0804, PANCE-0805, PANCE-0806, PANCE-0807, PANCE-0808, PANCE-0809, PANCE-0810, PANCE-0811, PANCE-0812, PANCE-0813, PANCE-0815, PANCE-0816, PANCE-0817, PANCE-0818, PANCE-0819, PANCE-0820.
+- Each of the 20 items now has exactly three nonempty distractor explanations mapped only to incorrect options.
