@@ -434,32 +434,31 @@
   {
     "id": "PANCE-1153",
     "domain": "Neurologic",
-    "subcategory": "Myasthenia gravis—initial antibody test",
-    "clinicalTask": "diagnostic_studies",
+    "subcategory": "Botulism—descending flaccid paralysis and autonomic findings",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "Fluctuating ptosis and diplopia worsen late in the day and improve with rest; pupils and sensation are normal. Initial serologic test?",
+    "stem": "A 46-year-old develops diplopia, dysarthria, dysphagia, dry mouth, and progressive symmetric descending weakness 24 hours after eating home-canned vegetables. Sensation is intact and pupils are sluggish. Which diagnosis is most likely?",
     "options": {
-      "A": "Acetylcholine receptor binding antibody",
-      "B": "Anti-MuSK in every patient first",
-      "C": "Anti-aquaporin-4",
-      "D": "Anti-GQ1b"
+      "A": "Guillain-Barré syndrome",
+      "B": "Myasthenia gravis",
+      "C": "Botulism",
+      "D": "Lambert-Eaton myasthenic syndrome"
     },
-    "correctAnswer": "A",
-    "rationale": "AChR antibodies are the usual initial serologic test for myasthenia gravis; MuSK testing is useful when AChR antibodies are negative or in selected phenotypes.",
+    "correctAnswer": "C",
+    "rationale": "Foodborne botulism results from ingestion of preformed botulinum neurotoxin and causes cranial nerve palsies followed by descending flaccid paralysis and autonomic dysfunction with preserved sensation.",
     "distractorRationales": {
-      "A": "",
-      "B": "MuSK testing is useful in AChR-negative disease but is not usually the initial assay.",
-      "C": "Aquaporin-4 supports neuromyelitis optica, not neuromuscular-junction weakness.",
-      "D": "Anti-GQ1b is associated with Miller Fisher syndrome."
+      "A": "Guillain-Barré syndrome usually causes ascending weakness with areflexia and often follows infection; the cranial-first descending pattern and food exposure favor botulism.",
+      "B": "Myasthenia gravis causes fatigable weakness but typically spares pupils and autonomic function and does not cause a foodborne descending paralysis syndrome.",
+      "C": "",
+      "D": "Lambert-Eaton syndrome is usually associated with malignancy or autoimmunity and causes proximal weakness with facilitation after exercise rather than acute foodborne cranial neuropathies."
     },
-    "clinicalPearl": "Fatigable ocular or bulbar weakness with preserved pupils and sensation is characteristic of myasthenia gravis.",
+    "clinicalPearl": "Suspected foodborne botulism requires immediate public-health notification, antitoxin consultation, respiratory monitoring, and supportive care; do not wait for confirmatory testing.",
     "references": [
       {
-        "organization": "Myasthenia Gravis Foundation of America",
-        "publicationDate": "2024",
-        "title": "Diagnosis of Myasthenia Gravis",
-        "url": "https://myasthenia.org/What-is-MG/Diagnosis"
+        "organization": "CDC",
+        "title": "Clinical Guidelines for Diagnosis and Treatment of Botulism",
+        "url": "https://www.cdc.gov/botulism/hcp/clinical-guidance/index.html"
       }
     ],
     "pediatric": false,
