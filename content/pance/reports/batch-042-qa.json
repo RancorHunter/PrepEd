@@ -20,10 +20,13 @@
     "threeIndividualizedDistractorRationalesPerQuestion": true,
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true,
-    "sequentialIds": true
+    "sequentialIds": true,
+    "sourceCurrentnessVerified": true,
+    "claimLevelVerification": true,
+    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified"
   },
-  "status": "structural_checks_passed_source_currentness_and_semantic_duplicate_audit_deferred",
-  "authoringStatus": "draft",
+  "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
+  "authoringStatus": "audited",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
     "PANCE-0850"
@@ -109,5 +112,38 @@
       "id": "PANCE-0860",
       "topic": "Postpartum DVT during breastfeeding"
     }
+  ],
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2019 EULAR APS",
+      "2020 ACOG severe preeclampsia",
+      "2018 ACOG accreta",
+      "2017 Merck postpartum endometritis? current online topic",
+      "2012 AAP pediatric OSA reaffirmed 2023",
+      "2019 ASH ITP",
+      "2022 WSES mesenteric ischemia",
+      "2018 ASH pregnancy VTE"
+    ],
+    "undatedSourcesDisclosed": [
+      "NHLBI aplastic anemia",
+      "ASH AIHA patient page",
+      "Merck bacterial tracheitis",
+      "CDC GBS/RMSF/ARF pages",
+      "AAO angle closure",
+      "NIDDK/online pages"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "corrections": [
+    "0846 clarified magnesium toxicity antidote and stop infusion",
+    "0847 confirmed placenta left in situ at planned cesarean hysterectomy",
+    "0850 retained attended polysomnography; explicitly excludes pediatric HSAT",
+    "0853 clarified fever ≥36 hours after IVIG completion",
+    "0854 observation for skin-only bleeding irrespective of platelet count alone",
+    "0856 updated to validated pregnancy-adapted diagnostic pathways",
+    "0858 clarified fasciotomy without waiting for pulselessness",
+    "0860 clarified LMWH and warfarin compatibility with breastfeeding; avoid DOACs due limited safety data"
   ]
 }
