@@ -97,7 +97,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Source-currentness and claim-level evidence audit — 2026-12-31
 
-- Regenerated reference inventory from all 59 current batch files: 1,200 questions, 1,251 reference records, 986 unique URLs, zero missing URLs.
-- 466 reference records across 387 unique URLs still lack verified publication/currentness metadata; 134 records across 108 unique URLs predate 2020 and need individual adjudication.
+- Regenerated reference inventory from all 59 current batch files: 1,200 questions, 1,254 reference records, 987 unique URLs, zero missing URLs.
+- 466 reference records across 387 unique URLs still lack verified publication/currentness metadata; 135 records across 108 unique URLs predate 2020 and need individual adjudication.
 - Targeted question-level verification and source corrections are documented in `content/pance/reports/source-claim-verification-progress-2026-12-31.md`; the audit remains **partial**, not complete.
 - Do not treat the question bank as source-current or release-ready until every remaining reference and clinical claim has been checked.
