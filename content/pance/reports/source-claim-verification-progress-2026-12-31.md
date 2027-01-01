@@ -297,3 +297,56 @@ The outstanding metadata-unverified and pre-2020 records remain to be adjudicate
 
 
 **Counting caveat:** The 274 figure is the number of reference records whose `publicationDate` field remains blank after replacing generic citations and adding access-date metadata to current online resources. It is a metadata-completeness measure, not a count of all references whose currentness has been verified. Every reference with a populated date still needs individual status adjudication and question-claim matching unless explicitly documented in the targeted verification sections. The full currentness/claim audit remains incomplete.
+
+
+## Complete targeted audit: batch 034 (PANCE-0681–PANCE-0700)
+
+**Date:** 2026-12-31  
+**Scope:** source-currentness adjudication, keyed-answer and rationale verification, and each of the three distractor explanations. The full question files now carry structured review notes. These are AI-assisted evidence checks, not independent human clinician sign-off.
+
+| ID | Source-currentness adjudication and answer/rationale finding | Distractor review |
+|---|---|---|
+| 0681 | 2025 ACC concise guidance supplements the broader 2023 ACC consensus. Amyloid phenotype supported; echo/ECG clues suggest but do not definitively subtype or establish amyloidosis. | HCM, constriction, and dilated cardiomyopathy explanations checked against distinguishing physiology. |
+| 0682 | ATS 2019 OHS guideline is the cited practice guideline; no later ATS replacement located. ABG awake PaCO₂ ≥45 mm Hg confirms daytime hypercapnia. | Oximetry, CXR, and D-dimer explanations checked; none establishes awake hypercapnia. |
+| 0683 | AASLD 2021 ascites/SBP guidance located. PMN 420 exceeds ≥250 threshold; culture first if immediately obtainable, but do not delay empiric IV antibiotics. Albumin eligibility is risk-dependent. | Culture delay, rifaximin monotherapy, and routine laparotomy explanations checked. |
+| 0684 | NIDDK current online DI reference accessed. Post-pituitary surgery hypernatremia, dilute urine, and desmopressin response support central DI. | SIADH, primary polydipsia, and nephrogenic DI explanations checked. |
+| 0685 | Replaced broad KDIGO AKI citation with a focused NCBI Bookshelf drug-induced AIN review; KDIGO AKI is not a dedicated AIN guideline. PPI exposure, AKI, sterile pyuria, and WBC casts support AIN even without the classic triad. | ATN, prerenal azotemia, and obstruction explanations checked. |
+| 0686 | Added 2025 status epilepticus treatment guideline. At six minutes, convulsive status is present; IV lorazepam is first emergent medication, followed promptly by longer-acting antiseizure loading. | Levetiracetam and phenytoin are subsequent urgent-control agents; oral valproate is unsuitable during active convulsions. |
+| 0687 | Replaced generic AAOS link with AAOS adult traumatic-extremity CPG published 2025-11-18. Clinical signs warrant immediate surgical assessment; confirmed syndrome requires emergent fasciotomy. | Excessive elevation/observation, tight splint, and waiting for pulselessness explanations checked. |
+| 0688 | Added 2023 ACR/EULAR classification criteria in addition to 2019 EULAR management recommendations. Persistent antibodies are confirmed at least 12 weeks apart; DVT supplies the clinical thrombotic event. | ANA, ferritin, and direct antiglobulin test explanations checked. |
+| 0689 | Current DermNet dermatopathology reference accessed. Clinical morphology plus subepidermal blister and linear IgG/C3 support bullous pemphigoid; linear staining alone is not entirely specific. | Pemphigus, dermatitis herpetiformis, and bullous impetigo distinctions checked. |
+| 0690 | Current NCBI Bookshelf NMS clinical review accessed. Stop offending antipsychotic and provide aggressive supportive care; adjunct drugs are specialist-directed in severe cases. | Continuing antipsychotic, dopamine agonist without stopping culprit, and naloxone explanations checked. |
+| 0691 | Replaced prior AAO source with 2025 Primary Angle-Closure Disease Preferred Practice Pattern. Acute crisis requires immediate IOP reduction, urgent ophthalmology, and definitive relief of pupillary block. | Refraction, antibiotic monotherapy, and observation explanations checked. |
+| 0692 | Replaced older ACOG reference with the 2025 RCOG shoulder-dystocia guideline. McRoberts and suprapubic pressure are initial external maneuvers; fundal pressure is prohibited. | Fundal pressure, excessive traction, and vacuum extraction explanations checked. |
+| 0693 | Current NCBI Bookshelf Meckel diverticulum review accessed. Painless lower-GI bleeding in a young child is compatible with ectopic gastric mucosa in Meckel diverticulum. | Anal fissure, intussusception, and ulcerative colitis distinctions checked. |
+| 0694 | AAP 2016 DDH clinical report remains the cited report; no later replacement was confirmed in this pass. Ultrasound is preferred at six weeks; positive Ortolani also warrants prompt orthopedic referral. | Pelvic radiograph at this age, CT, and lumbar MRI explanations checked. |
+| 0695 | Current AAOS OrthoInfo resource accessed; it is educational guidance, not a formal CPG. Age, gradual limp, referred knee pain, and restricted hip motion support Perthes disease. | SCFE, septic arthritis, and transient synovitis distinctions checked. |
+| 0696 | Current NIDDK IgA vasculitis resource accessed. Purpura, abdominal pain, arthralgia, and hematuria after URI support IgA vasculitis; renal surveillance is important. | ITP, meningococcemia, and Kawasaki disease distinctions checked. |
+| 0697 | CDC RMSF clinical-care page updated 2026-11-18. Doxycycline is first-line for all ages and must not be delayed for serology. | Waiting for serology, amoxicillin, and corticosteroid-only treatment rejected. |
+| 0698 | SHEA/IDSA 2021 focused update located. Fidaxomicin is conditionally preferred for initial adult CDI; oral vancomycin is acceptable when fidaxomicin is unavailable/unsuitable. | IV vancomycin, loperamide alone, and metronidazole/antimotility explanations checked. |
+| 0699 | Current AMA Code of Medical Ethics chapter accessed. A capacitated adult may refuse treatment; clinician should assess understanding/voluntariness, discuss alternatives, and document. | Family override, implied consent despite explicit refusal, and equating disagreement with incapacity rejected. |
+| 0700 | Current NCBI diagnostic-test reference accessed. Specificity is the proportion of disease-negative people who test negative. | Sensitivity, positive predictive value, and whole-population interpretation distinguished correctly. |
+
+### Batch 034 audit outcome
+
+- 20/20 answer keys checked.
+- 20/20 correct-answer rationales checked.
+- 60/60 distractor explanations individually reviewed.
+- 20/20 references assigned named sources and a currentness adjudication note.
+- No answer-key changes were required in this batch.
+- One important source distinction was corrected: APS antibody persistence is supported by the 2023 ACR/EULAR classification criteria, not by the 2019 EULAR management guideline.
+- One source-scope correction was made: KDIGO AKI guidance is not a dedicated AIN guideline, so the question now cites a focused drug-induced AIN clinical review.
+
+### Regenerated inventory after batch 034
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1,262 |
+| Unique URLs | 993 |
+| Missing URLs | 0 |
+| Blank publication-date metadata | 254 records / 234 unique URLs |
+| Pre-2020 references | 145 records / 116 unique URLs |
+| Questions with a recorded complete targeted audit in this pass | 20 |
+
+The blank-date count is a metadata-completeness measure, not the total number of references whose currentness remains unverified. The 20 batch-034 questions have full recorded targeted review. The remainder of the bank still needs the same source-by-source and claim-by-claim work.
