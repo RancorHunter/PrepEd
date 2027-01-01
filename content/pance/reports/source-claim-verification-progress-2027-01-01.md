@@ -181,3 +181,13 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Qualified **PANCE-0599**'s EULAR 2017 source as older and anchored current practical management to the 2023 AAFP evidence review.
 - Rebalanced answer positions to A5/B5/C5/D5 with distractor explanations remapped to the option text. IDs and keyed clinical content preserved.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding. Full-bank source inventory has not been regenerated; no aggregate completion count is claimed.
+
+
+## Batch 030 final reconciliation — 2027-01-01
+
+- Finalized PANCE-0601–PANCE-0620 after rechecking all 20 stems, keyed claims, rationales, pearls, references, and distractor mappings.
+- **PANCE-0607:** aligned the answer with the WHO 2025 first-response postpartum hemorrhage bundle: uterine massage, IV oxytocin, tranexamic acid, IV fluids/resuscitation, examination, and escalation.
+- **PANCE-0614:** made clear that synpharyngitic hematuria supports a leading clinical diagnosis of IgA nephropathy, but definitive diagnosis requires kidney biopsy; KDIGO 2025 advises considering biopsy in adults with possible IgAN and proteinuria ≥0.5 g/day.
+- Removed blank keyed-answer entries from distractorRationales across all 20 questions; each now has exactly three mappings to non-keyed options.
+- Preserved IDs and A5/B5/C5/D5 answer distribution. Final independent validation performed after fetching the saved files.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding. Full-bank source inventory has not been regenerated.
