@@ -240,13 +240,14 @@
         "D": "Long-term oxygen for every exacerbation"
       },
       "correctAnswer": "C",
-      "rationale": "The increased dyspnea, sputum volume, and sputum purulence meet the GOLD 2027 antibiotic criterion: at least two of the four cardinal symptoms (increased dyspnea, fever, sputum volume, sputum purulence), with increased purulence among them. Short-acting bronchodilators are initial therapy, and a short systemic corticosteroid course is recommended for moderate/severe exacerbations.",
+      "rationale": "GOLD 2027 recommends short-acting bronchodilators as initial therapy and a 5-day systemic corticosteroid course for appropriate moderate/severe exacerbations. Antibiotics are indicated when sputum is purulent, when a prior positive sputum bacterial culture is documented, or when invasive/noninvasive mechanical ventilation is required. This patient's sputum is purulent, so antibiotics are indicated; the former two-of-four cardinal-symptom rule is not the current GOLD 2027 wording.",
       "distractorRationales": {
-        "A": "Antibiotics are indicated here because the patient has at least two cardinal symptoms and increased sputum purulence. Purulence by itself is not the full symptom-count rule in the GOLD 2027 report; prior positive sputum culture during a previous exacerbation or need for mechanical ventilation are separate indications.",
+        "A": "Antibiotics are indicated here because sputum is purulent. GOLD 2027 also lists a prior positive sputum bacterial culture or need for mechanical ventilation as indications; it does not require the older two-of-four symptom-count rule when sputum is purulent.",
         "B": "ICS alone does not provide acute bronchodilation or adequately treat an exacerbation; short-acting bronchodilators and systemic steroids are commonly indicated.",
-        "D": "Long-term oxygen is reserved for qualifying chronic hypoxemia and is not automatically prescribed for every exacerbation."
+        "D": "Long-term oxygen is reserved for qualifying chronic hypoxemia and is not automatically prescribed for every exacerbation.",
+        "C": "ICS alone does not provide the short-acting bronchodilation needed for an acute exacerbation; short-acting bronchodilators are initial therapy, with a short systemic corticosteroid course for appropriate moderate/severe exacerbations."
       },
-      "clinicalPearl": "Use short-acting bronchodilators first; consider a 5-day systemic steroid course and antibiotics when GOLD criteria are met.",
+      "clinicalPearl": "Use short-acting bronchodilators initially; give a 5-day systemic steroid course for appropriate moderate/severe exacerbations and antibiotics when sputum is purulent, prior sputum culture is positive, or mechanical ventilation is required.",
       "references": [
         {
           "organization": "GOLD",
@@ -258,7 +259,32 @@
       "pediatric": false,
       "surgical": false,
       "authoringStatus": "evidence_based_verified",
-      "clinicalReviewStatus": "not_independently_reviewed"
+      "clinicalReviewStatus": "not_independently_reviewed",
+      "sourceCurrentnessAdjudication": {
+        "checkedOn": "2027-01-01",
+        "issuingOrganization": "Global Initiative for Chronic Obstructive Lung Disease",
+        "status": "GOLD 2027 final report reviewed; the prior rationale used superseded symptom-count wording.",
+        "claimAssessment": "The GOLD 2027 report recommends antibiotics for purulent sputum, prior positive sputum bacterial culture, or invasive/noninvasive mechanical ventilation. It recommends short-acting inhaled bronchodilators initially and a 5-day systemic corticosteroid course. The stem's purulent sputum supports antibiotics; no symptom-count threshold is needed."
+      },
+      "answerAndRationaleVerification": {
+        "status": "targeted source and claim-level recheck completed",
+        "correctAnswerConfirmed": true,
+        "finding": "The combined treatment answer remains correct. Rationale corrected to the GOLD 2027 antibiotic indications and steroid duration."
+      },
+      "distractorClaimVerification": {
+        "A": {
+          "status": "corrected and verified",
+          "finding": "GOLD 2027 lists purulent sputum as an antibiotic indication; the prior two-of-four cardinal-symptom wording was not current."
+        },
+        "B": {
+          "status": "reviewed",
+          "finding": "ICS alone is not acute bronchodilator treatment and does not replace initial short-acting bronchodilators or indicated systemic corticosteroids."
+        },
+        "D": {
+          "status": "reviewed",
+          "finding": "Long-term oxygen is reserved for qualifying chronic hypoxemia and is not automatically prescribed for every exacerbation."
+        }
+      }
     },
     {
       "id": "PANCE-0008",
