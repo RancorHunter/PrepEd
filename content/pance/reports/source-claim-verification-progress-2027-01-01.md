@@ -209,3 +209,11 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Corrected PANCE-0654 so its stem explicitly includes ADAMTS13 activity 48%, matching the rationale. Added the ISTH TTP diagnostic guideline and clarified that negative Shiga testing plus non-severely deficient ADAMTS13 supports considering HUS/aHUS only after secondary causes are assessed; it does not prove aHUS.
 - Refined PANCE-0655 to emphasize serial, context-dependent DIC assessment and the 2025 ISTH framework.
 - Set all 20 authoring statuses to evidence_based_verified. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain separate outstanding tasks.
+
+
+## Batch 033 final reconciliation — 2027-01-01
+
+- Reconciled PANCE-0661–PANCE-0680 after checking all keyed claims, rationales, pearls, references, and distractor explanations.
+- Updated PANCE-0671 to the 2026 ACR JIA guideline summary; high-risk children with JIA-associated chronic anterior uveitis warrant ophthalmic screening every three months. Screening risk depends on subtype and clinical factors, not ANA positivity alone.
+- Updated PANCE-0674 to 2026 ACG/ASCRS diverticulitis guidance and specified the clinical criteria supporting outpatient non-antibiotic care.
+- Normalized all distractor maps to exactly three nonempty explanations mapped only to non-keyed options. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
