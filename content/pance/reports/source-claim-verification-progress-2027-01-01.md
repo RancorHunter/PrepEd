@@ -233,3 +233,13 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Added the 2024 ESVS AAA guideline for annual surveillance of a 4.0–4.9 cm male AAA and the 2025 ASH/ISTH/NBDF/WFH monitoring report for the 2021 VWD guideline.
 - Clarified PANCE-0720 eligibility for routine antenatal RhIg: unsensitized RhD-negative patient with an RhD-positive or unknown partner; added the 2026 SMFM/ACOG guidance that routine cfDNA fetal RhD screening is not recommended when RhIg is readily available.
 - Removed keyed-answer placeholders from all distractor maps; all 20 authoring statuses are evidence_based_verified. Independent clinician review remains outstanding.
+
+
+## Batch 036 final reconciliation — 2027-01-01
+
+- Reconciled PANCE-0721–PANCE-0740 after checking all keyed claims, rationales, clinical pearls, references, and distractor explanations.
+- Updated PANCE-0727 to the 2025 Association of British Neurologists autoimmune MG guideline; added emergency management detail on serial FVC, early ICU assessment, and timely crisis treatment.
+- Updated PANCE-0733 from the 2024 to the 2026 multisociety HCM guideline. Specified a first-degree relative with HCM-related sudden death at age 42 and recent unexplained exertional syncope; clarified ICD shared decision-making and removed blanket sports restriction language.
+- Updated PANCE-0737 with the first joint AAD-HSF hidradenitis suppurativa guideline (October 2026).
+- Corrected PANCE-0735 distractor mapping so each explanation matches its actual option. Removed keyed-answer placeholders from every distractor map; each item now has exactly three nonempty non-keyed rationales.
+- All 20 authoring statuses are evidence_based_verified. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain separate tasks.
