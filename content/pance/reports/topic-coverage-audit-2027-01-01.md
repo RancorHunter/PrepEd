@@ -574,3 +574,34 @@ The batch includes marrow failure and immune hemolysis; obstetric antiphospholip
 PANCE-0853 (IVIG-resistant Kawasaki disease) is assigned to the nearest inflammatory/rheumatologic cluster because the taxonomy has no dedicated systemic vasculitis/Kawasaki concept. PANCE-0855 is assigned to valvular/inflammatory heart disease because the tested prevention decision concerns recurrence in a patient with residual rheumatic valvular disease. These are primary traceability choices, not proof of complete topic coverage.
 
 Across Batches 042–062, **420 of 1,260 questions** now have explicit primary taxonomy assignments; **840 remain**. This first-pass mapping does not establish adequate condition-level coverage or coverage of all 164 illustrative headings. The original outlined topics remain the target, and repeated subjects are acceptable where distinct clinical scenarios or tasks are tested.
+
+
+## Addendum — Batch 041 mapping (2027-01-01)
+
+Batch 041 (PANCE-0821–PANCE-0840) is mapped by each question's primary tested clinical objective. All 20 records have valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0821 | 1 |
+| PANCE-INFEC-001 — Sepsis, bacteremia, and systemic infection | PANCE-0822 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0823 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0824 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0825 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0826 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0827, PANCE-0836 | 2 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0828, PANCE-0829, PANCE-0830 | 3 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0831 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0832 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0833 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0834 | 1 |
+| PANCE-PSYCH-004 — Neurodevelopmental, disruptive, and behavioral disorders | PANCE-0835 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0837 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0838 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0839 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0840 | 1 |
+
+This batch covers acute promyelocytic leukemia molecular diagnosis; febrile neutropenia, ITP bleeding, and HIT management; GCA vision-threatening disease and initial RA DMARD selection; lupus nephritis biopsy; heterotopic pregnancy, severe preeclampsia, postpartum hemorrhage, and PPROM; pyloric stenosis and developmental dysplasia imaging; Kawasaki treatment, developmental language delay, and poststreptococcal glomerulonephritis; RMSF and orbital cellulitis; child-abuse reporting and informed consent. Repeated hematologic and obstetric clusters reflect distinct diagnoses and decisions, not duplicate subject matter.
+
+PANCE-0833 (developmental dysplasia of the hip imaging) is placed in the nearest musculoskeletal injury/structural cluster; the taxonomy lacks a dedicated pediatric congenital musculoskeletal disorders category. GCA and Kawasaki are similarly represented by nearest inflammatory disease clusters, not exact dedicated topic matches. These are taxonomy-granularity gaps.
+
+Across Batches 041–062, **440 of 1,260 questions** now have explicit primary taxonomy assignments; **820 remain**. This mapping is not proof of adequate condition-level coverage or of all 164 illustrative headings. The original topic outline remains the coverage target; repeated subjects remain appropriate when clinical scenarios or tested objectives differ.
