@@ -21,10 +21,12 @@
     "answerKeysBalanced": true,
     "threeIndividualizedDistractorRationalesEach": true,
     "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true
+    "httpsReferencesPresent": true,
+    "sourceCurrentnessAndClaimLevelReview": true,
+    "distractorRationaleAlignment": true
   },
-  "evidenceStatus": "Source currency and item-level verification pending deferred full-bank audit.",
-  "clinicalReviewStatus": "Not independently clinician-reviewed.",
+  "evidenceStatus": "Targeted source-currentness and claim-level verification completed for all 20 questions.",
+  "clinicalReviewStatus": "AI-assisted audit only; not independently clinician-reviewed.",
   "topics": [
     {
       "id": "PANCE-1101",
@@ -112,6 +114,36 @@
       "id": "PANCE-1103",
       "issue": "Correct-answer and distractor-rationale labels were misaligned.",
       "resolution": "Corrected the answer to B (factor VIII inhibitor), reordered options to align with the intended clinical explanation, and supplied individualized rationales for A, C, and D. Stable question ID retained."
+    },
+    {
+      "id": "PANCE-1101",
+      "issue": "Distractor rationale mapping misaligned.",
+      "resolution": "Rewrote explanations to match options."
+    },
+    {
+      "id": "PANCE-1106",
+      "issue": "Distractor rationale mapping misaligned.",
+      "resolution": "Rewrote explanations to match options."
+    },
+    {
+      "id": "PANCE-1107",
+      "issue": "Distractor rationale mapping misaligned.",
+      "resolution": "Rewrote explanations to match options."
+    },
+    {
+      "id": "PANCE-1108",
+      "issue": "Distractor rationale mapping misaligned.",
+      "resolution": "Rewrote explanations to match options."
+    },
+    {
+      "id": "PANCE-1110–1115",
+      "issue": "Multiple distractor rationale mappings misaligned.",
+      "resolution": "Rewrote explanations to match each option."
+    },
+    {
+      "id": "PANCE-1117–1120",
+      "issue": "Multiple distractor rationale mappings misaligned.",
+      "resolution": "Rewrote explanations to match each option."
     }
   ],
   "semanticDuplicateReplacements": [
@@ -122,5 +154,16 @@
     "B": 5,
     "C": 5,
     "D": 5
+  },
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "fullyClosed": 20,
+    "openItems": [],
+    "olderSourceQualifications": [
+      "PANCE-1107 ACOG PAS consensus 2018; formal reaffirmation status not confirmed",
+      "PANCE-1114 MG consensus 2020 update"
+    ],
+    "independentClinicalReview": "not performed"
   }
 }
