@@ -60,7 +60,7 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 
 ## Remaining work
 
-1. Complete source-by-source currentness and claim-level verification for the remaining 515 questions.
+1. Complete source-by-source currentness and claim-level verification for the remaining 477 questions.
 2. Resolve every older/undated source qualification across already audited questions, replacing sources only when an authoritative current replacement exists.
 3. Regenerate the source inventory and per-batch QA after each audit wave; keep counts derived from actual batch JSON files.
 4. Continue checking answer keys, all distractor explanations, clinical pearls, and question claims against cited sources.
