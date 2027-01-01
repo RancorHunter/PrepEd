@@ -463,3 +463,31 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Non-Hodgkin lymphoma—tissue diagnosis and classification | Written | PANCE-0940 |
 
 Batch 046 deliberately prioritizes previously uncredited gap candidates. Structural QA passed. Source currency and semantic duplicate screening remain part of the deferred full-bank audit; independent clinician review has not been performed.
+
+
+## Written in Exam 4 Batch 047
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Asbestos-related pleural disease | Written | PANCE-0941 |
+| Tension pneumothorax—immediate intervention | Written | PANCE-0942 |
+| Chronic beryllium disease—occupational granulomatous lung disease | Written | PANCE-0943 |
+| Plaque psoriasis—limited disease treatment | Written | PANCE-0944 |
+| Vitiligo—clinical recognition | Written | PANCE-0945 |
+| Alopecia areata—nonscarring hair loss | Written | PANCE-0946 |
+| Lichen planus—classic morphology | Written | PANCE-0947 |
+| Cutaneous small-vessel vasculitis—systemic assessment | Written | PANCE-0948 |
+| Basal cell carcinoma—high-risk facial lesion | Written | PANCE-0949 |
+| Anorexia nervosa—medical instability | Written | PANCE-0950 |
+| Bulimia nervosa—first-line psychotherapy | Written | PANCE-0951 |
+| Schizoaffective disorder—diagnostic distinction | Written | PANCE-0952 |
+| Somatic symptom disorder—diagnostic features | Written | PANCE-0953 |
+| Adenomyosis—clinical presentation | Written | PANCE-0954 |
+| Endometrial cancer—postmenopausal bleeding | Written | PANCE-0955 |
+| Menopausal hormone therapy—breast cancer history | Written | PANCE-0956 |
+| Advance directives—surrogate decision-making | Written | PANCE-0957 |
+| Medical error disclosure—patient safety | Written | PANCE-0958 |
+| Transitions of care—medication reconciliation | Written | PANCE-0959 |
+| Palliative care—opioid treatment of refractory dyspnea | Written | PANCE-0960 |
+
+Batch 047 prioritizes previously uncredited pulmonary, dermatologic, psychiatric, reproductive, and professional-practice topics. Structural QA passed. Source currency and semantic duplicate screening remain deferred; independent clinician review has not been performed.
