@@ -2,43 +2,45 @@
 
 **Audit date:** 2026-12-31  
 **Scope:** PANCE-0721–PANCE-0740  
-**Status:** Partial; targeted evidence checks and corrections recorded. This is not independent clinician review.
+**Status:** Targeted source and claim checks completed for all 20 questions. This is not independent clinician review.
 
-## Corrections made
+## Outstanding checks completed and corrections
 
-- **PANCE-0721 — sudden sensorineural hearing loss:** Softened the keyed action to audiometry plus shared decision-making about offering corticosteroids. AAO-HNSF says audiometry should be obtained as soon as possible (within 14 days); initial corticosteroids are an option within 2 weeks, not a mandatory treatment. Updated the citation to the official published 2019 guideline.
-- **PANCE-0734 — acute rheumatic fever:** Added an elevated antistreptolysin-O titer to document preceding group A streptococcal infection, which is ordinarily required alongside Jones manifestations. Updated the citation to CDC guidance updated August 6, 2025.
-- **PANCE-0735 — pediatric OSA:** Corrected a substantive age/population error. The 15-year-old patient is younger than 18; AASM does not recommend home sleep apnea testing in children. The keyed answer is now attended overnight polysomnography. Updated rationale and distractor A.
-- **PANCE-0736 — primary hyperparathyroidism:** Replaced the older 2016 source with the 2022 Fifth International Workshop guideline and added repeat albumin-adjusted hypercalcemia/PTH measurements on two occasions at least 2 weeks apart, as required by the diagnostic definition.
+- **PANCE-0722 — cholesteatoma:** Verified the NCBI Bookshelf / StatPearls chapter *Middle Ear Cholesteatoma*, last updated August 9, 2024. The source describes persistent/recurrent often foul-smelling otorrhea, hearing loss, and a white/pearly mass in a tympanic-membrane retraction pocket. The reference title and date were corrected.
+- **PANCE-0724 — acute pancreatitis:** Replaced the ambiguous AGA citation with the 2024 ACG *Management of Acute Pancreatitis* guideline. The question and distractor rationales now specify moderately aggressive, reassessment-guided isotonic crystalloid (prefer lactated Ringer solution), early feeding as tolerated, no routine prophylactic antibiotics, and no routine ERCP without cholangitis or persistent obstruction.
+- **PANCE-0725 — Barrett esophagus with low-grade dysplasia:** Replaced the generic AGA guidance page with the June 2024 AGA clinical practice guideline on endoscopic eradication therapy. The rationale now correctly describes EET as a conditional suggestion over surveillance with low-certainty evidence; surveillance remains a reasonable shared-decision alternative for selected patients. It distinguishes resection of visible lesions from ablation of flat dysplasia.
+- **PANCE-0731 — polycythemia vera:** Corrected an under-specified diagnostic vignette by adding persistent hemoglobin 19.0 g/dL and hematocrit 57% in a man. The rationale now explains WHO/ICC-aligned criteria and the exception permitting marrow omission with sustained absolute erythrocytosis above the higher threshold plus JAK2 mutation and low EPO. NCCN listing, 2025 Alberta Health Services guideline, and 2022 ICC criteria were cross-checked. The accessible NCCN page did not expose a version date, which is documented rather than guessed.
+- **PANCE-0732 — acute chest syndrome:** Added the 2020 ASH transfusion-support guideline alongside the 2014 NHLBI report. The rationale now stratifies transfusion: simple or exchange transfusion may be used in moderate ACS; ASH suggests red-cell exchange over simple transfusion in severe ACS and consideration for rapid progression or failure of simple transfusion.
 
-## Targeted source and claim checks completed
+## Batch-wide targeted checks
 
-| Question | Source/status checked | Claim-level finding |
+The previously recorded checks for PANCE-0721, 0723, 0726–0730, and 0733–0740 remain in place. With the five outstanding checks completed, all 20 questions in Batch 036 have a recorded source/claim assessment, answer/rationale check, and non-key distractor assessment.
+
+| Question | Source(s) checked | Finding |
 |---|---|---|
-| PANCE-0721 | AAO-HNSF 2019 published guideline | Audiometry within 14 days; corticosteroids may be offered within 2 weeks after shared decision-making. |
-| PANCE-0723 | AAFP 2017 clinical review | Drainage plus antibiotics covering streptococci and oral anaerobes is supported for this presentation with trismus and muffled voice. The source is an older secondary review, not a formal guideline. |
-| PANCE-0726 | ASGE 2021 guideline | ERCP is preferred over percutaneous drainage; ASGE suggests ERCP within 48 hours. Severe obstructive cholangitis requires urgent drainage. |
-| PANCE-0727 | MGFA current emergency resource; 2016 international consensus | Impending crisis with bulbar dysfunction/orthopnea or falling FVC warrants ICU-level monitoring; do not wait for hypercapnia; IVIG or plasma exchange are crisis therapies. |
-| PANCE-0728 | NINDS current online clinical information | NPH is associated with gait, bladder-control, and cognitive problems; the triad supports the diagnosis. |
-| PANCE-0729 | IPNA 2022 recommendations | Typical childhood nephrotic syndrome phenotype supports minimal change disease as the most likely cause; clinical presentation is not histologic confirmation. |
-| PANCE-0730 | KDIGO 2020 conference report | ECG changes with hyperkalemia call for IV calcium before shifting/removal therapies. |
-| PANCE-0732 | NHLBI 2014 Expert Panel Report | Core ACS measures are supported, but the source is old; follow-up against newer ASH transfusion guidance remains open. |
-| PANCE-0733 | 2024 multisociety HCM guideline | Arrhythmic syncope and family history are SCD risk markers; specialist risk assessment and shared ICD decision-making are appropriate. |
-| PANCE-0734 | CDC guidance updated 2025-08-06 | Revised Jones criteria and evidence of preceding GAS infection; stem corrected to include elevated ASO. |
-| PANCE-0735 | AASM 2017 position paper | HSAT is not recommended for OSA diagnosis in patients younger than 18; answer corrected to attended PSG. |
-| PANCE-0736 | Fifth International Workshop 2022 guideline | Hypercalcemic PHPT requires elevated adjusted calcium with elevated/inappropriately normal PTH on two occasions at least 2 weeks apart; stem corrected. |
-| PANCE-0737 | AAD current online information | Clinical morphology supports HS; source is educational information, not a formal treatment guideline. |
-| PANCE-0738 | NIMH current online information | CBT/ERP is effective psychotherapy for OCD; SSRI pharmacotherapy is an established option. |
-| PANCE-0739 | AANS current online guidance | Red flags require immediate assessment; compressive CES is generally treated with urgent/emergent decompression. |
-| PANCE-0740 | AMA Code of Medical Ethics, Opinion 2.1.1 | Consent requires assessing understanding and disclosing diagnosis, intervention, burdens, risks, benefits, and alternatives. Teach-back is a practical method, not a specifically mandated AMA step. |
+| 0721 | AAO-HNSF 2019 | Audiometry within 14 days; initial corticosteroids are an option within 2 weeks after shared decision-making. |
+| 0722 | NCBI Bookshelf / StatPearls 2024 | Retraction pocket, pearly keratin debris, chronic otorrhea, and hearing loss support cholesteatoma. |
+| 0723 | AAFP 2017 | Drainage plus antibiotics covering streptococci and oral anaerobes is supported for trismus/muffled voice; secondary review, not formal guideline. |
+| 0724 | ACG 2024 | Moderately aggressive reassessed fluids, early feeding, no prophylactic antibiotics, ERCP only for selected biliary complications. |
+| 0725 | AGA 2024 | EET suggested over surveillance for confirmed LGD, conditional/low certainty; shared decision-making retained. |
+| 0726 | ASGE 2021 | ERCP is preferred for biliary drainage; severe cholangitis requires urgent source control. |
+| 0727 | MGFA current resource; international consensus | Impending crisis requires ICU respiratory monitoring and timely airway support; do not wait for hypercapnia. |
+| 0728 | NINDS current online information | Gait, urinary, and cognitive features support normal-pressure hydrocephalus. |
+| 0729 | IPNA 2022 | Typical childhood nephrotic syndrome phenotype supports minimal change disease as likely cause, not histologic proof. |
+| 0730 | KDIGO 2020 | ECG changes with hyperkalemia call for IV calcium before shifting/removal therapies. |
+| 0731 | NCCN listing; Alberta Health Services 2025; ICC 2022 | Revised high-threshold erythrocytosis vignette plus JAK2 and low EPO supports PV; NCCN version date remains unavailable in the accessible listing. |
+| 0732 | NHLBI 2014; ASH 2020 | ACS bundle supported; transfusion now stratified by severity using ASH recommendations. |
+| 0733 | 2024 multisociety HCM guideline | Arrhythmic syncope and family history support specialist sudden-death risk assessment and shared ICD decision-making. |
+| 0734 | CDC 2025 | Jones criteria and evidence of preceding GAS infection; ASO evidence added. |
+| 0735 | AASM 2017 | HSAT not recommended for OSA diagnosis under age 18; answer corrected to attended PSG. |
+| 0736 | Fifth International Workshop 2022 | Repeat adjusted hypercalcemia with elevated/inappropriately normal PTH on two occasions at least 2 weeks apart. |
+| 0737 | AAD current online information | Morphology supports hidradenitis suppurativa; source is educational, not a formal treatment guideline. |
+| 0738 | NIMH current online information | CBT/ERP and SSRI treatment claims supported for OCD. |
+| 0739 | AANS current online guidance | Red flags require urgent assessment; compressive cauda equina syndrome requires urgent/emergent decompression. |
+| 0740 | AMA Code of Medical Ethics, Opinion 2.1.1 | Consent requires assessment of understanding and disclosure of diagnosis, intervention, burdens, risks, benefits, and alternatives. |
 
-## Open items — do not mark this batch fully verified
+## Limitations
 
-- **PANCE-0722:** NCBI Bookshelf cholesteatoma source publication/update metadata and currentness not yet confirmed.
-- **PANCE-0724:** AGA pancreatitis source version/currentness and exact fluid/feeding claims still require direct verification.
-- **PANCE-0725:** AGA Barrett low-grade dysplasia guideline version and currentness still require direct verification.
-- **PANCE-0731:** NCCN polycythemia vera guideline version/currentness and exact claim mapping still require confirmation.
-- **PANCE-0732:** Compare the 2014 NHLBI report with newer ASH guidance for transfusion details before closing currentness.
-- For the questions checked above, the exact keyed claim and listed distractor claims were assessed against the identified source(s). These targeted checks do not replace a complete audit of every reference record in the bank.
-
-**Conclusion:** Batch 036 is partially audited, not fully source-verified. Four clinical/source defects were corrected. Independent clinician review has not been performed.
+- The checks are targeted source/claim verification, not independent clinician review.
+- The NCCN online PV page's exact version date was not exposed; this is explicitly unresolved rather than inferred.
+- The full-bank source-currentness inventory remains in progress. Missing publication dates are not treated as proof that sources are outdated.
