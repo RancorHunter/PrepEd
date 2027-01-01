@@ -113,3 +113,15 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Added `batch-024-evidence-audit-2027-01-01.md` and reconciled `batch-024-qa.json`.
 - The machine-readable full-bank inventory has not yet been regenerated after Batches 020–024. Do not treat 891/1,200 or the provisional arithmetic of 991/1,200 as an authoritative count until inventory regeneration from current batch records and QA registers.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
+
+## Continued evidence verification — Batch 025
+
+- **Batch 025 (PANCE-0501–PANCE-0520):** reviewed all 20 current questions for source fit/currentness, keyed answer, rationale, clinical pearl, and all 60 distractor explanations. Confirmed sequential unique IDs, four options per item, exactly three nonempty distractor explanations mapped only to incorrect options, and balanced answer distribution A5/B5/C5/D5.
+- Corrected **PANCE-0501** adult/pediatric population metadata (the 24-year-old vignette is an adult).
+- Updated **PANCE-0502** to the 2026 joint AAD–Hidradenitis Suppurativa Foundation guideline.
+- Updated **PANCE-0512** to the 2023 EBJIS SANJO guideline and calibrated the rationale: clinical findings cannot independently confirm or exclude septic arthritis; aspirate promptly, obtain cultures before antibiotics when stable, and do not delay treatment in sepsis.
+- Corrected **PANCE-0517** because the original vignette did not explicitly demonstrate the DSM-5-TR minimum of nine acute-stress-disorder symptoms; the revised stem now enumerates at least nine qualifying symptoms.
+- Older but still-current recommendations are explicitly qualified rather than silently treated as recently updated: USPSTF ECG screening (2018) and AAP AOM diagnostic guideline (2013). No replacement final recommendation was identified for these claims in this batch review.
+- Added `batch-025-evidence-audit-2027-01-01.md` and reconciled `batch-025-qa.json`.
+- The machine-readable full-bank inventory has not been regenerated after Batches 020–025. Do not infer an authoritative full-bank audited-question total from the earlier 891 count or provisional arithmetic.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
