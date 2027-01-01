@@ -636,3 +636,30 @@ Clinical objectives include culture-negative prosthetic-valve endocarditis evalu
 Taxonomy granularity notes: serotonin syndrome is mapped to the nearest altered-mental-status/neurologic emergency cluster because there is no dedicated medication-induced toxidrome cluster. Neonatal hypoglycemia is assigned to the closest acute glycemic/endocrine cluster, though the taxonomy lacks a neonatal metabolic disorders category. These are imperfect nearest-fit assignments, not claims that the cluster names precisely describe each condition.
 
 Across Batches 040–062, **460 of 1,260 questions** now have explicit primary taxonomy assignments; **800 remain**. Mapping does not prove adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated topics remain acceptable when tested scenarios or objectives differ.
+
+
+## Addendum — Batch 039 mapping (2027-01-01)
+
+Batch 039 (PANCE-0781–PANCE-0800) is mapped by primary tested clinical objective. All 20 records have valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0781, PANCE-0782, PANCE-0783 | 3 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0784 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0785 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0786 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0787, PANCE-0788 | 2 |
+| PANCE-REPRO-005 — Breast disorders and reproductive neoplasms | PANCE-0789 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0790, PANCE-0791 | 2 |
+| PANCE-EENT-004 — Oropharyngeal, laryngeal, and salivary disorders | PANCE-0792 | 1 |
+| PANCE-EENT-006 — Head and neck neoplasms and congenital disorders | PANCE-0793 | 1 |
+| PANCE-DERMA-001 — Acneiform, follicular, and inflammatory eruptions | PANCE-0794 | 1 |
+| PANCE-DERMA-006 — Hair, nail, pigment, vascular, and wound disorders | PANCE-0795 | 1 |
+| PANCE-PSYCH-004 — Neurodevelopmental, disruptive, and behavioral disorders | PANCE-0796, PANCE-0797 | 2 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0798 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0799 | 1 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0800 | 1 |
+
+The batch covers myeloid/lymphoid malignancy recognition and management, red-cell membrane disease, inflammatory axial and muscle disease, endometriosis/fibroid/postmenopausal bleeding care, vestibular syndromes, pediatric deep-neck infection and airway priority, laryngeal neoplasm evaluation, inflammatory facial dermatosis, pressure injury staging, neurodevelopmental assessment, infant hip evaluation, adolescent confidential STI care, and acute limb ischemia. Tumor lysis syndrome is assigned to hematologic malignancy because the scenario is a treatment complication of lymphoma; its renal/electrolyte consequences are clinically important but not the primary tested objective.
+
+Across Batches 039–062, **480 of 1,260 questions** now have explicit primary taxonomy assignments; **780 remain**. Mapping does not establish adequate condition-level coverage or complete coverage of all 164 illustrative headings. Repeated subjects remain acceptable where questions test different clinical decisions.
