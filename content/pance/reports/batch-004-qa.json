@@ -1,6 +1,6 @@
 {
   "batch": 4,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-004.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0091",
     "PANCE-0110"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIAL_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 0,
+    "pendingEvidenceVerification": 20,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -66,14 +66,34 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
-    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "PASS against PANCE-0001–PANCE-0090"
+    "questionContentAndAll60DistractorExplanationsInspected": true,
+    "correctAnswerAndRationaleInspectedForAll20": true,
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0091",
+      "PANCE-0092",
+      "PANCE-0095",
+      "PANCE-0096",
+      "PANCE-0097",
+      "PANCE-0098",
+      "PANCE-0100",
+      "PANCE-0101",
+      "PANCE-0102",
+      "PANCE-0103",
+      "PANCE-0104",
+      "PANCE-0106",
+      "PANCE-0107",
+      "PANCE-0108",
+      "PANCE-0109"
+    ],
+    "remainingSourceChecks": [
+      "PANCE-0093",
+      "PANCE-0094",
+      "PANCE-0099",
+      "PANCE-0105",
+      "PANCE-0110"
+    ],
+    "sourceCurrencyReviewedForAll20": false,
+    "note": "All question text, keyed answers, rationales, and distractor explanations were inspected. Official issuing-body currentness/claim checks were completed for 15 listed items only. NICE CG113 was reviewed in 2026 and update is needed; its currently published recommendations remain active pending replacement."
   },
   "semanticDuplicateScreen": {
     "method": "Pairwise comparison of clinical setting, tested decision or diagnosis, task, answer logic, and distractor structure against all 90 prior items and within Batch 004.",
@@ -487,6 +507,66 @@
     {
       "id": "PANCE-0110",
       "note": "Corrected the error-disclosure reference to AMA Code of Medical Ethics Opinion 8.6, Promoting Patient Safety."
+    },
+    {
+      "id": "PANCE-0091",
+      "note": "2024 ACC/AHA PAD guideline remains current; resting ABI is the recommended initial physiologic test for suspected PAD."
+    },
+    {
+      "id": "PANCE-0092",
+      "note": "2020 ACC/AHA valvular guideline remains the current final guideline as of 2026-12-31; AHA schedule lists the next valvular guideline for Q2 2027. Echocardiography is needed to quantify severity."
+    },
+    {
+      "id": "PANCE-0095",
+      "note": "AAO-HNSF 2020 epistaxis guideline supports firm sustained compression of the lower third of the nose for at least five minutes as first-line active-bleed management."
+    },
+    {
+      "id": "PANCE-0096",
+      "note": "ACG 2022 GERD guideline recommends endoscopy as initial evaluation when dysphagia or other alarm symptoms are present; the keyed answer remains supported."
+    },
+    {
+      "id": "PANCE-0097",
+      "note": "AASLD 2024 portal hypertension/varices guidance supports vasoactive therapy and antibiotic prophylaxis during resuscitation and endoscopy within approximately 12 hours after stabilization, with ligation for esophageal varices."
+    },
+    {
+      "id": "PANCE-0098",
+      "note": "EAU 2025 Urological Infections guideline is current and states prostatic massage should be avoided in acute bacterial prostatitis because it may provoke bacteremia."
+    },
+    {
+      "id": "PANCE-0100",
+      "note": "IDSA/SHEA official site continues to list the 2021 focused adult CDI update; it conditionally prefers fidaxomicin for an initial episode while retaining oral vancomycin as an acceptable alternative."
+    },
+    {
+      "id": "PANCE-0101",
+      "note": "USPSTF 2023 latent TB screening final recommendation remains current and supports screening asymptomatic adults at increased risk, including persons born in or formerly resident in high-prevalence countries."
+    },
+    {
+      "id": "PANCE-0102",
+      "note": "ACR official guideline page continues to list the 2021 RA treatment guideline as the current final RA guideline; it supports methotrexate monotherapy for DMARD-naive moderate/high disease activity."
+    },
+    {
+      "id": "PANCE-0103",
+      "note": "CHOP's 2025 status epilepticus pathway supports benzodiazepines as first-line emergent therapy for ongoing convulsive status epilepticus."
+    },
+    {
+      "id": "PANCE-0104",
+      "note": "NICE CG113 was reviewed in September 2026 and an update is needed. No replacement guideline is published as of 2026-12-31; the currently published criteria remain active. Updated metadata to avoid implying that the 2011 guideline was recently reaffirmed."
+    },
+    {
+      "id": "PANCE-0106",
+      "note": "Added the KDIGO 2024 chapter-updates PDF. Chapter 7 retains postinfectious GN as immune-complex-mediated disease after a latent interval; complement activation and low C3 are characteristic."
+    },
+    {
+      "id": "PANCE-0107",
+      "note": "KDIGO 2026 anemia guideline directly supports initiating iron in CKD G5HD when ferritin ≤500 ng/mL and TSAT ≤30%, and prefers IV over oral iron when starting therapy."
+    },
+    {
+      "id": "PANCE-0108",
+      "note": "RCOG issued the updated Green-top Guideline 27a on 2026-06-30, replacing the 2018 edition. The question's placenta previa safety claims remain aligned with the new guidance."
+    },
+    {
+      "id": "PANCE-0109",
+      "note": "RCOG 2024 Green-top Guideline 69 supports thiamine supplementation for admitted patients with hyperemesis/prolonged poor intake, particularly before dextrose or parenteral nutrition."
     }
   ]
 }
