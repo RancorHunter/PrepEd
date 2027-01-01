@@ -151,3 +151,18 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Structural review: 20 sequential unique IDs, four options per item, one valid keyed answer, three nonempty distractor rationales mapped only to incorrect options, and balanced key distribution A5/B5/C5/D5. Independent clinician review remains outstanding.
 - Added `batch-027-evidence-audit-2027-01-01.md` and reconciled `batch-027-qa.json`. The full-bank inventory has not been regenerated after recent batches; no aggregate completion count is claimed.
 - Full-bank semantic duplicate adjudication and independent clinician review remain outstanding.
+
+
+## Continued evidence verification — Batch 028
+
+- **Batch 028 (PANCE-0561–PANCE-0580):** reviewed all 20 keyed answers, rationales, clinical pearls, references, source-currentness, and 60 distractor explanations.
+- Corrected **PANCE-0564**: removed an empty distractor rationale incorrectly attached to the keyed answer, replaced the unsupported APA guideline citation with the VA/DoD 2023 bipolar guideline, and qualified the rationale to recommend validated screening when clinical interaction raises suspicion rather than implying universal population screening.
+- Clarified **PANCE-0565** to specify recurrent unexpected panic attacks, not merely recurrent sudden episodes.
+- Updated **PANCE-0566** to the Association of British Neurologists 2025 myasthenia gravis guideline.
+- Updated **PANCE-0567** to the 2024 McDonald criteria published in 2025; the rationale now incorporates the optic nerve as a fifth CNS location and selected biomarkers, and explicitly states that history alone does not establish MS.
+- Retained the AASM 2017 adult OSA diagnostic-testing guideline for **PANCE-0573** as the current adult diagnostic guideline identified in this review; its date is explicitly qualified.
+- Confirmed the 2026 multisociety acute PE guideline for **PANCE-0574**.
+- Updated **PANCE-0576** to include the 2026 HIPAA Privacy Final Rule and exact dates: effective January 19, 2027; compliance required by July 19, 2027. The rationale distinguishes the rule's effective date from its compliance date and does not apply revised deadlines prematurely.
+- Replaced physician-specific AMA guidance in **PANCE-0577** with the AAPA Guidelines for Ethical Conduct for the PA Profession, including the PA's duty to identify and assist impaired colleagues.
+- Answer keys and IDs preserved. Final structural validation and answer-position balancing recorded after the final content corrections.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding; full-bank source inventory has not been regenerated after recent batches. No aggregate completion count is claimed.
