@@ -17,7 +17,7 @@
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
-    "pediatric": 0,
+    "pediatric": 1,
     "surgical": 0,
     "byDomain": {
       "Cardiovascular": 2,
@@ -62,7 +62,8 @@
     "answerKeysValid": true,
     "distractorKeysMatchWrongOptions": true,
     "all60DistractorExplanationsSpecific": true,
-    "all20HaveReferences": true
+    "all20HaveReferences": true,
+    "populationAndPediatricFlagsConsistent": true
   },
   "evidenceChecks": {
     "correctAnswerCheckedForAll20": true,
@@ -133,10 +134,10 @@
       "foundational_scientific_concepts": 11,
       "professional_practice": 8
     },
-    "exam1CumulativePediatric": 21,
+    "exam1CumulativePediatric": 22,
     "exam1RemainingPediatricRange": [
-      15,
-      24
+      14,
+      23
     ],
     "exam1CumulativeSurgical": 20,
     "exam1RemainingSurgicalRange": [
@@ -369,7 +370,9 @@
           "title": "Eating Disorders: Recognition and Treatment (NG69)",
           "url": "https://www.nice.org.uk/guidance/ng69"
         }
-      ]
+      ],
+      "population": "Pediatric",
+      "classificationCorrection": "Corrected from Adult/pediatric=false to Pediatric/pediatric=true because the stem describes a 17-year-old."
     },
     {
       "id": "PANCE-0206",
@@ -467,6 +470,10 @@
     {
       "id": "PANCE-0205",
       "note": "Recorded NICE NG69's 2024 surveillance decision not to update the guideline and 2025 minor link changes; recommendations remain current."
+    },
+    {
+      "id": "PANCE-0205",
+      "note": "Corrected age-group metadata: 17-year-old is Pediatric; evidence and clinical content unchanged."
     }
   ]
 }
