@@ -20,9 +20,43 @@
     "threeIndividualizedDistractorRationalesPerQuestion": true,
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true,
-    "sequentialIds": true
+    "sequentialIds": true,
+    "sourceCurrentnessVerified": true,
+    "claimLevelVerification": true,
+    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified"
   },
-  "status": "structural_checks_passed_source_currentness_and_semantic_duplicate_audit_deferred",
-  "authoringStatus": "draft",
-  "clinicalReviewStatus": "not_independently_reviewed"
+  "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
+  "authoringStatus": "audited",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2018 ACOG placenta previa bulletin",
+      "2014 ACOG cervical insufficiency bulletin",
+      "2019 ACOG adnexal torsion committee opinion (adolescent population)",
+      "2022 ESC/ERS pulmonary hypertension guideline",
+      "2021 KDIGO glomerular disease guideline",
+      "2019 ATS OHS guideline",
+      "2012 AHRQ spectrum effect methods reference"
+    ],
+    "undatedSourcesDisclosed": [
+      "NINDS myositis online page",
+      "AASLD hepatic encephalopathy educational page"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "corrections": [
+    "0861 changed to NCI professional Adult ALL PDQ reference",
+    "0862 replaced broad patient-facing myeloproliferative citation with ICC 2022 marrow criteria",
+    "0864 materially qualified inflammatory NPSLE attribution and updated to 2025/2026 lupus guidance",
+    "0866 clarified magnesium is seizure prophylaxis, not BP treatment",
+    "0867 specified typical 12–14 week history-indicated cerclage timing",
+    "0869 added current 2026 transplant-candidate guideline",
+    "0870 added 2026 joint AGA/AASLD PBC guideline",
+    "0871 added 2026 STS esophageal perforation consensus and updated CT esophagram approach",
+    "0872 clarified lactulose titration and precipitant treatment",
+    "0876 clarified immediate anti-GBM induction and plasma exchange",
+    "0879 specified serial FVC and respiratory mechanics despite normal oxygen saturation"
+  ]
 }
