@@ -6,7 +6,7 @@
   "batches": [
     {
       "batch": 1,
-      "sha": "469de2201e2cec9c96350db9b73cba0ca9a5c149",
+      "sha": "9f3e549717fa521a21704e7e150baabac48bdff9",
       "questionCount": 50,
       "questions": [
         {
@@ -131,7 +131,7 @@
           "stem": "A patient with a moderate COPD exacerbation has increased dyspnea, sputum volume, and purulence without pneumonia. Which treatment is appropriate?",
           "answer": "C",
           "answerText": "Short-acting bronchodilators, systemic corticosteroid, and indicated antibiotics",
-          "rationale": "The increased dyspnea, sputum volume, and sputum purulence meet the GOLD 2027 antibiotic criterion: at least two of the four cardinal symptoms, with increased purulence among them. Short-acting bronchodilators are initial therapy, and a short systemic corticosteroid course is recommended for moderate/severe exacerbations.",
+          "rationale": "GOLD 2027 recommends short-acting bronchodilators as initial therapy and a 5-day systemic corticosteroid course for appropriate moderate/severe exacerbations. Antibiotics are indicated when sputum is purulent, when a prior positive sputum bacterial culture is documented, or when invasive/noninvasive mechanical ventilation is required. This patient's sputum is purulent, so antibiotics are indicated; the former two-of-four cardinal-symptom rule is not the current GOLD 2027 wording.",
           "refs": [
             {
               "organization": "GOLD",
@@ -306,7 +306,7 @@
           "refs": [
             {
               "organization": "ACR",
-              "publicationDate": "2020",
+              "publicationDate": "2020; final ACR guideline status confirmed 2027-01-01",
               "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
               "url": "https://rheumatology.org/gout-guideline"
             }
@@ -444,7 +444,7 @@
             },
             {
               "organization": "Infectious Diseases Society of America",
-              "publicationDate": "2014",
+              "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
               "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
               "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
             }
@@ -567,6 +567,12 @@
               "publicationDate": "2015",
               "title": "MDS Clinical Diagnostic Criteria for Parkinson's Disease",
               "url": "https://doi.org/10.1002/mds.26424"
+            },
+            {
+              "organization": "International Parkinson and Movement Disorder Society",
+              "publicationDate": "2023-03-01",
+              "title": "MDS Position Paper: Diagnosis of Parkinson's Disease",
+              "url": "https://www.movementdisorders.org/MDS/News/Newsroom/Position-Papers/MDS-Position-Diagnosis-of-PD.htm"
             }
           ]
         },
@@ -717,6 +723,12 @@
               "publicationDate": "Current online guidance",
               "title": "Evaluation of the Patient With Renal Issues: Fractional Excretion of Sodium",
               "url": "https://www.msdmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues"
+            },
+            {
+              "organization": "KDIGO",
+              "publicationDate": "2026 public-review draft; not final",
+              "title": "Acute Kidney Injury and Acute Kidney Disease Guideline Update—Draft Status",
+              "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
             }
           ]
         },
@@ -746,13 +758,19 @@
           "stem": "A patient with renal failure has K 7.1 and peaked T waves with QRS widening. Which medication first stabilizes myocardium?",
           "answer": "B",
           "answerText": "IV calcium gluconate",
-          "rationale": "IV calcium rapidly stabilizes cardiac membranes; it does not lower potassium, so shifting and removal therapies must follow.",
+          "rationale": "With severe hyperkalemia and toxic ECG changes, give IV calcium promptly to stabilize the myocardium, then urgently shift and remove potassium. The UKKA July 2026 guideline retains IV calcium for ECG changes but downgraded the recommendation strength to a suggestion (2C); calcium does not lower serum potassium.",
           "refs": [
             {
               "organization": "UK Kidney Association",
-              "publicationDate": "2023-10",
-              "title": "Clinical Practice Guideline: Management of Hyperkalaemia in Adults",
-              "url": "https://www.ukkidney.org/sites/default/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223.pdf"
+              "publicationDate": "2026-07; reviewed 2026-10",
+              "title": "Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults",
+              "url": "https://guidelines.ukkidney.org/hyperkalaemia/"
+            },
+            {
+              "organization": "UK Kidney Association",
+              "publicationDate": "2026-07",
+              "title": "UKKA Hyperkalaemia Guideline—Updated July 2026 (Full PDF)",
+              "url": "https://www.ukkidney.org/wp-content/uploads/drupal-archive/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026.pdf"
             }
           ]
         },
@@ -845,16 +863,22 @@
           "domain": "Reproductive",
           "topic": "Cervical screening",
           "task": "health_maintenance_prevention",
-          "stem": "A 27-year-old average-risk patient with a cervix asks about screening. Which USPSTF strategy applies?",
+          "stem": "A 27-year-old average-risk patient with a cervix asks about screening. Which current screening strategy is recommended?",
           "answer": "C",
           "answerText": "Cytology every 3 years for ages 21–29",
-          "rationale": "USPSTF recommends cytology every 3 years for ages 21–29; intervals and modalities change with age and guideline updates.",
+          "rationale": "The 2026 ACOG statement and HRSA-supported WPSI recommendation specify cervical cytology every 3 years for average-risk patients aged 21–29; HPV co-testing is not recommended in this age group.",
           "refs": [
             {
-              "organization": "USPSTF",
-              "publicationDate": "2018; update in progress",
-              "title": "Cervical Cancer: Screening — Final Recommendation Statement",
-              "url": "https://uspstf.ahrq.gov/uspstf/recommendation/cervical-cancer-screening"
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2026-04-24",
+              "title": "Screening for Cervical Cancer",
+              "url": "https://www.guidelinecentral.com/guideline/5213580"
+            },
+            {
+              "organization": "Health Resources and Services Administration / Women's Preventive Services Initiative",
+              "publicationDate": "2025-12-29; effective for plan years beginning 2027",
+              "title": "Updated Women's Preventive Services Guideline: Cervical Cancer Screening",
+              "url": "https://www.hrsa.gov/womens-guidelines"
             }
           ]
         },
@@ -974,13 +998,13 @@
           "stem": "An adult has itchy wheals without airway symptoms, hypotension, or angioedema. First-line symptomatic therapy?",
           "answer": "A",
           "answerText": "Second-generation H1 antihistamine",
-          "rationale": "Second-generation H1 antihistamines are first-line for uncomplicated acute urticaria.",
+          "rationale": "A second-generation H1 antihistamine is first-line symptomatic treatment for uncomplicated acute urticaria; avoid routine first-generation sedating agents when a non-sedating option is suitable. The 2026 international urticaria guideline supersedes the 2022 edition.",
           "refs": [
             {
-              "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI",
-              "publicationDate": "2022",
-              "title": "International Guideline for the Definition, Classification, Diagnosis, and Management of Urticaria",
-              "url": "https://onlinelibrary.wiley.com/doi/10.1111/all.15090"
+              "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI and partner societies",
+              "publicationDate": "2026-02-06; published in Allergy 2026",
+              "title": "The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/"
             }
           ]
         },
@@ -1002,7 +1026,7 @@
             },
             {
               "organization": "IDSA",
-              "publicationDate": "2014",
+              "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
               "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
               "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
             }
@@ -3693,7 +3717,7 @@
     },
     {
       "batch": 9,
-      "sha": "b2de9f6b0c9232c7ec6a1601f2241763a47eb5bf",
+      "sha": "c9886436ed71b8370bfe6ba3e69a5f0d5cd04ee9",
       "questionCount": 20,
       "questions": [
         {
@@ -4439,7 +4463,7 @@
     },
     {
       "batch": 11,
-      "sha": "294a79c30f5f4f8c7843a93e6dd223365c618e14",
+      "sha": "54babaff94a6939c556d2483f18c7d803a83efa2",
       "questionCount": 20,
       "questions": [
         {
@@ -4448,7 +4472,7 @@
           "topic": "Primary prevention—resistance exercise counseling",
           "task": "health_maintenance_prevention",
           "stem": "A 55-year-old sedentary adult with elevated blood pressure asks what type of exercise should be added to a weekly routine to improve cardiovascular health. According to the 2026 multisociety primary-prevention guideline, which recommendation should be included?",
-          "answer": "A",
+          "answer": "D",
           "answerText": "Incorporate muscle-strengthening resistance exercise at least 2 days per week",
           "rationale": "The 2026 multisociety primary-prevention guideline recommends resistance exercise at least 2 days per week for adults to optimize blood pressure and other cardiometabolic risk factors. It also recommends at least 150 minutes weekly of moderate-intensity or 75 minutes of vigorous aerobic activity, or an equivalent combination.",
           "refs": [
@@ -4466,7 +4490,7 @@
           "topic": "Syncope—orthostatic vital signs",
           "task": "history_taking_physical_examination",
           "stem": "A 74-year-old becomes lightheaded immediately after standing and improves after sitting. There is no exertional trigger, chest pain, palpitation, or focal neurologic symptom. Which bedside assessment is most useful?",
-          "answer": "A",
+          "answer": "D",
           "answerText": "Measure blood pressure and pulse after supine rest and again after standing",
           "rationale": "The postural trigger and relief with sitting suggest orthostatic hypotension. Supine-to-standing blood pressure and heart-rate measurements directly assess the hemodynamic response; medication review and volume assessment help identify causes.",
           "refs": [
@@ -4484,7 +4508,7 @@
           "topic": "Necrotizing soft-tissue infection—red-flag history",
           "task": "history_taking_physical_examination",
           "stem": "A 54-year-old with diabetes reports rapidly worsening pain and swelling around a small leg wound over 18 hours. Which additional history most increases concern for a necrotizing soft-tissue infection?",
-          "answer": "A",
+          "answer": "D",
           "answerText": "Pain far more severe than the visible skin changes, rapid progression, fever, or systemic toxicity",
           "rationale": "Necrotizing soft-tissue infection can progress rapidly and may initially have limited skin findings despite severe pain. Ask about rapid progression, pain out of proportion, fever, systemic symptoms, recent trauma or surgery, diabetes, immunosuppression, and injection drug use. Suspected disease requires immediate surgical evaluation and broad-spectrum antimicrobial therapy.",
           "refs": [
@@ -4502,7 +4526,7 @@
           "topic": "Primary hypothyroidism—levothyroxine administration",
           "task": "pharmaceutical_therapeutics",
           "stem": "A 39-year-old with hypothyroidism takes levothyroxine with breakfast, calcium carbonate, and an iron multivitamin. TSH remains elevated. What counseling is most appropriate?",
-          "answer": "C",
+          "answer": "D",
           "answerText": "Take it consistently on an empty stomach and separate calcium and iron by about 4 hours",
           "rationale": "Food, calcium, and iron reduce levothyroxine absorption. Consistent administration on an empty stomach, typically 30–60 minutes before breakfast, and separating calcium or iron by about 4 hours can improve absorption and stabilize TSH.",
           "refs": [
@@ -4520,7 +4544,7 @@
           "topic": "Adrenal incidentaloma—hormonal evaluation",
           "task": "diagnostic_laboratory_studies",
           "stem": "A 61-year-old has an incidental 2.4-cm homogeneous adrenal mass measuring 18 HU on unenhanced CT. There are no overt hormone-excess symptoms. Which initial evaluation is appropriate?",
-          "answer": "A",
+          "answer": "D",
           "answerText": "Perform a 1-mg overnight dexamethasone suppression test and assess for pheochromocytoma because the lesion is not clearly lipid-rich",
           "rationale": "The 2023 ESE guideline recommends a 1-mg overnight dexamethasone suppression test for most incidentalomas. For lesions not typical of benign lipid-rich adenomas, biochemical testing for pheochromocytoma is appropriate. Aldosterone-renin ratio is indicated with hypertension or unexplained hypokalemia.",
           "refs": [
@@ -4538,7 +4562,7 @@
           "topic": "Anterior epistaxis—initial management",
           "task": "clinical_intervention",
           "stem": "A 19-year-old has uncomplicated anterior epistaxis and is hemodynamically stable. Bleeding continues while pinching the bony bridge of the nose. What should be done next?",
-          "answer": "A",
+          "answer": "C",
           "answerText": "Lean forward and apply continuous firm pressure to the soft lower third of the nose for 10–15 minutes",
           "rationale": "Initial treatment is sitting upright, leaning forward, and applying continuous compression to the soft cartilaginous portion of the nose. Pinching the bony bridge is ineffective; pressure should be sustained without repeated interruption.",
           "refs": [
@@ -4556,7 +4580,7 @@
           "topic": "Pediatric bacterial sinusitis—diagnostic criteria",
           "task": "history_taking_physical_examination",
           "stem": "A 7-year-old has nasal discharge and daytime cough for 12 days without improvement. The child has remained afebrile and is otherwise well. Which feature supports acute bacterial sinusitis?",
-          "answer": "B",
+          "answer": "C",
           "answerText": "Persistent nasal discharge or daytime cough for more than 10 days without improvement",
           "rationale": "In children, acute bacterial sinusitis can be diagnosed clinically when nasal discharge of any quality, daytime cough, or both persist for more than 10 days without improvement. Other patterns include worsening after initial improvement or severe onset with high fever and purulent discharge.",
           "refs": [
@@ -4565,6 +4589,12 @@
               "publicationDate": "2013; reaffirmed/current criteria",
               "title": "Acute Bacterial Sinusitis in Children Aged 1 to 18 Years",
               "url": "https://publications.aap.org/pediatrics/article/132/1/e262/31488/Clinical-Practice-Guideline-for-the-Diagnosis-and"
+            },
+            {
+              "organization": "American Academy of Pediatrics",
+              "publicationDate": "2024-03-12",
+              "title": "Sinusitis: Point-of-Care Quick Reference",
+              "url": "https://publications.aap.org/pediatriccare/article-abstract/doi/10.1542/aap.ppcqr.396228/139/Sinusitis"
             }
           ]
         },
@@ -4592,7 +4622,7 @@
           "topic": "Cryptorchidism—timing of referral and orchiopexy",
           "task": "history_taking_physical_examination",
           "stem": "A term male infant is seen at 7 months of age. The right testis was not in the scrotum at birth and remains palpable in the inguinal canal on serial examinations. There are no signs of an acute scrotal emergency. What is the most appropriate next step?",
-          "answer": "A",
+          "answer": "C",
           "answerText": "Refer now to a surgical specialist; orchiopexy is generally performed within the following year if descent has not occurred",
           "rationale": "For an undescended testis that has not descended by 6 months corrected age, spontaneous descent is unlikely and referral to an appropriate surgical specialist is recommended. Orchiopexy should be performed within the next year, generally by 18 months of age, to optimize outcomes.",
           "refs": [
@@ -4601,6 +4631,12 @@
               "publicationDate": "2014; current guideline",
               "title": "Evaluation and Treatment of Cryptorchidism",
               "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Cryptorchidism.pdf"
+            },
+            {
+              "organization": "Nemours Children's Health",
+              "publicationDate": "2026",
+              "title": "Undescended Testis Clinical Pathway",
+              "url": "https://prelaunch-assets.nemours.org/content/dam/nemours/nemours-org/en/clinical-pathways/clinical-pathways-undescended-testis-urology.pdf"
             }
           ]
         },
@@ -4684,12 +4720,12 @@
           "stem": "A 52-year-old with daily heavy alcohol use presents with tremor and anxiety after stopping drinking. Which additional history is most important for predicting severe withdrawal and determining the need for monitored treatment?",
           "answer": "A",
           "answerText": "Time of last drink, usual daily quantity, prior withdrawal seizures or delirium tremens, repeated detoxifications, and concurrent sedative use",
-          "rationale": "Withdrawal severity depends on the time since the last drink, amount and duration of use, prior severe withdrawal (especially seizures or delirium tremens), repeated withdrawal episodes, medical comorbidity, and concurrent sedative use. This history helps determine monitoring intensity and risk of complicated withdrawal.",
+          "rationale": "Assess time since last drink, amount and duration of use, prior withdrawal seizures or delirium tremens, repeated withdrawal episodes, medical comorbidity, and concurrent sedative use to estimate risk of complicated withdrawal. ASAM's current guideline page was updated August 14, 2026.",
           "refs": [
             {
               "organization": "American Society of Addiction Medicine",
-              "publicationDate": "2020",
-              "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
+              "publicationDate": "2026-08-14",
+              "title": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (Current Guideline Page)",
               "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
             }
           ]
@@ -6503,7 +6539,7 @@
     },
     {
       "batch": 17,
-      "sha": "ebc5fb4ba9c8a930e087fcc4f6dca3a7fbd5e034",
+      "sha": "62607e610e9380c5b4d0ff04903d0a6d64833150",
       "questionCount": 20,
       "questions": [
         {
@@ -6532,13 +6568,13 @@
           "stem": "A 58-year-old with symptomatic heart failure has an LVEF of 30%, eGFR 68 mL/min/1.73 m², potassium 4.3 mEq/L, and blood pressure 118/72 mm Hg. The patient is euvolemic and has no contraindications. Which regimen best represents contemporary foundational guideline-directed medical therapy?",
           "answer": "D",
           "answerText": "ARNI (or ACE inhibitor/ARB when ARNI is not feasible), evidence-based beta blocker, mineralocorticoid receptor antagonist, and SGLT2 inhibitor",
-          "rationale": "The four foundational medication classes for symptomatic HFrEF are an ARNI (or ACE inhibitor/ARB if ARNI cannot be used), an evidence-based beta blocker (carvedilol, metoprolol succinate, or bisoprolol), a mineralocorticoid receptor antagonist when renal function and potassium permit, and an SGLT2 inhibitor regardless of diabetes status. Initiate early at low doses and titrate as tolerated; diuretics relieve congestion but do not replace disease-modifying therapy.",
+          "rationale": "The 2026 multisociety cardiovascular-kidney-metabolic guideline identifies four core medication classes for HFrEF: renin-angiotensin system inhibition (preferably an ARNI when appropriate, or ACE inhibitor/ARB), an evidence-based beta blocker, a mineralocorticoid receptor antagonist, and an SGLT2 inhibitor. The patient's renal function, potassium, and blood pressure do not reveal a contraindication to the stated regimen. Initiate and titrate therapy according to tolerance and clinical status; loop diuretics relieve congestion but do not replace disease-modifying therapy.",
           "refs": [
             {
-              "organization": "American College of Cardiology",
-              "publicationDate": "2024",
-              "title": "2024 ACC Expert Consensus Decision Pathway for Treatment of Heart Failure With Reduced Ejection Fraction",
-              "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2023.12.024"
+              "organization": "American College of Cardiology / American Heart Association / American Diabetes Association / American Society of Nephrology",
+              "publicationDate": "2026",
+              "title": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+              "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2026.03.056"
             }
           ]
         },
@@ -6568,13 +6604,13 @@
           "stem": "A 51-year-old without classic hyperglycemic symptoms has a screening hemoglobin A1c of 6.7%. Which next step is appropriate to establish the diagnosis of diabetes?",
           "answer": "D",
           "answerText": "Repeat the A1c or obtain a second diagnostic test and confirm an abnormal result",
-          "rationale": "In an asymptomatic person, diabetes requires two abnormal results, either from the same test on separate occasions or from two different tests. An A1c of at least 6.5% is a diagnostic threshold when measured using an appropriately standardized laboratory method. If tests are discordant, repeat the test that is above the diagnostic threshold and consider factors affecting A1c accuracy.",
+          "rationale": "The ADA 2027 Standards require confirmatory testing when hyperglycemia is not unequivocal: two abnormal results, either from the same test on separate occasions or from two different diagnostic tests. An A1c ≥6.5% is a diagnostic threshold when measured with an appropriate standardized assay. If results are discordant, repeat the test above the diagnostic threshold and assess for factors that may affect A1c or glucose measurement.",
           "refs": [
             {
               "organization": "American Diabetes Association",
-              "publicationDate": "2025",
-              "title": "Standards of Care in Diabetes—2025: Diagnosis and Classification of Diabetes",
-              "url": "https://diabetesjournals.org/care/issue/48/Supplement_1"
+              "publicationDate": "2027-01-01",
+              "title": "Standards of Care in Diabetes—2027: Diagnosis and Classification of Diabetes",
+              "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes"
             }
           ]
         },
@@ -6604,12 +6640,12 @@
           "stem": "A 62-year-old with obesity has chronic activity-related knee pain, crepitus, and radiographs showing joint-space narrowing and osteophytes. There is no warmth, prolonged morning stiffness, or systemic illness. Which initial intervention has the strongest role in improving pain and function?",
           "answer": "D",
           "answerText": "Weight loss when appropriate and a structured exercise program",
-          "rationale": "Exercise is strongly recommended for knee osteoarthritis, and weight loss is strongly recommended for patients with overweight or obesity. A combination of dietary weight reduction and exercise generally provides greater benefit than either alone. Low-impact aerobic activity and strengthening can improve pain, function, and quality of life. Medication choices such as topical NSAIDs can be added based on individual risk.",
+          "rationale": "The 2026 ACR osteoarthritis recommendations strongly support exercise for knee and hip OA and strongly recommend weight loss for people with knee or hip OA who meet criteria for overweight or obesity. Exercise and weight reduction are foundational behavioral/physical interventions and should be individualized through shared decision-making. Medication options, including topical NSAIDs, can be added according to comorbidities, contraindications, and patient preference.",
           "refs": [
             {
               "organization": "American College of Rheumatology",
-              "publicationDate": "2026",
-              "title": "Osteoarthritis Clinical Practice Guideline",
+              "publicationDate": "2026-09-14",
+              "title": "2026 Update of the ACR Recommendations for Management of Osteoarthritis of the Knee, Hip, and Hand",
               "url": "https://rheumatology.org/osteoarthritis-guideline"
             }
           ]
@@ -6626,7 +6662,7 @@
           "refs": [
             {
               "organization": "European Association of Urology",
-              "publicationDate": "2025",
+              "publicationDate": "2025 (current online guideline checked 2027-01-01)",
               "title": "EAU Guidelines on Urological Infections",
               "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
             }
@@ -6640,13 +6676,19 @@
           "stem": "A 36-year-old develops unilateral facial weakness over 12 hours, involving the forehead and lower face. There are no limb deficits, aphasia, vesicles, or other neurologic findings. Which treatment is most appropriate?",
           "answer": "C",
           "answerText": "Oral corticosteroids started within 72 hours and eye lubrication/protection",
-          "rationale": "Acute peripheral facial nerve palsy involving the forehead and lower face without other neurologic deficits is consistent with Bell palsy. Oral corticosteroids started within 72 hours improve the likelihood of complete recovery. Eye care is essential when eyelid closure is impaired: artificial tears during the day, ointment and eyelid taping at night, and ophthalmologic evaluation for corneal symptoms. Antivirals may be considered in severe cases but are not a substitute for corticosteroids.",
+          "rationale": "The 2013 AAO-HNSF Bell palsy guideline recommends oral corticosteroids within 72 hours for patients aged 16 years or older and eye protection when eyelid closure is impaired. The AAO-HNS update page dated December 14, 2026 identifies evidence gaps and research needs; it does not publish replacement action statements, so the 2013 treatment recommendations remain the applicable final guideline located. Antivirals may be considered with steroids in selected patients but should not be used alone.",
           "refs": [
             {
               "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
               "publicationDate": "2013",
               "title": "Clinical Practice Guideline: Bell's Palsy",
               "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813505967"
+            },
+            {
+              "organization": "American Academy of Otolaryngology–Head and Neck Surgery",
+              "publicationDate": "2026-12-14",
+              "title": "CPG: Bell’s Palsy Update (research needs and evidence gaps; not a replacement recommendation statement)",
+              "url": "https://www.entnet.org/resource/cpg-bells-palsy-update/"
             }
           ]
         },
@@ -6694,7 +6736,7 @@
           "stem": "A 54-year-old has a 1.4-cm irregularly pigmented lesion on the upper back with asymmetry, color variation, and recent enlargement. There is sufficient surrounding skin to remove the lesion completely. Which biopsy approach is preferred to establish diagnosis and measure Breslow depth?",
           "answer": "C",
           "answerText": "Obtain a narrow-margin excisional biopsy through the full dermis into subcutaneous fat",
-          "rationale": "For a lesion suspicious for melanoma, a complete full-thickness excisional biopsy with narrow margins is preferred when feasible because it allows accurate assessment of Breslow thickness and other histopathologic features. Partial sampling may be necessary for very large lesions or anatomically constrained sites, but superficial shave sampling can transect the base and impair staging.",
+          "rationale": "When melanoma is suspected and complete removal is feasible, obtain a narrow-margin complete biopsy of the entire lesion with sufficient depth to avoid transection at the base and permit accurate Breslow measurement. The AAD guideline allows several techniques, including elliptical excision, punch excision, or deep shave/saucerization, provided the specimen encompasses the lesion and is deep enough. A superficial shave that transects the lesion base can impair microstaging.",
           "refs": [
             {
               "organization": "American Academy of Dermatology",
@@ -6712,7 +6754,7 @@
           "stem": "A 41-year-old has purulent nasal drainage, facial pressure, and nasal obstruction for 12 days without improvement. There are no orbital or neurologic complications. After discussing watchful waiting and shared decision-making, the patient prefers antibiotic treatment. Which antibiotic is an appropriate first-line option for an adult with uncomplicated acute bacterial rhinosinusitis?",
           "answer": "A",
           "answerText": "Diagnose acute bacterial rhinosinusitis based on persistent symptoms and prescribe amoxicillin-clavulanate",
-          "rationale": "Persistent symptoms of acute rhinosinusitis lasting at least 10 days without improvement meet a clinical pattern supporting acute bacterial rhinosinusitis. When antibiotic treatment is chosen, amoxicillin-clavulanate is a recommended first-line option for adults; watchful waiting can be appropriate in uncomplicated cases with reliable follow-up. Assess for severe disease, immunocompromise, and complications that change management.",
+          "rationale": "Persistent acute rhinosinusitis symptoms for at least 10 days without improvement support acute bacterial rhinosinusitis. The 2025 AAO-HNSF guideline recommends offering watchful waiting to adults with uncomplicated disease when follow-up is assured. If antibiotics are chosen, amoxicillin with or without clavulanate is first-line for 5–7 days for most adults; amoxicillin-clavulanate is an appropriate option, particularly when risk for beta-lactamase-producing organisms or other resistance factors favors it.",
           "refs": [
             {
               "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
@@ -6773,12 +6815,12 @@
         {
           "id": "PANCE-0355",
           "domain": "Infectious Diseases",
-          "topic": "Clostridioides difficile infection—initial treatment of nonfulminant disease",
+          "topic": "Clostridioides difficile infection—treatment of first recurrence",
           "task": "pharmaceutical_therapeutics",
-          "stem": "A 68-year-old develops six watery stools daily after a course of clindamycin. Stool testing is positive for toxigenic C. difficile, and there is no hypotension, ileus, or megacolon. Which treatment is preferred for an initial episode?",
-          "answer": "A",
-          "answerText": "Fidaxomicin",
-          "rationale": "Fidaxomicin is preferred over standard-course oral vancomycin for an initial nonfulminant C. difficile episode when available; oral vancomycin remains an acceptable alternative.",
+          "stem": "A 68-year-old completed 10 days of oral vancomycin for an initial Clostridioides difficile infection, with complete symptom resolution. Three weeks later, watery diarrhea returns and stool testing confirms toxigenic C. difficile. There is no hypotension, ileus, or megacolon. Which treatment is preferred for this first recurrence?",
+          "answer": "B",
+          "answerText": "Use fidaxomicin, either a standard course or an extended-pulsed regimen",
+          "rationale": "For recurrent CDI, the 2021 IDSA/SHEA focused update suggests fidaxomicin (standard or extended-pulsed regimen) rather than a standard course of vancomycin. For a first recurrence, a tapered-and-pulsed oral vancomycin regimen remains an acceptable alternative. Intravenous metronidazole alone does not provide appropriate luminal treatment.",
           "refs": [
             {
               "organization": "Infectious Diseases Society of America / Society for Healthcare Epidemiology of America",
@@ -6791,18 +6833,18 @@
         {
           "id": "PANCE-0356",
           "domain": "Gastrointestinal/Nutrition",
-          "topic": "Acute mesenteric ischemia—clinical diagnosis",
-          "task": "most_likely_diagnosis",
-          "stem": "A 72-year-old with atrial fibrillation develops abrupt, severe diffuse abdominal pain. The abdomen is initially soft with only mild tenderness, but the pain is much greater than the examination would suggest. Lactate is elevated. Which diagnosis is most likely?",
+          "topic": "Acute cholangitis—urgent biliary decompression",
+          "task": "clinical_intervention",
+          "stem": "A 70-year-old presents with fever, right upper-quadrant pain, jaundice, confusion, and hypotension. Laboratory testing shows a cholestatic pattern, and ultrasonography demonstrates a dilated common bile duct. After initial fluid resuscitation and broad-spectrum IV antibiotics are started, which intervention is most appropriate?",
           "answer": "A",
-          "answerText": "Acute mesenteric ischemia from an arterial embolus",
-          "rationale": "Abrupt severe abdominal pain out of proportion to early physical findings in a patient with atrial fibrillation strongly suggests acute mesenteric ischemia from arterial embolism. Lactate may rise with advanced ischemia but a normal early lactate does not exclude the diagnosis. Urgent CT angiography and surgical/vascular evaluation are required.",
+          "answerText": "Urgent endoscopic biliary decompression with ERCP",
+          "rationale": "The presentation is acute severe cholangitis with sepsis from biliary obstruction. In addition to resuscitation and IV antibiotics, prompt biliary drainage is required. ASGE recommends endoscopic rather than percutaneous drainage when feasible and biliary decompression within 48 hours; clinical instability warrants urgent source control.",
           "refs": [
             {
-              "organization": "World Society of Emergency Surgery",
-              "publicationDate": "2022",
-              "title": "Acute Mesenteric Ischemia: Updated Guidelines",
-              "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-022-00443-x"
+              "organization": "American Society for Gastrointestinal Endoscopy",
+              "publicationDate": "2021 (guideline page updated 2022)",
+              "title": "ASGE Guideline on the Management of Cholangitis",
+              "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis"
             }
           ]
         },
@@ -6814,7 +6856,7 @@
           "stem": "A 68-year-old with progressive heart failure asks to document preferences for future care in case the patient can no longer communicate. Which approach best supports advance care planning?",
           "answer": "B",
           "answerText": "Discuss the patient's values and goals, identify a health care agent, document treatment preferences in an advance directive or applicable medical order, and make the information accessible to the care team",
-          "rationale": "Advance care planning is an ongoing process that helps patients communicate values, goals, and preferences for future medical care. When the patient has capacity, the clinician should discuss goals, identify a health care agent or surrogate, document preferences in an advance directive and, when appropriate, medical orders such as POLST/MOLST, and ensure the information is available across care settings.",
+          "rationale": "Advance care planning is an ongoing process for communicating values, goals, and preferences for future medical care. While the patient has decision-making capacity, discuss goals, identify a health care agent or surrogate, document preferences in an advance directive and, when appropriate, medical orders such as POLST/MOLST, and ensure the information is accessible across care settings.",
           "refs": [
             {
               "organization": "National Institute on Aging",
@@ -6832,7 +6874,7 @@
           "stem": "A healthy 3-year-old has mild unilateral ear pain for 24 hours without fever or otorrhea. Otoscopy shows a moderately bulging tympanic membrane with middle-ear effusion. The family can return for reassessment within 48–72 hours. Which management is appropriate?",
           "answer": "B",
           "answerText": "Observation with analgesia and a reliable plan to start antibiotics if symptoms worsen or fail to improve within 48–72 hours",
-          "rationale": "A moderately bulging tympanic membrane with middle-ear effusion supports acute otitis media. For children 2 years or older with nonsevere unilateral or bilateral AOM and reliable follow-up, observation with analgesia is an accepted option. If symptoms worsen or do not improve within 48–72 hours, initiate antibiotic treatment. Severe symptoms, otorrhea, or selected younger children favor immediate antibiotics.",
+          "rationale": "A moderately bulging tympanic membrane with middle-ear effusion supports acute otitis media. For a child aged 2 years or older with nonsevere AOM and reliable follow-up, observation with analgesia is an accepted option; provide a plan to start antibiotics if symptoms worsen or fail to improve within 48–72 hours. Severe symptoms, otorrhea, or selected younger children favor immediate antibiotics.",
           "refs": [
             {
               "organization": "American Academy of Pediatrics",
@@ -6845,12 +6887,12 @@
         {
           "id": "PANCE-0359",
           "domain": "Endocrine",
-          "topic": "Primary hyperparathyroidism—biochemical diagnosis",
-          "task": "diagnostic_laboratory_studies",
-          "stem": "A 57-year-old is found to have repeated serum calcium levels of 11.2 mg/dL with albumin 4.0 g/dL. Intact PTH is elevated, phosphate is low, and renal function is normal. Which diagnosis best explains these results?",
-          "answer": "B",
-          "answerText": "Primary hyperparathyroidism",
-          "rationale": "Repeated hypercalcemia with an elevated or inappropriately nonsuppressed PTH indicates PTH-dependent hypercalcemia, most commonly primary hyperparathyroidism in the outpatient setting. Low phosphate is consistent with PTH-mediated renal phosphate wasting. Further evaluation includes repeat calcium/PTH, 25-hydroxyvitamin D, renal function, 24-hour urinary calcium or calcium/creatinine clearance ratio to assess for familial hypocalciuric hypercalcemia, and skeletal/renal assessment.",
+          "topic": "Primary hyperparathyroidism—indications for parathyroidectomy",
+          "task": "clinical_intervention",
+          "stem": "A 52-year-old with confirmed asymptomatic primary hyperparathyroidism has repeated albumin-adjusted calcium of 10.8 mg/dL (laboratory upper limit 10.2 mg/dL), eGFR 54 mL/min/1.73 m², no nephrolithiasis, and a lowest DXA T-score of −2.0. Which management should be recommended?",
+          "answer": "D",
+          "answerText": "Refer for parathyroidectomy by an experienced parathyroid surgeon because eGFR is below 60 mL/min",
+          "rationale": "The Fifth International Workshop recommends parathyroidectomy for asymptomatic primary hyperparathyroidism when any qualifying criterion is present. Renal involvement includes eGFR or creatinine clearance below 60 mL/min; this patient meets that criterion even though calcium is not more than 1 mg/dL above the upper limit, the T-score is above −2.5, and there are no known stones.",
           "refs": [
             {
               "organization": "Fifth International Workshop",
@@ -6868,7 +6910,7 @@
           "stem": "A 9-month-old boy has a palpable right testis that remains in the inguinal canal and cannot be manipulated into the scrotum. The left testis is descended. Which management is recommended?",
           "answer": "B",
           "answerText": "Refer for orchiopexy now, ideally completing surgery by 18 months of age",
-          "rationale": "A persistently undescended testis at 6 months corrected age is unlikely to descend spontaneously. Refer for surgical correction, with orchiopexy generally performed between 6 and 18 months of age to preserve fertility potential and reduce risks associated with cryptorchidism. Evaluate for associated hernia and document testicular position.",
+          "rationale": "If a testis has not descended by 6 months corrected age, spontaneous descent is unlikely. Refer to a surgical specialist, with orchiopexy performed within the following year and ideally by 18 months of age. The AUA guideline supports surgery for palpable undescended testes; document position and assess for associated inguinal hernia.",
           "refs": [
             {
               "organization": "American Urological Association",
@@ -6882,7 +6924,7 @@
     },
     {
       "batch": 18,
-      "sha": "fca03dbc95de54970fc059f5561e2c9f0cb807cc",
+      "sha": "50d061750e1bc6c53646558e6e12d70a52659bea",
       "questionCount": 20,
       "questions": [
         {
@@ -6924,18 +6966,18 @@
         {
           "id": "PANCE-0363",
           "domain": "Cardiovascular",
-          "topic": "Hypertension—confirmation with out-of-office measurements",
-          "task": "diagnostic_laboratory_studies",
-          "stem": "A 49-year-old has office blood pressures of 148/92 and 152/94 mm Hg at two visits but reports normal readings at home using an unvalidated wrist cuff. The patient is asymptomatic and has no evidence of acute target-organ injury. What is the best next step before labeling sustained hypertension?",
-          "answer": "C",
-          "answerText": "Confirm with validated home blood-pressure monitoring or 24-hour ambulatory blood-pressure monitoring",
-          "rationale": "Repeated elevated office measurements should be confirmed with validated out-of-office measurements when feasible to identify sustained hypertension and avoid misclassification from white-coat effect. Use a validated upper-arm cuff and proper technique; assess for urgent treatment only if severe pressure or acute target-organ injury is present.",
+          "topic": "Regular narrow-complex tachycardia—acute treatment after vagal maneuvers",
+          "task": "clinical_intervention",
+          "stem": "A 28-year-old presents with sudden palpitations. ECG shows a regular narrow-complex tachycardia at 190/min. Blood pressure is 122/76 mm Hg, and the patient has no chest pain, altered mental status, shock, or acute heart failure. A modified Valsalva maneuver has not terminated the rhythm. What is the most appropriate next treatment?",
+          "answer": "A",
+          "answerText": "Administer rapid IV adenosine with an immediate saline flush while monitoring the rhythm",
+          "rationale": "For a hemodynamically stable adult with regular narrow-complex tachycardia, vagal maneuvers and adenosine are recommended acute treatments. After an unsuccessful vagal maneuver, rapid IV adenosine with a flush is appropriate while monitoring the rhythm. Synchronized cardioversion is indicated for instability or when vagal and pharmacologic therapy is ineffective or contraindicated.",
           "refs": [
             {
-              "organization": "US Preventive Services Task Force",
-              "publicationDate": "2021",
-              "title": "Screening for Hypertension in Adults: US Preventive Services Task Force Reaffirmation Recommendation Statement",
-              "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening"
+              "organization": "American Heart Association",
+              "publicationDate": "2025",
+              "title": "Part 9: Adult Advanced Life Support—2025 AHA Guidelines for CPR and ECC",
+              "url": "https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-advanced-life-support"
             }
           ]
         },
@@ -6945,7 +6987,7 @@
           "topic": "Pediatric appendicitis—equivocal ultrasound and persistent clinical concern",
           "task": "diagnostic_laboratory_studies",
           "stem": "A 10-year-old has migrating periumbilical-to-right-lower-quadrant pain, anorexia, and focal tenderness. Ultrasound does not visualize the appendix and shows no secondary inflammatory signs. The child remains tender on serial examination. What is the most appropriate next step?",
-          "answer": "D",
+          "answer": "C",
           "answerText": "Obtain urgent pediatric surgical consultation and consider MRI or CT based on clinical reassessment and local pathway",
           "rationale": "A nonvisualized appendix on ultrasound is nondiagnostic rather than a negative study. Persistent focal tenderness and compatible history warrant serial examinations and surgical consultation; MRI or CT may be appropriate depending on age, availability, and local pediatric pathway.",
           "refs": [
@@ -6965,7 +7007,7 @@
           "stem": "A 67-year-old develops sudden aphasia and right arm weakness. Symptoms began 90 minutes ago. Noncontrast head CT shows no hemorrhage, blood pressure is 172/96 mm Hg, glucose is 112 mg/dL, and there are no known contraindications. What is the most appropriate treatment?",
           "answer": "D",
           "answerText": "Administer an eligible intravenous thrombolytic promptly after confirming all remaining eligibility criteria",
-          "rationale": "An eligible patient with disabling acute ischemic stroke within the treatment window should receive intravenous thrombolysis after rapid contraindication review and shared decision-making. A normal noncontrast CT excludes hemorrhage but does not exclude early ischemia; do not delay eligible treatment for MRI.",
+          "rationale": "The 2026 AHA/ASA guideline recommends rapid intravenous thrombolysis for eligible patients with disabling acute ischemic stroke within 4.5 hours, without delaying for advanced imaging selection. Either alteplase or tenecteplase is supported in the standard window. A normal noncontrast CT excludes hemorrhage but does not exclude early ischemia; rapidly complete remaining eligibility checks and do not delay treatment for MRI.",
           "refs": [
             {
               "organization": "American Heart Association/American Stroke Association",
@@ -6996,18 +7038,18 @@
         {
           "id": "PANCE-0367",
           "domain": "Eyes/Ears/Nose/Throat",
-          "topic": "Acute otitis externa—topical therapy and tympanic membrane concern",
-          "task": "pharmaceutical_therapeutics",
-          "stem": "A 31-year-old swimmer has ear pain worsened by tragal pressure, canal edema, and purulent debris. The tympanic membrane cannot be fully visualized because of swelling. There is no fever, mastoid tenderness, or systemic illness. Which treatment is preferred?",
-          "answer": "C",
-          "answerText": "Use topical otic antibiotic drops that are safe if tympanic membrane perforation is present, such as a fluoroquinolone preparation",
-          "rationale": "Topical therapy is first-line for uncomplicated acute otitis externa. When tympanic membrane integrity is uncertain, choose a non-ototoxic fluoroquinolone otic preparation; avoid potentially ototoxic aminoglycoside drops and avoid traumatic irrigation.",
+          "topic": "Cerumen impaction—removal when tympanic membrane perforation is suspected",
+          "task": "clinical_intervention",
+          "stem": "A 64-year-old has symptomatic cerumen impaction that prevents adequate examination of the tympanic membrane. The patient has a history of tympanic membrane perforation and prior ear surgery. Which removal method is most appropriate?",
+          "answer": "B",
+          "answerText": "Use manual removal under direct visualization with appropriate instrumentation or suction",
+          "rationale": "The AAO-HNSF cerumen-impaction guideline advises assessing for a nonintact tympanic membrane before selecting a removal method. A history of perforation or ear surgery should prompt avoidance of irrigation; manual removal under direct visualization is preferred when perforation is suspected.",
           "refs": [
             {
-              "organization": "Merck Manual Professional Edition",
-              "publicationDate": "2025",
-              "title": "Otitis Externa (Acute)",
-              "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/external-ear-disorders/otitis-externa-acute"
+              "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+              "publicationDate": "2017",
+              "title": "Clinical Practice Guideline (Update): Earwax (Cerumen Impaction)",
+              "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599816671491"
             }
           ]
         },
@@ -7035,15 +7077,15 @@
           "topic": "Febrile infant—urine specimen for culture",
           "task": "diagnostic_laboratory_studies",
           "stem": "A previously healthy 7-month-old girl has a temperature of 39.1°C without an apparent source. She is well perfused and stable. Urinalysis is indicated as part of the evaluation for urinary tract infection. Which specimen collection method provides a reliable culture?",
-          "answer": "A",
-          "answerText": "Obtain a catheterized or suprapubic aspirated urine specimen for culture",
-          "rationale": "Bag-collected urine has high contamination rates and is not reliable for confirming UTI by culture in a non-toilet-trained infant. Catheterization or suprapubic aspiration provides a specimen suitable for culture; interpret urinalysis and culture in the clinical context.",
+          "answer": "C",
+          "answerText": "Obtain a catheterized urine specimen for culture",
+          "rationale": "The 2026 AAP guideline recommends catheterized urine for culture in children 2 months to 5 years of age; clean-catch culture is an option when feasible in toilet-trained children. Bag urine may be used in selected screening pathways but should not be used as the definitive culture specimen because contamination is higher. For this 7-month-old, obtain a catheterized specimen; suprapubic aspiration is not the standard culture method specified for this age group in the new guideline.",
           "refs": [
             {
               "organization": "American Academy of Pediatrics",
-              "publicationDate": "2021",
-              "title": "Urinary Tract Infection: Clinical Practice Guideline (reaffirmation and updates)",
-              "url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/"
+              "publicationDate": "2026",
+              "title": "Clinical Practice Guideline for the Diagnosis and Treatment of Urinary Tract Infection in Children From 8 Days to 5 Years of Age",
+              "url": "https://publications.aap.org/pediatrics/article/158/4/e2026078565/209460/Clinical-Practice-Guideline-for-the-Diagnosis-and"
             }
           ]
         },
@@ -7059,27 +7101,33 @@
           "refs": [
             {
               "organization": "Centers for Disease Control and Prevention",
-              "publicationDate": "2025",
-              "title": "Guidelines for Vaccinating Pregnant Women",
-              "url": "https://www.cdc.gov/vaccines-pregnancy/hcp/vaccination-guidelines/index.html"
+              "publicationDate": "2024 (current guidance checked 2027-01-01)",
+              "title": "RSV Vaccine Guidance for Pregnant Women",
+              "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/pregnant-people.html"
             }
           ]
         },
         {
           "id": "PANCE-0371",
           "domain": "Gastrointestinal/Nutrition",
-          "topic": "Average-risk colorectal cancer screening—age-appropriate initiation",
-          "task": "health_maintenance_prevention",
-          "stem": "A healthy 46-year-old with no personal or family history of colorectal cancer, inflammatory bowel disease, or hereditary cancer syndrome asks when screening should begin. Which recommendation is appropriate?",
+          "topic": "Positive fecal immunochemical test—required follow-up",
+          "task": "diagnostic_laboratory_studies",
+          "stem": "A 58-year-old at average risk for colorectal cancer completes an annual fecal immunochemical test (FIT), which returns positive. The patient has no visible bleeding, abdominal symptoms, or anemia. What is the most appropriate next step?",
           "answer": "C",
-          "answerText": "Begin colorectal cancer screening now; accepted strategies include annual FIT or colonoscopy every 10 years, among other recommended options",
-          "rationale": "Average-risk colorectal cancer screening should begin at age 45 for adults in the United States. Several screening strategies are acceptable; an abnormal stool-based test requires diagnostic colonoscopy, and screening continues at recommended intervals based on test and risk.",
+          "answerText": "Arrange a timely colonoscopy to evaluate the positive screening result",
+          "rationale": "A positive stool-based colorectal cancer screening test requires follow-up colonoscopy to complete the screening process. Repeating FIT to verify a positive result is not an appropriate substitute for colonoscopy, even when the patient is asymptomatic.",
           "refs": [
             {
-              "organization": "US Preventive Services Task Force",
+              "organization": "U.S. Preventive Services Task Force",
               "publicationDate": "2021",
-              "title": "Screening for Colorectal Cancer: Recommendation Statement",
-              "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening"
+              "title": "Colorectal Cancer: Screening—Final Recommendation Statement",
+              "url": "https://uspstf.ahrq.gov/uspstf/recommendation/colorectal-cancer-screening"
+            },
+            {
+              "organization": "American Cancer Society",
+              "publicationDate": "2026",
+              "title": "Colorectal Cancer Screening: An Update to the American Cancer Society Guideline",
+              "url": "https://bpspubs.onlinelibrary.wiley.com/doi/full/10.3322/caac.70083"
             }
           ]
         },
@@ -7090,14 +7138,14 @@
           "task": "pharmaceutical_therapeutics",
           "stem": "A 72-year-old has bilateral shoulder and hip-girdle aching, morning stiffness lasting 90 minutes, elevated ESR and CRP, and rapid improvement after a low-dose glucocorticoid trial. There are no symptoms of giant cell arteritis. Which initial medication regimen is most appropriate?",
           "answer": "A",
-          "answerText": "Prednisone 12.5–25 mg orally daily, then taper according to clinical response and inflammatory markers",
-          "rationale": "For polymyalgia rheumatica without features of giant cell arteritis, initial oral prednisone-equivalent dosing is generally 12.5–25 mg daily, individualized to relapse risk and adverse-effect risk. Taper gradually after response, monitor symptoms and inflammatory markers, and reassess for giant cell arteritis if new headache, jaw claudication, or visual symptoms occur.",
+          "answerText": "Prednisone 15–25 mg orally daily, then taper according to clinical response and inflammatory markers",
+          "rationale": "The 2025 EULAR recommendations, published in 2026, advise an initial oral glucocorticoid dose of 15–25 mg/day prednisone-equivalent for new-onset polymyalgia rheumatica, individualized to patient factors, followed by tapering toward 10 mg/day within 1–2 months and aiming to discontinue within 1 year when feasible. Assess glucocorticoid toxicity and bone protection, and reassess for giant cell arteritis if headache, jaw claudication, or visual symptoms emerge.",
           "refs": [
             {
-              "organization": "European League Against Rheumatism/American College of Rheumatology",
-              "publicationDate": "2015",
-              "title": "2015 Recommendations for the Management of Polymyalgia Rheumatica",
-              "url": "https://ard.bmj.com/content/74/10/1799"
+              "organization": "European Alliance of Associations for Rheumatology",
+              "publicationDate": "2025 recommendations; published July 21, 2026",
+              "title": "2025 EULAR Recommendations for the Management of Polymyalgia Rheumatica and Primary Large Vessel Vasculitis",
+              "url": "https://doi.org/10.1016/j.ard.2026.06.009"
             }
           ]
         },
@@ -7109,13 +7157,19 @@
           "stem": "A nurse sustains a hollow-bore needlestick from a source known to have HIV without documented sustained viral suppression. The exposure occurred 2 hours ago. Baseline laboratory testing is being arranged. What is the most appropriate action?",
           "answer": "A",
           "answerText": "Start HIV PEP immediately, ideally as soon as possible and no later than 72 hours, without waiting for all baseline test results",
-          "rationale": "CDC recommends initiating PEP as soon as possible after a substantial-risk exposure and no later than 72 hours. Do not delay the first dose while awaiting laboratory results; provide a 28-day regimen, baseline testing, follow-up HIV testing, and exposure-specific counseling.",
+          "rationale": "For a substantial-risk occupational needlestick exposure, initiate HIV PEP as soon as possible and no later than 72 hours; do not wait for all baseline test results before the first dose. The 2025 U.S. Public Health Service occupational guideline recommends a 28-day regimen, source-patient assessment when feasible, baseline testing, and follow-up testing/counseling. Consult occupational health or an HIV expert promptly for regimen selection and follow-up.",
           "refs": [
             {
-              "organization": "Centers for Disease Control and Prevention",
+              "organization": "U.S. Public Health Service",
               "publicationDate": "2025",
-              "title": "Antiretroviral Postexposure Prophylaxis After Sexual, Injection Drug Use, or Other Nonoccupational Exposure to HIV—CDC Recommendations",
-              "url": "https://www.cdc.gov/mmwr/volumes/74/rr/rr7401a1.htm"
+              "title": "2025 US Public Health Service Guidelines for the Management of Occupational Exposures to HIV and Recommendations for Post-exposure Prophylaxis in Healthcare Settings",
+              "url": "https://stacks.cdc.gov/view/cdc/183609/cdc_183609_DS1.pdf"
+            },
+            {
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "2026-08-06",
+              "title": "HIV at Work: Managing Occupational Exposures",
+              "url": "https://www.cdc.gov/hiv/causes/occupational-transmission.html"
             }
           ]
         },
@@ -7194,18 +7248,18 @@
         {
           "id": "PANCE-0378",
           "domain": "Endocrine",
-          "topic": "Hypothyroidism—monitoring after levothyroxine dose adjustment",
+          "topic": "Cushing syndrome—appropriate initial biochemical screening",
           "task": "diagnostic_laboratory_studies",
-          "stem": "A 42-year-old with primary hypothyroidism has a levothyroxine dose increased today because TSH is elevated. The patient is clinically stable and is not pregnant. When should TSH generally be rechecked to assess the response to this dose change?",
-          "answer": "B",
-          "answerText": "Recheck TSH in approximately 6–8 weeks",
-          "rationale": "After a levothyroxine dose change, TSH requires several weeks to reach a new steady state. Rechecking at about 6–8 weeks allows appropriate titration; earlier testing can misrepresent the full response.",
+          "stem": "A 44-year-old has progressive proximal muscle weakness, easy bruising, facial plethora, and new wide violaceous abdominal striae. The patient has no exogenous glucocorticoid exposure, is not pregnant, and takes no medication that accelerates dexamethasone metabolism. Which is an appropriate initial biochemical screening test for endogenous Cushing syndrome?",
+          "answer": "D",
+          "answerText": "A 1-mg overnight dexamethasone suppression test",
+          "rationale": "The Endocrine Society recommends initial testing with a validated high-accuracy test, including a 1-mg overnight dexamethasone suppression test, at least two late-night salivary cortisol measurements, or at least two 24-hour urinary free cortisol measurements. A random serum cortisol or plasma ACTH is not an appropriate screening test, and imaging to identify the cause should follow biochemical confirmation.",
           "refs": [
             {
-              "organization": "American Thyroid Association",
-              "publicationDate": "2014",
-              "title": "Guidelines for the Treatment of Hypothyroidism",
-              "url": "https://www.liebertpub.com/doi/10.1089/thy.2014.0028"
+              "organization": "Endocrine Society",
+              "publicationDate": "2008; current guideline resource",
+              "title": "The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline",
+              "url": "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome"
             }
           ]
         },
@@ -7235,12 +7289,12 @@
           "stem": "A healthy 4-year-old presents with an incomplete vaccine record. The parent reports that several routine doses were delayed and asks whether the entire series must be restarted. What is the correct general approach?",
           "answer": "D",
           "answerText": "Continue the series using the age-appropriate catch-up schedule; do not restart valid prior doses solely because of a long interval",
-          "rationale": "Delayed vaccine doses do not invalidate properly administered prior doses. Use the current age-appropriate catch-up schedule, respecting minimum ages and intervals; do not restart a series solely because more time has elapsed.",
+          "rationale": "The current CDC catch-up schedule states that a vaccine series does not need to be restarted regardless of the time elapsed between doses. Count valid prior doses, then continue using the age-appropriate catch-up table, minimum ages, minimum intervals, product-specific rules, and current notes. The current CDC schedule is the July 2, 2025 version posted after a March 2026 court order stayed subsequent schedule changes.",
           "refs": [
             {
               "organization": "Centers for Disease Control and Prevention",
-              "publicationDate": "2025",
-              "title": "Catch-up Immunization Schedule for Children and Adolescents",
+              "publicationDate": "2025 (CDC schedule current as of 2027-01-01; July 2, 2025 addendum)",
+              "title": "Catch-up Immunization Schedule for Children and Adolescents (Addendum updated July 2, 2025)",
               "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/child-adolescent-catch-up.html"
             }
           ]
@@ -32784,5 +32838,17 @@
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
     "interpretation": "Counts regenerated from current per-question inventory snapshots through Batch 059. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 520 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+  },
+  "lastContentSynchronization": {
+    "date": "2027-01-01",
+    "batches": [
+      1,
+      9,
+      11,
+      17,
+      18
+    ],
+    "questionRecordsSynchronized": 130,
+    "note": "Synchronized inventory fields from the current committed batch files after evidence corrections, population metadata correction, option-label rebalancing, and semantic duplicate replacements."
   }
 }
