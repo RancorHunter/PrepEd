@@ -27,7 +27,7 @@
     "correctOptionRationaleAlignment": true,
     "sourceCurrentnessAndClaimLevelReview": true
   },
-  "sourceCurrency": "Targeted source-currentness and claim-level verification recorded for all 20 questions; older guideline qualifications remain open for PANCE-1167, PANCE-1171 and PANCE-1177.",
+  "sourceCurrency": "Targeted source-currentness and claim-level checks completed for all 20 questions; all identified source-status checks closed.",
   "semanticDuplicateScreening": "deferred until Exams 3 and 4 are complete",
   "independentClinicalReview": "not performed",
   "overall": "structural checks pass; evidence verification and clinician review remain outstanding",
@@ -130,15 +130,20 @@
     }
   ],
   "sourceCurrentnessAndClaimVerification": {
-    "completed": false,
+    "completed": true,
     "questionsAudited": 20,
-    "fullyClosed": 17,
-    "openItems": [
-      "PANCE-1167: AUA 2014 guideline amended 2019; confirm replacement status",
-      "PANCE-1171: ATS/JRS LAM guideline 2016; confirm whether a newer guideline exists",
-      "PANCE-1177: ACOG CO 713 reaffirmed 2020; confirm any later update"
+    "fullyClosed": 20,
+    "openItems": [],
+    "independentClinicalReview": "not performed",
+    "corrections": [
+      "PANCE-1167: replaced superseded AUA 2014 medical stone guideline with 2026 AUA Part I.",
+      "PANCE-1171: confirmed 2016 ATS/JRS remains latest formal LAM CPG identified; age disclosed.",
+      "PANCE-1177: confirmed ACOG CO 713 reaffirmed 2020; clarified newer SMFM 2025 late-preterm consult does not apply at 29 weeks."
     ],
-    "independentClinicalReview": "not performed"
+    "olderSourcesDisclosed": [
+      "ATS/JRS 2016 LAM guideline (latest formal CPG identified; age disclosed)",
+      "ACOG Committee Opinion No. 713 (2017 interim update; reaffirmed 2020)"
+    ]
   },
   "corrections": [
     {
@@ -146,5 +151,7 @@
       "issue": "Source was Tokyo Guidelines 2018.",
       "resolution": "Updated to ASGE 2021 and WSES 2020 guidance."
     }
-  ]
+  ],
+  "threeIndividualizedDistractorRationalesPerQuestion": true,
+  "keyedAnswerPlaceholderEntriesRemoved": true
 }
