@@ -1,6 +1,6 @@
 {
   "batch": 1,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-001.json",
   "questionCount": 50,
@@ -8,12 +8,12 @@
     "PANCE-0001",
     "PANCE-0050"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "PARTIAL_SOURCE_VERIFICATION",
   "counts": {
     "authored": 50,
     "structurallyValid": 50,
-    "evidenceVerified": 50,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 0,
+    "pendingEvidenceVerification": 50,
     "distractorExplanationsSpecific": 150,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 50,
@@ -65,14 +65,49 @@
     "all50HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll50": true,
-    "rationaleAndClinicalPearlCheckedForAll50": true,
-    "allThreeDistractorsCheckedForAll50": true,
-    "referencesMatchedToQuestionClaimsForAll50": true,
-    "sourceCurrencyReviewedForAll50": true,
-    "all15MedicalContentCategoriesRepresented": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "To be repeated as future batches are added; this 50-item inventory contains no other PANCE batch."
+    "questionContentAndAnswerRationaleReviewedForAll50": true,
+    "distractorExplanationsReviewedForAll50": true,
+    "sourceCurrentnessAndExactClaimCrossCheckForAll50": false,
+    "completedOfficialSourceStatusChecks": [
+      "PANCE-0003",
+      "PANCE-0004",
+      "PANCE-0007",
+      "PANCE-0013",
+      "PANCE-0018",
+      "PANCE-0020",
+      "PANCE-0021",
+      "PANCE-0024",
+      "PANCE-0026",
+      "PANCE-0028",
+      "PANCE-0030",
+      "PANCE-0035",
+      "PANCE-0040",
+      "PANCE-0043"
+    ],
+    "knownCurrentSourcesReviewed": [
+      "PANCE-0003",
+      "PANCE-0004",
+      "PANCE-0007",
+      "PANCE-0013",
+      "PANCE-0018",
+      "PANCE-0020",
+      "PANCE-0021",
+      "PANCE-0024",
+      "PANCE-0026",
+      "PANCE-0028",
+      "PANCE-0030",
+      "PANCE-0035",
+      "PANCE-0040",
+      "PANCE-0043"
+    ],
+    "olderSourcesWithStatusCaveats": [
+      "PANCE-0021",
+      "PANCE-0029",
+      "PANCE-0030",
+      "PANCE-0040",
+      "PANCE-0043"
+    ],
+    "note": "All 50 question stems, keyed answers, rationales, and distractor explanations were inspected in this pass. Only the listed sources received official issuing-body currentness checks; exact source-to-claim support for all 50 remains open. Do not retain the previous blanket EVIDENCE_VERIFIED claim."
   },
   "semanticDuplicateScreen": {
     "method": "Pairwise stem-similarity scan plus manual comparison of diagnosis, tested decision, clinical task, and distractor structure.",
@@ -1083,6 +1118,38 @@
     {
       "id": "PANCE-0047",
       "note": "Completed source metadata for current CDC shingles clinical overview."
+    },
+    {
+      "id": "PANCE-0007",
+      "note": "Corrected the GOLD 2027 antibiotic criteria. The full report requires at least two cardinal symptoms, with increased sputum purulence among them; prior positive sputum culture during a previous exacerbation or mechanical ventilation are separate indications. The previous distractor explanation incorrectly implied purulence alone suffices."
+    },
+    {
+      "id": "PANCE-0018",
+      "note": "ACR issued its 2026 osteoarthritis guideline on 2026-09-14, replacing the 2019 ACR/AF guideline. The question's exercise and weight-loss answer remains supported as a strong foundational recommendation."
+    },
+    {
+      "id": "PANCE-0021",
+      "note": "AAP 2013 AOM guideline remains the published AAP guideline located in this pass. Its age and lack of explicit reaffirmation status are caveats; the specific diagnostic criteria in the question are directly stated in that guideline."
+    },
+    {
+      "id": "PANCE-0024",
+      "note": "USPSTF 2019 HIV screening final recommendation remains listed as Published while a new HIV screening topic is In Progress. The 15–65 age criterion supports screening this 26-year-old."
+    },
+    {
+      "id": "PANCE-0028",
+      "note": "The 2021 AHS consensus supports triptans for moderate/severe acute attacks. The 2025 AHS update concerns parenteral ED migraine treatment and does not supersede this outpatient oral-treatment claim."
+    },
+    {
+      "id": "PANCE-0030",
+      "note": "AAP 2011 simple febrile seizure guideline remains the published AAP guideline located. It supports no routine EEG or neuroimaging in a neurologically healthy child with a simple febrile seizure; its age and lack of explicit reaffirmation status remain caveats."
+    },
+    {
+      "id": "PANCE-0040",
+      "note": "KDIGO's official page confirms the 2021 glomerular-disease guideline is being updated chapter by chapter; 2024/2025 disease-specific updates have been published. The cited general definition chapter remains in the 2021 guideline; nephrotic syndrome definition is supported by the published KDIGO chapter."
+    },
+    {
+      "id": "PANCE-0043",
+      "note": "USPSTF 2018 cervical-screening final recommendation remains published; a draft replacement was posted 2024-12-10. The draft preserves cytology every 3 years for ages 21–29, matching this question. The draft is not the final recommendation."
     }
   ]
 }
