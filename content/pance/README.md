@@ -76,3 +76,12 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - Batch 057: 20 draft questions, PANCE-1141–PANCE-1160; structural validation passed.
 - Total authored inventory: 1,160/1,200 (Exam 4: 260/300).
 - Source currency and semantic duplicate screening remain deferred; questions are not independently clinician-reviewed.
+
+
+## Completion update — Exam 4 Batches 058–059
+
+- Batch 058: 20 draft questions, PANCE-1161–PANCE-1180; structural checks passed; answer keys A5/B5/C5/D5.
+- Batch 059: 20 draft questions, PANCE-1181–PANCE-1200; structural checks passed; answer keys A5/B5/C5/D5.
+- **Total authored inventory: 1,200/1,200.** Exam 4 is complete at 300/300 questions.
+- The final two batches address additional endocrine, renal, occupational/pulmonary, gastrointestinal, obstetric, pediatric, neurologic, psychiatric, dermatologic, ophthalmologic, and professional-practice gap candidates.
+- Source currency, semantic duplicate screening, and independent clinical review remain outstanding. These are draft questions, not independently clinician-reviewed or evidence-verified items.
