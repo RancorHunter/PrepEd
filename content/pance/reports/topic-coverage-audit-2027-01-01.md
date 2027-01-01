@@ -1,3 +1,36 @@
+## Addendum — Batch 034 mapping (2027-01-01)
+
+Batch 034 (PANCE-0681–PANCE-0700) is mapped by primary tested clinical objective. All 20 questions now have a primary `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0681 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0682 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0683 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0684 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0685 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0686 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0687, PANCE-0695, PANCE-0696 | 3 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0688 | 1 |
+| PANCE-DERMA-003 — Vesiculobullous and severe drug reactions | PANCE-0689 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0690 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0691 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0692 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0693 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0694 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0697 | 1 |
+| PANCE-GASTR-007 — Diarrhea, constipation, toxic ingestion, and foreign bodies | PANCE-0698 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0699 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0700 | 1 |
+
+Clinical objectives include cardiac amyloidosis recognition; confirmation of daytime hypoventilation; spontaneous bacterial peritonitis treatment; central diabetes insipidus; acute interstitial nephritis; status epilepticus treatment; compartment syndrome; antiphospholipid syndrome; bullous pemphigoid; neuroleptic malignant syndrome; acute angle-closure glaucoma; shoulder dystocia; Meckel diverticulum; developmental hip dysplasia imaging; Legg-Calvé-Perthes disease; IgA vasculitis; RMSF treatment; C. difficile diarrhea management; informed refusal; and screening-test specificity.
+
+Nearest-fit notes: developmental dysplasia of the hip is assigned to the closest structural musculoskeletal cluster; Legg-Calvé-Perthes and IgA vasculitis are assigned to the metabolic-bone/inflammatory musculoskeletal cluster. These concepts lack dedicated pediatric developmental and systemic vasculitis subclusters. Screening-test specificity is assigned to the nearest public-health/professional-responsibility cluster because clinical epidemiology has no dedicated cluster. These limitations are recorded rather than interpreted as exact taxonomy matches.
+
+Across Batches 034–062, **580 of 1,260 questions** now have explicit primary taxonomy assignments; **680 remain**. Repeated subjects remain valid when scenarios or tested decisions differ. Primary associations do not establish full condition-level or 164-heading coverage.
+
+---
+
 ## Addendum — Batch 035 mapping (2027-01-01)
 
 Batch 035 (PANCE-0701–PANCE-0720) is mapped by primary tested clinical objective. All 20 questions now have a primary `topicInventoryId` and exactly one matching reverse association.
