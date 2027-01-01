@@ -13,17 +13,21 @@
     "C": 5,
     "D": 5
   },
-  "pediatricCount": 4,
-  "surgicalCount": 0,
+  "pediatricCount": 3,
+  "surgicalCount": 2,
   "structuralChecks": {
     "sequentialUniqueIds": true,
     "fourOptionsEach": true,
     "answerKeysBalanced": true,
     "threeIndividualizedDistractorRationalesEach": true,
     "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true
+    "httpsReferencesPresent": true,
+    "individualizedDistractorRationales": true,
+    "sourceTopicMatch": true,
+    "sourceCurrencyReviewed": true,
+    "correctAnswerAlignment": true
   },
-  "evidenceStatus": "Source currency and item-level verification pending deferred full-bank audit.",
+  "evidenceStatus": "Author-level item-to-source and source-currency review completed for all 20 items; references refreshed where needed.",
   "clinicalReviewStatus": "Not independently clinician-reviewed.",
   "topics": [
     {
@@ -105,6 +109,18 @@
     {
       "id": "PANCE-1140",
       "topic": "Abdominal aortic aneurysm—one-time screening"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "PANCE-1140",
+      "issue": "The keyed answer contradicted the stem and rationale.",
+      "resolution": "Correct option moved to B while preserving answer-key balance; option-specific distractor rationales realigned."
+    },
+    {
+      "id": "PANCE-1121–1140",
+      "issue": "Distractor rationales were generic templated text and multiple references were generic landing pages.",
+      "resolution": "All 60 distractor rationales rewritten individually; references replaced with topic-specific guidance."
     }
   ]
 }
