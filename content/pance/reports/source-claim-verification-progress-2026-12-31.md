@@ -621,3 +621,27 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 740 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 057 — PANCE-1141–PANCE-1160 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Updated PANCE-1143 to the 2025 BSR Sjögren disease guideline, PANCE-1144 to the 2025 GLADEL–PANLAR SLE guideline update, PANCE-1154 to the 2024 German Society of Neurology Parkinson guideline, and PANCE-1155 to AAOS 2022 DDH appropriate-use criteria.
+- One source-status caveat remains: PANCE-1158's ACOG Practice Bulletin No. 193 reaffirmation/replacement status was not confirmed.
+- Batch evidence report: `content/pance/reports/batch-057-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-057-qa.json`.
+
+### Regenerated inventory through Batch 057
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1024 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 251 |
+| Pre-2020 reference records | 232 |
+| Unique pre-2020 URLs | 168 |
+| Questions with recorded targeted source/claim review | 480 |
+| Questions still without a recorded targeted source/claim review | 720 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
