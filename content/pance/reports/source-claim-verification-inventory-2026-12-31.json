@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated through Batch 052; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 053; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -27771,7 +27771,7 @@
     },
     {
       "batch": 53,
-      "sha": "38fe7cca6f30785906957054c6df9517458bcafb",
+      "sha": "308ccb85398e4f0fd742b699f09885fea6cfd2c5",
       "questionCount": 20,
       "questions": [
         {
@@ -27785,12 +27785,29 @@
           "rationale": "Extreme thrombocytosis can cause acquired von Willebrand syndrome through loss of high-molecular-weight multimers; assess vWF function before antiplatelet therapy.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Essential thrombocythemia—acquired vWF syndrome",
-              "url": "https://www.hematology.org/education/patients/blood-disorders/essential-thrombocythemia"
+              "organization": "Journal of Hematology & Oncology Advances",
+              "publicationDate": "2025",
+              "title": "Bleeding Complications in JAK2-Variant Essential Thrombocythemia: A Revisit in 2025",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jha2.70088"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Thrombocytopenia is not present; the platelet count is markedly elevated.",
+            "B": "",
+            "C": "Vitamin K deficiency impairs coagulation factor activation, not vWF multimer function.",
+            "D": "Factor VIII inhibitors cause acquired hemophilia and typically produce an isolated prolonged aPTT."
+          },
+          "clinicalPearl": "Very high platelet counts can paradoxically produce acquired vWF dysfunction and bleeding.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 review describes acquired von Willebrand syndrome in extreme thrombocytosis, with adsorption and proteolysis/removal of high-molecular-weight vWF multimers. Mucosal bleeding despite marked thrombocytosis is consistent; vWF functional testing is appropriate before antiplatelet therapy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 review describes acquired von Willebrand syndrome in extreme thrombocytosis, with adsorption and proteolysis/removal of high-molecular-weight vWF multimers. Mucosal bleeding despite marked thrombocytosis is consistent; vWF functional testing is appropriate before antiplatelet therapy."
+          }
         },
         {
           "id": "PANCE-1062",
@@ -27803,30 +27820,64 @@
           "rationale": "Suspected malignant spinal cord compression is an emergency: give corticosteroids when appropriate, obtain urgent MRI, and coordinate definitive oncology and spine treatment.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Multiple myeloma—spinal cord compression",
+              "organization": "National Institute for Health and Care Excellence",
+              "publicationDate": "2023",
+              "title": "Spinal Metastases and Metastatic Spinal Cord Compression (NG234)",
               "url": "https://www.nice.org.uk/guidance/ng234"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine outpatient imaging delays treatment of a neurologic emergency.",
+            "B": "Bisphosphonates do not acutely relieve epidural compression.",
+            "C": "",
+            "D": "Analgesia alone does not prevent irreversible neurologic injury."
+          },
+          "clinicalPearl": "New neurologic deficits in myeloma require emergency evaluation for epidural compression.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NICE treats suspected metastatic spinal cord compression with neurologic signs as an oncologic emergency: urgent MRI (within 24 hours), prompt dexamethasone when indicated, immobilization if instability is suspected, and urgent oncology/spine management."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "NICE treats suspected metastatic spinal cord compression with neurologic signs as an oncologic emergency: urgent MRI (within 24 hours), prompt dexamethasone when indicated, immobilization if instability is suspected, and urgent oncology/spine management."
+          }
         },
         {
           "id": "PANCE-1063",
           "domain": "Musculoskeletal",
           "topic": "Antiphospholipid syndrome—obstetric morbidity",
           "task": "most_likely_diagnosis",
-          "stem": "A patient has recurrent early pregnancy losses and prior unprovoked DVT. Lupus anticoagulant is persistently positive on tests at least 12 weeks apart. Which diagnosis best unifies the findings?",
+          "stem": "A patient has three consecutive early pregnancy losses before 10 weeks and prior unprovoked DVT. Lupus anticoagulant is persistently positive on tests at least 12 weeks apart. Which diagnosis best unifies the findings?",
           "answer": "C",
           "answerText": "Antiphospholipid syndrome",
           "rationale": "APS causes thrombosis and characteristic pregnancy morbidity with persistent antiphospholipid antibodies.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Antiphospholipid syndrome—obstetric morbidity",
-              "url": "https://www.nhlbi.nih.gov/health/antiphospholipid-syndrome"
+              "organization": "European Alliance of Associations for Rheumatology",
+              "publicationDate": "2019",
+              "title": "EULAR Recommendations for the Management of Antiphospholipid Syndrome in Adults",
+              "url": "https://ard.bmj.com/content/early/2019/05/14/annrheumdis-2019-215213"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Von Willebrand disease causes bleeding rather than recurrent thrombosis.",
+            "B": "Factor V Leiden increases venous thrombosis risk but does not explain persistent lupus anticoagulant or the full obstetric pattern.",
+            "C": "",
+            "D": "HELLP is an acute pregnancy complication and does not explain prior unprovoked DVT or persistent antibodies."
+          },
+          "clinicalPearl": "Persistent antiphospholipid antibodies plus qualifying clinical events support APS.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Persistent lupus anticoagulant on repeat testing at least 12 weeks apart plus a qualifying thrombotic event supports APS. The prior unprovoked DVT is the qualifying clinical event; the obstetric history is supportive. Added three consecutive early losses before 10 weeks to make the obstetric history explicit."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Persistent lupus anticoagulant on repeat testing at least 12 weeks apart plus a qualifying thrombotic event supports APS. The prior unprovoked DVT is the qualifying clinical event; the obstetric history is supportive. Added three consecutive early losses before 10 weeks to make the obstetric history explicit."
+          }
         },
         {
           "id": "PANCE-1064",
@@ -27841,10 +27892,27 @@
             {
               "organization": "American College of Rheumatology",
               "publicationDate": "2020",
-              "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
-              "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24180"
+              "title": "2020 ACR Guideline for the Management of Gout",
+              "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41247"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "NSAIDs increase renal and gastrointestinal risk in this patient with advanced CKD and prior peptic ulcer disease.",
+            "B": "An acute flare still requires anti-inflammatory treatment; established urate-lowering therapy is generally continued rather than stopped.",
+            "C": "Antibiotics do not treat crystal-induced inflammation and should be used only when infection is suspected or confirmed.",
+            "D": ""
+          },
+          "clinicalPearl": "Choose acute gout therapy based on renal function and comorbidities; glucocorticoids are useful when NSAIDs or colchicine are unsuitable.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ACR supports glucocorticoids as a first-line flare treatment option when NSAIDs/colchicine are unsuitable; advanced CKD and peptic ulcer disease make NSAIDs undesirable. Continue established urate-lowering therapy during a flare."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ACR supports glucocorticoids as a first-line flare treatment option when NSAIDs/colchicine are unsuitable; advanced CKD and peptic ulcer disease make NSAIDs undesirable. Continue established urate-lowering therapy during a flare."
+          }
         },
         {
           "id": "PANCE-1065",
@@ -27857,12 +27925,29 @@
           "rationale": "Avoid digital cervical examination until placenta previa has been excluded by ultrasound because manipulation can precipitate severe hemorrhage.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Placenta previa—third-trimester bleeding",
-              "url": "https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2018/11/placenta-accreta-spectrum"
+              "organization": "American Academy of Family Physicians",
+              "publicationDate": "2025; corrected 2026-03-06",
+              "title": "Late Pregnancy Bleeding",
+              "url": "https://www.aafp.org/afp/2025/1200/late-pregnancy-bleeding"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A careful sterile speculum examination may be performed when indicated; it is distinct from a digital cervical examination.",
+            "B": "Ultrasound is appropriate to determine placental location.",
+            "C": "Maternal stabilization and fetal assessment are essential initial steps.",
+            "D": ""
+          },
+          "clinicalPearl": "Painless third-trimester bleeding requires placental localization before digital examination.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 review states that digital cervical examination should be avoided when placenta previa is present or placental location is unknown; sterile speculum examination and transvaginal ultrasound are safe. Maternal stabilization and fetal assessment are appropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 review states that digital cervical examination should be avoided when placenta previa is present or placental location is unknown; sterile speculum examination and transvaginal ultrasound are safe. Maternal stabilization and fetal assessment are appropriate."
+          }
         },
         {
           "id": "PANCE-1066",
@@ -27875,12 +27960,29 @@
           "rationale": "Significant hemorrhage with complete placenta previa requires maternal resuscitation and prompt cesarean delivery once the patient is stabilized; avoid digital cervical examination.",
           "refs": [
             {
-              "organization": "American College of Obstetricians and Gynecologists",
-              "publicationDate": "2018; reaffirmed",
-              "title": "Placenta Accreta Spectrum and Placenta Previa guidance",
-              "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/11/placenta-accreta-spectrum"
+              "organization": "American Academy of Family Physicians; American College of Obstetricians and Gynecologists",
+              "publicationDate": "AAFP 2025; ACOG placenta previa guidance 2018",
+              "title": "Late Pregnancy Bleeding; Placenta Previa/Placenta Accreta Spectrum Guidance",
+              "url": "https://www.aafp.org/afp/2025/1200/late-pregnancy-bleeding"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Digital examination can disrupt the placenta and precipitate catastrophic hemorrhage in placenta previa.",
+            "B": "",
+            "C": "Ongoing or hemodynamically significant bleeding is an obstetric emergency and cannot be managed with routine outpatient follow-up.",
+            "D": "Vaginal induction is contraindicated with complete placenta previa because the placenta obstructs the cervical os and bleeding can be severe."
+          },
+          "clinicalPearl": "With placenta previa and significant bleeding, stabilize the mother and deliver by cesarean; never perform a digital cervical examination.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Significant bleeding with complete placenta previa requires maternal resuscitation and cesarean delivery; do not perform a digital cervical examination. The question's stabilization-then-urgent-cesarean pathway is appropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Significant bleeding with complete placenta previa requires maternal resuscitation and cesarean delivery; do not perform a digital cervical examination. The question's stabilization-then-urgent-cesarean pathway is appropriate."
+          }
         },
         {
           "id": "PANCE-1067",
@@ -27893,12 +27995,29 @@
           "rationale": "Ileocolonoscopy with biopsies is central to pediatric IBD diagnosis and classification; upper endoscopy and small-bowel imaging are commonly included.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Pediatric IBD—growth failure",
-              "url": "https://www.naspghan.org/files/documents/pdfs/position-papers/IBD.pdf"
+              "organization": "European Society for Paediatric Gastroenterology, Hepatology and Nutrition",
+              "publicationDate": "2014; Revised Porto Criteria",
+              "title": "ESPGHAN Revised Porto Criteria for the Diagnosis of Inflammatory Bowel Disease in Children and Adolescents",
+              "url": "https://doi.org/10.1097/MPG.0000000000000239"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Fecal occult blood cannot establish IBD subtype or map disease extent.",
+            "C": "Plain radiographs are not diagnostic for chronic IBD.",
+            "D": "A single inflammatory marker is nonspecific and cannot establish diagnosis."
+          },
+          "clinicalPearl": "Growth failure and delayed puberty can be prominent pediatric IBD manifestations.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older source/currentness qualification remains open",
+            "claimAssessment": "The revised Porto criteria recommend upper endoscopy and ileocolonoscopy with biopsies, plus small-bowel imaging in most suspected pediatric IBD cases (which may be deferred in typical UC after endoscopy/histology). Growth failure and delayed puberty are important pediatric presentations. Source age disclosed; no newer diagnostic criteria identified in this pass."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "The revised Porto criteria recommend upper endoscopy and ileocolonoscopy with biopsies, plus small-bowel imaging in most suspected pediatric IBD cases (which may be deferred in typical UC after endoscopy/histology). Growth failure and delayed puberty are important pediatric presentations. Source age disclosed; no newer diagnostic criteria identified in this pass."
+          }
         },
         {
           "id": "PANCE-1068",
@@ -27911,12 +28030,29 @@
           "rationale": "While the child continues eating gluten, upper endoscopy with duodenal biopsies is generally used to confirm celiac disease in North American practice.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Pediatric celiac disease—confirmation",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Diagnosis of Celiac Disease",
               "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/celiac-disease/diagnosis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Stool culture does not confirm celiac disease.",
+            "B": "HLA testing is mainly useful to exclude disease in selected uncertain cases, not routine confirmation.",
+            "C": "",
+            "D": "Repeating serology after gluten restriction can reduce test sensitivity and does not replace confirmatory evaluation."
+          },
+          "clinicalPearl": "Do not start a gluten-free diet before completing diagnostic testing.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "In North American practice, positive tTG-IgA with normal total IgA is generally followed by upper endoscopy and duodenal biopsies while the child continues gluten, unless a validated no-biopsy pathway is specifically met. The stem does not provide a high titer/second-sample EMA criterion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "In North American practice, positive tTG-IgA with normal total IgA is generally followed by upper endoscopy and duodenal biopsies while the child continues gluten, unless a validated no-biopsy pathway is specifically met. The stem does not provide a high titer/second-sample EMA criterion."
+          }
         },
         {
           "id": "PANCE-1069",
@@ -27929,12 +28065,29 @@
           "rationale": "Make the patient non-weight-bearing and arrange urgent orthopedic management; unstable SCFE requires prompt surgical stabilization.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Slipped capital femoral epiphysis—unstable",
+              "organization": "American Academy of Orthopaedic Surgeons",
+              "publicationDate": "Current OrthoInfo resource; accessed 2027-01-01",
+              "title": "Slipped Capital Femoral Epiphysis (SCFE)",
               "url": "https://orthoinfo.aaos.org/en/diseases--conditions/slipped-capital-femoral-epiphysis-scfe/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Observation risks further displacement and femoral head injury.",
+            "B": "Closed reduction in the emergency department is not routine and may increase complications.",
+            "C": "NSAIDs do not stabilize the physis or prevent progression.",
+            "D": ""
+          },
+          "clinicalPearl": "Do not allow weight-bearing in suspected or confirmed SCFE.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "An unstable SCFE with inability to bear weight requires non-weight-bearing and urgent orthopedic stabilization. Avoid forceful reduction in the emergency department."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "An unstable SCFE with inability to bear weight requires non-weight-bearing and urgent orthopedic stabilization. Avoid forceful reduction in the emergency department."
+          }
         },
         {
           "id": "PANCE-1070",
@@ -27947,12 +28100,29 @@
           "rationale": "Obtain urgent synovial fluid and blood cultures and involve orthopedics; in a stable patient, sample before antibiotics to improve microbiologic yield.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Prosthetic joint infection—initial sampling",
+              "organization": "Infectious Diseases Society of America; European Bone and Joint Infection Society",
+              "publicationDate": "IDSA 2013 guideline; EBJIS 2021 definition/practical guide",
+              "title": "Diagnosis and Management of Prosthetic Joint Infection; EBJIS Definition of Periprosthetic Joint Infection",
               "url": "https://www.idsociety.org/practice-guideline/prosthetic-joint-infection/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Intra-articular corticosteroid injection can worsen an untreated joint infection and should not precede diagnostic sampling.",
+            "C": "Serum urate measurement alone cannot diagnose or exclude prosthetic joint infection.",
+            "D": "Empiric outpatient oral antibiotics before aspiration may reduce culture yield and are inadequate for suspected PJI."
+          },
+          "clinicalPearl": "Suspected prosthetic joint infection requires urgent aspiration and specialist management.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older source/currentness qualification remains open",
+            "claimAssessment": "For a medically stable patient with suspected PJI, obtain synovial fluid aspiration for cell count/culture and blood cultures when indicated before antibiotics to improve organism recovery; involve orthopedics promptly. The IDSA guideline is older; the 2021 EBJIS definition supplements diagnostic framework."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "For a medically stable patient with suspected PJI, obtain synovial fluid aspiration for cell count/culture and blood cultures when indicated before antibiotics to improve organism recovery; involve orthopedics promptly. The IDSA guideline is older; the 2021 EBJIS definition supplements diagnostic framework."
+          }
         },
         {
           "id": "PANCE-1071",
@@ -27970,7 +28140,24 @@
               "title": "NEMOS Recommendations for Diagnosis and Differential Diagnosis of NMOSD",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10267280/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Typical MS more often causes shorter spinal cord lesions and unilateral optic neuritis; longitudinally extensive myelitis is a red flag for NMOSD.",
+            "B": "Myasthenia gravis causes fatigable weakness and ocular/bulbar symptoms but does not cause optic nerve inflammation or spinal cord lesions.",
+            "C": "",
+            "D": "ALS causes progressive motor neuron dysfunction without sensory, optic nerve, or inflammatory spinal cord lesions."
+          },
+          "clinicalPearl": "Bilateral severe optic neuritis plus longitudinally extensive myelitis should prompt AQP4-IgG testing for NMOSD.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Severe bilateral/recurrent optic neuritis with longitudinally extensive transverse myelitis is strongly suggestive of NMOSD; AQP4-IgG testing is central to diagnosis and differential evaluation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Severe bilateral/recurrent optic neuritis with longitudinally extensive transverse myelitis is strongly suggestive of NMOSD; AQP4-IgG testing is central to diagnosis and differential evaluation."
+          }
         },
         {
           "id": "PANCE-1072",
@@ -27985,10 +28172,27 @@
             {
               "organization": "U.S. Food and Drug Administration",
               "publicationDate": "2024",
-              "title": "Firdapse (amifampridine) Prescribing Information",
+              "title": "Firdapse (Amifampridine) Prescribing Information",
               "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/208078s010lbl.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Pyridostigmine may provide limited adjunctive benefit but is generally less effective than amifampridine for symptomatic LEMS.",
+            "B": "",
+            "C": "Glucocorticoids are not immediate symptomatic therapy for LEMS and do not replace amifampridine; immunotherapy may be considered in selected cases.",
+            "D": "Dantrolene treats malignant hyperthermia and selected muscle hypermetabolic syndromes, not presynaptic acetylcholine-release failure."
+          },
+          "clinicalPearl": "Amifampridine improves neuromuscular transmission in LEMS; also evaluate for an associated malignancy, especially small-cell lung cancer.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Amifampridine is FDA-approved for symptomatic treatment of LEMS; it blocks presynaptic voltage-gated potassium channels, increasing acetylcholine release."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Amifampridine is FDA-approved for symptomatic treatment of LEMS; it blocks presynaptic voltage-gated potassium channels, increasing acetylcholine release."
+          }
         },
         {
           "id": "PANCE-1073",
@@ -28001,12 +28205,29 @@
           "rationale": "Serial peak expiratory flow measurements at work and away from work can demonstrate a reproducible work-related pattern.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Occupational asthma—objective confirmation",
-              "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html"
+              "organization": "Centers for Disease Control and Prevention / National Institute for Occupational Safety and Health",
+              "publicationDate": "Current clinical resource; page updated 2026, accessed 2027-01-01",
+              "title": "Diagnosing Work-related Asthma",
+              "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "A chest radiograph is often normal and cannot establish a work-related airflow pattern.",
+            "C": "One oxygen saturation does not diagnose asthma or occupational relationship.",
+            "D": "Total IgE alone is insufficiently sensitive and specific to confirm occupational asthma."
+          },
+          "clinicalPearl": "Compare serial peak flows during exposure and periods away from work.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "CDC/NIOSH supports serial peak expiratory flow measurements several times daily during work and away from work over multiple weeks to establish objective work-related airflow variation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "CDC/NIOSH supports serial peak expiratory flow measurements several times daily during work and away from work over multiple weeks to establish objective work-related airflow variation."
+          }
         },
         {
           "id": "PANCE-1074",
@@ -28019,12 +28240,29 @@
           "rationale": "Identify and eliminate the inciting antigen; persistent exposure can drive ongoing inflammation and fibrosis.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Hypersensitivity pneumonitis—antigen avoidance",
-              "url": "https://www.thoracic.org/statements/resources/interstitial-lung-disease/hypersensitivity-pneumonitis.pdf"
+              "organization": "American Thoracic Society / Japanese Respiratory Society / Asociación Latinoamericana de Tórax",
+              "publicationDate": "2020",
+              "title": "Diagnosis of Hypersensitivity Pneumonitis in Adults: Official ATS/JRS/ALAT Clinical Practice Guideline",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Bronchodilators do not remove the antigen driving disease.",
+            "B": "Antibiotics do not treat immune-mediated hypersensitivity pneumonitis without infection.",
+            "C": "Continuing bird exposure risks ongoing disease despite symptomatic treatment.",
+            "D": ""
+          },
+          "clinicalPearl": "Antigen avoidance is foundational treatment for hypersensitivity pneumonitis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Antigen identification and avoidance are foundational in HP; continued bird antigen exposure can sustain inflammation and promote fibrosis. The 2020 guideline remains the principal diagnostic guideline identified."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Antigen identification and avoidance are foundational in HP; continued bird antigen exposure can sustain inflammation and promote fibrosis. The 2020 guideline remains the principal diagnostic guideline identified."
+          }
         },
         {
           "id": "PANCE-1075",
@@ -28037,12 +28275,29 @@
           "rationale": "IgA nephropathy classically causes episodic hematuria concurrent with or shortly after mucosal infections, with typically normal complement.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "IgA nephropathy—synpharyngitic hematuria",
-              "url": "https://www.niddk.nih.gov/health-information/kidney-disease/iga-nephropathy"
+              "organization": "Kidney Disease: Improving Global Outcomes",
+              "publicationDate": "2025",
+              "title": "KDIGO 2025 Clinical Practice Guideline for the Management of IgA Nephropathy and IgA Vasculitis",
+              "url": "https://kdigo.org/guidelines/iga-nephropathy/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Poststreptococcal GN usually follows infection after a latent interval and often has low C3.",
+            "C": "Alport syndrome causes persistent hematuria and may include hearing abnormalities and family history.",
+            "D": "Minimal change disease typically presents with nephrotic syndrome, not isolated synpharyngitic hematuria."
+          },
+          "clinicalPearl": "Synpharyngitic hematuria with normal complement suggests IgA nephropathy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 KDIGO guideline is the current IgAN/IgAV guideline. Synpharyngitic hematuria with normal complement is a classic clinical presentation of IgA nephropathy; diagnosis and risk stratification require nephrology assessment and usually biopsy when clinically indicated."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 KDIGO guideline is the current IgAN/IgAV guideline. Synpharyngitic hematuria with normal complement is a classic clinical presentation of IgA nephropathy; diagnosis and risk stratification require nephrology assessment and usually biopsy when clinically indicated."
+          }
         },
         {
           "id": "PANCE-1076",
@@ -28055,12 +28310,29 @@
           "rationale": "Drug-induced AIN causes AKI with sterile pyuria and sometimes white-cell casts; the classic fever-rash-eosinophilia triad is often absent.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Drug-induced acute interstitial nephritis",
+              "organization": "National Library of Medicine, NCBI Bookshelf",
+              "publicationDate": "Current online clinical review; accessed 2027-01-01",
+              "title": "Drug-Induced Acute Interstitial Nephritis",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK557537/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "ATN more often has muddy brown granular casts and ischemic or toxic insult.",
+            "B": "",
+            "C": "Prerenal azotemia generally has bland sediment and improves with correction of hypoperfusion.",
+            "D": "Pyelonephritis usually has compatible infectious symptoms or positive culture, though culture-negative cases occur."
+          },
+          "clinicalPearl": "Consider AIN after a new medication with unexplained AKI and sterile pyuria.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "PPIs are recognized causes of drug-induced AIN. AKI with sterile pyuria and WBC casts supports AIN; fever, rash and eosinophilia are not required and the classic triad is often absent."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "PPIs are recognized causes of drug-induced AIN. AKI with sterile pyuria and WBC casts supports AIN; fever, rash and eosinophilia are not required and the classic triad is often absent."
+          }
         },
         {
           "id": "PANCE-1077",
@@ -28073,12 +28345,29 @@
           "rationale": "Treat central retinal artery occlusion as an acute ischemic stroke equivalent: arrange immediate stroke evaluation and assess for eligible reperfusion therapy.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Central retinal artery occlusion—emergency",
-              "url": "https://www.aao.org/eyenet/article/retinal-and-ophthalmic-artery-occlusions"
+              "organization": "American Heart Association",
+              "publicationDate": "2021",
+              "title": "Management of Central Retinal Artery Occlusion: A Scientific Statement From the AHA",
+              "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000366"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient follow-up risks missing an associated cerebral or vascular emergency.",
+            "B": "Topical antibiotics do not treat retinal arterial ischemia.",
+            "C": "",
+            "D": "Observation alone is inappropriate because urgent stroke evaluation is required."
+          },
+          "clinicalPearl": "Acute retinal arterial occlusion requires immediate stroke-center evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "AHA identifies acute CRAO as an ischemic stroke and medical emergency requiring rapid triage to emergency/stroke care and urgent vascular risk evaluation. The pale retina and cherry-red spot support CRAO."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AHA identifies acute CRAO as an ischemic stroke and medical emergency requiring rapid triage to emergency/stroke care and urgent vascular risk evaluation. The pale retina and cherry-red spot support CRAO."
+          }
         },
         {
           "id": "PANCE-1078",
@@ -28091,12 +28380,29 @@
           "rationale": "Arrange immediate same-day ophthalmologic evaluation for suspected retinal detachment; timely repair can preserve vision.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Retinal detachment—urgent referral",
+              "organization": "American Academy of Ophthalmology",
+              "publicationDate": "Current online patient/clinical resource; accessed 2027-01-01",
+              "title": "Retinal Detachment",
               "url": "https://www.aao.org/eye-health/diseases/what-is-retinal-detachment"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Migraine treatment without examination can delay vision-saving care.",
+            "C": "Routine refraction does not evaluate a retinal emergency.",
+            "D": "Lubricating drops do not address a detached retina."
+          },
+          "clinicalPearl": "Flashes, floaters, and a curtain-like field defect are retinal detachment warning symptoms.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "New flashes, numerous floaters and a curtain-like field defect are retinal detachment warning symptoms requiring immediate same-day ophthalmologic assessment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "New flashes, numerous floaters and a curtain-like field defect are retinal detachment warning symptoms requiring immediate same-day ophthalmologic assessment."
+          }
         },
         {
           "id": "PANCE-1079",
@@ -28109,12 +28415,29 @@
           "rationale": "Severe babesiosis requires hospital management, combination antimicrobial therapy, and consideration of red-cell exchange for high parasitemia or severe hemolysis/organ compromise.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Babesiosis—severe disease",
-              "url": "https://www.cdc.gov/babesiosis/hcp/clinical-care/index.html"
+              "organization": "Infectious Diseases Society of America",
+              "publicationDate": "2020",
+              "title": "IDSA 2020 Guideline on Diagnosis and Management of Babesiosis",
+              "url": "https://www.idsociety.org/practice-guideline/babesiosis/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Doxycycline treats anaplasmosis and Lyme disease but is not adequate babesiosis therapy.",
+            "B": "",
+            "C": "Oseltamivir has no activity against Babesia parasites.",
+            "D": "Observation alone is inappropriate in severe babesiosis with organ dysfunction."
+          },
+          "clinicalPearl": "Asplenia increases risk of severe babesiosis; severe cases may need exchange transfusion.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "IDSA recommends atovaquone plus azithromycin (preferred) or clindamycin plus quinine. In selected severe disease, exchange transfusion may be considered for parasitemia >10% or severe hemolytic anemia/pulmonary, renal or hepatic compromise. Corrected distractor rationale mapping."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "IDSA recommends atovaquone plus azithromycin (preferred) or clindamycin plus quinine. In selected severe disease, exchange transfusion may be considered for parasitemia >10% or severe hemolytic anemia/pulmonary, renal or hepatic compromise. Corrected distractor rationale mapping."
+          }
         },
         {
           "id": "PANCE-1080",
@@ -28127,14 +28450,42 @@
           "rationale": "Treat reversible contributors such as hypoxia, infection, medication effects, and delirium, then assess understanding, appreciation, reasoning, and communication of a choice for this decision.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Decision-making capacity—delirium",
-              "url": "https://www.aafp.org/pubs/afp/issues/2018/0701/p40.html"
+              "organization": "American Academy of Family Physicians",
+              "publicationDate": "2018",
+              "title": "Evaluating Medical Decision-Making Capacity in Practice",
+              "url": "https://www.aafp.org/afp/2018/0701/p40"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Age alone does not establish incapacity.",
+            "B": "A cognitive screening score alone does not determine decision-making capacity.",
+            "C": "Family disagreement does not establish that the patient lacks capacity.",
+            "D": ""
+          },
+          "clinicalPearl": "Capacity is decision-specific and may fluctuate; address reversible impairment first when feasible.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older source/currentness qualification remains open",
+            "claimAssessment": "Capacity assessment addresses understanding, appreciation, reasoning and communicating a choice; first identify communication barriers and reversible causes such as infection, hypoxia, medication effects and delirium. The source is older but the core framework remains standard; age disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "Capacity assessment addresses understanding, appreciation, reasoning and communicating a choice; first identify communication barriers and reversible causes such as infection, hypoxia, medication effects and delirium. The source is older but the core framework remains standard; age disclosed."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit recorded for 20 questions; three older-source qualifications remain open",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 17,
+        "openSourceStatusIds": [
+          "PANCE-1067",
+          "PANCE-1070",
+          "PANCE-1080"
+        ],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 54,
@@ -30343,13 +30694,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1036,
+    "uniqueUrls": 1034,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 286,
-    "pre2020ReferenceRecords": 228,
-    "uniquePre2020Urls": 168,
-    "questionLevelAuditsRecorded": 380,
-    "answerRationaleDistractorAuditsRecorded": 380,
+    "referencesWithoutPublicationDate": 277,
+    "pre2020ReferenceRecords": 230,
+    "uniquePre2020Urls": 170,
+    "questionLevelAuditsRecorded": 400,
+    "answerRationaleDistractorAuditsRecorded": 400,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -30357,6 +30708,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 052. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 380 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 053. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 400 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
