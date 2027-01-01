@@ -1,3 +1,36 @@
+## Addendum — Batch 036 mapping (2027-01-01)
+
+Batch 036 (PANCE-0721–PANCE-0740) is mapped by primary tested clinical objective. All 20 questions now have a primary `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0721, PANCE-0722 | 2 |
+| PANCE-EENT-004 — Oropharyngeal, laryngeal, and salivary disorders | PANCE-0723 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0724, PANCE-0726 | 2 |
+| PANCE-GASTR-001 — Esophageal and gastric disorders | PANCE-0725 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0727 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0728 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0729 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0730 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0731 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0732 | 1 |
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0733 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0734 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0735 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0736 | 1 |
+| PANCE-DERMA-001 — Acneiform, follicular, and inflammatory eruptions | PANCE-0737 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0738 | 1 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0739 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0740 | 1 |
+
+Clinical objectives covered: 0721 sudden sensorineural hearing loss; 0722 cholesteatoma; 0723 peritonsillar abscess; 0724 acute pancreatitis; 0725 Barrett esophagus with dysplasia; 0726 acute cholangitis; 0727 myasthenic crisis; 0728 normal-pressure hydrocephalus; 0729 pediatric minimal change disease; 0730 life-threatening hyperkalemia; 0731 polycythemia vera; 0732 sickle-cell acute chest syndrome; 0733 hypertrophic cardiomyopathy risk stratification; 0734 acute rheumatic fever with carditis; 0735 adolescent obstructive sleep apnea; 0736 primary hyperparathyroidism; 0737 hidradenitis suppurativa; 0738 obsessive-compulsive disorder; 0739 cauda equina syndrome; 0740 informed consent and teach-back.
+
+The repeated ear/vestibular and biliary/pancreatic clusters are retained because the individual questions test distinct diagnoses and decisions. PANCE-0739 is assigned to the spinal-disorder cluster because the scenario tests recognition and urgent decompression of cauda equina compression. These are primary mappings; they do not by themselves establish adequate coverage of all conditions, clinical tasks, or 164 illustrative headings.
+
+Across Batches 036–062, **540 of 1,260 questions** now have explicit primary taxonomy assignments; **720 remain**. Topic repetition is appropriate where questions test distinct clinical scenarios or learning objectives. The original outlined topics remain the coverage target.
+
+---
+
 # PANCE topic-coverage audit — 2027-01-01
 
 ## Governing scope
