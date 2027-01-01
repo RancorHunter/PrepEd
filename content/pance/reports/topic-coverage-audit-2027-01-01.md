@@ -484,3 +484,33 @@ Batch 045 (PANCE-0901–PANCE-0920) has been mapped to primary taxonomy clusters
 This batch includes foundational HFrEF therapy, Brugada syndrome recognition, bronchiectasis exacerbation, lung-cancer screening, variceal hemorrhage, acute pancreatitis, insulinoma evaluation, hereditary hemochromatosis, Lyme carditis, membranous nephropathy, septic bursitis, ovarian cancer referral, PTSD psychotherapy, infant bronchiolitis, febrile-infant evaluation, neonatal hyperbilirubinemia, adolescent scoliosis, congenital hypothyroidism, bacterial keratitis, and qualified-interpreter use. The febrile-infant evaluation is assigned to the nearest infectious-disease cluster; neonatal hyperbilirubinemia to transfusion/immunohematology; and interpreter access to ethics/communication. These nearest-cluster assignments expose taxonomy-granularity limitations and do not imply those specific topics are fully represented.
 
 Across Batches 045–062, **360 of 1,260 questions** now have explicit primary taxonomy assignments. The other 900 remain to be mapped. Primary associations do not establish adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated subjects remain appropriate when clinical scenarios and tested tasks differ.
+
+
+## Addendum — Batch 044 mapping (2027-01-01)
+
+Batch 044 (PANCE-0881–PANCE-0900) is mapped to primary expanded-taxonomy clusters according to the clinical objective tested.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0881 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0882 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0883 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0884 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0885, PANCE-0886 | 2 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0887 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0888 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0889 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0890 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0891 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0892 | 1 |
+| PANCE-DERMA-005 — Skin neoplasms and premalignant lesions | PANCE-0893 | 1 |
+| PANCE-DERMA-003 — Vesiculobullous and severe drug reactions | PANCE-0894 | 1 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0895 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0896, PANCE-0897 | 2 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0898 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0899 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0900 | 1 |
+
+The mapped scenarios include adrenal reserve testing, primary hyperparathyroidism, thyroid nodule evaluation, DKA with severe hypokalemia, appendicitis imaging, diverticular abscess source control, pediatric minimal-change disease, drug-induced interstitial nephritis, Bell palsy treatment, focal impaired-awareness seizures, acute mania, alcohol-withdrawal seizure prevention, melanoma biopsy, erythema multiforme, bacterial rhinosinusitis, empiric meningitis therapy, latent TB evaluation, pediatric otitis media, pediatric oral rehydration, and MIS-C. MIS-C is placed in the nearest viral-infection cluster; the taxonomy lacks a dedicated postinfectious pediatric inflammatory syndrome concept. This assignment does not establish adequate coverage of MIS-C.
+
+Across Batches 044–062, **380 of 1,260 questions** now have explicit primary taxonomy assignments; **880 remain**. Repeated subject matter remains valid where questions test distinct decisions or tasks. Primary-cluster counts do not demonstrate condition-level coverage or traceability across all 164 illustrative headings.
