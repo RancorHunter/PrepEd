@@ -14,7 +14,7 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 | ID | Source/currentness and claim result |
 |---|---|
-| 0681 | **ACC 2025 ATTR cardiac amyloidosis guidance:** voltage-mass discordance, restrictive physiology, and apical-sparing strain raise suspicion for cardiac amyloidosis. Apical sparing is supportive, not diagnostic; confirm amyloid type using monoclonal-protein testing and appropriate bone-tracer imaging and/or tissue diagnosis. |
+| 0681 | **ACC 2025 ATTR cardiac amyloidosis guidance:** voltage-mass discordance, restrictive physiology, and apical-sparing strain raise suspicion for cardiac amyloidosis. Apical sparing is supportive, not diagnostic. First exclude AL using serum free light chains plus serum and urine immunofixation; if no monoclonal protein is present, bone-tracer scintigraphy with SPECT can establish ATTR-CM noninvasively. A monoclonal protein or discordant results require tissue biopsy and amyloid typing. Added the ASH 2026 light-chain amyloidosis guideline. |
 | 0682 | **ATS 2019 OHS guideline:** diagnosis requires obesity, sleep-disordered breathing, and awake PaCO2 ≥45 mm Hg after excluding other causes. ABG establishes daytime hypercapnia; serum bicarbonate is a screening clue, not confirmation. No replacement formal ATS guideline was identified in this pass. |
 | 0683 | **AASLD 2021 ascites/SBP guidance:** ascitic PMN ≥250/mm³ warrants empiric IV antibiotics before cultures finalize; community-acquired SBP is commonly treated with an IV third-generation cephalosporin. Albumin is indicated in higher-risk patients, particularly with creatinine >1 mg/dL, BUN >30 mg/dL, or bilirubin >4 mg/dL. |
 | 0684 | **NIDDK diabetes insipidus resource:** hypernatremia/hyperosmolality with inappropriately dilute urine and concentration after desmopressin supports central DI. The online page did not display a publication date. |
@@ -57,8 +57,16 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 - Exactly 20 questions, IDs PANCE-0681–PANCE-0700, unique and sequential.
 - Four answer choices and one valid keyed answer per question.
-- Three individualized non-keyed distractor explanations per question; keyed-answer placeholder retained.
+- Exactly three individualized, nonempty non-keyed distractor explanations per question; keyed-answer placeholders removed during final reconciliation.
 - All 20 questions have identifiable HTTPS references.
 - Answer-key distribution remains A5/B5/C5/D5.
 - Structural and targeted source/claim checks completed; semantic duplicate adjudication is tracked separately.
 - No independent clinician review is claimed.
+
+
+## Final reconciliation — 2027-01-01
+
+- **PANCE-0681:** made the diagnostic sequence explicit: exclude AL with serum free light chains and serum/urine immunofixation; if no monoclonal protein is present, bone-tracer scintigraphy with SPECT can establish ATTR-CM noninvasively. Monoclonal protein or discordant findings require tissue biopsy and typing. Added the ASH 2026 light-chain amyloidosis guideline.
+- Corrected PANCE-0698's AGA update metadata to year-only (2026), avoiding an unsupported month designation.
+- Removed keyed-answer placeholders from all distractor maps; every item now has exactly three nonempty explanations mapped only to incorrect options. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
+- Final validation: 20 unique sequential IDs, four options and valid key per item, three non-keyed distractors, A5/B5/C5/D5, and rationale/pearl/HTTPS references present for all 20.
