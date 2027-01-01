@@ -44,3 +44,19 @@
 ## Limitations
 
 This is a targeted source and claim audit, not independent clinician review. Source-age metadata alone does not establish obsolescence. The semantic duplicate review remains manual and does not claim automated similarity scoring.
+
+
+## Post-audit semantic duplicate correction — 2027-01-01
+
+A follow-up comparison against the complete inventory of earlier questions identified two tested-decision repeats that were not caught by the initial topic-title check. The earlier content above is retained as an audit trail; the following corrections supersede the affected statements:
+
+- **PANCE-0398:** The original annual diabetic foot-examination item duplicated PANCE-0253 and has been replaced. The current item tests the 2026 Endocrine Society recommendation for girls aged 7–8 years with isolated Tanner B2 development: periodic examinations every 4–6 months rather than immediate laboratory testing or imaging when there is no rapid progression or CNS symptom.
+- **PANCE-0400:** The original signed-note correction item duplicated the decisions tested in PANCE-0340 and PANCE-0379 and has been replaced. The current item tests the HIPAA right-of-access deadline: action within 30 calendar days, with one additional period of up to 30 days only when written notice is provided within the initial period.
+- Removed redundant option-letter prefixes from all Batch 019 distractor explanations. This avoids embedded labels that could conflict with the keyed option map; explanations remain keyed by option letter in the data structure.
+- Final Batch 019 structural verification after these changes: 20/20 questions; 20 unique sequential IDs; four options per item; 60 distractor rationales; answer distribution A5/B5/C5/D5; pediatric overlay 6; surgical overlay 4.
+- The current QA, inventory, and progress report have been synchronized. No independent clinician review, runtime integration, CI validation, merge, or deployment is claimed.
+
+Additional sources for the replacement items:
+- Endocrine Society 2026 central precocious puberty guideline: https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty
+- 45 CFR §164.524: https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xhtml/CFR-2025-title45-vol2-sec164-524.html
+- HHS explanation of the 30-day response deadline and one extension: https://www.hhs.gov/hipaa/for-professionals/faq/how-timely-must-a-covered-entity-be/index.html
