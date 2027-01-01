@@ -21,18 +21,40 @@
   "threeIndividualizedDistractorRationalesPerQuestion": true,
   "clinicalPearlsPresent": true,
   "topicReferencesPresent": true,
-  "authoringStatus": "draft",
+  "authoringStatus": "evidence_based_verified",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20/20 questions; see batch-036-evidence-audit-2026-12-31.md. One NCCN PV source version-date limitation is explicitly disclosed in the report.",
-  "semanticDuplicateScreen": "Completed in the full-bank semantic duplicate adjudication pass; see semantic-duplicate-adjudication-2026-12-31.md.",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20/20 questions; see batch-036-evidence-audit-2027-01-01.md. Older and undated sources and the NCCN PV version-date limitation are explicitly disclosed.",
+  "semanticDuplicateScreen": "Full-bank semantic duplicate adjudication remains outstanding; not completed in this batch audit.",
   "structuralChecks": "passed",
-  "evidenceStatus": "complete targeted source/claim verification for 20/20 questions; not independent clinician review.",
+  "evidenceStatus": "complete targeted source/claim/distractor verification for 20/20 questions; not independent clinician review.",
   "corrections": [
-    "PANCE-0721: clarified steroid recommendation as an option within 2 weeks after shared decision-making",
-    "PANCE-0734: added evidence of preceding group A streptococcal infection",
-    "PANCE-0735: corrected pediatric OSA diagnostic test to attended polysomnography",
-    "PANCE-0736: updated PHPT source to 2022 Fifth International Workshop and added repeat-testing criterion",
-    "QA status reconciled with the completed Batch 036 evidence audit; removed stale partial-evidence and deferred-duplicate statuses."
+    "PANCE-0721: clarified initial corticosteroids as an option within 2 weeks after shared decision-making.",
+    "PANCE-0727: added 2025 ABN autoimmune MG guideline and emergency respiratory-management recommendations.",
+    "PANCE-0733: updated to 2026 multisociety HCM guideline; specified recent arrhythmic syncope and first-degree relative with HCM-related sudden death at age 42; corrected sports-participation language.",
+    "PANCE-0734: added evidence of preceding group A streptococcal infection.",
+    "PANCE-0735: corrected pediatric OSA diagnostic test to attended polysomnography and remapped distractor explanations to actual options.",
+    "PANCE-0736: updated PHPT source to 2022 Fifth International Workshop and added repeat-testing criterion.",
+    "PANCE-0737: added 2026 joint AAD-HSF hidradenitis suppurativa guideline.",
+    "Removed keyed-answer placeholders from all distractor maps; exactly three nonempty non-keyed explanations remain per question."
   ],
-  "overall": "structural checks pass; targeted source-currentness and claim-level verification complete for all 20 questions; full-bank source adjudication remains partial; independent clinical review not performed"
+  "overall": "Structural checks pass; targeted source-currentness and keyed-claim/rationale/distractor verification complete for all 20 questions; full-bank source inventory and semantic duplicate adjudication remain outstanding; independent clinical review not performed.",
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "firstId": "PANCE-0721",
+    "lastId": "PANCE-0740",
+    "sequential": true,
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "fourOptions": true,
+    "validAnswerKeys": true,
+    "exactlyThreeNonkeyedDistractorRationales": true,
+    "allRationalesPearlsReferencesPresent": true,
+    "allAuthoringStatusesEvidenceVerified": true,
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
