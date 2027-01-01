@@ -1,3 +1,36 @@
+## Addendum — Batch 031 mapping (2027-01-01)
+
+Batch 031 (PANCE-0621–PANCE-0640) is mapped by primary tested clinical objective. All 20 records have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0621, PANCE-0623 | 2 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0622 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0624 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0625 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0626 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0627, PANCE-0628 | 2 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0629 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0630 | 1 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0631 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0632 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0633 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0634 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0635 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0636 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0637 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0638 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0639 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0640 | 1 |
+
+The batch covers tamponade requiring immediate drainage; acute type B dissection anti-impulse therapy; acute severe mitral regurgitation in endocarditis; complicated parapneumonic effusion/empyema; fistulizing Crohn disease; acute mesenteric ischemia imaging; primary aldosteronism screening and adrenal crisis; membranous nephropathy; Huntington disease; cauda equina emergency management; septic arthritis aspiration; scleroderma renal crisis; febrile neutropenia; G6PD-related hemolysis; placental abruption; Hirschsprung disease; central retinal vein occlusion; serotonin syndrome; and predictive value in low-prevalence screening.
+
+PANCE-0639 is provisionally assigned to the nearest substance-related cluster; the taxonomy lacks a dedicated toxidrome/adverse-drug-reaction category. PANCE-0640 is provisionally assigned to the nearest public-health cluster; diagnostic accuracy and clinical epidemiology need a dedicated category. These are traceability workarounds, not exact conceptual matches.
+
+Across Batches 031–062, **640 of 1,260 questions** now have explicit primary taxonomy assignments; **620 remain**. Primary mapping does not establish adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated subjects remain appropriate when scenarios and tested objectives differ.
+
+---
+
 ## Addendum — Batch 032 mapping (2027-01-01)
 
 Batch 032 (PANCE-0641–PANCE-0660) is mapped by primary tested clinical objective. All 20 records have a valid `topicInventoryId` and exactly one matching reverse association.
