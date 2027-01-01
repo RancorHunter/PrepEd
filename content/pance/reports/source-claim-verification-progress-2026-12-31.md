@@ -773,3 +773,13 @@ These counts do not establish that every dated source is current. All undated an
 - PANCE-1177: confirmed ACOG Committee Opinion No. 713 (2017 interim update) reaffirmed 2020. SMFM Consult #58 reaffirmed 2025 addresses late-preterm corticosteroids and does not replace the 29-week recommendation. Age remains disclosed.
 - Removed empty keyed-answer placeholders from all 40 questions across Batches 056 and 058; each map now contains exactly three nonempty explanations mapped to incorrect options. QA and evidence reports reconciled.
 - These source-status checks do not imply that older evidence has been newly reviewed. Independent clinician review and full-bank source adjudication remain outstanding.
+
+
+## ACOG and older-source reconciliation — Batches 052 and 053 (2027-01-01)
+
+- PANCE-1049: confirmed ACOG Practice Bulletin No. 193 (2018) reaffirmed in 2025; added SASGOG's ectopic-pregnancy management pearl (2024; minor revision March 2026) for current claim support. Hemodynamic instability with suspected rupture requires immediate resuscitation and operative management.
+- PANCE-1067: confirmed the 2014 ESPGHAN Revised Porto Criteria remain the latest formal ESPGHAN pediatric IBD diagnostic criteria identified; current WGO IBD guidance continues to reference the recommended endoscopy/biopsy and small-bowel imaging workup. Source age remains disclosed.
+- PANCE-1070: identified the IDSA 2013 PJI guideline as archived on IDSA's current guideline index. Removed it as the principal reference and replaced it with AAOS 2021 PJI CPG and EBJIS 2021 practical guide; both support prompt aspiration/culture before antibiotics when clinically stable.
+- PANCE-1080: added a 2024 peer-reviewed review confirming the four-ability capacity framework (understanding, appreciation, reasoning, communication); retained AAFP 2018 practical review and disclosed its age.
+- Removed empty keyed-answer placeholders across all 40 questions in Batches 052 and 053. All 20-item QA records now show 20/20 targeted checks closed and list older sources explicitly.
+- No independent clinician review is claimed; bank-wide source and semantic duplicate adjudication remain partial.
