@@ -8,12 +8,12 @@
     "PANCE-0051",
     "PANCE-0070"
   ],
-  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
+  "status": "PARTIAL_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 0,
+    "pendingEvidenceVerification": 20,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -67,16 +67,34 @@
     "all20HaveBlueprintTaskAndDomain": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesExistAndMatchQuestionClaimsForAll20": true,
+    "questionContentAndAll60DistractorExplanationsInspected": true,
+    "correctAnswerAndRationaleInspectedForAll20": true,
+    "officialSourceCurrentnessAndExactClaimChecksCompletedFor": [
+      "PANCE-0051",
+      "PANCE-0052",
+      "PANCE-0055",
+      "PANCE-0056",
+      "PANCE-0057",
+      "PANCE-0058",
+      "PANCE-0060",
+      "PANCE-0061",
+      "PANCE-0062",
+      "PANCE-0063",
+      "PANCE-0064",
+      "PANCE-0065",
+      "PANCE-0067",
+      "PANCE-0069"
+    ],
+    "remainingSourceChecks": [
+      "PANCE-0053",
+      "PANCE-0054",
+      "PANCE-0059",
+      "PANCE-0066",
+      "PANCE-0068",
+      "PANCE-0070"
+    ],
     "sourceCurrencyReviewedForAll20": false,
-    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
-    "referencesMatchedToQuestionClaimsForAll20": true,
-    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "replacementItemsSourceCurrencyReviewed": true
+    "note": "Question content and distractors were inspected, but the entire batch has not been source-verified. The current ADA 2027 Standards supersede the 2026 edition; the diabetes confirmation question was updated accordingly. The 2026 ASH ITP guideline focuses on adult initial/second-line treatment; ASH retains the 2019 guideline for diagnostic evaluation."
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -508,6 +526,42 @@
     {
       "id": "PANCE-0070",
       "note": "Corrected the reference from an industry-gift opinion to AMA Opinion 1.2.8, Gifts from Patients."
+    },
+    {
+      "id": "PANCE-0055",
+      "note": "Updated the reference from ADA Standards of Care 2026 to 2027, which was available by 2026-12-31. The 2027 Standards retain the rule that two abnormal results, including two A1C results ≥6.5%, confirm diabetes in the absence of unequivocal hyperglycemia."
+    },
+    {
+      "id": "PANCE-0060",
+      "note": "ASH's current guideline page now identifies 2026 adult ITP guidelines for initial and second-line treatment, while explicitly retaining the 2019 ASH guideline for diagnosis and other aspects of ITP care. The peripheral-smear diagnostic claim remains aligned with the retained 2019 diagnostic guidance."
+    },
+    {
+      "id": "PANCE-0061",
+      "note": "CDC STI Treatment Guidelines remain explicit that all pregnant patients should receive serologic syphilis screening at the first prenatal visit. Repeat testing at 28 weeks and delivery under CDC guidance is based on increased risk/high-prevalence settings."
+    },
+    {
+      "id": "PANCE-0062",
+      "note": "AAOS 2022 major-extremity-trauma guideline supports prompt IV antibiotics and operative debridement as soon as reasonable, ideally before 24 hours. AAOS OrthoInfo was updated in 2026 and reinforces open-fracture urgency."
+    },
+    {
+      "id": "PANCE-0063",
+      "note": "Updated AHA/ASA 2026 acute ischemic stroke guideline is the current source; establishing last-known-well is central to time-dependent reperfusion evaluation."
+    },
+    {
+      "id": "PANCE-0064",
+      "note": "USPSTF 2023 adult depression screening recommendation remains the current final recommendation. It requires systems for diagnostic evaluation and evidence-based care; it does not establish a benefit for universal suicide-risk screening."
+    },
+    {
+      "id": "PANCE-0065",
+      "note": "GINA 2026 report supports daily low-dose ICS as preferred Step 2 initial controller for children 6–11 with symptoms 3–4 days per week; SABA-only and LABA monotherapy are not appropriate."
+    },
+    {
+      "id": "PANCE-0067",
+      "note": "AASM 2017 diagnostic guideline remains the adult OSA diagnostic guideline located; it supports either technically adequate HSAT or polysomnography in uncomplicated adults at increased risk of moderate-to-severe OSA and prohibits diagnosis by questionnaire alone."
+    },
+    {
+      "id": "PANCE-0069",
+      "note": "CDC U.S. MEC 2024 classifies combined hormonal contraception as category 4 for breastfeeding patients under 21 days postpartum; this supports avoiding the requested combined pill at postpartum day 10."
     }
   ]
 }
