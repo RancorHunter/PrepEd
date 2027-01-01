@@ -20,9 +20,12 @@
     "threeIndividualizedDistractorRationalesPerQuestion": true,
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true,
-    "sequentialIds": true
+    "sequentialIds": true,
+    "sourceCurrentnessVerified": true,
+    "claimLevelVerification": true,
+    "correctionsApplied": true
   },
-  "status": "structural_checks_passed_source_currentness_and_semantic_duplicate_audit_deferred",
+  "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
   "authoringStatus": "draft",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
@@ -110,5 +113,20 @@
       "id": "PANCE-0820",
       "topic": "Paraphimosis—urgent manual reduction"
     }
+  ],
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": true,
+    "undatedSourcesDisclosed": true,
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "correctedClaims": [
+    "0809 LP or CTA after negative delayed CT",
+    "0813 ill-appearing 7-week-old: age-specific empiric meningitis therapy; LP only if stable without delaying antibiotics",
+    "0806 repeat enema versus operative reduction per pediatric surgery",
+    "0811 early IV antibiotics and timely debridement",
+    "0815 IV dextrose and repeat glucose monitoring",
+    "0816 urgent reduction and vascular reassessment for poorly perfused hand"
   ]
 }
