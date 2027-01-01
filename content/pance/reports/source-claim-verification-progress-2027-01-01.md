@@ -17,8 +17,8 @@
 | Unique URLs without verified publication-date metadata | 209 |
 | Pre-2020 reference records | 228 |
 | Unique pre-2020 URLs | 165 |
-| Questions with recorded targeted source/claim/rationale/distractor checks | 723 |
-| Questions without a recorded complete targeted audit | 477 |
+| Questions with recorded targeted source/claim/rationale/distractor checks | 802 |
+| Questions without a recorded complete targeted audit | 398 |
 
 The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`.
 
@@ -50,9 +50,12 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 - Completed Batch 008 (PANCE-0171–PANCE-0190): 20/20 source-currentness and claim checks; corrected stale QA mappings for erythema nodosum and sickle-cell hemoglobin fractionation.
 - Completed Batch 010 (PANCE-0211–PANCE-0230): 20/20 source-currentness and claim checks; corrected stale QA mappings for cervical myelopathy and telehealth, and updated sources for aortic stenosis, Achilles rupture, placenta previa, HUS and telehealth.
 
+- Completed source-currentness reconciliation for Batches 008–011 (79 new question audits; PANCE-0176 was already in the prior register).
+- Updated ASAM alcohol withdrawal to 2026, added ESC/EACTS 2025 valvular guidance, AO Spine 2025 cervical myelopathy guidance, and ACOEM 2026 Achilles diagnostic recommendations.
+
 ## What the regenerated counts mean
 
-The 723-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 477 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
+The 802-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 398 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
 
 The 231 references without verified publication-date metadata include undated online pages and access-date placeholders. A missing publication date does not establish that a source is obsolete. Likewise, a pre-2020 publication date does not by itself establish that a guideline has been superseded. Each source must be checked against the issuing organization's current status and the exact claim used by the question.
 
