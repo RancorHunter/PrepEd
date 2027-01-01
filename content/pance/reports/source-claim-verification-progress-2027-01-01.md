@@ -200,3 +200,12 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Removed blank keyed-answer placeholders from all distractorRationales maps; each question now has exactly three non-keyed distractor explanations and no keyed-answer entry.
 - Preserved all IDs and the A5/B5/C5/D5 answer distribution. Structural validation was rerun against the saved files.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding. Full-bank source inventory has not been regenerated.
+
+
+## Batch 032 final reconciliation — 2027-01-01
+
+- Reconciled PANCE-0641–PANCE-0660 after rechecking all 20 keyed claims, rationales, pearls, references, and distractor explanations.
+- Removed empty keyed-answer placeholders from all distractor maps; each item now has exactly three nonempty distractor rationales mapped only to non-keyed options.
+- Corrected PANCE-0654 so its stem explicitly includes ADAMTS13 activity 48%, matching the rationale. Added the ISTH TTP diagnostic guideline and clarified that negative Shiga testing plus non-severely deficient ADAMTS13 supports considering HUS/aHUS only after secondary causes are assessed; it does not prove aHUS.
+- Refined PANCE-0655 to emphasize serial, context-dependent DIC assessment and the 2025 ISTH framework.
+- Set all 20 authoring statuses to evidence_based_verified. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain separate outstanding tasks.
