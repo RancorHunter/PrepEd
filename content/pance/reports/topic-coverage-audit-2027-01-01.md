@@ -694,3 +694,34 @@ Batch 038 (PANCE-0761–PANCE-0780) is mapped by primary tested clinical objecti
 Mapping notes: acute cardiogenic shock is assigned to the shock cluster; renal artery stenosis is assigned to the vascular disorders cluster, consistent with prior vascular/renovascular mappings. Cystic fibrosis is assigned to the thoracic congenital/airway cluster because the taxonomy has no dedicated multisystem genetic disease category. These nearest-fit assignments should not be read as exhaustive coverage of all related manifestations.
 
 Across Batches 038–062, **500 of 1,260 questions** now have explicit primary taxonomy assignments; **760 remain**. This primary mapping does not establish adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated subjects remain acceptable when scenarios or tested decisions differ.
+
+
+## Addendum — Batch 037 mapping (2027-01-01)
+
+Batch 037 (PANCE-0741–PANCE-0760) is mapped by primary tested clinical objective. All 20 records have valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0741 | 1 |
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0742 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0743 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0744 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0745, PANCE-0746 | 2 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0747 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0748 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0749 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0750 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0751 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0752 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0753 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0754 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0755 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0756 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0757 | 1 |
+| PANCE-REPRO-004 — Cervical, vaginal, and vulvar disorders | PANCE-0758 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0759 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0760 | 1 |
+
+Taxonomy limitation: PANCE-0760 tests diagnostic-test interpretation (positive predictive value and prevalence), a foundational clinical epidemiology concept with no dedicated cluster. It is provisionally assigned to the nearest public-health/professional-responsibility cluster; this does not mean the question is a professional-practice item. A dedicated clinical epidemiology, biostatistics, and evidence-interpretation cluster should be considered in taxonomy refinement.
+
+Across Batches 037–062, **520 of 1,260 questions** now have explicit primary taxonomy assignments; **740 remain**. Mapping does not establish adequate condition-level coverage or complete coverage of all 164 illustrative headings. Repeated topics remain acceptable where scenarios and tested decisions differ.
