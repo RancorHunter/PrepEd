@@ -653,3 +653,27 @@ Source currency and semantic duplicate screening remain deferred; no independent
 - PANCE-1080: Decision-making capacity—delirium — written; structural QA passed.
 
 Source currency and semantic duplicate screening remain deferred; no independent clinical review has been performed.
+
+
+## Written in Exam 4 Batch 054
+
+| Paroxysmal nocturnal hemoglobinuria—hemolysis and thrombosis | Written | PANCE-1081 |
+| Hereditary hemochromatosis—screening and confirmation | Written | PANCE-1082 |
+| Immune thrombocytopenia—intracranial hemorrhage | Written | PANCE-1083 |
+| Sickle cell disease—acute ischemic stroke | Written | PANCE-1084 |
+| Dermatomyositis—malignancy association | Written | PANCE-1085 |
+| Inflammatory myopathy—respiratory muscle involvement | Written | PANCE-1086 |
+| Vasa previa—antenatal diagnosis | Written | PANCE-1087 |
+| Intrahepatic cholestasis of pregnancy—pruritus and bile acids | Written | PANCE-1088 |
+| Uterine inversion—postpartum hemorrhage | Written | PANCE-1089 |
+| Necrotizing enterocolitis—premature infant | Written | PANCE-1090 |
+| Biliary atresia—persistent neonatal jaundice | Written | PANCE-1091 |
+| Meconium ileus—cystic fibrosis | Written | PANCE-1092 |
+| Chronic inflammatory demyelinating polyradiculoneuropathy | Written | PANCE-1093 |
+| Guillain-Barré syndrome—autonomic and respiratory monitoring | Written | PANCE-1094 |
+| Allergic bronchopulmonary aspergillosis | Written | PANCE-1095 |
+| Obesity hypoventilation syndrome—diagnostic distinction | Written | PANCE-1096 |
+| Alport syndrome—hereditary nephritis | Written | PANCE-1097 |
+| Renal papillary necrosis—analgesic nephropathy | Written | PANCE-1098 |
+| Endophthalmitis—postoperative infection | Written | PANCE-1099 |
+| Papilledema—raised intracranial pressure | Written | PANCE-1100 |
