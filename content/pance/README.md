@@ -121,3 +121,29 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - Batch 050 (PANCE-1001–1020): 20 targeted item audits recorded; 19 source-status checks closed, with PANCE-1015's ACOG guideline reaffirmation/replacement status still open.
 - Regenerated source inventory through Batch 050: 1,324 reference records across 1,047 unique URLs; 316 records lack a verified publication date; 224 reference records predate 2020; 340 questions have targeted answer/rationale/distractor checks recorded.
 - Full-bank source-currentness verification remains partial. These counts do not imply that all dated references are current. Independent clinician review has not been performed.
+
+
+## Batch 051 — PANCE-1021–PANCE-1040 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Updated the congenital heart, arrhythmia, ABPA, oxygen therapy, occupational asthma, pulmonary function, HCM, aortic disease and pulmonary hypertension sources to current specialty guidance.
+- Corrected adolescent population overlays for PANCE-1026 and PANCE-1038.
+- Updated PANCE-1028 to meet the 2024 ISHAM essential ABPA criteria, including positive Aspergillus-specific IgE and total IgE ≥500 IU/mL.
+- Updated PANCE-1032 to the 2026 ERS/ESGE/ESTS mediastinal staging guideline.
+- Batch evidence report: `content/pance/reports/batch-051-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-051-qa.json`.
+
+### Regenerated inventory through Batch 051
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1040 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 300 |
+| Pre-2020 reference records | 226 |
+| Unique pre-2020 URLs | 167 |
+| Questions with recorded targeted source/claim review | 360 |
+| Questions still without a recorded targeted source/claim review | 840 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
