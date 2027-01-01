@@ -54,7 +54,7 @@
   },
   "authoringStatus": "evidence_based_verified",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "evidenceReview": "All 20 questions received author-level answer-key, rationale, distractor, topic-matched source, and source-currency verification. None has independent clinician review.",
+  "evidenceReview": "All 20 questions received author-level answer-key, rationale, clinical-pearl, all-distractor, topic-matched source, and source-currentness verification. Explicitly qualified older-but-still-current guidance and replaced mismatched renal guideline references with physiology sources. None has independent clinician review.",
   "duplicateReview": "Manual adjudication of the previously identified cross-exam high-overlap clusters is complete; see content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md. This is not a guarantee that no other semantic overlap exists in the full 600-item bank.",
   "limitations": "All 20 items remain not_independently_reviewed. No independent clinician review, release approval, merge, or deployment is claimed.",
   "status": "EVIDENCE_VERIFIED_NOT_INDEPENDENTLY_REVIEWED",
@@ -115,6 +115,34 @@
     {
       "id": "PANCE-0560",
       "note": "Completed metadata for current AMA informed-consent ethics opinion."
+    },
+    {
+      "id": "PANCE-0546",
+      "note": "Added AAFP 2023 rapid evidence review; AAO-HNSF 2014 guideline remains published and was reaffirmed by AAFP in 2019."
+    },
+    {
+      "id": "PANCE-0549",
+      "note": "Corrected bibliographic year to 2019 publication of the 2018 EULAR diagnostic update; crystal identification remains the diagnostic gold standard."
+    },
+    {
+      "id": "PANCE-0553",
+      "note": "Replaced CKD management guideline, which was not a topic-matched physiology source, with NCBI StatPearls renal physiology (updated 2023)."
+    },
+    {
+      "id": "PANCE-0554",
+      "note": "Replaced CKD management guideline with NCBI StatPearls aldosterone physiology (updated 2023), retaining KDIGO potassium physiology consensus as supplementary evidence."
+    },
+    {
+      "id": "PANCE-0557",
+      "note": "USPSTF 2018 final recommendation remains the published final statement and is explicitly marked as under update."
+    },
+    {
+      "id": "PANCE-0558",
+      "note": "Specified an adolescent patient to align the ACOG adolescent torsion guidance; clarified venous/lymphatic obstruction and that preserved Doppler flow does not exclude torsion."
+    },
+    {
+      "id": "PANCE-0559",
+      "note": "Corrected HIPAA legal nuance: HIPAA permits public-health disclosure but does not itself mandate it; reporting duties arise under applicable state or other law."
     }
   ]
 }
