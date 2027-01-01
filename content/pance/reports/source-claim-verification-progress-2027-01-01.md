@@ -4,7 +4,7 @@
 **Branch:** `feat/pance-question-bank`  
 **Scope:** Exams 1–4, PANCE-0001 through PANCE-1200
 
-## Current regenerated inventory
+## Last recorded inventory — requires regeneration after subsequent batches
 
 | Measure | Count |
 |---|---:|
@@ -20,7 +20,7 @@
 | Questions with recorded targeted source/claim/rationale/distractor checks | 891 |
 | Questions without a recorded complete targeted audit | 309 |
 
-The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`.
+The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`. **These counts predate the later batch audits recorded below and must not be treated as current until the inventory is regenerated from the saved batch JSON files and QA registers.**
 
 ## Work completed in this continuation
 
@@ -243,3 +243,15 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Updated PANCE-0737 with the first joint AAD-HSF hidradenitis suppurativa guideline (October 2026).
 - Corrected PANCE-0735 distractor mapping so each explanation matches its actual option. Removed keyed-answer placeholders from every distractor map; each item now has exactly three nonempty non-keyed rationales.
 - All 20 authoring statuses are evidence_based_verified. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain separate tasks.
+
+
+## Batch 037 final reconciliation — 2027-01-01
+
+- Reconciled PANCE-0741–PANCE-0760 after checking all keyed claims, rationales, clinical pearls, references, and 60 distractor explanations.
+- Updated PANCE-0741 with 2025 ESC/EACTS valvular guidance; clarified that examination findings suggest AS but echocardiography is required to confirm and grade severity.
+- Improved PANCE-0742's verapamil distractor so it no longer implies verapamil is invalid for rate control in a stable patient with preserved EF; the revised option tests the distinction between rate control and rhythm conversion.
+- Updated PANCE-0746 to 2026 ACG/ASCRS diverticulitis guidance; PANCE-0751 to 2026 ASH ITP guidance; PANCE-0755 to the 2023 SANJO guideline; and PANCE-0756 to the ACP 2023 osteoporosis guideline.
+- For PANCE-0749, removed the KDIGO 2026 public-review draft from the question's references because it is not final guidance; added the 2022 FENa systematic review/meta-analysis and retained explicit draft-status qualification.
+- Verified PANCE-0748 against the ATA official guideline index: the published adult thyroid-nodule guideline remains 2015; the 2025 differentiated thyroid cancer guideline is separate. Confirmed the USPSTF 2024 cervical-screening draft remains non-final as of 2027-01-01.
+- Removed keyed-answer placeholders from all distractor maps; every question now has exactly three nonempty non-keyed explanations. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
+- The full-bank inventory header has been changed to identify its figures as the last recorded inventory; the counts require regeneration after subsequent batches and are not asserted as current.
