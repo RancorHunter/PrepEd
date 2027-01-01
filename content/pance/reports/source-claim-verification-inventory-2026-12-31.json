@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated after Batch 049–050 source corrections; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 051; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -26341,7 +26341,7 @@
     },
     {
       "batch": 51,
-      "sha": "4ff012304c0ca8043a888d8c21d95fce7407ca93",
+      "sha": "f9f7fd2823c3c30ad938843122f5b62b22a47a4a",
       "questionCount": 20,
       "questions": [
         {
@@ -26355,12 +26355,29 @@
           "rationale": "An ASD causes a left-to-right atrial shunt and relatively fixed right ventricular volume loading, producing fixed S2 splitting.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Atrial septal defect",
-              "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/congenital-cardiovascular-anomalies/atrial-septal-defects"
+              "organization": "ACC/AHA/ISACHD/SCAI",
+              "publicationDate": "2025",
+              "title": "2025 Guideline for the Management of Adults With Congenital Heart Disease",
+              "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "PDA produces a continuous murmur, not fixed S2 splitting.",
+            "C": "VSD usually causes a holosystolic lower-left-sternal-border murmur.",
+            "D": "Aortic stenosis causes a carotid-radiating ejection murmur, not fixed splitting.",
+            "B": ""
+          },
+          "clinicalPearl": "Fixed splitting reflects limited respiratory variation in right-sided filling.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 adult congenital heart disease guideline covers ASD evaluation and management. The fixed split S2 and pulmonary flow murmur are classic clinical findings of an atrial-level left-to-right shunt."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against the 2025 adult congenital guideline; fixed split S2 is consistent with ASD."
+          }
         },
         {
           "id": "PANCE-1022",
@@ -26373,12 +26390,29 @@
           "rationale": "Pulmonary vascular remodeling can raise pulmonary resistance above systemic resistance, reversing the shunt and sending deoxygenated blood systemically.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "VSD with Eisenmenger physiology",
-              "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/congenital-cardiovascular-anomalies/ventricular-septal-defect-vsd"
+              "organization": "ACC/AHA/ISACHD/SCAI",
+              "publicationDate": "2025",
+              "title": "2025 Guideline for the Management of Adults With Congenital Heart Disease",
+              "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A persistent left-to-right shunt increases pulmonary flow but does not cause systemic cyanosis.",
+            "B": "Acute PE does not explain chronic clubbing and congenital shunt physiology.",
+            "D": "Aortic regurgitation does not reverse an intracardiac shunt.",
+            "C": ""
+          },
+          "clinicalPearl": "Eisenmenger physiology makes routine defect closure dangerous.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The guideline notes that large unrepaired VSDs can develop pulmonary vascular disease and Eisenmenger physiology; closure is contraindicated once irreversible pulmonary vascular disease with shunt reversal is established."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2025 adult congenital guidance; established Eisenmenger physiology precludes routine closure."
+          }
         },
         {
           "id": "PANCE-1023",
@@ -26391,12 +26425,29 @@
           "rationale": "Persistent aorta-to-pulmonary artery flow through systole and diastole produces a continuous murmur and may widen pulse pressure.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Patent ductus arteriosus",
-              "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/congenital-cardiovascular-anomalies/patent-ductus-arteriosus-pda"
+              "organization": "ACC/AHA/ISACHD/SCAI; Merck Manual Professional Edition",
+              "publicationDate": "2025 guideline; current online clinical reference accessed 2027-01-01",
+              "title": "2025 Adult Congenital Heart Disease Guideline; Patent Ductus Arteriosus",
+              "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Pulmonary stenosis causes a systolic ejection murmur.",
+            "C": "VSD causes a holosystolic rather than continuous murmur.",
+            "D": "ASD typically produces fixed split S2 and a systolic flow murmur."
+          },
+          "clinicalPearl": "A continuous infraclavicular murmur is classic for PDA.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Persistent flow through a patent ductus during systole and diastole causes a continuous murmur; larger shunts can widen pulse pressure. The 2025 adult congenital guideline addresses adult PDA hemodynamic consequences."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2025 adult congenital guidance and clinical pathophysiology; continuous murmur reflects persistent ductal flow."
+          }
         },
         {
           "id": "PANCE-1024",
@@ -26409,12 +26460,29 @@
           "rationale": "Ebstein anomaly features apical displacement of the tricuspid valve and is associated with accessory pathways and tachyarrhythmias.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Ebstein anomaly",
+              "organization": "Merck Manual Professional Edition",
+              "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+              "title": "Ebstein Anomaly",
               "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/congenital-cardiovascular-anomalies/ebstein-anomaly"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Tetralogy causes cyanotic physiology and pulmonary outflow obstruction.",
+            "C": "Coarctation causes upper-lower extremity pressure differences, not pre-excitation.",
+            "D": "Transposition typically presents with neonatal cyanosis unless circulations mix.",
+            "A": ""
+          },
+          "clinicalPearl": "Consider Ebstein anomaly when tricuspid regurgitation coexists with WPW pattern.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Apical displacement of the tricuspid valve with tricuspid regurgitation and association with accessory pathways/pre-excitation is characteristic of Ebstein anomaly. Page does not display publication date."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against current Merck clinical reference; page date not displayed."
+          }
         },
         {
           "id": "PANCE-1025",
@@ -26427,12 +26495,29 @@
           "rationale": "ARVC causes fibrofatty RV replacement, structural abnormalities, and ventricular arrhythmias with exertional syncope risk.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Arrhythmogenic right ventricular cardiomyopathy",
-              "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/cardiomyopathies/arrhythmogenic-right-ventricular-cardiomyopathy"
+              "organization": "Heart Rhythm Society",
+              "publicationDate": "2019",
+              "title": "HRS Expert Consensus Statement on Evaluation, Risk Stratification, and Management of Arrhythmogenic Cardiomyopathy",
+              "url": "https://www.heartrhythmjournal.com/article/S1547-5271(19)30438-2/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "HCM usually shows LV hypertrophy and possible dynamic outflow obstruction.",
+            "C": "Myocarditis usually has inflammatory symptoms and myocardial injury markers.",
+            "D": "Aortic stenosis produces valve obstruction rather than RV MRI changes.",
+            "A": ""
+          },
+          "clinicalPearl": "Restrict strenuous exercise while evaluating suspected ARVC.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The HRS consensus supports considering ARVC in patients with exercise-related syncope/palpitations and ventricular ectopy or VT of LBBB morphology, together with structural RV abnormalities. This remains the principal disease-specific consensus identified in this pass; age is disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against HRS 2019 consensus; disclose older consensus date, no newer disease-specific replacement found in this pass."
+          }
         },
         {
           "id": "PANCE-1026",
@@ -26445,12 +26530,29 @@
           "rationale": "Symptomatic congenital long QT warrants beta blockade, commonly nadolol or propranolol, and specialist risk assessment.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Congenital long QT syndrome",
-              "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/arrhythmias-and-conduction-disorders/long-qt-syndrome-and-torsades-de-pointes"
+              "organization": "European Society of Cardiology",
+              "publicationDate": "2022",
+              "title": "ESC Guidelines for the Management of Patients With Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
+              "url": "https://academic.oup.com/eurheartj/article/43/40/3997/6675633"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Class IC agents are not first-line prevention and may be proarrhythmic.",
+            "B": "Marked QT prolongation with characteristic syncope is not safely dismissed as vasovagal.",
+            "D": "Diuretics do not treat long QT and may cause arrhythmogenic electrolyte loss.",
+            "C": ""
+          },
+          "clinicalPearl": "Avoid QT-prolonging drugs and correct electrolyte abnormalities.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ESC recommends nonselective beta-blockers, ideally nadolol or propranolol, for congenital LQTS with documented QT prolongation to reduce arrhythmic events. Teen population metadata corrected."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ESC 2022; nonselective beta-blocker treatment appropriate. Corrected adolescent population metadata."
+          }
         },
         {
           "id": "PANCE-1027",
@@ -26463,30 +26565,64 @@
           "rationale": "A pulmonary AVM creates a right-to-left intrapulmonary shunt, bypassing capillary filtration and allowing emboli into systemic circulation.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Pulmonary arteriovenous malformation",
-              "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/pulmonary-arteriovenous-malformations/pulmonary-arteriovenous-malformations"
+              "organization": "Second International HHT Guidelines",
+              "publicationDate": "2020",
+              "title": "Second International Guidelines for the Diagnosis and Management of Hereditary Hemorrhagic Telangiectasia",
+              "url": "https://hhtguidelines.org/wp-content/uploads/2020/09/Second-International-HHT-Guidelines-Annals-2020.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Pulmonary hypertension is elevated pressure, not an anatomic bypass.",
+            "B": "Bronchiectasis causes airway dilation and infection, not paradoxical embolization.",
+            "C": "Pleural effusion causes V/Q mismatch but not direct vascular shunting.",
+            "D": ""
+          },
+          "clinicalPearl": "Screen HHT patients for pulmonary AVMs to prevent neurologic complications.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "International HHT guidance recommends screening for pulmonary AVMs; pulmonary AVMs permit right-to-left passage of emboli and bacteremia-related complications, including brain abscess. The clinical mechanism and association are supported."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against Second International HHT Guidelines 2020; pulmonary AVM permits paradoxical embolization and infection-related brain abscess."
+          }
         },
         {
           "id": "PANCE-1028",
           "domain": "Pulmonary",
           "topic": "Allergic bronchopulmonary aspergillosis",
           "task": "most_likely_diagnosis",
-          "stem": "Asthma with recurrent fleeting infiltrates, central bronchiectasis, eosinophilia, and markedly elevated IgE. Diagnosis?",
+          "stem": "Asthma with recurrent fleeting infiltrates, central bronchiectasis, eosinophilia, positive Aspergillus fumigatus-specific IgE, and total IgE of 1,800 IU/mL. Diagnosis?",
           "answer": "B",
           "answerText": "ABPA",
-          "rationale": "ABPA is hypersensitivity to airway Aspergillus colonization, classically causing high IgE, eosinophilia, and central bronchiectasis.",
+          "rationale": "ABPA is hypersensitivity to airway Aspergillus colonization. Current ISHAM criteria require a predisposing condition or compatible presentation, positive A. fumigatus-specific IgE and total IgE ≥500 IU/mL, plus additional findings such as eosinophilia and characteristic imaging.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Allergic bronchopulmonary aspergillosis",
-              "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/asthma-and-related-disorders/allergic-bronchopulmonary-aspergillosis-abpa"
+              "organization": "International Society for Human and Animal Mycology",
+              "publicationDate": "2024",
+              "title": "Revised ISHAM-ABPA Working Group Clinical Practice Guidelines for Diagnosing, Classifying and Treating ABPA/Mycoses",
+              "url": "https://publications.ersnet.org/content/erj/early/2024/02/29/13993003.00061-2024.full.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Invasive aspergillosis is tissue-invasive disease, usually in immunocompromised hosts.",
+            "C": "Chronic histoplasmosis causes exposure-related chronic pulmonary disease, often cavitary.",
+            "D": "IPF causes progressive fibrosis, not fleeting infiltrates and high IgE.",
+            "B": ""
+          },
+          "clinicalPearl": "Asthma plus fleeting opacities and central bronchiectasis suggests ABPA.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "2024 ISHAM criteria require a predisposing condition or compatible presentation, A. fumigatus-specific IgE ≥0.35 kUA/L and total IgE ≥500 IU/mL, plus at least two additional components such as eosinophilia, Aspergillus IgG or compatible imaging. Added positive specific IgE and a numeric total IgE to the stem so the diagnosis meets current criteria."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Updated stem to meet 2024 ISHAM essential immunologic criteria; retained eosinophilia and compatible CT as additional components."
+          }
         },
         {
           "id": "PANCE-1029",
@@ -26504,7 +26640,23 @@
               "title": "2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
               "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Low-dose perfusion scintigraphy is a potential alternative, but the 2026 AHA/ACC recommendation favors low-radiation-dose CTPA in the specified pregnancy-adapted YEARS and normal chest-radiograph scenario.",
+            "B": "A noncontrast chest CT does not adequately opacify pulmonary arteries and is not the diagnostic CTPA protocol for PE.",
+            "C": "Pregnancy increases thromboembolic risk and does not exclude PE; when the validated pathway indicates imaging, objective imaging is required."
+          },
+          "clinicalPearl": "For suspected PE in pregnancy, use a validated pregnancy-adapted pathway; when imaging is indicated and the chest radiograph is normal, 2026 AHA/ACC guidance favors low-radiation-dose CTPA over low-dose perfusion scintigraphy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2026 guideline supports low-radiation-dose CTPA over low-dose perfusion scintigraphy in the specified pregnant patient with a pregnancy-adapted YEARS assessment suggesting PE and normal chest radiograph, with individualized radiation/contrast discussion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2026 AHA/ACC PE guideline; no further correction required."
+          }
         },
         {
           "id": "PANCE-1030",
@@ -26517,12 +26669,29 @@
           "rationale": "Severe chronic resting hypoxemia (PaO2 ≤55 mm Hg or qualifying equivalent) indicates LTOT, generally at least 15 hours daily.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "LTOT in COPD",
-              "url": "https://www.nhlbi.nih.gov/health/copd/treatment"
+              "organization": "American Thoracic Society",
+              "publicationDate": "2020",
+              "title": "Home Oxygen Therapy for Adults with Chronic Lung Disease: An Official ATS Clinical Practice Guideline",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7667898/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Bronchodilators do not replace oxygen for severe resting hypoxemia.",
+            "B": "A PaO2 of 54 meets accepted LTOT criteria.",
+            "D": "Nocturnal-only oxygen does not provide the established survival benefit in severe resting hypoxemia.",
+            "C": ""
+          },
+          "clinicalPearl": "Reassess oxygen need after exacerbations or major clinical change.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ATS strongly recommends LTOT for at least 15 hours/day in COPD with severe chronic resting hypoxemia, including PaO2 ≤55 mm Hg. PaO2 54 on repeated stable room-air measurements meets the criterion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ATS 2020; repeated stable PaO2 54 meets severe resting hypoxemia threshold for LTOT ≥15 h/day."
+          }
         },
         {
           "id": "PANCE-1031",
@@ -26535,12 +26704,29 @@
           "rationale": "A protein ratio above 0.5 meets one Light criterion for an exudate.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Light criteria",
+              "organization": "Merck Manual Professional Edition",
+              "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+              "title": "Pleural Effusion",
               "url": "https://www.merckmanuals.com/professional/pulmonary-disorders/mediastinal-and-pleural-disorders/pleural-effusion"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "The protein threshold is 0.5, not 1.0.",
+            "B": "Normal serum LDH does not negate a positive protein criterion.",
+            "C": "Pleural pH is useful for infection management but is not needed for Light classification.",
+            "D": ""
+          },
+          "clinicalPearl": "Any one positive Light criterion classifies the fluid as exudative.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Light's criteria classify pleural fluid as exudative if any one criterion is met, including pleural-to-serum protein ratio >0.5. Ratio 0.62 is sufficient; serum LDH and pH are not required for this classification."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against Light's criteria; a single ratio >0.5 classifies fluid as exudate."
+          }
         },
         {
           "id": "PANCE-1032",
@@ -26553,12 +26739,29 @@
           "rationale": "EBUS-guided aspiration samples mediastinal and hilar nodes for pathologic staging.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "NSCLC mediastinal staging",
-              "url": "https://www.cancer.gov/types/lung/hp/non-small-cell-lung-treatment-pdq"
+              "organization": "European Respiratory Society / European Society of Gastrointestinal Endoscopy / European Society of Thoracic Surgeons",
+              "publicationDate": "2026",
+              "title": "ERS/ESGE/ESTS Clinical Practice Guidelines on Endobronchial and Oesophageal Endosonography for Diagnosis and Staging of Lung Cancer",
+              "url": "https://publications.ersnet.org/index.php/content/erj/early/2026/05/14/1399300300097-2026"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Radiography cannot establish nodal histology.",
+            "C": "Thoracentesis is not indicated without effusion and does not sample nodes.",
+            "D": "Spirometry assesses lung function, not cancer stage.",
+            "B": ""
+          },
+          "clinicalPearl": "Imaging-suspicious mediastinal nodes generally need pathologic staging.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2026 guideline recommends endosonography for mediastinal nodal tissue staging in suspected/proven NSCLC and suggests combined EBUS-TBNA plus EUS(-B)-FNA; systematic EBUS-TBNA alone remains an acceptable alternative. The keyed EBUS-guided aspiration is supported."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Updated source to 2026 ERS/ESGE/ESTS guideline; EBUS-TBNA is acceptable, though combined EBUS/EUS is suggested when available."
+          }
         },
         {
           "id": "PANCE-1033",
@@ -26571,12 +26774,29 @@
           "rationale": "Serum A1AT supports initial evaluation; phenotype or genotype confirms the variant, especially if inflammation affects levels.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Alpha-1 antitrypsin deficiency",
-              "url": "https://www.thoracic.org/patients/patient-resources/resources/alpha-1-antitrypsin-deficiency.pdf"
+              "organization": "Canadian Thoracic Society",
+              "publicationDate": "2024",
+              "title": "Alpha-1-Antitrypsin Deficiency Targeted Testing and Augmentation Therapy: A Canadian Thoracic Society Meta-Analysis and Clinical Practice Guideline",
+              "url": "https://journal.chestnet.org/article/S0012-3692(24)05129-8/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Sweat chloride evaluates cystic fibrosis.",
+            "C": "ACE is not sensitive or specific for A1AT deficiency.",
+            "D": "Methacholine tests airway hyperresponsiveness and does not explain emphysema plus liver disease.",
+            "A": ""
+          },
+          "clinicalPearl": "Test early-onset COPD or unexplained liver disease for A1AT deficiency.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "2024 CTS guidance recommends AATD testing in all individuals with COPD and supports serum AAT level with confirmatory genetic/phenotypic assessment. Early-onset basilar panacinar emphysema plus liver disease strongly supports testing."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2024 CTS AATD guideline."
+          }
         },
         {
           "id": "PANCE-1034",
@@ -26589,12 +26809,29 @@
           "rationale": "OHS is obesity with sleep-disordered breathing and awake hypercapnia (PaCO2 >45) after exclusion of other causes.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Obesity hypoventilation syndrome",
-              "url": "https://www.thoracic.org/statements/resources/sleep-medicine/obesity-hypoventilation-syndrome.pdf"
+              "organization": "American Thoracic Society",
+              "publicationDate": "2019",
+              "title": "Evaluation and Management of Obesity Hypoventilation Syndrome: An Official ATS Clinical Practice Guideline",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680300/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "OSA alone does not account for persistent daytime hypercapnia absent another cause.",
+            "B": "Central apnea is defined by reduced respiratory effort during events, not obesity-related daytime hypercapnia.",
+            "D": "ARDS is acute hypoxemic failure, not chronic hypercapnia.",
+            "C": ""
+          },
+          "clinicalPearl": "Use arterial blood gas when clinical suspicion for OHS is high.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ATS defines OHS by obesity, sleep-disordered breathing and awake PaCO2 ≥45 mm Hg after exclusion of other causes. BMI 43 and PaCO2 52 support OHS."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ATS 2019; PaCO2 >45 with obesity after exclusion of other causes meets OHS definition."
+          }
         },
         {
           "id": "PANCE-1035",
@@ -26607,12 +26844,29 @@
           "rationale": "Serial peak-flow records at work and away can demonstrate reproducible work-related airflow variation.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Occupational asthma",
-              "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html"
+              "organization": "CDC / National Institute for Occupational Safety and Health",
+              "publicationDate": "Current clinical resource; page updated 2026, accessed 2027-01-01",
+              "title": "Diagnosing Work-related Asthma",
+              "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "One measurement cannot establish temporal association.",
+            "B": "Biopsy is invasive and not routine for occupational asthma.",
+            "C": "Total IgE neither confirms asthma nor links it to workplace exposure.",
+            "D": ""
+          },
+          "clinicalPearl": "Record peak flow several times daily across work and nonwork periods with stable treatment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "CDC/NIOSH recommends serial peak expiratory flow measurements multiple times daily at work and away from work over several weeks to document work-related airflow variation. The cited question's method is appropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against current CDC/NIOSH clinical diagnostic guidance."
+          }
         },
         {
           "id": "PANCE-1036",
@@ -26625,12 +26879,29 @@
           "rationale": "Restriction is confirmed by TLC below the lower limit of normal; spirometry alone only suggests it.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Restrictive ventilatory defect",
-              "url": "https://www.thoracic.org/statements/resources/pft/pulmonary-function-tests.pdf"
+              "organization": "European Respiratory Society / American Thoracic Society",
+              "publicationDate": "2022",
+              "title": "ERS/ATS Technical Standard on Interpretive Strategies for Routine Lung Function Tests",
+              "url": "https://publications.ersnet.org/content/erj/60/1/2101499"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "RV alone does not establish reduced TLC.",
+            "C": "Low TLC is the defining physiologic confirmation.",
+            "D": "DLCO may be normal or reduced depending on cause and is not universally reduced.",
+            "B": ""
+          },
+          "clinicalPearl": "Measure lung volumes when FVC is low and ratio is preserved.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2022 technical standard states that restriction is confirmed by TLC below the lower limit of normal; reduced FVC with preserved FEV1/FVC only suggests restriction and does not confirm it."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2022 ERS/ATS technical standard; TLC below LLN confirms restriction."
+          }
         },
         {
           "id": "PANCE-1037",
@@ -26643,12 +26914,29 @@
           "rationale": "Bicuspid aortic valve commonly coexists with coarctation and may cause progressive valve disease and aortopathy.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Coarctation associated lesion",
-              "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/congenital-cardiovascular-anomalies/coarctation-of-the-aorta"
+              "organization": "ACC/AHA/ISACHD/SCAI",
+              "publicationDate": "2025",
+              "title": "2025 Guideline for the Management of Adults With Congenital Heart Disease",
+              "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Tricuspid atresia is a separate cyanotic lesion, not the characteristic association.",
+            "C": "Ebstein anomaly involves apical displacement of the tricuspid valve.",
+            "D": "TAPVR is a separate pulmonary venous anomaly, not the usual association.",
+            "A": ""
+          },
+          "clinicalPearl": "Assess the aortic valve and thoracic aorta when coarctation is diagnosed.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Bicuspid aortic valve is a recognized common association with coarctation; evaluate valve anatomy/function and the thoracic aorta in adults with coarctation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2025 adult congenital guideline; bicuspid aortic valve is a common associated lesion."
+          }
         },
         {
           "id": "PANCE-1038",
@@ -26658,15 +26946,32 @@
           "stem": "Teenager diagnosed with HCM. Appropriate recommendation for first-degree relatives?",
           "answer": "C",
           "answerText": "ECG and echocardiographic clinical screening at age-appropriate intervals",
-          "rationale": "HCM is often familial; first-degree relatives need ECG and echocardiographic screening repeated according to age and family history.",
+          "rationale": "HCM is often familial; first-degree relatives need ECG and echocardiographic screening repeated at age-appropriate intervals. The 2024 AHA/ACC guideline recommends every 1–2 years for children/adolescents in genotype-positive or early-onset families and every 2–3 years for other children/adolescents.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "HCM family screening",
-              "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001250"
+              "organization": "American Heart Association / American College of Cardiology and partner societies",
+              "publicationDate": "2024",
+              "title": "2024 Guideline for the Management of Hypertrophic Cardiomyopathy",
+              "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.02.014"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting for symptoms can miss disease and sudden-death risk.",
+            "B": "An uninformative genetic result does not remove the need for phenotype screening.",
+            "D": "Coronary angiography does not screen for inherited myocardial hypertrophy.",
+            "C": ""
+          },
+          "clinicalPearl": "Negative genetic testing in the proband does not rule out familial HCM.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2024 HCM guideline recommends ECG and echocardiographic screening of first-degree relatives, including children and adolescents, at age-appropriate intervals. Children/adolescents from genotype-positive or early-onset families are screened every 1–2 years; other children/adolescents every 2–3 years. Corrected teen population metadata."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2024 HCM guideline; corrected adolescent population metadata and interval nuance."
+          }
         },
         {
           "id": "PANCE-1039",
@@ -26679,12 +26984,29 @@
           "rationale": "Repeat imaging at about 6 months establishes growth rate; if stable, annual echocardiography is generally appropriate, more often if enlarged or rapidly growing.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Marfan aortic root surveillance",
-              "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2022/11/01/13/54/2022-guideline-on-aortic-disease-2-gl-ad"
+              "organization": "American College of Cardiology / American Heart Association",
+              "publicationDate": "2022",
+              "title": "2022 Guideline for the Diagnosis and Management of Aortic Disease",
+              "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2022.08.004"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Aortic enlargement may progress silently; waiting for symptoms is unsafe.",
+            "B": "Chest radiographs do not measure aortic root dimensions adequately.",
+            "C": "Monthly CT adds radiation and is not routine surveillance.",
+            "D": ""
+          },
+          "clinicalPearl": "Surveillance frequency depends on aortic size and growth rate, not symptoms.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2022 guideline recommends TTE at diagnosis and again after 6 months to establish growth rate; if aortic diameters are stable, annual TTE surveillance is recommended."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2022 ACC/AHA aortic disease guideline; 6-month reassessment then annual if stable."
+          }
         },
         {
           "id": "PANCE-1040",
@@ -26697,14 +27019,38 @@
           "rationale": "Right-heart catheterization directly measures pulmonary and wedge pressures, cardiac output, and pulmonary vascular resistance for definitive hemodynamic diagnosis.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Pulmonary hypertension confirmation",
-              "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Pulmonary-Hypertension"
+              "organization": "European Society of Cardiology / European Respiratory Society",
+              "publicationDate": "2022",
+              "title": "2022 ESC/ERS Guidelines for the Diagnosis and Treatment of Pulmonary Hypertension",
+              "url": "https://publications.ersnet.org/content/erj/61/1/2200879"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CT may identify emboli but does not measure definitive hemodynamics.",
+            "C": "Six-minute walk measures functional capacity, not pulmonary pressures.",
+            "D": "V/Q scanning screens for CTEPH but does not establish pulmonary hypertension.",
+            "B": ""
+          },
+          "clinicalPearl": "Echo estimates probability; catheterization confirms and classifies pulmonary hypertension.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2022 ESC/ERS guideline identifies right-heart catheterization as the gold standard for diagnosing and classifying pulmonary hypertension. Echocardiography estimates probability but does not confirm hemodynamics."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2022 ESC/ERS PH guideline; RHC is the definitive hemodynamic test."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted item-level source and claim audit completed for all 20 questions",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "openSourceStatusIds": [],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 52,
@@ -29647,13 +29993,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1047,
+    "uniqueUrls": 1040,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 316,
-    "pre2020ReferenceRecords": 224,
-    "uniquePre2020Urls": 166,
-    "questionLevelAuditsRecorded": 340,
-    "answerRationaleDistractorAuditsRecorded": 340,
+    "referencesWithoutPublicationDate": 300,
+    "pre2020ReferenceRecords": 226,
+    "uniquePre2020Urls": 167,
+    "questionLevelAuditsRecorded": 360,
+    "answerRationaleDistractorAuditsRecorded": 360,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -29661,6 +30007,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 050. Publication-date completeness counts both blank fields and non-date placeholders such as current online resources without displayed dates. Missing dates are not evidence of obsolescence. 340 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 051. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 360 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
