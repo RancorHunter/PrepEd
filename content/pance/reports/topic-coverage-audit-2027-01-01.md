@@ -605,3 +605,34 @@ This batch covers acute promyelocytic leukemia molecular diagnosis; febrile neut
 PANCE-0833 (developmental dysplasia of the hip imaging) is placed in the nearest musculoskeletal injury/structural cluster; the taxonomy lacks a dedicated pediatric congenital musculoskeletal disorders category. GCA and Kawasaki are similarly represented by nearest inflammatory disease clusters, not exact dedicated topic matches. These are taxonomy-granularity gaps.
 
 Across Batches 041–062, **440 of 1,260 questions** now have explicit primary taxonomy assignments; **820 remain**. This mapping is not proof of adequate condition-level coverage or of all 164 illustrative headings. The original topic outline remains the coverage target; repeated subjects remain appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 040 mapping (2027-01-01)
+
+Batch 040 (PANCE-0801–PANCE-0820) is mapped by each question's primary tested clinical objective. All 20 records have valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0801 | 1 |
+| PANCE-CARDI-004 — Hypertension, hypotension, and shock | PANCE-0802 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0803 | 1 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0804 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0805, PANCE-0806 | 2 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0807 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0808 | 1 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0809 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0810, PANCE-0817 | 2 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0811, PANCE-0816 | 2 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0812 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0813 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0814 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0815 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0818 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0819 | 1 |
+| PANCE-GENIT-004 — Bladder, penile, and urethral disorders | PANCE-0820 | 1 |
+
+Clinical objectives include culture-negative prosthetic-valve endocarditis evaluation; tamponade drainage; NIV for hypercapnic COPD exacerbation; croup treatment; operative management of perforated appendicitis and failed intussusception reduction; adrenal testing and urinary decompression; evaluation of suspected SAH and febrile seizure counseling; open fracture and limb ischemia management; sickle-cell acute chest syndrome exchange transfusion; infant bacterial meningitis; hemorrhagic ovarian cyst follow-up; neonatal hypoglycemia; serotonin toxidrome recognition; capacity assessment; necrotizing soft-tissue infection; and paraphimosis reduction.
+
+Taxonomy granularity notes: serotonin syndrome is mapped to the nearest altered-mental-status/neurologic emergency cluster because there is no dedicated medication-induced toxidrome cluster. Neonatal hypoglycemia is assigned to the closest acute glycemic/endocrine cluster, though the taxonomy lacks a neonatal metabolic disorders category. These are imperfect nearest-fit assignments, not claims that the cluster names precisely describe each condition.
+
+Across Batches 040–062, **460 of 1,260 questions** now have explicit primary taxonomy assignments; **800 remain**. Mapping does not prove adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated topics remain acceptable when tested scenarios or objectives differ.
