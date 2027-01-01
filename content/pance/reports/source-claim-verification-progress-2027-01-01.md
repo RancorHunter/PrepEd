@@ -10,15 +10,15 @@
 |---|---:|
 | Questions | 1200 |
 | Batches | 59 |
-| Reference records | 1399 |
-| Unique reference URLs | 1078 |
+| Reference records | 1400 |
+| Unique reference URLs | 1079 |
 | References without URLs | 0 |
 | References without verified publication-date metadata | 244 |
 | Unique URLs without verified publication-date metadata | 221 |
 | Pre-2020 reference records | 234 |
 | Unique pre-2020 URLs | 172 |
-| Questions with recorded targeted source/claim/rationale/distractor checks | 851 |
-| Questions without a recorded complete targeted audit | 349 |
+| Questions with recorded targeted source/claim/rationale/distractor checks | 871 |
+| Questions without a recorded complete targeted audit | 329 |
 
 The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`.
 
@@ -54,6 +54,7 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 - Completed Batch 015 (PANCE-0301–PANCE-0320): rechecked 20/20 source-currentness and exact claims; updated HFpEF to ACC 2026, PA ethics to AAPA 2024–2025, and clarified that the 2025/2026 ATS CAP update does not replace the 2019 outpatient antibiotic-regimen recommendation.
 - Completed Batch 016 (PANCE-0321–PANCE-0340): rechecked 20/20 source-currentness and exact claims; updated appendicitis imaging to WSES 2025 and COPD to GOLD 2026; corrected stale QA mappings for asthma exacerbation, axial spondyloarthritis, TIA, prenatal BP screening and multiple myeloma.
 - Completed Batch 017 (PANCE-0341–PANCE-0360): re-audited the current question content and all 60 distractors; updated HFrEF to the 2026 multisociety guideline, diabetes diagnosis to ADA 2027, knee OA to ACR 2026, and CDI to AGA 2026. Reconciled stale QA mappings after question replacements and removed one stale distractor rationale attached to the correct answer. Cross-batch duplicate rescreen after those replacements remains outstanding.
+- Completed Batch 018 (PANCE-0361–PANCE-0380): rechecked all 20 answer/rationale/pearl claims and 60 distractors; updated adult hypertension to AHA/ACC 2025, pediatric UTI to AAP 2026, PMR to EULAR 2025 recommendations published 2026, and occupational HIV PEP to US PHS 2025/CDC 2026. Corrected two distractor defects and clarified vaccine catch-up current schedule.
 
 - Completed source-currentness reconciliation for Batches 008–011 (79 new question audits; PANCE-0176 was already in the prior register).
 - Updated ASAM alcohol withdrawal to 2026, added ESC/EACTS 2025 valvular guidance, AO Spine 2025 cervical myelopathy guidance, and ACOEM 2026 Achilles diagnostic recommendations.
@@ -63,9 +64,9 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 
 ## What the regenerated counts mean
 
-The 831-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 369 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
+The 871-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 329 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
 
-The 231 references without verified publication-date metadata include undated online pages and access-date placeholders. A missing publication date does not establish that a source is obsolete. Likewise, a pre-2020 publication date does not by itself establish that a guideline has been superseded. Each source must be checked against the issuing organization's current status and the exact claim used by the question.
+The 244 references without verified publication-date metadata include undated online pages and access-date placeholders. A missing publication date does not establish that a source is obsolete. Likewise, a pre-2020 publication date does not by itself establish that a guideline has been superseded. Each source must be checked against the issuing organization's current status and the exact claim used by the question.
 
 Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening update is in progress; the AAP simple febrile seizure guideline is old and no explicit reaffirmation was located; and the KDIGO AKI update is still a draft.
 
