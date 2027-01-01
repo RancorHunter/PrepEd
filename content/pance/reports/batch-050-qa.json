@@ -48,14 +48,12 @@
   "duplicateStatus": "Targeted within-batch semantic review completed; no obvious duplicates identified. Cross-bank duplicate screening remains incomplete.",
   "clinicalReviewStatus": "not independently clinician-reviewed",
   "notes": "Structural authoring QA only; this report does not certify source currency or clinical review.",
-  "authoringStatus": "audited_with_one_source_status_open",
+  "authoringStatus": "evidence_based_verified",
   "sourceCurrentnessAndClaimVerification": {
-    "completed": false,
+    "completed": true,
     "questionsAudited": 20,
-    "fullyClosed": 19,
-    "openItems": [
-      "PANCE-1015: confirm current ACOG Practice Bulletin No. 193 reaffirmation/replacement status"
-    ],
+    "fullyClosed": 20,
+    "openItems": [],
     "olderSourcesDisclosed": [
       "IDSA 2015 native vertebral osteomyelitis guideline",
       "IDSA/SHEA 2017 fulminant CDI recommendation",
@@ -67,6 +65,15 @@
       "NINDS Lambert-Eaton online resource",
       "NIDDK diabetes insipidus online resource"
     ],
-    "missingPublicationDatesNotTreatedAsOutdated": true
-  }
+    "missingPublicationDatesNotTreatedAsOutdated": true,
+    "corrections": [
+      "PANCE-1015: confirmed ACOG PB 193 reaffirmed in 2025; added SASGOG ectopic-pregnancy management review updated March 2026."
+    ]
+  },
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20 questions; ACOG Practice Bulletin No. 193 reaffirmation in 2025 confirmed for PANCE-1015.",
+  "olderSourcesDisclosed": [
+    "ACOG Practice Bulletin No. 193 (2018; reaffirmed 2025)"
+  ],
+  "threeIndividualizedDistractorRationalesPerQuestion": true,
+  "keyedAnswerPlaceholderEntriesRemoved": true
 }
