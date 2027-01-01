@@ -7322,7 +7322,13 @@
               "title": "Guideline for the Management of Patients With Acute Coronary Syndromes",
               "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Resolved pain does not remove the benefit of inpatient invasive assessment in a patient with dynamic ischemic ECG changes and elevated troponin.",
+            "C": "Fibrinolysis is not indicated for NSTE-ACS and adds bleeding risk; it is reserved for selected STEMI when timely PCI is unavailable.",
+            "D": "Waiting for recurrent symptoms is inappropriate in an intermediate- or high-risk patient eligible for revascularization."
+          },
+          "clinicalPearl": "Intermediate- and high-risk NSTE-ACS generally warrants an invasive strategy during hospitalization."
         },
         {
           "id": "PANCE-0382",
@@ -7330,7 +7336,7 @@
           "topic": "ACS—secondary prevention after discharge",
           "task": "pharmaceutical_therapeutics",
           "stem": "A 59-year-old is discharged after NSTEMI treated with a drug-eluting stent. He has no major bleeding history. Which additional secondary-prevention intervention is indicated?",
-          "answer": "B",
+          "answer": "A",
           "answerText": "Begin high-intensity statin and reassess fasting lipids in 4–8 weeks",
           "rationale": "High-intensity statin therapy is recommended for all ACS patients. Reassess fasting lipids 4–8 weeks after initiation or dose adjustment and refer for cardiac rehabilitation. Dual antiplatelet therapy is generally the default for at least 12 months when bleeding risk is not high.",
           "refs": [
@@ -7340,7 +7346,13 @@
               "title": "Top Things to Know: 2025 Guideline for Acute Coronary Syndromes",
               "url": "https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Stopping antiplatelet therapy immediately after stenting exposes the patient to stent thrombosis and recurrent ischemia.",
+            "C": "Fibrates are not a substitute for high-intensity statin therapy after ACS; add-on nonstatin therapy is considered when LDL remains above treatment thresholds.",
+            "D": "Cardiac rehabilitation remains a key component of secondary prevention after ACS and revascularization."
+          },
+          "clinicalPearl": "After ACS, prescribe high-intensity statin therapy, reassess lipids in 4–8 weeks, and refer to cardiac rehabilitation."
         },
         {
           "id": "PANCE-0383",
@@ -7358,7 +7370,13 @@
               "title": "Standards of Care in Diabetes—2026: Retinopathy, Neuropathy, and Foot Care",
               "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "The five-year delay applies to initial screening in type 1 diabetes, not type 2 diabetes.",
+            "B": "Retinopathy may be asymptomatic until advanced; symptom-triggered evaluation is inadequate screening.",
+            "D": "A decade-long delay risks missing treatable retinopathy and is inconsistent with screening at diagnosis."
+          },
+          "clinicalPearl": "Arrange a dilated retinal examination at diagnosis of type 2 diabetes."
         },
         {
           "id": "PANCE-0384",
@@ -7376,7 +7394,13 @@
               "title": "Clinical Screening and Diagnosis for Hepatitis C",
               "url": "https://www.cdc.gov/hepatitis-c/hcp/diagnosis-testing/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "RNA is used to establish current infection after screening or for selected follow-up, not as annual universal initial screening for every adult.",
+            "B": "Aminotransferases can be normal in chronic HCV and cannot exclude infection.",
+            "C": "Genotyping is not the screening or confirmatory test; establish viremia with HCV RNA first."
+          },
+          "clinicalPearl": "A reactive HCV antibody requires HCV RNA testing to identify current infection."
         },
         {
           "id": "PANCE-0385",
@@ -7389,12 +7413,18 @@
           "rationale": "Patient-centered care for opioid use disorder uses respectful, nonstigmatizing communication, supports autonomy, explains evidence-based options including medication treatment, and engages the patient in shared decision-making. Treatment should not be withheld as punishment for ongoing substance use or a patient's initial uncertainty.",
           "refs": [
             {
-              "organization": "Substance Abuse and Mental Health Services Administration",
-              "publicationDate": "2021",
-              "title": "TIP 63: Medications for Opioid Use Disorder",
-              "url": "https://store.samhsa.gov/product/tip-63-medications-opioid-use-disorder/pep21-02-01-002"
+              "organization": "CDC",
+              "publicationDate": "2022",
+              "title": "Clinical Practice Guideline for Prescribing Opioids for Pain—Recommendation 12: Treatment of Opioid Use Disorder",
+              "url": "https://www.cdc.gov/mmwr/volumes/71/rr/rr7103a1.htm"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Requiring abstinence before offering treatment creates an unnecessary barrier and is inconsistent with evidence-based OUD care.",
+            "C": "Coercion undermines voluntary decision-making and therapeutic alliance; discuss benefits, risks, and alternatives without threats.",
+            "D": "Disclosure to family without authorization is generally inappropriate unless a specific legal exception applies."
+          },
+          "clinicalPearl": "Use person-first language, preserve patient autonomy, and offer evidence-based OUD treatment through shared decision-making rather than requiring abstinence."
         },
         {
           "id": "PANCE-0386",
@@ -7412,7 +7442,13 @@
               "title": "Clinical Practice Guideline for the Management of Asymptomatic Bacteriuria",
               "url": "https://academic.oup.com/cid/article/68/10/e83/5407612"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antibiotics are not indicated without symptoms and expose this older adult to avoidable drug toxicity.",
+            "C": "Repeated cultures in an asymptomatic patient do not improve outcomes and promote unnecessary treatment.",
+            "D": "Asymptomatic bacteriuria is common in older adults and does not by itself establish infection or imminent sepsis."
+          },
+          "clinicalPearl": "Do not treat asymptomatic bacteriuria in nonpregnant older adults; pregnancy and selected invasive urologic procedures are exceptions."
         },
         {
           "id": "PANCE-0387",
@@ -7421,8 +7457,8 @@
           "task": "health_maintenance_prevention",
           "stem": "A 61-year-old with compensated cirrhosis from hepatitis C has achieved sustained virologic response. Which HCC surveillance plan remains indicated?",
           "answer": "C",
-          "answerText": "Liver ultrasound with or without AFP approximately every 6 months",
-          "rationale": "Established cirrhosis continues to confer HCC risk after HCV cure. AASLD recommends surveillance with liver ultrasound plus AFP approximately every six months in appropriate at-risk patients.",
+          "answerText": "Liver ultrasound plus AFP approximately every 6 months",
+          "rationale": "Established cirrhosis continues to confer HCC risk after HCV cure. AASLD recommends surveillance with liver ultrasound and AFP at approximately 6-month intervals in appropriate at-risk patients.",
           "refs": [
             {
               "organization": "AASLD",
@@ -7430,7 +7466,13 @@
               "title": "Practice Guidance on Prevention, Diagnosis, and Treatment of Hepatocellular Carcinoma",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663390/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Sustained virologic response reduces but does not eliminate HCC risk in established cirrhosis.",
+            "B": "AFP alone every 3 years is inadequate; AASLD recommends semiannual surveillance with ultrasound and AFP.",
+            "D": "Routine liver biopsy is invasive and is not a recommended HCC surveillance test."
+          },
+          "clinicalPearl": "HCV cure does not eliminate HCC risk in cirrhosis; continue ultrasound plus AFP every 6 months."
         },
         {
           "id": "PANCE-0388",
@@ -7447,8 +7489,20 @@
               "publicationDate": "2014",
               "title": "Guidelines for the Treatment of Hypothyroidism",
               "url": "https://www.liebertpub.com/doi/10.1089/thy.2014.0028"
+            },
+            {
+              "organization": "Endotext",
+              "publicationDate": "2025",
+              "title": "Hypothyroidism in Older Adults",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK279005/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A single modest TSH elevation does not justify full-dose replacement and overtreatment can cause harm in older adults.",
+            "B": "Overt hypothyroidism requires low free T4 with elevated TSH; free T4 is normal here.",
+            "C": "Radioactive iodine uptake evaluates selected hyperthyroid disorders and is not the next test for isolated mild TSH elevation."
+          },
+          "clinicalPearl": "Confirm a mild isolated TSH elevation with normal free T4 before treating an asymptomatic older adult."
         },
         {
           "id": "PANCE-0389",
@@ -7466,7 +7520,13 @@
               "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant",
               "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188074"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "A bilirubin above the treatment threshold requires intervention and monitoring, not discharge without follow-up.",
+            "C": "Sunlight is not a reliable or controlled substitute for prescribed phototherapy.",
+            "D": "Phototherapy and exchange-transfusion thresholds differ; exchange transfusion is not automatically indicated when phototherapy begins."
+          },
+          "clinicalPearl": "Use AAP age-in-hours, gestational-age, and risk-factor thresholds; phototherapy and exchange thresholds differ."
         },
         {
           "id": "PANCE-0390",
@@ -7484,7 +7544,13 @@
               "title": "Pediatric Ileocolic Intussusception Clinical Practice Guideline",
               "url": "https://medicine.missouri.edu/sites/default/files/em/Intussusception_CPG.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Surgery is not the first intervention in every stable uncomplicated case; enema reduction is usually attempted.",
+            "C": "Intussusception can cause bowel ischemia and perforation; outpatient laxatives and delayed reassessment are unsafe.",
+            "D": "Antibiotics do not reduce the telescoped bowel and are not definitive treatment."
+          },
+          "clinicalPearl": "Stable ileocolic intussusception without peritonitis is usually treated initially with image-guided enema reduction."
         },
         {
           "id": "PANCE-0391",
@@ -7502,7 +7568,13 @@
               "title": "Guideline for Fever and Neutropenia in Pediatric Patients With Cancer",
               "url": "https://ascopubs.org/doi/10.1200/JCO.22.02224"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting for cultures delays treatment in profound neutropenia and can allow rapidly progressive sepsis.",
+            "B": "Oral amoxicillin lacks the broad antipseudomonal coverage required for high-risk febrile neutropenia.",
+            "D": "Fever may be the only early sign of invasive infection; antipyretics do not treat the underlying risk."
+          },
+          "clinicalPearl": "In pediatric febrile neutropenia, collect cultures promptly and start guideline-concordant IV antibiotics as soon as possible."
         },
         {
           "id": "PANCE-0392",
@@ -7520,7 +7592,13 @@
               "title": "Primary Health Care for Children and Adolescents: Incarcerated Hernia",
               "url": "https://www.paho.org/sites/default/files/who_2022_phc_children_adolescents_1.pdf#page=402"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Forceful or repeated reduction can injure compromised bowel and delay operative assessment.",
+            "B": "Incarceration with obstructive symptoms and skin changes is an emergency, not a routine observation case.",
+            "C": "Oral intake is unsafe with suspected obstruction, and delayed elective repair risks ischemia or necrosis."
+          },
+          "clinicalPearl": "A painful irreducible pediatric hernia with bilious emesis or skin changes requires urgent surgical assessment."
         },
         {
           "id": "PANCE-0393",
@@ -7538,7 +7616,13 @@
               "title": "IDSA Clinical Practice Guidelines for the Diagnosis and Management of Infectious Diarrhea",
               "url": "https://www.idsociety.org/practice-guideline/infectious-diarrhea/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Fluid restriction worsens dehydration and does not replace ongoing losses.",
+            "C": "Juice and soda have inappropriate sugar/electrolyte composition and can worsen osmotic diarrhea.",
+            "D": "IV fluids are not necessary for every mildly dehydrated child who can tolerate oral rehydration."
+          },
+          "clinicalPearl": "Use oral rehydration solution for mild-to-moderate pediatric dehydration when the child can drink."
         },
         {
           "id": "PANCE-0394",
@@ -7556,7 +7640,13 @@
               "title": "Bologna Guidelines for Adhesive Small Bowel Obstruction",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6006983/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient laxatives are unsafe in mechanical obstruction with peritoneal signs and possible ischemia.",
+            "C": "Nasogastric decompression must not delay surgery when ischemia or peritonitis is suspected.",
+            "D": "Antidiarrheals and oral feeding do not treat mechanical obstruction and are inappropriate when ischemia is suspected."
+          },
+          "clinicalPearl": "Peritonitis, strangulation, or bowel ischemia contraindicate nonoperative management of adhesive small-bowel obstruction."
         },
         {
           "id": "PANCE-0395",
@@ -7580,7 +7670,13 @@
               "title": "Clinical Practice Guidelines on Abdominal Aorto-Iliac Aneurysms",
               "url": "https://www.sciencedirect.com/science/article/pii/S1078588423008894"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine surveillance applies to asymptomatic aneurysms; new attributable pain changes urgency.",
+            "B": "The 5.5-cm threshold is for usual elective repair in asymptomatic men, not a reason to defer symptomatic evaluation.",
+            "D": "Antibiotics do not treat an aneurysm and six-month delay is unsafe."
+          },
+          "clinicalPearl": "New pain attributable to AAA warrants urgent vascular assessment regardless of usual asymptomatic size thresholds."
         },
         {
           "id": "PANCE-0396",
@@ -7593,30 +7689,42 @@
           "rationale": "Antibiotics can be used selectively rather than routinely in immunocompetent patients with mild uncomplicated diverticulitis. Provide hydration, diet as tolerated, analgesia, return precautions, and reassessment. Antibiotics are favored with immunocompromise, systemic inflammation, significant comorbidity, refractory symptoms, vomiting, or complicated disease.",
           "refs": [
             {
-              "organization": "AGA",
-              "publicationDate": "2021",
-              "title": "Clinical Practice Update on Medical Management of Colonic Diverticulitis",
-              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/"
+              "organization": "American College of Gastroenterology",
+              "publicationDate": "2026",
+              "title": "ACG Clinical Guideline: Colonic Diverticulitis",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/42390126/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "There is no abscess, perforation, obstruction, or peritonitis to justify emergency colectomy.",
+            "B": "Routine antibiotics are not required for every immunocompetent patient with mild uncomplicated diverticulitis.",
+            "C": "A CT-confirmed uncomplicated episode does not mandate immediate resection; surgery is reserved for selected complications or high-risk disease."
+          },
+          "clinicalPearl": "Selected immunocompetent patients with mild uncomplicated diverticulitis can be managed without antibiotics when follow-up is reliable."
         },
         {
           "id": "PANCE-0397",
           "domain": "Reproductive",
           "topic": "Postmenopausal bleeding—initial diagnostic evaluation",
           "task": "diagnostic_laboratory_studies",
-          "stem": "A 63-year-old woman, postmenopausal for 11 years, reports new painless vaginal bleeding. She is stable and has no visible cervical lesion. What is an appropriate initial evaluation?",
+          "stem": "A 63-year-old woman, postmenopausal for 11 years, reports new painless vaginal bleeding. She is stable and has no visible cervical lesion. What is the recommended initial evaluation for most patients with postmenopausal bleeding?",
           "answer": "A",
-          "answerText": "Evaluate the endometrium with transvaginal ultrasound or endometrial sampling",
-          "rationale": "Postmenopausal bleeding requires evaluation for endometrial pathology. Transvaginal ultrasound can assess endometrial thickness in an appropriate first episode; sampling is indicated based on thickness, risk factors, persistent/recurrent bleeding, or clinical judgment. An endometrial echo of 4 mm or less has a high negative predictive value in an initial episode.",
+          "answerText": "Perform both transvaginal ultrasonography and endometrial tissue sampling",
+          "rationale": "ACOG's 2026 update recommends both transvaginal ultrasonography and endometrial tissue sampling as the initial evaluation for most patients with postmenopausal bleeding. Ultrasound alone may be used in selected patients with a single episode, a fully visualized endometrium no thicker than 4 mm, no strong endometrial-cancer risk factors, and reliable access to prompt reassessment; persistent or recurrent bleeding requires reevaluation.",
           "refs": [
             {
               "organization": "ACOG",
-              "publicationDate": "2018; reaffirmed",
-              "title": "Transvaginal Ultrasonography in Women With Postmenopausal Bleeding",
-              "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/03/the-role-of-transvaginal-ultrasonography-in-evaluating-the-endometrium-of-women-with-postmenopausal-bleeding"
+              "publicationDate": "2026",
+              "title": "Clinical Practice Update: Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Individuals With Postmenopausal Bleeding",
+              "url": "https://www.guidelinecentral.com/guideline/5213608/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Ultrasound alone is an option only for selected low-risk patients meeting specific criteria; it is no longer the default approach for most patients.",
+            "C": "CA-125 is not a stand-alone initial evaluation for postmenopausal uterine bleeding and does not assess endometrial pathology adequately.",
+            "D": "Empiric estrogen can delay diagnosis and is not an appropriate substitute for evaluating postmenopausal bleeding."
+          },
+          "clinicalPearl": "Most patients with postmenopausal bleeding should have both transvaginal ultrasound and endometrial sampling; ultrasound alone is reserved for selected low-risk presentations."
         },
         {
           "id": "PANCE-0398",
@@ -7668,7 +7776,13 @@
               "title": "ACE Inhibitors and ARBs: Clinical Considerations",
               "url": "https://www.acc.org/latest-in-cardiology/articles/2024/04/15/13/48/ace-inhibitors-and-arbs"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Pneumonia usually produces infectious symptoms or focal findings and is not suggested by this afebrile presentation and normal radiograph.",
+            "B": "PE more typically presents with acute dyspnea, pleuritic pain, tachycardia, hypoxemia, or risk factors; isolated cough after lisinopril is less consistent.",
+            "D": "Bacterial sinusitis usually causes nasal symptoms, facial pressure, or purulent drainage, none of which are present."
+          },
+          "clinicalPearl": "Persistent dry cough beginning after ACE inhibitor initiation is a recognized adverse effect; an ARB is a common alternative."
         },
         {
           "id": "PANCE-0400",
@@ -32889,6 +33003,6 @@
       19
     ],
     "questionRecordsSynchronized": 150,
-    "note": "150 unique question records synchronized from current batch files 001, 009, 011, 017, 018, and 019; Batch 019 includes semantic duplicate replacements and refreshed question metadata."
+    "note": "150 unique question records synchronized from current batch files 001, 009, 011, 017, 018, and 019; Batch 019 synchronization includes its two semantic duplicate replacements and distractor-rationale cleanup."
   }
 }
