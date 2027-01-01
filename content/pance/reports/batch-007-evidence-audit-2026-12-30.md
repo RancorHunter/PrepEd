@@ -27,7 +27,7 @@
 ## Currentness and source-age findings across all 20 items
 
 - **Current/newer sources:** ADA Standards of Care 2026 (0151, 0155); ACC/AHA PAD guideline 2024 (0153); CDC GAS guidance Nov 2025 (0156, 0161); EAU urological infections 2025 and IDSA cUTI 2025 (0159); CDC pneumococcal guidance updated Feb 25, 2026 (0162); ACOEM/California MTUS elbow guideline 2025 (0164); CDC RSV guidance updated Feb 24, 2026 (0167); USPSTF osteoporosis screening recommendation Jan 14, 2025 (0169).
-- **Current formal guidelines retained with age disclosed:** ACC/AHA/HFSA heart failure 2022 (0152); WSES acute mesenteric ischemia 2022 (0157–0158); ACR low-back-pain criteria 2021 (0163); ISTH immune-TTP diagnostic guidance 2020 (0160), noting the 2025 focused update changed selected congenital-TTP treatment recommendations but did not change iTTP recommendations; ESC/ERS pulmonary-hypertension guideline 2022 (0166? corrected: PANCE-0146 belongs to prior Batch 006, not this batch).
+- **Current formal guidelines retained with age disclosed:** ACC/AHA/HFSA heart failure 2022 (0152); WSES acute mesenteric ischemia 2022 (0157–0158); ACR low-back-pain criteria 2021 (0163); ISTH immune-TTP diagnostic guidance 2020 (0160), noting the 2025 focused update changed selected congenital-TTP treatment recommendations but did not change iTTP recommendations.
 - **Other dated clinical/educational references:** AAFP erythema multiforme review 2019 (0154); NINDS GBS resource 2024 (0165); APA DSM-5-TR 2022 (0166); AHRQ MATCH toolkit created 2012 and page last reviewed July 2022 (0170). These ages are disclosed; no date alone is treated as proof of obsolescence.
 - **RSV update:** PANCE-0167 now cites the CDC's 2026 adult RSV guidance, replacing the older 2025 metadata.
 
