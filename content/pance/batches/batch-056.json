@@ -72,36 +72,37 @@
   {
     "id": "PANCE-1123",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Primary biliary cholangitis—cholestatic laboratory pattern",
+    "subcategory": "Autoimmune hepatitis—hepatocellular injury with elevated IgG",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A woman has fatigue, pruritus, elevated alkaline phosphatase, positive antimitochondrial antibody, and no biliary obstruction. Diagnosis?",
+    "stem": "A 38-year-old woman has fatigue, markedly elevated aminotransferases, elevated serum IgG, positive ANA and smooth-muscle antibody, and no viral hepatitis. Which diagnosis is most likely?",
     "options": {
-      "A": "Primary biliary cholangitis",
-      "B": "Autoimmune hepatitis",
-      "C": "Choledocholithiasis",
+      "A": "Autoimmune hepatitis",
+      "B": "Primary biliary cholangitis",
+      "C": "Extrahepatic biliary obstruction",
       "D": "Alcohol-associated hepatitis"
     },
     "correctAnswer": "A",
-    "rationale": "Primary biliary cholangitis is autoimmune destruction of small intrahepatic bile ducts, classically causing cholestatic enzymes, pruritus, and antimitochondrial antibodies.",
+    "rationale": "Autoimmune hepatitis typically produces a hepatocellular enzyme pattern, elevated IgG, and characteristic autoantibodies; liver biopsy supports diagnosis and assesses activity.",
     "distractorRationales": {
-      "B": "Autoimmune hepatitis typically produces a hepatocellular aminotransferase pattern and characteristic autoantibodies; antimitochondrial antibody with cholestasis favors PBC.",
-      "C": "Choledocholithiasis causes extrahepatic obstruction and is not supported when imaging shows no obstruction; it does not explain the characteristic AMA-positive autoimmune pattern.",
-      "D": "Alcohol-associated hepatitis is generally a hepatocellular injury pattern associated with alcohol exposure, not isolated cholestasis with AMA positivity."
+      "A": "",
+      "B": "Primary biliary cholangitis is usually a cholestatic pattern with disproportionately elevated alkaline phosphatase and antimitochondrial antibody.",
+      "C": "Extrahepatic obstruction generally produces cholestatic laboratory abnormalities and ductal dilation rather than an autoimmune hepatocellular pattern.",
+      "D": "Alcohol-associated hepatitis requires a compatible alcohol history and usually has a different clinical and biochemical pattern; positive ANA/SMA with high IgG supports autoimmune hepatitis."
     },
-    "clinicalPearl": "Cholestatic enzymes plus antimitochondrial antibody and no extrahepatic obstruction strongly support PBC.",
+    "clinicalPearl": "Consider autoimmune hepatitis with hepatocellular injury, elevated IgG, and ANA or smooth-muscle antibodies; confirm with biopsy when appropriate.",
     "references": [
       {
-        "organization": "AASLD",
-        "publicationDate": "2021",
-        "title": "Primary Biliary Cholangitis: 2021 Practice Guidance Update",
-        "url": "https://www.aasld.org/practice-guidelines/primary-biliary-cholangitis"
+        "organization": "American Association for the Study of Liver Diseases",
+        "publicationDate": "2019",
+        "title": "Diagnosis and Management of Autoimmune Hepatitis",
+        "url": "https://www.aasld.org/practice-guidelines/autoimmune-hepatitis"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "evidence_based_verified",
+    "authoringStatus": "draft",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
