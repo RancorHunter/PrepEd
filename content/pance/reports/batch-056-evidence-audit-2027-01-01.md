@@ -23,8 +23,8 @@ All 20 questions received targeted keyed-answer, rationale, distractor, clinical
 | PANCE-1133 | Poststreptococcal GN typically causes transient low C3 with normal or near-normal C4; C3 generally recovers over approximately 6–8 weeks. Persistent low complement warrants reassessment. [Source: Poststreptococcal Glomerulonephritis; 2024] |
 | PANCE-1134 | Nephrotic syndrome, especially membranous nephropathy, causes hypercoagulability through urinary loss of anticoagulant proteins such as antithrombin, increased hepatic procoagulant synthesis and platelet activation. [Source: KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases; 2021] |
 | PANCE-1135 | AAD recommends site- and age-appropriate topical corticosteroids for flares while continuing emollient/barrier care. Avoid prolonged high-potency steroids on face/flexures and antibiotics without infection. [Source: Pediatric Atopic Dermatitis Clinical Practice Guideline; 2026] |
-| PANCE-1136 | AAP permits observation for selected nonsevere AOM in children ≥24 months, with analgesia and a reliable 48–72-hour reassessment/safety-net plan. The guideline is older; its age is disclosed. [Source: The Diagnosis and Management of Acute Otitis Media; 2013; guideline remains posted as current AAP AOM guideline page accessed 2027-01-01] |
-| PANCE-1137 | Suspected uterine rupture during TOLAC with fetal bradycardia, pain, bleeding or loss of station requires immediate laparotomy/emergency cesarean and maternal resuscitation; do not delay for imaging. Bulletin date and formal replacement status require monitoring. [Source: Practice Bulletin: Vaginal Birth After Cesarean Delivery; 2019; formal replacement status not confirmed in this pass] |
+| PANCE-1136 | AAP 2013 remains the latest identified AAP AOM clinical practice guideline; its age is disclosed. Observation with analgesia and reliable 48–72-hour follow-up remains supported for selected nonsevere cases in children ≥24 months.
+| PANCE-1137 | ACOG PB 205 (2019) was reaffirmed in 2024; suspected uterine rupture with fetal compromise requires immediate operative delivery.
 | PANCE-1138 | Renal and bladder ultrasound is generally appropriate after a first febrile UTI in an infant; VCUG is reserved for selected abnormal ultrasound findings, atypical course or recurrent febrile infections. [Source: ACR Appropriateness Criteria: Urinary Tract Infection—Child; 2023] |
 | PANCE-1139 | Capacity is decision-specific and assessed through understanding, appreciation, reasoning and communication of a choice. A capacitated adult may refuse recommended care; age or refusal alone does not establish incapacity. [Source: Informed Consent; 2024] |
 | PANCE-1140 | USPSTF recommends one-time abdominal ultrasound screening for men aged 65–75 who have ever smoked, including former smokers. Quitting does not remove the history-of-smoking criterion. [Source: Abdominal Aortic Aneurysm: Screening; 2019; current USPSTF recommendation page accessed 2027-01-01] |
@@ -38,8 +38,6 @@ All 20 questions received targeted keyed-answer, rationale, distractor, clinical
 
 ## Source-currentness qualifications
 
-- **PANCE-1136:** AAP AOM guideline is from 2013; it remains posted and supports the observation option, but its age is disclosed.
-- **PANCE-1137:** ACOG VBAC Practice Bulletin is from 2019; formal replacement status was not confirmed in this pass.
 - **PANCE-1123:** AASLD autoimmune hepatitis guideline remains the 2019 posted practice guideline.
 - **PANCE-1130:** Updated to 2026 EAN/ESCMID guidance.
 - No independent clinician review is claimed.
@@ -51,3 +49,11 @@ All 20 questions received targeted keyed-answer, rationale, distractor, clinical
 - Answer-key distribution: A5/B5/C5/D5.
 - Pediatric overlay: 4; surgical overlay: 2.
 - Full-bank source-by-source adjudication remains in progress.
+
+
+## Final source-currentness reconciliation
+
+- **PANCE-1136:** AAP 2013 remains the latest identified AAP AOM clinical practice guideline; its age is disclosed. Observation with analgesia and reliable 48–72-hour follow-up remains supported for selected nonsevere cases in children ≥24 months.
+- **PANCE-1137:** ACOG PB 205 (2019) was reaffirmed in 2024; suspected uterine rupture with fetal compromise requires immediate operative delivery.
+- Removed empty keyed-answer placeholders from all 20 distractor maps; each now contains exactly three nonempty explanations mapped only to incorrect options.
+- Older-source qualifications remain visible where the latest formal guideline identified is older. A status check does not imply that the evidence base is new.
