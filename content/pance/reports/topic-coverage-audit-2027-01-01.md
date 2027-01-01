@@ -82,3 +82,20 @@ Counts above are primary-tag assignments, not proof that every condition named i
 - Preserve repeated subjects when they test different clinical decisions. Do not remove questions to reduce repetition.
 
 This addendum corrects the previous statement that associatedQuestionIds remain wholly unpopulated. They are populated for the 40 questions above only; the full-bank mapping remains incomplete. The 164-heading traceability layer and qualified PA subject-matter review also remain outstanding.
+
+
+## Addendum — Batch 060 mapping (2027-01-01)
+
+Batch 060 (PANCE-1201–PANCE-1220) has now been explicitly mapped to primary taxonomy clusters. All 20 questions have a valid `topicInventoryId`, and each ID is present in the matching topic's `associatedQuestionIds` array. The mapping was re-fetched and checked after both file updates; 20/20 assignments passed, with no missing or mismatched association.
+
+| Primary cluster | Batch 060 question IDs | Count |
+|---|---|---:|
+| PANCE-EENT-005 | PANCE-1201–1203 | 3 |
+| PANCE-GASTR-007 | PANCE-1204, PANCE-1206–1207, PANCE-1218 | 4 |
+| PANCE-EENT-006 | PANCE-1205, PANCE-1220 | 2 |
+| PANCE-INFEC-006 | PANCE-1208–1214 | 7 |
+| PANCE-HEMAT-005 | PANCE-1215–1216 | 2 |
+| PANCE-RENAL-005 | PANCE-1217 | 1 |
+| PANCE-CARDI-003 | PANCE-1219 | 1 |
+
+Across Batches 060–062, the three newest batches contain **60 questions with explicit primary taxonomy assignments**. This is still only a small subset of the 1,260-question bank; the remaining earlier questions must be mapped before a reliable full-bank coverage matrix can be reported. A taxonomy association indicates the primary objective only and does not by itself establish adequate multi-task coverage of the cluster or complete coverage of its component conditions.
