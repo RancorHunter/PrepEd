@@ -166,3 +166,18 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Replaced physician-specific AMA guidance in **PANCE-0577** with the AAPA Guidelines for Ethical Conduct for the PA Profession, including the PA's duty to identify and assist impaired colleagues.
 - Answer keys and IDs preserved. Final structural validation and answer-position balancing recorded after the final content corrections.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding; full-bank source inventory has not been regenerated after recent batches. No aggregate completion count is claimed.
+
+
+## Continued evidence verification — Batch 029
+
+- **Batch 029 (PANCE-0581–PANCE-0600):** rechecked all 20 keyed answers, rationales, clinical pearls, references, and 60 distractor explanations; verified sequential IDs and source-to-claim fit.
+- Added the 2023 Amsterdam concussion-in-sport consensus alongside CDC pediatric mild-TBI guidance for **PANCE-0581**.
+- Reconciled **PANCE-0588** with ADA 2026 and ACC/AHA 2026 dyslipidemia guidance: at TG 500–880 mg/dL address secondary causes and consider therapy to reduce pancreatitis risk, while statin-based ASCVD risk reduction remains the initial priority when indicated; ≥1,000 mg/dL shifts initial priority to rapid TG lowering.
+- Clarified **PANCE-0589**: a 12% PREVENT-ASCVD risk is high risk; high-intensity statin is recommended when LLT is initiated in high-risk primary prevention, aiming for ≥50% LDL-C reduction.
+- Added ACP's September 2026 Update Alert 2/current guideline index to **PANCE-0587**; no change to the base bisphosphonate first-line answer.
+- Added the 2023 Pituitary Society consensus to **PANCE-0590** and refined evaluation for repeat prolactin, macroprolactin, pregnancy, medication causes, hypothyroidism, and renal insufficiency.
+- Replaced **PANCE-0596**'s older generic CDC STI citation with the CDC/APHL 2023 diagnostic NAT technical update and CDC's laboratory algorithm resource.
+- Updated **PANCE-0597** metadata to record ACOG Practice Bulletin 233 reaffirmation in July 2026.
+- Qualified **PANCE-0599**'s EULAR 2017 source as older and anchored current practical management to the 2023 AAFP evidence review.
+- Rebalanced answer positions to A5/B5/C5/D5 with distractor explanations remapped to the option text. IDs and keyed clinical content preserved.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding. Full-bank source inventory has not been regenerated; no aggregate completion count is claimed.
