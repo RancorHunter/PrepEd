@@ -1,3 +1,37 @@
+## Addendum — Batch 035 mapping (2027-01-01)
+
+Batch 035 (PANCE-0701–PANCE-0720) is mapped by primary tested clinical objective. All 20 questions now have a primary `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0701 | 1 |
+| PANCE-PULMO-002 — Pneumonia and respiratory infections | PANCE-0702 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0703 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0704 | 1 |
+| PANCE-RENAL-005 — Nephrolithiasis, dialysis, and renal replacement care | PANCE-0705 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0706 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0707 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0708 | 1 |
+| PANCE-DERMA-005 — Skin neoplasms and premalignant lesions | PANCE-0709 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0710 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0711 | 1 |
+| PANCE-REPRO-005 — Breast disorders and reproductive neoplasms | PANCE-0712 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0713 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0714 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0715 | 1 |
+| PANCE-INFEC-005 — Fungal, mycobacterial, and opportunistic infections | PANCE-0716, PANCE-0717 | 2 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0718 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0719 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0720 | 1 |
+
+Clinical objectives include AAA surveillance; aspiration-related lung abscess therapy; resuscitation in upper-GI bleeding; stabilization of severe hypercalcemia; calcium-stone prevention; transverse myelitis recognition; early osteonecrosis imaging; von Willebrand disease diagnosis; cutaneous SCC management; treatment of tardive dyskinesia; anterior uveitis management; gestational trophoblastic disease diagnosis; pediatric DKA treatment; growth-faltering evaluation; coarctation recognition; latent-TB treatment; HIV opportunistic-infection prophylaxis; mandatory reporting; number-needed-to-treat calculation; and Rh(D) alloimmunization prevention.
+
+PANCE-0719 tests a foundational clinical epidemiology calculation and is assigned to the nearest public-health/professional-responsibility cluster because no dedicated biostatistics/evidence-interpretation cluster exists. PANCE-0710 is assigned to the nearest psychosis/psychopharmacology cluster; the taxonomy does not separately classify medication-induced movement disorders. These are traceability limitations, not claims of exact taxonomy fit. Repeated topic clusters are retained for distinct clinical tasks.
+
+Across Batches 035–062, **560 of 1,260 questions** now have explicit primary taxonomy assignments; **700 remain**. Primary mappings do not establish adequate condition-level coverage or completion of all 164 illustrative headings. The original outlined topics remain the coverage target.
+
+---
+
 ## Addendum — Batch 036 mapping (2027-01-01)
 
 Batch 036 (PANCE-0721–PANCE-0740) is mapped by primary tested clinical objective. All 20 questions now have a primary `topicInventoryId` and exactly one matching reverse association.
