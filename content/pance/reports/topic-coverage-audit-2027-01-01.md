@@ -400,3 +400,29 @@ Batch 048 (PANCE-0961–PANCE-0980) has been mapped according to each question's
 The batch adds congenital-shunt pulmonary vascular disease, urgent surgical management of endocarditis complications, connective-tissue-associated peripheral vasospasm, occupational pneumoconiosis/asthma, HIV-associated glomerular disease, penile disorders, Paget disease and bone/soft-tissue neoplasm workup, biliary-source sepsis, rabies exposure management, persistent fungal bloodstream infection, myeloproliferative disorders, diabetic eye screening/treatment, renovascular hypertension, and spinal epidural abscess. Several topics require more explicit taxonomy granularity: secondary Raynaud phenomenon/connective-tissue disease, Paget disease, primary bone/soft-tissue tumors, and rabies post-exposure management are assigned to the closest available clusters. These assignments are not claims that the relevant condition-level coverage is complete.
 
 Across Batches 048–062, **300 of 1,260 questions** now have explicit primary taxonomy assignments. The other 960 questions remain to be mapped. This mapping does not establish adequate coverage of all conditions, clinical tasks, or the 164 illustrative headings.
+
+
+## Addendum — Batch 047 mapping (2027-01-01)
+
+Batch 047 (PANCE-0941–PANCE-0960) has been mapped by the primary clinical objective tested. All 20 question records have valid `topicInventoryId` assignments and matching reverse associations in the topic inventory.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0941, PANCE-0943 | 2 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0942 | 1 |
+| PANCE-DERMA-002 — Papulosquamous and eczematous disorders | PANCE-0944, PANCE-0947 | 2 |
+| PANCE-DERMA-006 — Hair, nail, pigment, vascular, and wound disorders | PANCE-0945, PANCE-0946, PANCE-0948 | 3 |
+| PANCE-DERMA-005 — Skin neoplasms and premalignant lesions | PANCE-0949 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0950, PANCE-0951, PANCE-0953 | 3 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0952 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0954 | 1 |
+| PANCE-REPRO-005 — Breast disorders and reproductive neoplasms | PANCE-0955 | 1 |
+| PANCE-REPRO-006 — Contraception, infertility, and menopause | PANCE-0956 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0957 | 1 |
+| PANCE-PROFE-003 — Patient safety, quality, and risk management | PANCE-0958 | 1 |
+| PANCE-PROFE-004 — Documentation, coding, and healthcare systems | PANCE-0959 | 1 |
+| PANCE-PROFE-006 — End-of-life care, communication, and cultural humility | PANCE-0960 | 1 |
+
+This batch covers occupational/environmental pulmonary disease and acute pleural emergencies; inflammatory, pigmentary, hair, vascular and neoplastic skin disease; eating, psychotic and somatic symptom disorders; uterine disease, postmenopausal bleeding and menopause therapy; surrogate decision-making, error disclosure, medication reconciliation and palliative dyspnea treatment. Repeated dermatologic and psychiatric clusters represent different diagnoses and management/diagnostic tasks and are intentionally retained.
+
+Across Batches 047–062, **320 of 1,260 questions** now have explicit primary taxonomy assignments. The other 940 questions remain to be mapped. The mapping is a first-pass primary association, not proof of complete condition-level or 164-heading coverage.
