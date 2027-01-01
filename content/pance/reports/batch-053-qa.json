@@ -21,10 +21,11 @@
     "answerKeysBalanced": true,
     "threeIndividualizedDistractorRationalesEach": true,
     "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true
+    "httpsReferencesPresent": true,
+    "sourceCurrentnessAndClaimLevelReview": true
   },
-  "evidenceStatus": "Source currency and item-level verification pending deferred full-bank audit.",
-  "clinicalReviewStatus": "Not independently clinician-reviewed.",
+  "evidenceStatus": "Targeted source-currentness and claim-level verification recorded for all 20 questions; source-age qualifications remain open for PANCE-1067, PANCE-1070 and PANCE-1080.",
+  "clinicalReviewStatus": "AI-assisted audit only; not independently clinician-reviewed.",
   "topics": [
     {
       "id": "PANCE-1061",
@@ -118,5 +119,24 @@
     "B": 5,
     "C": 5,
     "D": 5
-  }
+  },
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": false,
+    "questionsAudited": 20,
+    "fullyClosed": 17,
+    "openItems": [
+      "PANCE-1067: older 2014 ESPGHAN Revised Porto Criteria; confirm no updated diagnostic criteria",
+      "PANCE-1070: IDSA 2013 PJI guideline remains old; confirm no replacement",
+      "PANCE-1080: AAFP 2018 capacity review is older; confirm current authoritative source"
+    ],
+    "independentClinicalReview": "not performed"
+  },
+  "corrections": [
+    "PANCE-1063 obstetric APS history clarified",
+    "PANCE-1065 distractor rationale mapping corrected",
+    "PANCE-1066 source replaced with late-pregnancy bleeding guidance",
+    "PANCE-1070 distractor rationale mapping corrected",
+    "PANCE-1075 updated to KDIGO 2025",
+    "PANCE-1079 distractor rationale mapping corrected"
+  ]
 }
