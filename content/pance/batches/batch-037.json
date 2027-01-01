@@ -387,31 +387,32 @@
   {
     "id": "PANCE-0752",
     "domain": "Hematologic",
-    "subcategory": "Iron deficiency anemia—confirmatory iron studies",
+    "subcategory": "Hemophilia A—mixing study to distinguish factor deficiency from inhibitor",
     "clinicalTask": "diagnostic_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 39-year-old with fatigue has hemoglobin 9.8 g/dL, MCV 72 fL, elevated RDW, low ferritin, low serum iron, and increased total iron-binding capacity. Which diagnosis best fits?",
+    "stem": "A 22-year-old man has recurrent hemarthroses, normal platelet count and PT, and an isolated prolonged aPTT. Which test helps distinguish a coagulation-factor deficiency from an acquired inhibitor?",
     "options": {
-      "A": "Anemia of chronic inflammation",
-      "B": "Thalassemia trait",
-      "C": "Sideroblastic anemia",
-      "D": "Iron deficiency anemia"
+      "A": "Direct antiglobulin test",
+      "B": "Serum ferritin",
+      "C": "Platelet function assay",
+      "D": "aPTT mixing study with immediate and incubated measurements"
     },
     "correctAnswer": "D",
-    "rationale": "Low ferritin and iron with increased TIBC and elevated RDW strongly support iron deficiency anemia.",
+    "rationale": "Correction of a prolonged aPTT after mixing patient plasma with normal plasma supports a factor deficiency; failure to correct or loss of correction after incubation suggests an inhibitor.",
     "distractorRationales": {
-      "A": "Anemia of inflammation typically has low serum iron with low or normal TIBC and normal or elevated ferritin.",
-      "B": "Thalassemia trait often has a relatively preserved RBC count and normal iron stores; ferritin is not typically low.",
-      "C": "Sideroblastic anemia is associated with impaired heme synthesis and often increased iron stores rather than depleted ferritin.",
+      "A": "The direct antiglobulin test evaluates antibody-mediated red-cell destruction and does not distinguish intrinsic-pathway factor deficiency from inhibitor.",
+      "B": "Ferritin assesses iron stores and does not evaluate the intrinsic coagulation pathway.",
+      "C": "Platelet function testing evaluates primary hemostasis and does not explain an isolated prolonged aPTT.",
       "D": ""
     },
-    "clinicalPearl": "Low ferritin is a highly useful indicator of iron deficiency; investigate the source of iron loss, particularly gastrointestinal blood loss when appropriate.",
+    "clinicalPearl": "Use an aPTT mixing study to distinguish factor deficiency from an inhibitor; incubation can reveal time-dependent factor VIII inhibitors.",
     "references": [
       {
-        "organization": "American Gastroenterological Association",
-        "title": "Iron deficiency anemia—confirmatory iron studies",
-        "url": "https://www.gastrojournal.org/article/S0016-5085(20)34847-2/fulltext"
+        "organization": "World Federation of Hemophilia",
+        "publicationDate": "2020",
+        "title": "WFH Guidelines for the Management of Hemophilia, 3rd edition",
+        "url": "https://www1.wfh.org/publications/files/pdf-1863.pdf"
       }
     ],
     "pediatric": false,
