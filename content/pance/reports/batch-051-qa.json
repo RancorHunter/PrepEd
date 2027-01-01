@@ -10,7 +10,7 @@
     "C": 5,
     "D": 5
   },
-  "pediatricCount": 0,
+  "pediatricCount": 2,
   "surgicalCount": 0,
   "structuralChecks": {
     "uniqueSequentialIds": true,
@@ -20,12 +20,13 @@
     "answerRationaleAlignment": true,
     "threeIndividualizedDistractorRationales": true,
     "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true
+    "httpsReferencesPresent": true,
+    "sourceCurrentnessAndClaimLevelReview": true,
+    "currentClinicalCriteriaVerified": true
   },
   "limitations": [
-    "Structural validation only; source currency and item-level evidence verification remain pending deferred full-bank audit.",
-    "Not independently clinician-reviewed.",
-    "All items remain draft."
+    "AI-assisted evidence audit; not independently clinician-reviewed.",
+    "All items remain draft pending required human clinical review and release process."
   ],
   "topics": [
     {
@@ -118,5 +119,19 @@
       "note": "2026 AHA/ACC PE guideline changes the preferred imaging for pregnant patients with YEARS criteria suggesting PE and normal chest x-ray: low-radiation-dose CTPA is reasonable over low-dose perfusion scintigraphy. Rewrote stem and changed answer to CTPA; distribution remains balanced."
     }
   ],
-  "sourceCurrency": "targeted claim-level checks completed for listed questions only; whole-batch source-currentness audit remains incomplete"
+  "sourceCurrency": "targeted source-currentness and claim-level verification completed for all 20 questions",
+  "authoringStatus": "audited",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "fullyClosed": 20,
+    "openItems": [],
+    "independentClinicalReview": "not performed",
+    "corrections": [
+      "PANCE-1026 adolescent population flag corrected",
+      "PANCE-1028 updated to 2024 ISHAM essential ABPA criteria",
+      "PANCE-1032 updated to 2026 ERS/ESGE/ESTS mediastinal staging guidance",
+      "PANCE-1038 adolescent population flag and pediatric screening intervals corrected"
+    ]
+  }
 }
