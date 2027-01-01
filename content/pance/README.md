@@ -147,3 +147,29 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 | Questions still without a recorded targeted source/claim review | 840 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 052 — PANCE-1041–PANCE-1060 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Corrected nine critical answer-key mismatches: PANCE-1046, 1047, 1052, 1053, 1054, 1055, 1056, 1058 and 1059. Correct options and distractor rationales now align; answer-position distribution remains A5/B5/C5/D5.
+- Corrected adolescent metadata for PANCE-1043.
+- Updated PANCE-1045 to the 2025 AAO hydroxychloroquine screening revision (published 2026), PANCE-1047 to the 2026 BSR PMR guideline, and PANCE-1050 to WHO 2025 postpartum hemorrhage guidance.
+- Batch evidence report: `content/pance/reports/batch-052-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-052-qa.json`.
+- One source-status caveat remains: PANCE-1049's ACOG Practice Bulletin No. 193 reaffirmation/replacement status was not confirmed.
+
+### Regenerated inventory through Batch 052
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1036 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 286 |
+| Pre-2020 reference records | 228 |
+| Unique pre-2020 URLs | 168 |
+| Questions with recorded targeted source/claim review | 380 |
+| Questions still without a recorded targeted source/claim review | 820 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
