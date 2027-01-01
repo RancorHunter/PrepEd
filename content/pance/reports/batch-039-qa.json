@@ -1,28 +1,36 @@
 {
   "batch": 39,
-  "exam": 3,
-  "ids": {
-    "start": "PANCE-0781",
-    "end": "PANCE-0800"
-  },
+  "scope": "PANCE-0781–PANCE-0800",
   "questionCount": 20,
-  "uniqueIdCount": 20,
-  "answerKeyDistribution": {
-    "A": 5,
-    "B": 5,
-    "C": 5,
-    "D": 5
-  },
-  "pediatricCount": 5,
-  "surgicalCount": 2,
-  "structuralChecks": {
-    "fourOptions": true,
-    "threeIndividualizedDistractorRationales": true,
-    "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true,
-    "sequentialIds": true
-  },
-  "status": "draft",
-  "sourceVerification": "deferred_to_comprehensive_end_of_project_audit",
-  "clinicalReviewStatus": "not_independently_reviewed"
+  "uniqueQuestionIds": 20,
+  "structuralValidation": "pass",
+  "requiredFields": "pass",
+  "answerKeyValidation": "pass",
+  "distractorRationaleValidation": "pass",
+  "duplicateIdCheck": "pass",
+  "sourceCurrentnessAndClaimVerification": "targeted checks completed for all 20 questions",
+  "corrections": [
+    "0783 added rasburicase G6PD safety caveat and hydration context",
+    "0785 clarified rheumatologist confirmation and no diagnosis from classification criteria alone",
+    "0788 narrowed immediate bleeding management to tranexamic acid and fertility-preserving planning",
+    "0789 updated to 2026 ACOG postmenopausal bleeding guidance",
+    "0790 added audiometric SNHL to meet definite Ménière criteria",
+    "0791 added central-cause/stroke evaluation caveat",
+    "0793 applied expedited laryngoscopy guidance for tobacco exposure",
+    "0797 added DSM-5 duration and age-of-onset criteria",
+    "0800 added immediate IV heparin unless contraindicated and revascularization evaluation"
+  ],
+  "olderSources": [
+    "NEJM tumor lysis review 2011 (foundational)",
+    "AAO-HNSF dysphonia guideline 2018",
+    "AAP DDH report 2016",
+    "AAP ADHD guideline 2019"
+  ],
+  "undatedSources": [
+    "NCI PDQ pages without displayed revision dates",
+    "ACOG patient education pages without displayed dates",
+    "Merck/CHOP/AAD/CDC online pages without displayed publication dates"
+  ],
+  "independentClinicianReview": "not performed",
+  "checkedOn": "2026-12-31"
 }
