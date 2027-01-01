@@ -684,12 +684,12 @@ These counts do not establish that every dated source is current. All undated an
 | Measure | Count |
 |---|---:|
 | Questions | 1200 |
-| Reference records | 1324 |
-| Unique reference URLs | 1024 |
+| Reference records | 1333 |
+| Unique reference URLs | 1032 |
 | Missing URLs | 0 |
-| References without verified publication-date metadata | 252 |
-| Pre-2020 reference records | 230 |
-| Unique pre-2020 URLs | 166 |
+| References without verified publication-date metadata | 253 |
+| Pre-2020 reference records | 233 |
+| Unique pre-2020 URLs | 170 |
 | Questions with recorded targeted source/claim review | 520 |
 | Questions still without a recorded targeted source/claim review | 680 |
 
