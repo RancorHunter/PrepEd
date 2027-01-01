@@ -1,6 +1,6 @@
 {
   "batch": 2,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-002.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0051",
     "PANCE-0070"
   ],
-  "status": "PARTIAL_SOURCE_VERIFICATION",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 0,
-    "pendingEvidenceVerification": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -72,29 +72,28 @@
     "officialSourceCurrentnessAndExactClaimChecksCompletedFor": [
       "PANCE-0051",
       "PANCE-0052",
+      "PANCE-0053",
+      "PANCE-0054",
       "PANCE-0055",
       "PANCE-0056",
       "PANCE-0057",
       "PANCE-0058",
+      "PANCE-0059",
       "PANCE-0060",
       "PANCE-0061",
       "PANCE-0062",
       "PANCE-0063",
       "PANCE-0064",
       "PANCE-0065",
-      "PANCE-0067",
-      "PANCE-0069"
-    ],
-    "remainingSourceChecks": [
-      "PANCE-0053",
-      "PANCE-0054",
-      "PANCE-0059",
       "PANCE-0066",
+      "PANCE-0067",
       "PANCE-0068",
+      "PANCE-0069",
       "PANCE-0070"
     ],
-    "sourceCurrencyReviewedForAll20": false,
-    "note": "Question content and distractors were inspected, but the entire batch has not been source-verified. The current ADA 2027 Standards supersede the 2026 edition; the diabetes confirmation question was updated accordingly. The 2026 ASH ITP guideline focuses on adult initial/second-line treatment; ASH retains the 2019 guideline for diagnostic evaluation."
+    "remainingSourceChecks": [],
+    "sourceCurrencyReviewedForAll20": true,
+    "note": "All 20 questions received targeted source-to-claim verification and all 60 non-keyed distractor explanations were reviewed. Source-age qualifications are explicitly disclosed; this is not independent clinician review."
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -214,13 +213,19 @@
       "domain": "Cardiovascular",
       "subcategory": "Renin-angiotensin-aldosterone system physiology",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "Angiotensin II is a potent arteriolar vasoconstrictor and stimulates aldosterone and vasopressin release. Aldosterone promotes distal sodium retention and potassium excretion; retained sodium promotes water retention and increases intravascular volume.",
+      "verificationSummary": "MSD 2026 and NCBI Bookshelf updated February 2026 support the vasoconstrictor, aldosterone, vasopressin, sodium-retention, and potassium-excretion actions of RAAS.",
       "sources": [
         {
           "organization": "Merck Manual Professional Edition",
           "publicationDate": "2026",
           "title": "Hypertension—Renin-Angiotensin-Aldosterone System",
           "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+        },
+        {
+          "organization": "NCBI Bookshelf",
+          "publicationDate": "2026-02-21",
+          "title": "Physiology, Renin Angiotensin System",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK470410/"
         }
       ]
     },
@@ -230,7 +235,7 @@
       "domain": "Dermatologic",
       "subcategory": "Plaque psoriasis—clinical recognition in a child",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Well-demarcated erythematous plaques with silvery scale on extensor surfaces and nail pitting are characteristic of plaque psoriasis. Diagnosis is usually clinical.",
+      "verificationSummary": "2025 clinical reference confirms well-demarcated extensor plaques with silvery scale and nail pitting as typical plaque psoriasis; diagnosis is clinical.",
       "sources": [
         {
           "organization": "McGraw Hill Medical",
@@ -250,9 +255,9 @@
       "sources": [
         {
           "organization": "American Diabetes Association",
-          "publicationDate": "2026",
-          "title": "Standards of Care in Diabetes—2026: Diagnosis and Classification of Diabetes",
-          "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes"
+          "publicationDate": "2027",
+          "title": "Standards of Care in Diabetes—2027: Diagnosis and Classification of Diabetes",
+          "url": "https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes"
         }
       ]
     },
@@ -310,19 +315,19 @@
       "domain": "Genitourinary",
       "subcategory": "Benign prostatic hyperplasia—history and physical findings",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Progressive lower urinary tract symptoms with a symmetrically enlarged, smooth, nontender prostate are typical of benign prostatic hyperplasia. Urinalysis and appropriate prostate-cancer risk assessment remain part of evaluation.",
+      "verificationSummary": "AUA 2026 BPH guideline supersedes the 2023 amendment; symptoms and smooth symmetric enlargement support BPH, while LUTS alone do not prove outlet obstruction.",
       "sources": [
+        {
+          "organization": "American Urological Association",
+          "publicationDate": "2026-05",
+          "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026)",
+          "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline"
+        },
         {
           "organization": "MSD Manual Professional Edition",
           "publicationDate": "2025",
           "title": "Benign Prostatic Hyperplasia",
           "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia"
-        },
-        {
-          "organization": "American Urological Association",
-          "publicationDate": "2023",
-          "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline",
-          "url": "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/BPH%20Unabridged%2009-05-23%20Final.pdf"
         }
       ]
     },
@@ -446,7 +451,7 @@
       "domain": "Pulmonary",
       "subcategory": "Pulmonary function testing—obstructive versus restrictive physiology",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "An FEV1/FVC below the lower limit of normal defines an obstructive ventilatory impairment. Restriction requires a reduced total lung capacity; a normal TLC argues against restriction.",
+      "verificationSummary": "ERS/ATS 2022 interpretive standard defines obstruction by FEV1/FVC below LLN and restriction by reduced TLC.",
       "sources": [
         {
           "organization": "European Respiratory Society/American Thoracic Society",
@@ -478,7 +483,7 @@
       "domain": "Renal",
       "subcategory": "Distal renal tubular acidosis physiology",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "Distal (type 1) renal tubular acidosis results from impaired distal hydrogen-ion secretion. The kidney cannot appropriately acidify urine during systemic acidosis, so urine pH remains above 5.5; hypokalemia, hypercalciuria, hypocitraturia, and stones may occur.",
+      "verificationSummary": "MSD 2026 confirms distal RTA as impaired distal acid secretion with urine pH >5.5 during systemic acidosis.",
       "sources": [
         {
           "organization": "MSD Manual Professional Edition",
@@ -508,15 +513,15 @@
       "id": "PANCE-0070",
       "status": "evidence_based_verified",
       "domain": "Professional practice",
-      "subcategory": "Informed refusal and decision-making capacity",
+      "subcategory": "Professional boundaries—patient gifts",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "Professional ethics require clinicians to maintain appropriate boundaries and avoid gifts that may influence, or appear to influence, clinical judgment or create an inappropriate personal relationship. Claim-level source verification remains pending.",
+      "verificationSummary": "AMA Code of Medical Ethics Opinion 1.2.8 supports declining disproportionately large or inappropriate gifts and maintaining professional boundaries.",
       "sources": [
         {
           "organization": "American Medical Association",
-          "publicationDate": "2024",
-          "title": "Gifts to Physicians from Patients",
-          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/gifts-physicians"
+          "publicationDate": "Current Code of Medical Ethics, Opinion 1.2.8; accessed 2027-01-01",
+          "title": "Gifts from Patients",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/gifts-patients"
         }
       ]
     }
@@ -563,5 +568,20 @@
       "id": "PANCE-0069",
       "note": "CDC U.S. MEC 2024 classifies combined hormonal contraception as category 4 for breastfeeding patients under 21 days postpartum; this supports avoiding the requested combined pill at postpartum day 10."
     }
+  ],
+  "sourceCurrentnessQualifications": [
+    "PANCE-0056: AAO-HNSF sudden hearing loss guideline is from 2019; no replacement formal guideline identified.",
+    "PANCE-0058: USPSTF colorectal screening final recommendation is from 2021; no superseding final recommendation identified in this pass.",
+    "PANCE-0060: ASH diagnostic evaluation guidance is from 2019; 2026 ASH update focuses on treatment and does not replace the diagnostic workup source.",
+    "PANCE-0061: CDC STI pregnancy-syphilis guidance is from 2021 and remains the current posted formal guidance in this pass.",
+    "PANCE-0062: AAOS major-extremity-trauma CPG is from 2022; current AAOS open-fracture resource added.",
+    "PANCE-0067: AASM adult OSA diagnostic guideline is from 2017; no replacement formal guideline identified."
+  ],
+  "evidenceReport": "content/pance/reports/batch-002-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed exact source-to-claim and currentness checks for all 20 questions; reconciled evidenceVerified=20 and pendingEvidenceVerification=0.",
+    "Updated PANCE-0059 to the AUA 2026 BPH guideline, superseding the 2023 amendment.",
+    "Added NCBI Bookshelf 2026 RAAS physiology to PANCE-0053.",
+    "Corrected PANCE-0070 subcategory to professional boundaries—patient gifts and cited AMA Opinion 1.2.8."
   ]
 }
