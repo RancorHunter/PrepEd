@@ -1,6 +1,6 @@
 {
   "batch": 3,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-003.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0071",
     "PANCE-0090"
   ],
-  "status": "PARTIAL_SOURCE_VERIFICATION",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 0,
-    "pendingEvidenceVerification": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -72,6 +72,8 @@
     "officialSourceCurrentnessAndClaimChecksCompleted": [
       "PANCE-0071",
       "PANCE-0072",
+      "PANCE-0073",
+      "PANCE-0074",
       "PANCE-0075",
       "PANCE-0076",
       "PANCE-0077",
@@ -80,21 +82,18 @@
       "PANCE-0080",
       "PANCE-0081",
       "PANCE-0082",
+      "PANCE-0083",
+      "PANCE-0084",
       "PANCE-0085",
       "PANCE-0086",
+      "PANCE-0087",
       "PANCE-0088",
       "PANCE-0089",
       "PANCE-0090"
     ],
-    "remainingSourceChecks": [
-      "PANCE-0073",
-      "PANCE-0074",
-      "PANCE-0083",
-      "PANCE-0084",
-      "PANCE-0087"
-    ],
-    "sourceCurrencyReviewedForAll20": false,
-    "note": "All 20 stems, keyed answers, rationales, and all distractor explanations were inspected. Official currentness/claim checks were completed for the listed 15 items only. AHA reaffirmed the 2024 HCM guideline in 2026. PANCE-0077 received newer WSES 2020/2023 and current MSD references alongside older Tokyo guidance. PANCE-0087 remains pending explicit ACOG currentness confirmation."
+    "remainingSourceChecks": [],
+    "sourceCurrencyReviewedForAll20": true,
+    "note": "All 20 questions received targeted source-to-claim verification and all 60 non-keyed distractor explanations were reviewed. Source-age qualifications are explicitly disclosed; this is not independent clinician review."
   },
   "semanticDuplicateScreen": {
     "method": "Manual comparison of clinical presentation, diagnosis or decision tested, task, and distractor structure against all 70 existing questions and within Batch 003.",
@@ -207,10 +206,10 @@
       "verificationSummary": "A first-degree relative with premature sudden cardiac death is an important inherited-risk clue. Initial HCM assessment includes detailed cardiac and three-generation family history, physical examination, ECG, and echocardiography.",
       "sources": [
         {
-          "organization": "AHA/ACC",
-          "publicationDate": "2024",
-          "title": "Guideline for the Management of Hypertrophic Cardiomyopathy",
-          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.014"
+          "organization": "AHA/ACC and partner societies",
+          "publicationDate": "2026",
+          "title": "2026 Guideline for the Management of Hypertrophic Cardiomyopathy",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2026.10.060"
         }
       ]
     },
@@ -240,8 +239,8 @@
       "sources": [
         {
           "organization": "American Academy of Dermatology",
-          "publicationDate": "2024",
-          "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
+          "publicationDate": "Current AAD clinical guideline; accessed 2027-01-01",
+          "title": "Melanoma Clinical Guideline",
           "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma"
         }
       ]
@@ -254,6 +253,12 @@
       "clinicalTask": "pharmaceutical_therapeutics",
       "verificationSummary": "A thionamide (PTU or methimazole) is given before inorganic iodine. Giving iodine first can provide substrate for new thyroid hormone synthesis. Additional therapy includes beta blockade, glucocorticoids, supportive care, and treatment of the precipitant.",
       "sources": [
+        {
+          "organization": "European Thyroid Association / British Thyroid Association / Society for Endocrinology and partner societies",
+          "publicationDate": "2026",
+          "title": "Management of Thyroid Emergencies: Joint Consensus Statement on Management of Thyroid Storm",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13506520/"
+        },
         {
           "organization": "Endotext",
           "publicationDate": "2025",
@@ -319,6 +324,24 @@
           "publicationDate": "2018",
           "title": "Management Bundles for Acute Cholangitis and Cholecystitis",
           "url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.519"
+        },
+        {
+          "organization": "World Society of Emergency Surgery",
+          "publicationDate": "2020",
+          "title": "WSES Updated Guidelines for the Diagnosis and Treatment of Acute Calculous Cholecystitis",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643471/"
+        },
+        {
+          "organization": "World Society of Emergency Surgery and partner societies",
+          "publicationDate": "2023",
+          "title": "Source Control in Emergency General Surgery: WSES, GAIS, SIS-E, SIS-A Guidelines",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10362628/"
+        },
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "Current online guidance",
+          "title": "Acute Cholecystitis",
+          "url": "https://www.merckmanuals.com/professional/hepatic-and-biliary-disorders/gallbladder-and-bile-duct-disorders/acute-cholecystitis"
         }
       ]
     },
@@ -351,6 +374,12 @@
           "publicationDate": "2014",
           "title": "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report",
           "url": "https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
+        },
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2026",
+          "title": "Sickle Cell Information for Healthcare Providers",
+          "url": "https://www.cdc.gov/sickle-cell/hcp/information/"
         }
       ]
     },
@@ -411,10 +440,16 @@
       "verificationSummary": "Acetylcholine-receptor antibody testing is a key initial serologic test for suspected myasthenia gravis. If negative despite a convincing presentation, additional antibodies (such as MuSK) and electrodiagnostic studies may be considered.",
       "sources": [
         {
-          "organization": "Myasthenia Gravis Foundation of America",
-          "publicationDate": "2025",
-          "title": "Diagnosing Myasthenia Gravis",
-          "url": "https://myasthenia.org/understanding-mg/diagnosing-mg/"
+          "organization": "Association of British Neurologists",
+          "publicationDate": "2025-09-12",
+          "title": "Autoimmune Myasthenia Gravis Management Guidelines (2025 Update)",
+          "url": "https://pn.bmj.com/content/25/5/422"
+        },
+        {
+          "organization": "NCBI Bookshelf",
+          "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+          "title": "Myasthenia Gravis",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK559331/"
         }
       ]
     },
@@ -429,8 +464,14 @@
         {
           "organization": "U.S. Department of Veterans Affairs, National Center for PTSD",
           "publicationDate": "2026-09",
-          "title": "PTSD and DSM-5",
+          "title": "PTSD and DSM-5/DSM-5-TR Diagnostic Criteria",
           "url": "https://www.ptsd.va.gov/professional/treat/essentials/dsm5_ptsd.asp"
+        },
+        {
+          "organization": "VA/DoD",
+          "publicationDate": "2023",
+          "title": "Clinical Practice Guideline for Management of Posttraumatic Stress Disorder and Acute Stress Disorder",
+          "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/"
         }
       ]
     },
@@ -475,10 +516,16 @@
       "verificationSummary": "Adnexal torsion is a surgical diagnosis. No clinical or imaging finding, including preserved Doppler flow, reliably excludes torsion. Timely laparoscopy and detorsion with preservation of the adnexa are recommended when possible.",
       "sources": [
         {
-          "organization": "ACOG",
-          "publicationDate": "2019",
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2019; reaffirmed 2021",
           "title": "Adnexal Torsion in Adolescents: Committee Opinion No. 783",
           "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+        },
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2025",
+          "title": "Factors Associated With Delay in Care for Children and Adolescents With Adnexal Torsion",
+          "url": "https://publications.aap.org/pediatrics/article/155/3/e2024069823/201011/Factors-Associated-With-Delay-in-Care-for-Children"
         }
       ]
     },
@@ -491,10 +538,10 @@
       "verificationSummary": "For pregnant patients without known diabetes, routine screening generally occurs at 24–28 weeks. Earlier testing may be appropriate to identify previously unrecognized diabetes in selected at-risk patients but does not replace routine screening when indicated.",
       "sources": [
         {
-          "organization": "ACOG",
-          "publicationDate": "2018; current practice-bulletin topic",
-          "title": "Gestational Diabetes Mellitus",
-          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/02/gestational-diabetes-mellitus"
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2024",
+          "title": "ACOG Clinical Practice Update: Screening for Gestational and Pregestational Diabetes in Pregnancy and Postpartum",
+          "url": "https://journals.lww.com/greenjournal/abstract/2024/07000/acog_clinical_practice_update__screening_for.34.aspx"
         }
       ]
     },
@@ -523,8 +570,14 @@
       "verificationSummary": "Confidentiality is core, but limited disclosure may be justified when there is a reasonable probability of serious harm to an identifiable person. Follow applicable law and policy, disclose only what is necessary, and notify the patient when feasible and safe.",
       "sources": [
         {
+          "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+          "publicationDate": "2017; current FAQ accessed 2026-12-31",
+          "title": "HIPAA Disclosure When a Patient Presents a Serious Danger to Self or Others",
+          "url": "https://www.hhs.gov/hipaa/for-professionals/faq/does-hipaa-permit-a-health-care-provider-to-disclose-information-if-the-patient-is-a-danger/index.html"
+        },
+        {
           "organization": "American Medical Association",
-          "publicationDate": "Current online guidance",
+          "publicationDate": "Current online guidance (accessed 2026-12-31)",
           "title": "Code of Medical Ethics: Confidentiality",
           "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/confidentiality"
         }
@@ -577,5 +630,18 @@
       "id": "PANCE-0071",
       "note": "Corrected the previous status description. The 2026 AHA/ACC HCM guideline, published in December 2026, supersedes the 2024 guideline. The 2026 version reaffirmed existing recommendations following surveillance review and added recognition of additional cardiac myosin inhibitors; the three-generation family-history recommendation remains unchanged."
     }
+  ],
+  "sourceCurrentnessQualifications": [
+    "PANCE-0077: Tokyo Guidelines 2018 are older; current WSES 2020/2023 and MSD references added.",
+    "PANCE-0078: CDC epididymitis guidance is from 2021; no replacement identified in this pass.",
+    "PANCE-0079: NHLBI sickle-cell expert panel report is from 2014; CDC 2026 provider resource added.",
+    "PANCE-0087: ACOG Committee Opinion 783 is from 2019 and was reaffirmed in 2021; no replacement identified.",
+    "PANCE-0089: USPSTF lung-cancer screening recommendation is from 2021; no superseding final statement identified."
+  ],
+  "evidenceReport": "content/pance/reports/batch-003-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed source-currentness and exact-claim checks for all 20 questions; reconciled evidenceVerified=20 and pendingEvidenceVerification=0.",
+    "Updated thyroid storm to 2026 joint endocrine consensus, myasthenia gravis to ABN 2025, and PTSD criteria to VA National Center for PTSD (September 2026).",
+    "Added ACOG reaffirmation status and 2025 pediatric evidence for ovarian-preserving detorsion."
   ]
 }
