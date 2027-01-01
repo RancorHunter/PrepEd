@@ -23,18 +23,18 @@
     "sequentialIds": true,
     "sourceCurrentnessVerified": true,
     "claimLevelVerification": true,
-    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified"
+    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified",
+    "distractorRationalesExactlyThreeNonkeyed": true
   },
   "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
-  "authoringStatus": "audited",
+  "authoringStatus": "evidence_based_verified",
   "clinicalReviewStatus": "not_independently_reviewed",
   "sourceCurrentnessAndClaimVerification": {
     "completed": true,
     "questionsAudited": 20,
     "olderSourcesDisclosed": [
-      "2018 ACOG placenta previa bulletin",
       "2014 ACOG cervical insufficiency bulletin",
-      "2019 ACOG adnexal torsion committee opinion (adolescent population)",
+      "2019 ACOG adnexal torsion committee opinion (adolescent-specific; adult-inclusive sources added)",
       "2022 ESC/ERS pulmonary hypertension guideline",
       "2021 KDIGO glomerular disease guideline",
       "2019 ATS OHS guideline",
@@ -57,6 +57,27 @@
     "0871 added 2026 STS esophageal perforation consensus and updated CT esophagram approach",
     "0872 clarified lactulose titration and precipitant treatment",
     "0876 clarified immediate anti-GBM induction and plasma exchange",
-    "0879 specified serial FVC and respiratory mechanics despite normal oxygen saturation"
-  ]
+    "0879 specified serial FVC and respiratory mechanics despite normal oxygen saturation",
+    "0865 added 2026 RCOG placenta praevia guideline and 2026 ACR second/third trimester bleeding imaging criteria",
+    "0866 added ACOG 2025 interim update and qualified limited evidence for de novo postpartum magnesium initiation",
+    "0868 added adult-inclusive BMJ 2023 and MSD sources; scoped ACOG CO 783 as adolescent-specific",
+    "removed keyed-answer placeholders from all 20 distractor maps; exactly three nonempty non-keyed explanations remain per question"
+  ],
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "sequentialIds": true,
+    "fourOptionsPerQuestion": true,
+    "validAnswerKeys": true,
+    "threeNonemptyNonkeyedDistractorRationalesPerQuestion": true,
+    "rationalesPearlsReferencesPresent": true,
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
