@@ -1,0 +1,7 @@
+# Batch 062 — evidence audit — 2027-01-01
+
+Batch 062 contains exactly 20 questions, PANCE-1241–PANCE-1260. It includes seven previously drafted questions retained as distinct tasks plus 13 additional questions. Topics include infectious diarrhea/STEC, toxic alcohol ingestion, transfusion medicine, Strongyloides testing, congenital syphilis follow-up, repeat malaria smears, dialysis indications/access complications, transfusion thresholds, and EENT trauma/foreign bodies.
+
+Evidence sources: IDSA infectious diarrhea guideline 2017 (age disclosed); CDC E. coli guidance updated 2026; EXTRIP 2023 toxic alcohol recommendations; Lifeblood 2025 transfusion reaction guidance; CDC Strongyloides guidance reviewed 2024; CDC congenital syphilis guidance last reviewed 2021 (age disclosed); CDC malaria clinical guidance updated August 2026; KDIGO 2024 CKD guideline; KDOQI 2019 vascular access guideline (age disclosed); AABB 2023 transfusion guideline; ACOG PB 192 (2018; publication age/current status limitation disclosed); AAO EyeWiki guidance; MSD Manual Professional 2025; AO Foundation nasal septal hematoma guidance; 2025 emergency medicine review of auricular hematoma.
+
+All 20 questions have four options, one keyed answer, three distractor explanations, clinical pearls, HTTPS references, and explicit topicInventoryId tags. Answer distribution A5/B5/C5/D5. Targeted claims were checked against cited sources. Independent clinician review has not been performed. See companion QA JSON.
