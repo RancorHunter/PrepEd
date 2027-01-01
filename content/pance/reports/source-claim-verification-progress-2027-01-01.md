@@ -274,3 +274,12 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Added the 2025-published ESMO melanoma guideline to PANCE-0893 and checked PANCE-0883 against the ATA official guideline index.
 - Removed blank keyed-answer placeholders from all 20 distractor maps; exactly three nonempty non-keyed explanations remain per item (60/60).
 - QA and evidence report now consistently record 20/20 source/claim/distractor checks. Independent clinician review, full-bank semantic duplicate adjudication and inventory regeneration remain outstanding.
+
+
+## Batch 045 final reconciliation — 2027-01-01
+
+- Completed whole-batch source-currentness, exact-claim, answer/rationale and distractor verification for PANCE-0901–PANCE-0920, resolving the prior QA conflict that marked the full batch incomplete.
+- Added 2026 ESC HF corroboration to PANCE-0901; clarified the spontaneous type 1 Brugada ECG threshold and individualized ICD decision-making in PANCE-0902; added AASLD 2024 variceal-bleeding guidance to PANCE-0905; added ACOG 2023 ovarian cancer evidence review to PANCE-0912; and added AAO bacterial keratitis PPP to PANCE-0919.
+- Refined the acute pancreatitis, membranous nephropathy and bronchiolitis rationales to reflect current clinical qualifications.
+- Removed blank keyed-answer placeholders from all 20 distractor maps; exactly three nonempty non-keyed explanations remain per item (60/60).
+- QA and evidence report now consistently record 20/20 targeted source/claim/distractor checks. Independent clinician review, full-bank semantic duplicate adjudication and source inventory regeneration remain outstanding.
