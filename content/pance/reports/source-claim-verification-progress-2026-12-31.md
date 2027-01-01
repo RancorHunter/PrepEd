@@ -548,3 +548,27 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 800 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 054 — PANCE-1081–PANCE-1100 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Updated PANCE-1082 to EASL 2022 haemochromatosis guidance and clarified sex-specific transferrin saturation threshold.
+- Updated PANCE-1085 to IMACS 2023 cancer-screening guidance; PANCE-1087/1088 to SMFM guidance reaffirmed in 2024; PANCE-1093/1094 to EAN/PNS CIDP and GBS guidelines; PANCE-1095 to ISHAM 2024; PANCE-1099 to the 2025 AAO Cataract Preferred Practice Pattern; and PANCE-1100 to a 2026 papilledema review.
+- Batch evidence report: `content/pance/reports/batch-054-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-054-qa.json`.
+
+### Regenerated inventory through Batch 054
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1032 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 263 |
+| Pre-2020 reference records | 233 |
+| Unique pre-2020 URLs | 171 |
+| Questions with recorded targeted source/claim review | 420 |
+| Questions still without a recorded targeted source/claim review | 780 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
