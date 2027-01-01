@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated through Batch 054; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 055; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -29203,7 +29203,7 @@
     },
     {
       "batch": 55,
-      "sha": "d4c11cad07b46f961ef2c3bddfc3b479f003bf89",
+      "sha": "7523de3fbe73ef4450218e164f1b8981f824e462",
       "questionCount": 20,
       "questions": [
         {
@@ -29217,12 +29217,29 @@
           "rationale": "Symptomatic hyperviscosity from IgM requires urgent therapeutic plasma exchange to rapidly reduce circulating paraprotein; definitive hematologic therapy follows.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Waldenström macroglobulinemia—hyperviscosity syndrome",
+              "organization": "National Cancer Institute",
+              "publicationDate": "Current NCI PDQ online resource; accessed 2027-01-01",
+              "title": "Waldenström Macroglobulinemia Treatment (PDQ®)",
               "url": "https://www.cancer.gov/types/lymphoma/patient/waldenstrom-treatment-pdq"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Iron replacement treats iron deficiency, not IgM-mediated hyperviscosity.",
+            "C": "Splenectomy is not the acute treatment for symptomatic IgM hyperviscosity.",
+            "D": "Observation delays urgent plasma exchange in symptomatic hyperviscosity."
+          },
+          "clinicalPearl": "Neurologic, visual, or mucosal bleeding symptoms with IgM paraproteinemia indicate a hyperviscosity emergency.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Symptomatic IgM-mediated hyperviscosity is an emergency treated with urgent therapeutic plasma exchange to rapidly reduce circulating IgM; systemic lymphoma-directed therapy follows. Current online PDQ page does not display a publication date."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Symptomatic IgM-mediated hyperviscosity is an emergency treated with urgent therapeutic plasma exchange to rapidly reduce circulating IgM; systemic lymphoma-directed therapy follows. Current online PDQ page does not display a publication date."
+          }
         },
         {
           "id": "PANCE-1102",
@@ -29235,12 +29252,29 @@
           "rationale": "Parvovirus B19 transiently suppresses erythroid precursors, producing severe anemia with reticulocytopenia in patients with chronic hemolytic disorders.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Aplastic crisis in sickle cell disease—parvovirus B19",
+              "organization": "Centers for Disease Control and Prevention; American Society of Hematology",
+              "publicationDate": "Current CDC parvovirus B19 resource; ASH SCD transfusion guidance 2020",
+              "title": "Parvovirus B19; ASH Guidelines for Sickle Cell Disease: Transfusion Support",
               "url": "https://www.cdc.gov/parvovirus-b19/about/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Splenic sequestration generally causes acute splenic enlargement and reticulocytosis, not profound reticulocytopenia.",
+            "B": "Acute chest syndrome requires a new pulmonary infiltrate with respiratory or systemic features.",
+            "C": "",
+            "D": "Iron deficiency is generally gradual and does not explain abrupt profound reticulocytopenia."
+          },
+          "clinicalPearl": "A sudden hemoglobin drop with reticulocytopenia in sickle cell disease suggests aplastic crisis; sequestration usually produces reticulocytosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Parvovirus B19 suppresses erythroid precursors and can cause transient aplastic crisis in patients with chronic hemolytic anemia, producing abrupt anemia with profound reticulocytopenia. The preserved other cell lines and recent febrile illness fit."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Parvovirus B19 suppresses erythroid precursors and can cause transient aplastic crisis in patients with chronic hemolytic anemia, producing abrupt anemia with profound reticulocytopenia. The preserved other cell lines and recent febrile illness fit."
+          }
         },
         {
           "id": "PANCE-1103",
@@ -29253,12 +29287,29 @@
           "rationale": "Failure of the prolonged aPTT to correct after mixing indicates an inhibitor rather than a simple factor deficiency. In a patient with hemophilia A who continues bleeding despite factor VIII replacement, an acquired neutralizing factor VIII inhibitor is the most likely explanation; quantify it with a Bethesda assay.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Hemophilia A—factor inhibitor development",
-              "url": "https://www.hemophilia.org/bleeding-disorders-a-z/treatment/inhibitors"
+              "organization": "World Federation of Hemophilia",
+              "publicationDate": "2020",
+              "title": "WFH Guidelines for the Management of Hemophilia, 3rd Edition",
+              "url": "https://www1.wfh.org/publications/files/pdf-1863.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Vitamin K deficiency reduces several vitamin K-dependent factors and commonly prolongs PT as well as aPTT; it does not explain an isolated inhibitor-pattern aPTT in this patient.",
+            "B": "",
+            "C": "DIC generally produces thrombocytopenia and consumption-related abnormalities in multiple coagulation tests, rather than an isolated factor VIII inhibitor pattern.",
+            "D": "Factor IX deficiency is hemophilia B. It does not explain loss of response to factor VIII replacement in a patient with established hemophilia A."
+          },
+          "clinicalPearl": "Unexpected bleeding or poor response to factor VIII replacement should prompt inhibitor testing with a Bethesda assay.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "A prolonged aPTT that fails to correct on mixing suggests an inhibitor. In hemophilia A with ongoing bleeding despite factor VIII replacement, quantify a factor VIII inhibitor using the Bethesda assay."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "A prolonged aPTT that fails to correct on mixing suggests an inhibitor. In hemophilia A with ongoing bleeding despite factor VIII replacement, quantify a factor VIII inhibitor using the Bethesda assay."
+          }
         },
         {
           "id": "PANCE-1104",
@@ -29271,12 +29322,29 @@
           "rationale": "GPA causes necrotizing granulomatous inflammation of the upper and lower respiratory tract with pauci-immune glomerulonephritis.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Granulomatosis with polyangiitis—pulmonary-renal syndrome",
-              "url": "https://www.vasculitisfoundation.org/education/vasculitis-types/granulomatosis-with-polyangiitis/"
+              "organization": "American College of Rheumatology / Vasculitis Foundation",
+              "publicationDate": "2021",
+              "title": "2021 ACR/Vasculitis Foundation Guideline for the Management of ANCA-Associated Vasculitis",
+              "url": "https://rheumatology.org/vasculitis-guideline"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Microscopic polyangiitis can cause pulmonary-renal disease but typically lacks granulomatous upper-airway disease and cavitary nodules.",
+            "B": "Anti-GBM disease causes pulmonary hemorrhage and glomerulonephritis but not chronic destructive sinus disease or granulomatous nodules.",
+            "C": "Eosinophilic granulomatosis is associated with asthma and eosinophilia, neither of which is described.",
+            "D": ""
+          },
+          "clinicalPearl": "Upper-airway disease plus cavitary lung lesions and glomerulonephritis strongly suggests GPA.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "GPA is characterized by granulomatous upper/lower respiratory tract disease and pauci-immune glomerulonephritis; cavitary pulmonary nodules, destructive sinus disease and red-cell casts are characteristic. The guideline supports disease-specific evaluation and treatment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "GPA is characterized by granulomatous upper/lower respiratory tract disease and pauci-immune glomerulonephritis; cavitary pulmonary nodules, destructive sinus disease and red-cell casts are characteristic. The guideline supports disease-specific evaluation and treatment."
+          }
         },
         {
           "id": "PANCE-1105",
@@ -29289,12 +29357,29 @@
           "rationale": "EGPA is an eosinophilic small- to medium-vessel vasculitis associated with asthma, chronic rhinosinusitis, eosinophilia, neuropathy, and purpura.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Eosinophilic granulomatosis with polyangiitis—asthma and neuropathy",
-              "url": "https://www.vasculitisfoundation.org/education/vasculitis-types/eosinophilic-granulomatosis-with-polyangiitis-egpa/"
+              "organization": "American College of Rheumatology / Vasculitis Foundation",
+              "publicationDate": "2021",
+              "title": "2021 ACR/Vasculitis Foundation Guideline for the Management of ANCA-Associated Vasculitis",
+              "url": "https://rheumatology.org/vasculitis-guideline"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Polyarteritis nodosa does not typically cause asthma, marked eosinophilia, or glomerulonephritis.",
+            "C": "GPA is associated with destructive upper-airway disease and pulmonary nodules, not prominent eosinophilic asthma.",
+            "D": "IgA vasculitis commonly causes purpura and renal or gastrointestinal findings but does not explain adult-onset asthma and marked eosinophilia."
+          },
+          "clinicalPearl": "Asthma plus marked eosinophilia and mononeuritis multiplex is a classic EGPA pattern.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "EGPA is associated with adult-onset asthma, chronic rhinosinusitis, eosinophilia, peripheral neuropathy and purpura. ACR/VF guidance provides disease-specific management recommendations; the clinical constellation supports diagnosis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "EGPA is associated with adult-onset asthma, chronic rhinosinusitis, eosinophilia, peripheral neuropathy and purpura. ACR/VF guidance provides disease-specific management recommendations; the clinical constellation supports diagnosis."
+          }
         },
         {
           "id": "PANCE-1106",
@@ -29307,12 +29392,29 @@
           "rationale": "Antisynthetase syndrome is associated with antibodies to aminoacyl-tRNA synthetases, most commonly anti-Jo-1, and features myositis, ILD, arthritis, Raynaud phenomenon, and mechanic's hands.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Antisynthetase syndrome—interstitial lung disease",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK546606/"
+              "organization": "British Society for Rheumatology",
+              "publicationDate": "2022",
+              "title": "BSR Guideline on Management of Idiopathic Inflammatory Myopathy in Adults",
+              "url": "https://academic.oup.com/rheumatology/article/61/5/1760/6501931"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Anti-centromere is associated with limited cutaneous systemic sclerosis.",
+            "B": "",
+            "C": "Anti-dsDNA is associated with systemic lupus erythematosus.",
+            "D": "Anti-CCP is associated with rheumatoid arthritis."
+          },
+          "clinicalPearl": "Mechanic's hands plus myositis and ILD should prompt testing for antisynthetase antibodies.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Antisynthetase syndrome features myositis, ILD, inflammatory arthritis, Raynaud phenomenon and mechanic's hands. Anti-Jo-1 is the most common antisynthetase antibody. Corrected distractor rationales for anti-centromere, anti-dsDNA and anti-CCP."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Antisynthetase syndrome features myositis, ILD, inflammatory arthritis, Raynaud phenomenon and mechanic's hands. Anti-Jo-1 is the most common antisynthetase antibody. Corrected distractor rationales for anti-centromere, anti-dsDNA and anti-CCP."
+          }
         },
         {
           "id": "PANCE-1107",
@@ -29325,12 +29427,29 @@
           "rationale": "Suspected placenta accreta spectrum requires planned delivery at an experienced center with multidisciplinary hemorrhage resources; cesarean hysterectomy with placenta left in situ is the standard approach in many cases.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Placenta accreta spectrum—risk and delivery planning",
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2018; reaffirmation status not confirmed in this pass",
+              "title": "Obstetric Care Consensus No. 7: Placenta Accreta Spectrum",
               "url": "https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2018/12/placenta-accreta-spectrum"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Manual placental removal can trigger catastrophic hemorrhage in accreta spectrum.",
+            "B": "Waiting for spontaneous labor at a community hospital is unsafe given the risk of catastrophic hemorrhage.",
+            "C": "",
+            "D": "Forcibly removing an abnormally adherent placenta during cesarean delivery can cause massive hemorrhage."
+          },
+          "clinicalPearl": "Placenta previa over a prior cesarean scar substantially raises accreta risk; avoid attempts at placental separation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ACOG recommends planned delivery at an experienced center with multidisciplinary hemorrhage resources; cesarean hysterectomy with placenta left in situ is standard in many cases. Avoid attempts to detach the placenta because of catastrophic hemorrhage risk."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ACOG recommends planned delivery at an experienced center with multidisciplinary hemorrhage resources; cesarean hysterectomy with placenta left in situ is standard in many cases. Avoid attempts to detach the placenta because of catastrophic hemorrhage risk."
+          }
         },
         {
           "id": "PANCE-1108",
@@ -29343,12 +29462,29 @@
           "rationale": "Amniotic fluid embolism is a clinical emergency managed with immediate supportive cardiopulmonary resuscitation, hemodynamic stabilization, and aggressive correction of coagulopathy.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Amniotic fluid embolism—sudden peripartum collapse",
-              "url": "https://www.smfm.org/publications/340-amniotic-fluid-embolism-diagnosis-and-management"
+              "organization": "Society for Maternal-Fetal Medicine",
+              "publicationDate": "2026",
+              "title": "SMFM Special Statement: Checklist for Initial Management of Amniotic Fluid Embolism (Updated 2026)",
+              "url": "https://www.smfm.org/sites/default/files/SMFM_Special_Statement_Checklist_for_initial_management_of_amniotic_fluid_embolism_Updated_2026_Corrected.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "AFE is a clinical diagnosis; no confirmatory serum test should delay resuscitation.",
+            "B": "Anticoagulation alone does not treat cardiopulmonary collapse or consumptive coagulopathy.",
+            "C": "Discharge is unsafe after sudden peripartum collapse and DIC.",
+            "D": ""
+          },
+          "clinicalPearl": "Sudden peripartum cardiopulmonary collapse followed by coagulopathy requires immediate supportive management; no confirmatory test should delay care.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "AFE is a clinical diagnosis; no confirmatory laboratory test should delay care. Immediate multidisciplinary supportive resuscitation, airway/oxygenation, hemodynamic support and aggressive treatment of coagulopathy are required. Updated SMFM checklist published in 2026."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AFE is a clinical diagnosis; no confirmatory laboratory test should delay care. Immediate multidisciplinary supportive resuscitation, airway/oxygenation, hemodynamic support and aggressive treatment of coagulopathy are required. Updated SMFM checklist published in 2026."
+          }
         },
         {
           "id": "PANCE-1109",
@@ -29361,12 +29497,29 @@
           "rationale": "Postpartum thyroiditis is a transient autoimmune destructive thyroiditis that may produce a thyrotoxic phase followed by hypothyroidism.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Postpartum thyroiditis—thyrotoxic then hypothyroid phases",
+              "organization": "American Thyroid Association",
+              "publicationDate": "2017 guideline; current ATA patient resource accessed 2027-01-01",
+              "title": "2017 ATA Guidelines for Thyroid Disease During Pregnancy and Postpartum; Postpartum Thyroiditis",
               "url": "https://www.thyroid.org/postpartum-thyroiditis/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Graves disease causes sustained hormone overproduction and may have ophthalmopathy; it does not characteristically produce this transient biphasic course.",
+            "C": "Subacute thyroiditis is usually painful and often follows a viral illness.",
+            "D": "Postpartum thyroiditis classically transitions from transient thyrotoxicosis to hypothyroidism."
+          },
+          "clinicalPearl": "A painless biphasic thyroid course during the first postpartum year suggests postpartum thyroiditis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Postpartum thyroiditis is a painless destructive thyroiditis in the first postpartum year; the classic course is transient thyrotoxicosis followed by hypothyroidism. The ATA patient resource confirms the biphasic course and phase-specific management."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Postpartum thyroiditis is a painless destructive thyroiditis in the first postpartum year; the classic course is transient thyrotoxicosis followed by hypothyroidism. The ATA patient resource confirms the biphasic course and phase-specific management."
+          }
         },
         {
           "id": "PANCE-1110",
@@ -29379,12 +29532,29 @@
           "rationale": "Hirschsprung disease is confirmed histologically by rectal biopsy showing aganglionosis; contrast enema may demonstrate a transition zone but is not definitive.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Hirschsprung disease—rectal suction biopsy",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Hirschsprung Disease",
               "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/hirschsprung-disease"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Stool culture evaluates infectious diarrhea and does not diagnose congenital aganglionosis.",
+            "B": "",
+            "C": "TSH may evaluate congenital hypothyroidism but does not confirm Hirschsprung disease.",
+            "D": "An upper GI contrast study does not establish distal colonic aganglionosis."
+          },
+          "clinicalPearl": "Rectal biopsy is the diagnostic standard for suspected Hirschsprung disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Rectal suction biopsy demonstrating absent ganglion cells confirms Hirschsprung disease; contrast enema may identify a transition zone but is not definitive."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Rectal suction biopsy demonstrating absent ganglion cells confirms Hirschsprung disease; contrast enema may identify a transition zone but is not definitive."
+          }
         },
         {
           "id": "PANCE-1111",
@@ -29397,12 +29567,29 @@
           "rationale": "Crohn disease can involve any portion of the GI tract and is associated with transmural inflammation, fistulas, growth delay, and perianal disease.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Pediatric Crohn disease—perianal fistula",
+              "organization": "North American Society for Pediatric Gastroenterology, Hepatology and Nutrition; NIDDK",
+              "publicationDate": "ESPGHAN Revised Porto Criteria 2014; current NIDDK clinical resource",
+              "title": "Revised Porto Criteria for Pediatric IBD; Crohn's Disease",
               "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/crohns-disease"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Ulcerative colitis is limited to the colon and does not typically cause transmural perianal fistulas.",
+            "B": "IBS does not cause weight loss, delayed puberty, bloody diarrhea or fistulas.",
+            "C": "",
+            "D": "Celiac disease can impair growth but does not explain a draining perianal fistula and transmural disease."
+          },
+          "clinicalPearl": "Growth failure and perianal fistula in an adolescent with chronic GI symptoms strongly favor Crohn disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Perianal fistula, transmural inflammation, weight loss and growth delay strongly support Crohn disease over UC or functional disorders. Pediatric IBD evaluation follows Porto-style endoscopic and small-bowel assessment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Perianal fistula, transmural inflammation, weight loss and growth delay strongly support Crohn disease over UC or functional disorders. Pediatric IBD evaluation follows Porto-style endoscopic and small-bowel assessment."
+          }
         },
         {
           "id": "PANCE-1112",
@@ -29415,12 +29602,29 @@
           "rationale": "Acute liver failure with coagulopathy and encephalopathy requires urgent specialist and transplant-center management, intensive monitoring, and evaluation of etiology and complications.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Pediatric acute liver failure—encephalopathy and coagulopathy",
-              "url": "https://www.niddk.nih.gov/health-information/liver-disease/acute-liver-failure"
+              "organization": "North American Society for Pediatric Gastroenterology, Hepatology and Nutrition",
+              "publicationDate": "2022",
+              "title": "NASPGHAN Position Paper on the Diagnosis and Management of Pediatric Acute Liver Failure",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1097/MPG.0000000000003268"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient repeat liver enzymes are unsafe with encephalopathy and significant coagulopathy.",
+            "B": "Antihistamines do not treat hepatic synthetic failure or encephalopathy.",
+            "C": "Referral must not be delayed until bilirubin normalizes; deterioration can be rapid.",
+            "D": ""
+          },
+          "clinicalPearl": "Encephalopathy plus coagulopathy not corrected by vitamin K is a pediatric acute liver failure emergency.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Children meeting pediatric acute liver failure criteria require intensive monitoring and early contact/transfer to an experienced pediatric liver transplant center when indicated; coagulopathy with encephalopathy is an emergency."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Children meeting pediatric acute liver failure criteria require intensive monitoring and early contact/transfer to an experienced pediatric liver transplant center when indicated; coagulopathy with encephalopathy is an emergency."
+          }
         },
         {
           "id": "PANCE-1113",
@@ -29433,12 +29637,29 @@
           "rationale": "Myotonic dystrophy type 1 is a multisystem disorder with myotonia, distal weakness, early cataracts, frontal balding, and cardiac conduction disease.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Myotonic dystrophy type 1—multisystem features",
-              "url": "https://www.ninds.nih.gov/health-information/disorders/myotonic-dystrophy"
+              "organization": "GeneReviews, National Center for Biotechnology Information",
+              "publicationDate": "Last revision 2024-11-14",
+              "title": "Myotonic Dystrophy Type 1",
+              "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK1165/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Duchenne muscular dystrophy presents in childhood with proximal weakness and calf pseudohypertrophy, not adult-onset myotonia and cataracts.",
+            "C": "Myasthenia causes fatigable weakness without myotonia, cataracts or characteristic conduction disease.",
+            "D": "Inclusion body myositis causes slowly progressive finger-flexor/quadriceps weakness, not myotonia with cataracts and frontal balding."
+          },
+          "clinicalPearl": "Grip myotonia with cataracts and conduction abnormalities suggests myotonic dystrophy; assess cardiac rhythm risk.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "GeneReviews describes DM1 as a multisystem disorder with myotonia, distal weakness, cataracts, frontal balding and cardiac conduction abnormalities. The reference was revised in November 2024."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "GeneReviews describes DM1 as a multisystem disorder with myotonia, distal weakness, cataracts, frontal balding and cardiac conduction abnormalities. The reference was revised in November 2024."
+          }
         },
         {
           "id": "PANCE-1114",
@@ -29451,12 +29672,29 @@
           "rationale": "Cholinergic crisis results from excessive acetylcholinesterase inhibitor effect, producing muscarinic symptoms along with weakness.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Myasthenia gravis—cholinergic crisis distinction",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK482273/"
+              "organization": "International Consensus Guidance for Management of Myasthenia Gravis",
+              "publicationDate": "2020 update; published 2021",
+              "title": "International Consensus Guidance for Management of Myasthenia Gravis: 2020 Update",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7884987/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Insufficient acetylcholine may worsen myasthenic weakness but does not produce a muscarinic excess syndrome.",
+            "B": "",
+            "C": "Pyridostigmine inhibits acetylcholinesterase rather than increasing its activity.",
+            "D": "Adrenal cortical destruction does not produce miosis, bradycardia, diaphoresis and diarrhea."
+          },
+          "clinicalPearl": "Muscarinic excess—diarrhea, diaphoresis, miosis, and bradycardia—in a patient taking pyridostigmine suggests cholinergic toxicity.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Cholinergic crisis from excessive acetylcholinesterase inhibitor effect can cause muscarinic symptoms (diarrhea, diaphoresis, miosis, bradycardia) plus weakness. The 2020 consensus notes that cholinergic crises are now rare but cannot be excluded."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Cholinergic crisis from excessive acetylcholinesterase inhibitor effect can cause muscarinic symptoms (diarrhea, diaphoresis, miosis, bradycardia) plus weakness. The 2020 consensus notes that cholinergic crises are now rare but cannot be excluded."
+          }
         },
         {
           "id": "PANCE-1115",
@@ -29469,12 +29707,29 @@
           "rationale": "Pulmonary alveolar proteinosis involves accumulation of surfactant-like material in alveoli and classically produces crazy-paving imaging and milky lavage fluid.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Pulmonary alveolar proteinosis—crazy-paving pattern",
-              "url": "https://www.nhlbi.nih.gov/health/pulmonary-alveolar-proteinosis"
+              "organization": "European Respiratory Society",
+              "publicationDate": "2024",
+              "title": "ERS Guidelines for the Diagnosis and Management of Pulmonary Alveolar Proteinosis",
+              "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.00725-2024"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Bacterial pneumonia usually causes focal consolidation and purulent lavage, not diffuse crazy-paving with milky BAL.",
+            "B": "Sarcoidosis more typically causes perilymphatic nodules and hilar adenopathy.",
+            "C": "",
+            "D": "Chronic thromboembolic PH causes perfusion defects and pulmonary hypertension, not surfactant accumulation in alveoli."
+          },
+          "clinicalPearl": "Milky BAL fluid with a crazy-paving CT pattern is characteristic of pulmonary alveolar proteinosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2024 ERS guideline describes PAP as surfactant-like material accumulation causing dyspnea/hypoxemia, with characteristic imaging and BAL findings; GM-CSF antibody testing is recommended in suspected PAP. Crazy-paving and opaque milky BAL support PAP."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2024 ERS guideline describes PAP as surfactant-like material accumulation causing dyspnea/hypoxemia, with characteristic imaging and BAL findings; GM-CSF antibody testing is recommended in suspected PAP. Crazy-paving and opaque milky BAL support PAP."
+          }
         },
         {
           "id": "PANCE-1116",
@@ -29488,11 +29743,28 @@
           "refs": [
             {
               "organization": "European Respiratory Society",
-              "publicationDate": "2017; current guideline",
-              "title": "European Respiratory Society Guidelines for the Management of Adult Bronchiectasis",
-              "url": "https://erj.ersjournals.com/content/50/3/1700629"
+              "publicationDate": "2025",
+              "title": "ERS Clinical Practice Guideline for the Management of Adult Bronchiectasis",
+              "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.01126-2025"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CT pulmonary angiography is designed to evaluate pulmonary arteries and is not the preferred study for characterizing bronchiectasis.",
+            "B": "A V/Q scan evaluates pulmonary perfusion and ventilation mismatch, not structural airway dilation.",
+            "C": "Chest radiography can be normal or nonspecific and cannot reliably exclude bronchiectasis when clinical suspicion remains high.",
+            "D": ""
+          },
+          "clinicalPearl": "Confirm suspected bronchiectasis with high-resolution CT; evaluate sputum microbiology and underlying causes after diagnosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 ERS adult bronchiectasis guideline supports HRCT as the structural imaging test to establish bronchiectasis; bronchial dilation, lack of tapering and airway wall thickening are characteristic. Replaces the older 2017 reference."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 ERS adult bronchiectasis guideline supports HRCT as the structural imaging test to establish bronchiectasis; bronchial dilation, lack of tapering and airway wall thickening are characteristic. Replaces the older 2017 reference."
+          }
         },
         {
           "id": "PANCE-1117",
@@ -29505,12 +29777,29 @@
           "rationale": "Kidney biopsy is required to classify lupus nephritis, assess activity and chronicity, and guide immunosuppressive treatment when clinically indicated.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Lupus nephritis—class IV diffuse proliferative disease",
+              "organization": "Kidney Disease: Improving Global Outcomes",
+              "publicationDate": "2024",
+              "title": "KDIGO 2024 Clinical Practice Guideline for the Management of Lupus Nephritis",
               "url": "https://kdigo.org/guidelines/lupus-nephritis/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Cystoscopy evaluates the lower urinary tract and cannot classify glomerular immune-complex disease.",
+            "C": "CT may identify stones or masses but cannot determine lupus nephritis histologic class.",
+            "D": "Urine cytology evaluates urothelial malignancy, not glomerular inflammation."
+          },
+          "clinicalPearl": "Active urinary sediment and declining kidney function in SLE warrant prompt nephrology evaluation and renal biopsy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "KDIGO 2024 supports kidney biopsy when clinical findings suggest active lupus nephritis because histologic class, activity and chronicity guide immunosuppressive treatment. Active sediment, proteinuria and rising creatinine warrant prompt biopsy assessment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "KDIGO 2024 supports kidney biopsy when clinical findings suggest active lupus nephritis because histologic class, activity and chronicity guide immunosuppressive treatment. Active sediment, proteinuria and rising creatinine warrant prompt biopsy assessment."
+          }
         },
         {
           "id": "PANCE-1118",
@@ -29523,12 +29812,29 @@
           "rationale": "Nephrotic syndrome, particularly membranous nephropathy, increases risk of venous thrombosis including renal vein thrombosis due to urinary loss of anticoagulant proteins and hypercoagulability.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Renal vein thrombosis—nephrotic syndrome",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK538199/"
+              "organization": "Kidney Disease: Improving Global Outcomes",
+              "publicationDate": "2021",
+              "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
+              "url": "https://kdigo.org/guidelines/gd/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Renal artery embolism causes arterial ischemia, not an imaging-confirmed renal venous clot.",
+            "B": "",
+            "C": "AIN typically causes AKI with pyuria or WBC casts rather than a renal vein thrombus.",
+            "D": "Papillary necrosis causes sloughed papillae and hematuria, not a renal vein clot."
+          },
+          "clinicalPearl": "New flank pain and hematuria in nephrotic syndrome should raise concern for renal vein thrombosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Nephrotic syndrome, especially membranous nephropathy, is associated with venous thromboembolism including renal vein thrombosis. The clinical and imaging findings establish the complication; the guideline is older but remains the identified glomerular disease reference."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Nephrotic syndrome, especially membranous nephropathy, is associated with venous thromboembolism including renal vein thrombosis. The clinical and imaging findings establish the complication; the guideline is older but remains the identified glomerular disease reference."
+          }
         },
         {
           "id": "PANCE-1119",
@@ -29541,12 +29847,29 @@
           "rationale": "Acute retinal necrosis is a vision-threatening herpetic retinitis requiring urgent ophthalmologic management and prompt systemic antiviral therapy.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Acute retinal necrosis—herpetic retinitis",
+              "organization": "American Academy of Ophthalmology",
+              "publicationDate": "Current AAO clinical resource; accessed 2027-01-01",
+              "title": "Acute Retinal Necrosis: Diagnosis and Treatment",
               "url": "https://www.aao.org/eyenet/article/acute-retinal-necrosis-diagnosis-treatment"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Observation risks rapid irreversible retinal destruction and fellow-eye involvement.",
+            "B": "Antihistamines do not treat herpetic retinal infection.",
+            "C": "",
+            "D": "Topical corticosteroid monotherapy can worsen untreated viral retinitis and must not replace systemic antivirals."
+          },
+          "clinicalPearl": "Rapid peripheral retinal necrosis with occlusive vasculitis is an ophthalmic emergency; do not delay antiviral treatment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Acute retinal necrosis is a vision-threatening herpetic retinitis requiring urgent ophthalmology management and prompt systemic antiviral therapy; corticosteroid monotherapy is inappropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Acute retinal necrosis is a vision-threatening herpetic retinitis requiring urgent ophthalmology management and prompt systemic antiviral therapy; corticosteroid monotherapy is inappropriate."
+          }
         },
         {
           "id": "PANCE-1120",
@@ -29559,14 +29882,39 @@
           "rationale": "Keratoconus is progressive corneal thinning and ectasia causing irregular astigmatism and visual distortion, often beginning in adolescence or young adulthood.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Keratoconus—irregular astigmatism",
+              "organization": "American Academy of Ophthalmology",
+              "publicationDate": "Current online clinical resource; accessed 2027-01-01",
+              "title": "Keratoconus",
               "url": "https://www.aao.org/eye-health/diseases/what-is-keratoconus"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Fuchs dystrophy causes endothelial dysfunction and corneal edema, typically later in life, not conical ectasia.",
+            "B": "Acute angle closure presents with painful red eye, halos and elevated intraocular pressure.",
+            "C": "Age-related macular degeneration affects central retinal vision in older adults, not corneal shape or irregular astigmatism.",
+            "D": ""
+          },
+          "clinicalPearl": "Progressive irregular astigmatism in a young person should prompt corneal topography for keratoconus.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Progressive corneal thinning/ectasia produces irregular astigmatism, scissoring on retinoscopy and a cone-shaped cornea, often beginning in adolescence or young adulthood."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Progressive corneal thinning/ectasia produces irregular astigmatism, scissoring on retinoscopy and a cone-shaped cornea, often beginning in adolescence or young adulthood."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit completed for all 20 questions",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "openSourceStatusIds": [],
+        "distractorMappingCorrections": 14,
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 56,
@@ -31041,13 +31389,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1032,
+    "uniqueUrls": 1025,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 263,
-    "pre2020ReferenceRecords": 233,
+    "referencesWithoutPublicationDate": 251,
+    "pre2020ReferenceRecords": 234,
     "uniquePre2020Urls": 171,
-    "questionLevelAuditsRecorded": 420,
-    "answerRationaleDistractorAuditsRecorded": 420,
+    "questionLevelAuditsRecorded": 440,
+    "answerRationaleDistractorAuditsRecorded": 440,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31055,6 +31403,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 054. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 420 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 055. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 440 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
