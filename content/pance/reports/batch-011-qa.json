@@ -47,11 +47,12 @@
       "professional_practice": 2
     },
     "answerPositions": {
-      "A": 10,
-      "B": 7,
-      "C": 3,
-      "D": 0
-    }
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "answerPositionsBalanced": true
   },
   "structuralChecks": {
     "validJson": true,
@@ -63,7 +64,8 @@
     "answerKeysValid": true,
     "distractorKeysMatchWrongOptions": true,
     "all60DistractorExplanationsSpecific": true,
-    "all20HaveReferences": true
+    "all20HaveReferences": true,
+    "answerPositionsBalanced": true
   },
   "evidenceChecks": {
     "correctAnswerAndRationaleCheckedForAll20": true,
@@ -523,5 +525,26 @@
   "corrections": [
     "Completed source-currentness review for all 20 questions and reconciled sourceCurrencyReviewedForAll20=true.",
     "Updated alcohol withdrawal to ASAM 2026, added AAP 2024 sinusitis quick reference, and added Nemours 2026 cryptorchidism pathway."
-  ]
+  ],
+  "answerPositionRebalance": {
+    "date": "2027-01-01",
+    "reason": "The batch had a highly skewed answer-key distribution (A10/B7/C3/D0) in the QA report. Reordered option labels only, preserving each question's correct content and all distractor explanations, to achieve five correct answers at each position.",
+    "questions": [
+      "PANCE-0231",
+      "PANCE-0232",
+      "PANCE-0233",
+      "PANCE-0234",
+      "PANCE-0235",
+      "PANCE-0236",
+      "PANCE-0237",
+      "PANCE-0239"
+    ],
+    "postChangeCounts": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "verification": "Option labels, correctAnswer, and distractorRationales keys were remapped together; no clinical wording or evidence content changed."
+  }
 }
