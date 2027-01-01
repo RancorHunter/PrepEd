@@ -40,7 +40,55 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual topic, scenario, and tested-decision comparison against Batches 001–015; no repeated clinical decision identified."
+    "crossBatchDuplicateScreen": "Manual topic, scenario, and tested-decision comparison against Batches 001–015; no repeated clinical decision identified.",
+    "claimLevelChecksCompletedForAll20": true,
+    "sourceCurrentnessAuditDate": "2027-01-01",
+    "currentnessFindings": {
+      "PANCE-0321": "ACC/AHA/ACCP/HRS 2023 AF guideline remains the current U.S. multisociety guideline located; DOACs are preferred over warfarin in eligible patients without mechanical valves or moderate-to-severe rheumatic mitral stenosis.",
+      "PANCE-0322": "AHA/ACC 2023 chronic coronary disease guideline remains current; beta blockers are appropriate antianginal therapy for symptom control when no contraindication exists, but are not mandatory lifelong therapy for all CCD patients.",
+      "PANCE-0323": "CDC adult pneumococcal recommendations updated 2026-02-25; adults aged 50 years and older with no prior PCV or unknown history are eligible for PCV20/PCV21 or PCV15 followed by PPSV23.",
+      "PANCE-0324": "GINA 2026 is current and introduces updated acute-care flowcharts. Moderate exacerbations: SABA, add ipratropium, and give systemic corticosteroids; supplemental oxygen is not indicated at SpO2 93% under GINA's <92% threshold unless clinical context requires otherwise. The answer correctly describes initial pharmacologic treatment.",
+      "PANCE-0325": "WSES 2025 Jerusalem guideline is the current appendicitis update; low-dose CT (<2–3 mSv) is preferred where available for adults needing imaging. After nondiagnostic ultrasound, low-dose contrast-enhanced CT is an appropriate next study.",
+      "PANCE-0326": "KDIGO 2024 CKD guideline remains current; adults with eGFR ≥20 and urine ACR ≥200 mg/g should receive an SGLT2 inhibitor irrespective of diabetes status, absent contraindications.",
+      "PANCE-0327": "ASAS-EULAR 2022 axial spondyloarthritis recommendations remain the latest joint management recommendations located; NSAIDs are first-line pharmacologic therapy for active axial disease when not contraindicated. Corrected stale QA mapping from gout to axial spondyloarthritis.",
+      "PANCE-0328": "AHA 2023 TIA scientific statement and AHA/ASA 2021 secondary stroke prevention guideline support early antiplatelet therapy after hemorrhage is excluded; selected high-risk noncardioembolic TIA patients may receive short-course DAPT. Corrected QA task mapping to antiplatelet intervention.",
+      "PANCE-0329": "CDC 2021 STI treatment guideline remains the current PID regimen source located; ceftriaxone plus 14 days doxycycline and metronidazole is the recommended outpatient regimen for eligible mild-to-moderate PID.",
+      "PANCE-0330": "USPSTF 2024 final breast-screening recommendation remains current: biennial mammography from ages 40 through 74 for average-risk women.",
+      "PANCE-0331": "ACOG Practice Bulletin 222 (2020; reaffirmed) remains relevant for hypertensive disorders of pregnancy. Routine prenatal blood-pressure assessment is the key screening action; corrected stale QA mapping from severe preeclampsia treatment to routine prenatal BP screening.",
+      "PANCE-0332": "AAP 2021 febrile-infant guideline remains the current AAP guideline located for well-appearing term infants 8–60 days; age-specific urine evaluation is accurately described.",
+      "PANCE-0333": "AAOS 2025 rotator cuff guideline is current; empty-can/resisted abduction findings support supraspinatus pathology in the described context.",
+      "PANCE-0334": "NIMH 2024 adult outpatient brief suicide safety assessment guide remains current online guidance; a positive screen requires direct structured risk assessment, not reliance on screening score alone.",
+      "PANCE-0335": "ATA 2014 hypothyroidism treatment guideline remains the latest general adult primary hypothyroidism guideline listed by ATA; reassess TSH approximately 6–8 weeks after starting or changing levothyroxine.",
+      "PANCE-0336": "IMWG 2024 criteria and NICE NG35 current online guidance support SPEP and serum free light-chain testing, with immunofixation to confirm/characterize monoclonal protein. Corrected stale QA mapping from iron-deficiency anemia to multiple myeloma.",
+      "PANCE-0337": "AAO-HNSF 2014 acute otitis externa guideline remains the latest published update listed by the organization; topical therapy is preferred for uncomplicated diffuse AOE, using non-ototoxic drops if tympanic membrane integrity is uncertain.",
+      "PANCE-0338": "GOLD 2026 report is current; for persistent breathlessness on bronchodilator monotherapy, LABA plus LAMA is recommended after checking technique/adherence and other causes. Updated the question source from GOLD 2025 to GOLD 2026.",
+      "PANCE-0339": "Current online EAU urolithiasis guideline accessed 2027-01-01 states infected obstruction with sepsis is a urologic emergency: urgent stent or nephrostomy, immediate antibiotics, and delay definitive stone removal until infection resolves.",
+      "PANCE-0340": "AHIMA EHR documentation integrity guidance and CMS reviewer guidance support preserving the original signed entry and using a dated, attributable addendum/correction with an audit trail. Updated the old AHIMA 2012 reference to the 2013 EHR integrity update."
+    },
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0321",
+      "PANCE-0322",
+      "PANCE-0323",
+      "PANCE-0324",
+      "PANCE-0325",
+      "PANCE-0326",
+      "PANCE-0327",
+      "PANCE-0328",
+      "PANCE-0329",
+      "PANCE-0330",
+      "PANCE-0331",
+      "PANCE-0332",
+      "PANCE-0333",
+      "PANCE-0334",
+      "PANCE-0335",
+      "PANCE-0336",
+      "PANCE-0337",
+      "PANCE-0338",
+      "PANCE-0339",
+      "PANCE-0340"
+    ],
+    "remainingSourceChecks": [],
+    "note": "Reconciled Batch 016 to actual batch content and current source records. Corrected six stale QA topic/task mappings (0324, 0327, 0328, 0331, 0336, plus 0340 source-title alignment); added WSES 2025 appendicitis guideline and GOLD 2026 report. Retained older guidance only with currentness qualification."
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -85,140 +133,330 @@
       "domain": "Cardiovascular",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Atrial fibrillation—stroke prevention and direct oral anticoagulant selection",
-      "source": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation"
+      "source": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation",
+      "sources": [
+        {
+          "organization": "ACC/AHA/ACCP/HRS",
+          "publicationDate": "2023",
+          "title": "2023 Guideline for the Diagnosis and Management of Atrial Fibrillation",
+          "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2023.08.017"
+        }
+      ]
     },
     {
       "id": "PANCE-0322",
       "domain": "Cardiovascular",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Chronic coronary disease—antianginal symptom control with beta blockade",
-      "source": "2023 AHA/ACC Guideline for the Management of Patients With Chronic Coronary Disease"
+      "source": "2023 AHA/ACC Guideline for the Management of Patients With Chronic Coronary Disease",
+      "sources": [
+        {
+          "organization": "AHA/ACC",
+          "publicationDate": "2023",
+          "title": "2023 AHA/ACC Guideline for the Management of Patients With Chronic Coronary Disease",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001168"
+        }
+      ]
     },
     {
       "id": "PANCE-0323",
-      "domain": "Infectious diseases",
+      "domain": "Infectious Diseases",
       "clinicalTask": "health_maintenance_prevention",
       "subcategory": "Pneumococcal prevention—adult conjugate vaccine eligibility",
-      "source": "Recommended Vaccines for Adults: Pneumococcal"
+      "source": "Recommended Vaccines for Adults: Pneumococcal",
+      "sources": [
+        {
+          "organization": "CDC",
+          "publicationDate": "Updated February 25, 2026",
+          "title": "Recommended Vaccines for Adults: Pneumococcal",
+          "url": "https://www.cdc.gov/pneumococcal/vaccines/adults.html"
+        }
+      ]
     },
     {
       "id": "PANCE-0324",
       "domain": "Pulmonary",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "subcategory": "Asthma—anti-inflammatory reliever strategy in adults and adolescents",
-      "source": "Global Strategy for Asthma Management and Prevention"
+      "subcategory": "Acute asthma exacerbation—initial pharmacologic treatment",
+      "source": "Global Strategy for Asthma Management and Prevention",
+      "sources": [
+        {
+          "organization": "Global Initiative for Asthma",
+          "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
+        }
+      ]
     },
     {
       "id": "PANCE-0325",
-      "domain": "GI/nutrition",
+      "domain": "Gastrointestinal/Nutrition",
       "clinicalTask": "diagnostic_laboratory_studies",
       "subcategory": "Acute appendicitis—imaging after nondiagnostic ultrasound in an adult",
-      "source": "Diagnosis and Treatment of Acute Appendicitis: 2020 Update of the WSES Jerusalem Guidelines"
+      "source": "Diagnosis and Treatment of Acute Appendicitis: 2020 Update of the WSES Jerusalem Guidelines",
+      "sources": [
+        {
+          "organization": "World Society of Emergency Surgery",
+          "publicationDate": "2020",
+          "title": "Diagnosis and Treatment of Acute Appendicitis: 2020 Update of the WSES Jerusalem Guidelines",
+          "url": "https://link.springer.com/article/10.1186/s13017-020-00306-3"
+        },
+        {
+          "organization": "World Society of Emergency Surgery",
+          "publicationDate": "2025 edition; PubMed record published 2026-01-01",
+          "title": "Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the World Society of Emergency Surgery Jerusalem Guidelines",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41604201/"
+        }
+      ]
     },
     {
       "id": "PANCE-0326",
       "domain": "Renal",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Chronic kidney disease—SGLT2 inhibitor indication independent of diabetes",
-      "source": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease—Executive Summary"
-    },
-    {
-      "id": "PANCE-0328",
-      "domain": "Neurologic",
-      "clinicalTask": "clinical_intervention",
-      "subcategory": "Transient ischemic attack—urgent vascular and brain evaluation",
-      "source": "Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement"
-    },
-    {
-      "id": "PANCE-0329",
-      "domain": "Reproductive",
-      "clinicalTask": "pharmaceutical_therapeutics",
-      "subcategory": "Pelvic inflammatory disease—outpatient empiric antimicrobial regimen",
-      "source": "Sexually Transmitted Infections Treatment Guidelines: Pelvic Inflammatory Disease"
-    },
-    {
-      "id": "PANCE-0330",
-      "domain": "Reproductive",
-      "clinicalTask": "health_maintenance_prevention",
-      "subcategory": "Breast cancer screening—average-risk mammography interval and age range",
-      "source": "Breast Cancer: Screening—Final Recommendation Statement"
-    },
-    {
-      "id": "PANCE-0331",
-      "domain": "Reproductive",
-      "clinicalTask": "clinical_intervention",
-      "subcategory": "Preeclampsia with severe features—seizure prophylaxis and delivery timing",
-      "source": "Gestational Hypertension and Preeclampsia: Practice Bulletin No. 222"
-    },
-    {
-      "id": "PANCE-0332",
-      "domain": "Infectious diseases",
-      "clinicalTask": "diagnostic_laboratory_studies",
-      "subcategory": "Febrile young infant—urinalysis evaluation at 29 to 60 days",
-      "source": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old"
-    },
-    {
-      "id": "PANCE-0333",
-      "domain": "Musculoskeletal",
-      "clinicalTask": "most_likely_diagnosis",
-      "subcategory": "Rotator cuff disease—supraspinatus tear examination finding",
-      "source": "Management of Rotator Cuff Injuries: Evidence-Based Clinical Practice Guideline"
-    },
-    {
-      "id": "PANCE-0334",
-      "domain": "Psychiatry/behavioral",
-      "clinicalTask": "history_taking_physical_examination",
-      "subcategory": "Major depressive disorder—screening positive and suicide risk assessment",
-      "source": "Adult Outpatient Brief Suicide Safety Assessment Guide"
-    },
-    {
-      "id": "PANCE-0335",
-      "domain": "Endocrine",
-      "clinicalTask": "pharmaceutical_therapeutics",
-      "subcategory": "Primary hypothyroidism—initial levothyroxine replacement monitoring",
-      "source": "Guidelines for the Treatment of Hypothyroidism"
-    },
-    {
-      "id": "PANCE-0336",
-      "domain": "Hematologic",
-      "clinicalTask": "diagnostic_laboratory_studies",
-      "subcategory": "Iron deficiency anemia—confirmatory iron study pattern",
-      "source": "Iron Deficiency Anemia"
-    },
-    {
-      "id": "PANCE-0337",
-      "domain": "Eyes, Ears, Nose, and Throat",
-      "clinicalTask": "clinical_intervention",
-      "subcategory": "Acute otitis externa—topical antimicrobial treatment",
-      "source": "Clinical Practice Guideline: Acute Otitis Externa"
-    },
-    {
-      "id": "PANCE-0338",
-      "domain": "Pulmonary",
-      "clinicalTask": "pharmaceutical_therapeutics",
-      "subcategory": "COPD—long-acting bronchodilator escalation for persistent dyspnea",
-      "source": "Global Strategy for the Diagnosis, Management, and Prevention of COPD"
-    },
-    {
-      "id": "PANCE-0339",
-      "domain": "Genitourinary",
-      "clinicalTask": "clinical_intervention",
-      "subcategory": "Ureteral calculus—urgent decompression for infected obstruction",
-      "source": "EAU Guidelines on Urolithiasis"
-    },
-    {
-      "id": "PANCE-0340",
-      "domain": "Professional practice",
-      "clinicalTask": "professional_practice",
-      "subcategory": "Clinical documentation—late entries and correction of the medical record",
-      "source": "Amendments in the Legal Medical Record: Documentation Integrity Guidance"
+      "source": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease—Executive Summary",
+      "sources": [
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2024",
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease—Executive Summary",
+          "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2024-CKD-Guideline-Executive-Summary.pdf"
+        }
+      ]
     },
     {
       "id": "PANCE-0327",
       "domain": "Musculoskeletal",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Axial spondyloarthritis—first-line pharmacotherapy",
-      "source": "2022 ASAS-EULAR Recommendations for the Management of Axial Spondyloarthritis"
+      "source": "ASAS-EULAR Recommendations for the Management of Axial Spondyloarthritis: 2022 Update",
+      "sources": [
+        {
+          "organization": "Assessment of SpondyloArthritis International Society / European Alliance of Associations for Rheumatology",
+          "publicationDate": "2022",
+          "title": "ASAS-EULAR Recommendations for the Management of Axial Spondyloarthritis: 2022 Update",
+          "url": "https://ard.bmj.com/content/82/1/19"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0328",
+      "domain": "Neurologic",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "High-risk noncardioembolic transient ischemic attack—early antiplatelet treatment",
+      "source": "Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement",
+      "sources": [
+        {
+          "organization": "American Heart Association",
+          "publicationDate": "2023",
+          "title": "Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000418"
+        },
+        {
+          "organization": "American Heart Association/American Stroke Association",
+          "publicationDate": "2021",
+          "title": "Guideline for the Prevention of Stroke in Patients With Stroke and Transient Ischemic Attack",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000375"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0329",
+      "domain": "Reproductive",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Pelvic inflammatory disease—outpatient empiric antimicrobial regimen",
+      "source": "Sexually Transmitted Infections Treatment Guidelines: Pelvic Inflammatory Disease",
+      "sources": [
+        {
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "2021",
+          "title": "Sexually Transmitted Infections Treatment Guidelines: Pelvic Inflammatory Disease",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0330",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Breast cancer screening—average-risk mammography interval and age range",
+      "source": "Breast Cancer: Screening—Final Recommendation Statement",
+      "sources": [
+        {
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "April 30, 2024",
+          "title": "Breast Cancer: Screening—Final Recommendation Statement",
+          "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0331",
+      "domain": "Reproductive",
+      "clinicalTask": "health_maintenance_prevention",
+      "subcategory": "Prenatal care—routine blood-pressure screening for hypertensive disorders",
+      "source": "Gestational Hypertension and Preeclampsia: Practice Bulletin No. 222",
+      "sources": [
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2020; reaffirmed",
+          "title": "Gestational Hypertension and Preeclampsia: Practice Bulletin No. 222",
+          "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0332",
+      "domain": "Infectious Diseases",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Febrile young infant—urinalysis evaluation at 29 to 60 days",
+      "source": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
+      "sources": [
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2021",
+          "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
+          "url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0333",
+      "domain": "Musculoskeletal",
+      "clinicalTask": "most_likely_diagnosis",
+      "subcategory": "Rotator cuff disease—supraspinatus tear examination finding",
+      "source": "Management of Rotator Cuff Injuries: Evidence-Based Clinical Practice Guideline",
+      "sources": [
+        {
+          "organization": "American Academy of Orthopaedic Surgeons",
+          "publicationDate": "2025",
+          "title": "Management of Rotator Cuff Injuries: Evidence-Based Clinical Practice Guideline",
+          "url": "https://www.aaos.org/quality/quality-programs/rotator-cuff/rotator-cuff-cpg/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0334",
+      "domain": "Psychiatry/Behavioral",
+      "clinicalTask": "history_taking_physical_examination",
+      "subcategory": "Major depressive disorder—screening positive and suicide risk assessment",
+      "source": "Adult Outpatient Brief Suicide Safety Assessment Guide",
+      "sources": [
+        {
+          "organization": "National Institute of Mental Health",
+          "publicationDate": "2024",
+          "title": "Adult Outpatient Brief Suicide Safety Assessment Guide",
+          "url": "https://www.nimh.nih.gov/research/research-conducted-at-nimh/asq-toolkit-materials/adult-outpatient"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0335",
+      "domain": "Endocrine",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "Primary hypothyroidism—initial levothyroxine replacement monitoring",
+      "source": "Guidelines for the Treatment of Hypothyroidism",
+      "sources": [
+        {
+          "organization": "American Thyroid Association",
+          "publicationDate": "2014",
+          "title": "Guidelines for the Treatment of Hypothyroidism",
+          "url": "https://www.liebertpub.com/doi/10.1089/thy.2014.0028"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0336",
+      "domain": "Hematologic",
+      "clinicalTask": "diagnostic_laboratory_studies",
+      "subcategory": "Multiple myeloma—initial monoclonal protein testing",
+      "source": "IMWG Criteria for the Diagnosis of Multiple Myeloma and Initial Diagnostic Testing",
+      "sources": [
+        {
+          "organization": "International Myeloma Working Group",
+          "publicationDate": "2024",
+          "title": "IMWG Criteria for the Diagnosis of Multiple Myeloma and Initial Diagnostic Testing",
+          "url": "https://www.myeloma.org/international-myeloma-working-group-imwg-criteria-diagnosis-multiple-myeloma"
+        },
+        {
+          "organization": "National Institute for Health and Care Excellence",
+          "publicationDate": "2024",
+          "title": "Myeloma: Diagnosis and Management (NG35)",
+          "url": "https://www.nice.org.uk/guidance/ng35"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0337",
+      "domain": "Eyes/Ears/Nose/Throat",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Acute otitis externa—topical antimicrobial treatment",
+      "source": "Clinical Practice Guideline: Acute Otitis Externa",
+      "sources": [
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2014",
+          "title": "Clinical Practice Guideline: Acute Otitis Externa",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/aoe/"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0338",
+      "domain": "Pulmonary",
+      "clinicalTask": "pharmaceutical_therapeutics",
+      "subcategory": "COPD—long-acting bronchodilator escalation for persistent dyspnea",
+      "source": "Global Strategy for the Diagnosis, Management, and Prevention of COPD",
+      "sources": [
+        {
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "publicationDate": "2025",
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD",
+          "url": "https://goldcopd.org/2025-gold-report/"
+        },
+        {
+          "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+          "publicationDate": "2026",
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2026 Report",
+          "url": "https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0339",
+      "domain": "Genitourinary",
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Ureteral calculus—urgent decompression for infected obstruction",
+      "source": "EAU Guidelines on Urolithiasis",
+      "sources": [
+        {
+          "organization": "European Association of Urology",
+          "publicationDate": "Current online EAU guideline (accessed 2027-01-01)",
+          "title": "EAU Guidelines on Urolithiasis",
+          "url": "https://uroweb.org/guidelines/urolithiasis"
+        }
+      ]
+    },
+    {
+      "id": "PANCE-0340",
+      "domain": "Professional Practice",
+      "clinicalTask": "professional_practice",
+      "subcategory": "Clinical documentation—late entries and correction of the medical record",
+      "source": "Integrity of the Healthcare Record: Best Practices for EHR Documentation",
+      "sources": [
+        {
+          "organization": "American Health Information Management Association",
+          "publicationDate": "2013 update; online copy accessed 2027-01-01",
+          "title": "Integrity of the Healthcare Record: Best Practices for EHR Documentation",
+          "url": "https://journal.ahima.org/Portals/0/archives/AHIMA%20files/Integrity%20of%20the%20Healthcare%20Record_%20Best%20Practices%20for%20EHR%20Documentation%20%282013%20update%29.pdf"
+        },
+        {
+          "organization": "Centers for Medicare & Medicaid Services",
+          "publicationDate": "2020",
+          "title": "Medical Record Reviewer Guidance—Documentation Integrity and Amendments",
+          "url": "https://www.cms.gov/files/document/medical-record-reviewer-guidance-january-2020.pdf"
+        }
+      ]
     }
   ],
   "notes": [
@@ -327,5 +565,7 @@
     "B": 5,
     "C": 5,
     "D": 5
-  }
+  },
+  "sourceCurrency": "All 20 sources and exact clinical claims rechecked as of 2027-01-01; older guidance and source update scope explicitly qualified.",
+  "overall": "Structural checks pass; targeted source-currentness and claim-level review complete for all 20; corrected stale QA mappings for topic/task alignment; semantic duplicate adjudication remains separate."
 }
