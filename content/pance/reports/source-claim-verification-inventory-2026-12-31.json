@@ -21979,7 +21979,7 @@
     },
     {
       "batch": 45,
-      "sha": "75c0e0ee15662339c62a96ef1891e02349279ca6",
+      "sha": "ff2b90f3424646f99386c0bc12dafbba7ce2a7c6",
       "questionCount": 20,
       "questions": [
         {
@@ -21993,12 +21993,29 @@
           "rationale": "An SGLT2 inhibitor. Four foundational HFrEF groups: ARNI/ACEi/ARB, evidence-based beta blocker, MRA, and SGLT2 inhibitor.",
           "refs": [
             {
-              "organization": "ACC",
+              "organization": "American College of Cardiology, American Heart Association, and Heart Failure Society of America",
               "publicationDate": "2022",
-              "title": "HFrEF—foundational guideline-directed therapy",
+              "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
               "url": "https://www.jacc.org/doi/10.1016/j.jacc.2021.12.012"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Thiazolidinediones cause fluid retention and can worsen HF.",
+            "C": "Verapamil and diltiazem have negative inotropic effects and are generally avoided in HFrEF.",
+            "D": "Class I antiarrhythmics are not foundational disease-modifying HFrEF therapy and may be proarrhythmic."
+          },
+          "clinicalPearl": "Four foundational HFrEF groups: ARNI/ACEi/ARB, evidence-based beta blocker, MRA, and SGLT2 inhibitor.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "2022 AHA/ACC/HFSA guideline supports SGLT2 inhibitors as one of four foundational HFrEF medication classes, reducing HF hospitalization and cardiovascular death regardless of diabetes status."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "2022 AHA/ACC/HFSA guideline supports SGLT2 inhibitors as one of four foundational HFrEF medication classes, reducing HF hospitalization and cardiovascular death regardless of diabetes status."
+          }
         },
         {
           "id": "PANCE-0902",
@@ -22011,12 +22028,29 @@
           "rationale": "Brugada syndrome. A type 1 Brugada pattern with syncope warrants urgent electrophysiology assessment and ICD risk evaluation.",
           "refs": [
             {
-              "organization": "ESC",
+              "organization": "European Society of Cardiology",
               "publicationDate": "2022",
-              "title": "Brugada syndrome—risk recognition",
+              "title": "2022 ESC Guidelines for the Management of Patients with Ventricular Arrhythmias and the Prevention of Sudden Cardiac Death",
               "url": "https://academic.oup.com/eurheartj/article/43/40/3997/6675633"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "ARVC typically has structural or tissue abnormalities and different ECG features.",
+            "B": "",
+            "C": "Acute anterior infarction presents with an acute ischemic syndrome and does not explain the characteristic Brugada pattern.",
+            "D": "WPW produces a short PR interval and delta wave, not coved right-precordial ST elevation."
+          },
+          "clinicalPearl": "A type 1 Brugada pattern with syncope warrants urgent electrophysiology assessment and ICD risk evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ESC 2022 guideline recognizes type 1 Brugada ECG pattern; syncope in suspected Brugada warrants specialist risk stratification and assessment for ICD indications. A coved type 1 pattern is diagnostic ECG morphology."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ESC 2022 guideline recognizes type 1 Brugada ECG pattern; syncope in suspected Brugada warrants specialist risk stratification and assessment for ICD indications. A coved type 1 pattern is diagnostic ECG morphology."
+          }
         },
         {
           "id": "PANCE-0903",
@@ -22031,16 +22065,33 @@
             {
               "organization": "European Respiratory Society",
               "publicationDate": "2025",
-              "title": "European Respiratory Society Clinical Practice Guideline for the Management of Adult Bronchiectasis",
-              "url": "https://doi.org/10.1183/13993003.01126-2025"
+              "title": "Clinical Practice Guideline for the Management of Adult Bronchiectasis",
+              "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.01126-2025"
             },
             {
               "organization": "American College of Chest Physicians",
               "publicationDate": "2026",
-              "title": "Management of Adult Bronchiectasis: An American College of Chest Physicians Clinical Practice Guideline",
+              "title": "Management of Adult Bronchiectasis: Clinical Practice Guideline",
               "url": "https://journal.chestnet.org/article/S0012-3692(26)06180-5/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Inhaled corticosteroids do not treat bacterial exacerbations.",
+            "B": "Bronchiectasis commonly involves chronic airway infection; increased purulence supports exacerbation.",
+            "C": "",
+            "D": "There is no evidence of fungal disease; antifungals are not standard empiric therapy."
+          },
+          "clinicalPearl": "During a bronchiectasis exacerbation, obtain sputum before antibiotics when feasible and guide treatment by prior microbiology, local susceptibility, and severity.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "2025 ERS and 2026 CHEST guidelines both support obtaining sputum microbiology before antibiotics when feasible and selecting antibiotics based on prior culture results, especially prior Pseudomonas, local susceptibility and severity."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "2025 ERS and 2026 CHEST guidelines both support obtaining sputum microbiology before antibiotics when feasible and selecting antibiotics based on prior culture results, especially prior Pseudomonas, local susceptibility and severity."
+          }
         },
         {
           "id": "PANCE-0904",
@@ -22053,12 +22104,29 @@
           "rationale": "Annual low-dose CT of the chest. Apply age, pack-year, smoking-status, and treatment-candidacy criteria before annual low-dose CT.",
           "refs": [
             {
-              "organization": "USPSTF",
-              "publicationDate": "2021",
-              "title": "Lung cancer screening—eligibility",
+              "organization": "U.S. Preventive Services Task Force",
+              "publicationDate": "2021-03-09",
+              "title": "Lung Cancer: Screening",
               "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Chest radiography has not shown the mortality benefit of low-dose CT in eligible patients.",
+            "B": "Sputum cytology is not a recommended screening test.",
+            "C": "Screening is intended for eligible asymptomatic high-risk patients.",
+            "D": ""
+          },
+          "clinicalPearl": "Apply age, pack-year, smoking-status, and treatment-candidacy criteria before annual low-dose CT.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "USPSTF 2021 recommends annual LDCT for adults aged 50–80 with ≥20 pack-years who currently smoke or quit within 15 years and are candidates for curative treatment. This patient qualifies."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "USPSTF 2021 recommends annual LDCT for adults aged 50–80 with ≥20 pack-years who currently smoke or quit within 15 years and are candidates for curative treatment. This patient qualifies."
+          }
         },
         {
           "id": "PANCE-0905",
@@ -22071,12 +22139,29 @@
           "rationale": "Vasoactive therapy such as octreotide plus prophylactic antibiotics. Start vasoactive therapy and antibiotics early; arrange urgent endoscopic therapy after stabilization.",
           "refs": [
             {
-              "organization": "Baveno VII",
+              "organization": "Baveno VII Consensus Workshop",
               "publicationDate": "2022",
-              "title": "Acute esophageal variceal hemorrhage—initial management",
+              "title": "Renewing Consensus in Portal Hypertension",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "A PPI does not replace vasoactive therapy and antibiotic prophylaxis for suspected variceal bleeding.",
+            "C": "Beta blockers are used for prevention, not sole acute treatment in hypotensive active hemorrhage.",
+            "D": "Lactulose and rifaximin treat encephalopathy and do not control variceal hemorrhage."
+          },
+          "clinicalPearl": "Start vasoactive therapy and antibiotics early; arrange urgent endoscopic therapy after stabilization.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Baveno VII supports early vasoactive therapy and antibiotic prophylaxis in suspected acute variceal bleeding, with endoscopy after resuscitation, generally within 12 hours."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Baveno VII supports early vasoactive therapy and antibiotic prophylaxis in suspected acute variceal bleeding, with endoscopy after resuscitation, generally within 12 hours."
+          }
         },
         {
           "id": "PANCE-0906",
@@ -22094,31 +22179,65 @@
               "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
               "url": "https://journals.lww.com/ajg/fulltext/2024/03000/american_college_of_gastroenterology_guidelines_.16.aspx"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Prophylactic antibiotics do not prevent infection in sterile acute pancreatitis and are reserved for documented or strongly suspected infection.",
+            "B": "",
+            "C": "Prolonged fasting and routine parenteral nutrition are unnecessary; early oral or enteral nutrition is preferred when tolerated.",
+            "D": "ERCP is reserved for selected patients with cholangitis or persistent biliary obstruction, not every case of acute pancreatitis."
+          },
+          "clinicalPearl": "Use goal-directed fluids and analgesia, and resume oral or enteral nutrition early as tolerated in acute pancreatitis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ACG 2024 supports moderately aggressive, reassessed crystalloid resuscitation, analgesia and early oral feeding as tolerated; prophylactic antibiotics and routine early ERCP are not recommended absent cholangitis/obstruction."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ACG 2024 supports moderately aggressive, reassessed crystalloid resuscitation, analgesia and early oral feeding as tolerated; prophylactic antibiotics and routine early ERCP are not recommended absent cholangitis/obstruction."
+          }
         },
         {
           "id": "PANCE-0907",
           "domain": "Endocrine",
           "topic": "Insulinoma—diagnostic confirmation",
           "task": "diagnostic_studies",
-          "stem": "A 46-year-old has recurrent diaphoresis and confusion relieved by eating. During symptoms glucose is 42 mg/dL with elevated insulin and C-peptide and negative sulfonylurea screen. Which test confirms diagnosis if spontaneous documentation is unavailable?",
+          "stem": "A 46-year-old has recurrent episodes of diaphoresis and confusion relieved by eating. No episode has yet been captured with laboratory testing. If spontaneous biochemical documentation cannot be obtained, which test can confirm endogenous hyperinsulinism?",
           "answer": "C",
           "answerText": "Supervised prolonged fast with paired glucose, insulin, C-peptide, and proinsulin",
-          "rationale": "Supervised prolonged fast with paired glucose, insulin, C-peptide, and proinsulin. During hypoglycemia, elevated insulin with elevated C-peptide suggests endogenous insulin secretion.",
+          "rationale": "A supervised prolonged fast (up to 72 hours) is used when spontaneous hypoglycemia cannot be captured. During symptoms, obtain plasma glucose, insulin, C-peptide, proinsulin, beta-hydroxybutyrate and a screen for insulin secretagogues; inappropriate endogenous insulin secretion during hypoglycemia supports insulinoma.",
           "refs": [
             {
               "organization": "Endocrine Society",
               "publicationDate": "2009",
-              "title": "Evaluation and Management of Adult Hypoglycemic Disorders: An Endocrine Society Clinical Practice Guideline",
+              "title": "Evaluation and Management of Adult Hypoglycemic Disorders: Clinical Practice Guideline",
               "url": "https://academic.oup.com/jcem/article/94/3/709/2596247"
             },
             {
               "organization": "Endotext, NCBI Bookshelf",
-              "publicationDate": "Current online chapter",
+              "publicationDate": "Current online chapter; accessed 2027-01-01",
               "title": "Insulinoma",
               "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK278981/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Oral glucose tolerance is not preferred for suspected fasting hypoglycemia.",
+            "B": "Cortisol does not establish endogenous hyperinsulinism.",
+            "C": "",
+            "D": "A1c cannot identify episodic endogenous hyperinsulinemic hypoglycemia."
+          },
+          "clinicalPearl": "If spontaneous hypoglycemia cannot be captured, a supervised fast with paired glucose, insulin, C-peptide and proinsulin can establish endogenous hyperinsulinism.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Endocrine Society guideline supports supervised fast up to 72 hours when spontaneous hypoglycemia cannot be captured; biochemical diagnosis relies on glucose with insulin, C-peptide, proinsulin, beta-hydroxybutyrate and secretagogue screen during hypoglycemia."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Endocrine Society guideline supports supervised fast up to 72 hours when spontaneous hypoglycemia cannot be captured; biochemical diagnosis relies on glucose with insulin, C-peptide, proinsulin, beta-hydroxybutyrate and secretagogue screen during hypoglycemia."
+          }
         },
         {
           "id": "PANCE-0908",
@@ -22136,7 +22255,24 @@
               "title": "EASL Clinical Practice Guidelines on Haemochromatosis",
               "url": "https://easl.eu/wp-content/uploads/2022/06/PIIS01688278220021121.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "JAK2 evaluates selected myeloproliferative neoplasms, not iron overload.",
+            "B": "Direct antiglobulin testing evaluates immune hemolysis, not hereditary iron loading.",
+            "C": "Ceruloplasmin evaluates Wilson disease, not HFE-related hemochromatosis.",
+            "D": ""
+          },
+          "clinicalPearl": "Transferrin saturation is a key initial marker of iron overload; ferritin can also rise with inflammation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "EASL 2022 supports transferrin saturation and ferritin as initial biochemical assessment, followed by HFE genotyping in patients with elevated transferrin saturation and ferritin or unexplained elevated TSAT."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "EASL 2022 supports transferrin saturation and ferritin as initial biochemical assessment, followed by HFE genotyping in patients with elevated transferrin saturation and ferritin or unexplained elevated TSAT."
+          }
         },
         {
           "id": "PANCE-0909",
@@ -22149,12 +22285,29 @@
           "rationale": "Hospital admission for cardiac monitoring and IV ceftriaxone. Suspected Lyme carditis with high-grade AV block requires monitoring and inpatient IV therapy.",
           "refs": [
             {
-              "organization": "CDC",
-              "publicationDate": "2024",
-              "title": "Lyme carditis—high-grade AV block",
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "Current online clinical guidance; accessed 2027-01-01",
+              "title": "Clinical Care and Treatment of Lyme Carditis",
               "url": "https://www.cdc.gov/lyme/hcp/clinical-care/lyme-carditis.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Outpatient therapy is inappropriate for symptomatic high-grade conduction disease.",
+            "C": "Conduction often recovers with antibiotics; permanent pacing is not automatically first-line.",
+            "D": "Treatment should not be delayed with dangerous conduction abnormality and compatible presentation."
+          },
+          "clinicalPearl": "High-grade AV block is severe Lyme carditis: admit for monitoring and begin IV ceftriaxone; a permanent pacemaker is usually not needed because conduction often recovers.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "CDC current guidance classifies high-grade AV block as severe Lyme carditis: hospitalize, monitor, and treat with IV ceftriaxone; transition to oral therapy after clinical and conduction improvement."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "CDC current guidance classifies high-grade AV block as severe Lyme carditis: hospitalize, monitor, and treat with IV ceftriaxone; transition to oral therapy after clinical and conduction improvement."
+          }
         },
         {
           "id": "PANCE-0910",
@@ -22169,10 +22322,27 @@
             {
               "organization": "KDIGO",
               "publicationDate": "2021",
-              "title": "Adult nephrotic syndrome—membranous nephropathy",
+              "title": "Clinical Practice Guideline for the Management of Glomerular Diseases",
               "url": "https://kdigo.org/guidelines/gd/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Anti-centromere is associated with limited systemic sclerosis.",
+            "B": "",
+            "C": "Anti-mitochondrial antibodies are associated with primary biliary cholangitis.",
+            "D": "Anti-CCP supports rheumatoid arthritis, not membranous nephropathy."
+          },
+          "clinicalPearl": "Anti-PLA2R supports primary membranous nephropathy; assess for secondary causes too.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "KDIGO 2021 supports anti-PLA2R testing in suspected primary membranous nephropathy; interpret in clinical context and evaluate for secondary causes. Serology may establish diagnosis in selected patients without biopsy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "KDIGO 2021 supports anti-PLA2R testing in suspected primary membranous nephropathy; interpret in clinical context and evaluate for secondary causes. Serology may establish diagnosis in selected patients without biopsy."
+          }
         },
         {
           "id": "PANCE-0911",
@@ -22185,12 +22355,29 @@
           "rationale": "Obtain bursal fluid for cell count, Gram stain, and culture. When septic bursitis is suspected, aspirate for microbiology before antibiotics when clinically safe.",
           "refs": [
             {
-              "organization": "AAFP",
-              "publicationDate": "2017",
-              "title": "Septic prepatellar bursitis—diagnostic confirmation",
-              "url": "https://www.aafp.org/pubs/afp/issues/2017/0215/p224.html"
+              "organization": "American Academy of Family Physicians",
+              "publicationDate": "2017-02-15",
+              "title": "Common Superficial Bursitis",
+              "url": "https://www.aafp.org/afp/2017/0215/p224.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Serum uric acid cannot distinguish septic from aseptic bursitis.",
+            "B": "Steroid injection before excluding infection risks worsening infection.",
+            "C": "",
+            "D": "Localized prepatellar swelling with preserved passive motion suggests bursitis; septic arthritis requires joint assessment."
+          },
+          "clinicalPearl": "When septic bursitis is suspected, aspirate for microbiology before antibiotics when clinically safe.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AAFP 2017 recommends bursal aspiration with cell count, Gram stain and culture when septic bursitis is suspected, ideally before antibiotics when clinically safe. Avoid corticosteroid injection before infection is excluded."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAFP 2017 recommends bursal aspiration with cell count, Gram stain and culture when septic bursitis is suspected, ideally before antibiotics when clinically safe. Avoid corticosteroid injection before infection is excluded."
+          }
         },
         {
           "id": "PANCE-0912",
@@ -22203,12 +22390,29 @@
           "rationale": "Prompt referral to a gynecologic oncologist. A suspicious adnexal mass with ascites or fixed/irregular features warrants prompt gynecologic-oncology referral.",
           "refs": [
             {
-              "organization": "ACOG",
-              "publicationDate": "2016",
-              "title": "Suspected epithelial ovarian cancer—referral",
-              "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2016/11/evaluation-and-management-of-adnexal-masses"
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2016-11",
+              "title": "Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/27776072/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Persistent symptoms with an adnexal mass and ascites are concerning.",
+            "B": "Ovulation induction is inappropriate in a postmenopausal patient with a suspicious mass.",
+            "C": "A year-long delay risks progression of malignancy.",
+            "D": ""
+          },
+          "clinicalPearl": "A suspicious adnexal mass with ascites or fixed/irregular features warrants prompt gynecologic-oncology referral.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ACOG PB 174 lists ascites and a nodular/fixed pelvic mass among features warranting gynecologic-oncology referral in postmenopausal women. Source is 2016 and disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ACOG PB 174 lists ascites and a nodular/fixed pelvic mass among features warranting gynecologic-oncology referral in postmenopausal women. Source is 2016 and disclosed."
+          }
         },
         {
           "id": "PANCE-0913",
@@ -22221,12 +22425,29 @@
           "rationale": "Trauma-focused cognitive behavioral therapy. Offer trauma-focused psychotherapy; SSRIs or venlafaxine are medication options when indicated.",
           "refs": [
             {
-              "organization": "VA/DoD",
+              "organization": "Department of Veterans Affairs and Department of Defense",
               "publicationDate": "2023",
-              "title": "PTSD—first-line psychotherapy",
+              "title": "Clinical Practice Guideline for Management of Posttraumatic Stress Disorder and Acute Stress Disorder",
               "url": "https://www.healthquality.va.gov/guidelines/MH/ptsd/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Benzodiazepines are not recommended for PTSD and may impair recovery or cause dependence.",
+            "C": "Non-trauma-focused supportive counseling is not the best-supported specific first-line psychotherapy.",
+            "D": "Antipsychotics are not first-line monotherapy without another indication."
+          },
+          "clinicalPearl": "Offer trauma-focused psychotherapy; SSRIs or venlafaxine are medication options when indicated.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "VA/DoD 2023 guideline supports trauma-focused psychotherapy, including trauma-focused CBT, as first-line PTSD treatment when patient prefers psychotherapy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "VA/DoD 2023 guideline supports trauma-focused psychotherapy, including trauma-focused CBT, as first-line PTSD treatment when patient prefers psychotherapy."
+          }
         },
         {
           "id": "PANCE-0914",
@@ -22241,16 +22462,33 @@
             {
               "organization": "American Academy of Pediatrics",
               "publicationDate": "2014",
-              "title": "Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis",
+              "title": "Clinical Practice Guideline: Diagnosis, Management, and Prevention of Bronchiolitis",
               "url": "https://publications.aap.org/pediatrics/article/134/5/e1474/7449"
             },
             {
               "organization": "National Institute for Health and Care Excellence",
-              "publicationDate": "2021 update; current online guidance",
+              "publicationDate": "2021 update; current online guideline",
               "title": "Bronchiolitis in Children: Diagnosis and Management (NG9)",
               "url": "https://www.nice.org.uk/guidance/ng9"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine albuterol and corticosteroids do not improve typical bronchiolitis outcomes.",
+            "B": "",
+            "C": "Bronchiolitis is usually viral; antibiotics require suspected bacterial infection.",
+            "D": "Chest physiotherapy is not routinely recommended."
+          },
+          "clinicalPearl": "Assess work of breathing, oxygenation, hydration, and feeding; use supportive care.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AAP 2014 and NICE current guidance support supportive care, nasal suction as needed, hydration/feeding assessment and oxygen only for persistent hypoxemia below guideline thresholds; SpO2 93% alone does not mandate oxygen in a 4-month-old."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAP 2014 and NICE current guidance support supportive care, nasal suction as needed, hydration/feeding assessment and oxygen only for persistent hypoxemia below guideline thresholds; SpO2 93% alone does not mandate oxygen in a 4-month-old."
+          }
         },
         {
           "id": "PANCE-0915",
@@ -22263,12 +22501,29 @@
           "rationale": "Urinalysis/culture, blood culture, inflammatory markers; CSF testing guided by risk assessment and shared decision-making. For febrile infants 29–60 days, obtain urine and blood evaluation with inflammatory markers; use results to guide CSF testing and disposition.",
           "refs": [
             {
-              "organization": "AAP",
-              "publicationDate": "2021",
-              "title": "Febrile infant 29–60 days—initial evaluation",
+              "organization": "American Academy of Pediatrics",
+              "publicationDate": "2021-08",
+              "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
               "url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228/179783/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Well appearance does not eliminate invasive bacterial infection risk under 60 days.",
+            "B": "Cultures and risk stratification should precede empiric treatment when feasible.",
+            "C": "",
+            "D": "Chest radiography and stool testing are not routine without related symptoms."
+          },
+          "clinicalPearl": "At 29–60 days, evaluate well-appearing febrile infants with urine testing, blood culture and inflammatory markers; use results and shared decision-making to guide LP and disposition.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AAP 2021 guideline applies to well-appearing febrile infants 8–60 days. At 35 days, obtain urine evaluation, blood culture and inflammatory markers; CSF testing and disposition depend on risk markers and shared decision-making."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAP 2021 guideline applies to well-appearing febrile infants 8–60 days. At 35 days, obtain urine evaluation, blood culture and inflammatory markers; CSF testing and disposition depend on risk markers and shared decision-making."
+          }
         },
         {
           "id": "PANCE-0916",
@@ -22281,12 +22536,29 @@
           "rationale": "Begin intensive phototherapy and arrange timely bilirubin reassessment. Use AAP age-in-hours thresholds, gestational age, and neurotoxicity risk factors.",
           "refs": [
             {
-              "organization": "AAP",
-              "publicationDate": "2022",
-              "title": "Neonatal hyperbilirubinemia—phototherapy threshold",
+              "organization": "American Academy of Pediatrics",
+              "publicationDate": "2022-08",
+              "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
               "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188726/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Iron does not treat unconjugated hyperbilirubinemia.",
+            "B": "Visual assessment is unreliable for treatment thresholds; use measured bilirubin.",
+            "C": "Exchange transfusion is reserved for escalation thresholds or encephalopathy.",
+            "D": ""
+          },
+          "clinicalPearl": "Use the AAP bilirubin threshold based on age in hours, gestational age and neurotoxicity risk factors; do not use visual jaundice extent alone.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AAP 2022 guideline uses age-in-hours, gestational age and neurotoxicity risk factors to set phototherapy thresholds; intensive phototherapy and timely bilirubin reassessment are appropriate when threshold is exceeded."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAP 2022 guideline uses age-in-hours, gestational age and neurotoxicity risk factors to set phototherapy thresholds; intensive phototherapy and timely bilirubin reassessment are appropriate when threshold is exceeded."
+          }
         },
         {
           "id": "PANCE-0917",
@@ -22299,12 +22571,29 @@
           "rationale": "Observation with periodic examination and radiographs during growth. Management depends on Cobb angle, skeletal maturity, and documented progression.",
           "refs": [
             {
-              "organization": "SRS",
-              "publicationDate": "Current patient guidance",
-              "title": "Adolescent idiopathic scoliosis—observation threshold",
+              "organization": "Scoliosis Research Society",
+              "publicationDate": "Current patient guidance; accessed 2027-01-01",
+              "title": "Observation for Adolescent Idiopathic Scoliosis",
               "url": "https://www.srs.org/Patients/Diagnosis-And-Treatment/Observation"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Fusion is reserved for substantially larger or progressive curves.",
+            "C": "Curves can progress during growth, especially with skeletal immaturity.",
+            "D": "MRI is reserved for atypical features such as neurologic abnormalities or significant pain."
+          },
+          "clinicalPearl": "Observe small adolescent idiopathic scoliosis curves with serial follow-up during growth; brace thresholds depend on curve size and skeletal maturity.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "SRS guidance supports observation for smaller curves, with management determined by Cobb angle, growth remaining and progression. Follow-up is needed during growth; MRI is not routine without red flags."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "SRS guidance supports observation for smaller curves, with management determined by Cobb angle, growth remaining and progression. Follow-up is needed during growth; MRI is not routine without red flags."
+          }
         },
         {
           "id": "PANCE-0918",
@@ -22317,12 +22606,29 @@
           "rationale": "Start levothyroxine promptly and arrange pediatric endocrinology follow-up. Start levothyroxine promptly after biochemical confirmation; do not delay for imaging.",
           "refs": [
             {
-              "organization": "AAP",
-              "publicationDate": "2023",
-              "title": "Congenital hypothyroidism—newborn screening follow-up",
+              "organization": "American Academy of Pediatrics",
+              "publicationDate": "2023-01",
+              "title": "Congenital Hypothyroidism: Screening and Management",
               "url": "https://publications.aap.org/pediatrics/article/151/1/e2022060419/190312/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Delay risks permanent neurodevelopmental injury.",
+            "B": "",
+            "C": "Iodine restriction is not treatment and may worsen hormone deficiency.",
+            "D": "Imaging can define etiology but should not delay replacement therapy."
+          },
+          "clinicalPearl": "Start levothyroxine promptly after biochemical confirmation; do not delay for imaging.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AAP 2023 guidance supports prompt levothyroxine for confirmed congenital hypothyroidism; treatment should not wait for thyroid imaging."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAP 2023 guidance supports prompt levothyroxine for confirmed congenital hypothyroidism; treatment should not wait for thyroid imaging."
+          }
         },
         {
           "id": "PANCE-0919",
@@ -22335,12 +22641,29 @@
           "rationale": "Urgent ophthalmology evaluation and intensive topical antibiotic therapy. Contact lens use with pain, photophobia, and corneal infiltrate is an ophthalmic emergency; consider Pseudomonas.",
           "refs": [
             {
-              "organization": "AAO",
+              "organization": "American Academy of Ophthalmology",
               "publicationDate": "2024",
-              "title": "Acute bacterial keratitis—contact lens wearer",
+              "title": "Bacterial Keratitis Preferred Practice Pattern",
               "url": "https://www.aao.org/education/preferred-practice-pattern/bacterial-keratitis-ppp"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Patching and delayed review can worsen sight-threatening infection.",
+            "B": "Steroid monotherapy can worsen infection and should not precede antimicrobial treatment and specialist guidance.",
+            "C": "",
+            "D": "Pain, photophobia, visual reduction, and infiltrate are not uncomplicated conjunctivitis."
+          },
+          "clinicalPearl": "A painful corneal infiltrate in a contact lens wearer is an ophthalmic emergency; urgent ophthalmology assessment and intensive topical antibiotics are needed.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AAO 2024 guidance supports urgent ophthalmology assessment and intensive topical antimicrobial therapy for bacterial keratitis; contact lens wear raises concern for Pseudomonas."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAO 2024 guidance supports urgent ophthalmology assessment and intensive topical antimicrobial therapy for bacterial keratitis; contact lens wear raises concern for Pseudomonas."
+          }
         },
         {
           "id": "PANCE-0920",
@@ -22353,12 +22676,29 @@
           "rationale": "Use a qualified medical interpreter to explain procedure, risks, benefits, alternatives, and confirm understanding. Use qualified medical interpreters for informed consent and consequential clinical discussions; speak directly to the patient.",
           "refs": [
             {
-              "organization": "HHS",
-              "publicationDate": "2024",
-              "title": "Communication access—qualified medical interpreter",
+              "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+              "publicationDate": "Current online guidance; accessed 2027-01-01",
+              "title": "Limited English Proficiency: Guidance and Resources",
               "url": "https://www.hhs.gov/civil-rights/for-individuals/limited-english-proficiency/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A child should not interpret high-stakes information; accuracy, confidentiality, and undue burden are concerns.",
+            "B": "A signature without understandable disclosure does not establish informed consent.",
+            "C": "Arrange appropriate language assistance rather than abandon care.",
+            "D": ""
+          },
+          "clinicalPearl": "Use qualified medical interpreters for informed consent and consequential clinical discussions; speak directly to the patient.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "HHS LEP guidance supports qualified interpreter services for meaningful access to healthcare communications; do not rely on a young child for high-stakes informed consent."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "HHS LEP guidance supports qualified interpreter services for meaningful access to healthcare communications; do not rely on a young child for high-stakes informed consent."
+          }
         }
       ]
     },
@@ -27511,13 +27851,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1311,
-    "uniqueUrls": 1042,
+    "uniqueUrls": 1041,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 373,
+    "referencesWithoutPublicationDate": 375,
     "pre2020ReferenceRecords": 207,
     "uniquePre2020Urls": 156,
-    "questionLevelAuditsRecorded": 220,
-    "answerRationaleDistractorAuditsRecorded": 220,
+    "questionLevelAuditsRecorded": 240,
+    "answerRationaleDistractorAuditsRecorded": 240,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -27525,6 +27865,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 044. Publication-date counts exclude non-date placeholders. Missing dates are not treated as evidence of outdatedness. Targeted source-currentness and claim-level checks are recorded for audited questions; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 045. Publication-date counts exclude non-date placeholders. Missing dates are not treated as evidence of outdatedness. Targeted source-currentness and claim-level checks are recorded for audited questions; full source-by-source adjudication of remaining references is in progress."
   }
 }
