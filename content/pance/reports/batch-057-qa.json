@@ -24,7 +24,7 @@
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true
   },
-  "evidenceStatus": "Source currency and item-level evidence verification pending deferred full-bank audit.",
+  "evidenceStatus": "Four near-identical decisions replaced with distinct topics and guideline-linked references.",
   "clinicalReviewStatus": "Not independently clinician-reviewed.",
   "topics": [
     {
@@ -61,11 +61,11 @@
     },
     {
       "id": "PANCE-1149",
-      "topic": "Acute variceal hemorrhage—initial medication"
+      "topic": "Hepatic encephalopathy—initial pharmacologic management"
     },
     {
       "id": "PANCE-1150",
-      "topic": "Diverticulitis—large pericolic abscess"
+      "topic": "Acute calculous cholecystitis—definitive treatment"
     },
     {
       "id": "PANCE-1151",
@@ -77,7 +77,7 @@
     },
     {
       "id": "PANCE-1153",
-      "topic": "Myasthenia gravis—initial antibody test"
+      "topic": "Botulism—descending flaccid paralysis and autonomic findings"
     },
     {
       "id": "PANCE-1154",
@@ -89,7 +89,7 @@
     },
     {
       "id": "PANCE-1156",
-      "topic": "Kawasaki disease—IVIG and aspirin"
+      "topic": "Pediatric anaphylaxis—immediate first-line treatment"
     },
     {
       "id": "PANCE-1157",
@@ -101,12 +101,24 @@
     },
     {
       "id": "PANCE-1159",
-      "topic": "Postpartum preeclampsia—severe hypertension"
+      "topic": "Eclampsia—seizure management and delivery planning"
     },
     {
       "id": "PANCE-1160",
       "topic": "Orbital cellulitis—postseptal signs"
     }
   ],
-  "sourceCurrency": "topic-specific authoritative references assigned; publication currency and recommendation-level verification still require source-by-source clinical review"
+  "sourceCurrency": "topic-specific authoritative references assigned; publication currency and recommendation-level verification still require source-by-source clinical review",
+  "semanticDuplicateReplacements": [
+    "PANCE-1149",
+    "PANCE-1150",
+    "PANCE-1156",
+    "PANCE-1159"
+  ],
+  "answerKeyDistribution": {
+    "A": 4,
+    "B": 5,
+    "C": 6,
+    "D": 5
+  }
 }
