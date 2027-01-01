@@ -331,3 +331,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Orbital cellulitis from sinusitis | Written | PANCE-0838 |
 | Mandatory reporting of suspected child abuse | Written | PANCE-0839 |
 | Informed consent and material risks | Written | PANCE-0840 |
+
+
+## Written in Exam 3 Batch 042
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Aplastic anemia | Written | PANCE-0841 |
+| Warm autoimmune hemolytic anemia | Written | PANCE-0842 |
+| Obstetric antiphospholipid syndrome | Written | PANCE-0843 |
+| Systemic sclerosis-associated ILD | Written | PANCE-0844 |
+| RA atlantoaxial instability | Written | PANCE-0845 |
+| Magnesium toxicity in preeclampsia | Written | PANCE-0846 |
+| Placenta accreta spectrum | Written | PANCE-0847 |
+| Postpartum endometritis | Written | PANCE-0848 |
+| Neonatal early-onset sepsis | Written | PANCE-0849 |
+| DDH after 6 months | Written | PANCE-0850 |
+| Childhood nephrotic syndrome | Written | PANCE-0851 |
+| Bacterial tracheitis | Written | PANCE-0852 |
+| IVIG-resistant Kawasaki disease | Written | PANCE-0853 |
+| Childhood ITP | Written | PANCE-0854 |
+| Acute rheumatic fever prophylaxis | Written | PANCE-0855 |
+| PE in pregnancy | Written | PANCE-0856 |
+| Acute angle-closure glaucoma | Written | PANCE-0857 |
+| Acute compartment syndrome | Written | PANCE-0858 |
+| Acute mesenteric ischemia | Written | PANCE-0859 |
+| Postpartum DVT during breastfeeding | Written | PANCE-0860 |
