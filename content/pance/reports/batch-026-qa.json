@@ -51,7 +51,7 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level evidence and source-currency review completed for all 20 items; current branch authoringStatus is evidence_based_verified for 20/20. Not independently clinician-reviewed.",
+  "evidenceReview": "Author-level source-currentness and claim-level review completed for all 20 items, including keyed answers, rationales, clinical pearls, and all 60 distractor explanations. Updates: PANCE-0521 now cites the 2021 chest-pain guideline plus 2023 chronic-coronary-disease appropriate-use criteria; PANCE-0522 updated to the 2026 AHA infective-endocarditis scientific statement and avoids an unnecessarily rigid blood-culture count; PANCE-0540 qualifies mandatory-reporting requirements by jurisdiction. The 2025 ERS bronchiectasis and 2025 KDIGO pediatric nephrotic-syndrome sources were verified. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Manual cross-exam semantic duplicate adjudication completed for the previously identified clusters; see content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md. This does not establish that no other semantic overlap exists in the full 600-item bank.",
   "replacement": "All 20 items in Batch 026 were substantively replaced while preserving IDs PANCE-0521–PANCE-0540 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, health maintenance, and professional-practice decisions; it removes the prior batch's concentration in pharmacotherapy and intervention.",
@@ -76,11 +76,26 @@
       "id": "PANCE-0538",
       "change": "Updated G6PD deficiency reference from an older AAFP review to the current Merck Manual Professional topic.",
       "status": "source confirms oxidant-triggered hemolysis and false-negative enzyme testing during acute hemolysis. Final audit: item is evidence_based_verified after author-level claim/source review; not independently clinician-reviewed."
+    },
+    {
+      "id": "PANCE-0521",
+      "change": "Added the 2023 ACC/AHA multimodality appropriate-use criteria alongside the 2021 chest-pain guideline; the 2023 criteria explicitly define likely anginal symptoms as exertional/emotional discomfort relieved by rest or nitroglycerin.",
+      "status": "Current topic-matched support for symptom characterization."
+    },
+    {
+      "id": "PANCE-0522",
+      "change": "Replaced 2023 ESC reference with the 2026 AHA infective-endocarditis scientific statement; revised rationale to avoid a fixed blood-culture-set count and emphasize multiple pre-antibiotic cultures and TEE for prosthetic valves.",
+      "status": "2026 AHA statement supports echocardiography as first-line and TEE in prosthetic-valve IE even if TTE is negative/inconclusive."
+    },
+    {
+      "id": "PANCE-0540",
+      "change": "Qualified mandatory-reporter statement: reporting laws exist across U.S. states/territories, but covered professionals, thresholds, timing, and pathways vary by jurisdiction.",
+      "status": "Avoids overgeneralizing legal details across state statutes."
     }
   ],
-  "limitations": "All 20 items remain not_independently_reviewed. No independent clinician review, release approval, merge, or deployment is claimed.",
+  "limitations": "All 20 items remain not_independently_reviewed. Older guidance remains explicitly dated where applicable: AAO-HNS sudden-hearing-loss guideline (2019), ATS sarcoidosis guideline (2020), and AUA early-stage testicular cancer guideline (amended 2023). Their use is limited to the specific diagnostic claims stated; no independent clinician review, release approval, merge, or deployment is claimed.",
   "sourceCurrencyAudit": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "itemsReviewed": 20,
     "itemsWithCurrentTopicMatchedSources": 20,
     "authoringStatus": "evidence_based_verified",
