@@ -386,3 +386,11 @@ Publication-year completeness is not the same as source-currentness verification
 - The taxonomy's expected topic allocations total 1,202 because of rounding against the 1,200-question inventory. The 1,200-question target is a minimum, not a cap; preserve useful repeated-subject questions when they test different clinical tasks.
 - See `content/pance/reports/topic-coverage-audit-2027-01-01.md` for manually identified candidate gaps and the required explicit question-to-topic mapping. Do not claim all 89 clusters or 164 headings are covered until that mapping is complete.
 - Duplicate policy: only substantially identical clinical scenarios, tested decisions/objectives, and answers are candidates for removal. Same subject alone is not duplication.
+
+
+## Batch 060 — topic-gap extension (2027-01-01)
+
+- Added 20 questions, PANCE-1201–PANCE-1220, to extend the bank to 1,220 items; the 1,200 target is a minimum, not a cap.
+- Questions explicitly carry primary `topicInventoryId` tags and target underrepresented clusters including EENT trauma, adult neck masses, GI ingestion/diarrhea, parasitic/travel/perinatal infections, transfusion medicine, dialysis access, and conduction disease.
+- Answer distribution A5/B5/C5/D5. Nineteen items are evidence_based_verified; PANCE-1217 remains complete_draft pending additional access-pathway/currentness confirmation. None are independently clinician-reviewed.
+- Report: `content/pance/reports/batch-060-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-060-qa.json`.
