@@ -1,0 +1,51 @@
+{
+  "batch": 50,
+  "exam": 4,
+  "questionCount": 20,
+  "firstId": "PANCE-1001",
+  "lastId": "PANCE-1020",
+  "structuralValidation": "passed",
+  "checks": {
+    "uniqueIds": 20,
+    "sequentialIds": true,
+    "requiredFields": true,
+    "fourOptionsPerQuestion": true,
+    "correctAnswerKeys": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "correctAnswerRationaleSlotsEmpty": true,
+    "individualizedDistractorRationales": 60,
+    "clinicalPearls": 20,
+    "httpsReferencesPresent": 20
+  },
+  "overlays": {
+    "pediatric": 3,
+    "surgical": 1
+  },
+  "domainCounts": {
+    "Gastrointestinal/Nutrition": 3,
+    "Neurologic": 3,
+    "Renal": 2,
+    "Infectious Diseases": 2,
+    "Hematologic": 2,
+    "Reproductive": 3,
+    "Pulmonary": 2,
+    "Cardiovascular": 1,
+    "Musculoskeletal": 1,
+    "Eyes, Ears, Nose, and Throat": 1
+  },
+  "taskCounts": {
+    "most_likely_diagnosis": 4,
+    "diagnostic_studies": 4,
+    "clinical_intervention": 6,
+    "pharmaceutical_therapeutics": 3,
+    "health_maintenance": 3
+  },
+  "evidenceStatus": "Source currency and item-level evidence verification remain pending deferred full-bank audit.",
+  "duplicateStatus": "Semantic duplicate screening deferred to full-bank audit.",
+  "clinicalReviewStatus": "not independently clinician-reviewed",
+  "notes": "Structural authoring QA only; this report does not certify source currency or clinical review."
+}
