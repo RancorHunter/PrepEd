@@ -24,16 +24,26 @@
     "clinicalPearl": "Suspected mechanical obstruction requires bowel rest, fluid resuscitation, decompression as appropriate, and early surgical assessment.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Mechanical small-bowel obstruction—initial management",
-        "url": "https://www.aafp.org/pubs/afp/issues/2018/0915/p362.html"
+        "organization": "World Society of Emergency Surgery",
+        "publicationDate": "2017 update, published 2018",
+        "title": "Bologna Guidelines for Diagnosis and Management of Adhesive Small Bowel Obstruction",
+        "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "WSES Bologna guideline supports nonoperative management for adhesive SBO without peritonitis, strangulation or ischemia: bowel rest, IV fluids/electrolyte correction, decompression as indicated, CT risk assessment and surgical oversight. Source is 2017 update/2018 publication."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "WSES Bologna guideline supports nonoperative management for adhesive SBO without peritonitis, strangulation or ischemia: bowel rest, IV fluids/electrolyte correction, decompression as indicated, CT risk assessment and surgical oversight. Source is 2017 update/2018 publication."
+    }
   },
   {
     "id": "PANCE-0922",
@@ -60,16 +70,26 @@
     "clinicalPearl": "Sudden severe abdominal pain with peritoneal signs and free air is a surgical emergency.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Perforated peptic ulcer—urgent management",
+        "organization": "World Society of Emergency Surgery",
+        "publicationDate": "2020",
+        "title": "Perforated and Bleeding Peptic Ulcer: WSES Guidelines",
         "url": "https://www.wses.org.uk/wp-content/uploads/2019/06/Perforated-and-bleeding-peptic-ulcer-WSES-guidelines.pdf"
       }
     ],
     "pediatric": false,
     "surgical": true,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "WSES 2020 guideline supports resuscitation, broad-spectrum antibiotics and urgent operative management for perforated peptic ulcer with peritonitis; IV PPI is adjunctive, not a substitute for source control."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "WSES 2020 guideline supports resuscitation, broad-spectrum antibiotics and urgent operative management for perforated peptic ulcer with peritonitis; IV PPI is adjunctive, not a substitute for source control."
+    }
   },
   {
     "id": "PANCE-0923",
@@ -96,16 +116,26 @@
     "clinicalPearl": "In a young patient with hepatic and neuropsychiatric findings, assess copper metabolism with ceruloplasmin and 24-hour urinary copper.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Wilson disease—diagnostic evaluation",
-        "url": "https://www.aasld.org/practice-guidelines/wilson-disease"
+        "organization": "American Association for the Study of Liver Diseases",
+        "publicationDate": "2022",
+        "title": "A Multidisciplinary Approach to the Diagnosis and Management of Wilson Disease: Practice Guidance",
+        "url": "https://aasldpubs.onlinelibrary.wiley.com/doi/full/10.1002/hep.32801"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AASLD 2022 Wilson guidance recommends ceruloplasmin, basal 24-hour urinary copper, slit-lamp assessment for KF rings, liver evaluation and ATP7B testing as appropriate. Ceruloplasmin alone is insufficient; interpret as a composite."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AASLD 2022 Wilson guidance recommends ceruloplasmin, basal 24-hour urinary copper, slit-lamp assessment for KF rings, liver evaluation and ATP7B testing as appropriate. Ceruloplasmin alone is insufficient; interpret as a composite."
+    }
   },
   {
     "id": "PANCE-0924",
@@ -114,7 +144,7 @@
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with decompensated cirrhosis and ascites develops AKI. No shock, nephrotoxins, obstruction, or improvement after diuretic withdrawal and albumin expansion; urine sediment is bland. Diagnosis?",
+    "stem": "A patient with decompensated cirrhosis and ascites develops AKI. There is no shock, nephrotoxin exposure, obstruction, or strong evidence of intrinsic renal disease. Creatinine and urine output do not improve within 24 hours after adequate volume resuscitation when clinically indicated. Most likely diagnosis?",
     "options": {
       "A": "Acute tubular necrosis",
       "B": "Prerenal azotemia from dehydration",
@@ -122,26 +152,36 @@
       "D": "Hepatorenal syndrome–acute kidney injury"
     },
     "correctAnswer": "D",
-    "rationale": "HRS-AKI is functional renal failure in advanced cirrhosis after exclusion of other causes and lack of response to appropriate volume expansion. It reflects splanchnic vasodilation and renal vasoconstriction.",
+    "rationale": "Current ADQI/ICA criteria support HRS-AKI in a patient with cirrhosis and ascites who meets AKI criteria, has no improvement within 24 hours after adequate volume resuscitation when clinically indicated, and has no strong alternative primary cause. A mandatory 48-hour albumin challenge is no longer required.",
     "distractorRationales": {
       "A": "ATN is more likely after ischemic or toxic injury and often has granular casts.",
       "B": "Prerenal azotemia due to volume depletion should improve with effective volume restoration.",
       "C": "Postrenal AKI requires urinary tract obstruction, not present in this case.",
       "D": ""
     },
-    "clinicalPearl": "In cirrhosis with ascites, diagnose HRS-AKI only after excluding alternative causes and assessing response to volume expansion.",
+    "clinicalPearl": "Diagnose HRS-AKI using current ADQI/ICA criteria; do not require a routine 48-hour albumin challenge.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Hepatorenal syndrome—AKI in cirrhosis",
-        "url": "https://www.aasld.org/practice-guidelines/ascites-spontaneous-bacterial-peritonitis-and-hepatorenal-syndrome"
+        "organization": "Acute Disease Quality Initiative and International Club of Ascites",
+        "publicationDate": "2024",
+        "title": "Acute Kidney Injury in Patients With Cirrhosis: Joint Multidisciplinary Consensus",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11193657/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Material update: 2024 ADQI/ICA criteria define HRS-AKI using cirrhosis with ascites, AKI, no improvement within 24h after adequate volume resuscitation when clinically indicated, and no strong alternative cause. Routine 48-hour albumin administration is no longer a prerequisite."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Material update: 2024 ADQI/ICA criteria define HRS-AKI using cirrhosis with ascites, AKI, no improvement within 24h after adequate volume resuscitation when clinically indicated, and no strong alternative cause. Routine 48-hour albumin administration is no longer a prerequisite."
+    }
   },
   {
     "id": "PANCE-0925",
@@ -168,16 +208,26 @@
     "clinicalPearl": "Resuscitate an unstable patient with hematochezia before definitive endoscopic or radiologic localization.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute lower GI bleeding—initial stabilization",
-        "url": "https://www.acg.gi.org/guidelines/"
+        "organization": "American College of Gastroenterology",
+        "publicationDate": "2023",
+        "title": "Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline",
+        "url": "https://journals.lww.com/ajg/fulltext/2023/02000/management_of_patients_with_acute_lower.14.aspx"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ACG 2023 lower-GI bleeding guideline supports initial hemodynamic assessment and resuscitation before colonoscopy or definitive localization; hematochezia with instability may be brisk upper-GI bleeding."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ACG 2023 lower-GI bleeding guideline supports initial hemodynamic assessment and resuscitation before colonoscopy or definitive localization; hematochezia with instability may be brisk upper-GI bleeding."
+    }
   },
   {
     "id": "PANCE-0926",
@@ -201,19 +251,29 @@
       "C": "Pituitary imaging should follow biochemical confirmation; incidental lesions can mislead.",
       "D": "ACTH helps determine etiology after hypercortisolism is established, not screen for it."
     },
-    "clinicalPearl": "Use a validated cortisol screening test to establish hypercortisolism before etiologic imaging.",
+    "clinicalPearl": "Screen suspected Cushing syndrome with 1-mg overnight dexamethasone suppression, late-night salivary cortisol, or 24-hour urinary free cortisol—not random cortisol or ACTH.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Cushing syndrome—initial screening",
+        "organization": "Endocrine Society",
+        "publicationDate": "2008",
+        "title": "The Diagnosis of Cushing's Syndrome: Clinical Practice Guideline",
         "url": "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "Endocrine Society recommends initial screening with one validated test: 1-mg overnight DST, late-night salivary cortisol (two), or 24-hour urinary free cortisol (two). Random cortisol, ACTH and imaging are not screening tests."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Endocrine Society recommends initial screening with one validated test: 1-mg overnight DST, late-night salivary cortisol (two), or 24-hour urinary free cortisol (two). Random cortisol, ACTH and imaging are not screening tests."
+    }
   },
   {
     "id": "PANCE-0927",
@@ -240,16 +300,26 @@
     "clinicalPearl": "In MEN2, exclude and treat pheochromocytoma before elective thyroid surgery; alpha blockade precedes beta blockade.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "MEN2—exclude pheochromocytoma before thyroid surgery",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK1257/"
+        "organization": "American Thyroid Association",
+        "publicationDate": "2015",
+        "title": "Revised ATA Guidelines for the Management of Medullary Thyroid Carcinoma",
+        "url": "https://journals.sagepub.com/doi/10.1089/thy.2014.0335"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ATA medullary thyroid carcinoma guidance: exclude pheochromocytoma before thyroidectomy/intervention in MEN2; if present, treat pheochromocytoma first with appropriate preoperative alpha blockade."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ATA medullary thyroid carcinoma guidance: exclude pheochromocytoma before thyroidectomy/intervention in MEN2; if present, treat pheochromocytoma first with appropriate preoperative alpha blockade."
+    }
   },
   {
     "id": "PANCE-0928",
@@ -266,7 +336,7 @@
       "D": "Treat with oral fluids only"
     },
     "correctAnswer": "C",
-    "rationale": "HHS causes severe hyperglycemia, hyperosmolality, and volume depletion with little ketoacidosis. Begin isotonic fluid resuscitation, assess potassium, then initiate insulin according to electrolyte status and response.",
+    "rationale": "HHS causes severe hyperglycemia, hyperosmolality and volume depletion with little ketoacidosis. Begin isotonic fluid resuscitation, assess and correct potassium, then initiate insulin according to potassium, ketosis and osmolality; do not start insulin before checking potassium.",
     "distractorRationales": {
       "A": "Bicarbonate is not indicated without severe acidemia; HHS usually lacks substantial ketoacidosis.",
       "B": "Insulin before potassium assessment can precipitate dangerous hypokalemia.",
@@ -276,16 +346,26 @@
     "clinicalPearl": "In HHS, restore intravascular volume first and guide insulin by potassium and serial osmolality/electrolytes.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Hyperosmolar hyperglycemic state—initial sequence",
-        "url": "https://diabetesjournals.org/care/issue/47/Supplement_1"
+        "organization": "ADA, EASD, JBDS, AACE, and Diabetes Technology Society",
+        "publicationDate": "2024",
+        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+        "url": "https://diabetesjournals.org/care/article/47/8/1257/156750/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "2024 multi-society hyperglycemic-crisis consensus supports initial isotonic fluid resuscitation and potassium assessment before insulin; insulin timing/dose depends on potassium, ketosis and osmolality."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "2024 multi-society hyperglycemic-crisis consensus supports initial isotonic fluid resuscitation and potassium assessment before insulin; insulin timing/dose depends on potassium, ketosis and osmolality."
+    }
   },
   {
     "id": "PANCE-0929",
@@ -309,19 +389,29 @@
       "C": "Vitamin D deficiency usually produces secondary elevation of PTH.",
       "D": "Pseudohypoparathyroidism causes PTH resistance with elevated PTH, not low PTH."
     },
-    "clinicalPearl": "After thyroid surgery, low calcium with low PTH and high phosphate strongly indicates hypoparathyroidism.",
+    "clinicalPearl": "After thyroid surgery, symptomatic hypocalcemia with low PTH and high phosphate indicates hypoparathyroidism; severe symptoms require prompt IV calcium.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Postsurgical hypoparathyroidism—biochemical pattern",
-        "url": "https://www.endocrine.org/clinical-practice-guidelines/hypoparathyroidism"
+        "organization": "Second International Workshop on Hypoparathyroidism",
+        "publicationDate": "2022",
+        "title": "Evaluation and Management of Hypoparathyroidism: Summary Statement and Guidelines",
+        "url": "https://academic.oup.com/jbmr/article/37/12/2568/7512381"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "2022 International Workshop guideline supports postoperative hypoparathyroidism diagnosis by hypocalcemia with low or inappropriately normal PTH; high phosphate is expected. Severe symptomatic hypocalcemia may require IV calcium."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "2022 International Workshop guideline supports postoperative hypoparathyroidism diagnosis by hypocalcemia with low or inappropriately normal PTH; high phosphate is expected. Severe symptomatic hypocalcemia may require IV calcium."
+    }
   },
   {
     "id": "PANCE-0930",
@@ -348,16 +438,26 @@
     "clinicalPearl": "Consider FSGS in adults with nephrotic-range proteinuria, especially with obesity or adaptive glomerular stress.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Focal segmental glomerulosclerosis—adult nephrotic syndrome",
-        "url": "https://www.kidney.org/professionals/guidelines"
+        "organization": "KDIGO",
+        "publicationDate": "2021",
+        "title": "Clinical Practice Guideline for the Management of Glomerular Diseases",
+        "url": "https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "KDIGO 2021 classifies FSGS lesions as primary, genetic, secondary or undetermined; obesity/adaptive hyperfiltration can cause secondary FSGS. Nephrotic syndrome plus biopsy lesion requires clinicopathologic classification, not morphology alone."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "KDIGO 2021 classifies FSGS lesions as primary, genetic, secondary or undetermined; obesity/adaptive hyperfiltration can cause secondary FSGS. Nephrotic syndrome plus biopsy lesion requires clinicopathologic classification, not morphology alone."
+    }
   },
   {
     "id": "PANCE-0931",
@@ -384,16 +484,26 @@
     "clinicalPearl": "A painless solid intratesticular mass warrants ultrasound, tumor markers, and urgent urologic referral; avoid transscrotal biopsy.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Testicular cancer—painless intratesticular mass",
-        "url": "https://www.cancer.gov/types/testicular/hp/testicular-treatment-pdq"
+        "organization": "American Urological Association",
+        "publicationDate": "2019",
+        "title": "Diagnosis and Treatment of Early Stage Testicular Cancer: AUA Guideline",
+        "url": "https://www.auajournals.org/doi/10.1097/JU.0000000000000318"
       }
     ],
     "pediatric": false,
     "surgical": true,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AUA guideline: solid intratesticular mass should be managed as malignant until proven otherwise; obtain scrotal ultrasound and AFP, hCG, LDH before treatment, refer promptly; avoid transscrotal biopsy."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AUA guideline: solid intratesticular mass should be managed as malignant until proven otherwise; obtain scrotal ultrasound and AFP, hCG, LDH before treatment, refer promptly; avoid transscrotal biopsy."
+    }
   },
   {
     "id": "PANCE-0932",
@@ -410,7 +520,7 @@
       "D": "Prompt urologic evaluation with cystoscopy and upper-tract imaging"
     },
     "correctAnswer": "D",
-    "rationale": "Painless gross hematuria, especially with tobacco exposure, requires evaluation for urothelial malignancy. Cystoscopy and upper-tract imaging, commonly CT urography when appropriate, are central.",
+    "rationale": "Painless gross hematuria in an older former smoker warrants a complete urologic evaluation, including cystoscopy and upper-tract imaging (typically CT urography when appropriate). Urine cytology may be included depending on risk and clinical context but is not a substitute for cystoscopy/imaging.",
     "distractorRationales": {
       "A": "Antibiotics without infection evidence delay evaluation of a possible malignancy.",
       "B": "Repeat urinalysis alone is insufficient for visible hematuria in a high-risk adult.",
@@ -420,16 +530,26 @@
     "clinicalPearl": "Painless visible hematuria in an older adult requires prompt urologic evaluation with cystoscopy and upper-tract assessment.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Bladder cancer—painless gross hematuria",
-        "url": "https://www.auanet.org/guidelines-and-quality/guidelines/microhematuria"
+        "organization": "American Urological Association",
+        "publicationDate": "2020 amended October 2020",
+        "title": "Medical Student Curriculum: Hematuria",
+        "url": "https://www.auanet.org/documents/education/Hematuria.pdf"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "AUA hematuria curriculum (amended 2020) says gross hematuria requires comprehensive evaluation with cystoscopy and upper-tract imaging, CT or MR urography; tobacco exposure raises concern for urothelial malignancy."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AUA hematuria curriculum (amended 2020) says gross hematuria requires comprehensive evaluation with cystoscopy and upper-tract imaging, CT or MR urography; tobacco exposure raises concern for urothelial malignancy."
+    }
   },
   {
     "id": "PANCE-0933",
@@ -456,16 +576,26 @@
     "clinicalPearl": "A solid renal cortical lesion requires cross-sectional characterization, commonly contrast-enhanced multiphasic CT when safe.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Renal cell carcinoma—solid renal mass imaging",
-        "url": "https://www.nccn.org/guidelines/category_1"
+        "organization": "American College of Radiology",
+        "publicationDate": "Current appropriateness criteria; accessed 2027-01-01",
+        "title": "ACR Appropriateness Criteria: Indeterminate Renal Mass",
+        "url": "https://acsearch.acr.org/docs/69367/Narrative/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "ACR criteria rate multiphasic CT abdomen without and with IV contrast or MRI as usually appropriate for an indeterminate renal mass when contrast is safe."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "ACR criteria rate multiphasic CT abdomen without and with IV contrast or MRI as usually appropriate for an indeterminate renal mass when contrast is safe."
+    }
   },
   {
     "id": "PANCE-0934",
@@ -482,7 +612,7 @@
       "D": "Physical therapy and reassessment in 2 weeks"
     },
     "correctAnswer": "A",
-    "rationale": "This is possible metastatic spinal cord compression, an oncologic emergency. Give prompt glucocorticoids when strongly suspected, obtain urgent MRI, and coordinate immediate oncology and spine surgery/radiation consultation.",
+    "rationale": "This is suspected metastatic spinal cord compression, an oncologic emergency. Give dexamethasone 16 mg (or equivalent parenteral dose) promptly, arrange urgent MRI as soon as possible and within 24 hours, and contact the MSCC coordinator plus oncology/spine services.",
     "distractorRationales": {
       "A": "",
       "B": "Plain films cannot adequately assess epidural compression and delay definitive imaging.",
@@ -492,16 +622,26 @@
     "clinicalPearl": "Cancer plus new back pain, weakness, sensory change, or sphincter dysfunction warrants emergency MRI and urgent treatment.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Metastatic spinal cord compression—emergency management",
+        "organization": "National Institute for Health and Care Excellence",
+        "publicationDate": "2023",
+        "title": "Spinal Metastases and Metastatic Spinal Cord Compression (NG234)",
         "url": "https://www.nice.org.uk/guidance/ng234"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "NICE NG234: suspected metastatic spinal cord compression with neurologic signs is an oncologic emergency; give dexamethasone 16 mg promptly, urgent MRI as soon as possible and within 24h, and contact MSCC coordinator."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "NICE NG234: suspected metastatic spinal cord compression with neurologic signs is an oncologic emergency; give dexamethasone 16 mg promptly, urgent MRI as soon as possible and within 24h, and contact MSCC coordinator."
+    }
   },
   {
     "id": "PANCE-0935",
@@ -528,16 +668,26 @@
     "clinicalPearl": "Gowers sign and very high CK in a young boy should prompt evaluation for Duchenne muscular dystrophy and DMD genetic testing.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Duchenne muscular dystrophy—diagnostic recognition",
+        "organization": "GeneReviews, NCBI Bookshelf",
+        "publicationDate": "Current online chapter; accessed 2027-01-01",
+        "title": "Dystrophinopathies",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK1119/"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "GeneReviews supports early proximal weakness, Gowers sign and markedly elevated CK in DMD; confirm with DMD molecular genetic testing. Genetic testing is preferred over muscle biopsy."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "GeneReviews supports early proximal weakness, Gowers sign and markedly elevated CK in DMD; confirm with DMD molecular genetic testing. Genetic testing is preferred over muscle biopsy."
+    }
   },
   {
     "id": "PANCE-0936",
@@ -561,19 +711,35 @@
       "C": "RMSF may have rash involving palms and soles, although early rash can be absent; the described pattern favors anaplasmosis.",
       "D": ""
     },
-    "clinicalPearl": "Fever after tick exposure with leukopenia, thrombocytopenia, and transaminitis should prompt empiric doxycycline.",
+    "clinicalPearl": "In the Northeast, tick exposure with fever, leukopenia, thrombocytopenia and transaminitis suggests anaplasmosis; start doxycycline promptly without waiting for confirmation.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Anaplasmosis—tick-borne febrile illness",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2026-11-12",
+        "title": "Clinical Signs and Symptoms of Anaplasmosis",
         "url": "https://www.cdc.gov/anaplasmosis/hcp/clinical-signs/index.html"
+      },
+      {
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2026-10-30",
+        "title": "Clinical Care of Anaplasmosis",
+        "url": "https://www.cdc.gov/anaplasmosis/hcp/clinical-care/index.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "CDC 2026 clinical guidance supports typical fever, headache, leukopenia, thrombocytopenia and transaminitis; doxycycline is first-line for all ages and should be started empirically when suspected."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC 2026 clinical guidance supports typical fever, headache, leukopenia, thrombocytopenia and transaminitis; doxycycline is first-line for all ages and should be started empirically when suspected."
+    }
   },
   {
     "id": "PANCE-0937",
@@ -597,19 +763,29 @@
       "C": "Galactomannan is primarily used in evaluation of invasive aspergillosis, not as the sole histoplasmosis test.",
       "D": "Routine bacterial culture does not establish Histoplasma infection."
     },
-    "clinicalPearl": "Ask about cave, bird, and bat-dropping exposure when evaluating compatible illness in endemic regions.",
+    "clinicalPearl": "Bat or bird droppings in Ohio/Mississippi River Valley exposure plus pulmonary illness suggests histoplasmosis; urine antigen is a useful sensitive test.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Histoplasmosis—pulmonary exposure and diagnosis",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "2026-11-02",
+        "title": "Clinical Overview of Histoplasmosis",
         "url": "https://www.cdc.gov/histoplasmosis/hcp/clinical-overview/index.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "CDC 2026 guidance identifies bat/bird-dropping contaminated soil and Ohio/Mississippi River valleys as exposure clues; urine/serum Histoplasma antigen is a sensitive diagnostic method, with antibody/culture as appropriate."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC 2026 guidance identifies bat/bird-dropping contaminated soil and Ohio/Mississippi River valleys as exposure clues; urine/serum Histoplasma antigen is a sensitive diagnostic method, with antibody/culture as appropriate."
+    }
   },
   {
     "id": "PANCE-0938",
@@ -633,19 +809,29 @@
       "C": "Nystatin is nonabsorbed and does not treat bloodstream infection.",
       "D": "Waiting for speciation can dangerously delay treatment; tailor therapy when identification and susceptibility return."
     },
-    "clinicalPearl": "Treat candidemia as invasive bloodstream infection: systemic antifungal, clearance cultures, and source control.",
+    "clinicalPearl": "Candidemia requires systemic antifungal treatment, repeat blood cultures until clearance, and catheter source control when appropriate.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Candidemia—initial management",
+        "organization": "Infectious Diseases Society of America",
+        "publicationDate": "2016",
+        "title": "Clinical Practice Guideline for the Management of Candidiasis",
         "url": "https://www.idsociety.org/practice-guideline/candidiasis/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "IDSA 2016 recommends initial echinocandin for most nonneutropenic adults with candidemia, repeat blood cultures daily/every other day, and early catheter removal when catheter is presumed source and removal is safe."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "IDSA 2016 recommends initial echinocandin for most nonneutropenic adults with candidemia, repeat blood cultures daily/every other day, and early catheter removal when catheter is presumed source and removal is safe."
+    }
   },
   {
     "id": "PANCE-0939",
@@ -672,16 +858,26 @@
     "clinicalPearl": "For an unvaccinated person with a qualifying rabies exposure, give wound care, HRIG, and the recommended vaccine series promptly.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Rabies postexposure prophylaxis—unvaccinated patient",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "Current online guidance; accessed 2027-01-01",
+        "title": "Rabies Post-exposure Prophylaxis Guidance",
         "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "CDC PEP guidance for previously unvaccinated people requires wound cleansing, HRIG infiltrated around wound when feasible, and vaccine on days 0, 3, 7 and 14; immunocompromised patients receive day-28 dose."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "CDC PEP guidance for previously unvaccinated people requires wound cleansing, HRIG infiltrated around wound when feasible, and vaccine on days 0, 3, 7 and 14; immunocompromised patients receive day-28 dose."
+    }
   },
   {
     "id": "PANCE-0940",
@@ -708,15 +904,25 @@
     "clinicalPearl": "Obtain adequate lymph node tissue for histology and immunophenotyping before assigning lymphoma subtype or treatment.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance; source currency pending deferred full-bank audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Non-Hodgkin lymphoma—tissue diagnosis and classification",
+        "organization": "National Cancer Institute",
+        "publicationDate": "Current online PDQ; accessed 2027-01-01",
+        "title": "Adult Non-Hodgkin Lymphoma Treatment (PDQ)",
         "url": "https://www.cancer.gov/types/lymphoma/hp/adult-nhl-treatment-pdq"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted source-currentness review completed",
+      "claimAssessment": "NCI PDQ supports tissue biopsy and expert histopathology/immunophenotyping for NHL subtype; excisional lymph-node biopsy is preferred when feasible because architecture matters."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and keyed-claim verification completed",
+      "correctAnswerConfirmed": true,
+      "finding": "NCI PDQ supports tissue biopsy and expert histopathology/immunophenotyping for NHL subtype; excisional lymph-node biopsy is preferred when feasible because architecture matters."
+    }
   }
 ]
