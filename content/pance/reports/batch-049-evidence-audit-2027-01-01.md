@@ -49,7 +49,7 @@ All 20 items received a targeted check of the keyed answer, rationale, distracto
 - Exactly 20 questions, IDs PANCE-0981–PANCE-1000, unique and sequential.
 - Four options and one keyed answer per item.
 - All 20 keys, rationales, three distractor explanations, clinical pearls and references checked.
-- Answer-key distribution retained at A5/B5/C5/D5.
+- Observed answer-key distribution: A5/B6/C4/D5; the pre-existing key distribution was not artificially rebalanced during the evidence audit.
 - Pediatric overlay corrected to 2; surgical overlay remains 2.
 - No independent clinician review is claimed.
 - Full-bank source-by-source adjudication remains in progress.
