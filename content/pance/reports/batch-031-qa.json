@@ -109,12 +109,14 @@
     }
   ],
   "sourceCurrency": "Targeted source-currentness and claim-level evidence verification completed for 20/20 questions; see batch-031-evidence-audit-2027-01-01.md. Older or undated resources are qualified in the report.",
-  "evidenceStatus": "complete targeted source/claim verification for 20/20 questions; not independent clinician review.",
+  "evidenceStatus": "complete targeted source/claim and distractor verification for 20/20 questions; not independent clinician review.",
   "auditReport": "content/pance/reports/batch-031-evidence-audit-2027-01-01.md",
   "overall": "structural checks and targeted source/claim verification pass for all 20 questions; semantic duplicate adjudication is tracked separately; independent clinical review not performed.",
   "corrections": [
     "Updated acute type B dissection reference to ESVS 2026 and acute mesenteric ischemia reference to ESVS 2025.",
     "Added ACG 2025 Crohn guideline, 2026 eviQ neutropenic-fever guidance, SANJO 2023 septic arthritis guideline, and AAO 2026 retinal-vein-occlusion PPP.",
-    "Clarified that lactate alone cannot confirm or exclude acute mesenteric ischemia and that urgent CTA must not await peritonitis."
+    "Clarified that lactate alone cannot confirm or exclude acute mesenteric ischemia and that urgent CTA must not await peritonitis.",
+    "Removed blank keyed-answer placeholders from distractorRationales across all 20 questions; each item now has exactly three non-keyed mappings and no keyed-answer property.",
+    "Expanded PANCE-0627 interpretation to reflect the 2025 Endocrine Society guideline's minimal-withdrawal and no-withdrawal medication strategies, potassium correction, and repeat testing when pretest probability remains high."
   ]
 }
