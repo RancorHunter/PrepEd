@@ -1,6 +1,6 @@
 {
   "batch": 3,
-  "auditDate": "2026-12-30",
+  "auditDate": "2026-12-31",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-003.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0071",
     "PANCE-0090"
   ],
-  "status": "evidence_based_verified",
+  "status": "PARTIAL_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 20,
-    "pendingEvidenceVerification": 0,
+    "evidenceVerified": 0,
+    "pendingEvidenceVerification": 20,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -67,13 +67,34 @@
     "all20HaveBlueprintTaskAndDomain": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
-    "allThreeDistractorsCheckedForAll20": true,
-    "referencesExistAndMatchQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "PASS"
+    "questionContentAndAll60DistractorExplanationsInspected": true,
+    "correctAnswerAndRationaleInspectedForAll20": true,
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0071",
+      "PANCE-0072",
+      "PANCE-0075",
+      "PANCE-0076",
+      "PANCE-0077",
+      "PANCE-0078",
+      "PANCE-0079",
+      "PANCE-0080",
+      "PANCE-0081",
+      "PANCE-0082",
+      "PANCE-0085",
+      "PANCE-0086",
+      "PANCE-0088",
+      "PANCE-0089",
+      "PANCE-0090"
+    ],
+    "remainingSourceChecks": [
+      "PANCE-0073",
+      "PANCE-0074",
+      "PANCE-0083",
+      "PANCE-0084",
+      "PANCE-0087"
+    ],
+    "sourceCurrencyReviewedForAll20": false,
+    "note": "All 20 stems, keyed answers, rationales, and all distractor explanations were inspected. Official currentness/claim checks were completed for the listed 15 items only. AHA reaffirmed the 2024 HCM guideline in 2026. PANCE-0077 received newer WSES 2020/2023 and current MSD references alongside older Tokyo guidance. PANCE-0087 remains pending explicit ACOG currentness confirmation."
   },
   "semanticDuplicateScreen": {
     "method": "Manual comparison of clinical presentation, diagnosis or decision tested, task, and distractor structure against all 70 existing questions and within Batch 003.",
@@ -515,6 +536,46 @@
     {
       "id": "PANCE-0090",
       "note": "Added HHS HIPAA serious-and-imminent-threat disclosure guidance alongside AMA confidentiality ethics."
+    },
+    {
+      "id": "PANCE-0071",
+      "note": "AHA's official guideline publication schedule records the 2024 HCM guideline as reaffirmed in 2026 after surveillance review. No new recommendation replaced the cited risk-focused family-history assessment."
+    },
+    {
+      "id": "PANCE-0072",
+      "note": "Updated 2025 AHA scientific statement is current and directly addresses IE diagnosis/management; the question's pre-antibiotic blood-culture principle remains standard in a stable patient."
+    },
+    {
+      "id": "PANCE-0075",
+      "note": "AAP's 2026 Pediatric Care Quick Reference for Airway Obstruction specifically flags pediatric epiglottitis as an urgent airway threat; the calm/position-of-comfort/experienced-airway-team approach is supported."
+    },
+    {
+      "id": "PANCE-0077",
+      "note": "Added 2020 WSES acute calculous cholecystitis guideline, 2023 WSES emergency source-control pathways, and current MSD guidance. These support IV fluids, analgesia, antibiotics when infection is suspected, and early cholecystectomy for suitable patients. The Tokyo Guidelines 2018 reference is retained as historical supporting guidance, not the sole current source."
+    },
+    {
+      "id": "PANCE-0079",
+      "note": "NHLBI's 2014 Expert Panel Report remains the official comprehensive SCD guideline resource located; CDC's 2026 clinician information is current. The hydroxyurea claim for children with HbSS and recurrent vaso-occlusive events remains supported, but the age of the comprehensive guideline is a caveat."
+    },
+    {
+      "id": "PANCE-0080",
+      "note": "CDC clinical guidance updated 2026-03-27 states that likely erythema migrans with plausible endemic exposure should be treated clinically regardless of whether acute serology is ordered; early serology may be falsely negative."
+    },
+    {
+      "id": "PANCE-0081",
+      "note": "CDC 2025 nPEP recommendations require initiation as soon as possible and no later than 72 hours for substantial-risk exposure, with a 28-day course. CDC's 2026 PEP clinical page reinforces no delay for pending baseline results."
+    },
+    {
+      "id": "PANCE-0085",
+      "note": "GOLD 2027 report is the latest available as of the audit date and retains post-bronchodilator FEV1/FVC <0.70 as the COPD diagnostic criterion."
+    },
+    {
+      "id": "PANCE-0086",
+      "note": "KDIGO 2025 IgA nephropathy/IgA vasculitis guideline is current and supports the disease context; synpharyngitic hematuria is a characteristic clinical pattern of IgA nephropathy."
+    },
+    {
+      "id": "PANCE-0089",
+      "note": "USPSTF 2021 final lung-cancer screening recommendation remains the current final recommendation located; the 50–80 age and ≥20 pack-year eligibility threshold is unchanged."
     }
   ]
 }
