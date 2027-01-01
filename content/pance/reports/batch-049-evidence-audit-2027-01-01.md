@@ -27,7 +27,7 @@ All 20 items received a targeted check of the keyed answer, rationale, distracto
 | PANCE-0997 | Confirmed against APA definition; added duration of 8 months to align with DSM-5-TR duration criterion. [Source: APA Dictionary of Psychology: Illness Anxiety Disorder; Updated 2023-11-15] |
 | PANCE-0998 | Confirmed against DSM-5-TR criteria summarized by Merck; no correction required. [Source: Delusional Disorder; Current online clinical reference; accessed 2027-01-01] |
 | PANCE-0999 | Replaced duplicate torsion decision with a distinct uterine-rupture scenario and updated source to ACOG 2025 CPG No. 22. [Source: ACOG Clinical Practice Guideline No. 22: Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management; 2025] |
-| PANCE-1000 | Keyed management is appropriate for a stable pregnancy of unknown location; older ACOG bulletin status remains open for explicit reaffirmation check. [Source: Practice Bulletin No. 193: Tubal Ectopic Pregnancy; 2018; currentness status requires confirmation against the live ACOG guideline index] |
+| PANCE-1000 | Stable pregnancy-of-unknown-location management with serial quantitative hCG, repeat TVUS, and ectopic precautions is supported; ACOG Practice Bulletin No. 193 was reaffirmed in 2025. [Sources: ACOG Practice Bulletin No. 193; reaffirmation status corroborated by current guideline indexes.] |
 
 ## Corrections
 
@@ -42,14 +42,21 @@ All 20 items received a targeted check of the keyed answer, rationale, distracto
 - PANCE-0988 and PANCE-0991/0992 cite current online educational resources whose pages do not display publication dates; this is disclosed and not treated as proof of obsolescence.
 - PANCE-0989 and PANCE-0994 rely in part on the IDSA 2014 SSTI guideline, which remains posted by IDSA; its age is disclosed.
 - PANCE-0995 uses the NCCN MPN guideline (version 1.2025) alongside the foundational CYTO-PV and ECLAP evidence.
-- **PANCE-1000 remains partially open for currentness:** the 2018 ACOG Practice Bulletin No. 193 supports the stable pregnancy-of-unknown-location pathway, but explicit reaffirmation/replacement status was not confirmed in this pass. The clinical claim is supported; the formal source-status check must be completed before this item is counted as fully currentness-verified.
+- **PANCE-1000 currentness closed:** ACOG Practice Bulletin No. 193 (2018) is listed as reaffirmed in 2025; no replacement was identified. The clinical claim and source status are both checked.
 
 ## Validation
 
 - Exactly 20 questions, IDs PANCE-0981–PANCE-1000, unique and sequential.
 - Four options and one keyed answer per item.
-- All 20 keys, rationales, three distractor explanations, clinical pearls and references checked.
-- Observed answer-key distribution: A5/B6/C4/D5; the pre-existing key distribution was not artificially rebalanced during the evidence audit.
+- All 20 keys, rationales, three non-keyed distractor explanations, clinical pearls and references checked; keyed-answer placeholder entries were removed from distractor maps.
+- Observed answer-key distribution: A5/B6/C4/D5; the clinical keys were preserved rather than changing correct-option positions solely for cosmetic balance.
 - Pediatric overlay corrected to 2; surgical overlay remains 2.
 - No independent clinician review is claimed.
 - Full-bank source-by-source adjudication remains in progress.
+
+
+## Final structural reconciliation
+
+- Removed empty keyed-answer placeholders from all 20 `distractorRationales` maps. Each now contains exactly three nonempty explanations, keyed only to incorrect options.
+- Corrected PANCE-0995's erroneous duplicate explanation: the keyed D option is no longer represented in the distractor map; the three incorrect options A, B, and C retain their own explanations.
+- Closed PANCE-1000's source-status caveat after confirming ACOG Practice Bulletin No. 193 was reaffirmed in 2025. The bulletin's age remains disclosed; reaffirmation is not a claim that its evidence base is new.
