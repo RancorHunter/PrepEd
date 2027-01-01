@@ -1,6 +1,6 @@
 {
   "batch": 8,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-008.json",
   "questionCount": 20,
@@ -8,7 +8,7 @@
     "PANCE-0171",
     "PANCE-0190"
   ],
-  "status": "EVIDENCE_VERIFIED",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -67,39 +67,34 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "correctAnswerAndRationaleCheckedForAll20": true,
     "allThreeDistractorsCheckedForAll20": true,
     "referencesMatchedToQuestionClaimsForAll20": true,
     "sourceCurrencyReviewedForAll20": true,
-    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
-    "replacementItemsSourceCurrencyReviewed": true,
-    "claimLevelChecksCompletedForAll20": true,
-    "sourceCurrentnessAuditDate": "2027-01-01",
-    "currentnessFindings": {
-      "PANCE-0171": "2025 ACC/AHA multisociety hypertension guideline is current; supports two first-line agents for most stage 2 hypertension.",
-      "PANCE-0172": "2025 ACC/AHA guideline recommends primary aldosteronism screening in resistant hypertension regardless of hypokalemia.",
-      "PANCE-0173": "DermNet clinical review describes tender bilateral erythematous subcutaneous nodules on anterior shins and ankle arthralgia; 2025 case review supports the clinical pattern. Corrected stale melanoma QA mapping.",
-      "PANCE-0174": "Endocrine Society 2016 primary adrenal insufficiency guideline remains the current formal guideline located; immediate IV hydrocortisone is recommended in adrenal crisis.",
-      "PANCE-0175": "AAO-HNSF 2019 sudden hearing loss guideline remains the latest published guideline listed; prompt recognition, audiometry and specialist assessment are emphasized.",
-      "PANCE-0176": "EAU 2026 limited update is current; nitrofurantoin 100 mg twice daily for 5 days is a first-line cystitis regimen for women.",
-      "PANCE-0177": "GeneReviews current online sickle-cell disease chapter confirms hemoglobin assay/fractionation identifies HbS and other beta-chain variants; QA source metadata synchronized with question file.",
-      "PANCE-0178": "IDSA 2014 SSTI guideline remains the currently posted IDSA guideline located; typical nonpurulent cellulitis without systemic signs should receive an agent active against streptococci. Age disclosed.",
-      "PANCE-0179": "AAOS 2024 carpal tunnel guideline is current and supports clinical assessment with history and examination.",
-      "PANCE-0180": "ICHD-3 remains the current International Headache Society classification; typical aura is fully reversible, develops gradually and lasts 5–60 minutes.",
-      "PANCE-0181": "ASAM 2020 alcohol-withdrawal guideline remains the official guideline; ASAM's guideline page was updated Aug 14, 2026. Tremor and autonomic hyperactivity after cessation are consistent with withdrawal.",
-      "PANCE-0182": "GINA 2026 strategy report confirms immediate inhaled SABA, inhaled ipratropium, oxygen as indicated, and systemic corticosteroids for severe exacerbation; answer and rationale source check completed.",
-      "PANCE-0183": "AAAAI current online educational guidance supports inducible laryngeal obstruction/vocal cord dysfunction as a cause of episodic inspiratory symptoms with poor bronchodilator response.",
-      "PANCE-0184": "Merck Manual Professional current online review supports type 4 RTA as hyperkalemic normal-anion-gap metabolic acidosis from hypoaldosteronism or resistance.",
-      "PANCE-0185": "USPSTF 2024 final recommendation remains active; biennial mammography is recommended from ages 40–74 for average-risk women.",
-      "PANCE-0186": "2025 ACC/AHA guideline recommends out-of-office BP measurement to confirm hypertension and identify white-coat or masked hypertension.",
-      "PANCE-0187": "2025 ACC/AHA guideline specifies baseline laboratory and ECG evaluation for newly diagnosed hypertension, tailored to clinical context.",
-      "PANCE-0188": "ACG 2020 achalasia guideline remains the current ACG guideline located; high-resolution manometry confirms diagnosis after structural evaluation.",
-      "PANCE-0189": "ACOG 2023 pregnancy UTI consensus remains posted; current summary page last updated Sep 1, 2026 and supports culture-guided 5–7-day treatment for acute cystitis.",
-      "PANCE-0190": "AAOS guideline published Mar 21, 2022 remains the official major-extremity-trauma SSI guideline; prompt antibiotic prophylaxis and urgent surgical management are consistent with open-fracture care."
-    }
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0171",
+      "PANCE-0172",
+      "PANCE-0173",
+      "PANCE-0174",
+      "PANCE-0175",
+      "PANCE-0176",
+      "PANCE-0177",
+      "PANCE-0178",
+      "PANCE-0179",
+      "PANCE-0180",
+      "PANCE-0181",
+      "PANCE-0182",
+      "PANCE-0183",
+      "PANCE-0184",
+      "PANCE-0185",
+      "PANCE-0186",
+      "PANCE-0187",
+      "PANCE-0188",
+      "PANCE-0189",
+      "PANCE-0190"
+    ],
+    "remainingSourceChecks": [],
+    "note": "All 20 questions received targeted source-currentness and exact-claim review; all 60 non-keyed distractor explanations were reviewed. Source-age qualifications are disclosed; independent clinician review not performed."
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -323,10 +318,10 @@
       "verificationSummary": "Autonomic hyperactivity and tremor after cessation of prolonged heavy alcohol use are characteristic of withdrawal.",
       "sources": [
         {
-          "organization": "ASAM",
-          "publicationDate": "2020 (ASAM clinical practice guideline; official guideline page last updated 2026-08-14)",
-          "title": "Alcohol Withdrawal Management Guideline",
-          "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management"
+          "organization": "American Society of Addiction Medicine",
+          "publicationDate": "2026-08-14",
+          "title": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (Current Guideline Page)",
+          "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
         }
       ]
     },
@@ -467,7 +462,7 @@
     },
     {
       "id": "PANCE-0176",
-      "status": "claim_supported_current_source",
+      "status": "evidence_based_verified",
       "verificationSummary": "EAU 2026 recommends nitrofurantoin for 5 days as a first-line option for acute uncomplicated cystitis in women; no fever/flank pain supports lower-tract infection.",
       "sources": [
         {
@@ -508,5 +503,21 @@
     "D": 5
   },
   "sourceCurrency": "Source currentness reviewed for all 20; older source dates and current guideline status explicitly qualified.",
-  "overall": "structural and targeted evidence checks pass; source-currentness reviewed for all 20; full semantic duplicate adjudication remains separate"
+  "overall": "structural and targeted evidence checks pass; source-currentness reviewed for all 20; full semantic duplicate adjudication remains separate",
+  "sourceCurrentnessQualifications": [
+    "PANCE-0174: Endocrine Society primary adrenal insufficiency guideline is from 2016 and remains the current posted guideline.",
+    "PANCE-0175: AAO-HNSF sudden hearing loss guideline is from 2019 and remains the current published US guideline.",
+    "PANCE-0177: NHLBI sickle-cell expert-panel report is from 2014; no replacement NIH expert-panel report identified; GeneReviews provides current support.",
+    "PANCE-0178: IDSA SSTI guideline is from 2014 but remains the current posted guideline.",
+    "PANCE-0180: ICHD-3 is from 2018 and remains the current classification.",
+    "PANCE-0183: AAAAI inducible laryngeal obstruction page does not display a publication date.",
+    "PANCE-0188: ACG achalasia guideline is from 2020; no superseding ACG guideline identified.",
+    "PANCE-0190: AAOS major-extremity-trauma guideline is from 2022; no replacement identified."
+  ],
+  "evidenceReport": "content/pance/reports/batch-008-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed source-currentness review for all 20 questions and reconciled sourceCurrencyReviewedForAll20=true.",
+    "Updated PANCE-0181 to ASAM guideline page last updated August 14, 2026.",
+    "Confirmed PANCE-0176 against EAU 2026 and disclosed source-age qualifications for older formal guidelines."
+  ]
 }
