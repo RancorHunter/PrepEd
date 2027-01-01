@@ -20,9 +20,41 @@
     "threeIndividualizedDistractorRationalesPerQuestion": true,
     "clinicalPearlsPresent": true,
     "httpsReferencesPresent": true,
-    "sequentialIds": true
+    "sequentialIds": true,
+    "sourceCurrentnessVerified": true,
+    "claimLevelVerification": true,
+    "semanticDuplicateAudit": "targeted review completed; no obvious within-batch duplicates identified"
   },
-  "status": "structural_checks_passed_source_currentness_and_semantic_duplicate_audit_deferred",
-  "authoringStatus": "draft",
-  "clinicalReviewStatus": "not_independently_reviewed"
+  "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
+  "authoringStatus": "audited",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2010 IDSA febrile neutropenia guideline",
+      "2017 ACOG postpartum hemorrhage bulletin",
+      "2018 ACOG ectopic pregnancy bulletin",
+      "2020 ACOG preeclampsia and PPROM bulletins",
+      "2016 AAP DDH report"
+    ],
+    "undatedSourcesDisclosed": [
+      "NCI PDQ page",
+      "NCBI Bookshelf pyloric stenosis page",
+      "CDC milestones and RMSF online guidance",
+      "AAO orbital cellulitis page",
+      "Child Welfare Information Gateway page",
+      "AMA informed-consent page"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "corrections": [
+    "0823 narrowed platelet transfusion to critical/life-threatening bleeding and added 2026 ASH emergency guideline",
+    "0825 changed to IV pulse glucocorticoids for threatened vision per ACR/VF",
+    "0827 upgraded to KDIGO 2024 and ACR 2024 lupus nephritis guidelines",
+    "0830 added early TXA and hemorrhage bundle context",
+    "0833 clarified positive Ortolani requires prompt orthopedic referral; imaging must not delay",
+    "0835 added AAP 2023 audiology guidance and early-intervention urgency",
+    "0839 added AAP 2026 child maltreatment report"
+  ]
 }
