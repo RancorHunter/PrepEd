@@ -319,3 +319,28 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 700 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 059 — PANCE-1181–PANCE-1200 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Corrected PANCE-1193 population metadata to Pediatric for the 5-year-old mastoiditis case.
+- Updated PANCE-1186 to 2022 DM1 cardiac recommendations/GeneReviews 2024, PANCE-1192 to MSD 2026, and PANCE-1194 to AAO 2025.
+- Batch 059 completes the 1,200-question authoring inventory. Semantic duplicate screening across all 1,200 questions is now due; source-by-source adjudication remains partial.
+- Batch evidence report: `content/pance/reports/batch-059-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-059-qa.json`.
+
+### Regenerated inventory through Batch 059
+
+| Measure | Count |
+|---|---:|
+| Questions | 1200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1024 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 252 |
+| Pre-2020 reference records | 230 |
+| Unique pre-2020 URLs | 166 |
+| Questions with recorded targeted source/claim review | 520 |
+| Questions still without a recorded targeted source/claim review | 680 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
