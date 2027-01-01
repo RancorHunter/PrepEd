@@ -13613,7 +13613,7 @@
     },
     {
       "batch": 36,
-      "sha": "13f4acdad823d08794058044809b65b557b67575",
+      "sha": "4a0bb5263a05989fe42833e51d29589d8578c647",
       "questionCount": 20,
       "questions": [
         {
@@ -13623,16 +13623,47 @@
           "task": "clinical_intervention",
           "stem": "A 54-year-old develops abrupt unilateral hearing loss over several hours with tinnitus. Otoscopy is normal and Weber lateralizes to the unaffected ear. What is the best next step?",
           "answer": "A",
-          "answerText": "Urgent audiometry and prompt systemic corticosteroid treatment after assessing contraindications",
-          "rationale": "Normal otoscopy and Weber lateralization away from the affected ear support sensorineural rather than conductive loss.",
+          "answerText": "Urgent audiometry and shared decision-making about offering corticosteroids within 2 weeks, after assessing contraindications",
+          "rationale": "Normal otoscopy and Weber lateralization away from the affected ear support sensorineural rather than conductive loss. Obtain audiometry as soon as possible (within 14 days); clinicians may offer corticosteroids within 2 weeks after discussing uncertain benefit, risks, and patient preferences.",
           "refs": [
             {
-              "organization": "American Academy of Otolaryngology–Head and Neck Surgery",
-              "publicationDate": "",
-              "title": "Sudden sensorineural hearing loss",
-              "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss/"
+              "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+              "publicationDate": "2019",
+              "title": "Clinical Practice Guideline: Sudden Hearing Loss (Update)",
+              "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Observation risks losing the time-sensitive treatment window for sudden sensorineural loss.",
+            "C": "Antibiotics do not treat cochlear or eighth-nerve sensorineural injury, and there are no findings of acute otitis media.",
+            "D": "Cerumen removal is not indicated when the canal and tympanic membrane are normal and the deficit is sensorineural."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Official AAO-HNSF published guideline remains listed; published August 1, 2019. This audit confirmed the guideline's audiometry and initial-steroid recommendations.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AAO-HNSF",
+            "claimAssessment": "Audiometry should be obtained as soon as possible and within 14 days. Initial corticosteroids are an option within 2 weeks, not a mandatory treatment; shared decision-making is required."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "Key retained with revised wording: prompt audiometry is recommended; corticosteroids may be offered within 2 weeks after shared decision-making.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Observation for 6 weeks risks missing the recommended diagnostic and potential treatment window."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "No otitis media findings; antibiotics do not treat idiopathic sensorineural loss."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Normal canal and tympanic membrane with sensorineural findings do not support cerumen irrigation."
+            }
+          }
         },
         {
           "id": "PANCE-0722",
@@ -13646,11 +13677,16 @@
           "refs": [
             {
               "organization": "NCBI Bookshelf",
-              "publicationDate": "",
               "title": "Cholesteatoma",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK448108/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Otitis externa typically causes canal inflammation and pain with tragal movement, not attic keratin debris.",
+            "B": "",
+            "C": "Otosclerosis causes progressive conductive hearing loss but does not produce chronic otorrhea or a retraction pocket.",
+            "D": "Vestibular schwannoma causes sensorineural hearing loss and may cause tinnitus, not keratinous middle-ear debris."
+          }
         },
         {
           "id": "PANCE-0723",
@@ -13664,11 +13700,42 @@
           "refs": [
             {
               "organization": "American Academy of Family Physicians",
-              "publicationDate": "",
-              "title": "Peritonsillar abscess",
-              "url": "https://www.aafp.org/pubs/afp/issues/2017/0415/p501.html"
+              "publicationDate": "2017",
+              "title": "Peritonsillar Abscess",
+              "url": "https://www.aafp.org/afp/2017/0415/p501"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antihistamines do not drain an established abscess or treat the bacterial infection.",
+            "B": "Quinsy tonsillectomy is reserved for selected cases; it is not mandatory for every uncomplicated abscess.",
+            "C": "",
+            "D": "Candida does not explain the acute febrile unilateral suppurative presentation."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "AAFP clinical review published 2017; no newer replacement identified in this check. It remains a secondary clinical review, not a formal society guideline.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AAFP",
+            "claimAssessment": "Drainage is appropriate for most abscesses; antibiotics should cover group A streptococci and oral anaerobes. Small abscesses without muffled voice, drooling, or trismus are an exception; this patient has trismus and muffled voice."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "Needle aspiration or incision and drainage with appropriate antibiotics is supported for this presentation.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Antihistamines do not treat or drain a bacterial abscess."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Tonsillectomy is not required in every case; drainage is standard for most."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "The acute febrile suppurative syndrome is not explained by candidiasis."
+            }
+          }
         },
         {
           "id": "PANCE-0724",
@@ -13682,11 +13749,16 @@
           "refs": [
             {
               "organization": "American Gastroenterological Association",
-              "publicationDate": "",
               "title": "Acute pancreatitis—severity and initial management",
               "url": "https://www.gastrojournal.org/article/S0016-5085(23)00180-8/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Prophylactic antibiotics do not prevent infected necrosis and are not recommended in uncomplicated acute pancreatitis.",
+            "B": "Prolonged fasting is unnecessary; early oral or enteral nutrition is preferred when tolerated.",
+            "C": "ERCP is indicated when there is cholangitis or persistent biliary obstruction, not in every case.",
+            "D": ""
+          }
         },
         {
           "id": "PANCE-0725",
@@ -13700,11 +13772,16 @@
           "refs": [
             {
               "organization": "American Gastroenterological Association",
-              "publicationDate": "",
               "title": "Barrett esophagus with dysplasia",
               "url": "https://www.gastro.org/clinical-guidance/diagnosis-and-management-of-barretts-esophagus"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Chest radiography does not detect or treat dysplastic Barrett mucosa.",
+            "C": "Esophagectomy is not routine first-line management for confirmed low-grade dysplasia.",
+            "D": "Stopping reflux management and surveillance would leave dysplasia unaddressed and is not appropriate."
+          }
         },
         {
           "id": "PANCE-0726",
@@ -13718,11 +13795,42 @@
           "refs": [
             {
               "organization": "American Society for Gastrointestinal Endoscopy",
-              "publicationDate": "",
-              "title": "Acute cholangitis",
-              "url": "https://www.asge.org/docs/default-source/default-document-library/piis0016510721001545.pdf"
+              "publicationDate": "2021",
+              "title": "ASGE Guideline on the Management of Cholangitis",
+              "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Delayed elective surgery does not provide timely source control for septic biliary obstruction.",
+            "B": "",
+            "C": "Steroids do not treat ascending bacterial infection and may worsen sepsis.",
+            "D": "Further diagnostic delay is inappropriate when clinical and imaging findings establish obstructive cholangitis."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Official ASGE guideline page confirms the 2021 guideline and recommendations.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ASGE",
+            "claimAssessment": "For cholangitis, ASGE suggests ERCP rather than percutaneous drainage and ERCP within 48 hours; severe cholangitis with shock/organ dysfunction warrants urgent drainage. Key is supported."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "Urgent biliary decompression with ERCP is supported in severe obstructive cholangitis.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Delayed elective cholecystectomy is not source control for acute septic biliary obstruction."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Corticosteroids do not treat bacterial cholangitis."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Further diagnostic delay is inappropriate when obstruction and cholangitis are already established."
+            }
+          }
         },
         {
           "id": "PANCE-0727",
@@ -13736,11 +13844,48 @@
           "refs": [
             {
               "organization": "Myasthenia Gravis Foundation of America",
-              "publicationDate": "",
-              "title": "Myasthenic crisis",
-              "url": "https://myasthenia.org/Professionals/Clinical-Overview-of-MG/"
+              "publicationDate": "Current online clinical resource; accessed 2026-12-31",
+              "title": "Emergency Management for First Responders",
+              "url": "https://myasthenia.org/understanding-mg/learn-more-about-mg-treatments/mg-brochures/emergency-management-for-first-responders/"
+            },
+            {
+              "organization": "International Consensus Guidance",
+              "publicationDate": "2016",
+              "title": "International Consensus Guidance for Management of Myasthenia Gravis",
+              "url": "https://www.neurology.org/doi/10.1212/wnl.0000000000002790"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient dose escalation is unsafe with evolving respiratory failure; cholinesterase inhibitors may be held or adjusted during intubation due to secretions.",
+            "B": "Magnesium impairs neuromuscular transmission and can precipitate worsening weakness.",
+            "C": "",
+            "D": "Hypercapnia is a late sign; waiting for it risks respiratory arrest."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Current MGFA emergency-management resource accessed on audit date; supported by international consensus guidance.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "MGFA; International Consensus Guidance",
+            "claimAssessment": "Impending crisis with significant bulbar dysfunction, orthopnea, or declining FVC warrants ICU admission and close respiratory monitoring. Do not wait for hypercapnia; IVIG or plasma exchange are short-term crisis therapies."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "ICU-level monitoring and early airway support/crisis therapy are supported; hypercapnia is a late sign.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Outpatient escalation is unsafe with impending respiratory failure; pyridostigmine may be adjusted during intubation because of secretions."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "IV magnesium can worsen neuromuscular transmission in myasthenia gravis."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Waiting for hypercapnia is unsafe because it is a late sign before respiratory collapse."
+            }
+          }
         },
         {
           "id": "PANCE-0728",
@@ -13754,11 +13899,42 @@
           "refs": [
             {
               "organization": "National Institute of Neurological Disorders and Stroke",
-              "publicationDate": "",
-              "title": "Normal-pressure hydrocephalus",
-              "url": "https://www.ninds.nih.gov/health-information/disorders/normal-pressure-hydrocephalus"
+              "publicationDate": "Current online clinical information; accessed 2026-12-31",
+              "title": "Hydrocephalus",
+              "url": "https://www.ninds.nih.gov/health-information/disorders/hydrocephalus"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Alzheimer disease primarily causes progressive memory impairment and does not explain the characteristic gait-urinary syndrome with ventriculomegaly.",
+            "B": "Parkinson disease can cause gait changes but does not typically produce the full triad with ventriculomegaly.",
+            "C": "A cervical nerve-root disorder cannot account for cognitive decline and urinary incontinence.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Current NINDS online clinical information accessed on audit date.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "NINDS",
+            "claimAssessment": "NPH causes walking difficulty, bladder-control problems, and impaired thinking/reasoning, commonly in older adults. The triad and disproportionate ventriculomegaly support the diagnosis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "The clinical triad and ventriculomegaly support normal-pressure hydrocephalus.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Alzheimer disease does not explain the characteristic gait and bladder syndrome with ventriculomegaly."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Parkinson disease does not account for the full triad and ventriculomegaly."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Cervical radiculopathy cannot account for cognitive and bladder dysfunction."
+            }
+          }
         },
         {
           "id": "PANCE-0729",
@@ -13771,12 +13947,43 @@
           "rationale": "Minimal change disease is the most common cause of nephrotic syndrome in children and typically presents with heavy proteinuria, hypoalbuminemia, edema, and bland urine sediment.",
           "refs": [
             {
-              "organization": "National Kidney Foundation",
-              "publicationDate": "",
-              "title": "Minimal change disease in a child",
-              "url": "https://www.kidney.org/kidney-topics/nephrotic-syndrome-children"
+              "organization": "International Pediatric Nephrology Association",
+              "publicationDate": "2022",
+              "title": "IPNA Clinical Practice Recommendations for the Diagnosis and Management of Children with Steroid-Sensitive Nephrotic Syndrome",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9589698/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Poststreptococcal GN is nephritic, with hematuria, hypertension, and often low C3.",
+            "C": "IgA nephropathy usually presents with episodic gross hematuria temporally related to respiratory infection, not isolated nephrotic-range proteinuria.",
+            "D": "HUS presents with microangiopathic hemolytic anemia, thrombocytopenia, and acute kidney injury, not isolated nephrotic syndrome."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "IPNA recommendations published 2022; current specialty guidance located in this audit.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "IPNA",
+            "claimAssessment": "Gravity-dependent edema in children warrants nephrotic syndrome evaluation; the phenotype of heavy proteinuria, hypoalbuminemia, bland sediment, and normal complement is typical of steroid-sensitive nephrotic syndrome, commonly minimal change disease. Histology is not established by presentation alone."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "Minimal change disease is the most likely diagnosis in a typical childhood nephrotic syndrome presentation; avoid implying histologic confirmation without biopsy.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Poststreptococcal GN is typically nephritic with hematuria and often low C3."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "IgA nephropathy typically presents with episodic hematuria rather than this nephrotic phenotype."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "HUS is characterized by microangiopathic hemolysis, thrombocytopenia, and AKI."
+            }
+          }
         },
         {
           "id": "PANCE-0730",
@@ -13790,11 +13997,42 @@
           "refs": [
             {
               "organization": "KDIGO",
-              "publicationDate": "",
-              "title": "Hyperkalemia with ECG changes",
-              "url": "https://kdigo.org/wp-content/uploads/2020/10/KDIGO-Hyperkalemia-Conference-Report.pdf"
+              "publicationDate": "2020",
+              "title": "Potassium Homeostasis and Management of Dyskalemia in Kidney Diseases: Conclusions from a KDIGO Controversies Conference",
+              "url": "https://kdigo.org/wp-content/uploads/2018/04/KDIGO-Potassium-Management-Final-publication.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A potassium binder has delayed onset and does not rapidly stabilize the myocardium.",
+            "B": "",
+            "C": "Dietary restriction is preventive, not adequate emergency treatment for ECG-toxic hyperkalemia.",
+            "D": "A loop diuretic alone is unreliable and does not provide immediate membrane stabilization."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "KDIGO 2020 conference report; no newer KDIGO replacement identified in this targeted check.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "KDIGO",
+            "claimAssessment": "The KDIGO emergency algorithm directs IV calcium when hyperkalemia is accompanied by ECG changes, followed by intracellular shifting and potassium removal. Key is supported."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "IV calcium is the first immediate intervention for hyperkalemia with ECG changes because it stabilizes the cardiac membrane.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Potassium binders have delayed onset and do not provide immediate membrane stabilization."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Dietary restriction is not emergency treatment for ECG-toxic hyperkalemia."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "A loop diuretic alone is not a substitute for immediate IV calcium and shifting therapy."
+            }
+          }
         },
         {
           "id": "PANCE-0731",
@@ -13808,11 +14046,16 @@
           "refs": [
             {
               "organization": "National Comprehensive Cancer Network",
-              "publicationDate": "",
               "title": "Polycythemia vera",
               "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1477"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Hypoxia-driven erythrocytosis is usually associated with increased erythropoietin and does not explain JAK2 positivity.",
+            "B": "Essential thrombocythemia is characterized primarily by sustained thrombocytosis rather than erythrocytosis.",
+            "C": "",
+            "D": "CML is associated with BCR::ABL1 and granulocytic leukocytosis, not this characteristic PV profile."
+          }
         },
         {
           "id": "PANCE-0732",
@@ -13825,12 +14068,43 @@
           "rationale": "New infiltrate with respiratory symptoms or fever in sickle cell disease is acute chest syndrome. Management includes oxygen, incentive spirometry, antibiotics, careful analgesia, and simple or exchange transfusion for severe disease.",
           "refs": [
             {
-              "organization": "National Heart Lung and Blood Institute",
-              "publicationDate": "",
-              "title": "Sickle cell acute chest syndrome",
-              "url": "https://www.nhlbi.nih.gov/health/sickle-cell-disease/healthcare-professionals"
+              "organization": "National Heart, Lung, and Blood Institute",
+              "publicationDate": "2014",
+              "title": "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report",
+              "url": "https://www.nhlbi.nih.gov/sites/default/files/media/docs/Evd-Bsd_SickleCellDis_Rep2014.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Iron does not treat acute chest syndrome and discharge is unsafe in a hypoxemic patient.",
+            "B": "Undertreated pain promotes splinting and atelectasis; provide monitored, appropriate analgesia.",
+            "C": "Anticoagulation alone does not address infection, pulmonary sickling, or hypoxemia.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The cited NHLBI expert-panel report is dated 2014 and is an older source; its ACS recommendations remain published, but this audit did not establish that it is the latest comprehensive specialty guidance.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "NHLBI",
+            "claimAssessment": "The report supports hospitalization, antibiotics, supplemental oxygen, monitoring, and transfusion in selected symptomatic patients. This item requires follow-up against newer ASH transfusion guidance and local protocols before source-currentness closure."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted claim check; currentness follow-up required",
+            "finding": "Core acute chest syndrome management is supported by NHLBI; transfusion indications should be individualized and checked against newer ASH guidance.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Iron does not treat acute chest syndrome and discharge is unsafe in a hypoxemic inpatient."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Appropriate analgesia is necessary; undertreated pain promotes splinting and atelectasis."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Anticoagulation alone does not address the syndrome's infectious/inflammatory and hypoxemic components."
+            }
+          }
         },
         {
           "id": "PANCE-0733",
@@ -13843,30 +14117,92 @@
           "rationale": "Unexplained exertional syncope and a family history of sudden death are major risk markers in HCM. Specialist risk stratification for an implantable cardioverter-defibrillator is indicated; avoid competitive sports pending evaluation.",
           "refs": [
             {
-              "organization": "American Heart Association",
-              "publicationDate": "",
-              "title": "Hypertrophic cardiomyopathy—exertional syncope",
+              "organization": "AHA/ACC/AMSSM/HRS/PACES/SCMR",
+              "publicationDate": "2024",
+              "title": "Guideline for the Management of Hypertrophic Cardiomyopathy",
               "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001250"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Unrestricted intense exercise may increase risk in a high-risk HCM patient.",
+            "C": "Nitrates reduce preload and can worsen dynamic LV outflow obstruction and symptoms.",
+            "D": "Syncope in this context is a red flag for potentially malignant arrhythmia, not a benign athletic finding."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "2024 multisociety HCM guideline is the current guideline located in this audit.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AHA/ACC and partner societies",
+            "claimAssessment": "Risk assessment includes suspected arrhythmic syncope and family history of premature HCM-related sudden death. ICD decisions require comprehensive specialist risk assessment and shared decision-making; the question correctly asks for urgent candidacy assessment, not automatic implantation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "Urgent specialist risk stratification and ICD candidacy assessment are supported; avoid implying that the two features alone mandate ICD placement.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Unrestricted competitive exercise is inappropriate pending specialist risk assessment in this high-risk presentation."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Nitrates can worsen dynamic LV outflow obstruction by reducing preload."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Exertional syncope with HCM is a major red flag, not a benign athletic finding."
+            }
+          }
         },
         {
           "id": "PANCE-0734",
           "domain": "Cardiovascular",
           "topic": "Acute rheumatic fever",
           "task": "most_likely_diagnosis",
-          "stem": "A 12-year-old develops migratory pain and swelling of large joints 3 weeks after untreated pharyngitis. A new apical holosystolic murmur is present; inflammatory markers are elevated. Which diagnosis is most likely?",
+          "stem": "A 12-year-old develops migratory pain and swelling of large joints 3 weeks after untreated pharyngitis; antistreptolysin-O titer is elevated, supporting recent group A streptococcal infection. A new apical holosystolic murmur is present; inflammatory markers are elevated. Which diagnosis is most likely?",
           "answer": "B",
           "answerText": "Acute rheumatic fever with carditis",
           "rationale": "Migratory polyarthritis and clinical carditis after group A streptococcal pharyngitis are major Jones manifestations supporting acute rheumatic fever.",
           "refs": [
             {
               "organization": "Centers for Disease Control and Prevention",
-              "publicationDate": "",
-              "title": "Acute rheumatic fever",
-              "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
+              "publicationDate": "Updated 2025-08-06",
+              "title": "Diagnosing Acute Rheumatic Fever",
+              "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/diagnosing-acute-rheumatic-fever.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Septic arthritis is usually acute monoarthritis and does not explain migratory polyarthritis with post-streptococcal timing and carditis.",
+            "B": "",
+            "C": "JIA requires persistent arthritis and does not typically follow this classic post-streptococcal pattern with new valvular regurgitation.",
+            "D": "Postviral myalgia does not cause objective inflammatory arthritis and carditis."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "CDC clinical guidance updated August 6, 2025; current official guidance accessed.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "CDC",
+            "claimAssessment": "The revised Jones criteria require compatible manifestations and, in most cases, evidence of preceding group A streptococcal infection. Adding elevated ASO supplies that evidence; polyarthritis and carditis are major manifestations."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check; stem corrected",
+            "finding": "Added elevated ASO evidence to satisfy the usual requirement for preceding GAS infection. The two major manifestations support acute rheumatic fever.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Septic arthritis is usually monoarticular and does not explain the post-streptococcal carditis pattern."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "JIA requires persistent arthritis and does not explain the classic post-GAS carditis presentation."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Postviral myalgia does not explain objective migratory inflammatory arthritis and carditis."
+            }
+          }
         },
         {
           "id": "PANCE-0735",
@@ -13875,34 +14211,96 @@
           "task": "diagnostic_studies",
           "stem": "A 15-year-old with obesity has loud snoring, witnessed pauses in breathing, morning headaches, and daytime sleepiness. There is no major cardiopulmonary or neuromuscular disease. Which test is appropriate to establish suspected obstructive sleep apnea?",
           "answer": "C",
-          "answerText": "Home sleep apnea testing or in-laboratory polysomnography in an otherwise uncomplicated adult with high pretest probability",
-          "rationale": "In an uncomplicated adult with symptoms suggesting moderate-to-severe OSA, technically adequate home sleep apnea testing or polysomnography is appropriate; a negative/inconclusive home study should be followed by polysomnography.",
+          "answerText": "Attended overnight in-laboratory polysomnography",
+          "rationale": "In children and adolescents younger than 18 years, attended overnight polysomnography is the diagnostic standard for suspected obstructive sleep apnea. Home sleep apnea testing is not recommended for pediatric OSA.",
           "refs": [
             {
               "organization": "American Academy of Sleep Medicine",
-              "publicationDate": "",
-              "title": "Obstructive sleep apnea—diagnosis",
-              "url": "https://aasm.org/clinical-resources/practice-standards/practice-guidelines/"
+              "publicationDate": "2017",
+              "title": "Position Paper for the Use of a Home Sleep Apnea Test for the Diagnosis of OSA in Children",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5612636/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Home sleep apnea testing is not recommended for patients younger than 18 years; pediatric OSA diagnosis should use attended polysomnography.",
+            "B": "Chest radiography does not establish obstructive sleep apnea.",
+            "C": "",
+            "D": "Arterial blood gas testing may assess hypoventilation or respiratory failure but does not diagnose OSA."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "AASM position paper remains the published position located; it explicitly defines children as younger than 18 and advises against HSAT for pediatric OSA.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AASM",
+            "claimAssessment": "The original item was internally inconsistent: a 15-year-old was offered adult HSAT criteria. Corrected the keyed answer to attended overnight polysomnography."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check; substantive correction",
+            "finding": "Changed answer C from adult HSAT-or-PSG to attended overnight polysomnography, which is the recommended diagnostic study for pediatric OSA.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "HSAT is not recommended for pediatric OSA under the AASM position paper."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Chest radiography does not diagnose sleep-disordered breathing."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "ABG is not the diagnostic test for OSA."
+            }
+          }
         },
         {
           "id": "PANCE-0736",
           "domain": "Endocrine",
           "topic": "Primary hyperparathyroidism",
           "task": "diagnostic_studies",
-          "stem": "A 57-year-old has recurrent calcium stones. Laboratory testing shows elevated total and ionized calcium, elevated intact PTH, low phosphate, and normal renal function. What is the most likely diagnosis?",
+          "stem": "A 57-year-old has recurrent calcium stones. On two occasions at least 2 weeks apart, laboratory testing shows elevated albumin-adjusted calcium, elevated intact PTH, low phosphate, and normal renal function. What is the most likely diagnosis?",
           "answer": "D",
           "answerText": "Primary hyperparathyroidism",
-          "rationale": "Hypercalcemia with an inappropriately elevated PTH indicates PTH-dependent hypercalcemia; low phosphate and nephrolithiasis are consistent with primary hyperparathyroidism.",
+          "rationale": "Repeated hypercalcemia with an elevated or inappropriately normal intact PTH on at least two occasions at least 2 weeks apart supports hypercalcemic primary hyperparathyroidism. Low phosphate and nephrolithiasis are consistent with the diagnosis.",
           "refs": [
             {
-              "organization": "Endocrine Society",
-              "publicationDate": "",
-              "title": "Primary hyperparathyroidism",
-              "url": "https://academic.oup.com/jcem/article/101/6/2273/2804718"
+              "organization": "International Workshop on Primary Hyperparathyroidism",
+              "publicationDate": "2022",
+              "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop",
+              "url": "https://www.onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Malignancy-associated hypercalcemia typically suppresses PTH.",
+            "B": "Vitamin D intoxication causes hypercalcemia with suppressed PTH and often elevated 25-hydroxyvitamin D.",
+            "C": "FHH usually features mild lifelong hypercalcemia with low urinary calcium and is less likely with recurrent stones; assess urinary calcium to distinguish when needed.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Fifth International Workshop guideline published 2022; current international consensus guideline located in this audit, replacing the older 2016 citation.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "International Workshop on Primary Hyperparathyroidism",
+            "claimAssessment": "The guideline defines hypercalcemic PHPT by elevated albumin-adjusted calcium with elevated or inappropriately normal intact PTH on two occasions at least 2 weeks apart. Stem corrected to include the repeat testing requirement."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check; stem and reference corrected",
+            "finding": "Updated the source from the older 2016 guideline to the 2022 Fifth International Workshop and specified repeat biochemical confirmation.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Malignancy-associated hypercalcemia usually suppresses PTH."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Vitamin D intoxication typically suppresses PTH."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "FHH generally features low urinary calcium; urinary calcium assessment helps distinguish it from PHPT."
+            }
+          }
         },
         {
           "id": "PANCE-0737",
@@ -13916,11 +14314,42 @@
           "refs": [
             {
               "organization": "American Academy of Dermatology",
-              "publicationDate": "",
-              "title": "Hidradenitis suppurativa",
+              "publicationDate": "Current online clinical information; accessed 2026-12-31",
+              "title": "Hidradenitis Suppurativa: Diagnosis and Treatment",
               "url": "https://www.aad.org/public/diseases/a-z/hidradenitis-suppurativa-treatment"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Furunculosis causes discrete bacterial abscesses but does not typically produce chronic sinus tracts and characteristic comedones.",
+            "C": "Erythema nodosum causes tender subcutaneous nodules, usually on the shins, without draining sinus tracts.",
+            "D": "Contact dermatitis is an eczematous pruritic eruption and does not cause deep recurrent nodules or tunnels."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Current AAD patient/clinical information page accessed on audit date; not a formal clinical practice guideline.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AAD",
+            "claimAssessment": "The morphology and recurrent intertriginous distribution are characteristic of hidradenitis suppurativa. The page is appropriate for recognition but not sufficient as sole evidence for treatment claims."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "The diagnosis is supported by recurrent nodules, sinus tracts, scarring, and characteristic intertriginous distribution.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Furunculosis causes discrete abscesses and does not typically produce chronic tunnels and double comedones."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Erythema nodosum produces tender subcutaneous nodules, usually on the shins, without draining tunnels."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Contact dermatitis is superficial and pruritic rather than deep recurrent nodules and sinus tracts."
+            }
+          }
         },
         {
           "id": "PANCE-0738",
@@ -13934,11 +14363,42 @@
           "refs": [
             {
               "organization": "National Institute of Mental Health",
-              "publicationDate": "",
-              "title": "Obsessive-compulsive disorder",
-              "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+              "publicationDate": "Current online clinical information; accessed 2026-12-31",
+              "title": "Obsessive-Compulsive Disorder: When Unwanted Thoughts or Repetitive Behaviors Take Over",
+              "url": "https://www.nimh.nih.gov/health/publications/obsessive-compulsive-disorder-when-unwanted-thoughts-or-repetitive-behaviors-take-over"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Benzodiazepines do not treat core obsessions and compulsions and carry dependence risks.",
+            "B": "",
+            "C": "Antipsychotic monotherapy is not routine first-line treatment; augmentation may be considered in selected refractory cases.",
+            "D": "Avoidance and accommodation can reinforce OCD; structured ERP helps patients tolerate anxiety without rituals."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Current NIMH clinical information page accessed on audit date.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "NIMH",
+            "claimAssessment": "NIMH identifies CBT and exposure/response prevention as effective psychotherapy for OCD. SSRIs are established pharmacotherapy; the answer lists evidence-based first-line options."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "ERP-based CBT is supported; SSRIs are an established pharmacologic option.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Benzodiazepines do not treat core OCD obsessions and compulsions and are not first-line treatment."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Antipsychotic monotherapy is not routine first-line treatment; selected augmentation is reserved for refractory illness."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Avoidance and accommodation can reinforce symptoms; ERP uses planned exposure while preventing rituals."
+            }
+          }
         },
         {
           "id": "PANCE-0739",
@@ -13952,11 +14412,42 @@
           "refs": [
             {
               "organization": "American Association of Neurological Surgeons",
-              "publicationDate": "",
-              "title": "Cauda equina syndrome—urgent decompression",
+              "publicationDate": "Current online patient guidance; accessed 2026-12-31",
+              "title": "Cauda Equina Syndrome",
               "url": "https://www.aans.org/patients/conditions-treatments/cauda-equina-syndrome/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Delay risks irreversible neurologic injury in a time-critical compressive syndrome.",
+            "B": "An epidural injection does not relieve severe central compression and must not delay decompression.",
+            "C": "",
+            "D": "Analgesia alone does not address the neurologic emergency or prevent permanent dysfunction."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Current AANS patient guidance accessed on audit date.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AANS",
+            "claimAssessment": "AANS identifies urinary retention, saddle anesthesia, and bilateral weakness as red flags requiring immediate evaluation; once compressive CES is diagnosed, urgent/emergent surgery is usually the treatment of choice."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "Emergency spine surgical consultation for urgent decompression is supported when MRI demonstrates compressive cauda equina syndrome.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Delay risks permanent bladder, bowel, sensory, and motor deficits."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Epidural injection does not relieve severe central compression and must not delay surgery."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Analgesia alone does not decompress the cauda equina."
+            }
+          }
         },
         {
           "id": "PANCE-0740",
@@ -13970,11 +14461,42 @@
           "refs": [
             {
               "organization": "American Medical Association",
-              "publicationDate": "",
-              "title": "Informed consent and teach-back",
-              "url": "https://www.ama-assn.org/delivering-care/ethics/informed-consent"
+              "publicationDate": "Current AMA Code of Medical Ethics online; accessed 2026-12-31",
+              "title": "Opinion 2.1.1: Informed Consent",
+              "url": "https://policysearch.ama-assn.org/policyfinder/detail/informed%20consent?uri=%2FAMADoc%2FEthics.xml-E-2.1.1.xml"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A signed form alone does not establish informed consent if the patient does not understand the material information.",
+            "B": "A capable adult makes their own healthcare decisions; family cannot replace the patient's consent merely for convenience.",
+            "C": "Arrival does not imply consent for an invasive elective procedure.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "Current AMA Code of Medical Ethics opinion accessed on audit date.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AMA",
+            "claimAssessment": "AMA states clinicians should assess the patient's ability to understand relevant information and alternatives, disclose diagnosis, intervention, burdens, risks, benefits and alternatives, and document the conversation. Teach-back is a practical method to identify misunderstanding, though not specifically mandated by the AMA opinion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted evidence check",
+            "finding": "Re-explanation, teach-back, and confirmation of voluntary understanding before elective procedure are consistent with informed-consent duties.",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "A signed form alone does not establish informed consent if material information is not understood."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "A capable adult's decision cannot be replaced by family preference merely for convenience."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Arrival does not constitute consent for an elective invasive procedure."
+            }
+          }
         }
       ]
     },
@@ -22447,15 +22969,16 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1262,
-    "uniqueUrls": 991,
+    "referenceRecords": 1263,
+    "uniqueUrls": 993,
     "missingUrls": 0,
-    "withoutVerifiedPublicationOrCurrentnessMetadata": 235,
-    "uniqueUrlsWithoutVerifiedMetadata": 215,
-    "pre2020ReferenceRecords": 149,
-    "uniquePre2020Urls": 120,
-    "questionLevelAuditsRecorded": 40,
-    "answerRationaleDistractorAuditsRecorded": 40,
-    "interpretation": "Blank publicationDate is metadata completeness, not total unverified currentness. Batches 034 and 035 have recorded complete targeted source, answer/rationale, and distractor reviews. The rest of the bank remains to be adjudicated."
+    "withoutVerifiedPublicationOrCurrentnessMetadata": 1246,
+    "uniqueUrlsWithoutVerifiedMetadata": 981,
+    "pre2020ReferenceRecords": 154,
+    "uniquePre2020Urls": 124,
+    "questionLevelAuditsRecorded": 16,
+    "answerRationaleDistractorAuditsRecorded": 16,
+    "referencesWithoutPublicationDate": 219,
+    "interpretation": "Counts regenerated from all 59 current batch files represented in this inventory. A question-level adjudication indicates targeted source and claim checking for its listed references; it does not establish independent clinician review or exhaustive validation of unrelated claims."
   }
 }
