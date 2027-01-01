@@ -246,3 +246,28 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 760 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 056 — PANCE-1121–PANCE-1140 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Updated PANCE-1125 to ATA 2025, PANCE-1126 to the 2025 acromegaly consensus, PANCE-1128 to ADA 2026, PANCE-1130 to the 2026 EAN/ESCMID encephalitis guideline, PANCE-1131 to AHA/ASA 2026, and PANCE-1135 to AAD 2026.
+- Added a 4-month duration to PANCE-1132 to support the triptan medication-overuse threshold.
+- Two older-source qualifications remain open: PANCE-1136 (AAP 2013 AOM guideline) and PANCE-1137 (ACOG 2019 VBAC bulletin).
+- Batch evidence report: `content/pance/reports/batch-056-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-056-qa.json`.
+
+### Regenerated inventory through Batch 056
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1024 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 251 |
+| Pre-2020 reference records | 233 |
+| Unique pre-2020 URLs | 169 |
+| Questions with recorded targeted source/claim review | 460 |
+| Questions still without a recorded targeted source/claim review | 740 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
