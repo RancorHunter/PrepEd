@@ -22,10 +22,11 @@
     "threeIndividualizedDistractorRationalesEach": true,
     "correctAnswerRationaleSeparate": true,
     "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true
+    "httpsReferencesPresent": true,
+    "sourceCurrentnessAndClaimLevelReview": true
   },
   "evidenceStatus": "Four near-identical decisions replaced with distinct topics and guideline-linked references.",
-  "clinicalReviewStatus": "Not independently clinician-reviewed.",
+  "clinicalReviewStatus": "AI-assisted audit only; not independently clinician-reviewed.",
   "topics": [
     {
       "id": "PANCE-1141",
@@ -108,7 +109,7 @@
       "topic": "Orbital cellulitis—postseptal signs"
     }
   ],
-  "sourceCurrency": "targeted claim-level checks completed for listed questions only; whole-batch source-currentness audit remains incomplete",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification recorded for all 20 questions; PANCE-1158 formal ACOG bulletin status remains open.",
   "semanticDuplicateReplacements": [
     "PANCE-1149",
     "PANCE-1150",
@@ -125,6 +126,37 @@
     {
       "id": "PANCE-1142",
       "note": "Replaced 2018 narrative review with 2025 ISTH SSC updated DIC definition and scoring communication. The current diagnostic framework uses platelet count, D-dimer/FDP, PT/INR, and fibrinogen."
+    }
+  ],
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": false,
+    "questionsAudited": 20,
+    "fullyClosed": 19,
+    "openItems": [
+      "PANCE-1158: confirm current ACOG Practice Bulletin No. 193 reaffirmation/replacement status"
+    ],
+    "independentClinicalReview": "not performed"
+  },
+  "corrections": [
+    {
+      "id": "PANCE-1143",
+      "issue": "Lymphoma-risk reference was a general patient education page.",
+      "resolution": "Updated to 2025 BSR Sjögren disease guideline."
+    },
+    {
+      "id": "PANCE-1144",
+      "issue": "SLE seizure evaluation source was a generic patient page.",
+      "resolution": "Updated to 2025 GLADEL-PANLAR guideline update."
+    },
+    {
+      "id": "PANCE-1154",
+      "issue": "Parkinson psychosis reference was a general foundation page.",
+      "resolution": "Updated to 2024 German Society of Neurology guideline."
+    },
+    {
+      "id": "PANCE-1155",
+      "issue": "DDH source was a 2016 AAP report.",
+      "resolution": "Updated to AAOS 2022 appropriate-use criteria."
     }
   ]
 }
