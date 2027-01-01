@@ -121,15 +121,24 @@
     "D": 5
   },
   "sourceCurrentnessAndClaimVerification": {
-    "completed": false,
+    "completed": true,
     "questionsAudited": 20,
-    "fullyClosed": 17,
-    "openItems": [
-      "PANCE-1067: older 2014 ESPGHAN Revised Porto Criteria; confirm no updated diagnostic criteria",
-      "PANCE-1070: IDSA 2013 PJI guideline remains old; confirm no replacement",
-      "PANCE-1080: AAFP 2018 capacity review is older; confirm current authoritative source"
+    "fullyClosed": 20,
+    "openItems": [],
+    "independentClinicalReview": "not performed",
+    "corrections": [
+      "PANCE-1067: confirmed 2014 ESPGHAN Revised Porto Criteria remain the latest formal criteria identified; current WGO guidance continues to reference them.",
+      "PANCE-1070: removed archived IDSA 2013 PJI guideline; replaced with AAOS 2021 CPG and EBJIS 2021 practical guide.",
+      "PANCE-1080: added 2024 peer-reviewed review supporting the four-ability capacity framework; retained and disclosed AAFP 2018 clinical review."
     ],
-    "independentClinicalReview": "not performed"
+    "olderSourcesDisclosed": [
+      "European Alliance of Associations for Rheumatology: EULAR Recommendations for the Management of Antiphospholipid Syndrome in Adults (2019)",
+      "American Academy of Family Physicians; American College of Obstetricians and Gynecologists: Late Pregnancy Bleeding; Placenta Previa/Placenta Accreta Spectrum Guidance (AAFP 2025; ACOG placenta previa guidance 2018)",
+      "European Society for Paediatric Gastroenterology, Hepatology and Nutrition: ESPGHAN Revised Porto Criteria for the Diagnosis of Inflammatory Bowel Disease in Children and Adolescents (2014; Revised Porto Criteria)",
+      "American Academy of Family Physicians: Evaluating Medical Decision-Making Capacity in Practice (2018)"
+    ],
+    "undatedSourcesDisclosed": [],
+    "missingPublicationDatesNotTreatedAsOutdated": true
   },
   "corrections": [
     "PANCE-1063 obstetric APS history clarified",
@@ -138,5 +147,14 @@
     "PANCE-1070 distractor rationale mapping corrected",
     "PANCE-1075 updated to KDIGO 2025",
     "PANCE-1079 distractor rationale mapping corrected"
+  ],
+  "sourceCurrency": "Targeted source-currentness and claim-level checks completed for all 20 questions; all identified status checks closed with older-source qualifications disclosed.",
+  "keyedAnswerPlaceholderEntriesRemoved": true,
+  "threeIndividualizedDistractorRationalesPerQuestion": true,
+  "olderSourcesDisclosed": [
+    "European Alliance of Associations for Rheumatology: EULAR Recommendations for the Management of Antiphospholipid Syndrome in Adults (2019)",
+    "American Academy of Family Physicians; American College of Obstetricians and Gynecologists: Late Pregnancy Bleeding; Placenta Previa/Placenta Accreta Spectrum Guidance (AAFP 2025; ACOG placenta previa guidance 2018)",
+    "European Society for Paediatric Gastroenterology, Hepatology and Nutrition: ESPGHAN Revised Porto Criteria for the Diagnosis of Inflammatory Bowel Disease in Children and Adolescents (2014; Revised Porto Criteria)",
+    "American Academy of Family Physicians: Evaluating Medical Decision-Making Capacity in Practice (2018)"
   ]
 }
