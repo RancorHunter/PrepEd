@@ -85,15 +85,41 @@
     "clinicalPearl": "Chronic foul otorrhea plus an attic retraction pocket should prompt evaluation for cholesteatoma and ENT management.",
     "references": [
       {
-        "organization": "NCBI Bookshelf",
-        "title": "Cholesteatoma",
+        "organization": "NCBI Bookshelf / StatPearls",
+        "publicationDate": "2024-08-09 (last update)",
+        "title": "Middle Ear Cholesteatoma",
         "url": "https://www.ncbi.nlm.nih.gov/books/NBK448108/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Verified against current authoritative source(s); currentness and claim mapping checked 2026-12-31.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "NCBI Bookshelf / StatPearls",
+      "claimAssessment": "The source was last updated August 9, 2024. It describes persistent or recurrent often foul-smelling otorrhea, unilateral hearing loss, and a white/pearly mass in a tympanic-membrane retraction pocket. These findings support acquired cholesteatoma; evaluation includes otomicroscopy and audiometry, and most cases require surgical removal."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level evidence check completed",
+      "finding": "The clinical pattern and otoscopic description match the updated 2024 source; the keyed diagnosis is supported.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Otitis externa typically causes canal inflammation and pain with tragal movement, not attic keratin debris."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Otosclerosis causes progressive conductive hearing loss but does not produce chronic otorrhea or a retraction pocket."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Vestibular schwannoma causes sensorineural hearing loss and may cause tinnitus, not keratinous middle-ear debris."
+      }
+    }
   },
   {
     "id": "PANCE-0723",
@@ -171,25 +197,51 @@
       "D": "Early isotonic crystalloid resuscitation guided by reassessment, analgesia, and early oral/enteral feeding as tolerated"
     },
     "correctAnswer": "D",
-    "rationale": "Initial management is supportive, with moderately aggressive isotonic fluid resuscitation individualized to volume status, analgesia, and early feeding when tolerated. Antibiotics are not routine without infection.",
+    "rationale": "Initial care is supportive: use moderately aggressive isotonic crystalloid resuscitation (often lactated Ringer solution) with frequent reassessment and caution for volume overload, provide analgesia, and begin oral feeding within 24–48 hours as tolerated in mild disease. Avoid routine prophylactic antibiotics. ERCP is not routine in biliary pancreatitis without cholangitis or persistent obstruction.",
     "distractorRationales": {
-      "A": "Prophylactic antibiotics do not prevent infected necrosis and are not recommended in uncomplicated acute pancreatitis.",
-      "B": "Prolonged fasting is unnecessary; early oral or enteral nutrition is preferred when tolerated.",
-      "C": "ERCP is indicated when there is cholangitis or persistent biliary obstruction, not in every case.",
+      "A": "Prophylactic antibiotics are not recommended, including in severe acute pancreatitis without evidence of infection; antibiotics are reserved for suspected or confirmed infection such as infected necrosis.",
+      "B": "For mild acute pancreatitis, early oral feeding within 24–48 hours as tolerated is preferred over prolonged NPO status; enteral nutrition is preferred when oral intake is not feasible in more severe disease.",
+      "C": "Urgent ERCP is indicated for pancreatitis complicated by cholangitis and selected persistent biliary obstruction, not for every patient with pancreatitis.",
       "D": ""
     },
-    "clinicalPearl": "In acute pancreatitis, reassess fluid status frequently and resume oral or enteral nutrition early as tolerated.",
+    "clinicalPearl": "Use moderately aggressive, reassessment-guided crystalloid rather than indiscriminate aggressive fluids; feed early as tolerated and reserve ERCP for cholangitis or persistent obstruction.",
     "references": [
       {
-        "organization": "American Gastroenterological Association",
-        "title": "Acute pancreatitis—severity and initial management",
-        "url": "https://www.gastrojournal.org/article/S0016-5085(23)00180-8/fulltext"
+        "organization": "American College of Gastroenterology",
+        "publicationDate": "2024-03",
+        "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Verified against current authoritative source(s); currentness and claim mapping checked 2026-12-31.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American College of Gastroenterology",
+      "claimAssessment": "The 2024 ACG guideline recommends moderately aggressive isotonic crystalloid resuscitation, preference for lactated Ringer solution, frequent reassessment, early oral feeding within 24–48 hours for mild disease, against prophylactic antibiotics, and against routine early ERCP in biliary pancreatitis without cholangitis."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level evidence check completed",
+      "finding": "The updated 2024 ACG guideline directly supports the keyed supportive-care bundle and the corrected distractor explanations.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Prophylactic antibiotics are not recommended, including in severe acute pancreatitis without evidence of infection; antibiotics are reserved for suspected or confirmed infection such as infected necrosis."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "For mild acute pancreatitis, early oral feeding within 24–48 hours as tolerated is preferred over prolonged NPO status; enteral nutrition is preferred when oral intake is not feasible in more severe disease."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Urgent ERCP is indicated for pancreatitis complicated by cholangitis and selected persistent biliary obstruction, not for every patient with pancreatitis."
+      }
+    }
   },
   {
     "id": "PANCE-0725",
@@ -206,25 +258,51 @@
       "D": "Stop acid suppression and discharge from surveillance"
     },
     "correctAnswer": "A",
-    "rationale": "For confirmed Barrett low-grade dysplasia, endoscopic eradication therapy is a recommended option; surveillance is an alternative in selected patients after discussion of risks and benefits.",
+    "rationale": "For Barrett esophagus with expert-confirmed low-grade dysplasia, the AGA suggests endoscopic eradication therapy over surveillance (conditional recommendation, low-certainty evidence). Patients who place greater value on avoiding procedural harms and less value on the uncertain cancer-mortality benefit may reasonably choose surveillance after shared decision-making. Visible lesions require endoscopic resection; flat dysplastic mucosa is commonly treated with ablation such as radiofrequency ablation.",
     "distractorRationales": {
       "A": "",
       "B": "Chest radiography does not detect or treat dysplastic Barrett mucosa.",
-      "C": "Esophagectomy is not routine first-line management for confirmed low-grade dysplasia.",
-      "D": "Stopping reflux management and surveillance would leave dysplasia unaddressed and is not appropriate."
+      "C": "Esophagectomy is not routine treatment for low-grade dysplasia; endoscopic eradication therapy or, after shared decision-making, surveillance are the guideline-supported options.",
+      "D": "Acid suppression and appropriate post-treatment surveillance remain important; stopping therapy and discharging the patient is not an appropriate response to confirmed dysplasia."
     },
-    "clinicalPearl": "Confirm low-grade dysplasia with expert pathology review before offering endoscopic eradication therapy.",
+    "clinicalPearl": "Confirm dysplasia with expert pathology review, then discuss endoscopic eradication therapy versus surveillance; the AGA recommendation for LGD is conditional, not absolute.",
     "references": [
       {
         "organization": "American Gastroenterological Association",
-        "title": "Barrett esophagus with dysplasia",
-        "url": "https://www.gastro.org/clinical-guidance/diagnosis-and-management-of-barretts-esophagus"
+        "publicationDate": "2024-06",
+        "title": "AGA Clinical Practice Guideline on Endoscopic Eradication Therapy of Barrett’s Esophagus and Related Neoplasia",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11345740/"
       }
     ],
     "pediatric": false,
     "surgical": true,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "Verified against current authoritative source(s); currentness and claim mapping checked 2026-12-31.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "American Gastroenterological Association",
+      "claimAssessment": "The AGA guideline was published June 2024 (Gastroenterology 166:1020–1055; DOI 10.1053/j.gastro.2024.03.019). It conditionally suggests EET over surveillance for confirmed LGD, with low certainty; surveillance remains reasonable for patients who prioritize avoiding known treatment harms over uncertain mortality benefit."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level evidence check completed",
+      "finding": "The keyed answer is supported when framed as an offer with shared decision-making, not as mandatory ablation for every patient.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "B": {
+        "status": "reviewed",
+        "finding": "Chest radiography does not detect or treat dysplastic Barrett mucosa."
+      },
+      "C": {
+        "status": "reviewed",
+        "finding": "Esophagectomy is not routine treatment for low-grade dysplasia; endoscopic eradication therapy or, after shared decision-making, surveillance are the guideline-supported options."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "Acid suppression and appropriate post-treatment surveillance remain important; stopping therapy and discharging the patient is not an appropriate response to confirmed dysplasia."
+      }
+    }
   },
   {
     "id": "PANCE-0726",
@@ -544,7 +622,7 @@
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 59-year-old reports aquagenic pruritus and headaches. Hemoglobin and hematocrit are elevated, erythropoietin is suppressed, and testing detects JAK2 V617F. Which diagnosis is most likely?",
+    "stem": "A 59-year-old man has persistent hemoglobin of 19.0 g/dL and hematocrit of 57%. Erythropoietin is suppressed, and testing detects JAK2 V617F. Which diagnosis is most likely?",
     "options": {
       "A": "Secondary erythrocytosis from chronic hypoxia",
       "B": "Essential thrombocythemia",
@@ -552,7 +630,7 @@
       "D": "Chronic myeloid leukemia"
     },
     "correctAnswer": "C",
-    "rationale": "JAK2 mutation with elevated red-cell mass and low erythropoietin strongly supports polycythemia vera, a myeloproliferative neoplasm.",
+    "rationale": "Persistent erythrocytosis above the male thresholds (hemoglobin >18.5 g/dL or hematocrit >55.5%), a JAK2 mutation, and subnormal erythropoietin strongly support polycythemia vera. Under WHO/ICC-aligned criteria, bone marrow biopsy may be omitted in patients with sustained absolute erythrocytosis at these higher thresholds when JAK2 mutation and low erythropoietin are present; otherwise marrow morphology is part of the diagnostic criteria.",
     "distractorRationales": {
       "A": "Hypoxia-driven erythrocytosis is usually associated with increased erythropoietin and does not explain JAK2 positivity.",
       "B": "Essential thrombocythemia is characterized primarily by sustained thrombocytosis rather than erythrocytosis.",
@@ -563,14 +641,52 @@
     "references": [
       {
         "organization": "National Comprehensive Cancer Network",
-        "title": "Polycythemia vera",
+        "publicationDate": "Current online guideline; accessed 2026-12-31 (version date not displayed in accessible page)",
+        "title": "NCCN Clinical Practice Guidelines in Oncology: Myeloproliferative Neoplasms — Polycythemia Vera",
         "url": "https://www.nccn.org/guidelines/guidelines-detail?category=1&id=1477"
+      },
+      {
+        "organization": "Alberta Health Services",
+        "publicationDate": "2025-09 (last revision)",
+        "title": "Polycythemia Vera — Clinical Practice Guideline",
+        "url": "https://www.albertahealthservices.ca/assets/info/hp/cancer/if-hp-cancer-guide-lyhe009-pv.pdf"
+      },
+      {
+        "organization": "International Consensus Classification",
+        "publicationDate": "2022",
+        "title": "International Consensus Classification of Myeloid Neoplasms and Acute Leukemias",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9479031/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "status": "NCCN online guideline listing checked 2026-12-31; accessible page did not expose a version date. Claim-level criteria cross-checked against the 2025 Alberta Health Services PV guideline and 2022 ICC criteria.",
+      "checkedOn": "2026-12-31",
+      "issuingOrganization": "NCCN; Alberta Health Services; International Consensus Classification",
+      "claimAssessment": "PV criteria include elevated hemoglobin/hematocrit, JAK2 mutation, and marrow panmyelosis, with subnormal EPO as a minor criterion. The 2025 Alberta guideline confirms JAK2 V617F plus subnormal EPO makes PV highly likely. Persistent male Hb >18.5 g/dL or Hct >55.5% permits marrow omission when JAK2 mutation and low EPO are present. Revised stem supplies those values."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level evidence check completed",
+      "finding": "The revised stem supplies persistent erythrocytosis above the marrow-omission threshold plus JAK2 V617F and suppressed EPO; PV is the defensible most likely diagnosis.",
+      "correctAnswerConfirmed": true
+    },
+    "distractorClaimVerification": {
+      "A": {
+        "status": "reviewed",
+        "finding": "Hypoxia-driven erythrocytosis is usually associated with increased erythropoietin and does not explain JAK2 positivity."
+      },
+      "B": {
+        "status": "reviewed",
+        "finding": "Essential thrombocythemia is characterized primarily by sustained thrombocytosis rather than erythrocytosis."
+      },
+      "D": {
+        "status": "reviewed",
+        "finding": "CML is associated with BCR::ABL1 and granulocytic leukocytosis, not this characteristic PV profile."
+      }
+    }
   },
   {
     "id": "PANCE-0732",
@@ -587,20 +703,26 @@
       "D": "Supplemental oxygen, incentive spirometry, analgesia, antibiotics, and transfusion when indicated"
     },
     "correctAnswer": "D",
-    "rationale": "New infiltrate with respiratory symptoms or fever in sickle cell disease is acute chest syndrome. Management includes oxygen, incentive spirometry, antibiotics, careful analgesia, and simple or exchange transfusion for severe disease.",
+    "rationale": "The new infiltrate with fever or respiratory symptoms establishes acute chest syndrome. Treat in hospital with oxygen for hypoxemia, incentive spirometry, appropriate analgesia, and antibiotics covering typical and atypical respiratory pathogens. Assess severity and hemoglobin trend to determine transfusion: ASH suggests simple or exchange transfusion for moderate ACS, and favors automated or manual red-cell exchange over simple transfusion for severe ACS; exchange should also be considered for rapid progression or failure to respond to simple transfusion.",
     "distractorRationales": {
       "A": "Iron does not treat acute chest syndrome and discharge is unsafe in a hypoxemic patient.",
       "B": "Undertreated pain promotes splinting and atelectasis; provide monitored, appropriate analgesia.",
       "C": "Anticoagulation alone does not address infection, pulmonary sickling, or hypoxemia.",
-      "D": ""
+      "D": "Anticoagulation alone does not treat acute chest syndrome. Assess for concurrent venous thromboembolism when clinically indicated, but core ACS treatment includes respiratory support, incentive spirometry, analgesia, antibiotics, and severity-guided transfusion."
     },
-    "clinicalPearl": "In sickle cell disease, new respiratory symptoms plus an infiltrate define acute chest syndrome and warrant prompt inpatient treatment.",
+    "clinicalPearl": "For ACS, stratify severity: simple or exchange transfusion may be used in moderate disease; red-cell exchange is preferred for severe or rapidly progressive disease when feasible.",
     "references": [
       {
         "organization": "National Heart, Lung, and Blood Institute",
         "publicationDate": "2014",
         "title": "Evidence-Based Management of Sickle Cell Disease: Expert Panel Report",
         "url": "https://www.nhlbi.nih.gov/sites/default/files/media/docs/Evd-Bsd_SickleCellDis_Rep2014.pdf"
+      },
+      {
+        "organization": "American Society of Hematology",
+        "publicationDate": "2020-01",
+        "title": "American Society of Hematology 2020 Guidelines for Sickle Cell Disease: Transfusion Support",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6988392/"
       }
     ],
     "pediatric": false,
@@ -608,28 +730,28 @@
     "authoringStatus": "draft",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
-      "status": "The cited NHLBI expert-panel report is dated 2014 and is an older source; its ACS recommendations remain published, but this audit did not establish that it is the latest comprehensive specialty guidance.",
+      "status": "Verified against current authoritative source(s); currentness and claim mapping checked 2026-12-31.",
       "checkedOn": "2026-12-31",
-      "issuingOrganization": "NHLBI",
-      "claimAssessment": "The report supports hospitalization, antibiotics, supplemental oxygen, monitoring, and transfusion in selected symptomatic patients. This item requires follow-up against newer ASH transfusion guidance and local protocols before source-currentness closure."
+      "issuingOrganization": "NHLBI; American Society of Hematology",
+      "claimAssessment": "The NHLBI 2014 expert report is older but remains a foundational source for ACS supportive management. ASH 2020 transfusion-support guideline provides newer severity-stratified recommendations: simple or exchange transfusion may be used for moderate ACS; exchange is suggested over simple transfusion for severe ACS and considered for rapid progression or failure of simple transfusion."
     },
     "answerAndRationaleVerification": {
-      "status": "targeted claim check; currentness follow-up required",
-      "finding": "Core acute chest syndrome management is supported by NHLBI; transfusion indications should be individualized and checked against newer ASH guidance.",
+      "status": "targeted source and claim-level evidence check completed",
+      "finding": "The keyed multimodal treatment bundle is supported. The vague phrase 'transfusion when indicated' is now tied to ASH's severity-based transfusion recommendations.",
       "correctAnswerConfirmed": true
     },
     "distractorClaimVerification": {
       "A": {
         "status": "reviewed",
-        "finding": "Iron does not treat acute chest syndrome and discharge is unsafe in a hypoxemic inpatient."
+        "finding": "Iron does not treat acute chest syndrome and discharge is unsafe in a hypoxemic patient."
       },
       "B": {
         "status": "reviewed",
-        "finding": "Appropriate analgesia is necessary; undertreated pain promotes splinting and atelectasis."
+        "finding": "Undertreated pain promotes splinting and atelectasis; provide monitored, appropriate analgesia."
       },
       "C": {
         "status": "reviewed",
-        "finding": "Anticoagulation alone does not address the syndrome's infectious/inflammatory and hypoxemic components."
+        "finding": "Anticoagulation alone does not address infection, pulmonary sickling, or hypoxemia."
       }
     }
   },
