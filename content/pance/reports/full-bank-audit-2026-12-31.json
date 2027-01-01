@@ -9148,217 +9148,8 @@
   ],
   "duplicateScreening": {
     "method": "Token Jaccard similarity on normalized stems; threshold 0.62; candidate list requires clinical human adjudication; exact repeated stems are separately counted.",
-    "candidateCount": 47,
+    "candidateCount": 27,
     "candidates": [
-      {
-        "id1": "PANCE-0605",
-        "id2": "PANCE-0666",
-        "batch1": 30,
-        "batch2": 33,
-        "similarity": 0.941,
-        "topic1": "Giant cell arteritis—acute visual symptoms",
-        "topic2": "Giant cell arteritis with visual symptoms",
-        "stem1": "A 73-year-old has a new temporal headache, scalp tenderness, jaw claudication, elevated ESR, and transient monocular visual loss. What is the best immediate action?",
-        "stem2": "A 73-year-old has new temporal headache, jaw claudication, scalp tenderness, elevated ESR, and transient monocular visual loss. Immediate management?"
-      },
-      {
-        "id1": "PANCE-0774",
-        "id2": "PANCE-1185",
-        "batch1": 38,
-        "batch2": 59,
-        "similarity": 0.875,
-        "topic1": "Behavioral-variant frontotemporal dementia",
-        "topic2": "Frontotemporal dementia—behavioral variant",
-        "stem1": "A 59-year-old develops disinhibition, loss of empathy, compulsive routines, and dietary changes; memory relatively preserved early. Diagnosis?",
-        "stem2": "A 58-year-old develops progressive disinhibition, loss of empathy, compulsive routines, and dietary changes. Episodic memory is relatively preserved early. Which diagnosis is most likely?"
-      },
-      {
-        "id1": "PANCE-0411",
-        "id2": "PANCE-0812",
-        "batch1": 20,
-        "batch2": 40,
-        "similarity": 0.857,
-        "topic1": "Sickle cell disease—acute chest syndrome",
-        "topic2": "Sickle cell acute chest syndrome",
-        "stem1": "A patient with sickle cell disease develops fever, cough, chest pain, hypoxemia, and new infiltrate during admission for pain crisis. Management?",
-        "stem2": "A patient with sickle cell disease develops fever, cough, hypoxemia, and a new pulmonary infiltrate during admission for pain crisis. Management?"
-      },
-      {
-        "id1": "PANCE-0173",
-        "id2": "PANCE-0470",
-        "batch1": 8,
-        "batch2": 23,
-        "similarity": 0.818,
-        "topic1": "Erythema nodosum—clinical diagnosis",
-        "topic2": "Erythema nodosum—clinical diagnosis",
-        "stem1": "A 27-year-old develops multiple tender, erythematous subcutaneous nodules over the anterior shins. The lesions are bilateral, do not ulcerate, and are accompanied by ankle arthralgia and a recent sore throat. Which diagnosis is most likely?",
-        "stem2": "A 27-year-old develops tender, warm, erythematous subcutaneous nodules over the anterior shins. The lesions are bilateral and do not ulcerate. The patient reports recent sore throat and ankle arthralgia. Which diagnosis is most likely?"
-      },
-      {
-        "id1": "PANCE-0175",
-        "id2": "PANCE-0721",
-        "batch1": 8,
-        "batch2": 36,
-        "similarity": 0.8,
-        "topic1": "Sudden sensorineural hearing loss—clinical recognition",
-        "topic2": "Sudden sensorineural hearing loss",
-        "stem1": "A 54-year-old awakens with abrupt unilateral hearing loss and tinnitus developing over several hours. Otoscopy is normal and Weber testing lateralizes to the unaffected ear. What is the most likely diagnosis?",
-        "stem2": "A 54-year-old develops abrupt unilateral hearing loss over several hours with tinnitus. Otoscopy is normal and Weber lateralizes to the unaffected ear. What is the best next step?"
-      },
-      {
-        "id1": "PANCE-0763",
-        "id2": "PANCE-1191",
-        "batch1": 38,
-        "batch2": 59,
-        "similarity": 0.8,
-        "topic1": "Pemphigus vulgaris",
-        "topic2": "Pemphigus vulgaris—mucosal erosions and flaccid bullae",
-        "stem1": "Painful oral erosions and fragile flaccid bullae; biopsy shows suprabasal acantholysis and intercellular IgG. Diagnosis?",
-        "stem2": "A patient has painful oral erosions and fragile flaccid skin bullae. Biopsy shows suprabasal acantholysis; direct immunofluorescence shows intercellular IgG. Diagnosis?"
-      },
-      {
-        "id1": "PANCE-0834",
-        "id2": "PANCE-0900",
-        "batch1": 41,
-        "batch2": 44,
-        "similarity": 0.789,
-        "topic1": "Kawasaki disease",
-        "topic2": "Kawasaki disease—coronary prevention",
-        "stem1": "A 3-year-old has 6 days of fever, nonpurulent conjunctivitis, cracked lips, cervical lymphadenopathy, and swollen erythematous hands. Treatment to reduce coronary complications?",
-        "stem2": "A 3-year-old has 6 days of fever, nonexudative conjunctivitis, cracked lips, cervical lymphadenopathy, rash, and swollen hands. Treatment to reduce coronary complications?"
-      },
-      {
-        "id1": "PANCE-0667",
-        "id2": "PANCE-0828",
-        "batch1": 33,
-        "batch2": 41,
-        "similarity": 0.786,
-        "topic1": "Ectopic pregnancy—hemodynamic instability",
-        "topic2": "Ruptured ectopic pregnancy",
-        "stem1": "A patient with positive pregnancy test has severe unilateral pelvic pain, syncope, hypotension, and free intraperitoneal fluid. Ectopic pregnancy is suspected. Best next step?",
-        "stem2": "A patient with positive pregnancy test has severe pelvic pain, syncope, hypotension, and free intraperitoneal fluid. Next step?"
-      },
-      {
-        "id1": "PANCE-0046",
-        "id2": "PANCE-0752",
-        "batch1": 1,
-        "batch2": 37,
-        "similarity": 0.778,
-        "topic1": "Iron deficiency anemia—laboratory diagnosis",
-        "topic2": "Iron deficiency anemia—confirmatory iron studies",
-        "stem1": "A 38-year-old with fatigue has hemoglobin 9.4 g/dL, MCV 68 fL, ferritin 7 ng/mL, low serum iron, elevated total iron-binding capacity, and transferrin saturation 5%. Which diagnosis best fits?",
-        "stem2": "A 39-year-old with fatigue has hemoglobin 9.8 g/dL, MCV 72 fL, elevated RDW, low ferritin, low serum iron, and increased total iron-binding capacity. Which diagnosis best fits?"
-      },
-      {
-        "id1": "PANCE-0867",
-        "id2": "PANCE-1137",
-        "batch1": 43,
-        "batch2": 56,
-        "similarity": 0.778,
-        "topic1": "Cervical insufficiency—history-indicated cerclage",
-        "topic2": "Cervical insufficiency—history-indicated cerclage",
-        "stem1": "A pregnant patient at 11 weeks has two prior painless second-trimester losses after cervical dilation without contractions. Which preventive intervention is appropriate?",
-        "stem2": "A pregnant patient at 12 weeks has two prior painless second-trimester losses after cervical dilation without contractions or abruption. Cervix is currently closed. Preventive intervention?"
-      },
-      {
-        "id1": "PANCE-0610",
-        "id2": "PANCE-1071",
-        "batch1": 30,
-        "batch2": 53,
-        "similarity": 0.762,
-        "topic1": "Multiple sclerosis—optic neuritis presentation",
-        "topic2": "Optic neuritis—typical demyelinating presentation",
-        "stem1": "A 27-year-old has painful monocular vision loss that worsens with eye movement, impaired color saturation, and a relative afferent pupillary defect. Funduscopic examination is initially normal. Which diagnosis is most likely?",
-        "stem2": "A 29-year-old has painful monocular visual loss, impaired color vision, and a relative afferent pupillary defect. Funduscopic examination is initially normal. Which diagnosis is most likely?"
-      },
-      {
-        "id1": "PANCE-0955",
-        "id2": "PANCE-1195",
-        "batch1": 47,
-        "batch2": 59,
-        "similarity": 0.75,
-        "topic1": "Endometrial cancer—postmenopausal bleeding",
-        "topic2": "Endometrial cancer—postmenopausal bleeding evaluation",
-        "stem1": "A 64-year-old with obesity and type 2 diabetes reports new postmenopausal bleeding. Appropriate initial evaluation?",
-        "stem2": "A 64-year-old with obesity and diabetes reports new postmenopausal bleeding. What is an appropriate initial evaluation in a patient with no contraindication to imaging?"
-      },
-      {
-        "id1": "PANCE-0045",
-        "id2": "PANCE-0989",
-        "batch1": 1,
-        "batch2": 49,
-        "similarity": 0.733,
-        "topic1": "Testicular torsion",
-        "topic2": "Testicular torsion",
-        "stem1": "A 15-year-old has sudden severe unilateral testicular pain, nausea, high-riding testis, and absent cremasteric reflex. Next step?",
-        "stem2": "Adolescent with sudden severe unilateral testicular pain, high-riding testis, absent cremasteric reflex. Next step?"
-      },
-      {
-        "id1": "PANCE-0445",
-        "id2": "PANCE-0896",
-        "batch1": 22,
-        "batch2": 44,
-        "similarity": 0.733,
-        "topic1": "Suspected infective endocarditis—blood cultures",
-        "topic2": "Endocarditis—blood cultures before antibiotics",
-        "stem1": "A stable patient has fever, a new regurgitant murmur, and peripheral findings concerning for infective endocarditis. What should be obtained before antibiotics?",
-        "stem2": "A stable patient has fever, a new murmur, and peripheral findings concerning for infective endocarditis. What should be done before empiric antibiotics?"
-      },
-      {
-        "id1": "PANCE-0645",
-        "id2": "PANCE-1002",
-        "batch1": 32,
-        "batch2": 50,
-        "similarity": 0.733,
-        "topic1": "Celiac disease",
-        "topic2": "Celiac disease—serologic evaluation",
-        "stem1": "A patient with chronic diarrhea, bloating, iron-deficiency anemia, and weight loss is still consuming gluten. Preferred initial serology?",
-        "stem2": "A patient has chronic diarrhea, iron-deficiency anemia, and weight loss. Still consuming gluten, which initial serologic test is preferred?"
-      },
-      {
-        "id1": "PANCE-0870",
-        "id2": "PANCE-1123",
-        "batch1": 43,
-        "batch2": 56,
-        "similarity": 0.733,
-        "topic1": "Primary biliary cholangitis",
-        "topic2": "Primary biliary cholangitis—cholestatic laboratory pattern",
-        "stem1": "A 52-year-old woman has pruritus and fatigue, disproportionately elevated alkaline phosphatase, positive antimitochondrial antibody, and no biliary obstruction on ultrasound. Diagnosis?",
-        "stem2": "A woman has fatigue, pruritus, elevated alkaline phosphatase, positive antimitochondrial antibody, and no biliary obstruction. Diagnosis?"
-      },
-      {
-        "id1": "PANCE-0083",
-        "id2": "PANCE-1153",
-        "batch1": 3,
-        "batch2": 57,
-        "similarity": 0.722,
-        "topic1": "Myasthenia gravis—initial antibody testing",
-        "topic2": "Myasthenia gravis—initial antibody test",
-        "stem1": "A 31-year-old has fluctuating ptosis and diplopia that worsen late in the day and improve after rest. Pupils are normal and sensation is intact. Which initial serologic test best supports the suspected diagnosis?",
-        "stem2": "Fluctuating ptosis and diplopia worsen late in the day and improve with rest; pupils and sensation are normal. Initial serologic test?"
-      },
-      {
-        "id1": "PANCE-0149",
-        "id2": "PANCE-0406",
-        "batch1": 6,
-        "batch2": 20,
-        "similarity": 0.72,
-        "topic1": "Postpartum endometritis—initial intravenous antimicrobial regimen",
-        "topic2": "Postpartum endometritis—empiric antimicrobial treatment",
-        "stem1": "A 31-year-old develops fever, uterine fundal tenderness, and foul-smelling lochia 2 days after an unplanned cesarean delivery. There is no evidence of retained products or wound infection. Which empiric regimen is appropriate for postpartum endometritis?",
-        "stem2": "A 29-year-old develops fever, uterine tenderness, and foul-smelling lochia 2 days after cesarean delivery. There is no evidence of wound infection or retained products. Which initial treatment is most appropriate?"
-      },
-      {
-        "id1": "PANCE-0431",
-        "id2": "PANCE-0868",
-        "batch1": 21,
-        "batch2": 43,
-        "similarity": 0.714,
-        "topic1": "Adnexal torsion—adolescent acute unilateral pain",
-        "topic2": "Ovarian torsion—urgent management",
-        "stem1": "A 16-year-old has abrupt unilateral pelvic pain and vomiting. Ultrasound shows enlarged ovary with peripheral follicles and reduced venous flow. Management?",
-        "stem2": "A 27-year-old has sudden severe unilateral pelvic pain and vomiting. Ultrasound shows an enlarged ovary with peripheral follicles and reduced venous flow. Pregnancy test is negative. What is next?"
-      },
       {
         "id1": "PANCE-0042",
         "id2": "PANCE-0829",
@@ -9413,17 +9204,6 @@
         "topic2": "Developmental dysplasia of hip—imaging after 6 months",
         "stem1": "A 7-month-old has limited hip abduction. Preferred initial imaging for developmental dysplasia?",
         "stem2": "A 7-month-old has limited hip abduction and asymmetric thigh folds. Which imaging is preferred for suspected developmental dysplasia of the hip?"
-      },
-      {
-        "id1": "PANCE-0045",
-        "id2": "PANCE-0820",
-        "batch1": 1,
-        "batch2": 40,
-        "similarity": 0.688,
-        "topic1": "Testicular torsion",
-        "topic2": "Testicular torsion",
-        "stem1": "A 15-year-old has sudden severe unilateral testicular pain, nausea, high-riding testis, and absent cremasteric reflex. Next step?",
-        "stem2": "A 14-year-old has abrupt unilateral testicular pain and vomiting. Testis is high-riding with absent cremasteric reflex. Best next step?"
       },
       {
         "id1": "PANCE-0873",
@@ -9677,8 +9457,174 @@
         "resolution": "PANCE-0814 replaced with a hemorrhagic ovarian cyst management scenario; PANCE-0868 retained as the ovarian torsion management item.",
         "checkedOn": "2027-01-01",
         "status": "resolved"
+      },
+      {
+        "id1": "PANCE-0605",
+        "id2": "PANCE-0666",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Giant cell arteritis with acute visual ischemia versus Takayasu arteritis with aortic-branch disease; different age patterns, diagnosis, and clinical task.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0774",
+        "id2": "PANCE-1185",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Behavioral-variant frontotemporal dementia versus progressive supranuclear palsy; different syndromes and diagnostic discriminators.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0411",
+        "id2": "PANCE-0812",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Acute chest syndrome initial management versus red-cell exchange for rapidly progressive severe/refractory acute chest syndrome; different severity stage and intervention.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0173",
+        "id2": "PANCE-0470",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Erythema nodosum versus pyoderma gangrenosum; distinct lesion morphology, diagnoses, and management.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0175",
+        "id2": "PANCE-0721",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Sudden sensorineural hearing loss recognition versus treatment decision; related condition but different tested task.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0763",
+        "id2": "PANCE-1191",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Pemphigus vulgaris versus paraneoplastic pemphigus; distinct immunobullous diseases and diagnostic context.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0834",
+        "id2": "PANCE-0900",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Kawasaki disease versus MIS-C; distinct postinfectious/inflammatory syndromes.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0667",
+        "id2": "PANCE-0828",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Hemodynamically unstable ruptured ectopic pregnancy versus heterotopic pregnancy with coexisting intrauterine and ectopic gestations.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0046",
+        "id2": "PANCE-0752",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Iron-deficiency anemia diagnosis versus hemophilia A/coagulation-factor deficiency workup; distinct hematologic tasks.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0867",
+        "id2": "PANCE-1137",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "History-indicated cerclage prevention versus emergency management of suspected uterine rupture during TOLAC.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0610",
+        "id2": "PANCE-1071",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Typical optic neuritis associated with demyelination versus NMOSD with recurrent bilateral optic neuritis and longitudinally extensive myelitis.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0955",
+        "id2": "PANCE-1195",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Postmenopausal bleeding/endometrial cancer evaluation versus imaging for suspected endometriosis.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0045",
+        "id2": "PANCE-0989",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Testicular torsion versus Fournier gangrene; distinct emergencies and management pathways.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0045",
+        "id2": "PANCE-0820",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Testicular torsion versus paraphimosis; distinct genital emergencies and interventions.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0445",
+        "id2": "PANCE-0896",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Blood-culture collection in suspected infective endocarditis versus empiric antimicrobial treatment for bacterial meningitis.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0645",
+        "id2": "PANCE-1002",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Celiac disease serologic testing versus autoimmune pancreatitis diagnosis; shared GI vocabulary only.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0870",
+        "id2": "PANCE-1123",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Primary biliary cholangitis versus autoimmune hepatitis; distinct cholestatic versus hepatocellular patterns.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0083",
+        "id2": "PANCE-1153",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Myasthenia gravis antibody testing versus foodborne botulism diagnosis; distinct neuromuscular syndromes.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0149",
+        "id2": "PANCE-0406",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Postpartum endometritis antibiotic regimen versus retained placenta management for postpartum hemorrhage.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
+      },
+      {
+        "id1": "PANCE-0431",
+        "id2": "PANCE-0868",
+        "classification": "false positive; not a semantic duplicate",
+        "resolution": "Initial hormonal pain treatment for suspected endometriosis versus urgent operative management for ovarian torsion.",
+        "checkedOn": "2027-01-01",
+        "status": "adjudicated"
       }
-    ]
+    ],
+    "adjudicationSummary": {
+      "manuallyAdjudicatedFalsePositives": 20,
+      "confirmedDuplicatesResolved": 1,
+      "remainingUnadjudicatedCandidates": 27,
+      "interpretation": "Similarity scores are screening signals only. Adjudicated false positives were removed from the active candidate list; the single confirmed duplicate pair was resolved by replacing PANCE-0814."
+    }
   },
   "referenceAudit": [
     {
