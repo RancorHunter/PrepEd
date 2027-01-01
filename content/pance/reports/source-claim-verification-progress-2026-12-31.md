@@ -720,3 +720,16 @@ These counts do not establish that every dated source is current. All undated an
 - Batch QA records 20 questions, 20 evidence-verified items, 60 distractor rationales, unique sequential IDs, four options per item, and answer distribution A5/B5/C5/D5. Clinical review remains not independently performed.
 
 **Outstanding:** continue the bank-wide semantic duplicate review and source-by-source adjudication. The inventory still records 520/1,200 question-level targeted audits; this batch review does not change that historical count unless all prior batch records are reconciled. Independent clinician review remains outstanding.
+
+
+## Batch 020 — PANCE-0401–PANCE-0420 continuation audit (2027-01-01)
+
+- Compared all 20 questions against the full 1,200-question inventory using lexical similarity triage followed by manual tested-decision adjudication.
+- Replaced nine repeated tested decisions: IV thrombolysis eligibility (0401), HFrEF four-class therapy (0404), acute cholecystitis inpatient treatment (0408), warm AIHA DAT confirmation (0409), simple febrile seizure evaluation (0412), initial RA DMARD treatment (0414), tension pneumothorax decompression (0416), gestational diabetes screening window (0418), and AF stroke-prevention anticoagulation (0420).
+- Replacement topics now cover factor Xa inhibitor-associated ICH reversal, primary-prevention ICD eligibility, same-admission cholecystectomy for mild biliary pancreatitis, acquired hemophilia A diagnostics, infantile epileptic spasms, CPP crystal arthritis diagnosis, first-line IM epinephrine for anaphylaxis, postpartum OGTT after GDM, and pre-excited AF medication safety.
+- Corrected PANCE-0406's erroneous empty distractor-rationale entry and draft authoring status; updated its source to WHO 2025 postpartum hemorrhage guidance. Updated PANCE-0413 to the 2026 ACR osteoarthritis guideline.
+- Removed misleading option-letter prefixes from distractor explanations throughout the batch. Final structure has 20 sequential unique IDs, four options per question, 60 nonempty distractor explanations, no correct-answer key in the distractor map, and balanced answer distribution A5/B5/C5/D5.
+- Critical currentness correction: Andexxa was withdrawn from US commercial sale on December 22, 2025; FDA subsequently revoked its biologics license effective December 23, 2025. The replacement ICH item therefore does not present andexanet as an available US reversal option; it tests 4-factor PCC or activated PCC as options that may be considered for factor Xa inhibitor-associated ICH.
+- Updated the question inventory and recorded 540/1,200 question-level targeted audits (660 without a recorded targeted audit). This is not complete source-by-source verification of all reference records. Independent clinician review remains outstanding.
+- No merge, deployment, or CI validation is claimed.
+
