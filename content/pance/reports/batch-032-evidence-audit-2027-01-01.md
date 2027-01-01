@@ -61,8 +61,17 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 - Exactly 20 questions, IDs PANCE-0641–PANCE-0660, unique and sequential.
 - Four answer choices and one valid keyed answer per question.
-- Three individualized non-keyed distractor explanations per question; canonical keyed-answer placeholder retained.
+- Exactly three individualized, nonempty non-keyed distractor explanations per question; keyed-answer placeholders removed during final reconciliation.
 - All 20 questions have identifiable HTTPS references.
 - Answer-key distribution remains A5/B5/C5/D5.
-- Structural and targeted source/claim checks completed; semantic duplicate adjudication is tracked separately.
+- Structural and targeted source/claim/distractor checks completed; semantic duplicate adjudication is tracked separately.
 - No independent clinician review is claimed.
+
+
+## Final reconciliation — 2027-01-01
+
+- Removed all keyed-answer placeholder entries from the 20 `distractorRationales` maps. Each question now has exactly three nonempty explanations, each mapped only to an incorrect option.
+- Corrected **PANCE-0654**: the stem now includes the ADAMTS13 activity of 48% that the rationale previously referenced. Added the ISTH TTP diagnostic guideline; severe ADAMTS13 deficiency (<10%) is the hallmark of TTP, while HUS/aHUS requires assessment for secondary causes. The results do not independently prove aHUS.
+- Refined **PANCE-0655** to describe DIC as dynamic and require serial, context-dependent interpretation under the 2025 ISTH framework.
+- Set all 20 authoring statuses to `evidence_based_verified` to match the completed targeted review; clinical review remains `not_independently_reviewed`.
+- Final validation: 20/20 unique sequential IDs; four options and valid key per item; exactly three non-keyed distractor explanations; A5/B5/C5/D5; substantive rationale, pearl, and HTTPS references present for all 20.
