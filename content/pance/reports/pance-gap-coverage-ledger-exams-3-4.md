@@ -812,4 +812,4 @@ Batches 058–059 complete the 1,200-question draft inventory. These batches del
 
 Fifty repeated clinical decisions identified in the full-bank high-similarity candidate screen were replaced with distinct objectives while preserving question IDs and balanced batch answer keys. The complete replacement register and rationale are in `content/pance/reports/semantic-duplicate-adjudication-2026-12-31.md`.
 
-**Outstanding:** source-by-source currentness and claim verification across the full bank; independent review by a qualified human clinician. The question bank remains draft and is not release-approved.
+**Outstanding:** source-by-source currentness and claim verification across the full bank (baseline: 500 reference records across 408 unique URLs); independent review by a qualified human clinician. The question bank remains draft and is not release-approved.
