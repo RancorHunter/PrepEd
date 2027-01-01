@@ -762,3 +762,14 @@ These counts do not establish that every dated source is current. All undated an
 - PANCE-1158: retained expectant management only for carefully selected stable patients with low, declining hCG, no concerning symptoms, and reliable follow-up; serial hCG continues until resolution because rupture remains possible.
 - Removed empty keyed-answer placeholders in all 40 questions across Batches 050 and 057. Each distractor map now has exactly three nonempty explanations mapped to incorrect options.
 - Both batches now record 20/20 source-currentness and claim-level checks closed. Publication age remains disclosed; reaffirmation is not treated as new evidence. Independent clinician review and full-bank source adjudication remain outstanding.
+
+
+## Older guideline reconciliation — Batches 056 and 058 (2027-01-01)
+
+- PANCE-1136: checked the AAP index and current guideline page; the 2013 AOM CPG remains the latest identified AAP clinical practice guideline. Observation remains supported for selected nonsevere AOM in children ≥24 months with analgesia and reliable 48–72-hour follow-up. Age remains disclosed.
+- PANCE-1137: confirmed ACOG Practice Bulletin No. 205 (2019) reaffirmed in 2024; emergency operative delivery for suspected rupture with fetal compromise remains the appropriate action.
+- PANCE-1167: critical currentness update. The AUA published a new 2026 Medical Management of Kidney Stones guideline, replacing the 2014 guideline. Updated the item to Part I, which addresses metabolic evaluation and 24-hour urine testing.
+- PANCE-1171: the 2016 ATS/JRS LAM guideline remains the latest formal CPG identified; age remains disclosed.
+- PANCE-1177: confirmed ACOG Committee Opinion No. 713 (2017 interim update) reaffirmed 2020. SMFM Consult #58 reaffirmed 2025 addresses late-preterm corticosteroids and does not replace the 29-week recommendation. Age remains disclosed.
+- Removed empty keyed-answer placeholders from all 40 questions across Batches 056 and 058; each map now contains exactly three nonempty explanations mapped to incorrect options. QA and evidence reports reconciled.
+- These source-status checks do not imply that older evidence has been newly reviewed. Independent clinician review and full-bank source adjudication remain outstanding.
