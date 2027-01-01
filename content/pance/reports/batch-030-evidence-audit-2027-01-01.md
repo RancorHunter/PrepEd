@@ -37,6 +37,10 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 ## Corrections made
 
+- **PANCE-0607:** Expanded the answer and rationale to include tranexamic acid and IV fluids as components of the WHO 2025 first-response postpartum hemorrhage bundle, alongside uterine massage and IV oxytocin.
+- **PANCE-0614:** Clarified that the clinical pattern favors IgA nephropathy but is not definitive; KDIGO 2025 states diagnosis requires kidney biopsy and advises considering biopsy in adults with possible IgAN and proteinuria ≥0.5 g/day.
+- Removed empty distractor-rationale properties for keyed answers from all 20 questions. Each item now contains exactly three distractor mappings, with no keyed-answer entry.
+
 - Rewrote all 60 distractor explanations to match the actual non-keyed options. The prior mapping contained materially mismatched explanations in all 20 questions.
 - Updated all 20 reference lists, replacing generic placeholders with named sources, working HTTPS URLs, and publication/currentness metadata where available.
 - Strengthened PANCE-0605 to specify IV pulse glucocorticoids for suspected GCA with threatened vision.
