@@ -13,7 +13,7 @@
     "C": 5,
     "D": 5
   },
-  "pediatricCount": 4,
+  "pediatricCount": 5,
   "surgicalCount": 2,
   "structuralChecks": {
     "sequentialUniqueIds": true,
@@ -21,10 +21,11 @@
     "answerKeyAndRationaleAligned": true,
     "threeIndividualizedDistractorRationalesEach": true,
     "clinicalPearlsPresent": true,
-    "httpsReferencesPresent": true
+    "httpsReferencesPresent": true,
+    "sourceCurrentnessAndClaimLevelReview": true
   },
-  "evidenceStatus": "Source currency and item-level verification pending deferred full-bank audit.",
-  "clinicalReviewStatus": "Not independently clinician-reviewed.",
+  "evidenceStatus": "Targeted source-currentness and claim-level verification completed for 20 questions; PANCE-1049 formal ACOG source reaffirmation/replacement status remains open.",
+  "clinicalReviewStatus": "AI-assisted audit only; not independently clinician-reviewed.",
   "topics": [
     {
       "id": "PANCE-1041",
@@ -106,5 +107,30 @@
       "id": "PANCE-1060",
       "topic": "Opioid safety—naloxone co-prescribing"
     }
+  ],
+  "answerKeyCorrections": [
+    "PANCE-1046",
+    "PANCE-1047",
+    "PANCE-1052",
+    "PANCE-1053",
+    "PANCE-1054",
+    "PANCE-1055",
+    "PANCE-1056",
+    "PANCE-1058",
+    "PANCE-1059"
+  ],
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": false,
+    "questionsAudited": 20,
+    "fullyClosed": 19,
+    "openItems": [
+      "PANCE-1049: confirm current ACOG Practice Bulletin No. 193 reaffirmation/replacement status"
+    ],
+    "independentClinicalReview": "not performed"
+  },
+  "limitations": [
+    "PANCE-1049 ACOG bulletin formal currentness status remains open.",
+    "PANCE-1055 AAP EOS report is dated 2018; no replacement confirmed in this pass.",
+    "No independent clinician review."
   ]
 }
