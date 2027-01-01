@@ -352,3 +352,10 @@ These counts do not establish that every dated source is current. All undated an
 - Replaced PANCE-0814 with a distinct stable premenopausal hemorrhagic ovarian cyst management item, using ACR O-RADS US v2022 criteria and the ACR applicability clarification.
 - Preserved PANCE-0868 as the ovarian-torsion item. Updated Batch 040 QA, the full-bank candidate register, and the source inventory snapshot.
 - Batch 040 answer-key distribution remains A5/B5/C5/D5. No independent clinician review is claimed.
+
+
+## Full-bank semantic duplicate screening — manual adjudication update (2027-01-01)
+
+- Manually compared 20 additional high-similarity candidate pairs across full stems, keyed answers, and clinical tasks. All 20 were false positives caused by shared terminology or related-but-distinct clinical stages/tasks; they have been removed from the active candidate queue with reasons recorded in the full-bank audit.
+- One confirmed duplicate pair, PANCE-0814/PANCE-0868, was resolved by replacing PANCE-0814 with a hemorrhagic ovarian cyst question.
+- The active automated candidate queue is now 27 pairs. These remaining pairs still require manual adjudication; no full-bank duplicate-free claim is made.
