@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated through Batch 055; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 056; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -29918,7 +29918,7 @@
     },
     {
       "batch": 56,
-      "sha": "5aa75b1719f9af04924e59b00db0f1206ebc021b",
+      "sha": "d6f193b8f436afc29bbbbcfde71df72739939cf3",
       "questionCount": 20,
       "questions": [
         {
@@ -29932,12 +29932,28 @@
           "rationale": "Symptomatic severe aortic regurgitation with reduced LVEF indicates valve intervention; medication does not correct the structural lesion.",
           "refs": [
             {
-              "organization": "American College of Cardiology/American Heart Association",
+              "organization": "American College of Cardiology / American Heart Association",
               "publicationDate": "2020",
               "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
               "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2020.11.018"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "C": "Antibiotics are indicated for infective endocarditis, which is not established here; they do not treat chronic structural valve failure.",
+            "D": "Beta blockers may have selected roles in other cardiovascular conditions but are not definitive treatment for symptomatic severe aortic regurgitation with reduced LVEF.",
+            "B": "Aspirin does not correct severe symptomatic aortic regurgitation or prevent progressive LV dysfunction; delaying reassessment for two years risks worsening heart failure."
+          },
+          "clinicalPearl": "Symptoms or LV systolic dysfunction in severe aortic regurgitation warrant valve-team evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Symptomatic severe chronic aortic regurgitation is an indication for valve intervention; LV systolic dysfunction (LVEF ≤55% in the guideline) further supports surgery. LVEF 48% with exertional dyspnea meets criteria."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Symptomatic severe chronic aortic regurgitation is an indication for valve intervention; LV systolic dysfunction (LVEF ≤55% in the guideline) further supports surgery. LVEF 48% with exertional dyspnea meets criteria."
+          }
         },
         {
           "id": "PANCE-1122",
@@ -29955,7 +29971,23 @@
               "title": "ACG Clinical Guideline: Treatment of Helicobacter pylori Infection",
               "url": "https://gi.org/wp-content/uploads/2025/01/ACG-Hpylori-Guidelines-Highlights-2024-FINAL.pdf.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Serologic IgG may remain positive after eradication and cannot reliably distinguish active from past infection; one week is also too early.",
+            "B": "Routine endoscopy 48 hours after therapy is unnecessary for uncomplicated test-of-cure assessment; a properly timed urea breath or stool antigen test is preferred.",
+            "D": "Symptom resolution does not prove eradication; all treated patients should undergo a nonserologic test of cure."
+          },
+          "clinicalPearl": "Every treated patient should have a nonserologic test of cure, timed to avoid medication-related false negatives.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ACG recommends universal post-treatment test of cure using urea breath, stool antigen or biopsy-based testing at least 4 weeks after antibiotics/bismuth and after withholding PPI/PCAB for 2 weeks. Serology is not suitable for test of cure."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ACG recommends universal post-treatment test of cure using urea breath, stool antigen or biopsy-based testing at least 4 weeks after antibiotics/bismuth and after withholding PPI/PCAB for 2 weeks. Serology is not suitable for test of cure."
+          }
         },
         {
           "id": "PANCE-1123",
@@ -29969,11 +30001,28 @@
           "refs": [
             {
               "organization": "American Association for the Study of Liver Diseases",
-              "publicationDate": "2019",
+              "publicationDate": "2019; current AASLD guideline page accessed 2027-01-01",
               "title": "Diagnosis and Management of Autoimmune Hepatitis",
-              "url": "https://www.aasld.org/practice-guidelines/autoimmune-hepatitis"
+              "url": "https://www.aasld.org/practice-guidelines/management-autoimmune-hepatitis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Primary biliary cholangitis is usually a cholestatic pattern with disproportionately elevated alkaline phosphatase and antimitochondrial antibody.",
+            "C": "Extrahepatic obstruction generally produces cholestatic laboratory abnormalities and ductal dilation rather than an autoimmune hepatocellular pattern.",
+            "D": "Alcohol-associated hepatitis requires a compatible alcohol history and usually has a different clinical and biochemical pattern; positive ANA/SMA with high IgG supports autoimmune hepatitis."
+          },
+          "clinicalPearl": "Consider autoimmune hepatitis with hepatocellular injury, elevated IgG, and ANA or smooth-muscle antibodies; confirm with biopsy when appropriate.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "AASLD states AIH has no single signature diagnostic feature; diagnosis uses a constellation including hepatocellular inflammation, elevated IgG, autoantibodies and histology after excluding competing causes. The 2019 guideline remains the posted AASLD practice guideline."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AASLD states AIH has no single signature diagnostic feature; diagnosis uses a constellation including hepatocellular inflammation, elevated IgG, autoantibodies and histology after excluding competing causes. The 2019 guideline remains the posted AASLD practice guideline."
+          }
         },
         {
           "id": "PANCE-1124",
@@ -29986,12 +30035,28 @@
           "rationale": "Acute liver failure with encephalopathy and coagulopathy requires urgent specialist care. Give NAC promptly when acetaminophen toxicity is possible and involve a transplant center.",
           "refs": [
             {
-              "organization": "AASLD",
+              "organization": "American Association for the Study of Liver Diseases",
               "publicationDate": "2024",
               "title": "Defining and Managing Acute Liver Failure",
               "url": "https://www.aasld.org/liver-fellow-network/core-series/back-basics/defining-and-managing-acute-liver-failure"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Acute liver failure with encephalopathy and coagulopathy is a life-threatening emergency; outpatient repeat testing risks rapid deterioration and misses transplant evaluation.",
+            "B": "Corticosteroids are not empiric treatment for undifferentiated acute liver failure or suspected acetaminophen toxicity; identify and treat the cause while arranging specialist care.",
+            "C": "Vitamin K may be given when deficiency is suspected, but it does not reverse hepatic synthetic failure or replace NAC and urgent transplant-center evaluation."
+          },
+          "clinicalPearl": "Do not delay NAC or transplant-center consultation in suspected acute liver failure.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Acute liver failure with encephalopathy and INR elevation requires urgent specialist/transplant-center care. IV N-acetylcysteine should be started promptly when acetaminophen exposure is possible; do not delay referral."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Acute liver failure with encephalopathy and INR elevation requires urgent specialist/transplant-center care. IV N-acetylcysteine should be started promptly when acetaminophen exposure is possible; do not delay referral."
+          }
         },
         {
           "id": "PANCE-1125",
@@ -30006,10 +30071,26 @@
             {
               "organization": "American Thyroid Association",
               "publicationDate": "2025",
-              "title": "2025 American Thyroid Association Management Guidelines for Adult Patients With Differentiated Thyroid Cancer",
+              "title": "2025 ATA Management Guidelines for Adult Patients With Differentiated Thyroid Cancer",
               "url": "https://journals.sagepub.com/doi/10.1177/10507256251363120"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Medullary thyroid carcinoma arises from parafollicular C cells and is associated with calcitonin and amyloid; it does not show the classic papillary nuclear grooves and inclusions.",
+            "C": "Anaplastic carcinoma is an aggressive undifferentiated tumor, usually presenting as a rapidly enlarging invasive neck mass rather than classic papillary cytology.",
+            "D": "Follicular carcinoma is distinguished by capsular or vascular invasion on histology; it does not typically show papillary-type nuclear grooves and inclusions."
+          },
+          "clinicalPearl": "Papillary thyroid carcinoma commonly spreads to cervical nodes and has characteristic cytologic nuclear features.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Papillary thyroid carcinoma has characteristic nuclear grooves and intranuclear inclusions and commonly spreads through cervical lymphatics. The 2025 ATA guideline is the current adult differentiated thyroid cancer guideline."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Papillary thyroid carcinoma has characteristic nuclear grooves and intranuclear inclusions and commonly spreads through cervical lymphatics. The 2025 ATA guideline is the current adult differentiated thyroid cancer guideline."
+          }
         },
         {
           "id": "PANCE-1126",
@@ -30027,7 +30108,24 @@
               "title": "Consensus on Acromegaly Therapeutic Outcomes: An Update",
               "url": "https://www.nature.com/articles/s41574-025-01148-2"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Observation is inappropriate when a pituitary macroadenoma is compressing the optic chiasm and causing visual field loss; delay risks permanent visual impairment.",
+            "C": "Radiotherapy has a delayed effect and is generally reserved for selected persistent or refractory disease when surgery and medical therapy are insufficient or unsuitable.",
+            "D": "Bilateral adrenalectomy does not treat a GH-secreting pituitary adenoma and would not relieve optic chiasm compression."
+          },
+          "clinicalPearl": "Acromegaly with a resectable pituitary adenoma and visual field compromise requires prompt pituitary-center and neurosurgical evaluation; surgery is usually the initial treatment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Transsphenoidal surgery is generally first-line for a resectable GH-secreting pituitary adenoma, particularly with optic chiasm compression and visual field loss; medical therapy is used for persistent disease or when surgery is unsuitable."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Transsphenoidal surgery is generally first-line for a resectable GH-secreting pituitary adenoma, particularly with optic chiasm compression and visual field loss; medical therapy is used for persistent disease or when surgery is unsuitable."
+          }
         },
         {
           "id": "PANCE-1127",
@@ -30042,10 +30140,26 @@
             {
               "organization": "European Society of Endocrinology",
               "publicationDate": "2023",
-              "title": "Clinical Practice Guidelines on the Management of Adrenal Incidentalomas",
+              "title": "European Society of Endocrinology Clinical Practice Guidelines on the Management of Adrenal Incidentalomas",
               "url": "https://academic.oup.com/ejendo/article/189/1/G1/7198474"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Adrenal incidentalomas require assessment for clinically relevant hormone excess; omitting hormonal evaluation can miss cortisol autonomy or pheochromocytoma.",
+            "B": "Adrenal biopsy is not an initial step, may be nondiagnostic, and must not be considered before excluding pheochromocytoma; imaging and biochemical assessment guide management.",
+            "D": "Bilateral adrenalectomy is not indicated for a single indeterminate unilateral incidentaloma without evidence of bilateral disease or a specific surgical indication."
+          },
+          "clinicalPearl": "Assess both hormone secretion and imaging features when evaluating an adrenal incidentaloma.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ESE recommends a 1-mg overnight dexamethasone suppression test for cortisol autonomy; metanephrines when imaging is not typical of a benign adenoma; and aldosterone-renin ratio in patients with hypertension or unexplained hypokalemia. Biopsy is not an initial step and pheochromocytoma must be excluded before any biopsy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ESE recommends a 1-mg overnight dexamethasone suppression test for cortisol autonomy; metanephrines when imaging is not typical of a benign adenoma; and aldosterone-renin ratio in patients with hypertension or unexplained hypokalemia. Biopsy is not an initial step and pheochromocytoma must be excluded before any biopsy."
+          }
         },
         {
           "id": "PANCE-1128",
@@ -30063,7 +30177,23 @@
               "title": "Standards of Care in Diabetes—2026: Retinopathy, Neuropathy, and Foot Care",
               "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S261/163919/12-Retinopathy-Neuropathy-and-Foot-Care-Standards"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine ankle radiographs do not prevent neuropathic ulcers and do not assess loss of protective sensation or footwear-related pressure.",
+            "B": "Avoiding all weight-bearing is unnecessary and harmful for most patients; prevention relies on daily inspection, pressure reduction, and protective footwear.",
+            "C": "Prophylactic antibiotics do not prevent ulcers in the absence of infection and promote adverse effects and antimicrobial resistance."
+          },
+          "clinicalPearl": "Loss of protective sensation makes daily inspection and properly fitted footwear essential.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ADA recommends comprehensive foot evaluation, daily patient foot inspection, protective footwear and regular professional assessment for people with loss of protective sensation to prevent ulcers."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ADA recommends comprehensive foot evaluation, daily patient foot inspection, protective footwear and regular professional assessment for people with loss of protective sensation to prevent ulcers."
+          }
         },
         {
           "id": "PANCE-1129",
@@ -30077,11 +30207,27 @@
           "refs": [
             {
               "organization": "Centers for Disease Control and Prevention",
-              "publicationDate": "2021",
+              "publicationDate": "2021; current CDC STI guideline page accessed 2027-01-01",
               "title": "STI Treatment Guidelines: Latent Syphilis",
               "url": "https://www.cdc.gov/std/treatment-guidelines/latent-syphilis.htm"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A single benzathine penicillin dose is the regimen for early latent syphilis; infection of unknown duration requires three weekly doses.",
+            "C": "Azithromycin is not recommended because of resistance and treatment failures; penicillin G is the preferred regimen for latent syphilis.",
+            "D": "Latent syphilis remains transmissible in some contexts and can cause late complications; absence of symptoms does not remove the indication for treatment."
+          },
+          "clinicalPearl": "Do not classify latent syphilis as early without evidence of acquisition within the prior 12 months.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Latent syphilis of unknown duration is treated with benzathine penicillin G 2.4 million units IM weekly for 3 doses; a single dose is reserved for early latent infection."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Latent syphilis of unknown duration is treated with benzathine penicillin G 2.4 million units IM weekly for 3 doses; a single dose is reserved for early latent infection."
+          }
         },
         {
           "id": "PANCE-1130",
@@ -30094,12 +30240,28 @@
           "rationale": "HSV encephalitis is an emergency; start IV acyclovir immediately when suspected rather than waiting for PCR.",
           "refs": [
             {
-              "organization": "Infectious Diseases Society of America",
-              "publicationDate": "2008",
-              "title": "The Management of Encephalitis: Clinical Practice Guidelines",
-              "url": "https://www.idsociety.org/practice-guideline/encephalitis/"
+              "organization": "European Academy of Neurology / European Society of Clinical Microbiology and Infectious Diseases",
+              "publicationDate": "2026",
+              "title": "Diagnosis and Management of Infectious Encephalitis in Adults: EAN/ESCMID Guidelines",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13650609/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Delaying acyclovir until PCR returns risks preventable neurologic injury; begin empiric IV therapy when the clinical and imaging pattern suggests HSV encephalitis.",
+            "B": "Oral valacyclovir after discharge is inadequate for suspected encephalitis, which requires urgent inpatient IV antiviral treatment.",
+            "D": "Ceftriaxone alone does not treat HSV; empiric antibacterial coverage may also be needed for undifferentiated meningitis/encephalitis, but it cannot replace acyclovir."
+          },
+          "clinicalPearl": "Start IV acyclovir promptly for suspected HSV encephalitis while testing is pending.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2026 EAN/ESCMID guideline strongly recommends starting IV acyclovir as soon as possible (ideally within 6 hours) when encephalitis is suspected; HSV encephalitis should be treated while PCR is pending."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2026 EAN/ESCMID guideline strongly recommends starting IV acyclovir as soon as possible (ideally within 6 hours) when encephalitis is suspected; HSV encephalitis should be treated while PCR is pending."
+          }
         },
         {
           "id": "PANCE-1131",
@@ -30112,19 +30274,35 @@
           "rationale": "A disabling ischemic stroke within the treatment window with no hemorrhage or contraindication warrants rapid assessment for IV thrombolysis. BP is below the usual pretreatment threshold.",
           "refs": [
             {
-              "organization": "American Heart Association/American Stroke Association",
+              "organization": "American Heart Association / American Stroke Association",
               "publicationDate": "2026",
               "title": "Guideline for the Early Management of Patients With Acute Ischemic Stroke",
               "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "MRI is not required before IV thrombolysis when noncontrast CT excludes hemorrhage and the patient otherwise meets eligibility; waiting 24 hours forfeits the treatment window.",
+            "C": "Aspirin is not a substitute for reperfusion in an eligible disabling stroke and should not be used to justify discharge during acute stroke care.",
+            "D": "For IV thrombolysis, BP generally must be below 185/110 mm Hg before treatment; 168/92 already meets that threshold, and lowering to 120/80 would cause unnecessary delay."
+          },
+          "clinicalPearl": "For eligible disabling ischemic stroke, time to reperfusion matters; avoid unnecessary imaging delays.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2026 guideline supports prompt IV thrombolytic treatment in eligible patients with disabling acute ischemic stroke within the treatment window after hemorrhage is excluded. Pretreatment BP threshold is generally <185/110 mm Hg; 168/92 is within threshold."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2026 guideline supports prompt IV thrombolytic treatment in eligible patients with disabling acute ischemic stroke within the treatment window after hemorrhage is excluded. Pretreatment BP threshold is generally <185/110 mm Hg; 168/92 is within threshold."
+          }
         },
         {
           "id": "PANCE-1132",
           "domain": "Neurologic",
           "topic": "Migraine prevention—indication for preventive therapy",
           "task": "clinical_intervention",
-          "stem": "A patient has 8 migraine days monthly with work impairment and triptan use on 10 days monthly. Best management?",
+          "stem": "A patient has 8 migraine days monthly with work impairment and triptan use on 10 days monthly for 4 months. Best management?",
           "answer": "B",
           "answerText": "Start preventive migraine therapy and address medication-overuse risk",
           "rationale": "Frequent disabling migraine and frequent acute medication use support preventive therapy, selected according to comorbidities and contraindications.",
@@ -30135,7 +30313,23 @@
               "title": "Updated Guideline on Migraine Prevention Medications for Adults",
               "url": "https://americanheadachesociety.org/news/updated-guideline-on-migraine-prevention-medications-for-adults"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Increasing triptan use without limits risks medication-overuse headache; use on 10 days per month is already at the threshold associated with triptan overuse.",
+            "C": "Opioids are not first-line migraine rescue therapy because of poor migraine-specific outcomes, dependence risk, and medication-overuse headache.",
+            "D": "Routine neuroimaging is not required for a stable recurrent migraine pattern with a normal neurologic examination and no red flags; it should not delay indicated prevention."
+          },
+          "clinicalPearl": "Consider prevention when attacks are frequent or disabling, or acute medication use approaches overuse thresholds.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Frequent disabling migraine days and frequent acute medication use support preventive treatment. Triptan use on 10 days/month for more than 3 months reaches the medication-overuse threshold; added a 4-month duration to the stem."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Frequent disabling migraine days and frequent acute medication use support preventive treatment. Triptan use on 10 days/month for more than 3 months reaches the medication-overuse threshold; added a 4-month duration to the stem."
+          }
         },
         {
           "id": "PANCE-1133",
@@ -30148,12 +30342,28 @@
           "rationale": "Poststreptococcal glomerulonephritis typically causes transient low C3, which recovers over approximately 6–8 weeks.",
           "refs": [
             {
-              "organization": "National Library of Medicine",
+              "organization": "National Library of Medicine, NCBI Bookshelf",
               "publicationDate": "2024",
               "title": "Poststreptococcal Glomerulonephritis",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK538326/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Poststreptococcal GN characteristically lowers C3 through alternative complement pathway activation; normal C3 with elevated C4 is not the expected pattern.",
+            "B": "C3 is typically decreased, not persistently elevated; normalization over roughly 6–8 weeks is expected in uncomplicated disease.",
+            "D": "Anti-GBM disease is a distinct pulmonary-renal syndrome and does not explain the classic postinfectious timing and transient isolated C3 reduction."
+          },
+          "clinicalPearl": "Low C3 that normalizes within 6–8 weeks supports poststreptococcal glomerulonephritis; persistent low complement warrants reassessment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Poststreptococcal GN typically causes transient low C3 with normal or near-normal C4; C3 generally recovers over approximately 6–8 weeks. Persistent low complement warrants reassessment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Poststreptococcal GN typically causes transient low C3 with normal or near-normal C4; C3 generally recovers over approximately 6–8 weeks. Persistent low complement warrants reassessment."
+          }
         },
         {
           "id": "PANCE-1134",
@@ -30166,12 +30376,28 @@
           "rationale": "Nephrotic syndrome creates hypercoagulability through urinary loss of anticoagulant proteins, increased hepatic synthesis of procoagulant factors, and platelet activation.",
           "refs": [
             {
-              "organization": "KDIGO",
+              "organization": "Kidney Disease: Improving Global Outcomes",
               "publicationDate": "2021",
-              "title": "Clinical Practice Guideline for the Management of Glomerular Diseases",
+              "title": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases",
               "url": "https://kdigo.org/guidelines/gd/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "B": "Vitamin K is fat-soluble and is not the principal anticoagulant protein lost in nephrotic syndrome; urinary antithrombin loss contributes to hypercoagulability.",
+            "C": "Reduced hepatic fibrinogen synthesis would tend toward impaired clot formation, not the prothrombotic state associated with nephrotic protein loss.",
+            "D": "Increased platelet inhibition would reduce thrombosis risk; nephrotic syndrome instead promotes platelet activation and increased procoagulant factors."
+          },
+          "clinicalPearl": "Membranous nephropathy with severe proteinuria carries particularly high venous thromboembolism risk.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Nephrotic syndrome, especially membranous nephropathy, causes hypercoagulability through urinary loss of anticoagulant proteins such as antithrombin, increased hepatic procoagulant synthesis and platelet activation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Nephrotic syndrome, especially membranous nephropathy, causes hypercoagulability through urinary loss of anticoagulant proteins such as antithrombin, increased hepatic procoagulant synthesis and platelet activation."
+          }
         },
         {
           "id": "PANCE-1135",
@@ -30189,7 +30415,23 @@
               "title": "Pediatric Atopic Dermatitis Clinical Practice Guideline",
               "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis/pediatric-atopic-dermatitis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Systemic antibiotics are not indicated without evidence of bacterial infection; uncomplicated inflammatory eczema flares require topical anti-inflammatory treatment.",
+            "B": "Indefinite high-potency corticosteroid use on the face and flexures risks atrophy and systemic absorption; choose potency and duration for the site and child's age.",
+            "C": "Moisturizers support barrier repair and should continue during flares; stopping them worsens xerosis and barrier dysfunction."
+          },
+          "clinicalPearl": "Treat flares with site-appropriate topical anti-inflammatory therapy while maintaining daily emollient use.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "AAD recommends site- and age-appropriate topical corticosteroids for flares while continuing emollient/barrier care. Avoid prolonged high-potency steroids on face/flexures and antibiotics without infection."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAD recommends site- and age-appropriate topical corticosteroids for flares while continuing emollient/barrier care. Avoid prolonged high-potency steroids on face/flexures and antibiotics without infection."
+          }
         },
         {
           "id": "PANCE-1136",
@@ -30203,11 +30445,27 @@
           "refs": [
             {
               "organization": "American Academy of Pediatrics",
-              "publicationDate": "2013",
+              "publicationDate": "2013; guideline remains posted as current AAP AOM guideline page accessed 2027-01-01",
               "title": "The Diagnosis and Management of Acute Otitis Media",
-              "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912"
+              "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/The-Diagnosis-and-Management-of-Acute-Otitis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Tympanostomy tubes are not immediate treatment for a single mild uncomplicated episode; they are considered for selected recurrent AOM or persistent effusion.",
+            "B": "Fluoroquinolones are not routine first-line therapy for uncomplicated AOM and expose children to unnecessary broad-spectrum treatment.",
+            "C": "Observation requires analgesia and a reliable 48–72-hour reassessment/safety-net plan; withholding both leaves pain untreated and risks missed progression."
+          },
+          "clinicalPearl": "Observation is appropriate only for selected nonsevere cases when caregivers can ensure timely reassessment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older guideline/currentness qualification remains open",
+            "claimAssessment": "AAP permits observation for selected nonsevere AOM in children ≥24 months, with analgesia and a reliable 48–72-hour reassessment/safety-net plan. The guideline is older; its age is disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "AAP permits observation for selected nonsevere AOM in children ≥24 months, with analgesia and a reliable 48–72-hour reassessment/safety-net plan. The guideline is older; its age is disclosed."
+          }
         },
         {
           "id": "PANCE-1137",
@@ -30221,11 +30479,27 @@
           "refs": [
             {
               "organization": "American College of Obstetricians and Gynecologists",
-              "publicationDate": "2019",
-              "title": "Vaginal Birth After Cesarean Delivery",
+              "publicationDate": "2019; formal replacement status not confirmed in this pass",
+              "title": "Practice Bulletin: Vaginal Birth After Cesarean Delivery",
               "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2019/02/vaginal-birth-after-cesarean-delivery"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Oxytocin augmentation can worsen uterine stress and must not continue when rupture is suspected; immediate operative management is required.",
+            "C": "A strongly suspected uterine rupture is a clinical emergency; imaging must not delay laparotomy and delivery.",
+            "D": "Tocolysis does not repair a uterine defect, control hemorrhage, or address fetal compromise and would delay definitive care."
+          },
+          "clinicalPearl": "During TOLAC, sudden fetal bradycardia with pain or loss of station should prompt immediate action for uterine rupture.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older guideline/currentness qualification remains open",
+            "claimAssessment": "Suspected uterine rupture during TOLAC with fetal bradycardia, pain, bleeding or loss of station requires immediate laparotomy/emergency cesarean and maternal resuscitation; do not delay for imaging. Bulletin date and formal replacement status require monitoring."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "Suspected uterine rupture during TOLAC with fetal bradycardia, pain, bleeding or loss of station requires immediate laparotomy/emergency cesarean and maternal resuscitation; do not delay for imaging. Bulletin date and formal replacement status require monitoring."
+          }
         },
         {
           "id": "PANCE-1138",
@@ -30243,7 +30517,23 @@
               "title": "ACR Appropriateness Criteria: Urinary Tract Infection—Child",
               "url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=102"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CT urogram exposes an infant to unnecessary ionizing radiation and contrast; renal-bladder ultrasonography is the usual initial study after a first febrile UTI.",
+            "B": "Routine VCUG is not recommended after every first febrile UTI; reserve it for selected abnormal ultrasound findings or recurrent/atypical infections.",
+            "D": "Imaging is recommended after a first febrile UTI in this age group to identify structural abnormalities; omitting all imaging is not appropriate."
+          },
+          "clinicalPearl": "After a first febrile UTI in an infant, ultrasound is the usual initial imaging test; reserve VCUG for selected cases.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Renal and bladder ultrasound is generally appropriate after a first febrile UTI in an infant; VCUG is reserved for selected abnormal ultrasound findings, atypical course or recurrent febrile infections."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Renal and bladder ultrasound is generally appropriate after a first febrile UTI in an infant; VCUG is reserved for selected abnormal ultrasound findings, atypical course or recurrent febrile infections."
+          }
         },
         {
           "id": "PANCE-1139",
@@ -30261,7 +30551,23 @@
               "title": "Informed Consent",
               "url": "https://www.ama-assn.org/delivering-care/ethics/informed-consent"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Refusal alone does not establish incapacity; assess the patient's functional decision-making abilities for this specific decision.",
+            "B": "Family members do not automatically override an adult who has decision-making capacity; a surrogate is used when capacity is lacking and legal authority applies.",
+            "C": "A court order is not required to honor a capacitated adult's informed refusal; document the assessment and discussion."
+          },
+          "clinicalPearl": "Capacity is decision-specific and cannot be inferred from age, diagnosis, or an unpopular choice.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Capacity is decision-specific and assessed through understanding, appreciation, reasoning and communication of a choice. A capacitated adult may refuse recommended care; age or refusal alone does not establish incapacity."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Capacity is decision-specific and assessed through understanding, appreciation, reasoning and communication of a choice. A capacitated adult may refuse recommended care; age or refusal alone does not establish incapacity."
+          }
         },
         {
           "id": "PANCE-1140",
@@ -30275,13 +30581,40 @@
           "refs": [
             {
               "organization": "U.S. Preventive Services Task Force",
-              "publicationDate": "2019",
+              "publicationDate": "2019; current USPSTF recommendation page accessed 2027-01-01",
               "title": "Abdominal Aortic Aneurysm: Screening",
               "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/abdominal-aortic-aneurysm-screening"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Annual CT angiography is not a screening strategy for an asymptomatic eligible patient; ultrasound provides a one-time noninvasive screen without CT radiation or contrast.",
+            "B": "",
+            "C": "Abdominal radiography is insensitive and is not the recommended screening test for AAA.",
+            "D": "Quitting smoking does not erase the history-of-smoking criterion; men aged 65–75 who have ever smoked should receive one-time abdominal ultrasound screening."
+          },
+          "clinicalPearl": "Men aged 65–75 who have ever smoked should receive one-time ultrasound screening for AAA.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "USPSTF recommends one-time abdominal ultrasound screening for men aged 65–75 who have ever smoked, including former smokers. Quitting does not remove the history-of-smoking criterion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "USPSTF recommends one-time abdominal ultrasound screening for men aged 65–75 who have ever smoked, including former smokers. Quitting does not remove the history-of-smoking criterion."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit recorded for 20 questions; two older-source qualifications remain open",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 18,
+        "openSourceStatusIds": [
+          "PANCE-1136",
+          "PANCE-1137"
+        ],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 57,
@@ -31389,13 +31722,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1025,
+    "uniqueUrls": 1024,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 251,
-    "pre2020ReferenceRecords": 234,
-    "uniquePre2020Urls": 171,
-    "questionLevelAuditsRecorded": 440,
-    "answerRationaleDistractorAuditsRecorded": 440,
+    "pre2020ReferenceRecords": 233,
+    "uniquePre2020Urls": 169,
+    "questionLevelAuditsRecorded": 460,
+    "answerRationaleDistractorAuditsRecorded": 460,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31403,6 +31736,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 055. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 440 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 056. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 460 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
