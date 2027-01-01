@@ -217,3 +217,11 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Updated PANCE-0671 to the 2026 ACR JIA guideline summary; high-risk children with JIA-associated chronic anterior uveitis warrant ophthalmic screening every three months. Screening risk depends on subtype and clinical factors, not ANA positivity alone.
 - Updated PANCE-0674 to 2026 ACG/ASCRS diverticulitis guidance and specified the clinical criteria supporting outpatient non-antibiotic care.
 - Normalized all distractor maps to exactly three nonempty explanations mapped only to non-keyed options. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
+
+
+## Batch 034 final reconciliation — 2027-01-01
+
+- Reconciled PANCE-0681–PANCE-0700 after checking all keyed claims, rationales, pearls, references, and distractor explanations.
+- Strengthened PANCE-0681's amyloid diagnostic sequence: exclude AL using serum free light chains and serum/urine immunofixation; only then use bone-tracer SPECT for noninvasive ATTR diagnosis when no monoclonal protein is present. Abnormal monoclonal screening requires tissue typing. Added the ASH 2026 light-chain amyloidosis guideline.
+- Corrected the AGA CDI update publication metadata to year-only (2026), avoiding an unsupported month designation.
+- Removed keyed-answer placeholders from all distractor maps; each item has exactly three nonempty non-keyed rationales. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
