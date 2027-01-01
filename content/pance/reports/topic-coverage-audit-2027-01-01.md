@@ -272,3 +272,28 @@ Batch 053 (PANCE-1061–PANCE-1080) has been explicitly mapped to primary taxono
 This batch covers essential thrombocythemia-related acquired von Willebrand syndrome, myeloma-related cord compression, antiphospholipid syndrome, acute gout treatment in advanced CKD, placenta previa stabilization, pediatric inflammatory bowel and celiac evaluation, unstable SCFE, prosthetic joint infection sampling, neuromyelitis optica and Lambert-Eaton syndrome, occupational asthma, hypersensitivity pneumonitis, IgA nephropathy, drug-induced interstitial nephritis, retinal emergencies, babesiosis, and decision-making capacity during delirium. Recurring subjects remain included when the clinical task differs.
 
 Across Batches 053–062, **200 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,060 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
+
+
+## Addendum — Batch 052 mapping (2027-01-01)
+
+Batch 052 (PANCE-1041–PANCE-1060) has been explicitly mapped to primary taxonomy clusters according to the clinical task tested. All 20 records carry valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Batch 052 question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-001 | PANCE-1041, PANCE-1044, PANCE-1058 | 3 |
+| PANCE-HEMAT-002 | PANCE-1042, PANCE-1043 | 2 |
+| PANCE-MUSCU-006 | PANCE-1045, PANCE-1046, PANCE-1047 | 3 |
+| PANCE-MUSCU-001 | PANCE-1048 | 1 |
+| PANCE-REPRO-001 | PANCE-1049 | 1 |
+| PANCE-REPRO-002 | PANCE-1050, PANCE-1051 | 2 |
+| PANCE-GASTR-002 | PANCE-1052, PANCE-1053 | 2 |
+| PANCE-MUSCU-002 | PANCE-1054 | 1 |
+| PANCE-INFEC-001 | PANCE-1055 | 1 |
+| PANCE-NEURO-004 | PANCE-1056 | 1 |
+| PANCE-NEURO-005 | PANCE-1057 | 1 |
+| PANCE-PULMO-001 | PANCE-1059 | 1 |
+| PANCE-PROFE-005 | PANCE-1060 | 1 |
+
+Coverage includes sickle-cell disease and iron deficiency response, TTP and hemophilia treatment, lupus/rheumatologic care, gout, ectopic pregnancy and postpartum emergencies, pediatric appendicitis and intussusception, developmental hip dysplasia, neonatal sepsis, Parkinson wearing-off and myasthenia evaluation, B12 neurologic disease, alpha-1 antitrypsin-associated obstruction, and opioid safety. Developmental dysplasia of the hip is not named in the assigned MSK cluster; PANCE-MUSCU-002 is the nearest available cluster and this is recorded as a taxonomy-granularity gap rather than evidence of complete DDH coverage.
+
+Across Batches 052–062, **220 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,040 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
