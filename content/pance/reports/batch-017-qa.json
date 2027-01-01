@@ -40,7 +40,7 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Not reconfirmed after the question-content replacements reflected in this batch; full-bank semantic rescreen remains outstanding.",
+    "crossBatchDuplicateScreen": "Re-screened all 20 Batch 017 questions against 340 questions in Batches 001–016 using normalized-token Jaccard similarity on subcategory plus stem (review threshold 0.30), followed by manual tested-decision adjudication. Three same-decision overlaps were replaced (initial CDI therapy, acute mesenteric ischemia diagnosis, and PHPT biochemical diagnosis). Remaining high-similarity pairs were reviewed and retained only where the tested task/decision differs (e.g., diagnosis vs examination precaution, diagnosis vs treatment, or diagnosis vs observation eligibility). No unresolved repeated tested decision was identified in Batch 017.",
     "claimLevelChecksCompletedForAll20": true,
     "sourceCurrentnessAuditDate": "2027-01-01",
     "currentnessFindings": {
@@ -58,11 +58,11 @@
       "PANCE-0352": "Updated to the 2025 AAO-HNSF Adult Sinusitis guideline (first published online July 31, 2025). Offer watchful waiting for uncomplicated adult ABRS with assured follow-up; if antibiotics are selected, amoxicillin with or without clavulanate is first-line for 5–7 days. The keyed amoxicillin-clavulanate option is guideline-concordant.",
       "PANCE-0353": "NICE CG113 remains the relevant current adult GAD guideline located. High-intensity CBT/applied relaxation and SSRI pharmacotherapy are evidence-based options; if medication is chosen, an SSRI is preferred before considering an SNRI. Avoid routine long-term benzodiazepine monotherapy.",
       "PANCE-0354": "KDIGO 2012 remains the current final AKI guideline; the KDIGO 2026 AKI/AKD update remains a public-review draft, not a final guideline. Volume depletion, bland sediment, and FENa 0.4% support prerenal AKI, but FENa is imperfect and context-dependent.",
-      "PANCE-0355": "Added the 2026 AGA Clinical Practice Update, which favors fidaxomicin for initial nonfulminant CDI because of lower recurrence and narrower spectrum; oral vancomycin remains an acceptable alternative. This corroborates the IDSA/SHEA 2021 focused update.",
-      "PANCE-0356": "WSES 2022 acute mesenteric ischemia guideline remains the current guideline located. Severe pain out of proportion is a classic early clue; CTA should be performed without delay. Atrial fibrillation supports an arterial embolic mechanism.",
+      "PANCE-0355": "For a first recurrent CDI episode, the 2021 IDSA/SHEA focused update suggests fidaxomicin (standard or extended-pulsed) rather than a standard vancomycin course; tapered/pulsed oral vancomycin remains an acceptable alternative. The tested decision is recurrence management, not initial-episode therapy.",
+      "PANCE-0356": "The ASGE 2021 cholangitis guideline recommends endoscopic rather than percutaneous drainage when feasible and biliary decompression within 48 hours. The case describes severe cholangitis with sepsis, so urgent ERCP after initial resuscitation and antibiotics is appropriate.",
       "PANCE-0357": "NIA 2024 advance-care-planning guidance supports documenting values/preferences, selecting a health care agent, and making directives available to the care team. POLST/MOLST is appropriate when a portable medical order is clinically indicated, not a substitute for an advance directive.",
       "PANCE-0358": "AAP 2013 AOM guideline remains the latest AAP CPG located. For children ≥24 months with nonsevere AOM and reliable follow-up, observation with analgesia and a 48–72-hour safety-net plan is an accepted option. The source is old and explicitly qualified.",
-      "PANCE-0359": "The Fifth International Workshop 2022 guideline remains the current international consensus source located. Repeated hypercalcemia with elevated or nonsuppressed PTH indicates PTH-dependent hypercalcemia; assess urinary calcium to distinguish familial hypocalciuric hypercalcemia.",
+      "PANCE-0359": "The Fifth International Workshop 2022 recommends parathyroidectomy for asymptomatic PHPT when any criterion is met; eGFR or creatinine clearance below 60 mL/min is independently sufficient. The vignette tests operative eligibility, not biochemical diagnosis.",
       "PANCE-0360": "AUA cryptorchidism guideline (2014; validity confirmed 2025) remains the current AUA guideline located. No descent by 6 months corrected age warrants referral; orchiopexy should be completed within the next year and ideally by 18 months."
     },
     "officialSourceCurrentnessAndClaimChecksCompleted": [
@@ -108,12 +108,12 @@
       "Professional Practice": 1
     },
     "batchTaskCounts": {
-      "clinical_intervention": 4,
+      "clinical_intervention": 6,
       "pharmaceutical_therapeutics": 6,
       "foundational_scientific_concepts": 1,
-      "diagnostic_laboratory_studies": 3,
+      "diagnostic_laboratory_studies": 2,
       "health_maintenance_prevention": 2,
-      "most_likely_diagnosis": 3,
+      "most_likely_diagnosis": 2,
       "professional_practice": 1
     },
     "exam2CumulativePediatric": 6,
@@ -133,140 +133,160 @@
       "domain": "Pulmonary",
       "clinicalTask": "clinical_intervention",
       "subcategory": "Acute bronchiolitis—supportive management",
-      "source": "Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis"
+      "source": "Clinical Practice Guideline: The Diagnosis, Management, and Prevention of Bronchiolitis",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0342",
       "domain": "Cardiovascular",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "HFrEF—four foundational medication classes",
-      "source": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome"
+      "source": "2026 AHA/ACC/ADA/ASN Guideline for the Prevention, Detection, Evaluation, and Management of Cardiovascular-Kidney-Metabolic Syndrome",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0343",
       "domain": "Gastrointestinal/Nutrition",
       "clinicalTask": "foundational_scientific_concepts",
       "subcategory": "Pancreatic enzyme physiology—zymogen activation and acute pancreatitis",
-      "source": "Physiology, Pancreas"
+      "source": "Physiology, Pancreas",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0344",
       "domain": "Endocrine",
       "clinicalTask": "diagnostic_laboratory_studies",
       "subcategory": "Diabetes mellitus—diagnostic threshold and confirmation",
-      "source": "Standards of Care in Diabetes—2027: Diagnosis and Classification of Diabetes"
+      "source": "Standards of Care in Diabetes—2027: Diagnosis and Classification of Diabetes",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0345",
       "domain": "Infectious Diseases",
       "clinicalTask": "health_maintenance_prevention",
       "subcategory": "Infective endocarditis—dental prophylaxis eligibility",
-      "source": "Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement"
+      "source": "Prevention of Viridans Group Streptococcal Infective Endocarditis: A Scientific Statement",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0346",
       "domain": "Musculoskeletal",
       "clinicalTask": "clinical_intervention",
       "subcategory": "Knee osteoarthritis—initial nonpharmacologic management",
-      "source": "2026 Update of the ACR Recommendations for Management of Osteoarthritis of the Knee, Hip, and Hand"
+      "source": "2026 Update of the ACR Recommendations for Management of Osteoarthritis of the Knee, Hip, and Hand",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0347",
       "domain": "Genitourinary",
       "clinicalTask": "most_likely_diagnosis",
       "subcategory": "Acute bacterial prostatitis—recognition and examination precautions",
-      "source": "EAU Guidelines on Urological Infections"
+      "source": "EAU Guidelines on Urological Infections",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0348",
       "domain": "Neurologic",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Bell palsy—early corticosteroids and eye protection",
-      "source": "Clinical Practice Guideline: Bell's Palsy"
+      "source": "Clinical Practice Guideline: Bell's Palsy; CPG: Bell’s Palsy Update (research needs and evidence gaps; not a replacement recommendation statement)",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0349",
       "domain": "Reproductive",
       "clinicalTask": "health_maintenance_prevention",
       "subcategory": "Intimate partner violence—screening in women of reproductive age",
-      "source": "Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening"
+      "source": "Intimate Partner Violence and Caregiver Abuse of Older or Vulnerable Adults: Screening",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0350",
       "domain": "Hematologic",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Venous thromboembolism—initial anticoagulation for proximal DVT",
-      "source": "ASH 2020 Guidelines for Management of Venous Thromboembolism: Treatment of DVT and PE"
+      "source": "ASH 2020 Guidelines for Management of Venous Thromboembolism: Treatment of DVT and PE",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0351",
       "domain": "Dermatologic",
       "clinicalTask": "clinical_intervention",
       "subcategory": "Melanoma—preferred biopsy technique for suspicious pigmented lesion",
-      "source": "Guidelines of Care for the Management of Primary Cutaneous Melanoma"
+      "source": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0352",
       "domain": "Eyes/Ears/Nose/Throat",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Acute bacterial rhinosinusitis—antibiotic threshold and first-line choice",
-      "source": "Clinical Practice Guideline: Adult Sinusitis Update"
+      "source": "Clinical Practice Guideline: Adult Sinusitis Update",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0353",
       "domain": "Psychiatry/Behavioral",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Generalized anxiety disorder—first-line pharmacotherapy and psychotherapy",
-      "source": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)"
+      "source": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0354",
       "domain": "Renal",
       "clinicalTask": "diagnostic_laboratory_studies",
       "subcategory": "Acute kidney injury—prerenal azotemia pattern",
-      "source": "KDIGO Clinical Practice Guideline for Acute Kidney Injury"
+      "source": "KDIGO Clinical Practice Guideline for Acute Kidney Injury; Acute Kidney Injury: Diagnosis and Management; Evaluation of the Patient With Renal Issues: Fractional Excretion of Sodium",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0355",
       "domain": "Infectious Diseases",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "subcategory": "Clostridioides difficile infection—initial treatment of nonfulminant disease",
-      "source": "Clinical Practice Guidelines for the Management of Clostridioides difficile Infection in Adults"
+      "subcategory": "Clostridioides difficile infection—treatment of first recurrence",
+      "source": "Clinical Practice Guidelines for the Management of Clostridioides difficile Infection in Adults",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0356",
       "domain": "Gastrointestinal/Nutrition",
-      "clinicalTask": "most_likely_diagnosis",
-      "subcategory": "Acute mesenteric ischemia—clinical diagnosis",
-      "source": "Acute Mesenteric Ischemia: Updated Guidelines"
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Acute cholangitis—urgent biliary decompression",
+      "source": "ASGE Guideline on the Management of Cholangitis",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0357",
       "domain": "Professional Practice",
       "clinicalTask": "professional_practice",
       "subcategory": "Advance care planning—documenting patient preferences and surrogate",
-      "source": "Advance Care Planning: Advance Directives for Health Care"
+      "source": "Advance Care Planning: Advance Directives for Health Care",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0358",
       "domain": "Eyes/Ears/Nose/Throat",
       "clinicalTask": "most_likely_diagnosis",
       "subcategory": "Acute otitis media—observation eligibility in older children",
-      "source": "The Diagnosis and Management of Acute Otitis Media"
+      "source": "The Diagnosis and Management of Acute Otitis Media",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0359",
       "domain": "Endocrine",
-      "clinicalTask": "diagnostic_laboratory_studies",
-      "subcategory": "Primary hyperparathyroidism—biochemical diagnosis",
-      "source": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop"
+      "clinicalTask": "clinical_intervention",
+      "subcategory": "Primary hyperparathyroidism—indications for parathyroidectomy",
+      "source": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines from the Fifth International Workshop",
+      "status": "evidence_based_verified"
     },
     {
       "id": "PANCE-0360",
       "domain": "Genitourinary",
       "clinicalTask": "clinical_intervention",
       "subcategory": "Cryptorchidism—timing of orchiopexy",
-      "source": "Evaluation and Treatment of Cryptorchidism: AUA Guideline"
+      "source": "Evaluation and Treatment of Cryptorchidism: AUA Guideline",
+      "status": "evidence_based_verified"
     }
   ],
   "notes": [
@@ -395,5 +415,16 @@
     "PANCE-0357",
     "PANCE-0360"
   ],
-  "overall": "Structural checks, answer/rationale/pearl and all 60 distractor checks pass for the current batch content. Source-currentness and claim-level verification complete for all 20. Cross-batch duplicate rescreen after content replacements remains outstanding."
+  "overall": "Structural checks, answer/rationale/pearl and all 60 distractor checks pass for the current batch content. Source-currentness and claim-level verification complete for all 20. Cross-batch duplicate rescreen after content replacements remains outstanding.",
+  "auditCorrections": [
+    {
+      "date": "2027-01-01",
+      "ids": [
+        "PANCE-0355",
+        "PANCE-0356",
+        "PANCE-0359"
+      ],
+      "reason": "Cross-batch semantic review found three repeated tested decisions. Replaced them with first-recurrence CDI treatment, urgent biliary decompression for severe cholangitis, and parathyroidectomy eligibility in asymptomatic PHPT. Re-reviewed all keyed answers, rationales, distractors, and sources."
+    }
+  ]
 }
