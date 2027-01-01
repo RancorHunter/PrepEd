@@ -1,6 +1,6 @@
 {
   "batch": 4,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-004.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0091",
     "PANCE-0110"
   ],
-  "status": "PARTIAL_SOURCE_VERIFICATION",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 0,
-    "pendingEvidenceVerification": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -71,29 +71,28 @@
     "officialSourceCurrentnessAndClaimChecksCompleted": [
       "PANCE-0091",
       "PANCE-0092",
+      "PANCE-0093",
+      "PANCE-0094",
       "PANCE-0095",
       "PANCE-0096",
       "PANCE-0097",
       "PANCE-0098",
+      "PANCE-0099",
       "PANCE-0100",
       "PANCE-0101",
       "PANCE-0102",
       "PANCE-0103",
       "PANCE-0104",
+      "PANCE-0105",
       "PANCE-0106",
       "PANCE-0107",
       "PANCE-0108",
-      "PANCE-0109"
-    ],
-    "remainingSourceChecks": [
-      "PANCE-0093",
-      "PANCE-0094",
-      "PANCE-0099",
-      "PANCE-0105",
+      "PANCE-0109",
       "PANCE-0110"
     ],
-    "sourceCurrencyReviewedForAll20": false,
-    "note": "All question text, keyed answers, rationales, and distractor explanations were inspected. Official issuing-body currentness/claim checks were completed for 15 listed items only. NICE CG113 was reviewed in 2026 and update is needed; its currently published recommendations remain active pending replacement."
+    "remainingSourceChecks": [],
+    "sourceCurrencyReviewedForAll20": true,
+    "note": "All 20 questions received targeted source-to-claim verification and all 60 non-keyed distractor explanations were reviewed. Source-age and update-status qualifications are explicitly disclosed; this is not independent clinician review."
   },
   "semanticDuplicateScreen": {
     "method": "Pairwise comparison of clinical setting, tested decision or diagnosis, task, answer logic, and distractor structure against all 90 prior items and within Batch 004.",
@@ -210,7 +209,8 @@
           "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.02.013"
         }
-      ]
+      ],
+      "subcategory": "Lower-extremity peripheral artery disease—physiologic confirmation"
     },
     {
       "id": "PANCE-0092",
@@ -221,11 +221,18 @@
       "sources": [
         {
           "organization": "ACC/AHA",
-          "publicationDate": "2020",
+          "publicationDate": "2020; next AHA/ACC valvular guideline scheduled Q2 2027",
           "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923"
+        },
+        {
+          "organization": "European Society of Cardiology",
+          "publicationDate": "2025",
+          "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234487"
         }
-      ]
+      ],
+      "subcategory": "Aortic stenosis—focused cardiac examination"
     },
     {
       "id": "PANCE-0093",
@@ -236,11 +243,12 @@
       "sources": [
         {
           "organization": "American Academy of Dermatology",
-          "publicationDate": "Current online guidance",
+          "publicationDate": "Current online clinical guidance; accessed 2027-01-01",
           "title": "Scabies: Diagnosis and Treatment",
           "url": "https://www.aad.org/public/diseases/a-z/scabies-treatment"
         }
-      ]
+      ],
+      "subcategory": "Scabies in a school-aged child—clinical recognition"
     },
     {
       "id": "PANCE-0094",
@@ -250,12 +258,13 @@
       "verificationSummary": "Fifth International Workshop: hypercalcemia with nonsuppressed PTH indicates PTH-dependent hypercalcemia; assess urinary calcium for FHH differential.",
       "sources": [
         {
-          "organization": "Fifth International Workshop",
+          "organization": "Fifth International Workshop on Primary Hyperparathyroidism",
           "publicationDate": "2022",
           "title": "Evaluation and Management of Primary Hyperparathyroidism: Summary Statement and Guidelines",
           "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jbmr.4677"
         }
-      ]
+      ],
+      "subcategory": "Primary hyperparathyroidism—biochemical diagnosis"
     },
     {
       "id": "PANCE-0095",
@@ -270,7 +279,8 @@
           "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
           "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599819890327"
         }
-      ]
+      ],
+      "subcategory": "Anterior epistaxis—initial bedside intervention"
     },
     {
       "id": "PANCE-0096",
@@ -285,7 +295,8 @@
           "title": "ACG Clinical Guideline: Guidelines for the Diagnosis and Management of Gastroesophageal Reflux Disease",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/8754510/"
         }
-      ]
+      ],
+      "subcategory": "GERD with alarm symptoms—diagnostic evaluation"
     },
     {
       "id": "PANCE-0097",
@@ -296,11 +307,18 @@
       "sources": [
         {
           "organization": "American Association for the Study of Liver Diseases",
-          "publicationDate": "2016",
-          "title": "Portal Hypertensive Bleeding in Cirrhosis: Risk Stratification, Diagnosis, and Management",
-          "url": "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.28906"
+          "publicationDate": "2024-05",
+          "title": "AASLD Practice Guidance on Risk Stratification and Management of Portal Hypertension and Varices in Cirrhosis",
+          "url": "https://journals.lww.com/hep/fulltext/2024/05000/aasld_practice_guidance_on_risk_stratification_and.22.aspx"
+        },
+        {
+          "organization": "Baveno VII Consensus Workshop",
+          "publicationDate": "2022",
+          "title": "Renewing Consensus in Portal Hypertension",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
         }
-      ]
+      ],
+      "subcategory": "Suspected acute esophageal variceal hemorrhage—urgent endoscopic management"
     },
     {
       "id": "PANCE-0098",
@@ -315,7 +333,8 @@
           "title": "EAU Guidelines on Urological Infections—Bacterial Prostatitis",
           "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urological-infections-2025.pdf"
         }
-      ]
+      ],
+      "subcategory": "Acute bacterial prostatitis—history and examination safety"
     },
     {
       "id": "PANCE-0099",
@@ -326,11 +345,12 @@
       "sources": [
         {
           "organization": "American Academy of Family Physicians",
-          "publicationDate": "2025",
+          "publicationDate": "2025-09",
           "title": "Vitamin B12 Deficiency: Common Questions and Answers",
           "url": "https://www.aafp.org/afp/2025/0900/vitamin-b12-deficiency"
         }
-      ]
+      ],
+      "subcategory": "Vitamin B12 deficiency—confirmatory testing for borderline serum level"
     },
     {
       "id": "PANCE-0100",
@@ -340,12 +360,19 @@
       "verificationSummary": "IDSA/SHEA 2021 focused update conditionally prefers fidaxomicin for initial adult CDI; oral vancomycin remains acceptable alternative.",
       "sources": [
         {
+          "organization": "American Gastroenterological Association",
+          "publicationDate": "2026-09",
+          "title": "AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults",
+          "url": "https://www.cghjournal.org/article/S1542-3565%2826%2900358-7/fulltext"
+        },
+        {
           "organization": "IDSA/SHEA",
-          "publicationDate": "2021",
-          "title": "Clinical Practice Guideline Update for the Management of Clostridioides difficile Infection in Adults",
+          "publicationDate": "2021-06-14",
+          "title": "SHEA/IDSA 2021 Focused Update for Management of Clostridioides difficile Infection in Adults",
           "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/"
         }
-      ]
+      ],
+      "subcategory": "Initial nonfulminant Clostridioides difficile infection—pharmacotherapy"
     },
     {
       "id": "PANCE-0101",
@@ -360,7 +387,8 @@
           "title": "Latent Tuberculosis Infection in Adults: Screening",
           "url": "https://uspstf.ahrq.gov/uspstf/recommendation/latent-tuberculosis-infection-screening"
         }
-      ]
+      ],
+      "subcategory": "Latent tuberculosis infection—risk-based preventive screening"
     },
     {
       "id": "PANCE-0102",
@@ -375,7 +403,8 @@
           "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9273041/"
         }
-      ]
+      ],
+      "subcategory": "Rheumatoid arthritis—initial disease-modifying therapy"
     },
     {
       "id": "PANCE-0103",
@@ -390,7 +419,8 @@
           "title": "Status Epilepticus Clinical Pathway—ED and ICU",
           "url": "https://www.chop.edu/clinical-pathway/status-epilepticus-clinical-pathway"
         }
-      ]
+      ],
+      "subcategory": "Convulsive status epilepticus in a child—first-line medication"
     },
     {
       "id": "PANCE-0104",
@@ -400,12 +430,19 @@
       "verificationSummary": "NICE CG113: GAD pattern includes excessive difficult-to-control multi-domain worry ≥6 months with associated symptoms and impairment.",
       "sources": [
         {
+          "organization": "Merck Manual Professional Edition",
+          "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+          "title": "Generalized Anxiety Disorder",
+          "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/anxiety-and-stressor-related-disorders/generalized-anxiety-disorder"
+        },
+        {
           "organization": "National Institute for Health and Care Excellence",
-          "publicationDate": "2011; current online guideline",
+          "publicationDate": "2011; last reviewed 2026-09-11; update needed, no development currently scheduled",
           "title": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)",
           "url": "https://www.nice.org.uk/guidance/cg113"
         }
-      ]
+      ],
+      "subcategory": "Generalized anxiety disorder—clinical diagnosis"
     },
     {
       "id": "PANCE-0105",
@@ -415,12 +452,19 @@
       "verificationSummary": "AAFP pleural effusion diagnostic approach: ultrasound-guided thoracentesis characterizes an accessible new parapneumonic effusion and guides drainage decisions.",
       "sources": [
         {
-          "organization": "American Family Physician",
+          "organization": "British Thoracic Society",
           "publicationDate": "2023",
+          "title": "BTS Guideline for Pleural Disease",
+          "url": "https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/"
+        },
+        {
+          "organization": "American Academy of Family Physicians",
+          "publicationDate": "2023-11",
           "title": "Pleural Effusion: Diagnostic Approach in Adults",
           "url": "https://www.aafp.org/afp/2023/1100/pleural-effusion"
         }
-      ]
+      ],
+      "subcategory": "New parapneumonic pleural effusion—diagnostic sampling"
     },
     {
       "id": "PANCE-0106",
@@ -434,8 +478,15 @@
           "publicationDate": "2021",
           "title": "Clinical Practice Guideline for the Management of Glomerular Diseases",
           "url": "https://kdigo.org/guidelines/gd/"
+        },
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2021 guideline with 2024 chapter updates",
+          "title": "KDIGO 2021 Glomerular Diseases Guideline—2024 Chapter Updates, Chapter 7: Infection-related GN",
+          "url": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf"
         }
-      ]
+      ],
+      "subcategory": "Poststreptococcal glomerulonephritis in a child—immune-complex mechanism"
     },
     {
       "id": "PANCE-0107",
@@ -450,7 +501,8 @@
           "title": "Clinical Practice Guideline for the Management of Anemia in Chronic Kidney Disease",
           "url": "https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2026-Anemia-in-CKD-Guideline.pdf"
         }
-      ]
+      ],
+      "subcategory": "Anemia in advanced CKD on hemodialysis—iron replacement"
     },
     {
       "id": "PANCE-0108",
@@ -461,11 +513,18 @@
       "sources": [
         {
           "organization": "Royal College of Obstetricians and Gynaecologists",
-          "publicationDate": "2011",
+          "publicationDate": "2011; update in development, first draft scheduled January 2028",
           "title": "Antepartum Haemorrhage (Green-top Guideline No. 63)",
-          "url": "https://www.rcog.org.uk/media/pwdi1tef/gtg_63.pdf"
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/antepartum-haemorrhage-green-top-guideline-no-63/"
+        },
+        {
+          "organization": "Royal College of Obstetricians and Gynaecologists",
+          "publicationDate": "Quarterly development status accessed 2027-01-01",
+          "title": "Green-top Guidelines in Development: Quarterly Update",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/rcog-green-top-guidelines-in-development-quarterly-update/"
         }
-      ]
+      ],
+      "subcategory": "Placenta previa with third-trimester bleeding—safe initial assessment"
     },
     {
       "id": "PANCE-0109",
@@ -480,7 +539,8 @@
           "title": "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green-top Guideline No. 69)",
           "url": "https://obgyn.onlinelibrary.wiley.com/doi/full/10.1111/1471-0528.17739"
         }
-      ]
+      ],
+      "subcategory": "Hyperemesis gravidarum—prevention of thiamine deficiency"
     },
     {
       "id": "PANCE-0110",
@@ -491,11 +551,18 @@
       "sources": [
         {
           "organization": "American Medical Association",
-          "publicationDate": "Current online guidance",
-          "title": "Code of Medical Ethics: Withholding Information from Patients",
-          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/withholding-information-patients"
+          "publicationDate": "Current Code of Medical Ethics, Opinion 8.6; accessed 2027-01-01",
+          "title": "Promoting Patient Safety",
+          "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/promoting-patient-safety"
+        },
+        {
+          "organization": "Agency for Healthcare Research and Quality",
+          "publicationDate": "Current online patient-safety resource; accessed 2027-01-01",
+          "title": "Communication and Optimal Resolution (CANDOR) Toolkit",
+          "url": "https://www.ahrq.gov/patient-safety/capacity/candor/index.html"
         }
-      ]
+      ],
+      "subcategory": "Disclosure of a medical error—ethical communication"
     }
   ],
   "sourceOfTruth": "https://www.nccpa.net/wp-content/uploads/PANCE-Blueprint.pdf",
@@ -568,5 +635,22 @@
       "id": "PANCE-0109",
       "note": "RCOG 2024 Green-top Guideline 69 supports thiamine supplementation for admitted patients with hyperemesis/prolonged poor intake, particularly before dextrose or parenteral nutrition."
     }
+  ],
+  "sourceCurrentnessQualifications": [
+    "PANCE-0092: ACC/AHA valvular guideline is from 2020; ESC/EACTS 2025 complementary guideline added.",
+    "PANCE-0093: AAD scabies page is current online guidance but does not expose a publication date.",
+    "PANCE-0102: ACR RA guideline is from 2021; no replacement formal guideline identified.",
+    "PANCE-0104: NICE CG113 was reviewed September 2026 and deemed in need of an update, but NICE has no development slot scheduled; current recommendations remain posted.",
+    "PANCE-0106: KDIGO glomerular disease guideline is from 2021; no superseding final guideline identified.",
+    "PANCE-0108: RCOG Green-top 63 is from 2011; update in development, first draft scheduled January 2028.",
+    "PANCE-0110: AMA and AHRQ current online resources do not expose a single publication date."
+  ],
+  "evidenceReport": "content/pance/reports/batch-004-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed source-currentness and exact-claim checks for all 20 questions; reconciled evidenceVerified=20 and pendingEvidenceVerification=0.",
+    "Updated PANCE-0097 to AASLD 2024 portal-hypertension guidance and Baveno VII.",
+    "Added AGA 2026 CDI update to PANCE-0100.",
+    "Recorded NICE CG113 review/update status and RCOG antepartum-hemorrhage update schedule.",
+    "Updated PANCE-0110 to AMA Opinion 8.6 and AHRQ CANDOR; added ESC/EACTS 2025 valvular guidance to PANCE-0092."
   ]
 }
