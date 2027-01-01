@@ -378,3 +378,11 @@ The following figures supersede earlier per-batch snapshot tables above after th
 | Questions without a recorded targeted answer/rationale/distractor audit | 640 |
 
 Publication-year completeness is not the same as source-currentness verification. Full source-by-source adjudication remains in progress; independent clinician review has not been performed.
+
+
+## Original topic inventory restored to the active PANCE branch — 2027-01-01
+
+- Restored the January 2025 NCCPA-aligned working taxonomy: 15 official medical-content categories, 164 official illustrative topic-area headings, and 89 expanded clinical topic clusters.
+- The taxonomy's expected topic allocations total 1,202 because of rounding against the 1,200-question inventory. The 1,200-question target is a minimum, not a cap; preserve useful repeated-subject questions when they test different clinical tasks.
+- See `content/pance/reports/topic-coverage-audit-2027-01-01.md` for manually identified candidate gaps and the required explicit question-to-topic mapping. Do not claim all 89 clusters or 164 headings are covered until that mapping is complete.
+- Duplicate policy: only substantially identical clinical scenarios, tested decisions/objectives, and answers are candidates for removal. Same subject alone is not duplication.
