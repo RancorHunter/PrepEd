@@ -91,14 +91,14 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 - A semantic duplicate adjudication pass replaced 50 repeated clinical decisions with distinct question objectives while preserving IDs and balanced answer keys. See `content/pance/reports/semantic-duplicate-adjudication-2026-12-31.md`.
 - The modified batches were re-fetched and structurally checked. PANCE-1103 distractor alignment and PANCE-1140 answer-key alignment were checked and corrected.
-- **The PANCE bank is not release-ready.** Full source-currentness and claim-level evidence verification across all 1,200 questions remains outstanding. Those were preliminary baseline figures and have been superseded by the regenerated inventory below.
+- **The PANCE bank is not release-ready.** Full source-currentness and claim-level evidence verification across all 1,200 questions remains outstanding. Targeted complete audits are recorded for 80 questions so far; the remaining 1,120 questions still require adjudication. Those were preliminary baseline figures and have been superseded by the regenerated inventory below.
 - Independent clinician review has not been performed and requires a qualified human clinician. No release approval is granted.
 
 
 ## Source-currentness and claim-level evidence audit — 2026-12-31
 
-- Regenerated reference inventory from all 59 current batch files: 1,200 questions, 1,259 reference records, 992 unique URLs, zero missing URLs.
-- 274 reference records across 250 unique URLs still lack publication/currentness metadata; 142 records across 113 unique URLs predate 2020 and need individual adjudication.
+- Regenerated reference inventory from all 59 current batch files: 1,200 questions, 1,262 reference records, 991 unique URLs, zero missing URLs.
+- 235 records across 215 unique URLs have blank publication-date metadata; 149 records across 120 unique URLs predate 2020 and need individual currentness adjudication.
 - Targeted question-level verification and source corrections are documented in `content/pance/reports/source-claim-verification-progress-2026-12-31.md`; the audit remains **partial**, not complete.
 - Do not treat the question bank as source-current or release-ready until every remaining reference and clinical claim has been checked.
 
@@ -112,4 +112,4 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 - Continued source audit: Batch 005 (PANCE-0111–0130) inspected; 16 official source/claim checks completed; added primary ACOG 2026 cervical-screening statement and corrected PANCE-0071 to the 2026 HCM guideline. Four items remain pending source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-005-qa.json`.
 
-**Latest regenerated inventory after Batch 005:** 1,259 reference records across 992 unique URLs; 466 records across 387 URLs still lack verified publication/currentness metadata; 135 records across 108 URLs predate 2020. These are inventory counts, not a claim that all other sources have been fully claim-verified.
+**Latest regenerated inventory after Batch 035:** 1,262 reference records across 991 unique URLs; 235 records across 215 unique URLs have blank publication-date metadata; 149 records across 120 unique URLs predate 2020. These are metadata counts, not a claim that all other sources have been fully adjudicated.
