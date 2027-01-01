@@ -453,3 +453,34 @@ Batch 046 (PANCE-0921–PANCE-0940) has been mapped by the primary clinical obje
 The batch covers small-bowel obstruction and perforated peptic ulcer initial management, Wilson disease evaluation, hepatorenal syndrome criteria, unstable lower-GI bleeding, Cushing screening, MEN2 perioperative pheochromocytoma exclusion, HHS stabilization, postsurgical hypoparathyroidism, FSGS, testicular/bladder/renal malignancy evaluation, metastatic spinal cord compression, Duchenne muscular dystrophy, anaplasmosis, histoplasmosis, candidemia, rabies prophylaxis, and lymphoma tissue classification. Repeated GI and infectious-disease clusters are retained because the questions test distinct conditions and clinical tasks. Renal cell carcinoma is assigned to the nearest renal structural-disease cluster because the taxonomy has no dedicated renal-neoplasm cluster; this is a taxonomy-granularity gap, not proof of complete renal-cancer coverage.
 
 Across Batches 046–062, **340 of 1,260 questions** now have explicit primary taxonomy assignments. The other 920 questions remain to be mapped. Primary associations do not establish adequate condition-level coverage or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 045 mapping (2027-01-01)
+
+Batch 045 (PANCE-0901–PANCE-0920) has been mapped to primary taxonomy clusters by the clinical decision or learning objective tested. All 20 question records carry valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0901 | 1 |
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0902 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0903, PANCE-0914 | 2 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0904 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0905 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0906 | 1 |
+| PANCE-ENDOC-006 — Endocrine neoplasia and reproductive endocrine disorders | PANCE-0907 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0908 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0909 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0910 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0911 | 1 |
+| PANCE-REPRO-005 — Breast disorders and reproductive neoplasms | PANCE-0912 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0913 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0915 | 1 |
+| PANCE-HEMAT-005 — Transfusion medicine and immunohematology | PANCE-0916 | 1 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0917 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0918 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0919 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0920 | 1 |
+
+This batch includes foundational HFrEF therapy, Brugada syndrome recognition, bronchiectasis exacerbation, lung-cancer screening, variceal hemorrhage, acute pancreatitis, insulinoma evaluation, hereditary hemochromatosis, Lyme carditis, membranous nephropathy, septic bursitis, ovarian cancer referral, PTSD psychotherapy, infant bronchiolitis, febrile-infant evaluation, neonatal hyperbilirubinemia, adolescent scoliosis, congenital hypothyroidism, bacterial keratitis, and qualified-interpreter use. The febrile-infant evaluation is assigned to the nearest infectious-disease cluster; neonatal hyperbilirubinemia to transfusion/immunohematology; and interpreter access to ethics/communication. These nearest-cluster assignments expose taxonomy-granularity limitations and do not imply those specific topics are fully represented.
+
+Across Batches 045–062, **360 of 1,260 questions** now have explicit primary taxonomy assignments. The other 900 remain to be mapped. Primary associations do not establish adequate condition-level coverage or coverage of all 164 illustrative headings. Repeated subjects remain appropriate when clinical scenarios and tested tasks differ.
