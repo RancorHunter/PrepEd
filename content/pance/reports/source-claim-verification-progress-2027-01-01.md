@@ -17,8 +17,8 @@
 | Unique URLs without verified publication-date metadata | 209 |
 | Pre-2020 reference records | 228 |
 | Unique pre-2020 URLs | 165 |
-| Questions with recorded targeted source/claim/rationale/distractor checks | 665 |
-| Questions without a recorded complete targeted audit | 535 |
+| Questions with recorded targeted source/claim/rationale/distractor checks | 684 |
+| Questions without a recorded complete targeted audit | 516 |
 
 The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`.
 
@@ -45,7 +45,7 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 
 ## What the regenerated counts mean
 
-The 665-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 535 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
+The 684-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 516 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
 
 The 231 references without verified publication-date metadata include undated online pages and access-date placeholders. A missing publication date does not establish that a source is obsolete. Likewise, a pre-2020 publication date does not by itself establish that a guideline has been superseded. Each source must be checked against the issuing organization's current status and the exact claim used by the question.
 
