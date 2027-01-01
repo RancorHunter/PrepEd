@@ -244,3 +244,31 @@ Batch 054 (PANCE-1081–PANCE-1100) has been explicitly mapped to primary taxono
 The mapping adds hemolytic/anemia and platelet/coagulation presentations, inflammatory myopathy and respiratory compromise, vasa previa and pregnancy cholestasis, postpartum uterine inversion, neonatal necrotizing enterocolitis, biliary atresia and meconium ileus, demyelinating neuropathy and GBS deterioration, asthma-associated ABPA, obesity hypoventilation, hereditary nephritis, renal papillary necrosis, postoperative endophthalmitis, and papilledema evaluation. These are retained as distinct learning tasks even where a subject area recurs.
 
 Across Batches 054–062, **180 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,080 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
+
+
+## Addendum — Batch 053 mapping (2027-01-01)
+
+Batch 053 (PANCE-1061–PANCE-1080) has been explicitly mapped to primary taxonomy clusters by the clinical objective tested. All 20 questions carry valid `topicInventoryId` values and matching reverse associations.
+
+| Primary cluster | Batch 053 question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-003 | PANCE-1061 | 1 |
+| PANCE-HEMAT-004 | PANCE-1062 | 1 |
+| PANCE-HEMAT-002 | PANCE-1063 | 1 |
+| PANCE-MUSCU-001 | PANCE-1064 | 1 |
+| PANCE-REPRO-002 | PANCE-1065, PANCE-1066 | 2 |
+| PANCE-GASTR-003 | PANCE-1067, PANCE-1068 | 2 |
+| PANCE-MUSCU-002 | PANCE-1069 | 1 |
+| PANCE-MUSCU-004 | PANCE-1070 | 1 |
+| PANCE-NEURO-005 | PANCE-1071, PANCE-1072 | 2 |
+| PANCE-PULMO-001 | PANCE-1073 | 1 |
+| PANCE-PULMO-004 | PANCE-1074 | 1 |
+| PANCE-RENAL-002 | PANCE-1075 | 1 |
+| PANCE-RENAL-001 | PANCE-1076 | 1 |
+| PANCE-EENT-001 | PANCE-1077, PANCE-1078 | 2 |
+| PANCE-INFEC-004 | PANCE-1079 | 1 |
+| PANCE-PROFE-001 | PANCE-1080 | 1 |
+
+This batch covers essential thrombocythemia-related acquired von Willebrand syndrome, myeloma-related cord compression, antiphospholipid syndrome, acute gout treatment in advanced CKD, placenta previa stabilization, pediatric inflammatory bowel and celiac evaluation, unstable SCFE, prosthetic joint infection sampling, neuromyelitis optica and Lambert-Eaton syndrome, occupational asthma, hypersensitivity pneumonitis, IgA nephropathy, drug-induced interstitial nephritis, retinal emergencies, babesiosis, and decision-making capacity during delirium. Recurring subjects remain included when the clinical task differs.
+
+Across Batches 053–062, **200 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,060 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
