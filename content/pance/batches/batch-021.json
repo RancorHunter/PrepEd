@@ -79,7 +79,7 @@
     "id": "PANCE-0423",
     "domain": "Gastrointestinal/Nutrition",
     "subcategory": "Spontaneous bacterial peritonitis—adjunctive IV albumin",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
     "stem": "A 61-year-old with cirrhosis is being treated for spontaneous bacterial peritonitis. Creatinine is 1.4 mg/dL, BUN is 34 mg/dL, and bilirubin is 6.2 mg/dL. Which adjunctive therapy reduces the risk of renal failure and improves outcomes?",
@@ -114,7 +114,7 @@
     "id": "PANCE-0424",
     "domain": "Cardiovascular",
     "subcategory": "Cardiac amyloidosis—initial monoclonal protein evaluation",
-    "clinicalTask": "health_maintenance_prevention",
+    "clinicalTask": "diagnostic_laboratory_studies",
     "population": "Adult",
     "difficulty": "moderate",
     "stem": "A 72-year-old has unexplained increased left-ventricular wall thickness, bilateral carpal tunnel syndrome, and apical-sparing strain on echocardiography. Cardiac amyloidosis is suspected. Which initial laboratory evaluation is required before attributing a positive bone-tracer scan to transthyretin amyloidosis?",
@@ -217,7 +217,7 @@
   },
   {
     "id": "PANCE-0427",
-    "domain": "Cardiovascular",
+    "domain": "Infectious Diseases",
     "subcategory": "Neonatal herpes simplex—empiric antiviral treatment",
     "clinicalTask": "pharmaceutical_therapeutics",
     "population": "Pediatric",
@@ -287,7 +287,7 @@
   },
   {
     "id": "PANCE-0429",
-    "domain": "Musculoskeletal",
+    "domain": "Renal",
     "subcategory": "Rhabdomyolysis—initial fluid management",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
@@ -318,7 +318,7 @@
     "pediatric": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
-    "surgical": true
+    "surgical": false
   },
   {
     "id": "PANCE-0430",
@@ -359,8 +359,8 @@
     "id": "PANCE-0431",
     "domain": "Reproductive",
     "subcategory": "Suspected endometriosis—initial hormonal pain management",
-    "clinicalTask": "clinical_intervention",
-    "population": "Pediatric",
+    "clinicalTask": "pharmaceutical_therapeutics",
+    "population": "Adult",
     "difficulty": "moderate",
     "stem": "A 27-year-old has progressive dysmenorrhea and cyclic pelvic pain that interfere with work. Pregnancy testing is negative, examination is reassuring, and there are no contraindications to hormonal therapy. Endometriosis is suspected. Which initial treatment is appropriate?",
     "options": {
@@ -385,10 +385,10 @@
         "url": "https://www.nice.org.uk/guidance/ng73"
       }
     ],
-    "pediatric": true,
+    "pediatric": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
-    "surgical": true
+    "surgical": false
   },
   {
     "id": "PANCE-0432",
@@ -429,7 +429,7 @@
     "id": "PANCE-0433",
     "domain": "Endocrine",
     "subcategory": "Primary adrenal insufficiency—mineralocorticoid replacement",
-    "clinicalTask": "clinical_intervention",
+    "clinicalTask": "pharmaceutical_therapeutics",
     "population": "Adult",
     "difficulty": "moderate",
     "stem": "A patient with confirmed primary adrenal insufficiency has persistent salt craving, postural hypotension, and elevated potassium despite adequate oral hydrocortisone replacement. Which additional treatment is indicated when aldosterone deficiency is confirmed?",
@@ -462,9 +462,9 @@
   },
   {
     "id": "PANCE-0434",
-    "domain": "Eyes/Ears/Nose/Throat",
+    "domain": "Neurologic",
     "subcategory": "Acute vestibular syndrome—bedside HINTS examination",
-    "clinicalTask": "most_likely_diagnosis",
+    "clinicalTask": "diagnostic_laboratory_studies",
     "population": "Adult",
     "difficulty": "moderate",
     "stem": "A 59-year-old presents with continuous vertigo, nausea, and spontaneous nystagmus lasting 18 hours. There is no limb weakness or dysarthria. An emergency clinician with formal HINTS training is available. Which bedside approach is recommended to distinguish a peripheral vestibular disorder from posterior-circulation stroke?",
