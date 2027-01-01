@@ -8,7 +8,7 @@
     "PANCE-0171",
     "PANCE-0190"
   ],
-  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
+  "status": "EVIDENCE_VERIFIED",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -71,11 +71,35 @@
     "rationaleAndClinicalPearlCheckedForAll20": true,
     "allThreeDistractorsCheckedForAll20": true,
     "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": false,
+    "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
     "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
-    "replacementItemsSourceCurrencyReviewed": true
+    "replacementItemsSourceCurrencyReviewed": true,
+    "claimLevelChecksCompletedForAll20": true,
+    "sourceCurrentnessAuditDate": "2027-01-01",
+    "currentnessFindings": {
+      "PANCE-0171": "2025 ACC/AHA multisociety hypertension guideline is current; supports two first-line agents for most stage 2 hypertension.",
+      "PANCE-0172": "2025 ACC/AHA guideline recommends primary aldosteronism screening in resistant hypertension regardless of hypokalemia.",
+      "PANCE-0173": "DermNet clinical review describes tender bilateral erythematous subcutaneous nodules on anterior shins and ankle arthralgia; 2025 case review supports the clinical pattern. Corrected stale melanoma QA mapping.",
+      "PANCE-0174": "Endocrine Society 2016 primary adrenal insufficiency guideline remains the current formal guideline located; immediate IV hydrocortisone is recommended in adrenal crisis.",
+      "PANCE-0175": "AAO-HNSF 2019 sudden hearing loss guideline remains the latest published guideline listed; prompt recognition, audiometry and specialist assessment are emphasized.",
+      "PANCE-0176": "EAU 2026 limited update is current; nitrofurantoin 100 mg twice daily for 5 days is a first-line cystitis regimen for women.",
+      "PANCE-0177": "GeneReviews current online sickle-cell disease chapter confirms hemoglobin assay/fractionation identifies HbS and other beta-chain variants; QA source metadata synchronized with question file.",
+      "PANCE-0178": "IDSA 2014 SSTI guideline remains the currently posted IDSA guideline located; typical nonpurulent cellulitis without systemic signs should receive an agent active against streptococci. Age disclosed.",
+      "PANCE-0179": "AAOS 2024 carpal tunnel guideline is current and supports clinical assessment with history and examination.",
+      "PANCE-0180": "ICHD-3 remains the current International Headache Society classification; typical aura is fully reversible, develops gradually and lasts 5–60 minutes.",
+      "PANCE-0181": "ASAM 2020 alcohol-withdrawal guideline remains the official guideline; ASAM's guideline page was updated Aug 14, 2026. Tremor and autonomic hyperactivity after cessation are consistent with withdrawal.",
+      "PANCE-0182": "GINA 2026 strategy report confirms immediate inhaled SABA, inhaled ipratropium, oxygen as indicated, and systemic corticosteroids for severe exacerbation; answer and rationale source check completed.",
+      "PANCE-0183": "AAAAI current online educational guidance supports inducible laryngeal obstruction/vocal cord dysfunction as a cause of episodic inspiratory symptoms with poor bronchodilator response.",
+      "PANCE-0184": "Merck Manual Professional current online review supports type 4 RTA as hyperkalemic normal-anion-gap metabolic acidosis from hypoaldosteronism or resistance.",
+      "PANCE-0185": "USPSTF 2024 final recommendation remains active; biennial mammography is recommended from ages 40–74 for average-risk women.",
+      "PANCE-0186": "2025 ACC/AHA guideline recommends out-of-office BP measurement to confirm hypertension and identify white-coat or masked hypertension.",
+      "PANCE-0187": "2025 ACC/AHA guideline specifies baseline laboratory and ECG evaluation for newly diagnosed hypertension, tailored to clinical context.",
+      "PANCE-0188": "ACG 2020 achalasia guideline remains the current ACG guideline located; high-resolution manometry confirms diagnosis after structural evaluation.",
+      "PANCE-0189": "ACOG 2023 pregnancy UTI consensus remains posted; current summary page last updated Sep 1, 2026 and supports culture-guided 5–7-day treatment for acute cystitis.",
+      "PANCE-0190": "AAOS guideline published Mar 21, 2022 remains the official major-extremity-trauma SSI guideline; prompt antibiotic prophylaxis and urgent surgical management are consistent with open-fracture care."
+    }
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -185,13 +209,19 @@
       "status": "evidence_based_verified",
       "domain": "Dermatologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "An evolving asymmetric lesion with irregular borders and color variation is concerning for melanoma and requires prompt diagnostic biopsy.",
+      "verificationSummary": "Erythema nodosum is a panniculitis presenting with tender bilateral erythematous subcutaneous nodules on the anterior shins, often with ankle arthralgia; the recent sore throat is a plausible streptococcal trigger. Corrected stale melanoma QA mapping.",
       "sources": [
         {
-          "organization": "ESMO",
-          "publicationDate": "2024",
-          "title": "Cutaneous melanoma: ESMO Clinical Practice Guideline",
-          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/39550033/"
+          "organization": "DermNet New Zealand",
+          "publicationDate": "2019 (DermNet clinical review; accessed 2027-01-01)",
+          "title": "Erythema Nodosum",
+          "url": "https://dermnetnz.org/topics/erythema-nodosum"
+        },
+        {
+          "organization": "DermNet New Zealand",
+          "publicationDate": "Last reviewed October 2025",
+          "title": "Tender Red Nodules on the Shins — Erythema Nodosum Case Review",
+          "url": "https://dermnetnz.org/cases/tender-red-nodules-on-the-shins"
         }
       ]
     },
@@ -219,7 +249,7 @@
       "sources": [
         {
           "organization": "AAO-HNSF",
-          "publicationDate": "2019",
+          "publicationDate": "2019-08-01 (published guideline update)",
           "title": "Sudden Hearing Loss Clinical Practice Guideline",
           "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/"
         }
@@ -230,13 +260,13 @@
       "status": "evidence_based_verified",
       "domain": "Hematologic",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "Hemoglobin fractionation identifies HbS and quantifies hemoglobin fractions to distinguish sickle genotypes.",
+      "verificationSummary": "Hemoglobin assay/fractionation identifies HbS and other beta-chain variants and distinguishes HbSS from HbSC disease; synchronized to the current GeneReviews source in the question file.",
       "sources": [
         {
-          "organization": "NHLBI",
-          "publicationDate": "2014",
-          "title": "Evidence-Based Management of Sickle Cell Disease",
-          "url": "https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
+          "organization": "National Center for Biotechnology Information, GeneReviews",
+          "publicationDate": "Current online review (accessed 2026-12-31)",
+          "title": "Sickle Cell Disease",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK1377/"
         }
       ]
     },
@@ -249,7 +279,7 @@
       "sources": [
         {
           "organization": "IDSA",
-          "publicationDate": "2014; current online",
+          "publicationDate": "2014 (current IDSA guideline page accessed 2027-01-01)",
           "title": "Skin and Soft Tissue Infections Guideline",
           "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
@@ -294,7 +324,7 @@
       "sources": [
         {
           "organization": "ASAM",
-          "publicationDate": "2020",
+          "publicationDate": "2020 (ASAM clinical practice guideline; official guideline page last updated 2026-08-14)",
           "title": "Alcohol Withdrawal Management Guideline",
           "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management"
         }
@@ -305,7 +335,7 @@
       "status": "evidence_based_verified",
       "domain": "Pulmonary",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "A severe acute asthma exacerbation requires prompt inhaled SABA, often repeated or continuous, with inhaled ipratropium added for severe attacks and systemic corticosteroids given early. Claim-level source verification remains pending.",
+      "verificationSummary": "GINA 2026 recommends immediate inhaled SABA, inhaled ipratropium, oxygen as indicated, and systemic corticosteroids for severe exacerbations; the keyed answer is supported.",
       "sources": [
         {
           "organization": "Global Initiative for Asthma",
@@ -323,8 +353,8 @@
       "verificationSummary": "Inspiratory throat tightness and stridor during exercise with rapid resolution and poor bronchodilator response suggest inducible laryngeal obstruction.",
       "sources": [
         {
-          "organization": "AAAAI",
-          "publicationDate": "Current online",
+          "organization": "American Academy of Allergy, Asthma & Immunology",
+          "publicationDate": "Current online guidance (accessed 2026-12-31)",
           "title": "Vocal Cord Dysfunction",
           "url": "https://www.aaaai.org/tools-for-the-public/conditions-library/asthma/vocal-cord-dysfunction"
         }
@@ -338,8 +368,8 @@
       "verificationSummary": "Type 4 RTA is a hyperkalemic normal-anion-gap metabolic acidosis caused by hypoaldosteronism or aldosterone resistance.",
       "sources": [
         {
-          "organization": "Merck Manual",
-          "publicationDate": "Current online",
+          "organization": "Merck Manual Professional Edition",
+          "publicationDate": "Current online review (accessed 2026-12-31)",
           "title": "Renal Tubular Acidosis",
           "url": "https://www.merckmanuals.com/professional/endocrine-and-metabolic-disorders/acid-base-regulation-and-disorders/renal-tubular-acidosis"
         }
@@ -354,7 +384,7 @@
       "sources": [
         {
           "organization": "USPSTF",
-          "publicationDate": "2024",
+          "publicationDate": "2024 (USPSTF final recommendation)",
           "title": "Breast Cancer: Screening",
           "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
         }
@@ -399,7 +429,7 @@
       "sources": [
         {
           "organization": "ACG",
-          "publicationDate": "2020",
+          "publicationDate": "2020 (current ACG achalasia guideline located; accessed 2027-01-01)",
           "title": "ACG Clinical Guidelines: Achalasia",
           "url": "https://journals.lww.com/ajg/fulltext/2020/02000/acg_clinical_guidelines__diagnosis_and_management.12.aspx"
         }
@@ -429,7 +459,7 @@
       "sources": [
         {
           "organization": "AAOS",
-          "publicationDate": "2022",
+          "publicationDate": "2022-03-21 (AAOS clinical practice guideline)",
           "title": "Prevention of Surgical Site Infections After Major Extremity Trauma",
           "url": "https://www.aaos.org/quality/quality-programs/major-extremity-trauma/"
         }
@@ -438,12 +468,12 @@
     {
       "id": "PANCE-0176",
       "status": "claim_supported_current_source",
-      "verificationSummary": "The prior IDSA 2010/2011 guideline is listed as in development for update. The 2026 EAU Urological Infections guideline strongly recommends nitrofurantoin as first-line treatment for cystitis in women and specifies a 5-day course; this supports the keyed answer.",
+      "verificationSummary": "EAU 2026 recommends nitrofurantoin for 5 days as a first-line option for acute uncomplicated cystitis in women; no fever/flank pain supports lower-tract infection.",
       "sources": [
         {
-          "organization": "EAU",
+          "organization": "European Association of Urology",
           "publicationDate": "2026",
-          "title": "EAU Guidelines on Urological Infections",
+          "title": "EAU Guidelines on Urological Infections (2026 limited update)",
           "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
         }
       ]
@@ -476,5 +506,7 @@
     "B": 5,
     "C": 5,
     "D": 5
-  }
+  },
+  "sourceCurrency": "Source currentness reviewed for all 20; older source dates and current guideline status explicitly qualified.",
+  "overall": "structural and targeted evidence checks pass; source-currentness reviewed for all 20; full semantic duplicate adjudication remains separate"
 }
