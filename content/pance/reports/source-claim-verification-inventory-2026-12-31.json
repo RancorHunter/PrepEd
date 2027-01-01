@@ -24160,7 +24160,7 @@
     },
     {
       "batch": 48,
-      "sha": "927642cc60b405329462f9ae701233d33220012f",
+      "sha": "c0cd7d8874ba3eae98163ebc6bf8d1e25f69f14d",
       "questionCount": 20,
       "questions": [
         {
@@ -24174,12 +24174,29 @@
           "rationale": "Pulmonary vascular remodeling from longstanding left-to-right shunting can reverse shunt flow.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Eisenmenger syndrome",
-              "url": "https://www.heart.org/en/health-topics/congenital-heart-defects"
+              "organization": "American Heart Association and American College of Cardiology",
+              "publicationDate": "2018",
+              "title": "Guideline for the Management of Adults With Congenital Heart Disease",
+              "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000603"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Rheumatic fever is acquired inflammation, not shunt reversal.",
+            "B": "Tetralogy is a distinct congenital lesion; acquired pulmonary vascular disease in VSD indicates Eisenmenger.",
+            "C": "",
+            "D": "HCM causes outflow obstruction, not shunt reversal."
+          },
+          "clinicalPearl": "New cyanosis in an unrepaired shunt suggests Eisenmenger physiology.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AHA/ACC 2018 adult congenital heart disease guideline describes Eisenmenger physiology as advanced pulmonary vascular disease with bidirectional or reversed shunting and cyanosis in an unrepaired systemic-to-pulmonary shunt."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AHA/ACC 2018 adult congenital heart disease guideline describes Eisenmenger physiology as advanced pulmonary vascular disease with bidirectional or reversed shunting and cyanosis in an unrepaired systemic-to-pulmonary shunt."
+          }
         },
         {
           "id": "PANCE-0962",
@@ -24189,15 +24206,32 @@
           "stem": "S. aureus endocarditis with acute severe mitral regurgitation and pulmonary edema. Next step?",
           "answer": "D",
           "answerText": "Urgent cardiothoracic surgical evaluation and continued IV antimicrobials",
-          "rationale": "Acute severe valve regurgitation with pulmonary edema requires urgent surgical assessment and IV targeted antibiotics.",
+          "rationale": "Acute severe mitral regurgitation with pulmonary edema in S. aureus endocarditis is an emergency surgical indication. Obtain urgent cardiothoracic surgical evaluation, continue IV targeted antimicrobials, and manage in an experienced endocarditis center; do not wait for completion of antibiotics.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Endocarditis—acute valve failure",
-              "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Endocarditis"
+              "organization": "European Society of Cardiology",
+              "publicationDate": "2023",
+              "title": "ESC Guidelines for the Management of Endocarditis",
+              "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Delay risks rapid hemodynamic deterioration.",
+            "B": "Oral outpatient therapy is inappropriate for complicated S. aureus endocarditis.",
+            "C": "Diuresis may temporize but cannot correct destructive valve failure.",
+            "D": ""
+          },
+          "clinicalPearl": "Endocarditis with acute valve dysfunction and heart failure needs urgent surgical involvement.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ESC 2023 endocarditis guideline: acute severe mitral regurgitation with pulmonary edema or cardiogenic shock requires emergency surgery; continue IV targeted antimicrobials and involve endocarditis team."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ESC 2023 endocarditis guideline: acute severe mitral regurgitation with pulmonary edema or cardiogenic shock requires emergency surgery; continue IV targeted antimicrobials and involve endocarditis team."
+          }
         },
         {
           "id": "PANCE-0963",
@@ -24206,16 +24240,39 @@
           "task": "diagnostic_studies",
           "stem": "Triphasic finger color changes, digital ulcers, puffy fingers, telangiectasias. Best evaluation?",
           "answer": "A",
-          "answerText": "Evaluate connective-tissue disease; consider nailfold capillaroscopy",
-          "rationale": "Ulcers and connective-tissue findings suggest secondary Raynaud, particularly systemic sclerosis.",
+          "answerText": "Evaluate for systemic sclerosis/connective-tissue disease with ANA and disease-specific antibodies; consider nailfold capillaroscopy",
+          "rationale": "Digital ulcers, puffy fingers and telangiectasias suggest secondary Raynaud phenomenon due to systemic sclerosis. Evaluate for connective-tissue disease with ANA and disease-specific antibodies and consider nailfold capillaroscopy; avoid nonselective beta blockers that may worsen vasospasm.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Secondary Raynaud phenomenon",
+              "organization": "National Institute of Arthritis and Musculoskeletal and Skin Diseases",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Raynaud's Phenomenon",
               "url": "https://www.niams.nih.gov/health-topics/raynauds-phenomenon"
+            },
+            {
+              "organization": "EULAR",
+              "publicationDate": "2023",
+              "title": "Recommendations for the Treatment of Systemic Sclerosis",
+              "url": "https://ard.bmj.com/content/82/5/581"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Primary Raynaud is usually uncomplicated without ulcers or systemic findings.",
+            "C": "Nonselective beta blockers may worsen peripheral vasospasm.",
+            "D": "Carpal tunnel does not cause episodic triphasic color changes."
+          },
+          "clinicalPearl": "Digital ulcers or autoimmune features suggest secondary Raynaud.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "NIAMS and EULAR guidance support secondary Raynaud evaluation when digital ulcers and systemic sclerosis features are present; assess ANA/systemic-sclerosis antibodies and nailfold capillaroscopy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "NIAMS and EULAR guidance support secondary Raynaud evaluation when digital ulcers and systemic sclerosis features are present; assess ANA/systemic-sclerosis antibodies and nailfold capillaroscopy."
+          }
         },
         {
           "id": "PANCE-0964",
@@ -24228,12 +24285,29 @@
           "rationale": "Coal dust causes upper-lobe nodules and can progress to massive fibrosis.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Coal workers' pneumoconiosis",
+              "organization": "National Institute for Occupational Safety and Health",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Coal Workers' Health Surveillance Program / Respiratory Diseases",
               "url": "https://www.cdc.gov/niosh/mining/topics/respiratorydiseases.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Asbestosis more often causes lower-lobe fibrosis and pleural plaques.",
+            "B": "",
+            "C": "Hypersensitivity pneumonitis follows organic antigen exposure.",
+            "D": "Silicosis follows silica exposure and may show eggshell nodes."
+          },
+          "clinicalPearl": "Coal dust classically causes upper-lobe nodular disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "NIOSH describes coal workers' pneumoconiosis as coal-dust lung disease, classically small upper-lobe opacities that may progress to progressive massive fibrosis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "NIOSH describes coal workers' pneumoconiosis as coal-dust lung disease, classically small upper-lobe opacities that may progress to progressive massive fibrosis."
+          }
         },
         {
           "id": "PANCE-0965",
@@ -24246,12 +24320,29 @@
           "rationale": "Serial peak-flow records demonstrate reproducible work-related airflow variation.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Occupational asthma",
-              "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosis/index.html"
+              "organization": "Centers for Disease Control and Prevention / NIOSH",
+              "publicationDate": "Current online guidance; accessed 2027-01-01",
+              "title": "Diagnosing Work-related Asthma",
+              "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Radiography does not establish variable obstruction.",
+            "B": "D-dimer evaluates thromboembolism, not occupational asthma.",
+            "C": "Culture does not diagnose occupational asthma.",
+            "D": ""
+          },
+          "clinicalPearl": "Pair symptom diary with serial peak flows to assess work-related asthma.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "CDC/NIOSH recommends serial peak expiratory flow readings during work and away from work, multiple times daily over several weeks, to demonstrate work-related airflow variation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "CDC/NIOSH recommends serial peak expiratory flow readings during work and away from work, multiple times daily over several weeks, to demonstrate work-related airflow variation."
+          }
         },
         {
           "id": "PANCE-0966",
@@ -24264,12 +24355,29 @@
           "rationale": "HIVAN features collapsing FSGS, heavy proteinuria, rapid decline, and enlarged kidneys.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "HIV-associated nephropathy",
-              "url": "https://www.hivguidelines.org/guideline/hiv-and-chronic-kidney-disease/"
+              "organization": "HIV Medicine Association / Infectious Diseases Society of America",
+              "publicationDate": "2014",
+              "title": "Clinical Practice Guideline for the Management of Chronic Kidney Disease in Patients Infected With HIV",
+              "url": "https://www.idsociety.org/practice-guideline/chronic-kidney-disease-in-hiv/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "IgA nephropathy commonly causes episodic hematuria.",
+            "C": "Membranous nephropathy has subepithelial immune deposits.",
+            "D": "AIN is often medication-associated with interstitial inflammation."
+          },
+          "clinicalPearl": "HIV with heavy proteinuria and rapid renal decline suggests HIVAN; start/optimize ART and involve nephrology, with biopsy when needed to confirm.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "HIVMA/IDSA CKD guideline supports considering HIV-associated nephropathy with heavy proteinuria, rapid renal decline and collapsing FSGS; prompt ART is central and biopsy confirms diagnosis when needed. Source is 2014 and disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "HIVMA/IDSA CKD guideline supports considering HIV-associated nephropathy with heavy proteinuria, rapid renal decline and collapsing FSGS; prompt ART is central and biopsy confirms diagnosis when needed. Source is 2014 and disclosed."
+          }
         },
         {
           "id": "PANCE-0967",
@@ -24282,12 +24390,29 @@
           "rationale": "Fibrotic tunica albuginea plaque causes acquired curvature, pain, or erectile dysfunction.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Peyronie disease",
+              "organization": "Urology Care Foundation",
+              "publicationDate": "Current patient resource; accessed 2027-01-01",
+              "title": "Peyronie's Disease",
               "url": "https://www.urologyhealth.org/urology-a-z/p/peyronies-disease"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Priapism is prolonged erection, not chronic curvature.",
+            "B": "",
+            "C": "Phimosis is inability to retract foreskin.",
+            "D": "Epididymitis causes scrotal pain and epididymal tenderness."
+          },
+          "clinicalPearl": "Acquired curvature with plaque suggests Peyronie disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Urology Care Foundation describes acquired penile curvature and palpable tunical plaque as characteristic of Peyronie disease; assess erectile function, pain and phase of disease."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Urology Care Foundation describes acquired penile curvature and palpable tunical plaque as characteristic of Peyronie disease; assess erectile function, pain and phase of disease."
+          }
         },
         {
           "id": "PANCE-0968",
@@ -24300,12 +24425,29 @@
           "rationale": "Ischemic priapism is an emergency; aspiration/irrigation and intracavernosal phenylephrine are first-line.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Ischemic priapism",
+              "organization": "American Urological Association and Sexual Medicine Society of North America",
+              "publicationDate": "2022",
+              "title": "Acute Ischemic Priapism: AUA/SMSNA Guideline",
               "url": "https://www.auanet.org/guidelines-and-quality/guidelines/acute-ischemic-priapism"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Observation risks corporal ischemia and permanent dysfunction.",
+            "B": "Antibiotics do not treat ischemic priapism.",
+            "C": "",
+            "D": "Prosthesis is not initial management."
+          },
+          "clinicalPearl": "Painful rigid erection lasting more than 4 hours is ischemic priapism; urgent aspiration/irrigation plus intracavernosal phenylephrine is first-line.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AUA/SMSNA 2022 guideline supports urgent corporal aspiration/irrigation and intracavernosal phenylephrine as first-line treatment for acute ischemic priapism; monitor BP and heart rate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AUA/SMSNA 2022 guideline supports urgent corporal aspiration/irrigation and intracavernosal phenylephrine as first-line treatment for acute ischemic priapism; monitor BP and heart rate."
+          }
         },
         {
           "id": "PANCE-0969",
@@ -24318,12 +24460,35 @@
           "rationale": "Paget disease causes accelerated disorganized remodeling, elevated ALP, and often normal calcium/phosphate.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Paget disease of bone",
-              "url": "https://www.niams.nih.gov/health-topics/pagets-disease-bone"
+              "organization": "Endocrine Society",
+              "publicationDate": "2014-12-19",
+              "title": "Paget's Disease of Bone: Clinical Practice Guideline",
+              "url": "https://www.endocrine.org/clinical-practice-guidelines/pagets-disease-of-bone"
+            },
+            {
+              "organization": "Endotext, NCBI Bookshelf",
+              "publicationDate": "Current online chapter; accessed 2027-01-01",
+              "title": "Paget's Disease of Bone",
+              "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK279033/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Myeloma typically causes lytic lesions and may cause anemia or hypercalcemia.",
+            "B": "Osteoporosis reduces bone density without focal expansion or mixed lesions.",
+            "C": "Osteomalacia is defective mineralization with vitamin D-related changes.",
+            "D": ""
+          },
+          "clinicalPearl": "Focal bone enlargement with isolated ALP elevation may indicate Paget disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Endocrine Society 2014 guideline supports radiographs of affected bones and bone scan to determine extent; ALP is a useful activity marker, though normal ALP does not exclude limited monostotic disease."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Endocrine Society 2014 guideline supports radiographs of affected bones and bone scan to determine extent; ALP is a useful activity marker, though normal ALP does not exclude limited monostotic disease."
+          }
         },
         {
           "id": "PANCE-0970",
@@ -24336,12 +24501,35 @@
           "rationale": "Sunburst metaphyseal lesion suggests osteosarcoma; biopsy must be planned by orthopedic oncology.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Osteosarcoma",
+              "organization": "National Cancer Institute",
+              "publicationDate": "Current online PDQ; accessed 2027-01-01",
+              "title": "Osteosarcoma Treatment (PDQ)",
               "url": "https://www.cancer.gov/types/bone/patient/osteosarcoma-treatment-pdq"
+            },
+            {
+              "organization": "ESMO–EURACAN–GENTURIS",
+              "publicationDate": "2021",
+              "title": "Bone Sarcomas: Clinical Practice Guideline",
+              "url": "https://www.annalsofoncology.org/article/S0923-7534(21)02179-7/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Observation delays diagnosis of aggressive malignancy.",
+            "C": "Antibiotics do not treat suspected bone cancer absent infection evidence.",
+            "D": "Unplanned excision can compromise definitive surgery."
+          },
+          "clinicalPearl": "Suspected osteosarcoma should be referred to orthopedic oncology before biopsy; the biopsy tract must be planned with definitive surgery.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Suspected osteosarcoma requires imaging and urgent orthopedic oncology referral; biopsy should be planned/performed by the treating sarcoma team to avoid contaminating surgical planes."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Suspected osteosarcoma requires imaging and urgent orthopedic oncology referral; biopsy should be planned/performed by the treating sarcoma team to avoid contaminating surgical planes."
+          }
         },
         {
           "id": "PANCE-0971",
@@ -24354,12 +24542,29 @@
           "rationale": "An enlarging deep mass over 5 cm is suspicious for sarcoma; MRI and referral should precede biopsy.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Soft-tissue sarcoma",
-              "url": "https://www.cancer.gov/types/soft-tissue-sarcoma/patient/adult-soft-tissue-treatment-pdq"
+              "organization": "ESMO–EURACAN–GENTURIS",
+              "publicationDate": "2021",
+              "title": "Soft Tissue and Visceral Sarcomas: Clinical Practice Guidelines",
+              "url": "https://www.sciencedirect.com/science/article/pii/S0923753421021840"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "No evidence of abscess supports drainage.",
+            "B": "Steroids do not evaluate an enlarging mass.",
+            "C": "",
+            "D": "Painlessness does not exclude malignancy."
+          },
+          "clinicalPearl": "An enlarging deep soft-tissue mass or superficial lesion ≥5 cm warrants early sarcoma-center referral before biopsy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ESMO–EURACAN–GENTURIS guideline recommends early referral of unexplained deep soft-tissue masses or superficial masses ≥5 cm to a specialist sarcoma center; MRI and planned biopsy follow specialist assessment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ESMO–EURACAN–GENTURIS guideline recommends early referral of unexplained deep soft-tissue masses or superficial masses ≥5 cm to a specialist sarcoma center; MRI and planned biopsy follow specialist assessment."
+          }
         },
         {
           "id": "PANCE-0972",
@@ -24368,16 +24573,39 @@
           "task": "clinical_intervention",
           "stem": "Fever, hypotension, confusion, elevated lactate, RUQ tenderness. Best initial approach?",
           "answer": "D",
-          "answerText": "Prompt cultures if no delay, broad IV antibiotics, resuscitation, urgent source-control assessment",
-          "rationale": "Sepsis with shock physiology and possible biliary source requires prompt IV antimicrobials, resuscitation, source identification, and control.",
+          "answerText": "Prompt cultures if no delay, broad IV antibiotics, resuscitation, and urgent biliary drainage/source control (usually ERCP) after initial stabilization",
+          "rationale": "Fever, RUQ pain, hypotension and confusion suggest severe acute cholangitis with sepsis-induced organ dysfunction. Obtain cultures if this does not delay treatment, start broad IV antibiotics and resuscitate immediately, then arrange urgent biliary drainage (usually ERCP) after initial stabilization.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Sepsis—biliary source",
+              "organization": "Society of Critical Care Medicine and European Society of Intensive Care Medicine",
+              "publicationDate": "2021",
+              "title": "Surviving Sepsis Campaign International Guidelines for Management of Sepsis and Septic Shock",
               "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-guidelines-2021"
+            },
+            {
+              "organization": "Tokyo Guidelines",
+              "publicationDate": "2018",
+              "title": "Management Bundles for Acute Cholangitis and Cholecystitis",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jhbp.519"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting for cultures delays time-critical treatment.",
+            "B": "Oral therapy is inappropriate for hypotension and altered mental status.",
+            "C": "Antipyretics do not treat infection or shock.",
+            "D": ""
+          },
+          "clinicalPearl": "Severe cholangitis requires prompt IV antibiotics, resuscitation and urgent biliary drainage after initial stabilization.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Surviving Sepsis Campaign supports immediate resuscitation and prompt antimicrobials; Tokyo Guidelines classify hypotension/altered consciousness as severe cholangitis requiring organ support and urgent biliary drainage after initial stabilization."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Surviving Sepsis Campaign supports immediate resuscitation and prompt antimicrobials; Tokyo Guidelines classify hypotension/altered consciousness as severe cholangitis requiring organ support and urgent biliary drainage after initial stabilization."
+          }
         },
         {
           "id": "PANCE-0973",
@@ -24387,15 +24615,44 @@
           "stem": "Child bitten on hand by stray dog that escapes and cannot be observed. Management?",
           "answer": "B",
           "answerText": "Irrigate, assess structural injury/tetanus/antibiotics, coordinate rabies risk assessment/PEP",
-          "rationale": "Hand bites are infection-prone; irrigate, assess tendon/joint injury, tetanus, antibiotic prophylaxis, and rabies risk.",
+          "rationale": "A hand bite is high risk for infection and deep structural injury. Irrigate thoroughly, assess tendons/joints/neurovascular structures, update tetanus, and provide amoxicillin-clavulanate prophylaxis when indicated. Because the stray dog is unavailable, promptly contact public health to assess rabies exposure and initiate PEP if recommended.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Dog bite—rabies risk",
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "Current online guidance; accessed 2027-01-01",
+              "title": "Healthy Pets, Healthy People: Dogs",
               "url": "https://www.cdc.gov/healthypets/pets/dogs.html"
+            },
+            {
+              "organization": "Infectious Diseases Society of America",
+              "publicationDate": "2014",
+              "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
+              "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+            },
+            {
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "Current online guidance; accessed 2027-01-01",
+              "title": "Rabies Post-exposure Prophylaxis Guidance",
+              "url": "https://www.cdc.gov/rabies/hcp/clinical-care/post-exposure-prophylaxis.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Tight primary closure may increase infection risk in hand puncture wounds.",
+            "B": "",
+            "C": "Rabies prophylaxis must precede symptoms.",
+            "D": "Topical therapy does not address deep injury, tetanus, or rabies."
+          },
+          "clinicalPearl": "Hand bites and unavailable animals require prompt wound care and rabies risk assessment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Hand bites are high risk for infection; irrigate, assess tendon/joint injury and tetanus, consider amoxicillin-clavulanate prophylaxis, and urgently coordinate rabies risk assessment/PEP when animal is unavailable."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Hand bites are high risk for infection; irrigate, assess tendon/joint injury and tetanus, consider amoxicillin-clavulanate prophylaxis, and urgently coordinate rabies risk assessment/PEP when animal is unavailable."
+          }
         },
         {
           "id": "PANCE-0974",
@@ -24408,12 +24665,29 @@
           "rationale": "Persistent candidemia requires reassessment of susceptibility, therapy, source control, and metastatic complications.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Persistent candidemia",
+              "organization": "Infectious Diseases Society of America",
+              "publicationDate": "2016",
+              "title": "Clinical Practice Guideline for the Management of Candidiasis",
               "url": "https://www.idsociety.org/practice-guideline/candidiasis/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Fever improvement does not establish bloodstream clearance.",
+            "C": "Candida in blood should not be dismissed as routine contamination.",
+            "D": "Topical therapy cannot treat invasive bloodstream infection."
+          },
+          "clinicalPearl": "Persistent candidemia requires documented clearance and investigation for dissemination.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "IDSA 2016 candidemia guideline supports repeat blood cultures daily/every other day, susceptibility reassessment, echinocandin therapy in most patients, catheter source control when safe, and evaluation for metastatic infection if persistent."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "IDSA 2016 candidemia guideline supports repeat blood cultures daily/every other day, susceptibility reassessment, echinocandin therapy in most patients, catheter source control when safe, and evaluation for metastatic infection if persistent."
+          }
         },
         {
           "id": "PANCE-0975",
@@ -24426,12 +24700,29 @@
           "rationale": "Essential thrombocythemia is a clonal myeloproliferative neoplasm with sustained thrombocytosis, often JAK2/CALR/MPL mutated.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Essential thrombocythemia",
-              "url": "https://www.cancer.gov/types/myeloproliferative/patient/chronic-treatment-pdq"
+              "organization": "International Consensus Classification",
+              "publicationDate": "2022",
+              "title": "International Consensus Classification of Myeloid Neoplasms and Acute Leukemias",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9479031/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Reactive thrombocytosis is secondary and does not explain clonal JAK2.",
+            "B": "CLL is lymphoid malignancy, not isolated clonal thrombocytosis.",
+            "C": "",
+            "D": "Aplastic anemia causes cytopenias, not thrombocytosis."
+          },
+          "clinicalPearl": "Persistent thrombocytosis with JAK2 mutation after excluding reactive causes supports essential thrombocythemia; marrow morphology and exclusion of other MPNs complete classification.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ICC 2022 ET criteria include sustained platelets ≥450 ×10⁹/L, marrow megakaryocytic proliferation and JAK2/CALR/MPL mutation or other clonal evidence after excluding reactive causes and other myeloid neoplasms."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ICC 2022 ET criteria include sustained platelets ≥450 ×10⁹/L, marrow megakaryocytic proliferation and JAK2/CALR/MPL mutation or other clonal evidence after excluding reactive causes and other myeloid neoplasms."
+          }
         },
         {
           "id": "PANCE-0976",
@@ -24444,12 +24735,29 @@
           "rationale": "Primary myelofibrosis causes marrow fibrosis, extramedullary hematopoiesis, splenomegaly, anemia, and teardrop cells.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Primary myelofibrosis",
-              "url": "https://www.cancer.gov/types/myeloproliferative/patient/myelofibrosis-treatment-pdq"
+              "organization": "International Consensus Classification",
+              "publicationDate": "2022",
+              "title": "International Consensus Classification of Myeloid Neoplasms and Acute Leukemias",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9479031/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Iron deficiency does not explain massive splenomegaly and leukoerythroblastosis.",
+            "B": "",
+            "C": "ITP causes isolated thrombocytopenia, not this smear pattern.",
+            "D": "ALL usually presents with blasts and acute marrow failure."
+          },
+          "clinicalPearl": "Teardrop erythrocytes, leukoerythroblastosis and massive splenomegaly suggest myelofibrosis; confirm with marrow and molecular evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ICC 2022 PMF criteria include marrow megakaryocytic atypia with reticulin/collagen fibrosis, clonal marker and clinical minor criteria such as anemia, splenomegaly, elevated LDH or leukoerythroblastosis; teardrop cells support the phenotype."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ICC 2022 PMF criteria include marrow megakaryocytic atypia with reticulin/collagen fibrosis, clonal marker and clinical minor criteria such as anemia, splenomegaly, elevated LDH or leukoerythroblastosis; teardrop cells support the phenotype."
+          }
         },
         {
           "id": "PANCE-0977",
@@ -24462,12 +24770,29 @@
           "rationale": "Type 2 diabetes requires comprehensive dilated eye examination at diagnosis; validated retinal photography may be an alternative.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Diabetic retinopathy screening",
-              "url": "https://diabetesjournals.org/care/issue/47/Supplement_1"
+              "organization": "American Diabetes Association",
+              "publicationDate": "2026",
+              "title": "Standards of Care in Diabetes—2026: Retinopathy, Neuropathy, and Foot Care",
+              "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting for symptoms misses asymptomatic disease.",
+            "B": "Screening is not limited to very high HbA1c.",
+            "C": "Visual acuity alone does not adequately assess retina.",
+            "D": ""
+          },
+          "clinicalPearl": "Diabetic retinopathy may be asymptomatic; screening begins at type 2 diagnosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "ADA Standards of Care 2026 recommends initial dilated comprehensive eye examination at diagnosis of type 2 diabetes; validated retinal photography/AI may be used in screening programs."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ADA Standards of Care 2026 recommends initial dilated comprehensive eye examination at diagnosis of type 2 diabetes; validated retinal photography/AI may be used in screening programs."
+          }
         },
         {
           "id": "PANCE-0978",
@@ -24480,12 +24805,29 @@
           "rationale": "Proliferative retinopathy causes neovascularization and may lead to vitreous hemorrhage or tractional detachment; prompt retinal treatment is needed.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Proliferative diabetic retinopathy",
-              "url": "https://www.aao.org/education/preferred-practice-pattern/diabetic-retinopathy-ppp"
+              "organization": "American Academy of Ophthalmology",
+              "publicationDate": "2024",
+              "title": "Diabetic Retinopathy Preferred Practice Pattern",
+              "url": "https://aao.org/education/preferred-practice-pattern/diabetic-retinopathy-ppp"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Delayed routine screening risks irreversible vision loss.",
+            "C": "Antibiotics do not treat retinal neovascularization.",
+            "D": "Glasses do not address proliferative disease or hemorrhage."
+          },
+          "clinicalPearl": "New floaters may signal vitreous hemorrhage; proliferative disease needs urgent retinal care.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AAO 2024 PPP supports prompt retina specialist treatment for proliferative diabetic retinopathy; PRP remains important and anti-VEGF is effective in selected cases."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAO 2024 PPP supports prompt retina specialist treatment for proliferative diabetic retinopathy; PRP remains important and anti-VEGF is effective in selected cases."
+          }
         },
         {
           "id": "PANCE-0979",
@@ -24495,15 +24837,32 @@
           "stem": "Resistant hypertension, recurrent flash pulmonary edema, asymmetric kidneys, creatinine rise after ACE inhibitor. Suspect?",
           "answer": "B",
           "answerText": "Atherosclerotic renal artery stenosis",
-          "rationale": "Bilateral renal artery stenosis can cause resistant hypertension, ACE inhibitor-associated creatinine rise, and flash pulmonary edema.",
+          "rationale": "Atherosclerotic renal artery stenosis can cause resistant hypertension, flash pulmonary edema and a creatinine rise after ACE inhibitor/ARB therapy, especially with bilateral disease or a solitary functioning kidney. Recurrent pulmonary edema is a high-risk phenotype warranting specialist assessment for revascularization; routine stenting is not indicated for most stable patients.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Renal artery stenosis—flash pulmonary edema",
+              "organization": "American Heart Association",
+              "publicationDate": "2022",
+              "title": "Revascularization for Renovascular Disease: A Scientific Statement",
               "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000217"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Minimal change causes nephrotic syndrome, not renovascular hypertension.",
+            "B": "",
+            "C": "Cystitis does not cause resistant hypertension or pulmonary edema.",
+            "D": "RCC does not explain the classic renovascular pattern."
+          },
+          "clinicalPearl": "Resistant hypertension plus flash pulmonary edema should prompt evaluation for renal artery stenosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "AHA 2022 statement supports considering revascularization for recurrent pulmonary edema/heart failure with atherosclerotic renovascular disease; routine stenting does not benefit most stable patients."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AHA 2022 statement supports considering revascularization for recurrent pulmonary edema/heart failure with atherosclerotic renovascular disease; routine stenting does not benefit most stable patients."
+          }
         },
         {
           "id": "PANCE-0980",
@@ -24513,15 +24872,32 @@
           "stem": "Diabetes, recent bacteremia, severe back pain, fever, progressive leg weakness, urinary retention. Next step?",
           "answer": "C",
           "answerText": "Emergency MRI with contrast, blood cultures, IV antibiotics, urgent spine consultation",
-          "rationale": "Spinal epidural abscess with neurologic deficits is an emergency; obtain urgent MRI, cultures, IV antimicrobials, and surgical consultation.",
+          "rationale": "Spinal epidural abscess with progressive weakness and urinary retention is a neurologic emergency. Obtain urgent MRI with gadolinium, blood cultures, start IV antibiotics promptly, and arrange immediate spine/neurosurgical consultation for possible decompression.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Spinal epidural abscess",
+              "organization": "NCBI Bookshelf / StatPearls",
+              "publicationDate": "Current online review; accessed 2027-01-01",
+              "title": "Spinal Epidural Abscess",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK441890/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient analgesia delays treatment of compressive infection.",
+            "B": "Plain radiographs cannot exclude epidural abscess.",
+            "C": "",
+            "D": "Physical therapy is unsafe before excluding spinal compression."
+          },
+          "clinicalPearl": "Back pain with fever and evolving neurologic or sphincter deficits requires emergency MRI, IV antibiotics and urgent spine consultation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness review completed",
+            "claimAssessment": "Spinal epidural abscess with progressive neurologic deficits requires emergency MRI with contrast, blood cultures, prompt IV antibiotics and urgent neurosurgical/spine consultation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Spinal epidural abscess with progressive neurologic deficits requires emergency MRI with contrast, blood cultures, prompt IV antibiotics and urgent neurosurgical/spine consultation."
+          }
         }
       ]
     },
@@ -28572,14 +28948,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1318,
+    "referenceRecords": 1324,
     "uniqueUrls": 1048,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 352,
-    "pre2020ReferenceRecords": 214,
-    "uniquePre2020Urls": 160,
-    "questionLevelAuditsRecorded": 280,
-    "answerRationaleDistractorAuditsRecorded": 280,
+    "referencesWithoutPublicationDate": 341,
+    "pre2020ReferenceRecords": 220,
+    "uniquePre2020Urls": 164,
+    "questionLevelAuditsRecorded": 300,
+    "answerRationaleDistractorAuditsRecorded": 300,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -28587,6 +28963,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 047. Publication-date counts exclude non-date placeholders. Missing dates are not treated as evidence of outdatedness. Targeted source-currentness and claim-level checks are recorded for audited questions; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 048. Publication-date counts exclude non-date placeholders. Missing dates are not treated as evidence of outdatedness. Targeted source-currentness and claim-level checks are recorded for audited questions; full source-by-source adjudication of remaining references is in progress."
   }
 }
