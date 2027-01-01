@@ -319,3 +319,31 @@ Batch 051 (PANCE-1021–PANCE-1040) has been mapped to primary taxonomy clusters
 This batch adds distinct congenital and structural cardiac diagnoses, cardiomyopathy and inherited arrhythmia management/surveillance, pulmonary vascular disease and PE imaging, oxygen therapy, pleural-fluid classification, lung-cancer nodal staging, alpha-1 antitrypsin deficiency, occupational/restrictive lung assessment, and pulmonary hypertension confirmation. Repeated cardiovascular and pulmonary subjects are retained because these questions test different diagnoses, diagnostic procedures, treatment decisions, or surveillance tasks.
 
 Across Batches 051–062, **240 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,020 questions remain to be mapped. These primary associations do not prove that all component conditions, clinical tasks, or the 164 illustrative headings are adequately covered. The original topic outline remains the coverage target; do not remove repeated subjects merely to reduce repetition.
+
+
+## Addendum — Batch 050 mapping (2027-01-01)
+
+Batch 050 (PANCE-1001–PANCE-1020) has been mapped by primary tested clinical objective. Each of the 20 question records now has a valid `topicInventoryId`, and each matching taxonomy cluster includes the question in `associatedQuestionIds`.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-1001 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-1002 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-1003 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-1004, PANCE-1005, PANCE-1006 | 3 |
+| PANCE-RENAL-005 — Nephrolithiasis, dialysis, and renal replacement care | PANCE-1007 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-1008 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-1009, PANCE-1010 | 2 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-1011 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-1012 | 1 |
+| PANCE-REPRO-005 — Breast disorders and reproductive neoplasms | PANCE-1013, PANCE-1014 | 2 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-1015 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-1016 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-1017 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-1018 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-1019 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-1020 | 1 |
+
+This batch adds short-bowel malabsorption, autoimmune pancreatitis and postoperative ileus; neuromuscular diagnosis and acute deterioration management; stone composition and nephrogenic diabetes insipidus; microbiologic diagnosis and fulminant infection treatment; sickle-cell and thrombotic microangiopathy emergencies; reproductive medication/contraception and ectopic-pregnancy management; occupational and inherited pulmonary disease; rheumatic-fever recurrence prevention; septic-joint intervention; and neonatal retinal screening. Repeated pulmonary, neurologic, and hematologic subjects remain because the questions test distinct tasks.
+
+Across Batches 050–062, **260 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,000 questions remain to be mapped. This is not a declaration of adequate topic or 164-heading coverage; condition-level and clinical-task coverage still require separate review.
