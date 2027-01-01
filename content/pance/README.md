@@ -105,3 +105,5 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - Continued source audit: Batch 001 (PANCE-0001–0050) question text and distractors inspected; 14 official source-status checks completed; corrected GOLD 2027 COPD antibiotic criteria in PANCE-0007. Batch 001 remains partial pending the remaining source-to-claim checks. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-001-qa.json`.
 
 - Continued source audit: Batch 002 (PANCE-0051–0070) inspected; 14 official source/claim checks completed; updated PANCE-0055 to ADA 2027 Standards. Six items still need source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-002-qa.json`.
+
+- Continued source audit: Batch 003 (PANCE-0071–0090) inspected; 15 official source/claim checks completed; updated HCM reaffirmation metadata and added newer acute-cholecystitis sources. Five items remain pending source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-003-qa.json`.
