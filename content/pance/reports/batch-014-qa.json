@@ -40,7 +40,55 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Manual topic and clinical-decision comparison against the prior 280 questions; no repeated clinical decision identified."
+    "crossBatchDuplicateScreen": "Manual topic and clinical-decision comparison against the prior 280 questions; no repeated clinical decision identified.",
+    "claimLevelChecksCompletedForAll20": true,
+    "sourceCurrentnessAuditDate": "2027-01-01",
+    "currentnessFindings": {
+      "PANCE-0281": "AHA 2024 scientific statement is the current major U.S. KD update located; principal clinical features and early diagnosis claims match.",
+      "PANCE-0282": "2015 revised Jones criteria remain the CDC-recommended diagnostic criteria (CDC page updated 2025-08-06); WHO 2024 guideline is current for prevention/diagnosis and management context. A 2–4 week post-GAS latency is consistent with the question.",
+      "PANCE-0283": "2025 ESC myocarditis/pericarditis guideline and 2025 ACC pericarditis consensus are current. Tamponade reduces diastolic filling when pericardial pressure compromises cardiac chamber filling; reduced preload lowers stroke volume and output.",
+      "PANCE-0284": "Endotext 2023 physiology review remains suitable for the established glucagon response: increased hepatic glycogenolysis and gluconeogenesis during fasting.",
+      "PANCE-0285": "2016 AAO-HNSF OME guideline remains the direct source for hearing assessment in at-risk children with OME of any duration. The 2022 tympanostomy-tube update reinforces identifying children at risk for speech/language/learning problems and considering persistence risk.",
+      "PANCE-0286": "USPSTF 2017 recommendation remains posted and recommends at least one screening between ages 3 and 5; the USPSTF explicitly lists this topic as update in progress. Do not imply a newer final recommendation.",
+      "PANCE-0287": "AAP 6-month health supervision resource updated 2026-02 supports age-appropriate complementary foods and emphasis on iron-rich foods from around 6 months.",
+      "PANCE-0288": "AASLD 2023 educational review supports transferrin saturation as initial screen and HFE testing when TS is at least 45%; this is an educational clinical resource, not a formal AASLD practice guideline.",
+      "PANCE-0289": "POSNA current online SCFE guidance supports posterior/medial displacement of the epiphysis relative to the metaphysis and urgent orthopedic assessment.",
+      "PANCE-0290": "ILAE diagnostic criteria page last updated 2024-06-30; frequent brief typical absences and hyperventilation activation are consistent. EEG typically shows generalized 2.5–4 Hz spike-wave.",
+      "PANCE-0291": "Epilepsy Foundation current online safety guidance supports water, height, bathing and machinery precautions; tailor recommendations to seizure control.",
+      "PANCE-0292": "AAP 2019 ADHD CPG remains the latest AAP clinical practice guideline located; cross-setting impairment, developmental inappropriateness, onset before age 12 and collateral reports are correctly represented.",
+      "PANCE-0293": "AAP autism clinical report (2020) was reaffirmed October 2025; the two core diagnostic domains are social communication/interaction deficits and restricted/repetitive behaviors.",
+      "PANCE-0294": "AAP 2026 SBIRT chapter confirms routine adolescent SBIRT as the framework; preserve confidential, developmentally appropriate screening and explain legal/safety limits of confidentiality.",
+      "PANCE-0295": "AAP 2014 bronchiolitis CPG remains the latest AAP CPG located in this search; it is old and no newer replacement AAP CPG was identified. The question tests the classic URI prodrome followed by first-time lower-airway symptoms, not a treatment recommendation.",
+      "PANCE-0296": "USPSTF 2021 adult tobacco-cessation recommendation remains posted but is explicitly update in progress. Behavioral counseling plus FDA-approved pharmacotherapy applies to nonpregnant adults; pregnant persons have a separate recommendation.",
+      "PANCE-0297": "Current NCBI ABG review supports the inverse relationship between alveolar ventilation and PaCO2 at stable CO2 production.",
+      "PANCE-0298": "USPSTF 2023 recommendation remains current: 0.4–0.8 mg folic acid daily, beginning at least one month before conception and continuing through the first 2–3 months.",
+      "PANCE-0299": "NCBI Bookshelf female reproductive physiology review updated 2023 supports LH-triggered ovulation, corpus luteum progesterone production and secretory endometrial transformation.",
+      "PANCE-0300": "AAPA 2024–2025 Guidelines for Ethical Conduct remain the current ethics document listed on AAPA's governance page; avoid assuming ongoing care of a spouse for a nonurgent new psychiatric disorder and facilitate independent care."
+    },
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0281",
+      "PANCE-0282",
+      "PANCE-0283",
+      "PANCE-0284",
+      "PANCE-0285",
+      "PANCE-0286",
+      "PANCE-0287",
+      "PANCE-0288",
+      "PANCE-0289",
+      "PANCE-0290",
+      "PANCE-0291",
+      "PANCE-0292",
+      "PANCE-0293",
+      "PANCE-0294",
+      "PANCE-0295",
+      "PANCE-0296",
+      "PANCE-0297",
+      "PANCE-0298",
+      "PANCE-0299",
+      "PANCE-0300"
+    ],
+    "remainingSourceChecks": [],
+    "note": "Reconciled source currentness and claims for all 20 items. Added CDC 2025 and WHO 2024 rheumatic fever guidance, ESC/ACC 2025 pericardial guidance, AAO-HNSF 2022 tympanostomy update, and AAP 2026 adolescent SBIRT resource. Explicitly flagged USPSTF 2017 vision and 2021 tobacco recommendations as update-in-progress, and AAP 2014 bronchiolitis guideline as the latest AAP CPG located but old."
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -91,14 +139,14 @@
       "domain": "Cardiovascular",
       "clinicalTask": "history_taking_physical_examination",
       "subcategory": "Acute rheumatic fever—preceding group A streptococcal infection",
-      "source": "Revision of the Jones Criteria for the Diagnosis of Acute Rheumatic Fever"
+      "source": "WHO Guideline on the Prevention and Diagnosis of Rheumatic Fever and Rheumatic Heart Disease"
     },
     {
       "id": "PANCE-0283",
       "domain": "Cardiovascular",
       "clinicalTask": "foundational_scientific_concepts",
       "subcategory": "Cardiac tamponade—impaired ventricular filling physiology",
-      "source": "Cardiac Tamponade"
+      "source": "2025 Concise Clinical Guidance: Diagnosis and Management of Pericarditis"
     },
     {
       "id": "PANCE-0284",
@@ -112,7 +160,7 @@
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "history_taking_physical_examination",
       "subcategory": "Pediatric otitis media with effusion—hearing assessment in an at-risk child",
-      "source": "Clinical Practice Guideline: Otitis Media with Effusion (Update)"
+      "source": "Clinical Practice Guideline: Tympanostomy Tubes in Children (Update)"
     },
     {
       "id": "PANCE-0286",
@@ -175,7 +223,7 @@
       "domain": "Psychiatry/behavioral",
       "clinicalTask": "health_maintenance_prevention",
       "subcategory": "Adolescent substance use—routine screening and brief intervention",
-      "source": "Substance Use Screening, Brief Intervention, and Referral to Treatment"
+      "source": "Screening, Brief Intervention, Referral to Treatment Framework"
     },
     {
       "id": "PANCE-0295",
@@ -253,5 +301,7 @@
       "id": "PANCE-0300",
       "note": "Updated PA ethics reference to the AAPA 2024–2025 Guidelines for Ethical Conduct."
     }
-  ]
+  ],
+  "sourceCurrency": "All 20 sources and exact clinical claims rechecked as of 2027-01-01; older guidelines and update-in-progress statuses are explicitly qualified.",
+  "overall": "Structural checks and targeted evidence review pass; source-currentness and claim-level verification complete for all 20; full semantic duplicate adjudication remains separate."
 }
