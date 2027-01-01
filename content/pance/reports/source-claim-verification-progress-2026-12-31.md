@@ -350,3 +350,55 @@ The outstanding metadata-unverified and pre-2020 records remain to be adjudicate
 | Questions with a recorded complete targeted audit in this pass | 20 |
 
 The blank-date count is a metadata-completeness measure, not the total number of references whose currentness remains unverified. The 20 batch-034 questions have full recorded targeted review. The remainder of the bank still needs the same source-by-source and claim-by-claim work.
+
+
+## Complete targeted audit: batch 035 (PANCE-0701–PANCE-0720)
+
+**Date:** 2026-12-31  
+**Scope:** source-currentness adjudication, keyed-answer and rationale verification, and all three distractor explanations. This is AI-assisted evidence work, not independent clinician sign-off.
+
+| ID | Source-currentness adjudication and answer/rationale finding | Distractor review |
+|---|---|---|
+| 0701 | SVS online AAA recommendations support annual ultrasound for a 4.0–4.9-cm aneurysm. | Immediate repair, no surveillance, and monthly CTA rejected. |
+| 0702 | Current NCBI Bookshelf lung-abscess review accessed; no dedicated major-society guideline found in this pass. Ampicillin-sulbactam provides oral anaerobic and mixed flora coverage. | Azithromycin, oseltamivir, and vancomycin monotherapy lack the needed coverage/indication. |
+| 0703 | ACG 2021 upper-GI bleeding guideline supports hemodynamic stabilization before endoscopy. | Oral iron, colonoscopy before stabilization, and NSAIDs rejected. |
+| 0704 | Society for Endocrinology 2016 emergency hypercalcemia guidance remains the located society protocol. Isotonic IV saline is initial priority in severe symptomatic hypercalcemia. | Fluid restriction, thiazide, and calcium supplementation rejected. |
+| 0705 | Updated to the **2026 AUA kidney-stone medical-management guideline**. Corrected urine-output goal to at least 2.5 L/day; maintain normal dietary calcium and limit sodium. | Calcium restriction, high sodium, and broad fruit/vegetable avoidance rejected. |
+| 0706 | Current NINDS transverse-myelitis resource accessed. Intramedullary lesion with bilateral motor/sensory/autonomic syndrome supports transverse myelitis; longitudinal lesions require consideration of NMOSD. | Cauda equina, peripheral neuropathy, and myasthenia distinctions checked. |
+| 0707 | AAOS/ARCO 2019 CPG recommends MRI for diagnosis of femoral-head osteonecrosis, particularly before radiographic collapse. | Repeat radiograph, DEXA, and lumbar CT rejected. |
+| 0708 | ASH/ISTH/NHF/WFH 2021 VWD diagnostic guideline supports the phenotype and need for VWF antigen/activity and factor VIII testing. | Hemophilia A, ITP, and vitamin K deficiency distinctions checked. |
+| 0709 | AAD 2018 cSCC guideline remains the located formal guideline. Invasive lip SCC is high-risk and needs excision with histologic margin assessment; Mohs is often considered. | Antifungal therapy, observation, and destructive cryotherapy without margin assessment rejected. |
+| 0710 | APA 2020 schizophrenia guideline supports VMAT2 inhibitors for clinically significant tardive dyskinesia. | Benztropine, antipsychotic dose increase, and levodopa rejected. |
+| 0711 | Current AAO uveitis review accessed. Topical steroid/cycloplegic therapy is appropriate under ophthalmology guidance after infectious keratitis is excluded. | Home anesthetic, antibiotic alone, and delayed assessment rejected. |
+| 0712 | ACOG 2021 gestational trophoblastic disease guidance supports the complete-mole diagnostic pattern and serial hCG follow-up after evacuation. | Ectopic pregnancy, missed abortion, and placenta previa distinctions checked. |
+| 0713 | ISPAD 2022 pediatric DKA consensus remains the located guideline. Start continuous IV insulin after initial fluids and potassium assessment; no insulin bolus. | Pre-fluid bolus, withholding fluids, and routine bicarbonate rejected. |
+| 0714 | Replaced older general AAP material with the **2025 AAP Clinical Practice Guideline for Faltering Weight**. Initial assessment is thorough history, examination, development, feeding, and social context; routine broad testing without focal clues is discouraged. | Genetic panel, brain MRI, and thyroid-only workup rejected as initial default. |
+| 0715 | Current CDC coarctation information accessed; upper-body hypertension and weak/delayed leg pulses support coarctation. | PDA, ASD, and tetralogy distinctions checked. |
+| 0716 | CDC latent-TB regimen page updated 2025-04-17; short-course rifamycin regimens preferred for most eligible patients after active TB excluded. | Azithromycin, no treatment, and indiscriminate active-TB therapy rejected. |
+| 0717 | Updated to current NIH OI guidance. **Corrected the question:** at CD4 145, a patient not yet on ART needs PCP prophylaxis with TMP-SMX; Toxoplasma primary prophylaxis is generally indicated at CD4 <100 in seropositive patients, not 145. | Azithromycin, fluconazole, and acyclovir do not provide PCP prophylaxis. |
+| 0718 | Updated to current federal state-by-state mandatory-reporting resource. Clarified that the legal threshold varies by jurisdiction; report when the applicable threshold is met, commonly reasonable suspicion. | Waiting for proof, caregiver permission, and documentation alone rejected. |
+| 0719 | NCBI quantitative synthesis source confirms NNT = 1/absolute risk reduction; ARR 0.05 gives NNT 20. | ARR-as-NNT, NNT 10, and NNT 25 arithmetic errors corrected. |
+| 0720 | ACOG RhD prevention recommendation remains posted; summary updated 2026-09-01. RhIG at 28 weeks and within 72 hours postpartum if infant RhD-positive. | Waiting for fetal anemia, giving anti-D to Rh-positive patients, and deferring to future pregnancies rejected. |
+
+### Batch 035 audit outcome
+
+- 20/20 answer keys checked.
+- 20/20 rationales checked.
+- 60/60 distractor explanations checked.
+- 20/20 references assigned a named source and explicit currentness note.
+- Three content corrections made: PANCE-0705, PANCE-0717, and PANCE-0718.
+- Batch answer positions and question IDs retained.
+
+### Regenerated inventory after batch 035
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1,262 |
+| Unique URLs | 991 |
+| Missing URLs | 0 |
+| Blank publication-date metadata | 235 records / 215 unique URLs |
+| Pre-2020 references | 149 records / 120 unique URLs |
+| Questions with recorded complete targeted audit in batches 034–035 | 40 |
+
+The inventory's blank-date figure is a metadata-completeness measure only. Currentness still needs adjudication for the remaining sources. A pre-2020 publication date is not by itself proof that guidance is obsolete.
