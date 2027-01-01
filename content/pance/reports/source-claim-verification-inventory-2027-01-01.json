@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "Refreshed after complete Batch 001–011 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
+  "status": "Refreshed after complete Batch 001–013 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
   "batches": [
     {
       "batch": 1,
@@ -3899,7 +3899,7 @@
           ]
         }
       ],
-      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age/update qualifications are documented.",
       "sourceAuditSummary": {
         "questionsAudited": 20,
         "fullyClosed": 20,
@@ -4273,7 +4273,7 @@
           ]
         }
       ],
-      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age/update qualifications are documented.",
       "sourceAuditSummary": {
         "questionsAudited": 20,
         "fullyClosed": 20,
@@ -4731,7 +4731,7 @@
           ]
         }
       ],
-      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age/update qualifications are documented.",
       "sourceAuditSummary": {
         "questionsAudited": 20,
         "fullyClosed": 20,
@@ -5117,7 +5117,7 @@
           ]
         }
       ],
-      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age/update qualifications are documented.",
       "sourceAuditSummary": {
         "questionsAudited": 20,
         "fullyClosed": 20,
@@ -5127,7 +5127,7 @@
     },
     {
       "batch": 12,
-      "sha": "b822fa6e6e12c1832a8055efae891f9d622ea09f",
+      "sha": "8e2fa790a09371a14d273eb27986874b160ed9d4",
       "questionCount": 20,
       "questions": [
         {
@@ -5231,6 +5231,12 @@
           "rationale": "Acute diverticulitis commonly causes left lower quadrant pain, fever, and localized tenderness. CT findings of diverticula with segmental wall thickening and pericolic fat stranding support the diagnosis and help identify abscess, perforation, or obstruction.",
           "refs": [
             {
+              "organization": "American Society of Colon and Rectal Surgeons",
+              "publicationDate": "2026",
+              "title": "Clinical Practice Guideline for the Management of Left-Sided Colonic Diverticulitis",
+              "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management_of_Left_Sided_Colonic_Diverticulitis__2026_"
+            },
+            {
               "organization": "American Gastroenterological Association",
               "publicationDate": "2021",
               "title": "AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis",
@@ -5303,10 +5309,16 @@
           "rationale": "TTP is caused by severe ADAMTS13 deficiency, usually acquired through an autoantibody or inherited. Ultra-large von Willebrand factor multimers persist and promote platelet aggregation in small vessels, causing thrombocytopenia, microangiopathic hemolysis, and ischemic organ injury.",
           "refs": [
             {
-              "organization": "ISTH",
-              "publicationDate": "2020; current guideline",
+              "organization": "International Society on Thrombosis and Haemostasis",
+              "publicationDate": "2020",
               "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
-              "url": "https://www.isth.org/page/guidelines"
+              "url": "https://www.isth.org/page/ttpguidelines"
+            },
+            {
+              "organization": "International Society on Thrombosis and Haemostasis",
+              "publicationDate": "2025",
+              "title": "Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura",
+              "url": "https://www.jthjournal.org/article/S1538-7836%2825%2900360-5/fulltext"
             }
           ]
         },
@@ -5336,13 +5348,13 @@
           "stem": "A 71-year-old presents with fever, confusion, blood pressure 82/48 mm Hg, lactate 4.2 mmol/L, and suspected urinary-source sepsis. Broad-spectrum antibiotics are indicated. Which approach to blood cultures is most appropriate?",
           "answer": "D",
           "answerText": "Obtain blood cultures before antibiotics if this can be done without substantially delaying antimicrobial administration",
-          "rationale": "In suspected sepsis or septic shock, obtain cultures before antimicrobials when this does not cause substantial delay. Antimicrobial therapy and resuscitation must begin promptly; cultures should never postpone urgently needed antibiotics in an unstable patient.",
+          "rationale": "For possible, probable, or definite sepsis/septic shock, obtain blood cultures as soon as possible and ideally before antimicrobials, provided this does not cause clinically important delay. Treatment and resuscitation must begin immediately; do not postpone antibiotics in an unstable patient.",
           "refs": [
             {
-              "organization": "Surviving Sepsis Campaign",
-              "publicationDate": "2021; current international guideline",
-              "title": "International Guidelines for Management of Sepsis and Septic Shock 2021",
-              "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines"
+              "organization": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+              "publicationDate": "2026",
+              "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+              "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
             }
           ]
         },
@@ -5430,9 +5442,9 @@
           "refs": [
             {
               "organization": "Global Initiative for Asthma",
-              "publicationDate": "2025",
+              "publicationDate": "2026",
               "title": "Global Strategy for Asthma Management and Prevention",
-              "url": "https://ginasthma.org/2025-gina-strategy-report/"
+              "url": "https://ginasthma.org/2026-gina-strategy-report/"
             }
           ]
         },
@@ -5441,16 +5453,28 @@
           "domain": "Reproductive",
           "topic": "Cervical cancer screening—average-risk adults",
           "task": "health_maintenance_prevention",
-          "stem": "A healthy 34-year-old with a cervix has no history of CIN2+, immunocompromise, or in-utero DES exposure. Under the current USPSTF final recommendation, which option is an accepted screening strategy for ages 30–65?",
+          "stem": "A 34-year-old with a cervix and average risk has no history of CIN2+, immunocompromise, or in-utero DES exposure. Under the current U.S. screening recommendations (with the USPSTF update in progress), which option is accepted for ages 30–65?",
           "answer": "B",
           "answerText": "Cytology every 3 years, high-risk HPV testing every 5 years, or cotesting every 5 years",
           "rationale": "For average-risk adults aged 30–65, USPSTF accepts cytology every 3 years, high-risk HPV testing alone every 5 years, or cotesting every 5 years. High-risk histories require individualized pathways.",
           "refs": [
             {
-              "organization": "USPSTF",
-              "publicationDate": "2018; final recommendation currently in force",
+              "organization": "U.S. Preventive Services Task Force",
+              "publicationDate": "2018; final recommendation remains posted, update in progress",
               "title": "Cervical Cancer: Screening",
               "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening"
+            },
+            {
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2026",
+              "title": "Screening for Cervical Cancer",
+              "url": "https://www.guidelinecentral.com/guideline/5213580"
+            },
+            {
+              "organization": "Health Resources and Services Administration / Women's Preventive Services Initiative",
+              "publicationDate": "2025-12-29; effective for plan years beginning 2027",
+              "title": "Updated Women's Preventive Services Guideline: Cervical Cancer Screening",
+              "url": "https://www.hrsa.gov/womens-guidelines"
             }
           ]
         },
@@ -5490,7 +5514,14 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age/update qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-012-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 13,
@@ -5677,7 +5708,14 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age/update qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 10,
+        "fullyClosed": 10,
+        "evidenceReport": "content/pance/reports/batch-013-evidence-audit-2026-12-30.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 14,
@@ -31649,14 +31687,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1382,
+    "referenceRecords": 1386,
     "uniqueUrls": 1066,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 244,
     "pre2020ReferenceRecords": 234,
     "uniquePre2020Urls": 172,
-    "questionLevelAuditsRecorded": 802,
-    "answerRationaleDistractorAuditsRecorded": 802,
+    "questionLevelAuditsRecorded": 831,
+    "answerRationaleDistractorAuditsRecorded": 831,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31664,7 +31702,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Regenerated from current batch JSON files. 802 questions have recorded targeted source/claim/rationale/distractor checks; 398 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain in per-batch evidence reports.",
+    "interpretation": "Regenerated from current batch JSON files. 831 questions have recorded targeted source/claim/rationale/distractor checks; 369 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain in per-batch evidence reports.",
     "uniqueUrlsWithoutPublicationDate": 221
   }
 }
