@@ -292,3 +292,13 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Clarified PANCE-0930: obesity alone does not establish secondary FSGS. Specified CT without and with contrast in PANCE-0933. Updated GeneReviews dystrophinopathy chapter metadata to its 2026-09-10 revision for PANCE-0935.
 - Reviewed IDSA's 2026 histoplasmosis update for PANCE-0937 and documented that its scope is treatment, not replacement diagnostic testing guidance. Updated CDC rabies PEP metadata for PANCE-0939 to 2026-11-30 and added explicit public-health exposure assessment. Added the 2025 ESMO lymphoma guideline to PANCE-0940.
 - Reconciled QA to evidence_based_verified for all 20 questions. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain outstanding.
+
+
+## Batch 047 final reconciliation — 2027-01-01
+
+- Rechecked all 20 questions PANCE-0941–PANCE-0960 for exact claim, answer key, rationale, clinical pearl, source currentness and all distractor explanations.
+- Removed empty keyed-answer placeholders from every distractor map; each now has exactly three nonempty explanations mapped only to incorrect options (60/60).
+- Corrected PANCE-0947's DOI/title mismatch. Updated PANCE-0948 to the final 2026 EADV vasculitis position statement and strengthened renal/systemic assessment. Verified AAD's current psoriasis guideline/update status and the 2018 BCC guideline remains listed.
+- Anchored PANCE-0950 to APA 2023 explicit hospitalization factors; added SOGC 2023 adenomyosis guidance to PANCE-0954. Updated PANCE-0955 to ACOG 2026 and made both TVUS and sampling explicit in the answer option.
+- Updated PANCE-0956 to ACOG Clinical Practice Guideline No. 13 (2026); replaced physician-specific AMA ethics sources with AAPA PA-profession ethical guidance for PANCE-0957/0958. Clarified ATS/ERS disagreement in PANCE-0960.
+- Reconciled QA to evidence_based_verified for all 20 items. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain outstanding.
