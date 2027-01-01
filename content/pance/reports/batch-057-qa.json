@@ -109,7 +109,7 @@
       "topic": "Orbital cellulitis—postseptal signs"
     }
   ],
-  "sourceCurrency": "Targeted source-currentness and claim-level verification recorded for all 20 questions; PANCE-1158 formal ACOG bulletin status remains open.",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20 questions; ACOG Practice Bulletin No. 193 reaffirmation in 2025 confirmed for PANCE-1158.",
   "semanticDuplicateReplacements": [
     "PANCE-1149",
     "PANCE-1150",
@@ -129,13 +129,14 @@
     }
   ],
   "sourceCurrentnessAndClaimVerification": {
-    "completed": false,
+    "completed": true,
     "questionsAudited": 20,
-    "fullyClosed": 19,
-    "openItems": [
-      "PANCE-1158: confirm current ACOG Practice Bulletin No. 193 reaffirmation/replacement status"
-    ],
-    "independentClinicalReview": "not performed"
+    "fullyClosed": 20,
+    "openItems": [],
+    "independentClinicalReview": "not performed",
+    "corrections": [
+      "PANCE-1158: confirmed ACOG PB 193 reaffirmed in 2025; added SASGOG ectopic-pregnancy management review updated March 2026."
+    ]
   },
   "corrections": [
     {
@@ -158,5 +159,11 @@
       "issue": "DDH source was a 2016 AAP report.",
       "resolution": "Updated to AAOS 2022 appropriate-use criteria."
     }
-  ]
+  ],
+  "authoringStatus": "evidence_based_verified",
+  "olderSourcesDisclosed": [
+    "ACOG Practice Bulletin No. 193 (2018; reaffirmed 2025)"
+  ],
+  "threeIndividualizedDistractorRationalesPerQuestion": true,
+  "keyedAnswerPlaceholderEntriesRemoved": true
 }
