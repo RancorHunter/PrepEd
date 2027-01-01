@@ -8288,7 +8288,7 @@
     },
     {
       "batch": 21,
-      "sha": "6a61f47fef51af186b2df303167312029b829eca",
+      "sha": "675362c6ebeeb7bea7f013b975ab67004db42e8b",
       "questionCount": 20,
       "questions": [
         {
@@ -8297,6 +8297,8 @@
           "topic": "Convulsive status epilepticus—second-line therapy",
           "task": "pharmaceutical_therapeutics",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 58-year-old continues generalized convulsions after two appropriately dosed IV benzodiazepine doses. What is the next medication strategy?",
           "answer": "B",
           "answerText": "Give IV levetiracetam, fosphenytoin, or valproate",
@@ -8320,17 +8322,7 @@
             "C": "EEG after stabilization must not delay urgent second-line treatment.",
             "D": "Ongoing convulsive status requires immediate escalation; waiting risks neuronal injury."
           },
-          "clinicalPearl": "After two adequate benzodiazepine doses, escalate promptly to an IV second-line antiseizure medication; do not delay for EEG or imaging.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "NICE NG217 (current page reviewed 2026) and ACEP 2024 support escalation to IV second-line therapy after two benzodiazepine doses; the stem now states two doses explicitly."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "NICE NG217 (current page reviewed 2026) and ACEP 2024 support escalation to IV second-line therapy after two benzodiazepine doses; the stem now states two doses explicitly."
-          }
+          "clinicalPearl": "After two adequate benzodiazepine doses, escalate promptly to an IV second-line antiseizure medication; do not delay for EEG or imaging."
         },
         {
           "id": "PANCE-0422",
@@ -8338,6 +8330,8 @@
           "topic": "Suspected bacterial meningitis—antibiotic timing",
           "task": "clinical_intervention",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 71-year-old has fever, neck stiffness, confusion, and photophobia. CT is being arranged before LP because of focal findings. What should happen now?",
           "answer": "C",
           "answerText": "Obtain blood cultures promptly and start empiric IV antibiotics without waiting for CT or LP",
@@ -8355,24 +8349,16 @@
             "B": "Oral outpatient therapy is inadequate for suspected acute bacterial meningitis.",
             "D": "Steroids alone do not treat bacterial meningitis."
           },
-          "clinicalPearl": "When bacterial meningitis is suspected and LP is delayed for imaging, obtain blood cultures promptly and start empiric IV antimicrobials without waiting for CT or LP.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "WHO 2025 meningitis guidance supports obtaining blood cultures promptly and starting empiric IV antimicrobials without waiting for CT or delayed LP."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "WHO 2025 meningitis guidance supports obtaining blood cultures promptly and starting empiric IV antimicrobials without waiting for CT or delayed LP."
-          }
+          "clinicalPearl": "When bacterial meningitis is suspected and LP is delayed for imaging, obtain blood cultures promptly and start empiric IV antimicrobials without waiting for CT or LP."
         },
         {
           "id": "PANCE-0423",
           "domain": "Gastrointestinal/Nutrition",
           "topic": "Spontaneous bacterial peritonitis—adjunctive IV albumin",
-          "task": "diagnostic_laboratory_studies",
+          "task": "clinical_intervention",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 61-year-old with cirrhosis is being treated for spontaneous bacterial peritonitis. Creatinine is 1.4 mg/dL, BUN is 34 mg/dL, and bilirubin is 6.2 mg/dL. Which adjunctive therapy reduces the risk of renal failure and improves outcomes?",
           "answer": "A",
           "answerText": "IV albumin 1.5 g/kg on day 1 and 1 g/kg on day 3",
@@ -8390,24 +8376,16 @@
             "C": "Dietary restriction does not replace albumin's intravascular and renal-protective role; severe protein restriction is not recommended.",
             "D": "Antibiotics treat infection, but albumin reduces the risk of renal impairment and death in higher-risk SBP."
           },
-          "clinicalPearl": "In SBP, add IV albumin to antibiotics—1.5 g/kg on day 1 and 1 g/kg on day 3—especially with elevated creatinine/BUN or bilirubin.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "AASLD 2021 practice guidance supports adjunctive IV albumin with SBP antibiotics, using 1.5 g/kg on day 1 and 1 g/kg on day 3; renal dysfunction and severe hepatic decompensation identify patients most likely to benefit."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "AASLD 2021 practice guidance supports adjunctive IV albumin with SBP antibiotics, using 1.5 g/kg on day 1 and 1 g/kg on day 3; renal dysfunction and severe hepatic decompensation identify patients most likely to benefit."
-          }
+          "clinicalPearl": "In SBP, add IV albumin to antibiotics—1.5 g/kg on day 1 and 1 g/kg on day 3—especially with elevated creatinine/BUN or bilirubin."
         },
         {
           "id": "PANCE-0424",
           "domain": "Cardiovascular",
           "topic": "Cardiac amyloidosis—initial monoclonal protein evaluation",
-          "task": "health_maintenance_prevention",
+          "task": "diagnostic_laboratory_studies",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 72-year-old has unexplained increased left-ventricular wall thickness, bilateral carpal tunnel syndrome, and apical-sparing strain on echocardiography. Cardiac amyloidosis is suspected. Which initial laboratory evaluation is required before attributing a positive bone-tracer scan to transthyretin amyloidosis?",
           "answer": "D",
           "answerText": "Serum free light chains plus serum and urine immunofixation",
@@ -8425,17 +8403,7 @@
             "B": "Cardiac biomarkers help assess cardiac injury and prognosis but do not exclude AL amyloidosis.",
             "C": "Urine dipstick and serum albumin do not adequately screen for a monoclonal plasma-cell disorder."
           },
-          "clinicalPearl": "Before diagnosing ATTR cardiac amyloidosis noninvasively, exclude AL with serum free light chains and serum plus urine immunofixation.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "ACC 2023 consensus supports serum free light chains plus serum and urine immunofixation as the initial monoclonal-protein screen before noninvasive ATTR attribution."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "ACC 2023 consensus supports serum free light chains plus serum and urine immunofixation as the initial monoclonal-protein screen before noninvasive ATTR attribution."
-          }
+          "clinicalPearl": "Before diagnosing ATTR cardiac amyloidosis noninvasively, exclude AL with serum free light chains and serum plus urine immunofixation."
         },
         {
           "id": "PANCE-0425",
@@ -8443,6 +8411,8 @@
           "topic": "Community-acquired pneumonia—antibiotic duration after clinical stability",
           "task": "pharmaceutical_therapeutics",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 64-year-old outpatient with radiographically confirmed, nonsevere community-acquired pneumonia has received antibiotics for 3 days. The patient is afebrile, has normal vital signs, is eating, and has improving symptoms. There is no bacteremia, empyema, or pathogen requiring prolonged therapy. Which plan best reflects current guidance?",
           "answer": "B",
           "answerText": "A course shorter than 5 days may be used, with a minimum total duration of 3 days once clinical stability is achieved",
@@ -8460,17 +8430,7 @@
             "C": "One dose is not an adequate treatment course; the recommendation retains a minimum 3-day duration.",
             "D": "Radiographic clearing often lags behind clinical recovery and is not the endpoint for antibiotic duration."
           },
-          "clinicalPearl": "For clinically stable adults with uncomplicated CAP, the 2025 ATS guideline supports fewer than 5 antibiotic days, but at least 3 days; extend treatment when complications or specific pathogens require it.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "ATS 2025 CAP guideline supports fewer than five antibiotic days, minimum three days, for adult outpatients who achieve clinical stability; longer treatment remains appropriate for selected pathogens, complications, or instability."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "ATS 2025 CAP guideline supports fewer than five antibiotic days, minimum three days, for adult outpatients who achieve clinical stability; longer treatment remains appropriate for selected pathogens, complications, or instability."
-          }
+          "clinicalPearl": "For clinically stable adults with uncomplicated CAP, the 2025 ATS guideline supports fewer than 5 antibiotic days, but at least 3 days; extend treatment when complications or specific pathogens require it."
         },
         {
           "id": "PANCE-0426",
@@ -8478,6 +8438,8 @@
           "topic": "Pediatric diabetic ketoacidosis—suspected cerebral injury",
           "task": "clinical_intervention",
           "population": "Pediatric",
+          "pediatric": true,
+          "surgical": false,
           "stem": "A 10-year-old receiving treatment for diabetic ketoacidosis develops a severe headache, declining level of consciousness, and bradycardia. Cerebral injury is suspected. What is the immediate action?",
           "answer": "C",
           "answerText": "Give IV mannitol or 3% hypertonic saline immediately; do not delay treatment for imaging",
@@ -8495,24 +8457,16 @@
             "B": "Avoid hypotension and maintain cerebral perfusion; stopping all fluids without a resuscitation plan is unsafe.",
             "D": "Routine bicarbonate is not treatment for DKA-associated cerebral injury and may worsen complications."
           },
-          "clinicalPearl": "Treat suspected DKA-related cerebral injury immediately with mannitol or 3% saline; do not wait for CT confirmation.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "ISPAD 2022 pediatric DKA consensus supports immediate mannitol or 3% hypertonic saline for suspected cerebral injury; do not delay treatment for imaging."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "ISPAD 2022 pediatric DKA consensus supports immediate mannitol or 3% hypertonic saline for suspected cerebral injury; do not delay treatment for imaging."
-          }
+          "clinicalPearl": "Treat suspected DKA-related cerebral injury immediately with mannitol or 3% saline; do not wait for CT confirmation."
         },
         {
           "id": "PANCE-0427",
-          "domain": "Cardiovascular",
+          "domain": "Infectious Diseases",
           "topic": "Neonatal herpes simplex—empiric antiviral treatment",
           "task": "pharmaceutical_therapeutics",
           "population": "Pediatric",
+          "pediatric": true,
+          "surgical": false,
           "stem": "A 9-day-old infant has grouped vesicles, focal seizures, thrombocytopenia, and elevated aminotransferases. Neonatal herpes simplex infection is suspected, but PCR results are pending. What should be done now?",
           "answer": "A",
           "answerText": "Start IV acyclovir immediately while obtaining HSV testing",
@@ -8530,17 +8484,7 @@
             "C": "Topical therapy is inadequate for CNS or disseminated neonatal HSV.",
             "D": "Antibacterial therapy does not treat HSV and should not replace prompt IV acyclovir."
           },
-          "clinicalPearl": "Start IV acyclovir immediately for suspected neonatal HSV, including CNS or disseminated disease, while obtaining CSF, blood, and surface HSV testing.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "Current Merck Manual Professional neonatal HSV review supports immediate empiric IV acyclovir for suspected neonatal HSV while diagnostic PCR testing is pending."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "Current Merck Manual Professional neonatal HSV review supports immediate empiric IV acyclovir for suspected neonatal HSV while diagnostic PCR testing is pending."
-          }
+          "clinicalPearl": "Start IV acyclovir immediately for suspected neonatal HSV, including CNS or disseminated disease, while obtaining CSF, blood, and surface HSV testing."
         },
         {
           "id": "PANCE-0428",
@@ -8548,6 +8492,8 @@
           "topic": "Nursemaid elbow—reduction",
           "task": "clinical_intervention",
           "population": "Pediatric",
+          "pediatric": true,
+          "surgical": false,
           "stem": "A 2-year-old refuses to use the arm after being lifted by the hand. The arm is slightly flexed and pronated; no swelling, deformity, or focal bony tenderness. Treatment?",
           "answer": "D",
           "answerText": "Perform radial head subluxation reduction such as hyperpronation",
@@ -8565,24 +8511,16 @@
             "B": "There is no fever, joint swelling, or systemic illness to support septic arthritis.",
             "C": "The presentation localizes to the elbow and is not a shoulder dislocation."
           },
-          "clinicalPearl": "Classic nursemaid elbow can usually be reduced with hyperpronation or supination-flexion; image or reassess when the mechanism or examination is atypical or reduction fails.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "Royal Children's Hospital 2023 pulled-elbow guidance supports clinical reduction for a classic radial-head subluxation and reassessment/imaging for atypical findings or failed reduction."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "Royal Children's Hospital 2023 pulled-elbow guidance supports clinical reduction for a classic radial-head subluxation and reassessment/imaging for atypical findings or failed reduction."
-          }
+          "clinicalPearl": "Classic nursemaid elbow can usually be reduced with hyperpronation or supination-flexion; image or reassess when the mechanism or examination is atypical or reduction fails."
         },
         {
           "id": "PANCE-0429",
-          "domain": "Musculoskeletal",
+          "domain": "Renal",
           "topic": "Rhabdomyolysis—initial fluid management",
           "task": "clinical_intervention",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 29-year-old is admitted after prolonged immobilization. Creatine kinase is 18,000 U/L, urine is dark with heme positivity but few red cells, and creatinine is rising. Which initial management is most appropriate?",
           "answer": "B",
           "answerText": "Begin goal-directed IV crystalloid resuscitation and monitor urine output, renal function, and electrolytes",
@@ -8600,17 +8538,7 @@
             "C": "Routine bicarbonate or mannitol is not recommended because evidence of benefit is inadequate and treatment can cause harm.",
             "D": "Creatine kinase elevation alone is not an indication for renal replacement therapy; use standard indications such as refractory electrolyte, acid-base, or volume complications."
           },
-          "clinicalPearl": "Treat rhabdomyolysis with early goal-directed isotonic crystalloid and close electrolyte/renal monitoring; do not use routine bicarbonate or mannitol to prevent AKI.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "AAST 2022 consensus supports early goal-directed crystalloid resuscitation and monitoring; routine bicarbonate or diuretics are not recommended for AKI prevention and CK alone is not a dialysis indication."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "AAST 2022 consensus supports early goal-directed crystalloid resuscitation and monitoring; routine bicarbonate or diuretics are not recommended for AKI prevention and CK alone is not a dialysis indication."
-          }
+          "clinicalPearl": "Treat rhabdomyolysis with early goal-directed isotonic crystalloid and close electrolyte/renal monitoring; do not use routine bicarbonate or mannitol to prevent AKI."
         },
         {
           "id": "PANCE-0430",
@@ -8618,6 +8546,8 @@
           "topic": "Older adult hip fracture—timing of operative management",
           "task": "clinical_intervention",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": true,
           "stem": "An 84-year-old with a displaced femoral neck fracture is hemodynamically stable. There is no uncontrolled medical condition, and routine preoperative assessment is underway. What is the preferred timing of surgery?",
           "answer": "C",
           "answerText": "Proceed with surgery within 24–48 hours of admission when medically feasible",
@@ -8635,24 +8565,16 @@
             "B": "Prolonged bed rest does not treat the fracture and increases risks such as pressure injury, pneumonia, and venous thromboembolism.",
             "D": "Pain-free weight bearing is not expected before fixation or arthroplasty and should not be used to delay surgery."
           },
-          "clinicalPearl": "Arrange timely hip-fracture surgery—generally within 24–48 hours of admission—after focused medical optimization.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "AAOS 2021 hip-fracture guideline supports surgery within 24–48 hours of admission when medically feasible, with focused optimization rather than avoidable delay."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "AAOS 2021 hip-fracture guideline supports surgery within 24–48 hours of admission when medically feasible, with focused optimization rather than avoidable delay."
-          }
+          "clinicalPearl": "Arrange timely hip-fracture surgery—generally within 24–48 hours of admission—after focused medical optimization."
         },
         {
           "id": "PANCE-0431",
           "domain": "Reproductive",
           "topic": "Suspected endometriosis—initial hormonal pain management",
-          "task": "clinical_intervention",
-          "population": "Pediatric",
+          "task": "pharmaceutical_therapeutics",
+          "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 27-year-old has progressive dysmenorrhea and cyclic pelvic pain that interfere with work. Pregnancy testing is negative, examination is reassuring, and there are no contraindications to hormonal therapy. Endometriosis is suspected. Which initial treatment is appropriate?",
           "answer": "A",
           "answerText": "Offer a combined hormonal contraceptive or a progestogen to reduce pain",
@@ -8670,17 +8592,7 @@
             "C": "Endometriosis is not a bacterial infection, and antibiotics do not treat the underlying condition.",
             "D": "Hysterectomy is not first-line therapy and is inappropriate as an initial response to suspected endometriosis."
           },
-          "clinicalPearl": "For suspected endometriosis-related pain, offer a combined hormonal contraceptive or progestogen when appropriate; normal examination or imaging does not exclude disease.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "NICE NG73 supports hormonal treatment for suspected/confirmed endometriosis-related pain without requiring laparoscopic confirmation first."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "NICE NG73 supports hormonal treatment for suspected/confirmed endometriosis-related pain without requiring laparoscopic confirmation first."
-          }
+          "clinicalPearl": "For suspected endometriosis-related pain, offer a combined hormonal contraceptive or progestogen when appropriate; normal examination or imaging does not exclude disease."
         },
         {
           "id": "PANCE-0432",
@@ -8688,6 +8600,8 @@
           "topic": "Parathyroid hormone physiology—renal and skeletal effects",
           "task": "foundational_scientific_concepts",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A patient develops hypocalcemia and an appropriate increase in parathyroid hormone secretion. Which combination of physiologic effects is expected?",
           "answer": "A",
           "answerText": "Increased renal calcium reabsorption, increased phosphate excretion, and stimulation of calcitriol production",
@@ -8705,24 +8619,16 @@
             "C": "PTH promotes phosphate excretion and indirectly increases bone resorption rather than suppressing it.",
             "D": "Calcitriol increases intestinal calcium absorption, and PTH conserves rather than increases urinary calcium."
           },
-          "clinicalPearl": "PTH increases serum calcium while lowering serum phosphate through renal phosphate wasting and increased calcitriol synthesis.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "NCBI Bookshelf 2024 physiology review supports PTH-mediated renal calcium conservation, phosphate excretion, and increased calcitriol production."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "NCBI Bookshelf 2024 physiology review supports PTH-mediated renal calcium conservation, phosphate excretion, and increased calcitriol production."
-          }
+          "clinicalPearl": "PTH increases serum calcium while lowering serum phosphate through renal phosphate wasting and increased calcitriol synthesis."
         },
         {
           "id": "PANCE-0433",
           "domain": "Endocrine",
           "topic": "Primary adrenal insufficiency—mineralocorticoid replacement",
-          "task": "clinical_intervention",
+          "task": "pharmaceutical_therapeutics",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A patient with confirmed primary adrenal insufficiency has persistent salt craving, postural hypotension, and elevated potassium despite adequate oral hydrocortisone replacement. Which additional treatment is indicated when aldosterone deficiency is confirmed?",
           "answer": "B",
           "answerText": "Add oral fludrocortisone and monitor postural blood pressure, symptoms, and electrolytes",
@@ -8740,24 +8646,16 @@
             "C": "Dexamethasone does not replace mineralocorticoid activity and is not preferred routine glucocorticoid replacement.",
             "D": "Spironolactone antagonizes mineralocorticoid receptors and can worsen sodium loss and hyperkalemia."
           },
-          "clinicalPearl": "In primary adrenal insufficiency with aldosterone deficiency, add fludrocortisone; monitor symptoms, orthostatic blood pressure, and electrolytes.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "The Endocrine Society's current posted primary adrenal insufficiency guideline supports fludrocortisone for confirmed aldosterone deficiency and clinical/electrolyte monitoring."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "The Endocrine Society's current posted primary adrenal insufficiency guideline supports fludrocortisone for confirmed aldosterone deficiency and clinical/electrolyte monitoring."
-          }
+          "clinicalPearl": "In primary adrenal insufficiency with aldosterone deficiency, add fludrocortisone; monitor symptoms, orthostatic blood pressure, and electrolytes."
         },
         {
           "id": "PANCE-0434",
-          "domain": "Eyes/Ears/Nose/Throat",
+          "domain": "Neurologic",
           "topic": "Acute vestibular syndrome—bedside HINTS examination",
-          "task": "most_likely_diagnosis",
+          "task": "diagnostic_laboratory_studies",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 59-year-old presents with continuous vertigo, nausea, and spontaneous nystagmus lasting 18 hours. There is no limb weakness or dysarthria. An emergency clinician with formal HINTS training is available. Which bedside approach is recommended to distinguish a peripheral vestibular disorder from posterior-circulation stroke?",
           "answer": "C",
           "answerText": "Perform the HINTS examination and assess hearing; obtain MRI/MRA if findings are central or equivocal",
@@ -8775,17 +8673,7 @@
             "B": "Absence of limb weakness does not exclude posterior-circulation stroke; focused eye-movement and gait assessment is important.",
             "D": "Dix-Hallpike is used for triggered episodic positional vertigo, not continuous acute vestibular syndrome."
           },
-          "clinicalPearl": "In acute continuous vertigo with nystagmus, HINTS is useful only when performed by a trained clinician; central or equivocal results require MRI/MRA.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "SAEM GRACE-3 (2023) recommends HINTS and hearing assessment by trained clinicians for acute vestibular syndrome with nystagmus; central/equivocal findings warrant MRI/MRA, and routine CT is not recommended."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "SAEM GRACE-3 (2023) recommends HINTS and hearing assessment by trained clinicians for acute vestibular syndrome with nystagmus; central/equivocal findings warrant MRI/MRA, and routine CT is not recommended."
-          }
+          "clinicalPearl": "In acute continuous vertigo with nystagmus, HINTS is useful only when performed by a trained clinician; central or equivocal results require MRI/MRA."
         },
         {
           "id": "PANCE-0435",
@@ -8793,6 +8681,8 @@
           "topic": "Graves disease in pregnancy—antithyroid medication selection",
           "task": "pharmaceutical_therapeutics",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 30-year-old with Graves disease is 9 weeks pregnant and still requires antithyroid medication. She is taking methimazole. Which medication strategy is preferred during the first 16 weeks when treatment remains necessary?",
           "answer": "D",
           "answerText": "Switch to propylthiouracil during the first 16 weeks, using the lowest effective dose and close thyroid-function monitoring",
@@ -8810,17 +8700,7 @@
             "B": "Stopping treatment without assessing relapse risk can expose the pregnant patient and fetus to uncontrolled overt hyperthyroidism.",
             "C": "Radioactive iodine is contraindicated during pregnancy because it crosses the placenta and can ablate the fetal thyroid."
           },
-          "clinicalPearl": "When Graves disease requires antithyroid therapy before 16 weeks of pregnancy, use PTU if available; use the lowest effective dose and monitor thyroid function closely.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "The 2026 ATA pregnancy guideline supports PTU when antithyroid therapy is required before 16 weeks, using the lowest effective dose with close maternal thyroid-function monitoring."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "The 2026 ATA pregnancy guideline supports PTU when antithyroid therapy is required before 16 weeks, using the lowest effective dose with close maternal thyroid-function monitoring."
-          }
+          "clinicalPearl": "When Graves disease requires antithyroid therapy before 16 weeks of pregnancy, use PTU if available; use the lowest effective dose and monitor thyroid function closely."
         },
         {
           "id": "PANCE-0436",
@@ -8828,6 +8708,8 @@
           "topic": "Severe symptomatic hyponatremia—initial correction",
           "task": "clinical_intervention",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A patient with sodium 112 mEq/L has a generalized seizure. What is the immediate sodium-directed treatment?",
           "answer": "D",
           "answerText": "Carefully administered 3% hypertonic saline bolus with frequent sodium and neurologic reassessment",
@@ -8851,17 +8733,7 @@
             "B": "Fluid restriction alone is too slow for active seizure and severe symptomatic hyponatremia.",
             "C": "Uncontrolled rapid correction risks osmotic demyelination; use protocolized hypertonic saline and monitor closely."
           },
-          "clinicalPearl": "Treat seizures from severe hyponatremia with 3% hypertonic saline boluses and frequent sodium checks; aim for an initial 4–6 mEq/L rise and avoid overcorrection.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "The 2014 European hyponatremia guideline and 2024 NDT treatment standard support prompt 3% hypertonic saline for seizures/severe symptoms, frequent sodium monitoring, and avoidance of overcorrection."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "The 2014 European hyponatremia guideline and 2024 NDT treatment standard support prompt 3% hypertonic saline for seizures/severe symptoms, frequent sodium monitoring, and avoidance of overcorrection."
-          }
+          "clinicalPearl": "Treat seizures from severe hyponatremia with 3% hypertonic saline boluses and frequent sodium checks; aim for an initial 4–6 mEq/L rise and avoid overcorrection."
         },
         {
           "id": "PANCE-0437",
@@ -8869,6 +8741,8 @@
           "topic": "Warfarin-associated intracerebral hemorrhage—reversal",
           "task": "clinical_intervention",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A patient taking warfarin presents with acute intracerebral hemorrhage and INR 3.4. Preferred immediate reversal?",
           "answer": "D",
           "answerText": "Administer 4-factor prothrombin complex concentrate plus IV vitamin K",
@@ -8886,17 +8760,7 @@
             "B": "Oral vitamin K is too slow and insufficient as sole urgent reversal.",
             "C": "Waiting 24 hours leaves ongoing anticoagulant effect; PCC provides rapid reversal."
           },
-          "clinicalPearl": "Warfarin-associated intracranial hemorrhage requires urgent reversal with four-factor PCC plus IV vitamin K, alongside emergency neurocritical and neurosurgical evaluation.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "AHA/ASA 2022 spontaneous ICH guideline supports rapid reversal of warfarin-associated ICH with 4-factor PCC and IV vitamin K."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "AHA/ASA 2022 spontaneous ICH guideline supports rapid reversal of warfarin-associated ICH with 4-factor PCC and IV vitamin K."
-          }
+          "clinicalPearl": "Warfarin-associated intracranial hemorrhage requires urgent reversal with four-factor PCC plus IV vitamin K, alongside emergency neurocritical and neurosurgical evaluation."
         },
         {
           "id": "PANCE-0438",
@@ -8904,6 +8768,8 @@
           "topic": "Asymptomatic bacteriuria—pregnancy",
           "task": "pharmaceutical_therapeutics",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A pregnant patient at 12 weeks has screening urine culture with at least 100,000 CFU/mL E. coli but no urinary symptoms. What is appropriate?",
           "answer": "A",
           "answerText": "Treat with a pregnancy-appropriate antibiotic guided by culture",
@@ -8921,17 +8787,7 @@
             "C": "Waiting for pyelonephritis exposes the patient to preventable maternal and fetal risk.",
             "D": "Fluoroquinolones are generally avoided in pregnancy and prolonged therapy is inappropriate."
           },
-          "clinicalPearl": "Pregnancy-associated asymptomatic bacteriuria should be identified by urine culture and treated with an antibiotic appropriate for pregnancy and organism susceptibility.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "IDSA 2019 asymptomatic bacteriuria guidance supports screening and treating bacteriuria during pregnancy with culture-directed pregnancy-appropriate antibiotics."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "IDSA 2019 asymptomatic bacteriuria guidance supports screening and treating bacteriuria during pregnancy with culture-directed pregnancy-appropriate antibiotics."
-          }
+          "clinicalPearl": "Pregnancy-associated asymptomatic bacteriuria should be identified by urine culture and treated with an antibiotic appropriate for pregnancy and organism susceptibility."
         },
         {
           "id": "PANCE-0439",
@@ -8939,6 +8795,8 @@
           "topic": "Adult immunization—shared decision and documentation",
           "task": "health_maintenance_prevention",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 67-year-old with chronic lung disease asks whether recommended vaccines are necessary because she rarely becomes ill. Best clinician response?",
           "answer": "B",
           "answerText": "Review age- and risk-based recommendations, benefits and contraindications, shared decisions where applicable, and document the plan",
@@ -8956,17 +8814,7 @@
             "C": "Employment requirements do not define all vaccines indicated by age and risk.",
             "D": "Vaccines prevent disease; waiting for infection defeats preventive care."
           },
-          "clinicalPearl": "Immunization decisions should use the current age-, risk-, and history-specific schedule; verify prior doses and contraindications rather than applying a one-size-fits-all rule.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "CDC's current 2026 adult immunization schedule supports age- and risk-based recommendations, contraindication review, shared decision-making where applicable, and documentation."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "CDC's current 2026 adult immunization schedule supports age- and risk-based recommendations, contraindication review, shared decision-making where applicable, and documentation."
-          }
+          "clinicalPearl": "Immunization decisions should use the current age-, risk-, and history-specific schedule; verify prior doses and contraindications rather than applying a one-size-fits-all rule."
         },
         {
           "id": "PANCE-0440",
@@ -8974,6 +8822,8 @@
           "topic": "Unprovoked proximal DVT—extended anticoagulation after initial treatment",
           "task": "pharmaceutical_therapeutics",
           "population": "Adult",
+          "pediatric": false,
+          "surgical": false,
           "stem": "A 54-year-old has completed 3 months of anticoagulation for a first proximal DVT that occurred without a transient provoking factor. The patient has low bleeding risk and prefers to reduce recurrence risk. What is the preferred next step?",
           "answer": "C",
           "answerText": "Offer extended-phase anticoagulation with a DOAC and reassess the benefit-risk balance at least annually",
@@ -8991,17 +8841,7 @@
             "B": "Aspirin is not equivalent to therapeutic anticoagulation for prevention of recurrent VTE.",
             "D": "Extended therapy does not have a fixed 10-year duration; reassess recurrence risk, bleeding risk, and patient preferences over time."
           },
-          "clinicalPearl": "After 3 months of treatment for unprovoked VTE, offer extended-phase anticoagulation when bleeding risk and patient preference support it, with at least annual reassessment.",
-          "sourceCurrentnessAdjudication": {
-            "checkedOn": "2027-01-01",
-            "status": "targeted source-currentness and claim-level check completed",
-            "claimAssessment": "CHEST 2021 VTE guideline recommends offering extended-phase anticoagulation for unprovoked VTE when not contraindicated, considering bleeding risk and patient preference, with at least annual reassessment."
-          },
-          "answerAndRationaleVerification": {
-            "status": "targeted source and keyed-claim verification completed",
-            "correctAnswerConfirmed": true,
-            "finding": "CHEST 2021 VTE guideline recommends offering extended-phase anticoagulation for unprovoked VTE when not contraindicated, considering bleeding risk and patient preference, with at least annual reassessment."
-          }
+          "clinicalPearl": "After 3 months of treatment for unprovoked VTE, offer extended-phase anticoagulation when bleeding risk and patient preference support it, with at least annual reassessment."
         }
       ]
     },
