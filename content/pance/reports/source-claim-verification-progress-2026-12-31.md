@@ -402,3 +402,41 @@ The blank-date count is a metadata-completeness measure, not the total number of
 | Questions with recorded complete targeted audit in batches 034–035 | 40 |
 
 The inventory's blank-date figure is a metadata-completeness measure only. Currentness still needs adjudication for the remaining sources. A pre-2020 publication date is not by itself proof that guidance is obsolete.
+
+
+## Continued audit: Batch 036 (PANCE-0721–PANCE-0740)
+
+**Status: partial; 16 of 20 questions have targeted source-currentness and claim-level checks recorded. Four questions remain open.**
+
+Corrections made:
+- **PANCE-0721:** Clarified that audiometry is time-sensitive and corticosteroids are an option to offer within 2 weeks after shared decision-making, not mandatory therapy.
+- **PANCE-0734:** Added elevated antistreptolysin-O evidence of preceding group A streptococcal infection to support the Jones-criteria diagnosis.
+- **PANCE-0735:** Corrected the pediatric OSA diagnostic error. AASM does not recommend home sleep apnea testing in children younger than 18; the correct test is attended overnight polysomnography.
+- **PANCE-0736:** Replaced the 2016 source with the 2022 Fifth International Workshop guideline and specified repeat hypercalcemia/PTH measurements on two occasions at least 2 weeks apart.
+
+Targeted checks and claim-level findings were recorded in the batch file and batch-036-evidence-audit-2026-12-31.md for PANCE-0721, 0723, 0726–0730, 0732–0740. This includes source age/currentness caveats for older secondary guidance and the NHLBI 2014 sickle-cell report.
+
+Open items:
+- PANCE-0722: verify NCBI Bookshelf source update metadata/currentness.
+- PANCE-0724: directly verify AGA pancreatitis source version and fluid/feeding claims.
+- PANCE-0725: directly verify AGA Barrett low-grade dysplasia guidance/version.
+- PANCE-0731: verify NCCN polycythemia vera guideline version and exact claim mapping.
+- PANCE-0732: compare NHLBI 2014 transfusion details against newer ASH guidance before closing source-currentness.
+
+## Regenerated inventory after Batch 036 corrections
+
+The machine-readable inventory was refreshed from all 59 batch snapshots:
+
+| Measure | Current count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1,263 |
+| Unique reference URLs | 993 |
+| Reference records with no publication-date metadata | 219 |
+| Pre-2020 reference records | 154 |
+| Unique pre-2020 URLs | 124 |
+| Questions with recorded targeted source/claim adjudication | 56 |
+
+The prior baseline of 235 reference records / 215 unique URLs without verified publication/currentness metadata is retained as a historical figure only. Its current value has **not** been recomputed by source-by-source adjudication; missing publication dates are not equivalent to unverified currentness. The current inventory explicitly leaves those two fields unset rather than presenting an inferred count as verified.
+
+**Overall status remains partial.** The 56 targeted question audits do not imply that all 1,200 questions or all 1,263 reference records have been verified. Independent clinician review has not been performed.
