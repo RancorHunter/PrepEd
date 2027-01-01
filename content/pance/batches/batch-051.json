@@ -282,31 +282,32 @@
   {
     "id": "PANCE-1029",
     "domain": "Pulmonary",
-    "subcategory": "CTEPH screening",
+    "subcategory": "Pulmonary embolism in pregnancy—imaging selection",
     "clinicalTask": "diagnostic_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "Persistent pulmonary hypertension months after PE. Preferred screening study for chronic thromboembolic disease?",
+    "stem": "A pregnant patient has pleuritic chest pain and unexplained dyspnea concerning for pulmonary embolism. Chest radiograph is normal. Which imaging approach is a reasonable option when thoracic imaging is indicated?",
     "options": {
-      "A": "V/Q scan",
-      "B": "Chest radiograph",
-      "C": "Exercise ECG",
-      "D": "D-dimer"
+      "A": "Ventilation-perfusion scan",
+      "B": "Routine noncontrast head CT",
+      "C": "Lower-extremity radiograph",
+      "D": "No imaging because pregnancy excludes PE"
     },
     "correctAnswer": "A",
-    "rationale": "V/Q scanning is the preferred screening test for CTEPH; normal perfusion makes the diagnosis unlikely.",
+    "rationale": "With a normal chest radiograph, a V/Q scan is a reasonable imaging option in pregnancy and may reduce maternal breast radiation compared with CTPA; local protocols and availability guide selection.",
     "distractorRationales": {
-      "B": "Chest radiography is nonspecific and cannot exclude chronic thromboembolic obstruction.",
-      "C": "Exercise ECG evaluates ischemia, not perfusion defects.",
-      "D": "D-dimer is not useful for chronic organized thromboembolic disease.",
-      "A": ""
+      "A": "",
+      "B": "Head CT does not evaluate pulmonary embolism and exposes the patient to unrelated radiation.",
+      "C": "A lower-extremity radiograph does not diagnose PE; compression ultrasonography is used when DVT symptoms are present.",
+      "D": "Pregnancy increases thromboembolic risk and does not exclude PE; objective evaluation is required when suspicion warrants."
     },
-    "clinicalPearl": "Persistent pulmonary hypertension after PE warrants CTEPH workup.",
+    "clinicalPearl": "For suspected PE in pregnancy, select imaging using chest radiograph findings, clinical context, local expertise, and shared risk-benefit discussion.",
     "references": [
       {
-        "organization": "Clinical reference",
-        "title": "CTEPH screening",
-        "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Pulmonary-Embolism-Diagnosis-and-Management-of"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2018; reaffirmed",
+        "title": "Thromboembolism in Pregnancy—Practice Bulletin No. 196",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/07/thromboembolism-in-pregnancy"
       }
     ],
     "pediatric": false,
