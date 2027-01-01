@@ -11,7 +11,7 @@ The inventory was regenerated from the current 59 batch files after the semantic
 | Measure | Current count |
 |---|---:|
 | Questions | 1,200 |
-| Reference records | 1,254 |
+| Reference records | 1,259 |
 | Unique reference URLs | 987 |
 | Reference records without verified publication/currentness metadata | 466 |
 | Unique URLs without verified metadata | 387 |
@@ -59,7 +59,7 @@ The regenerated machine-readable inventory is `content/pance/reports/source-clai
 
 ## Important limits
 
-This is a targeted evidence-verification pass, **not a completed audit of all 1,251 reference records or all 1,200 question claims**. The regenerated inventory still contains 466 reference records across 387 unique URLs without verified publication/currentness metadata and 135 pre-2020 records across 108 unique URLs. The latter require source-by-source adjudication; some may remain current, others may need replacement.
+This is a targeted evidence-verification pass, **not a completed audit of all 1,259 reference records or all 1,200 question claims**. The regenerated inventory still contains 466 reference records across 387 unique URLs without verified publication/currentness metadata and 135 pre-2020 records across 108 unique URLs. The latter require source-by-source adjudication; some may remain current, others may need replacement.
 
 The direct claim-level checks above do not imply that all distractor rationales and every citation in the bank have been rechecked. The remaining references must be reviewed individually against the exact stem, keyed answer, rationale, and distractor explanations. Any source with an active update process must be revisited when the final update is published.
 
