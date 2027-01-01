@@ -90,7 +90,31 @@
       "PANCE-0270"
     ],
     "remainingSourceChecks": [],
-    "note": "All 20 questions received targeted source-currentness and exact-claim review; all 60 non-keyed distractor explanations were reviewed. Source-age/update qualifications are disclosed; independent clinician review not performed."
+    "note": "All 20 items received source-currentness review. Final open checks for epistaxis history, CT-supported acute diverticulitis, and HIPAA disclosure after an explicit patient objection were closed. PANCE-0264 QA was corrected from gout to rheumatoid arthritis; PANCE-0268 screening rationale was updated to reflect ACOG 2026 and HRSA/WPSI 2025 recommendations.",
+    "claimLevelChecksCompletedForAll20": true,
+    "sourceCurrentnessAuditDate": "2027-01-01",
+    "currentnessFindings": {
+      "PANCE-0251": "2025 ACC/AHA ACS guideline is current; new exertional pressure radiating to jaw with diaphoresis is concerning for ischemia even if it resolves.",
+      "PANCE-0252": "2025 ACS guideline supports default DAPT for at least 12 months when bleeding risk is not high and high-intensity statin therapy after ACS.",
+      "PANCE-0253": "ADA Standards of Care 2026 current; annual comprehensive foot evaluation includes inspection, protective sensation and vascular assessment.",
+      "PANCE-0254": "ADA Standards of Care 2026 current; SGLT2-associated DKA may occur with modest glucose elevation; high-anion-gap acidosis and ketonemia support euglycemic DKA.",
+      "PANCE-0255": "AAO-HNSF 2020 Nosebleed guideline remains the latest published guideline located; history should assess severity, duration, medications, trauma/manipulation, bleeding history and posterior source features.",
+      "PANCE-0256": "ASCRS 2026 left-sided diverticulitis guideline is current; CT abdomen/pelvis is the most appropriate initial imaging; CT wall thickening and pericolic fat stranding support acute diverticulitis.",
+      "PANCE-0257": "AASLD portal-hypertension/varices guidance (2024) and noninvasive assessment guideline (2025) are current; increased intrahepatic resistance raises portal pressure and promotes portosystemic collateral formation including esophageal varices.",
+      "PANCE-0258": "ACOG 2023 pregnancy UTI consensus remains current; early pregnancy urine culture screening for asymptomatic bacteriuria is recommended.",
+      "PANCE-0259": "ASH sickle-cell guideline resources (2020) remain current for the topic; acute chest syndrome is defined by new pulmonary infiltrate with fever and/or respiratory symptoms.",
+      "PANCE-0260": "ISTH 2020 diagnostic guideline remains relevant; 2025 focused update addresses selected management recommendations. Severe ADAMTS13 deficiency is the defining mechanism in immune TTP.",
+      "PANCE-0261": "IDSA/AAN/ACR 2020 Lyme guideline is explicitly listed as current by IDSA; expanding erythema migrans in a compatible exposure setting is diagnosed clinically.",
+      "PANCE-0262": "Surviving Sepsis Campaign 2026 is the current international guideline; obtain cultures before antimicrobials when this does not cause substantial delay, but never postpone urgent antibiotics in an unstable patient.",
+      "PANCE-0263": "AAOS 2022 ACL clinical practice guideline remains current; Lachman assesses anterior translation and endpoint integrity.",
+      "PANCE-0264": "ACR 2021 rheumatoid arthritis guideline remains the current ACR treatment guideline located; methotrexate is preferred initial csDMARD for many DMARD-naive patients with moderate-to-high disease activity.",
+      "PANCE-0265": "AHA 2023 TIA scientific statement remains current; transient focal deficits require urgent evaluation even when symptoms resolve.",
+      "PANCE-0266": "USPSTF 2023 adult depression screening recommendation remains current; screening requires systems for diagnosis, treatment and follow-up.",
+      "PANCE-0267": "GINA 2026 strategy report is current; ICS-containing therapy is recommended rather than SABA-only treatment.",
+      "PANCE-0268": "USPSTF 2018 recommendation remains posted while its update is in progress; ACOG published updated screening guidance April 24, 2026 and HRSA/WPSI published updated guidance Dec 29, 2025 for plan years starting 2027. Primary hrHPV every 5 years is preferred by ACOG; co-testing and cytology are conditional alternatives.",
+      "PANCE-0269": "HHS OCR current HIPAA right-of-access guidance supports access within 30 calendar days, with one permitted extension under specified conditions.",
+      "PANCE-0270": "HHS OCR FAQ confirms disclosures to family involved in care are permitted only when the capable patient agrees/does not object or another permitted basis applies; an explicit objection bars routine disclosure."
+    }
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -222,11 +246,11 @@
       "status": "evidence_based_verified",
       "domain": "Eyes, Ears, Nose, and Throat",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "A focused epistaxis history should establish bleeding severity, frequency, duration, laterality, trauma or digital manipulation, intranasal medications, anticoagulant or antiplatelet exposure, hypertension, and personal or family bleeding history. Claim-level source verification remains pending.",
+      "verificationSummary": "A focused epistaxis history establishes bleeding volume, duration, frequency/laterality, anticoagulant/antiplatelet exposure, personal/family bleeding history, trauma or manipulation, intranasal medications, hypertension and signs of posterior bleeding.",
       "sources": [
         {
           "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
-          "publicationDate": "2020",
+          "publicationDate": "2020-01-07 (published guideline)",
           "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
           "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/nosebleed-epistaxis/"
         }
@@ -237,7 +261,7 @@
       "status": "evidence_based_verified",
       "domain": "GI/nutrition",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Acute diverticulitis commonly causes left lower quadrant pain, fever, and localized tenderness. Claim-level source verification remains pending.",
+      "verificationSummary": "LLQ pain, fever and localized tenderness with CT showing sigmoid diverticula, segmental wall thickening and pericolic fat stranding support acute sigmoid diverticulitis; ASCRS 2026 supports CT as the most appropriate initial imaging.",
       "sources": [
         {
           "organization": "American Society of Colon and Rectal Surgeons",
@@ -258,13 +282,19 @@
       "status": "evidence_based_verified",
       "domain": "GI/nutrition",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "Cirrhotic fibrosis and regenerative nodules increase intrahepatic vascular resistance. Elevated portal pressure drives blood through collateral pathways, including gastroesophageal veins, producing varices that can bleed.",
+      "verificationSummary": "Cirrhotic fibrosis and regenerative nodules increase intrahepatic resistance; elevated portal pressure drives portosystemic collateral formation, including gastroesophageal varices.",
       "sources": [
         {
           "organization": "American Association for the Study of Liver Diseases",
-          "publicationDate": "2025",
+          "publicationDate": "2025-03-01",
           "title": "AASLD Practice Guideline on Noninvasive Liver Disease Assessment of Portal Hypertension",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38489663/"
+        },
+        {
+          "organization": "American Association for the Study of Liver Diseases",
+          "publicationDate": "2024-05-01",
+          "title": "AASLD Practice Guidance on Risk Stratification and Management of Portal Hypertension and Varices in Cirrhosis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37870298/"
         }
       ]
     },
@@ -288,7 +318,7 @@
       "status": "evidence_based_verified",
       "domain": "Hematologic",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Acute chest syndrome is a new pulmonary infiltrate accompanied by fever and/or respiratory symptoms such as cough, chest pain, tachypnea, or hypoxemia in a patient with sickle cell disease. It is potentially life-threatening.",
+      "verificationSummary": "A new pulmonary infiltrate accompanied by fever and/or respiratory symptoms in a patient with sickle cell disease meets the clinical definition of acute chest syndrome.",
       "sources": [
         {
           "organization": "American Society of Hematology",
@@ -303,11 +333,11 @@
       "status": "evidence_based_verified",
       "domain": "Hematologic",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "TTP is caused by severe ADAMTS13 deficiency, usually acquired through an autoantibody or inherited. Ultra-large von Willebrand factor multimers persist and promote platelet aggregation in small vessels, causing thrombocytopenia, microangiopathic hemolysis, and ischemic organ injury.",
+      "verificationSummary": "Severe ADAMTS13 deficiency, usually acquired through autoantibody in immune TTP, leaves ultra-large VWF multimers that promote platelet-rich microthrombi, thrombocytopenia and microangiopathic hemolysis.",
       "sources": [
         {
           "organization": "International Society on Thrombosis and Haemostasis",
-          "publicationDate": "2020",
+          "publicationDate": "2020 (diagnostic guideline; supplemented by 2025 focused management update)",
           "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
           "url": "https://www.isth.org/page/ttpguidelines"
         },
@@ -328,7 +358,7 @@
       "sources": [
         {
           "organization": "IDSA/AAN/ACR",
-          "publicationDate": "2020; current guideline",
+          "publicationDate": "2020-11-30 (listed as current by IDSA)",
           "title": "Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
           "url": "https://www.idsociety.org/practice-guideline/lyme-disease/"
         }
@@ -343,7 +373,7 @@
       "sources": [
         {
           "organization": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
-          "publicationDate": "2026",
+          "publicationDate": "2026 (current Surviving Sepsis Campaign guideline)",
           "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
           "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
         }
@@ -369,11 +399,11 @@
       "status": "evidence_based_verified",
       "domain": "Musculoskeletal",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "ACR recommends colchicine, NSAIDs, or glucocorticoids as first-line anti-inflammatory treatment for gout flares, selected according to patient factors and preferences. Urate-lowering therapy is a separate long-term strategy.",
+      "verificationSummary": "Persistent symmetric MCP/PIP synovitis, prolonged morning stiffness and anti-CCP positivity support rheumatoid arthritis; methotrexate with folic acid is a preferred initial csDMARD for moderate-to-high activity when not contraindicated. Corrected stale gout QA mapping.",
       "sources": [
         {
           "organization": "American College of Rheumatology",
-          "publicationDate": "2021",
+          "publicationDate": "2021 (current ACR rheumatoid arthritis treatment guideline located)",
           "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
           "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24596"
         }
@@ -429,11 +459,11 @@
       "status": "evidence_based_verified",
       "domain": "Reproductive",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "For average-risk adults aged 30–65, USPSTF accepts cytology every 3 years, high-risk HPV testing alone every 5 years, or cotesting every 5 years. High-risk histories require individualized pathways.",
+      "verificationSummary": "For ages 30–65, ACOG 2026 prefers clinician-collected primary hrHPV every 5 years; cotesting every 5 years or cytology every 3 years are conditional alternatives. HRSA/WPSI 2025 update applies to plan years beginning 2027.",
       "sources": [
         {
           "organization": "U.S. Preventive Services Task Force",
-          "publicationDate": "2018; final recommendation remains posted, update in progress",
+          "publicationDate": "2018 (final recommendation remains posted; USPSTF update in progress)",
           "title": "Cervical Cancer: Screening",
           "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening"
         },
@@ -471,11 +501,11 @@
       "status": "evidence_based_verified",
       "domain": "Professional practice",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "HIPAA generally requires patient authorization before disclosing protected health information to a spouse or other family member, unless a specific permitted disclosure applies. Claim-level source verification remains pending.",
+      "verificationSummary": "When a capable adult patient explicitly objects to disclosure, HIPAA does not permit routine disclosure to the spouse merely because of the relationship; a valid authorization or another legal exception is required.",
       "sources": [
         {
           "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
-          "publicationDate": "2024",
+          "publicationDate": "Current online HHS OCR FAQ (accessed 2027-01-01)",
           "title": "Does the HIPAA Privacy Rule Permit a Doctor to Discuss a Patient’s Health Status, Treatment, or Payment Arrangements With the Patient’s Family and Friends?",
           "url": "https://www.hhs.gov/hipaa/for-professionals/faq/does-hipaa-permit-a-doctor-to-discuss-a-patients-health-status-with-the-patients-family-and-friends/index.html"
         }
@@ -520,5 +550,7 @@
     "Completed source-currentness review for all 20 questions and reconciled sourceCurrencyReviewedForAll20=true.",
     "Updated diverticulitis to ASCRS 2026, sepsis to Surviving Sepsis Campaign 2026, and asthma to GINA 2026.",
     "Added ISTH 2025 TTP treatment update and ACOG/HRSA-WPSI 2026 cervical-screening guidance."
-  ]
+  ],
+  "sourceCurrency": "Source currentness reviewed for all 20; recent updates and older guideline status explicitly qualified.",
+  "overall": "structural and targeted evidence checks pass; source-currentness and claim-level verification complete for all 20; full semantic duplicate adjudication remains separate"
 }
