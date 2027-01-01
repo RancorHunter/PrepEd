@@ -1,41 +1,51 @@
-# PANCE Batch 044 — source-currentness and claim-level evidence audit
+# PANCE Batch 044 — final source-currentness and claim-level evidence audit
 
 **Audit date:** 2027-01-01  
-**Scope:** PANCE-0881–PANCE-0900
+**Scope:** PANCE-0881–PANCE-0900  
+**Branch:** `feat/pance-question-bank`
 
-All 20 questions received targeted source-currentness and keyed-claim verification. Generic deferred-audit citations were replaced with identifiable sources; several clinical claims were updated to newer guidance.
+All 20 questions were rechecked for current source-to-claim fit, answer key, rationale, clinical pearl, and all distractor explanations. The existing QA contained a conflict: it marked the batch source audit complete but its sourceCurrency field said the whole-batch audit remained incomplete. That inconsistency is corrected here. The prior saved maps also contained blank keyed-answer placeholders; these have been removed from all 20 questions.
 
-| ID | Evidence finding |
+## Question-level evidence findings
+
+| ID | Source/currentness and claim result |
 |---|---|
-| 0881 | Endocrine Society 2016 guideline supports standard-dose cosyntropin stimulation for confirmation when feasible, paired ACTH to distinguish primary disease, and immediate hydrocortisone without waiting for tests in adrenal crisis. |
-| 0882 | Added Fifth International Workshop 2022. Hypercalcemic PHPT requires elevated albumin-adjusted calcium with elevated or inappropriately normal PTH on two occasions at least 2 weeks apart; low phosphate and stones are compatible. |
-| 0883 | ATA 2015 recommends serum TSH in initial thyroid nodule evaluation; suppressed TSH prompts radionuclide scanning. Thyroglobulin is not a routine initial test; calcitonin is not universally required. |
-| 0884 | Material correction: 2024 multi-society DKA consensus changed the insulin hold threshold to potassium <3.5 mmol/L (rather than older 3.3). At K 2.9, replace potassium and delay insulin until >3.5. |
-| 0885 | ACR 2022 rates CT abdomen/pelvis with IV contrast as usually appropriate initial imaging in nonpregnant adults with RLQ pain/suspected appendicitis. |
-| 0886 | ASCRS 2020 recommends image-guided percutaneous drainage for stable patients with diverticular abscesses >3 cm; a 5-cm abscess supports antibiotics and drainage when feasible. |
-| 0887 | Updated to KDIGO 2025 childhood nephrotic syndrome guideline; typical presentation receives initial oral glucocorticoid course, with biopsy/genetic evaluation reserved for atypical features or other indications. |
-| 0888 | NCBI Bookshelf review supports drug-induced AIN after medication exposure with AKI, sterile pyuria, proteinuria and WBC casts; classic fever-rash-eosinophilia triad may be absent. |
-| 0889 | AAO-HNSF 2013 guideline strongly recommends oral corticosteroids within 72 hours in adults and eye protection when closure is impaired. Older guideline date disclosed. |
-| 0890 | ILAE 2017 classification supports focal impaired-awareness seizure when awareness is impaired at any point; automatisms and postictal confusion fit focal temporal onset. |
-| 0891 | CANMAT/ISBD 2023 update lists lithium, divalproex and several antipsychotics as first-line acute mania treatments; SSRI monotherapy is inappropriate for bipolar I mania. |
-| 0892 | ASAM 2020 supports benzodiazepines as first-line for clinically significant alcohol withdrawal and after withdrawal seizures to prevent recurrence; beta-blockers alone do not prevent seizures. |
-| 0893 | AAD melanoma guideline page supports diagnostic biopsy that permits Breslow-depth assessment; complete narrow-margin excisional biopsy is preferred when feasible. Page does not clearly display guideline publication date. |
-| 0894 | AAFP 2019 review supports fixed, symmetric target lesions, often acral, and common HSV association; mucosal involvement may occur in erythema multiforme major without widespread epidermal detachment. |
-| 0895 | CDC criteria: persistent symptoms >10 days support ABRS, but uncomplicated cases with reliable follow-up may be managed with watchful waiting; amoxicillin or amoxicillin-clavulanate are first-line if antibiotics are prescribed. Changed the keyed option to reflect this. |
-| 0896 | WHO 2025 recommends ceftriaxone/cefotaxime empirically, add ampicillin for Listeria risk (age >60), and consider vancomycin where resistant pneumococcus prevalence is high. The vignette specifies local resistance and supports triple therapy. |
-| 0897 | CDC 2025: positive IGRA requires medical evaluation to exclude TB disease; if active disease is excluded, offer latent TB treatment. |
-| 0898 | AAP 2013 guideline applies ages 6 months–12 years; bilateral AOM in a child 6–23 months supports antibiotics, with high-dose amoxicillin first-line absent modifying factors. Older guideline date disclosed. |
-| 0899 | IDSA 2017 recommends reduced-osmolarity ORS as first-line for mild-to-moderate dehydration; isotonic IV fluids are for shock, severe dehydration, altered mental status or ORS failure. |
-| 0900 | CDC clinical overview updated Dec 16, 2025 describes MIS-C as a serious complication occurring weeks after SARS-CoV-2 infection, with fever, GI symptoms, rash/conjunctivitis and possible cardiac dysfunction. |
+| 0881 | **Endocrine Society 2016 primary adrenal insufficiency guideline:** standard-dose 250-µg cosyntropin stimulation is the preferred confirmatory test when circumstances allow; obtain ACTH to distinguish primary disease. In adrenal crisis, give IV hydrocortisone without waiting for test results. No newer final replacement guideline identified in this pass. |
+| 0882 | **Fifth International Workshop 2022:** hypercalcemia with elevated or inappropriately normal PTH supports primary hyperparathyroidism; definitive biochemical diagnosis should be based on repeat measurements. Nephrolithiasis is a target-organ manifestation. |
+| 0883 | **ATA official guideline index checked 2027-01-01:** the published adult thyroid-nodule guideline remains the 2015 ATA guideline. The 2025 differentiated thyroid cancer guideline is a separate document. TSH is the initial laboratory test; ultrasound guides FNA decisions. |
+| 0884 | **2024 multisociety hyperglycemic-crises consensus:** when adult DKA potassium is below 3.5 mmol/L, replace potassium and delay insulin until potassium rises above 3.5. The vignette's K 2.9 supports potassium-first management. |
+| 0885 | **ACR Right Lower Quadrant Pain criteria (2022):** CT abdomen/pelvis with IV contrast is usually appropriate initial imaging for a nonpregnant adult with suspected appendicitis. |
+| 0886 | **ASCRS 2026 and ACG 2026 diverticulitis guidelines:** diverticular abscesses require antibiotics; the updated ASCRS guideline typically considers image-guided drainage for abscesses >4 cm or clinical deterioration. A 5-cm abscess supports admission, antibiotics, and drainage when feasible. This supersedes the older >3-cm threshold from the 2020 guideline. |
+| 0887 | **KDIGO 2025 childhood nephrotic syndrome guideline:** a 5-year-old with typical nephrotic syndrome and no atypical features most commonly has steroid-sensitive nephrotic syndrome, usually minimal change disease; biopsy is not routine at initial typical presentation. |
+| 0888 | **NCBI Bookshelf/StatPearls drug-induced AIN review:** medication exposure with AKI, sterile pyuria and WBC casts supports AIN; classic fever-rash-eosinophilia may be absent. Online review date was not verified and is disclosed rather than inferred. |
+| 0889 | **AAO-HNSF Bell palsy guideline (2013):** prescribe oral corticosteroids within 72 hours for adults and provide eye protection when closure is impaired. Older guideline date disclosed; no replacement final AAO-HNSF guideline identified in this pass. |
+| 0890 | **ILAE updated seizure classification (2025):** replaces “awareness” with “consciousness,” operationalized using both awareness and responsiveness. The correct updated term is focal seizure with impaired consciousness (FIC). The vignette now explicitly documents unresponsiveness and amnesia; epigastric aura and oral automatisms support temporal-lobe localization. |
+| 0891 | **CANMAT/ISBD 2023 update:** mood stabilizers and/or evidence-based antipsychotics are appropriate first-line acute mania therapies; antidepressant monotherapy is inappropriate in bipolar I mania. |
+| 0892 | **ASAM alcohol withdrawal guideline (2020):** benzodiazepines are first-line for clinically significant withdrawal and prevent withdrawal seizures; beta-blockers or antipsychotics alone do not. |
+| 0893 | **ESMO cutaneous melanoma guideline (2024, published 2025)** added to the AAD guideline page: complete full-thickness excision with a narrow margin is preferred when feasible to establish diagnosis and Breslow depth; appropriate incisional biopsy is acceptable for large or anatomically difficult lesions. |
+| 0894 | **AAFP erythema multiforme review (2019):** raised, symmetric, three-zone target lesions often follow HSV; limited mucosal involvement can occur in EM major without widespread epidermal detachment. Older secondary review date disclosed. |
+| 0895 | **CDC current outpatient ABRS guidance:** symptoms persisting >10 days without improvement support ABRS. For uncomplicated adults with reliable follow-up, watchful waiting is reasonable; amoxicillin or amoxicillin-clavulanate is appropriate if antibiotics are prescribed or symptoms worsen/fail to improve. |
+| 0896 | **WHO meningitis guideline (2025):** ceftriaxone/cefotaxime empirically; add ampicillin for Listeria risk (age >60) and vancomycin when local resistant pneumococcus prevalence warrants it. The vignette supplies the local resistance condition. |
+| 0897 | **CDC TB diagnostic guidance (2025) and current LTBI treatment guidance:** a positive IGRA requires assessment to exclude active disease; offer LTBI treatment when active TB is excluded. |
+| 0898 | **AAP AOM guideline (2013) and AAP 2021 antibiotic decision flowchart:** bilateral AOM in a child 6–23 months supports antibiotic treatment; high-dose amoxicillin is first-line without modifying factors. The 2013 guideline is older; no newer final AAP AOM guideline identified in this pass. |
+| 0899 | **IDSA infectious diarrhea guideline (2017):** reduced-osmolarity ORS is first-line for mild-to-moderate dehydration in children who can drink and have no shock; isotonic IV fluids are for shock, severe dehydration, altered mental status or ORS failure. |
+| 0900 | **CDC MIS-C clinical overview (updated 2025-12-16) and CDC/CSTE 2026 case definition:** the delayed post-SARS-CoV-2 inflammatory syndrome can involve fever, GI symptoms, rash/conjunctivitis, shock and myocardial dysfunction. |
 
-## Corrections and validation
+## Corrections
 
-- Exactly 20 questions: **PANCE-0881–PANCE-0900**, 20 unique sequential IDs.
-- Four options, one keyed answer, three individualized distractor explanations and a clinical pearl per question.
-- JSON parsing and required-field checks passed.
-- Targeted source-currentness and keyed-claim checks recorded for all 20 questions.
-- Material corrections: DKA potassium threshold (0884), diverticular abscess drainage threshold (0886), updated pediatric nephrotic syndrome guidance (0887), ABRS watchful-waiting option (0895), and current meningitis/TB/MIS-C guidance (0896–0900).
-- Older and undated references are disclosed; missing dates are not treated as evidence of obsolescence.
-- No independent clinician review is claimed.
+- **0886:** replaced the 2020 ASCRS threshold with 2026 ASCRS guidance: consider drainage at >4 cm or clinical deterioration, not a blanket >3-cm trigger.
+- **0890:** updated the seizure terminology and classification to the 2025 ILAE position paper. The question now tests focal seizure with impaired consciousness, not the superseded focal impaired-awareness label.
+- **0893:** added the 2024 ESMO melanoma guideline published in 2025 to support complete full-thickness narrow-margin biopsy.
+- **0883:** verified the current ATA index and distinguished the 2015 nodule guideline from the separate 2025 differentiated thyroid cancer guideline.
+- Removed keyed-answer placeholders from all 20 distractor maps; each item now has exactly three nonempty explanations mapped only to incorrect options.
 
-Full-bank source-by-source adjudication remains in progress.
+## Validation
+
+- 20 unique sequential questions, PANCE-0881–PANCE-0900.
+- Four options and one valid answer key per question.
+- Exactly three nonempty distractor rationales mapped only to non-keyed options (60 total).
+- All 20 rationales, clinical pearls and HTTPS references present.
+- Answer distribution A5/B5/C5/D5.
+- Targeted source-currentness, exact-claim, and distractor checks completed for 20/20.
+- Older and undated sources are explicitly disclosed.
+- Independent clinician review has not been performed. Full-bank semantic duplicate adjudication remains outstanding.
