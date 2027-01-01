@@ -191,3 +191,12 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Removed blank keyed-answer entries from distractorRationales across all 20 questions; each now has exactly three mappings to non-keyed options.
 - Preserved IDs and A5/B5/C5/D5 answer distribution. Final independent validation performed after fetching the saved files.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding. Full-bank source inventory has not been regenerated.
+
+
+## Batch 031 final reconciliation — 2027-01-01
+
+- Rechecked PANCE-0621–PANCE-0640, including all 20 stems, keyed claims, rationales, pearls, references, and 60 distractor explanations.
+- **PANCE-0627:** refined the 2025 Endocrine Society primary aldosteronism screening advice: correct hypokalemia when possible, account for medication effects, use minimal- or no-withdrawal strategies when appropriate, and repeat a negative screen when pretest probability remains high.
+- Removed blank keyed-answer placeholders from all distractorRationales maps; each question now has exactly three non-keyed distractor explanations and no keyed-answer entry.
+- Preserved all IDs and the A5/B5/C5/D5 answer distribution. Structural validation was rerun against the saved files.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding. Full-bank source inventory has not been regenerated.
