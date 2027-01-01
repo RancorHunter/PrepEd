@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "Refreshed after complete Batch 001–007 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
+  "status": "Refreshed after complete Batch 001–011 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
   "batches": [
     {
       "batch": 1,
@@ -3529,7 +3529,7 @@
     },
     {
       "batch": 8,
-      "sha": "037c8f1160d80fbbd45c6d67cb8ea9bb75361452",
+      "sha": "d205716734b73e6358ec24e2e6f1b7728ea8bf29",
       "questionCount": 20,
       "questions": [
         {
@@ -3580,9 +3580,15 @@
           "refs": [
             {
               "organization": "DermNet New Zealand",
-              "publicationDate": "2024",
+              "publicationDate": "2019 (DermNet clinical review; accessed 2027-01-01)",
               "title": "Erythema Nodosum",
               "url": "https://dermnetnz.org/topics/erythema-nodosum"
+            },
+            {
+              "organization": "DermNet New Zealand",
+              "publicationDate": "Last reviewed October 2025",
+              "title": "Tender Red Nodules on the Shins — Erythema Nodosum Case Review",
+              "url": "https://dermnetnz.org/cases/tender-red-nodules-on-the-shins"
             }
           ]
         },
@@ -3616,7 +3622,7 @@
           "refs": [
             {
               "organization": "AAO-HNSF",
-              "publicationDate": "2019",
+              "publicationDate": "2019-08-01 (published guideline update)",
               "title": "Sudden Hearing Loss Clinical Practice Guideline",
               "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/sudden-hearing-loss-update/"
             }
@@ -3670,7 +3676,7 @@
           "refs": [
             {
               "organization": "IDSA",
-              "publicationDate": "2014; current online",
+              "publicationDate": "2014 (current IDSA guideline page accessed 2027-01-01)",
               "title": "Skin and Soft Tissue Infections Guideline",
               "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
             }
@@ -3720,13 +3726,13 @@
           "stem": "A 51-year-old with longstanding heavy alcohol use stopped drinking 18 hours ago. He is tremulous, diaphoretic, tachycardic, anxious, and nauseated. He has no focal neurologic deficit. What is the most likely diagnosis?",
           "answer": "C",
           "answerText": "Acute alcohol withdrawal",
-          "rationale": "Autonomic hyperactivity and tremor after cessation of prolonged heavy alcohol use are characteristic of withdrawal.",
+          "rationale": "Tremor, diaphoresis, tachycardia, anxiety, and nausea within hours of stopping prolonged heavy alcohol use are characteristic of acute alcohol withdrawal. ASAM's current guideline page was updated August 14, 2026; benzodiazepines remain first-line for clinically significant withdrawal, with monitoring and supportive care.",
           "refs": [
             {
-              "organization": "ASAM",
-              "publicationDate": "2020",
-              "title": "Alcohol Withdrawal Management Guideline",
-              "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management"
+              "organization": "American Society of Addiction Medicine",
+              "publicationDate": "2026-08-14",
+              "title": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (Current Guideline Page)",
+              "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
             }
           ]
         },
@@ -3796,7 +3802,7 @@
           "refs": [
             {
               "organization": "USPSTF",
-              "publicationDate": "2024",
+              "publicationDate": "2024 (USPSTF final recommendation)",
               "title": "Breast Cancer: Screening",
               "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/breast-cancer-screening"
             }
@@ -3850,7 +3856,7 @@
           "refs": [
             {
               "organization": "ACG",
-              "publicationDate": "2020",
+              "publicationDate": "2020 (current ACG achalasia guideline located; accessed 2027-01-01)",
               "title": "ACG Clinical Guidelines: Achalasia",
               "url": "https://journals.lww.com/ajg/fulltext/2020/02000/acg_clinical_guidelines__diagnosis_and_management.12.aspx"
             }
@@ -3886,13 +3892,20 @@
           "refs": [
             {
               "organization": "AAOS",
-              "publicationDate": "2022",
+              "publicationDate": "2022-03-21 (AAOS clinical practice guideline)",
               "title": "Prevention of Surgical Site Infections After Major Extremity Trauma",
               "url": "https://www.aaos.org/quality/quality-programs/major-extremity-trauma/"
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-008-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 9,
@@ -4259,11 +4272,18 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-009-evidence-audit-2026-12-30.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 10,
-      "sha": "2e2dcc3da1aefbdfc375b873d446ac7f66bea52c",
+      "sha": "ba3bc9bbc99ba0f18f1244e7cb6c29e142acc098",
       "questionCount": 20,
       "questions": [
         {
@@ -4281,6 +4301,18 @@
               "publicationDate": "2020; current guideline",
               "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
               "url": "https://www.jacc.org/doi/10.1016/j.jacc.2020.11.035"
+            },
+            {
+              "organization": "European Society of Cardiology / European Association for Cardio-Thoracic Surgery",
+              "publicationDate": "2025",
+              "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+              "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234487"
+            },
+            {
+              "organization": "European Society of Cardiology / European Association for Cardio-Thoracic Surgery",
+              "publicationDate": "2025",
+              "title": "2025 ESC/EACTS Guidelines for the Management of Valvular Heart Disease",
+              "url": "https://academic.oup.com/ejcts/article/67/8/ezaf276/8242828"
             }
           ]
         },
@@ -4416,7 +4448,7 @@
           "refs": [
             {
               "organization": "Australian Red Cross Lifeblood",
-              "publicationDate": "Current online guidance (accessed 2026-12-31)",
+              "publicationDate": "Current online; Lifeblood adverse-event resources updated September 2026",
               "title": "Management of Suspected Transfusion Reactions",
               "url": "https://www.lifeblood.com.au/health-professionals/clinical-practice/adverse-events/management-of-suspected-reactions"
             }
@@ -4437,6 +4469,12 @@
               "publicationDate": "2022",
               "title": "Anterior Cruciate Ligament (ACL) Injuries",
               "url": "https://orthoinfo.aaos.org/en/diseases--conditions/anterior-cruciate-ligament-acl-injuries/"
+            },
+            {
+              "organization": "American Academy of Orthopaedic Surgeons",
+              "publicationDate": "2022",
+              "title": "Management of Anterior Cruciate Ligament Injuries: Evidence-Based Clinical Practice Guideline",
+              "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/anterior-cruciate-ligament-injuries/acl-cpg.pdf"
             }
           ]
         },
@@ -4452,9 +4490,21 @@
           "refs": [
             {
               "organization": "American Academy of Orthopaedic Surgeons",
-              "publicationDate": "Current online guidance (accessed 2026-12-31)",
+              "publicationDate": "Current online AAOS patient guidance; cites 2010 AAOS acute tendon rupture CPG",
               "title": "Achilles Tendon Rupture (Tear)",
               "url": "https://www.orthoinfo.org/bodypart/foot-ankle/achilles-tendon-rupture-tear/"
+            },
+            {
+              "organization": "American College of Occupational and Environmental Medicine",
+              "publicationDate": "2026",
+              "title": "Ankle and Foot Disorders: Achilles Tendon Rupture Diagnostic Recommendations",
+              "url": "https://www.dir.ca.gov/dwc/dwcpropregs/2026/MTUS-May/Ankle-Foot-Disorders.pdf"
+            },
+            {
+              "organization": "American College of Occupational and Environmental Medicine",
+              "publicationDate": "2026",
+              "title": "Ankle and Foot Disorders Guideline — Achilles Tendon Rupture",
+              "url": "https://www.dir.ca.gov/dwc/dwcpropregs/2026/MTUS-May/Ankle-Foot-Disorders.pdf"
             }
           ]
         },
@@ -4473,6 +4523,18 @@
               "publicationDate": "2020",
               "title": "Degenerative Cervical Myelopathy: Diagnosis and Management",
               "url": "https://www.aafp.org/pubs/afp/issues/2020/1215/p740.html"
+            },
+            {
+              "organization": "AO Spine",
+              "publicationDate": "2025",
+              "title": "Clinical Practice Recommendations for Diagnosis and Management of Degenerative Cervical Myelopathy",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12012498/"
+            },
+            {
+              "organization": "Journal of Clinical Neuroscience",
+              "publicationDate": "2025",
+              "title": "Making the Diagnosis of Degenerative Cervical Myelopathy in Clinical Practice: Evidence-Based Examination Tools",
+              "url": "https://www.jocn-journal.com/article/S0967-5868%2825%2900269-3/fulltext"
             }
           ]
         },
@@ -4524,9 +4586,15 @@
           "refs": [
             {
               "organization": "National Institute for Health and Care Excellence",
-              "publicationDate": "2010; recommendations amended 2023",
+              "publicationDate": "2010; last updated and reviewed 2023-01-18",
               "title": "Delirium: Prevention, Diagnosis and Management in Hospital and Long-Term Care (CG103)",
               "url": "https://www.nice.org.uk/guidance/cg103"
+            },
+            {
+              "organization": "National Institute for Health and Care Excellence",
+              "publicationDate": "2010; recommendations amended 2023; implementation link updated August 2026",
+              "title": "Delirium CG103—Current Update Information",
+              "url": "https://www.nice.org.uk/guidance/cg103/resources/delirium-prevention-diagnosis-and-management-in-hospital-and-longterm-care-pdf-35109327290821"
             }
           ]
         },
@@ -4578,9 +4646,15 @@
           "refs": [
             {
               "organization": "Merck Manual Professional Edition",
-              "publicationDate": "2026",
+              "publicationDate": "Full review March 2024; last updated November 2026",
               "title": "Placenta Previa",
               "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/placenta-previa"
+            },
+            {
+              "organization": "Royal College of Obstetricians and Gynaecologists",
+              "publicationDate": "2026-06-29 (fifth edition; next review due 2029)",
+              "title": "Placenta Praevia and Placenta Accreta Spectrum: Diagnosis and Management (Green-top Guideline No. 27a)",
+              "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/"
             }
           ]
         },
@@ -4599,6 +4673,12 @@
               "publicationDate": "2024",
               "title": "Hemolytic Uremic Syndrome",
               "url": "https://www.niddk.nih.gov/health-information/kidney-disease/hemolytic-uremic-syndrome"
+            },
+            {
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "Updated 2026-12-03",
+              "title": "Signs of Hemolytic Uremic Syndrome",
+              "url": "https://www.cdc.gov/ecoli/signs-symptoms/hus.html"
             }
           ]
         },
@@ -4632,17 +4712,36 @@
           "refs": [
             {
               "organization": "U.S. Department of Health and Human Services",
-              "publicationDate": "2024",
-              "title": "Telehealth Privacy and Security Tips for Patients and Providers",
-              "url": "https://telehealth.hhs.gov/providers/telehealth-policy/hipaa-for-telehealth-technology"
+              "publicationDate": "Current online HHS telehealth privacy/security guidance (accessed 2027-01-01)",
+              "title": "Telehealth Privacy and Security Tips for Patients",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/telehealth-privacy-security/index.html"
+            },
+            {
+              "organization": "U.S. Department of Health and Human Services, Telehealth.HHS.gov",
+              "publicationDate": "Current online provider guidance (accessed 2027-01-01)",
+              "title": "Creating an Emergency Plan for Telehealth Appointments",
+              "url": "https://telehealth.hhs.gov/providers/preparing-patients-for-telehealth/creating-an-emergency-plan"
+            },
+            {
+              "organization": "U.S. Department of Health and Human Services, Telehealth.HHS.gov",
+              "publicationDate": "Last updated 2025-01-17",
+              "title": "Develop a Privacy and Security Telehealth Strategy",
+              "url": "https://telehealth.hhs.gov/providers/best-practice-guides/privacy-and-security-telehealth/develop-privacy-and-security"
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-010-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 11,
-      "sha": "294a79c30f5f4f8c7843a93e6dd223365c618e14",
+      "sha": "c7c1e1b5c52a1fb43f18e0a320fe27e6b2ff2291",
       "questionCount": 20,
       "questions": [
         {
@@ -4768,6 +4867,12 @@
               "publicationDate": "2013; reaffirmed/current criteria",
               "title": "Acute Bacterial Sinusitis in Children Aged 1 to 18 Years",
               "url": "https://publications.aap.org/pediatrics/article/132/1/e262/31488/Clinical-Practice-Guideline-for-the-Diagnosis-and"
+            },
+            {
+              "organization": "American Academy of Pediatrics",
+              "publicationDate": "2024-03-12",
+              "title": "Sinusitis: Point-of-Care Quick Reference",
+              "url": "https://publications.aap.org/pediatriccare/article-abstract/doi/10.1542/aap.ppcqr.396228/139/Sinusitis"
             }
           ]
         },
@@ -4804,6 +4909,12 @@
               "publicationDate": "2014; current guideline",
               "title": "Evaluation and Treatment of Cryptorchidism",
               "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Cryptorchidism.pdf"
+            },
+            {
+              "organization": "Nemours Children's Health",
+              "publicationDate": "2026",
+              "title": "Undescended Testis Clinical Pathway",
+              "url": "https://prelaunch-assets.nemours.org/content/dam/nemours/nemours-org/en/clinical-pathways/clinical-pathways-undescended-testis-urology.pdf"
             }
           ]
         },
@@ -4887,12 +4998,12 @@
           "stem": "A 52-year-old with daily heavy alcohol use presents with tremor and anxiety after stopping drinking. Which additional history is most important for predicting severe withdrawal and determining the need for monitored treatment?",
           "answer": "A",
           "answerText": "Time of last drink, usual daily quantity, prior withdrawal seizures or delirium tremens, repeated detoxifications, and concurrent sedative use",
-          "rationale": "Withdrawal severity depends on the time since the last drink, amount and duration of use, prior severe withdrawal (especially seizures or delirium tremens), repeated withdrawal episodes, medical comorbidity, and concurrent sedative use. This history helps determine monitoring intensity and risk of complicated withdrawal.",
+          "rationale": "Assess time since last drink, amount and duration of use, prior withdrawal seizures or delirium tremens, repeated withdrawal episodes, medical comorbidity, and concurrent sedative use to estimate risk of complicated withdrawal. ASAM's current guideline page was updated August 14, 2026.",
           "refs": [
             {
               "organization": "American Society of Addiction Medicine",
-              "publicationDate": "2020",
-              "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
+              "publicationDate": "2026-08-14",
+              "title": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (Current Guideline Page)",
               "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
             }
           ]
@@ -5005,7 +5116,14 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-011-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 12,
@@ -31531,14 +31649,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1367,
-    "uniqueUrls": 1053,
+    "referenceRecords": 1382,
+    "uniqueUrls": 1066,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 238,
-    "pre2020ReferenceRecords": 232,
-    "uniquePre2020Urls": 170,
-    "questionLevelAuditsRecorded": 723,
-    "answerRationaleDistractorAuditsRecorded": 723,
+    "referencesWithoutPublicationDate": 244,
+    "pre2020ReferenceRecords": 234,
+    "uniquePre2020Urls": 172,
+    "questionLevelAuditsRecorded": 802,
+    "answerRationaleDistractorAuditsRecorded": 802,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31546,7 +31664,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Regenerated from current batch JSON files. 723 questions have recorded targeted source/claim/rationale/distractor checks; 477 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain in per-batch evidence reports.",
-    "uniqueUrlsWithoutPublicationDate": 215
+    "interpretation": "Regenerated from current batch JSON files. 802 questions have recorded targeted source/claim/rationale/distractor checks; 398 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain in per-batch evidence reports.",
+    "uniqueUrlsWithoutPublicationDate": 221
   }
 }
