@@ -17,8 +17,8 @@
 | Unique URLs without verified publication-date metadata | 209 |
 | Pre-2020 reference records | 228 |
 | Unique pre-2020 URLs | 165 |
-| Questions with recorded targeted source/claim/rationale/distractor checks | 605 |
-| Questions without a recorded complete targeted audit | 595 |
+| Questions with recorded targeted source/claim/rationale/distractor checks | 625 |
+| Questions without a recorded complete targeted audit | 575 |
 
 The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`.
 
@@ -33,9 +33,12 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 - Previously completed targeted evidence audits for Batches 030–035 and 038, including correction of 60 mismatched distractor explanations in Batch 030 and source updates through Batch 038.
 - Confirmed that all 59 batches have a corresponding evidence-audit report and QA file.
 
+- Completed Batch 002 (PANCE-0051–PANCE-0070): 20/20 source-currentness and claim checks, 60/60 distractor checks, QA reconciled.
+- Updated PANCE-0059 to the AUA 2026 BPH guideline and corrected PANCE-0070's professional-boundaries classification.
+
 ## What the regenerated counts mean
 
-The 605-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 595 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
+The 625-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 575 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
 
 The 231 references without verified publication-date metadata include undated online pages and access-date placeholders. A missing publication date does not establish that a source is obsolete. Likewise, a pre-2020 publication date does not by itself establish that a guideline has been superseded. Each source must be checked against the issuing organization's current status and the exact claim used by the question.
 
