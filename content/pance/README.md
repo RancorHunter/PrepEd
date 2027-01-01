@@ -315,3 +315,11 @@ A post-commit audit found that the original 60 distractor explanations used a re
 - Distractor explanations: 60/60 individualized; answer positions A=5, B=5, C=5, D=5.
 - QA: `content/pance/reports/batch-023-qa.json`; evidence audit: `content/pance/reports/batch-023-evidence-audit-2026-12-31.md`.
 - Independent clinician review and full-bank automated semantic duplicate scan have not occurred.
+
+
+### Exam 3 — Batch 040
+
+- Batch 040 contains 20 questions, IDs `PANCE-0801`–`PANCE-0820`.
+- Structural checks: 20 unique sequential IDs; answer positions A=5, B=5, C=5, D=5; four options and one keyed answer per item; three individualized distractor rationales and a clinical pearl per item; HTTPS references.
+- Pediatric overlay: 6; surgical overlay: 6.
+- QA: `content/pance/reports/batch-040-qa.json`. Source currentness and full-bank semantic duplicate screening remain deferred; questions are draft and not independently clinician-reviewed.
