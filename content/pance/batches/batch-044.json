@@ -686,32 +686,31 @@
   {
     "id": "PANCE-0900",
     "domain": "Pediatrics",
-    "subcategory": "Kawasaki disease—coronary prevention",
-    "clinicalTask": "clinical_intervention",
+    "subcategory": "Multisystem inflammatory syndrome in children—postinfectious hyperinflammation",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Pediatric",
     "difficulty": "moderate",
-    "stem": "A 3-year-old has 6 days of fever, nonexudative conjunctivitis, cracked lips, cervical lymphadenopathy, rash, and swollen hands. Treatment to reduce coronary complications?",
+    "stem": "A 9-year-old develops persistent fever, abdominal pain, vomiting, rash, conjunctival injection, hypotension, and depressed left ventricular function several weeks after SARS-CoV-2 infection. Inflammatory markers are markedly elevated. Which diagnosis is most likely?",
     "options": {
-      "D": "IVIG and aspirin",
-      "A": "Oral antibiotics alone",
-      "B": "Glucocorticoid monotherapy for every patient",
-      "C": "Wait for coronary aneurysm before treating"
+      "A": "Acute uncomplicated COVID-19",
+      "B": "Multisystem inflammatory syndrome in children",
+      "C": "Scarlet fever",
+      "D": "Kawasaki disease without shock"
     },
-    "correctAnswer": "D",
-    "rationale": "Prompt IVIG with aspirin reduces coronary artery abnormalities in Kawasaki disease; treatment should not wait for aneurysm development.",
+    "correctAnswer": "B",
+    "rationale": "MIS-C is a postinfectious hyperinflammatory syndrome occurring after SARS-CoV-2 infection, with persistent fever, multisystem involvement, gastrointestinal symptoms, mucocutaneous findings, shock, and possible myocardial dysfunction.",
     "distractorRationales": {
-      "D": "",
-      "A": "Antibiotics do not treat Kawasaki vasculitis.",
-      "B": "Steroids may be used in selected high-risk or refractory cases but are not universal monotherapy.",
-      "C": "Waiting for aneurysms allows preventable coronary injury."
+      "A": "Acute COVID-19 is temporally closer to infection and does not typically produce this delayed hyperinflammatory syndrome with shock and myocardial dysfunction.",
+      "B": "",
+      "C": "Scarlet fever is associated with group A streptococcal infection and a characteristic rash but does not explain post-COVID timing and myocardial dysfunction.",
+      "D": "Kawasaki disease overlaps in mucocutaneous features, but the prominent GI involvement, shock, myocardial dysfunction, and recent SARS-CoV-2 infection favor MIS-C."
     },
-    "clinicalPearl": "Treat suspected Kawasaki disease promptly with IVIG and aspirin to reduce coronary complications.",
+    "clinicalPearl": "MIS-C often presents weeks after SARS-CoV-2 infection with fever, GI symptoms, inflammation, shock, and cardiac involvement.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Kawasaki disease—coronary prevention",
-        "url": "https://www.cdc.gov/kawasaki/about/index.html"
+        "organization": "CDC",
+        "title": "Clinical Overview of Multisystem Inflammatory Syndrome in Children (MIS-C)",
+        "url": "https://www.cdc.gov/mis/hcp/clinical-overview/index.html"
       }
     ],
     "pediatric": true,
