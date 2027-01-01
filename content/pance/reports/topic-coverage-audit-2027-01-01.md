@@ -194,3 +194,29 @@ Batch 056 (PANCE-1121–PANCE-1140) has been mapped by primary tested clinical o
 This batch adds distinct learning tasks across valvular intervention, H. pylori eradication testing, autoimmune hepatitis and acute liver failure, thyroid and adrenal neoplasia/endocrinology, diabetic foot prevention, syphilis and HSV encephalitis, stroke and migraine management, glomerular disease, dermatitis, otitis media, obstetric emergency care, pediatric UTI imaging, decision-specific capacity, and AAA screening.
 
 Across Batches 056–062, **140 questions** now have explicit primary cluster assignments. The other 1,120 questions remain to be mapped. Cluster associations are an index only; condition-level, task-level, and 164-heading coverage still require separate assessment. Similar subjects remain valid when they test different decisions.
+
+
+## Addendum — Batch 055 mapping (2027-01-01)
+
+Batch 055 (PANCE-1101–PANCE-1120) has been explicitly mapped to primary taxonomy clusters using the clinical objective tested by each item. All 20 records now carry a valid `topicInventoryId`; the corresponding `associatedQuestionIds` arrays have been updated.
+
+| Primary cluster | Batch 055 question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-004 | PANCE-1101 | 1 |
+| PANCE-HEMAT-001 | PANCE-1102 | 1 |
+| PANCE-HEMAT-002 | PANCE-1103 | 1 |
+| PANCE-MUSCU-006 | PANCE-1104, PANCE-1105, PANCE-1106 | 3 |
+| PANCE-REPRO-002 | PANCE-1107, PANCE-1108 | 2 |
+| PANCE-ENDOC-002 | PANCE-1109 | 1 |
+| PANCE-GASTR-008 | PANCE-1110 | 1 |
+| PANCE-GASTR-003 | PANCE-1111 | 1 |
+| PANCE-GASTR-004 | PANCE-1112 | 1 |
+| PANCE-NEURO-005 | PANCE-1113, PANCE-1114 | 2 |
+| PANCE-PULMO-004 | PANCE-1115 | 1 |
+| PANCE-PULMO-001 | PANCE-1116 | 1 |
+| PANCE-RENAL-002 | PANCE-1117, PANCE-1118 | 2 |
+| PANCE-EENT-001 | PANCE-1119, PANCE-1120 | 2 |
+
+The mapping includes Waldenström macroglobulinemia, sickle-cell aplastic crisis, hemophilia inhibitor disease, systemic vasculitis, obstetric emergencies, postpartum thyroiditis, pediatric Hirschsprung disease and Crohn disease, pediatric acute liver failure, neuromuscular disease, pulmonary alveolar proteinosis and bronchiectasis, lupus nephritis, renal vein thrombosis, and retinal/corneal disorders. Repeated diagnoses or clusters are retained when the item tests a distinct clinical task.
+
+Across Batches 055–062, **160 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,100 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
