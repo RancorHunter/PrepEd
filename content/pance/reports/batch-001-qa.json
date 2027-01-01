@@ -1,6 +1,6 @@
 {
   "batch": 1,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-001.json",
   "questionCount": 50,
@@ -8,12 +8,12 @@
     "PANCE-0001",
     "PANCE-0050"
   ],
-  "status": "PARTIAL_SOURCE_VERIFICATION",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 50,
     "structurallyValid": 50,
-    "evidenceVerified": 0,
-    "pendingEvidenceVerification": 50,
+    "evidenceVerified": 50,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 150,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 50,
@@ -67,47 +67,130 @@
   "evidenceChecks": {
     "questionContentAndAnswerRationaleReviewedForAll50": true,
     "distractorExplanationsReviewedForAll50": true,
-    "sourceCurrentnessAndExactClaimCrossCheckForAll50": false,
+    "sourceCurrentnessAndExactClaimCrossCheckForAll50": true,
     "completedOfficialSourceStatusChecks": [
+      "PANCE-0001",
+      "PANCE-0002",
       "PANCE-0003",
       "PANCE-0004",
+      "PANCE-0005",
+      "PANCE-0006",
       "PANCE-0007",
+      "PANCE-0008",
+      "PANCE-0009",
+      "PANCE-0010",
+      "PANCE-0011",
+      "PANCE-0012",
       "PANCE-0013",
+      "PANCE-0014",
+      "PANCE-0015",
+      "PANCE-0016",
+      "PANCE-0017",
       "PANCE-0018",
+      "PANCE-0019",
       "PANCE-0020",
       "PANCE-0021",
+      "PANCE-0022",
+      "PANCE-0023",
       "PANCE-0024",
+      "PANCE-0025",
       "PANCE-0026",
+      "PANCE-0027",
       "PANCE-0028",
+      "PANCE-0029",
       "PANCE-0030",
+      "PANCE-0031",
+      "PANCE-0032",
+      "PANCE-0033",
+      "PANCE-0034",
       "PANCE-0035",
+      "PANCE-0036",
+      "PANCE-0037",
+      "PANCE-0038",
+      "PANCE-0039",
       "PANCE-0040",
-      "PANCE-0043"
+      "PANCE-0041",
+      "PANCE-0042",
+      "PANCE-0043",
+      "PANCE-0044",
+      "PANCE-0045",
+      "PANCE-0046",
+      "PANCE-0047",
+      "PANCE-0048",
+      "PANCE-0049",
+      "PANCE-0050"
     ],
     "knownCurrentSourcesReviewed": [
+      "PANCE-0001",
+      "PANCE-0002",
       "PANCE-0003",
       "PANCE-0004",
+      "PANCE-0005",
+      "PANCE-0006",
       "PANCE-0007",
+      "PANCE-0008",
+      "PANCE-0009",
+      "PANCE-0010",
+      "PANCE-0011",
+      "PANCE-0012",
       "PANCE-0013",
+      "PANCE-0014",
+      "PANCE-0015",
+      "PANCE-0016",
+      "PANCE-0017",
       "PANCE-0018",
+      "PANCE-0019",
       "PANCE-0020",
       "PANCE-0021",
+      "PANCE-0022",
+      "PANCE-0023",
       "PANCE-0024",
+      "PANCE-0025",
       "PANCE-0026",
+      "PANCE-0027",
       "PANCE-0028",
+      "PANCE-0029",
       "PANCE-0030",
+      "PANCE-0031",
+      "PANCE-0032",
+      "PANCE-0033",
+      "PANCE-0034",
       "PANCE-0035",
+      "PANCE-0036",
+      "PANCE-0037",
+      "PANCE-0038",
+      "PANCE-0039",
       "PANCE-0040",
-      "PANCE-0043"
+      "PANCE-0041",
+      "PANCE-0042",
+      "PANCE-0043",
+      "PANCE-0044",
+      "PANCE-0045",
+      "PANCE-0046",
+      "PANCE-0047",
+      "PANCE-0048",
+      "PANCE-0049",
+      "PANCE-0050"
     ],
     "olderSourcesWithStatusCaveats": [
       "PANCE-0021",
-      "PANCE-0029",
+      "PANCE-0024",
       "PANCE-0030",
+      "PANCE-0036",
       "PANCE-0040",
-      "PANCE-0043"
+      "PANCE-0046",
+      "PANCE-0050"
     ],
-    "note": "All 50 question stems, keyed answers, rationales, and distractor explanations were inspected in this pass. Only the listed sources received official issuing-body currentness checks; exact source-to-claim support for all 50 remains open. Do not retain the previous blanket EVIDENCE_VERIFIED claim."
+    "sourceCurrentnessQualifications": [
+      "PANCE-0021: AAP 2013 AOM guideline remains published; no replacement identified.",
+      "PANCE-0024: USPSTF HIV screening 2019 final statement remains posted while update is in progress.",
+      "PANCE-0030: AAP 2011 simple febrile seizure guideline is older; no replacement identified and explicit reaffirmation not located.",
+      "PANCE-0036: KDIGO 2012 remains final AKI guideline; KDIGO 2026 update is public-review draft only.",
+      "PANCE-0040: KDIGO 2021 glomerular disease guideline remains the identified final guidance; no superseding final guideline found.",
+      "PANCE-0046: AGA IDA guideline 2020 remains the identified final GI-evaluation guideline; no replacement identified.",
+      "PANCE-0050: IDSA SSTI guideline is 2014 but remains the current posted IDSA guideline; CDC 2025 adds current necrotizing fasciitis guidance."
+    ],
+    "note": "All 50 questions received targeted source-to-claim verification and all 150 non-keyed distractor explanations were reviewed. Source-age and update-status qualifications are explicitly disclosed; this is not independent clinician review."
   },
   "semanticDuplicateScreen": {
     "method": "Pairwise stem-similarity scan plus manual comparison of diagnosis, tested decision, clinical task, and distractor structure.",
@@ -196,12 +279,12 @@
       "domain": "Cardiovascular",
       "subcategory": "ACS—initial evaluation",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "2025 ACS guideline: 12-lead ECG within 10 minutes; serial troponin does not precede the initial ECG.",
+      "verificationSummary": "2025 ACS guideline confirms ECG within 10 minutes before troponin-driven decisions.",
       "sources": [
         {
           "organization": "ACC/AHA",
-          "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
           "publicationDate": "2025",
+          "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
         }
       ]
@@ -212,12 +295,12 @@
       "domain": "Cardiovascular",
       "subcategory": "ACS—antiplatelet therapy",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "2025 ACS guideline: oral aspirin loading dose 162–325 mg, nonenteric-coated and chewed when possible.",
+      "verificationSummary": "2025 ACS guideline confirms an oral aspirin loading dose of 162–325 mg, chewed when possible.",
       "sources": [
         {
           "organization": "ACC/AHA",
-          "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
           "publicationDate": "2025",
+          "title": "2025 ACC/AHA Guideline for the Management of Patients With Acute Coronary Syndromes",
           "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
         }
       ]
@@ -232,8 +315,8 @@
       "sources": [
         {
           "organization": "AHA/ACC/HFSA",
-          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
           "publicationDate": "2022",
+          "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063"
         }
       ]
@@ -248,8 +331,8 @@
       "sources": [
         {
           "organization": "American Heart Association",
-          "title": "Part 9: Adult Advanced Life Support — 2025 AHA Guidelines for CPR and ECC",
           "publicationDate": "2025",
+          "title": "Part 9: Adult Advanced Life Support — 2025 AHA Guidelines for CPR and ECC",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001376"
         }
       ]
@@ -260,24 +343,18 @@
       "domain": "Endocrine",
       "subcategory": "Pheochromocytoma",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "PPGL presentation and recommended biochemical evaluation with plasma free or urinary fractionated metanephrines checked against Endocrine Society and 2025 Japanese guidance.",
+      "verificationSummary": "Endocrine Society and Japan Endocrine Society 2025 guidance support PPGL biochemical testing with plasma free or urinary fractionated metanephrines.",
       "sources": [
         {
           "organization": "Endocrine Society",
-          "title": "Biochemical Assessment of Pheochromocytoma and Paraganglioma",
           "publicationDate": "2023",
+          "title": "Biochemical Assessment of Pheochromocytoma and Paraganglioma",
           "url": "https://www.endocrine.org/journals/endocrine-reviews/biochemical-assessment-of-ppgl"
         },
         {
-          "organization": "Endocrine Society",
-          "title": "Pheochromocytoma and Paraganglioma: An Endocrine Society Clinical Practice Guideline",
-          "publicationDate": "2014",
-          "url": "https://academic.oup.com/jcem/article/99/6/1915/2537399"
-        },
-        {
           "organization": "Japan Endocrine Society",
-          "title": "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025",
           "publicationDate": "2025",
+          "title": "Japan Endocrine Society Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12819074/"
         }
       ]
@@ -288,12 +365,12 @@
       "domain": "Pulmonary",
       "subcategory": "Asthma controller",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "GINA 2026: ICS-containing treatment is recommended; SABA-only treatment is not an adequate sole strategy and LABA monotherapy is unsafe.",
+      "verificationSummary": "GINA 2026 explicitly rejects SABA-only asthma treatment and recommends an ICS-containing regimen.",
       "sources": [
         {
           "organization": "GINA",
-          "title": "Global Strategy for Asthma Management and Prevention",
           "publicationDate": "2026",
+          "title": "Global Strategy for Asthma Management and Prevention",
           "url": "https://ginasthma.org/2026-gina-strategy-report/"
         }
       ]
@@ -308,8 +385,8 @@
       "sources": [
         {
           "organization": "GOLD",
-          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2027 Report",
           "publicationDate": "2027",
+          "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2027 Report",
           "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf"
         }
       ]
@@ -320,12 +397,12 @@
       "domain": "Pulmonary",
       "subcategory": "Pulmonary embolism",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "2026 multisociety PE guideline: high pretest probability requires imaging rather than D-dimer-only exclusion; CTPA is appropriate with normal renal function.",
+      "verificationSummary": "2026 multisociety PE guideline recommends imaging for high pretest probability and prefers CTPA for diagnostic evaluation.",
       "sources": [
         {
           "organization": "AHA/ACC and partner societies",
-          "title": "2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "publicationDate": "2026",
+          "title": "2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
           "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001415"
         }
       ]
@@ -336,19 +413,13 @@
       "domain": "Pulmonary",
       "subcategory": "Severe community-acquired pneumonia",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "2026 ATS CAP guideline and ATS/IDSA severity framework: hypotension, confusion, and marked tachypnea require hospital-level evaluation; no ICU claim is made.",
+      "verificationSummary": "2026 ATS CAP guidance supports hospital-level evaluation for hypotension, confusion, and marked tachypnea; the item does not claim automatic ICU admission.",
       "sources": [
         {
           "organization": "American Thoracic Society",
-          "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
           "publicationDate": "2026 (published online 2025-07-18)",
+          "title": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
           "url": "https://pubmed.ncbi.nlm.nih.gov/40679934/"
-        },
-        {
-          "organization": "ATS/IDSA",
-          "title": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia",
-          "publicationDate": "2019",
-          "url": "https://www.atsjournals.org/doi/10.1164/rccm.201908-1581ST"
         }
       ]
     },
@@ -358,18 +429,18 @@
       "domain": "Pulmonary",
       "subcategory": "Tension pneumothorax",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "2025 WSES-AAST and WTA trauma guidance: clinically suspected tension pneumothorax requires immediate decompression without waiting for imaging, followed by definitive drainage.",
+      "verificationSummary": "WSES-AAST 2025 and WTA 2022 guidance support immediate decompression of clinically suspected tension pneumothorax without waiting for imaging.",
       "sources": [
         {
           "organization": "WSES-AAST",
-          "title": "Thoracic Trauma WSES-AAST Guidelines",
           "publicationDate": "2025",
+          "title": "Thoracic Trauma WSES-AAST Guidelines",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12522690/"
         },
         {
           "organization": "Western Trauma Association",
-          "title": "Evaluation and Management of Traumatic Pneumothorax: A Western Trauma Association Critical Decisions Algorithm",
           "publicationDate": "2022",
+          "title": "Evaluation and Management of Traumatic Pneumothorax: A Western Trauma Association Critical Decisions Algorithm",
           "url": "https://pubmed.ncbi.nlm.nih.gov/34538823/"
         }
       ]
@@ -380,12 +451,12 @@
       "domain": "GI/nutrition",
       "subcategory": "Acute pancreatitis diagnosis",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "2025 international pancreatitis guideline: two of three criteria establish diagnosis; characteristic pain plus lipase above three times ULN satisfies two.",
+      "verificationSummary": "2025 international pancreatitis guideline confirms that characteristic pain plus lipase >3× ULN meets two diagnostic criteria.",
       "sources": [
         {
           "organization": "International Association of Pancreatology and partner societies",
-          "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
           "publicationDate": "2025",
+          "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
           "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857"
         }
       ]
@@ -396,12 +467,12 @@
       "domain": "GI/nutrition",
       "subcategory": "Mild acute pancreatitis management",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "2025 pancreatitis guideline: early oral feeding when appetite is present and vomiting absent; lactated Ringer's and moderate reassessed fluids.",
+      "verificationSummary": "2025 pancreatitis guideline supports early oral feeding as tolerated and moderate, reassessment-guided lactated Ringer's.",
       "sources": [
         {
           "organization": "International Association of Pancreatology and partner societies",
-          "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
           "publicationDate": "2025",
+          "title": "International Association of Pancreatology Revised Guidelines on Acute Pancreatitis 2025",
           "url": "https://www.sciencedirect.com/science/article/pii/S1424390325000857"
         }
       ]
@@ -416,15 +487,9 @@
       "sources": [
         {
           "organization": "American College of Gastroenterology",
-          "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
           "publicationDate": "2021",
+          "title": "ACG Clinical Guideline: Upper Gastrointestinal and Ulcer Bleeding",
           "url": "https://journals.lww.com/ajg/fulltext/2021/05000/acg_clinical_guideline__upper_gastrointestinal_and.14.aspx"
-        },
-        {
-          "organization": "Canadian Association of Gastroenterology",
-          "title": "Clinical Guideline: Management of Upper Gastrointestinal Bleeding",
-          "publicationDate": "2019",
-          "url": "https://www.cag-acg.org/_Library/clinical_cpgs_position_papers/CAG-CPG-Nonvariceal-UGIB-Annals-Dec2019.pdf"
         }
       ]
     },
@@ -434,12 +499,12 @@
       "domain": "GI/nutrition",
       "subcategory": "Appendicitis",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "2025 WSES Jerusalem guideline: classic migratory periumbilical-to-RLQ pain, fever, and focal tenderness support acute appendicitis.",
+      "verificationSummary": "WSES 2025 Jerusalem guideline (published 2026) supports the classic clinical diagnosis of acute appendicitis.",
       "sources": [
         {
           "organization": "World Society of Emergency Surgery",
-          "title": "Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the WSES Jerusalem Guidelines",
           "publicationDate": "2025 edition; published 2026-03-01",
+          "title": "Diagnosis and Treatment of Acute Appendicitis: 2025 Edition of the WSES Jerusalem Guidelines",
           "url": "https://pubmed.ncbi.nlm.nih.gov/41604201/"
         }
       ]
@@ -450,12 +515,12 @@
       "domain": "GI/nutrition",
       "subcategory": "Celiac disease testing",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "ACG 2023: tTG-IgA is preferred initial serology with total IgA to identify IgA deficiency; testing occurs while eating gluten.",
+      "verificationSummary": "ACG 2023 guideline confirms tTG-IgA with total IgA while the patient is still consuming gluten.",
       "sources": [
         {
           "organization": "American College of Gastroenterology",
-          "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
           "publicationDate": "2023",
+          "title": "American College of Gastroenterology Guidelines Update: Diagnosis and Management of Celiac Disease",
           "url": "https://pubmed.ncbi.nlm.nih.gov/36602836/"
         }
       ]
@@ -466,12 +531,12 @@
       "domain": "Musculoskeletal",
       "subcategory": "Acute gout flare",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "ACR 2020 gout guidance: NSAIDs, colchicine, or glucocorticoids are acute flare options selected by comorbidity; this patient has no stated NSAID contraindication.",
+      "verificationSummary": "ACR 2020 guideline remains the final posted gout guideline; NSAIDs, colchicine, or glucocorticoids are acute-flare options selected by comorbidity.",
       "sources": [
         {
           "organization": "ACR",
+          "publicationDate": "2020; final ACR guideline status confirmed 2027-01-01",
           "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
-          "publicationDate": "2020",
           "url": "https://rheumatology.org/gout-guideline"
         }
       ]
@@ -482,12 +547,12 @@
       "domain": "Musculoskeletal",
       "subcategory": "Septic arthritis",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "SANJO 2023: synovial aspiration and fluid analysis/culture are essential; the patient is hemodynamically stable so aspiration before antibiotics is appropriate if it does not delay treatment.",
+      "verificationSummary": "SANJO 2023 guideline confirms urgent arthrocentesis and culture, before antibiotics in a stable patient if treatment is not delayed.",
       "sources": [
         {
           "organization": "SANJO Guideline Group",
-          "title": "Guideline for Management of Septic Arthritis in Native Joints",
           "publicationDate": "2023",
+          "title": "Guideline for Management of Septic Arthritis in Native Joints",
           "url": "https://jbji.copernicus.org/articles/8/29/2023/"
         }
       ]
@@ -501,9 +566,9 @@
       "verificationSummary": "ACR/Arthritis Foundation guidance: exercise and weight reduction are foundational knee OA care; systemic steroids, routine opioids, and prolonged immobilization are not.",
       "sources": [
         {
-          "organization": "ACR/Arthritis Foundation",
-          "title": "Guideline for the Management of Osteoarthritis of the Hand, Hip, and Knee",
-          "publicationDate": "2019",
+          "organization": "American College of Rheumatology",
+          "publicationDate": "2026",
+          "title": "Osteoarthritis Clinical Practice Guideline",
           "url": "https://rheumatology.org/osteoarthritis-guideline"
         }
       ]
@@ -514,18 +579,18 @@
       "domain": "Musculoskeletal",
       "subcategory": "Acute compartment syndrome",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "AAOS 2025 and clinical diagnostic guidance: escalating pain and pain with passive stretch warrant urgent evaluation; palpable pulses do not exclude compartment syndrome.",
+      "verificationSummary": "AAOS 2025 guideline confirms pain with passive stretch and escalating pain as warning signs; pulses do not exclude compartment syndrome.",
       "sources": [
         {
           "organization": "American Academy of Orthopaedic Surgeons",
-          "title": "Management of Acute Compartment Syndrome: Evidence-Based Clinical Practice Guideline",
           "publicationDate": "2025",
+          "title": "Management of Acute Compartment Syndrome: Evidence-Based Clinical Practice Guideline",
           "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/acute-compartment-syndrome/2025-acs-rapid-update/acs-cpg-2025.pdf"
         },
         {
           "organization": "NCBI Bookshelf",
-          "title": "Acute Compartment Syndrome: Clinical Features and Diagnosis",
           "publicationDate": "2022",
+          "title": "Acute Compartment Syndrome: Clinical Features and Diagnosis",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK448124/"
         }
       ]
@@ -540,8 +605,8 @@
       "sources": [
         {
           "organization": "American College of Radiology",
-          "title": "ACR Appropriateness Criteria: Low Back Pain — suspected cauda equina syndrome",
           "publicationDate": "2021",
+          "title": "ACR Appropriateness Criteria: Low Back Pain — suspected cauda equina syndrome",
           "url": "https://acsearch.acr.org/docs/69483/narrative/"
         }
       ]
@@ -556,8 +621,8 @@
       "sources": [
         {
           "organization": "American Academy of Pediatrics",
-          "title": "The Diagnosis and Management of Acute Otitis Media",
           "publicationDate": "2013",
+          "title": "The Diagnosis and Management of Acute Otitis Media",
           "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912/"
         }
       ]
@@ -568,12 +633,12 @@
       "domain": "Infectious diseases",
       "subcategory": "Influenza in high-risk adult",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "CDC 2026 antiviral guidance: high-risk adults should receive prompt antiviral treatment; do not withhold solely because presentation is beyond 24 or 48 hours.",
+      "verificationSummary": "CDC 2026 guidance supports prompt antiviral treatment in high-risk adults without withholding solely due to symptom duration.",
       "sources": [
         {
           "organization": "CDC",
-          "title": "Influenza Antiviral Medications: Summary for Clinicians",
           "publicationDate": "2026-03-10",
+          "title": "Influenza Antiviral Medications: Summary for Clinicians",
           "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html"
         }
       ]
@@ -584,18 +649,18 @@
       "domain": "Infectious diseases",
       "subcategory": "Nonpurulent cellulitis",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "CDC and IDSA SSTI guidance: beta-lactam streptococcal coverage such as cephalexin is reasonable for uncomplicated nonpurulent cellulitis without abscess or MRSA risk.",
+      "verificationSummary": "CDC cellulitis guidance and the current posted IDSA SSTI guideline support cephalexin for uncomplicated nonpurulent cellulitis without MRSA risk.",
       "sources": [
         {
-          "organization": "CDC",
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "Current online guidance (accessed 2026-12-31)",
           "title": "Clinical Guidance for Group A Streptococcal Cellulitis",
-          "publicationDate": "Current online guidance",
           "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/cellulitis.html"
         },
         {
-          "organization": "IDSA",
+          "organization": "Infectious Diseases Society of America",
+          "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
           "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
-          "publicationDate": "2014",
           "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
       ]
@@ -610,8 +675,8 @@
       "sources": [
         {
           "organization": "USPSTF",
-          "title": "Human Immunodeficiency Virus (HIV) Infection: Screening",
           "publicationDate": "2019; update in progress",
+          "title": "Human Immunodeficiency Virus (HIV) Infection: Screening",
           "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/human-immunodeficiency-virus-hiv-infection-screening"
         }
       ]
@@ -622,24 +687,24 @@
       "domain": "Infectious diseases",
       "subcategory": "Suspected meningococcal disease",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "CDC guidance: suspected meningococcal disease requires droplet precautions and immediate parenteral cephalosporin therapy; shock means LP must not delay antibiotics.",
+      "verificationSummary": "CDC 2026 meningococcal guidance supports droplet precautions, resuscitation, and immediate parenteral antibiotics without delaying for LP in shock.",
       "sources": [
         {
           "organization": "CDC",
-          "title": "Clinical Guidance for Meningococcal Disease",
           "publicationDate": "2026-06-04",
+          "title": "Clinical Guidance for Meningococcal Disease",
           "url": "https://www.cdc.gov/meningococcal/hcp/clinical-guidance/"
         },
         {
           "organization": "CDC",
-          "title": "Infection Control in Healthcare Personnel: Meningococcal Disease",
           "publicationDate": "Current online guidance",
+          "title": "Infection Control in Healthcare Personnel: Meningococcal Disease",
           "url": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/summary-recommendations.html"
         },
         {
           "organization": "CDC",
-          "title": "Meningococcal Disease: Infection Control",
           "publicationDate": "2024-03-25",
+          "title": "Meningococcal Disease: Infection Control",
           "url": "https://www.cdc.gov/infection-control/hcp/healthcare-personnel-epidemiology-control/meningococcal-disease.html"
         }
       ]
@@ -654,8 +719,8 @@
       "sources": [
         {
           "organization": "AHA/ASA",
-          "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
           "publicationDate": "2026",
+          "title": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke",
           "url": "https://www.ahajournals.org/doi/full/10.1161/STR.0000000000000513"
         }
       ]
@@ -666,12 +731,12 @@
       "domain": "Neurologic",
       "subcategory": "Subarachnoid hemorrhage",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "AHA/ASA 2023 SAH guidance: thunderclap headache with vomiting and meningismus requires emergency evaluation for subarachnoid hemorrhage.",
+      "verificationSummary": "AHA/ASA 2023 SAH guideline supports emergency evaluation for thunderclap headache with meningeal symptoms.",
       "sources": [
         {
           "organization": "AHA/ASA",
-          "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
           "publicationDate": "2023",
+          "title": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage",
           "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000436"
         }
       ]
@@ -686,8 +751,8 @@
       "sources": [
         {
           "organization": "American Headache Society",
-          "title": "The American Headache Society Consensus Statement: Update on Integrating New Migraine Treatments Into Clinical Practice",
           "publicationDate": "2021",
+          "title": "The American Headache Society Consensus Statement: Update on Integrating New Migraine Treatments Into Clinical Practice",
           "url": "https://headachejournal.onlinelibrary.wiley.com/doi/10.1111/head.14153"
         }
       ]
@@ -698,13 +763,19 @@
       "domain": "Neurologic",
       "subcategory": "Parkinson disease",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "MDS diagnostic criteria: parkinsonism requires bradykinesia plus rest tremor or rigidity; asymmetric findings support Parkinson disease.",
+      "verificationSummary": "MDS 2015 diagnostic criteria remain the global standard, confirmed by the MDS 2023 position paper.",
       "sources": [
         {
           "organization": "International Parkinson and Movement Disorder Society",
-          "title": "MDS Clinical Diagnostic Criteria for Parkinson's Disease",
           "publicationDate": "2015",
+          "title": "MDS Clinical Diagnostic Criteria for Parkinson's Disease",
           "url": "https://doi.org/10.1002/mds.26424"
+        },
+        {
+          "organization": "International Parkinson and Movement Disorder Society",
+          "publicationDate": "2023-03-01",
+          "title": "MDS Position Paper: Diagnosis of Parkinson's Disease",
+          "url": "https://www.movementdisorders.org/MDS/News/Newsroom/Position-Papers/MDS-Position-Diagnosis-of-PD.htm"
         }
       ]
     },
@@ -718,8 +789,8 @@
       "sources": [
         {
           "organization": "American Academy of Pediatrics",
-          "title": "Febrile Seizures: Guideline for the Neurodiagnostic Evaluation of the Child With a Simple Febrile Seizure",
           "publicationDate": "2011",
+          "title": "Febrile Seizures: Guideline for the Neurodiagnostic Evaluation of the Child With a Simple Febrile Seizure",
           "url": "https://publications.aap.org/pediatrics/article/127/2/389/65189"
         }
       ]
@@ -730,12 +801,12 @@
       "domain": "Psychiatry/behavioral",
       "subcategory": "Major depressive disorder",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "DSM-5-TR criteria summarized in MSD Manual: at least five depressive symptoms for at least two weeks, including depressed mood or anhedonia, impairment, and no manic history.",
+      "verificationSummary": "MSD 2026 DSM-5-TR summary supports the MDD symptom-duration and impairment criteria.",
       "sources": [
         {
           "organization": "MSD Manual Professional Edition",
-          "title": "Depressive Disorders: Diagnosis and DSM-5-TR Criteria",
           "publicationDate": "2026",
+          "title": "Depressive Disorders: Diagnosis and DSM-5-TR Criteria",
           "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/depressive-disorders"
         }
       ]
@@ -746,12 +817,12 @@
       "domain": "Psychiatry/behavioral",
       "subcategory": "High acute suicide risk",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "VA/DoD 2024 suicide-risk guidance: plan, intent, and access to means require immediate emergency evaluation and continuous safety precautions.",
+      "verificationSummary": "VA/DoD 2024 suicide-risk guidance supports immediate emergency evaluation and continuous precautions for plan, intent, and means access.",
       "sources": [
         {
           "organization": "VA/DoD",
-          "title": "Clinical Practice Guideline for Assessment and Management of Patients at Risk for Suicide",
           "publicationDate": "2024",
+          "title": "Clinical Practice Guideline for Assessment and Management of Patients at Risk for Suicide",
           "url": "https://www.healthquality.va.gov/guidelines/MH/srb/"
         }
       ]
@@ -762,12 +833,12 @@
       "domain": "Psychiatry/behavioral",
       "subcategory": "Manic episode",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "DSM-5-TR manic episode criteria: at least one week of elevated mood with decreased need for sleep, pressured speech, grandiosity, risky behavior, and marked impairment.",
+      "verificationSummary": "MSD 2026 DSM-5-TR summary supports the manic-episode duration and impairment criteria.",
       "sources": [
         {
           "organization": "MSD Manual Professional Edition",
-          "title": "Bipolar Disorders: Manic and Hypomanic Episode Criteria",
           "publicationDate": "2026",
+          "title": "Bipolar Disorders: Manic and Hypomanic Episode Criteria",
           "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/mood-disorders/bipolar-disorders"
         }
       ]
@@ -778,24 +849,24 @@
       "domain": "Professional practice",
       "subcategory": "Informed refusal and decision-making capacity",
       "clinicalTask": "professional_practice",
-      "verificationSummary": "AAPA ethical guidance and AMA/Merck informed-consent guidance: respect a capacitated adult's informed refusal after assessing decision-specific capacity, discussing risks/alternatives, documenting, and offering a safer plan.",
+      "verificationSummary": "AAPA, AMA, and Merck guidance support respecting informed refusal after decision-specific capacity assessment and documentation.",
       "sources": [
         {
           "organization": "American Academy of PAs",
-          "title": "Guidelines for Ethical Conduct for the PA Profession",
           "publicationDate": "2021",
+          "title": "Guidelines for Ethical Conduct for the PA Profession",
           "url": "https://www.aapa.org/wp-content/uploads/2021/11/Guidelines-for-Ethical-Conduct-for-the-PA-Profession-7-1-21.pdf"
         },
         {
           "organization": "American Medical Association",
-          "title": "Code of Medical Ethics: Informed Consent",
           "publicationDate": "Current online ethics guidance",
+          "title": "Code of Medical Ethics: Informed Consent",
           "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
         },
         {
           "organization": "Merck Manual Professional Edition",
-          "title": "Informed Consent",
           "publicationDate": "2025",
+          "title": "Informed Consent",
           "url": "https://www.merckmanuals.com/professional/special-subjects/medicolegal-issues/informed-consent"
         }
       ]
@@ -810,8 +881,8 @@
       "sources": [
         {
           "organization": "American Society of Addiction Medicine",
-          "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
           "publicationDate": "2026-08-14",
+          "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
           "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
         }
       ]
@@ -822,25 +893,31 @@
       "domain": "Renal",
       "subcategory": "Prerenal acute kidney injury",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "KDIGO/AAFP/MSD renal guidance: volume depletion, concentrated urine, elevated BUN/creatinine, and FENa below 1% support prerenal AKI; FENa limitations are explicitly noted.",
+      "verificationSummary": "KDIGO 2012 remains the final AKI guideline; KDIGO 2026 is a public-review draft only. Clinical findings support prerenal physiology, with FENa limitations disclosed.",
       "sources": [
         {
           "organization": "KDIGO",
-          "title": "Diagnosis, Evaluation, and Management of Acute Kidney Injury: KDIGO Summary",
           "publicationDate": "2012",
+          "title": "Diagnosis, Evaluation, and Management of Acute Kidney Injury: KDIGO Summary",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4057151/"
         },
         {
           "organization": "American Family Physician",
-          "title": "Acute Kidney Injury: Diagnosis and Management",
           "publicationDate": "2019-12-01",
+          "title": "Acute Kidney Injury: Diagnosis and Management",
           "url": "https://www.aafp.org/afp/2019/1201/p687"
         },
         {
           "organization": "MSD Manual Professional Edition",
-          "title": "Evaluation of the Patient With Renal Issues: Fractional Excretion of Sodium",
           "publicationDate": "Current online guidance",
+          "title": "Evaluation of the Patient With Renal Issues: Fractional Excretion of Sodium",
           "url": "https://www.msdmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues"
+        },
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2026 public-review draft; not final",
+          "title": "Acute Kidney Injury and Acute Kidney Disease Guideline Update—Draft Status",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
         }
       ]
     },
@@ -850,12 +927,12 @@
       "domain": "Renal",
       "subcategory": "CKD definition",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "KDIGO 2024: kidney abnormalities persisting at least three months define CKD; eGFR 45–59 is G3a and four-month persistence meets chronicity.",
+      "verificationSummary": "KDIGO 2024 confirms CKD chronicity of at least three months and the G3a eGFR range.",
       "sources": [
         {
           "organization": "KDIGO",
-          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
           "publicationDate": "2024",
+          "title": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease",
           "url": "https://kdigo.org/guidelines/ckd-evaluation-and-management/"
         }
       ]
@@ -866,13 +943,19 @@
       "domain": "Renal",
       "subcategory": "Severe hyperkalemia",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "UKKA 2023: IV calcium immediately stabilizes myocardium when severe hyperkalemia produces ECG changes; it does not lower serum potassium.",
+      "verificationSummary": "UKKA July 2026 guideline retains IV calcium for ECG changes as a suggestion (2C); it remains the immediate myocardial-stabilization step in this vignette.",
       "sources": [
         {
           "organization": "UK Kidney Association",
-          "title": "Clinical Practice Guideline: Management of Hyperkalaemia in Adults",
-          "publicationDate": "2023-10",
-          "url": "https://www.ukkidney.org/sites/default/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223.pdf"
+          "publicationDate": "2026-07; reviewed 2026-10",
+          "title": "Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults",
+          "url": "https://guidelines.ukkidney.org/hyperkalaemia/"
+        },
+        {
+          "organization": "UK Kidney Association",
+          "publicationDate": "2026-07",
+          "title": "UKKA Hyperkalaemia Guideline—Updated July 2026 (Full PDF)",
+          "url": "https://www.ukkidney.org/wp-content/uploads/drupal-archive/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026.pdf"
         }
       ]
     },
@@ -882,12 +965,12 @@
       "domain": "Genitourinary",
       "subcategory": "Ureteral stone imaging",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "ACR 2023 imaging criteria: noncontrast CT is the most sensitive initial study for suspected ureteral stone in a nonpregnant adult.",
+      "verificationSummary": "ACR 2023 criteria support noncontrast CT as the most sensitive initial imaging for suspected ureteral stone in a nonpregnant adult.",
       "sources": [
         {
           "organization": "American College of Radiology",
-          "title": "ACR Appropriateness Criteria: Acute Onset Flank Pain—Suspicion of Stone Disease",
           "publicationDate": "2023",
+          "title": "ACR Appropriateness Criteria: Acute Onset Flank Pain—Suspicion of Stone Disease",
           "url": "https://acsearch.acr.org/docs/69362/Narrative/"
         }
       ]
@@ -902,14 +985,14 @@
       "sources": [
         {
           "organization": "KDIGO",
-          "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
           "publicationDate": "2021; update ongoing",
+          "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
           "url": "https://kdigo.org/guidelines/gd/"
         },
         {
           "organization": "KDIGO",
-          "title": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases — Definition of Nephrotic Syndrome",
           "publicationDate": "2021",
+          "title": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases — Definition of Nephrotic Syndrome",
           "url": "https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf"
         }
       ]
@@ -920,12 +1003,12 @@
       "domain": "Reproductive",
       "subcategory": "Ruptured ectopic pregnancy",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "ACOG Practice Bulletin 193, reaffirmed 2025: suspected ruptured ectopic pregnancy with hemodynamic instability requires resuscitation and urgent surgical management; methotrexate is for selected stable patients.",
+      "verificationSummary": "ACOG Practice Bulletin 193 was reaffirmed in 2025 and identifies prior ectopic pregnancy as a major recurrence risk.",
       "sources": [
         {
           "organization": "ACOG",
-          "title": "ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
           "publicationDate": "2018; reaffirmed 2025",
+          "title": "ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
           "url": "https://pubmed.ncbi.nlm.nih.gov/29470343/"
         }
       ]
@@ -936,18 +1019,18 @@
       "domain": "Reproductive",
       "subcategory": "Preeclampsia with severe features",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "ACOG Practice Bulletin 222: new hypertension after 20 weeks with severe-range pressure and neurologic severe features supports preeclampsia with severe features.",
+      "verificationSummary": "ACOG PB222 and the 2024 biomarker update support the severe-feature diagnosis from severe-range BP and neurologic findings.",
       "sources": [
         {
           "organization": "ACOG",
-          "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin No. 222",
           "publicationDate": "2020",
+          "title": "Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin No. 222",
           "url": "https://pubmed.ncbi.nlm.nih.gov/32443079/"
         },
         {
           "organization": "ACOG",
-          "title": "Clinical Practice Update: Biomarker Prediction of Preeclampsia With Severe Features",
           "publicationDate": "2024",
+          "title": "Clinical Practice Update: Biomarker Prediction of Preeclampsia With Severe Features",
           "url": "https://pubmed.ncbi.nlm.nih.gov/38569186/"
         }
       ]
@@ -958,13 +1041,19 @@
       "domain": "Reproductive",
       "subcategory": "Cervical screening",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "Current final USPSTF cervical-screening recommendation: cytology every three years for average-risk patients aged 21–29; this item explicitly asks for USPSTF guidance.",
+      "verificationSummary": "ACOG 2026 and HRSA/WPSI 2026 recommend cytology every three years for average-risk patients aged 21–29; the stem now uses current guidance.",
       "sources": [
         {
-          "organization": "USPSTF",
-          "title": "Cervical Cancer: Screening — Final Recommendation Statement",
-          "publicationDate": "2018; update in progress",
-          "url": "https://uspstf.ahrq.gov/uspstf/recommendation/cervical-cancer-screening"
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2026-04-24",
+          "title": "Screening for Cervical Cancer",
+          "url": "https://www.guidelinecentral.com/guideline/5213580"
+        },
+        {
+          "organization": "Health Resources and Services Administration / Women's Preventive Services Initiative",
+          "publicationDate": "2025-12-29; effective for plan years beginning 2027",
+          "title": "Updated Women's Preventive Services Guideline: Cervical Cancer Screening",
+          "url": "https://www.hrsa.gov/womens-guidelines"
         }
       ]
     },
@@ -974,12 +1063,12 @@
       "domain": "Reproductive",
       "subcategory": "Postpartum hemorrhage—atony",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "WHO 2025 postpartum hemorrhage guidance: uterine atony requires immediate response, including uterine massage and uterotonic treatment such as oxytocin alongside hemorrhage response/resuscitation.",
+      "verificationSummary": "WHO 2025 postpartum hemorrhage guidance supports immediate massage and oxytocin for uterine atony while resuscitation proceeds.",
       "sources": [
         {
           "organization": "World Health Organization",
-          "title": "Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage",
           "publicationDate": "2025",
+          "title": "Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/"
         }
       ]
@@ -990,18 +1079,18 @@
       "domain": "Genitourinary",
       "subcategory": "Testicular torsion",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "EAU 2025 pediatric urology guideline: testicular torsion is an emergency requiring immediate treatment and urgent surgical exploration; ultrasound must not delay intervention when suspicion is high.",
+      "verificationSummary": "EAU 2025 pediatric urology guidance supports immediate surgical management for suspected testicular torsion.",
       "sources": [
         {
           "organization": "European Association of Urology",
-          "title": "EAU Guidelines on Paediatric Urology: Acute Scrotum and Testicular Torsion",
           "publicationDate": "2025",
+          "title": "EAU Guidelines on Paediatric Urology: Acute Scrotum and Testicular Torsion",
           "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum"
         },
         {
           "organization": "American Urological Association",
-          "title": "Medical Student Curriculum: The Acute Scrotum",
           "publicationDate": "2021",
+          "title": "Medical Student Curriculum: The Acute Scrotum",
           "url": "https://www.auanet.org/documents/education/Acute-Scrotum.pdf"
         }
       ]
@@ -1012,18 +1101,18 @@
       "domain": "Hematologic",
       "subcategory": "Iron deficiency anemia—laboratory diagnosis",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Current MSD hematology guidance: low ferritin, low iron, elevated TIBC, low transferrin saturation, and microcytosis support iron deficiency anemia; AGA guidance supports evaluation for a source.",
+      "verificationSummary": "MSD and AGA guidance support the iron-deficiency laboratory pattern and evaluation for a source; no superseding AGA guideline was identified.",
       "sources": [
         {
           "organization": "MSD Manual Professional Edition",
+          "publicationDate": "Current online guidance (accessed 2026-12-31)",
           "title": "Iron Deficiency Anemia",
-          "publicationDate": "Current online guidance",
           "url": "https://www.msdmanuals.com/professional/hematology/anemias-caused-by-deficient-erythropoiesis/iron-deficiency-anemia"
         },
         {
           "organization": "American Gastroenterological Association",
-          "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
           "publicationDate": "2020",
+          "title": "AGA Clinical Practice Guidelines on the Gastrointestinal Evaluation of Iron Deficiency Anemia",
           "url": "https://doi.org/10.1053/j.gastro.2020.06.046"
         }
       ]
@@ -1034,12 +1123,12 @@
       "domain": "Dermatologic",
       "subcategory": "Herpes zoster",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "CDC clinical guidance: a painful unilateral dermatomal vesicular eruption is characteristic of herpes zoster.",
+      "verificationSummary": "CDC clinical guidance supports the characteristic painful unilateral dermatomal zoster eruption.",
       "sources": [
         {
-          "organization": "CDC",
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "Current online guidance (accessed 2026-12-31)",
           "title": "Clinical Overview of Shingles (Herpes Zoster)",
-          "publicationDate": "Current online guidance",
           "url": "https://www.cdc.gov/shingles/hcp/clinical-overview/"
         }
       ]
@@ -1050,18 +1139,18 @@
       "domain": "Dermatologic",
       "subcategory": "Atopic dermatitis",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "AAD pediatric and AAP 2025 guidance: regular emollients and site-appropriate topical corticosteroids for flares are foundational; routine systemic antibiotics and indefinite whole-body high-potency steroid use are inappropriate.",
+      "verificationSummary": "AAD and AAP 2025 guidance support emollients and site-appropriate topical corticosteroids as foundational pediatric AD care.",
       "sources": [
         {
           "organization": "American Academy of Dermatology",
-          "title": "Pediatric Atopic Dermatitis Guideline",
           "publicationDate": "2025",
+          "title": "Pediatric Atopic Dermatitis Guideline",
           "url": "https://www.aad.org/member/clinical-quality/guidelines/atopic-dermatitis/pediatric-atopic-dermatitis"
         },
         {
           "organization": "American Academy of Pediatrics",
-          "title": "Atopic Dermatitis: Update on Skin-Directed Management",
           "publicationDate": "2025",
+          "title": "Atopic Dermatitis: Update on Skin-Directed Management",
           "url": "https://publications.aap.org/pediatrics/article/155/6/e2025071812/201952/Atopic-Dermatitis-Update-on-Skin-Directed"
         }
       ]
@@ -1072,13 +1161,13 @@
       "domain": "Dermatologic",
       "subcategory": "Acute urticaria",
       "clinicalTask": "pharmaceutical_therapeutics",
-      "verificationSummary": "EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline: second-generation H1 antihistamines are first-line for uncomplicated urticaria; epinephrine is reserved for anaphylaxis/systemic compromise.",
+      "verificationSummary": "The 2026 international urticaria guideline supersedes the 2022 edition and retains second-generation H1 antihistamines as first-line for uncomplicated acute urticaria.",
       "sources": [
         {
-          "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI",
-          "title": "International Guideline for the Definition, Classification, Diagnosis, and Management of Urticaria",
-          "publicationDate": "2022",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1111/all.15090"
+          "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI and partner societies",
+          "publicationDate": "2026-02-06; published in Allergy 2026",
+          "title": "The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/"
         }
       ]
     },
@@ -1088,18 +1177,18 @@
       "domain": "Infectious diseases",
       "subcategory": "Necrotizing soft tissue infection",
       "clinicalTask": "clinical_intervention",
-      "verificationSummary": "CDC 2025 and IDSA SSTI guidance: suspected necrotizing infection requires urgent surgical source control/debridement plus broad empiric IV antibiotics; imaging must not delay consultation.",
+      "verificationSummary": "CDC 2025 and the current posted IDSA SSTI guideline support immediate surgical source control and broad IV antibiotics for suspected necrotizing infection.",
       "sources": [
         {
           "organization": "CDC",
-          "title": "Clinical Guidance for Type II Necrotizing Fasciitis",
           "publicationDate": "2025-08-05",
+          "title": "Clinical Guidance for Type II Necrotizing Fasciitis",
           "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/necrotizing-fasciitis.html"
         },
         {
           "organization": "IDSA",
+          "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
           "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
-          "publicationDate": "2014",
           "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
       ]
@@ -1151,5 +1240,142 @@
       "id": "PANCE-0043",
       "note": "USPSTF 2018 cervical-screening final recommendation remains published; a draft replacement was posted 2024-12-10. The draft preserves cytology every 3 years for ages 21–29, matching this question. The draft is not the final recommendation."
     }
+  ],
+  "sourceChecks": {
+    "questionContentAndAnswerRationaleReviewedForAll50": true,
+    "distractorExplanationsReviewedForAll50": true,
+    "sourceCurrentnessAndExactClaimCrossCheckForAll50": true,
+    "completedOfficialSourceStatusChecks": [
+      "PANCE-0001",
+      "PANCE-0002",
+      "PANCE-0003",
+      "PANCE-0004",
+      "PANCE-0005",
+      "PANCE-0006",
+      "PANCE-0007",
+      "PANCE-0008",
+      "PANCE-0009",
+      "PANCE-0010",
+      "PANCE-0011",
+      "PANCE-0012",
+      "PANCE-0013",
+      "PANCE-0014",
+      "PANCE-0015",
+      "PANCE-0016",
+      "PANCE-0017",
+      "PANCE-0018",
+      "PANCE-0019",
+      "PANCE-0020",
+      "PANCE-0021",
+      "PANCE-0022",
+      "PANCE-0023",
+      "PANCE-0024",
+      "PANCE-0025",
+      "PANCE-0026",
+      "PANCE-0027",
+      "PANCE-0028",
+      "PANCE-0029",
+      "PANCE-0030",
+      "PANCE-0031",
+      "PANCE-0032",
+      "PANCE-0033",
+      "PANCE-0034",
+      "PANCE-0035",
+      "PANCE-0036",
+      "PANCE-0037",
+      "PANCE-0038",
+      "PANCE-0039",
+      "PANCE-0040",
+      "PANCE-0041",
+      "PANCE-0042",
+      "PANCE-0043",
+      "PANCE-0044",
+      "PANCE-0045",
+      "PANCE-0046",
+      "PANCE-0047",
+      "PANCE-0048",
+      "PANCE-0049",
+      "PANCE-0050"
+    ],
+    "knownCurrentSourcesReviewed": [
+      "PANCE-0001",
+      "PANCE-0002",
+      "PANCE-0003",
+      "PANCE-0004",
+      "PANCE-0005",
+      "PANCE-0006",
+      "PANCE-0007",
+      "PANCE-0008",
+      "PANCE-0009",
+      "PANCE-0010",
+      "PANCE-0011",
+      "PANCE-0012",
+      "PANCE-0013",
+      "PANCE-0014",
+      "PANCE-0015",
+      "PANCE-0016",
+      "PANCE-0017",
+      "PANCE-0018",
+      "PANCE-0019",
+      "PANCE-0020",
+      "PANCE-0021",
+      "PANCE-0022",
+      "PANCE-0023",
+      "PANCE-0024",
+      "PANCE-0025",
+      "PANCE-0026",
+      "PANCE-0027",
+      "PANCE-0028",
+      "PANCE-0029",
+      "PANCE-0030",
+      "PANCE-0031",
+      "PANCE-0032",
+      "PANCE-0033",
+      "PANCE-0034",
+      "PANCE-0035",
+      "PANCE-0036",
+      "PANCE-0037",
+      "PANCE-0038",
+      "PANCE-0039",
+      "PANCE-0040",
+      "PANCE-0041",
+      "PANCE-0042",
+      "PANCE-0043",
+      "PANCE-0044",
+      "PANCE-0045",
+      "PANCE-0046",
+      "PANCE-0047",
+      "PANCE-0048",
+      "PANCE-0049",
+      "PANCE-0050"
+    ],
+    "olderSourcesWithStatusCaveats": [
+      "PANCE-0021",
+      "PANCE-0024",
+      "PANCE-0030",
+      "PANCE-0036",
+      "PANCE-0040",
+      "PANCE-0046",
+      "PANCE-0050"
+    ],
+    "sourceCurrentnessQualifications": [
+      "PANCE-0021: AAP 2013 AOM guideline remains published; no replacement identified.",
+      "PANCE-0024: USPSTF HIV screening 2019 final statement remains posted while update is in progress.",
+      "PANCE-0030: AAP 2011 simple febrile seizure guideline is older; no replacement identified and explicit reaffirmation not located.",
+      "PANCE-0036: KDIGO 2012 remains final AKI guideline; KDIGO 2026 update is public-review draft only.",
+      "PANCE-0040: KDIGO 2021 glomerular disease guideline remains the identified final guidance; no superseding final guideline found.",
+      "PANCE-0046: AGA IDA guideline 2020 remains the identified final GI-evaluation guideline; no replacement identified.",
+      "PANCE-0050: IDSA SSTI guideline is 2014 but remains the current posted IDSA guideline; CDC 2025 adds current necrotizing fasciitis guidance."
+    ],
+    "note": "All 50 questions received targeted source-to-claim verification and all 150 non-keyed distractor explanations were reviewed. Source-age and update-status qualifications are explicitly disclosed; this is not independent clinician review."
+  },
+  "evidenceReport": "content/pance/reports/batch-001-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed exact source-to-claim verification and currentness checks for all 50 questions; reconciled evidenceVerified=50 and pendingEvidenceVerification=0.",
+    "Updated PANCE-0038 to UKKA July 2026 hyperkalemia guidance and disclosed the IV-calcium recommendation-grade change.",
+    "Updated PANCE-0043 to ACOG 2026 and HRSA/WPSI 2026 cervical-screening recommendations.",
+    "Updated PANCE-0049 to the 2026 international urticaria guideline, superseding the 2022 edition.",
+    "Added the KDIGO 2026 AKI public-review draft status to PANCE-0036 without representing it as final guidance.",
+    "Added MDS 2023 confirmation that the 2015 Parkinson diagnostic criteria remain the global standard."
   ]
 }
