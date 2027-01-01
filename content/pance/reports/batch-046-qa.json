@@ -21,12 +21,12 @@
   "pediatricCount": 1,
   "surgicalCount": 2,
   "structuralValidation": "passed",
-  "sourceCurrency": "targeted source-currentness and claim-level verification completed for all 20 questions",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20 questions; batch content and QA reconciled after correction of keyed-answer placeholders and clinical nuance.",
   "independentClinicalReview": "not performed",
   "notes": [
     "Selected from remaining gap-candidate topics, emphasizing GI complications, endocrine disease, renal/GU malignancy, neurologic emergencies, muscular dystrophy, and infectious diseases."
   ],
-  "authoringStatus": "audited",
+  "authoringStatus": "evidence_based_verified",
   "sourceCurrentnessAndClaimVerification": {
     "completed": true,
     "questionsAudited": 20,
@@ -58,6 +58,40 @@
     "0934 clarified dexamethasone 16 mg and MRI within 24 hours",
     "0936/0937 updated CDC tick-borne/histoplasmosis guidance to 2026",
     "0938 verified IDSA candidemia management",
-    "0939 verified current CDC PEP schedule"
-  ]
+    "0939 verified current CDC PEP schedule",
+    "Removed the empty keyed-answer entry from all 20 distractor maps; exactly three nonempty explanations mapped only to incorrect options remain per question.",
+    "PANCE-0930 clarified FSGS as a histologic pattern; obesity alone does not establish secondary FSGS.",
+    "PANCE-0933 specified multiphasic CT without and with IV contrast.",
+    "PANCE-0935 reference metadata updated to GeneReviews last update 2026-09-10.",
+    "PANCE-0937 checked the 2026 IDSA histoplasmosis update; it addresses treatment and does not replace the CDC diagnostic guidance.",
+    "PANCE-0939 CDC PEP metadata updated to 2026-11-30 and public-health exposure assessment added.",
+    "PANCE-0940 added the 2025 ESMO lymphoma diagnostic guideline supporting surgical/excisional biopsy when feasible."
+  ],
+  "checks": {
+    "uniqueIds": true,
+    "sequentialIds": true,
+    "fourOptionsPerQuestion": true,
+    "validAnswerKeys": true,
+    "threeNonemptyNonkeyedDistractorRationalesPerQuestion": true,
+    "rationalesPearlsReferencesPresent": true,
+    "sourceCurrentnessVerified": true,
+    "claimLevelVerification": true
+  },
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "sequentialIds": true,
+    "fourOptionsPerQuestion": true,
+    "validAnswerKeys": true,
+    "threeNonemptyNonkeyedDistractorRationalesPerQuestion": true,
+    "rationalesPearlsReferencesPresent": true,
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
