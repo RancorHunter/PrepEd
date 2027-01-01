@@ -6826,8 +6826,8 @@
     {
       "id": "PANCE-0814",
       "batch": 40,
-      "topic": "Ovarian torsion",
-      "stem": "A woman has sudden unilateral pelvic pain and vomiting. Ultrasound shows enlarged ovary with peripheral follicles and reduced venous flow. Pregnancy test is negative. Next step?"
+      "topic": "Hemorrhagic ovarian cyst—conservative management",
+      "stem": "A 29-year-old nonpregnant woman has sudden moderate unilateral pelvic pain. She is afebrile and hemodynamically stable, has no guarding or rebound, and her pain improves with oral analgesia. Transvaginal ultrasound shows a 4.2-cm unilocular ovarian cyst with fine reticular internal echoes and a retractile avascular clot, without internal vascularity; there is only trace pelvic fluid and no sonographic evidence of torsion. What is the most appropriate management?"
     },
     {
       "id": "PANCE-0815",
@@ -9148,7 +9148,7 @@
   ],
   "duplicateScreening": {
     "method": "Token Jaccard similarity on normalized stems; threshold 0.62; candidate list requires clinical human adjudication; exact repeated stems are separately counted.",
-    "candidateCount": 48,
+    "candidateCount": 47,
     "candidates": [
       {
         "id1": "PANCE-0605",
@@ -9193,17 +9193,6 @@
         "topic2": "Erythema nodosum—clinical diagnosis",
         "stem1": "A 27-year-old develops multiple tender, erythematous subcutaneous nodules over the anterior shins. The lesions are bilateral, do not ulcerate, and are accompanied by ankle arthralgia and a recent sore throat. Which diagnosis is most likely?",
         "stem2": "A 27-year-old develops tender, warm, erythematous subcutaneous nodules over the anterior shins. The lesions are bilateral and do not ulcerate. The patient reports recent sore throat and ankle arthralgia. Which diagnosis is most likely?"
-      },
-      {
-        "id1": "PANCE-0814",
-        "id2": "PANCE-0868",
-        "batch1": 40,
-        "batch2": 43,
-        "similarity": 0.81,
-        "topic1": "Ovarian torsion",
-        "topic2": "Ovarian torsion—urgent management",
-        "stem1": "A woman has sudden unilateral pelvic pain and vomiting. Ultrasound shows enlarged ovary with peripheral follicles and reduced venous flow. Pregnancy test is negative. Next step?",
-        "stem2": "A 27-year-old has sudden severe unilateral pelvic pain and vomiting. Ultrasound shows an enlarged ovary with peripheral follicles and reduced venous flow. Pregnancy test is negative. What is next?"
       },
       {
         "id1": "PANCE-0175",
@@ -9677,6 +9666,17 @@
         "topic2": "Asthma—anti-inflammatory reliever strategy in adults and adolescents",
         "stem1": "A 24-year-old with asthma uses albuterol alone several times per week and had one exacerbation requiring oral corticosteroids in the past year. Which approach is preferred in current GINA strategy?",
         "stem2": "A 24-year-old with mild asthma uses albuterol several times weekly and has had one exacerbation requiring oral corticosteroids in the past year. The patient is not pregnant and has no contraindication to inhaled corticosteroids. Which reliever strategy is preferred in the GINA Track 1 approach?"
+      }
+    ],
+    "adjudicatedPairs": [
+      {
+        "id1": "PANCE-0814",
+        "id2": "PANCE-0868",
+        "priorSimilarity": 0.81,
+        "classification": "confirmed semantic duplicate before correction",
+        "resolution": "PANCE-0814 replaced with a hemorrhagic ovarian cyst management scenario; PANCE-0868 retained as the ovarian torsion management item.",
+        "checkedOn": "2027-01-01",
+        "status": "resolved"
       }
     ]
   },
@@ -16123,7 +16123,7 @@
         "PANCE-0801",
         "PANCE-0820"
       ],
-      "referenceCount": 20,
+      "referenceCount": 21,
       "refs": [
         {
           "organization": "Authoritative clinical organization or reference",
@@ -16219,13 +16219,6 @@
         {
           "organization": "Authoritative clinical organization or reference",
           "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-          "title": "Ovarian torsion",
-          "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents",
-          "id": "PANCE-0814"
-        },
-        {
-          "organization": "Authoritative clinical organization or reference",
-          "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
           "title": "Symptomatic neonatal hypoglycemia",
           "url": "https://publications.aap.org/pediatrics/article/127/3/575/65050/Postnatal-Glucose-Homeostasis-in-Late-Preterm-and",
           "id": "PANCE-0815"
@@ -16264,6 +16257,20 @@
           "title": "Paraphimosis",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK459233/",
           "id": "PANCE-0820"
+        },
+        {
+          "organization": "American College of Radiology O-RADS US Committee",
+          "publicationDate": "2023-09",
+          "title": "O-RADS US v2022: An Update from the American College of Radiology's Ovarian-Adnexal Reporting and Data System US Committee",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37698472/",
+          "id": "PANCE-0814"
+        },
+        {
+          "organization": "American College of Radiology",
+          "publicationDate": "Current online guidance; accessed 2027-01-01",
+          "title": "O-RADS Ultrasound: Applicability Criteria and Management",
+          "url": "https://radssupport.acr.org/support/solutions/articles/11000124649-applicability-criteria-and-management",
+          "id": "PANCE-0814"
         }
       ]
     },
@@ -19218,14 +19225,22 @@
       "PANCE-0406",
       "PANCE-0362",
       "PANCE-0324",
-      "PANCE-0564"
+      "PANCE-0564",
+      "PANCE-0814"
     ],
-    "semanticDuplicateReplacementCount": 50,
+    "semanticDuplicateReplacementCount": 51,
     "structuralValidation": "modified batches re-fetched; sequential unique IDs, four options, substantive rationale, individualized distractor rationales, clinical pearl, HTTPS reference; answer keys balanced A5/B5/C5/D5",
     "sourceCurrentness": "Completed source-currentness reconciliation for Batches 012–013; updated diverticulitis to ASCRS 2026, sepsis to SSC 2026, asthma to GINA 2026, and cervical screening to current ACOG/HRSA guidance.",
     "independentClinicianReview": "not performed; requires qualified human clinician",
     "releaseStatus": "not approved",
-    "report": "content/pance/reports/batch-012-evidence-audit-2027-01-01.md"
+    "report": "content/pance/reports/batch-012-evidence-audit-2027-01-01.md",
+    "resolvedDuplicatePairs": [
+      {
+        "id1": "PANCE-0814",
+        "id2": "PANCE-0868",
+        "resolution": "PANCE-0814 replaced with hemorrhagic ovarian cyst management question; PANCE-0868 retained."
+      }
+    ]
   },
   "regeneratedReferenceInventory": {
     "date": "2027-01-01",
