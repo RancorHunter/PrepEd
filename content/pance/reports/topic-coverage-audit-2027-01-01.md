@@ -106,3 +106,30 @@ Across Batches 060–062, the three newest batches contain **60 questions with e
 Batch 059 (PANCE-1181–PANCE-1200) is now mapped to its primary taxonomy clusters. All 20 question records have a valid `topicInventoryId`, and every corresponding topic's `associatedQuestionIds` contains the question ID. The saved batch and taxonomy were re-fetched after the commits; validation found 20/20 mapped, 20 unique IDs, and zero missing or mismatched associations.
 
 The mapping adds endocrine neoplasia/adrenal disease, renal neoplasm and stone complications, movement and neuromuscular disease, psychiatric disorders, severe dermatologic disease, EENT disease, reproductive disorders, scoliosis, and professional-practice topics. Across Batches 059–062, **80 questions** now have explicit primary cluster assignments. This does not establish adequacy of those clusters, nor does it complete the 1,260-question crosswalk or the 164-heading traceability layer.
+
+
+## Addendum — Batch 058 mapping (2027-01-01)
+
+Batch 058 (PANCE-1161–PANCE-1180) has been explicitly mapped to primary taxonomy clusters. Each question record now carries a valid `topicInventoryId`, and each matching taxonomy cluster lists the question ID in `associatedQuestionIds`.
+
+| Primary cluster | Batch 058 question IDs | Count |
+|---|---|---:|
+| PANCE-ENDOC-003 | PANCE-1161 | 1 |
+| PANCE-ENDOC-006 | PANCE-1162 | 1 |
+| PANCE-ENDOC-001 | PANCE-1163 | 1 |
+| PANCE-ENDOC-002 | PANCE-1164 | 1 |
+| PANCE-ENDOC-004 | PANCE-1165 | 1 |
+| PANCE-RENAL-002 | PANCE-1166, PANCE-1168 | 2 |
+| PANCE-RENAL-005 | PANCE-1167 | 1 |
+| PANCE-PULMO-004 | PANCE-1169, PANCE-1170, PANCE-1171 | 3 |
+| PANCE-INFEC-005 | PANCE-1172 | 1 |
+| PANCE-GASTR-003 | PANCE-1173, PANCE-1176 | 2 |
+| PANCE-GASTR-001 | PANCE-1174 | 1 |
+| PANCE-GASTR-005 | PANCE-1175 | 1 |
+| PANCE-REPRO-002 | PANCE-1177, PANCE-1178 | 2 |
+| PANCE-PULMO-006 | PANCE-1179 | 1 |
+| PANCE-RENAL-004 | PANCE-1180 | 1 |
+
+The assignments cover pituitary/adrenal and other endocrine disease, renal glomerular/tubular disease and stone care, occupational/diffuse pulmonary disease, opportunistic infection, inflammatory and obstructive GI disease, biliary disease, preterm labor, neonatal respiratory disease, and pediatric urinary reflux evaluation. Lymphangioleiomyomatosis is mapped to the nearest diffuse-parenchymal pulmonary cluster; the taxonomy does not currently name LAM explicitly, so this is a taxonomy-granularity gap rather than evidence that the cluster fully covers it.
+
+Across Batches 058–062, **100 questions** now have explicit primary cluster assignments. The other 1,160 questions remain to be mapped. Cluster association remains a primary-objective index, not proof that all component conditions, clinical tasks, or the 164 illustrative headings are adequately covered. Repeated topics remain valid when they test distinct decisions.
