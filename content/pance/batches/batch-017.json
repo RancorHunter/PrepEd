@@ -511,76 +511,70 @@
   {
     "id": "PANCE-0355",
     "domain": "Infectious Diseases",
-    "subcategory": "Clostridioides difficile infection—initial treatment of nonfulminant disease",
+    "subcategory": "Clostridioides difficile infection—treatment of first recurrence",
     "clinicalTask": "pharmaceutical_therapeutics",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 68-year-old develops six watery stools daily after a course of clindamycin. Stool testing is positive for toxigenic C. difficile, and there is no hypotension, ileus, or megacolon. Which treatment is preferred for an initial episode?",
+    "stem": "A 68-year-old completed 10 days of oral vancomycin for an initial Clostridioides difficile infection, with complete symptom resolution. Three weeks later, watery diarrhea returns and stool testing confirms toxigenic C. difficile. There is no hypotension, ileus, or megacolon. Which treatment is preferred for this first recurrence?",
     "options": {
-      "A": "Fidaxomicin",
-      "B": "Loperamide alone",
-      "C": "IV metronidazole monotherapy",
-      "D": "No treatment because most cases resolve spontaneously"
+      "A": "Repeat a standard 10-day course of oral vancomycin as the preferred regimen",
+      "B": "Use fidaxomicin, either a standard course or an extended-pulsed regimen",
+      "C": "Give intravenous metronidazole as monotherapy",
+      "D": "Use loperamide alone and withhold CDI-directed antibiotics"
     },
-    "correctAnswer": "A",
-    "rationale": "For an initial nonfulminant C. difficile episode, fidaxomicin is favored because of lower recurrence rates and narrower antimicrobial spectrum. The 2026 AGA Clinical Practice Update continues to favor fidaxomicin 200 mg orally twice daily for 10 days; oral vancomycin 125 mg four times daily for 10 days remains an acceptable alternative when cost or access limits fidaxomicin. Metronidazole is not preferred for nonfulminant disease.",
+    "correctAnswer": "B",
+    "rationale": "For recurrent CDI, the 2021 IDSA/SHEA focused update suggests fidaxomicin (standard or extended-pulsed regimen) rather than a standard course of vancomycin. For a first recurrence, a tapered-and-pulsed oral vancomycin regimen remains an acceptable alternative. Intravenous metronidazole alone does not provide appropriate luminal treatment.",
     "distractorRationales": {
-      "B": "Antimotility monotherapy can worsen toxin-mediated colitis and does not eradicate C. difficile.",
-      "C": "IV metronidazole alone does not achieve adequate intraluminal treatment for nonfulminant C. difficile infection.",
-      "D": "Symptomatic toxin-positive infection requires antimicrobial treatment to reduce ongoing disease and transmission."
+      "A": "A standard-course oral vancomycin regimen is not preferred over fidaxomicin for recurrence; a tapered-and-pulsed vancomycin regimen is an acceptable alternative for a first recurrence.",
+      "C": "IV metronidazole monotherapy is not an appropriate treatment for nonfulminant recurrent CDI.",
+      "D": "Antimotility monotherapy does not treat toxin-producing infection and risks delaying effective therapy."
     },
-    "clinicalPearl": "Use fidaxomicin preferentially for an initial nonfulminant C. difficile episode when available; oral vancomycin is an acceptable alternative.",
+    "clinicalPearl": "For a first CDI recurrence, fidaxomicin is preferred over a standard vancomycin course; tapered-and-pulsed oral vancomycin is an accepted alternative.",
     "references": [
       {
         "organization": "Infectious Diseases Society of America / Society for Healthcare Epidemiology of America",
         "publicationDate": "2021 focused update",
         "title": "Clinical Practice Guidelines for the Management of Clostridioides difficile Infection in Adults",
         "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile-2021-focused-update/"
-      },
-      {
-        "organization": "American Gastroenterological Association",
-        "publicationDate": "2026",
-        "title": "AGA Clinical Practice Update on Management of Clostridioides difficile Infection in Adults: Expert Review",
-        "url": "https://www.cghjournal.org/article/S1542-3565%2826%2900358-7/fulltext"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
     "id": "PANCE-0356",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Acute mesenteric ischemia—clinical diagnosis",
-    "clinicalTask": "most_likely_diagnosis",
+    "subcategory": "Acute cholangitis—urgent biliary decompression",
+    "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "challenging",
-    "stem": "A 72-year-old with atrial fibrillation develops abrupt, severe diffuse abdominal pain. The abdomen is initially soft with only mild tenderness, but the pain is much greater than the examination would suggest. Lactate is elevated. Which diagnosis is most likely?",
+    "stem": "A 70-year-old presents with fever, right upper-quadrant pain, jaundice, confusion, and hypotension. Laboratory testing shows a cholestatic pattern, and ultrasonography demonstrates a dilated common bile duct. After initial fluid resuscitation and broad-spectrum IV antibiotics are started, which intervention is most appropriate?",
     "options": {
-      "A": "Acute mesenteric ischemia from an arterial embolus",
-      "B": "Uncomplicated irritable bowel syndrome",
-      "C": "Acute viral gastroenteritis",
-      "D": "Chronic constipation"
+      "A": "Urgent endoscopic biliary decompression with ERCP",
+      "B": "Elective cholecystectomy alone, without addressing the obstructed common bile duct",
+      "C": "Delay drainage for outpatient MRCP after the infection resolves",
+      "D": "Continue oral antibiotics and arrange routine outpatient follow-up"
     },
     "correctAnswer": "A",
-    "rationale": "Abrupt severe abdominal pain out of proportion to early examination findings in a patient with atrial fibrillation is highly concerning for acute mesenteric ischemia, commonly from an arterial embolus. Lactate may be elevated but can be normal early and should not be used to exclude the diagnosis. Obtain CT angiography without delay and involve surgery/vascular specialists urgently.",
+    "rationale": "The presentation is acute severe cholangitis with sepsis from biliary obstruction. In addition to resuscitation and IV antibiotics, prompt biliary drainage is required. ASGE recommends endoscopic rather than percutaneous drainage when feasible and biliary decompression within 48 hours; clinical instability warrants urgent source control.",
     "distractorRationales": {
-      "B": "Irritable bowel syndrome causes chronic recurrent symptoms and does not explain abrupt severe pain, vascular risk, or elevated lactate.",
-      "C": "Viral gastroenteritis typically causes vomiting and diarrhea with diffuse cramping rather than severe pain out of proportion to examination in a patient with embolic risk.",
-      "D": "Constipation does not account for the abrupt severe pain and high-risk vascular presentation."
+      "B": "Cholecystectomy alone does not promptly decompress an infected obstructed common bile duct and is not the immediate source-control intervention.",
+      "C": "MRCP may help characterize biliary anatomy in selected stable patients, but delaying drainage in severe cholangitis with sepsis is unsafe.",
+      "D": "Oral outpatient therapy is inadequate for severe cholangitis with hypotension and altered mental status."
     },
-    "clinicalPearl": "Severe abdominal pain out of proportion to examination, especially with atrial fibrillation, should prompt urgent evaluation for acute mesenteric ischemia.",
+    "clinicalPearl": "Acute cholangitis requires IV antibiotics and prompt biliary source control; ERCP is the preferred drainage approach when feasible.",
     "references": [
       {
-        "organization": "World Society of Emergency Surgery",
-        "publicationDate": "2022",
-        "title": "Acute Mesenteric Ischemia: Updated Guidelines",
-        "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-022-00443-x"
+        "organization": "American Society for Gastrointestinal Endoscopy",
+        "publicationDate": "2021 (guideline page updated 2022)",
+        "title": "ASGE Guideline on the Management of Cholangitis",
+        "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis"
       }
     ],
     "pediatric": false,
-    "surgical": true,
+    "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
@@ -657,25 +651,25 @@
   {
     "id": "PANCE-0359",
     "domain": "Endocrine",
-    "subcategory": "Primary hyperparathyroidism—biochemical diagnosis",
-    "clinicalTask": "diagnostic_laboratory_studies",
+    "subcategory": "Primary hyperparathyroidism—indications for parathyroidectomy",
+    "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 57-year-old is found to have repeated serum calcium levels of 11.2 mg/dL with albumin 4.0 g/dL. Intact PTH is elevated, phosphate is low, and renal function is normal. Which diagnosis best explains these results?",
+    "stem": "A 52-year-old with confirmed asymptomatic primary hyperparathyroidism has repeated albumin-adjusted calcium of 10.8 mg/dL (laboratory upper limit 10.2 mg/dL), eGFR 54 mL/min/1.73 m², no nephrolithiasis, and a lowest DXA T-score of −2.0. Which management should be recommended?",
     "options": {
-      "A": "Malignancy-associated hypercalcemia with suppressed PTH",
-      "B": "Primary hyperparathyroidism",
-      "C": "Vitamin D intoxication with suppressed PTH",
-      "D": "Hypoparathyroidism"
+      "A": "Observe without specialist referral because the patient has no symptoms",
+      "B": "Use cinacalcet alone as definitive curative treatment",
+      "C": "Begin a bisphosphonate as definitive treatment of the underlying parathyroid disorder",
+      "D": "Refer for parathyroidectomy by an experienced parathyroid surgeon because eGFR is below 60 mL/min"
     },
-    "correctAnswer": "B",
-    "rationale": "Repeated hypercalcemia with an elevated or inappropriately nonsuppressed PTH indicates PTH-dependent hypercalcemia, most commonly primary hyperparathyroidism in the outpatient setting. Low phosphate is consistent with PTH-mediated renal phosphate wasting. Further evaluation includes repeat calcium/PTH, 25-hydroxyvitamin D, renal function, 24-hour urinary calcium or calcium/creatinine clearance ratio to assess for familial hypocalciuric hypercalcemia, and skeletal/renal assessment.",
+    "correctAnswer": "D",
+    "rationale": "The Fifth International Workshop recommends parathyroidectomy for asymptomatic primary hyperparathyroidism when any qualifying criterion is present. Renal involvement includes eGFR or creatinine clearance below 60 mL/min; this patient meets that criterion even though calcium is not more than 1 mg/dL above the upper limit, the T-score is above −2.5, and there are no known stones.",
     "distractorRationales": {
-      "A": "Malignancy-associated hypercalcemia generally suppresses endogenous PTH.",
-      "C": "Vitamin D intoxication usually produces elevated vitamin D metabolites with suppressed PTH.",
-      "D": "Hypoparathyroidism causes low calcium with low or inappropriately normal PTH, not hypercalcemia."
+      "A": "Absence of symptoms does not remove a surgical indication when eGFR is below 60 mL/min.",
+      "B": "Cinacalcet can lower serum calcium in selected patients but is not curative and does not replace indicated parathyroidectomy.",
+      "C": "Antiresorptive therapy may improve bone density in selected patients but does not cure the autonomous parathyroid disorder or replace surgery when criteria are met."
     },
-    "clinicalPearl": "Hypercalcemia with elevated or nonsuppressed PTH is PTH-dependent; evaluate for primary hyperparathyroidism and familial hypocalciuric hypercalcemia.",
+    "clinicalPearl": "In asymptomatic primary hyperparathyroidism, eGFR or creatinine clearance below 60 mL/min is independently a guideline indication for parathyroidectomy.",
     "references": [
       {
         "organization": "Fifth International Workshop",
@@ -685,7 +679,7 @@
       }
     ],
     "pediatric": false,
-    "surgical": false,
+    "surgical": true,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
