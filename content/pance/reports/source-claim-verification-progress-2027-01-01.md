@@ -47,6 +47,8 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 
 - Confirmed Batch 006 source-currentness checks (20/20) and completed Batch 007 currentness reconciliation (20/20).
 - Updated mesenteric ischemia to ESVS 2025, pyelonephritis to EAU 2025, erythema multiforme to MSD 2026, and renal glucose handling to ASN 2025.
+- Completed Batch 008 (PANCE-0171–PANCE-0190): 20/20 source-currentness and claim checks; corrected stale QA mappings for erythema nodosum and sickle-cell hemoglobin fractionation.
+- Completed Batch 010 (PANCE-0211–PANCE-0230): 20/20 source-currentness and claim checks; corrected stale QA mappings for cervical myelopathy and telehealth, and updated sources for aortic stenosis, Achilles rupture, placenta previa, HUS and telehealth.
 
 ## What the regenerated counts mean
 
