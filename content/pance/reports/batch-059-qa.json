@@ -24,7 +24,8 @@
     "clinicalPearls": true,
     "referencesPresent": true,
     "answerKeyBalanced": true,
-    "correctOptionRationaleAlignment": true
+    "correctOptionRationaleAlignment": true,
+    "sourceCurrentnessAndClaimLevelReview": true
   },
   "sourceCurrency": "Topic-specific references refreshed for seven items; remaining references require final source-currentness pass.",
   "semanticDuplicateScreening": "deferred until Exams 3 and 4 are complete",
@@ -137,6 +138,27 @@
       "topic": "Professional practice—closed-loop follow-up of critical test results"
     }
   ],
-  "evidenceStatus": "Replaced duplicate decisions with distinct topics and topic-matched references; author-level source review pending for replacement items.",
-  "clinicalReviewStatus": "Not independently clinician-reviewed."
+  "evidenceStatus": "Targeted source-currentness and claim-level verification recorded for all 20 questions.",
+  "clinicalReviewStatus": "AI-assisted audit only; not independently clinician-reviewed.",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "fullyClosed": 20,
+    "openItems": [],
+    "olderSourceQualifications": [
+      "NICE CG113 (2011, reviewed 2020)",
+      "NICE CG31 (2005, reviewed 2024)",
+      "VA/DoD SUD guideline (2021)",
+      "NICE NG88 (updated 2021)",
+      "Endocrine Society CAH guideline (2018)"
+    ],
+    "independentClinicalReview": "not performed"
+  },
+  "corrections": [
+    {
+      "id": "PANCE-1193",
+      "issue": "Stem described a 5-year-old but population metadata was Adult.",
+      "resolution": "Corrected population to Pediatric and pediatric overlay true."
+    }
+  ]
 }
