@@ -165,3 +165,32 @@ Batch 057 (PANCE-1141–PANCE-1160) has been mapped to primary taxonomy clusters
 - **PANCE-1153 (botulism):** assigned to bacterial infections by site as a toxin-mediated infectious emergency; botulism is not explicitly named in the cluster's condition list and should be checked in the heading-level traceability pass.
 
 Across Batches 057–062, **120 questions** now have explicit primary cluster assignments. This is a partial index only; the other 1,140 questions remain to be mapped. Cluster associations do not establish complete condition-level, task-level, or 164-heading coverage. Preserve repeated topics when they test distinct learning objectives.
+
+
+## Addendum — Batch 056 mapping (2027-01-01)
+
+Batch 056 (PANCE-1121–PANCE-1140) has been mapped by primary tested clinical objective. All 20 questions now have a valid `topicInventoryId`, and each cluster's `associatedQuestionIds` contains the matching question IDs.
+
+| Primary cluster | Batch 056 question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 | PANCE-1121 | 1 |
+| PANCE-GASTR-001 | PANCE-1122 | 1 |
+| PANCE-GASTR-004 | PANCE-1123, PANCE-1124 | 2 |
+| PANCE-ENDOC-006 | PANCE-1125 | 1 |
+| PANCE-ENDOC-003 | PANCE-1126, PANCE-1127 | 2 |
+| PANCE-ENDOC-001 | PANCE-1128 | 1 |
+| PANCE-INFEC-004 | PANCE-1129 | 1 |
+| PANCE-NEURO-006 | PANCE-1130 | 1 |
+| PANCE-NEURO-001 | PANCE-1131 | 1 |
+| PANCE-NEURO-002 | PANCE-1132 | 1 |
+| PANCE-RENAL-002 | PANCE-1133, PANCE-1134 | 2 |
+| PANCE-DERMA-002 | PANCE-1135 | 1 |
+| PANCE-EENT-002 | PANCE-1136 | 1 |
+| PANCE-REPRO-002 | PANCE-1137 | 1 |
+| PANCE-RENAL-004 | PANCE-1138 | 1 |
+| PANCE-PROFE-001 | PANCE-1139 | 1 |
+| PANCE-CARDI-006 | PANCE-1140 | 1 |
+
+This batch adds distinct learning tasks across valvular intervention, H. pylori eradication testing, autoimmune hepatitis and acute liver failure, thyroid and adrenal neoplasia/endocrinology, diabetic foot prevention, syphilis and HSV encephalitis, stroke and migraine management, glomerular disease, dermatitis, otitis media, obstetric emergency care, pediatric UTI imaging, decision-specific capacity, and AAA screening.
+
+Across Batches 056–062, **140 questions** now have explicit primary cluster assignments. The other 1,120 questions remain to be mapped. Cluster associations are an index only; condition-level, task-level, and 164-heading coverage still require separate assessment. Similar subjects remain valid when they test different decisions.
