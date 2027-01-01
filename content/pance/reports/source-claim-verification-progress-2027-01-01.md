@@ -10,15 +10,15 @@
 |---|---:|
 | Questions | 1200 |
 | Batches | 59 |
-| Reference records | 1400 |
-| Unique reference URLs | 1079 |
+| Reference records | 1401 |
+| Unique reference URLs | 1080 |
 | References without URLs | 0 |
 | References without verified publication-date metadata | 244 |
 | Unique URLs without verified publication-date metadata | 221 |
 | Pre-2020 reference records | 234 |
 | Unique pre-2020 URLs | 172 |
-| Questions with recorded targeted source/claim/rationale/distractor checks | 871 |
-| Questions without a recorded complete targeted audit | 329 |
+| Questions with recorded targeted source/claim/rationale/distractor checks | 891 |
+| Questions without a recorded complete targeted audit | 309 |
 
 The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`.
 
@@ -55,6 +55,7 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 - Completed Batch 016 (PANCE-0321–PANCE-0340): rechecked 20/20 source-currentness and exact claims; updated appendicitis imaging to WSES 2025 and COPD to GOLD 2026; corrected stale QA mappings for asthma exacerbation, axial spondyloarthritis, TIA, prenatal BP screening and multiple myeloma.
 - Completed Batch 017 (PANCE-0341–PANCE-0360): re-audited the current question content and all 60 distractors; updated HFrEF to the 2026 multisociety guideline, diabetes diagnosis to ADA 2027, knee OA to ACR 2026, and CDI to AGA 2026. Reconciled stale QA mappings after question replacements and removed one stale distractor rationale attached to the correct answer. Cross-batch duplicate rescreen after those replacements remains outstanding.
 - Completed Batch 018 (PANCE-0361–PANCE-0380): rechecked all 20 answer/rationale/pearl claims and 60 distractors; updated adult hypertension to AHA/ACC 2025, pediatric UTI to AAP 2026, PMR to EULAR 2025 recommendations published 2026, and occupational HIV PEP to US PHS 2025/CDC 2026. Corrected two distractor defects and clarified vaccine catch-up current schedule.
+- Completed Batch 019 (PANCE-0381–PANCE-0400): rechecked 20/20 keyed claims, rationales, and pearls plus 60/60 distractors. Updated OUD evidence to CDC 2022, clarified AASLD 2023 HCC surveillance as ultrasound plus AFP every six months, added a 2025 Endotext review for older-adult subclinical hypothyroidism, replaced diverticulitis guidance with ACG 2026, and updated postmenopausal bleeding to ACOG 2026. Corrected the CMS 2024 medical-record amendment reference. Inventory now records 891 audited questions and 309 remaining.
 
 - Completed source-currentness reconciliation for Batches 008–011 (79 new question audits; PANCE-0176 was already in the prior register).
 - Updated ASAM alcohol withdrawal to 2026, added ESC/EACTS 2025 valvular guidance, AO Spine 2025 cervical myelopathy guidance, and ACOEM 2026 Achilles diagnostic recommendations.
@@ -64,7 +65,7 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 
 ## What the regenerated counts mean
 
-The 871-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 329 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
+The 891-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 309 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
 
 The 244 references without verified publication-date metadata include undated online pages and access-date placeholders. A missing publication date does not establish that a source is obsolete. Likewise, a pre-2020 publication date does not by itself establish that a guideline has been superseded. Each source must be checked against the issuing organization's current status and the exact claim used by the question.
 
@@ -72,7 +73,7 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 
 ## Remaining work
 
-1. Complete source-by-source currentness and claim-level verification for the remaining 369 questions.
+1. Complete source-by-source currentness and claim-level verification for the remaining 309 questions.
 2. Resolve every older/undated source qualification across already audited questions, replacing sources only when an authoritative current replacement exists.
 3. Regenerate the source inventory and per-batch QA after each audit wave; keep counts derived from actual batch JSON files.
 4. Continue checking answer keys, all distractor explanations, clinical pearls, and question claims against cited sources.
