@@ -27,8 +27,8 @@
     "sourceCurrencyReviewed": true,
     "correctAnswerAlignment": true
   },
-  "evidenceStatus": "All batch 056 items have item-specific distractor rationales and topic-matched references; selected current guidelines and consensus sources were reviewed.",
-  "clinicalReviewStatus": "Not independently clinician-reviewed.",
+  "evidenceStatus": "Targeted source-currentness and claim-level verification recorded for all 20 questions; older guideline qualifications remain open for PANCE-1136 and PANCE-1137.",
+  "clinicalReviewStatus": "AI-assisted audit only; not independently clinician-reviewed.",
   "topics": [
     {
       "id": "PANCE-1121",
@@ -121,6 +121,16 @@
       "id": "PANCE-1121–1140",
       "issue": "Distractor rationales were generic templated text and multiple references were generic landing pages.",
       "resolution": "All 60 distractor rationales rewritten individually; references replaced with topic-specific guidance."
+    },
+    {
+      "id": "PANCE-1132",
+      "issue": "Triptan use frequency lacked duration to establish medication-overuse threshold.",
+      "resolution": "Added 4-month duration."
+    },
+    {
+      "id": "PANCE-1130",
+      "issue": "Reference used 2008 IDSA encephalitis guideline.",
+      "resolution": "Updated to 2026 EAN/ESCMID adult infectious encephalitis guideline."
     }
   ],
   "semanticDuplicateReplacements": [
@@ -133,5 +143,15 @@
     "B": 5,
     "C": 5,
     "D": 5
+  },
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": false,
+    "questionsAudited": 20,
+    "fullyClosed": 18,
+    "openItems": [
+      "PANCE-1136: AAP 2013 AOM guideline age/current status",
+      "PANCE-1137: ACOG 2019 VBAC bulletin replacement/reaffirmation status"
+    ],
+    "independentClinicalReview": "not performed"
   }
 }
