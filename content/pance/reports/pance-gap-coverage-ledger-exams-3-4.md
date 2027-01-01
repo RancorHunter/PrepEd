@@ -677,3 +677,26 @@ Source currency and semantic duplicate screening remain deferred; no independent
 | Renal papillary necrosis—analgesic nephropathy | Written | PANCE-1098 |
 | Endophthalmitis—postoperative infection | Written | PANCE-1099 |
 | Papilledema—raised intracranial pressure | Written | PANCE-1100 |
+
+## Written in Exam 4 Batch 055
+
+| Waldenström macroglobulinemia—hyperviscosity syndrome | Written | PANCE-1101 |
+| Aplastic crisis in sickle cell disease—parvovirus B19 | Written | PANCE-1102 |
+| Hemophilia A—factor inhibitor development | Written | PANCE-1103 |
+| Granulomatosis with polyangiitis—pulmonary-renal syndrome | Written | PANCE-1104 |
+| Eosinophilic granulomatosis with polyangiitis—asthma and neuropathy | Written | PANCE-1105 |
+| Antisynthetase syndrome—interstitial lung disease | Written | PANCE-1106 |
+| Placenta accreta spectrum—risk and delivery planning | Written | PANCE-1107 |
+| Amniotic fluid embolism—sudden peripartum collapse | Written | PANCE-1108 |
+| Postpartum thyroiditis—thyrotoxic then hypothyroid phases | Written | PANCE-1109 |
+| Hirschsprung disease—rectal suction biopsy | Written | PANCE-1110 |
+| Pediatric Crohn disease—perianal fistula | Written | PANCE-1111 |
+| Pediatric acute liver failure—encephalopathy and coagulopathy | Written | PANCE-1112 |
+| Myotonic dystrophy type 1—multisystem features | Written | PANCE-1113 |
+| Myasthenia gravis—cholinergic crisis distinction | Written | PANCE-1114 |
+| Pulmonary alveolar proteinosis—crazy-paving pattern | Written | PANCE-1115 |
+| Chronic thromboembolic pulmonary hypertension—evaluation | Written | PANCE-1116 |
+| Lupus nephritis—class IV diffuse proliferative disease | Written | PANCE-1117 |
+| Renal vein thrombosis—nephrotic syndrome | Written | PANCE-1118 |
+| Acute retinal necrosis—herpetic retinitis | Written | PANCE-1119 |
+| Keratoconus—irregular astigmatism | Written | PANCE-1120 |
