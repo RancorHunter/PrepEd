@@ -97,7 +97,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Source-currentness and claim-level evidence audit — 2026-12-31
 
-- Regenerated reference inventory from all 59 current batch files: 1,200 questions, 1,254 reference records, 988 unique URLs, zero missing URLs.
+- Regenerated reference inventory from all 59 current batch files: 1,200 questions, 1,259 reference records, 992 unique URLs, zero missing URLs.
 - 466 reference records across 387 unique URLs still lack verified publication/currentness metadata; 135 records across 108 unique URLs predate 2020 and need individual adjudication.
 - Targeted question-level verification and source corrections are documented in `content/pance/reports/source-claim-verification-progress-2026-12-31.md`; the audit remains **partial**, not complete.
 - Do not treat the question bank as source-current or release-ready until every remaining reference and clinical claim has been checked.
@@ -111,3 +111,5 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - Continued source audit: Batch 004 (PANCE-0091–0110) inspected; 15 official source/claim checks completed; clarified 2026 NICE review status and added KDIGO 2024 chapter-updated GN source. Five items remain pending source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-004-qa.json`.
 
 - Continued source audit: Batch 005 (PANCE-0111–0130) inspected; 16 official source/claim checks completed; added primary ACOG 2026 cervical-screening statement and corrected PANCE-0071 to the 2026 HCM guideline. Four items remain pending source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-005-qa.json`.
+
+**Latest regenerated inventory after Batch 005:** 1,259 reference records across 992 unique URLs; 466 records across 387 URLs still lack verified publication/currentness metadata; 135 records across 108 URLs predate 2020. These are inventory counts, not a claim that all other sources have been fully claim-verified.
