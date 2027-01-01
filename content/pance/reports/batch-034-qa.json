@@ -23,24 +23,23 @@
     "pediatric": 4,
     "surgical": 2
   },
-  "evidenceStatus": "complete targeted source/claim verification for 20/20 questions; not independent clinician review.",
+  "evidenceStatus": "complete targeted source/claim/distractor verification for 20/20 questions; not independent clinician review.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateScreen": "deferred until Exams 3 and 4 are complete",
   "sourceCurrentnessAdjudication": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "questionsReviewed": 20,
     "allReferencesReplacedOrReadjudicated": true,
     "notes": "Each question now has an issuing organization, title, URL, publication/access date or explicit current online status, and source-currentness note. 2025 AAOS, AAO, CDC updates and 2025 obstetric shoulder-dystocia guidance were incorporated where located. Older guidelines were explicitly labeled with dates and not presumed current solely due to being accessible."
   },
   "answerRationaleVerification": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "questionsReviewed": 20,
     "correctAnswersChecked": 20,
     "rationalesChecked": 20,
     "distractorExplanationsChecked": 60,
     "notes": "Question-level review notes saved in each question's answerAndRationaleVerification and distractorClaimVerification fields. This is an AI-assisted evidence audit, not independent clinician sign-off."
   },
-  "releaseStatus": "Not release-approved; whole-bank audit remains incomplete.",
   "structuralChecks": {
     "fourOptions": true,
     "validAnswerKeys": true,
@@ -56,13 +55,34 @@
     "C": 5,
     "D": 5
   },
-  "status": "Draft authoring; targeted source-currentness, keyed-claim, and distractor verification completed for all 20 questions.",
+  "status": "Targeted source-currentness, keyed-claim, rationale, and distractor verification completed for all 20 questions.",
   "sourceCurrency": "Targeted source-currentness and claim-level evidence verification completed for 20/20 questions; see batch-034-evidence-audit-2027-01-01.md. Older and undated resources are qualified in the report.",
   "auditReport": "content/pance/reports/batch-034-evidence-audit-2027-01-01.md",
   "overall": "structural checks and targeted source/claim verification pass for all 20 questions; semantic duplicate adjudication is tracked separately; independent clinical review not performed.",
   "corrections": [
     "Updated cardiac amyloidosis to ACC 2025 and clarified confirmatory testing; clarified ABG confirmation for OHS.",
     "Added AASLD albumin criteria for SBP and distinguished APS classification criteria from clinical diagnosis.",
-    "Updated compartment syndrome to AAOS 2025, shoulder dystocia to RCOG 2025, angle closure to AAO 2025, and CDI to AGA 2026."
-  ]
+    "Updated compartment syndrome to AAOS 2025, shoulder dystocia to RCOG 2025, angle closure to AAO 2025, and CDI to AGA 2026.",
+    "Strengthened PANCE-0681's diagnostic algorithm: exclude AL with serum free light chains plus serum/urine immunofixation before interpreting bone-tracer scintigraphy for ATTR; abnormal monoclonal screening requires tissue typing. Added ASH 2026 guidance.",
+    "Removed empty keyed-answer placeholders from all distractor maps; each question now has exactly three nonempty explanations mapped only to incorrect options.",
+    "Set all 20 authoring statuses to evidence_based_verified. Independent clinician review remains outstanding."
+  ],
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "firstId": "PANCE-0681",
+    "lastId": "PANCE-0700",
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "allFourOptions": true,
+    "allKeysValid": true,
+    "exactlyThreeNonkeyedDistractors": true,
+    "allRationalesPearlsReferences": true,
+    "allEvidenceVerified": true,
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
