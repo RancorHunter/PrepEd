@@ -21,12 +21,12 @@
   "pediatricCount": 0,
   "surgicalCount": 1,
   "structuralValidation": "passed",
-  "sourceCurrency": "targeted source-currentness and claim-level verification completed for all 20 questions",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20 questions; references and clinical claims reconciled against current authoritative guidance where available.",
   "independentClinicalReview": "not performed",
   "notes": [
     "Prioritized remaining pulmonary, dermatologic, psychiatric, reproductive, and professional-practice gap candidates."
   ],
-  "authoringStatus": "audited",
+  "authoringStatus": "evidence_based_verified",
   "sourceCurrentnessAndClaimVerification": {
     "completed": true,
     "questionsAudited": 20,
@@ -55,6 +55,51 @@
     "0953 added >6-month persistent symptom duration for somatic symptom disorder",
     "0955 replaced superseded 2018 ACOG reference with April 2026 PMB guidance and expanded most-patients TVUS plus sampling",
     "0956 clarified systemic MHT avoidance in estrogen-sensitive breast cancer and nonhormonal options",
-    "0960 documented differing ATS 2020 and ERS 2024 opioid recommendations; individualized monitored trial only"
-  ]
+    "0960 documented differing ATS 2020 and ERS 2024 opioid recommendations; individualized monitored trial only",
+    "0947 corrected the DOI/title mismatch to the actual 2021 JDDG lichen planus clinical guide.",
+    "0948 updated EADV small-vessel vasculitis position statement publication metadata to June 2026 and strengthened renal/systemic assessment detail.",
+    "0949 verified AAD BCC guidance and disclosed 2018 publication date; Mohs remains recommended for high-risk BCC.",
+    "0950 anchored medical hospitalization to APA 2023 explicit factors: adult HR <50 bpm, BMI <15, and hypokalemia.",
+    "0954 added SOGC 2023 adenomyosis guideline supporting transvaginal ultrasound as first-line imaging.",
+    "0955 changed answer option to explicitly state both TVUS and endometrial sampling, consistent with ACOG 2026 guidance for most patients; switched to ACOG full-text link.",
+    "0956 updated systemic MHT contraindication evidence to ACOG Clinical Practice Guideline No. 13 (2026), replacing the older NAMS statement as principal reference.",
+    "0957 and 0958 replaced physician-specific AMA sources with AAPA Guidelines for Ethical Conduct for the PA Profession.",
+    "0960 clarified the distinction between ATS conditional consideration and ERS recommendation against routine opioid use for chronic breathlessness."
+  ],
+  "olderSourcesDisclosed": [
+    "2017 NICE eating-disorder guideline (NG69)",
+    "2018 NICE heavy menstrual bleeding guideline (NG88)",
+    "2018 AAD basal cell carcinoma guideline",
+    "2020 AAD-NPF psoriasis topical guideline",
+    "2020 ATS COPD pharmacologic guideline",
+    "2021 lichen planus clinical review",
+    "2021 AAPA ethical guidance",
+    "2021 ACOG breast cancer urogenital symptom consensus not retained as principal MHT source",
+    "2022 DSM-5-TR",
+    "2023 APA eating-disorder assessment tool",
+    "2024 ERS serious respiratory illness symptom guideline"
+  ],
+  "undatedSourcesDisclosed": [
+    "NIOSH asbestos/beryllium online resources",
+    "AAD vitiligo and alopecia areata pages",
+    "AHRQ MATCH toolkit"
+  ],
+  "missingPublicationDatesNotTreatedAsOutdated": true,
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "sequentialIds": true,
+    "fourOptionsPerQuestion": true,
+    "validAnswerKeys": true,
+    "threeNonemptyNonkeyedDistractorRationalesPerQuestion": true,
+    "rationalesPearlsReferencesPresent": true,
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
