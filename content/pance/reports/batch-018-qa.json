@@ -19,17 +19,22 @@
   "uniqueIds": true,
   "sequentialIds": true,
   "validFourOptionItems": true,
-  "duplicateReview": "Topic and clinical-decision review against the previously committed batches; no repeated clinical decision identified in this installment. No automated semantic similarity score is claimed.",
-  "evidenceReview": "Each answer, rationale, pearl, and source was checked against the cited clinical guidance during authoring. Older guidance is explicitly identified by publication year; local protocols and patient-specific contraindications still govern care.",
+  "duplicateReview": "Within-batch clinical-decision review passed. Cross-batch screen performed against previously committed content for same decision/answer; no repeated decision identified. Automated semantic similarity scoring was not run; no numerical score claimed.",
+  "evidenceReview": "All 20 answer keys, rationales, pearls, and 60 incorrect-option explanations were checked against exact clinical claims and current issuing-organization sources. Major updates include 2025 hypertension, 2026 AAP UTI, 2026 EULAR PMR, 2025 occupational HIV PEP, 2026 stroke, and current CDC RSV/catch-up guidance. Older sources are explicitly qualified; source age is not represented as current endorsement.",
   "blueprintMapping": "Medical-content domains and clinical-task categories mapped to the NCCPA PANCE blueprint effective January 2025.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "notes": [
     "Batch 018 is the next 20-question installment in Exam 2.",
     "Pediatric and surgical overlays are tracked cumulatively across the 300-question exam.",
     "This content commit does not imply runtime integration, CI validation, production deployment, merge, or independent clinician review.",
-    "Corrective audit replaced the original templated distractor explanations with 60 option-specific clinical explanations addressing why each displayed option is incorrect."
+    "Corrective audit replaced the original templated distractor explanations with 60 option-specific clinical explanations addressing why each displayed option is incorrect.",
+    "Source update: AAP published a new pediatric UTI CPG in 2026; the prior 2011/2016 guideline was retired in 2021. Updated PANCE-0369 source and age-specific specimen method.",
+    "Source update: 2025 EULAR PMR recommendations were published in 2026; initial new-onset prednisone-equivalent dose is 15–25 mg/day. Updated PANCE-0372 option and rationale.",
+    "Source update: 2025 AHA/ACC adult hypertension guideline replaces reliance on USPSTF screening-only guidance for the confirmation claim in PANCE-0363.",
+    "Occupational HIV exposure now cites the 2025 U.S. Public Health Service guideline, not the 2025 nonoccupational PEP recommendation.",
+    "PANCE-0378 rationale now states reassessment generally at 4–6 weeks rather than presenting 6–8 weeks as a strict universal interval."
   ],
-  "optionKeyAlignment": "Correct option text verified at the keyed letter for all 20 questions; distractor rationales refer to the final displayed distractor text.",
+  "optionKeyAlignment": "All answer texts and distractor explanations were rechecked against the final option lettering. PANCE-0362's erroneous correct-answer distractor was removed; PANCE-0365's A distractor label was corrected.",
   "distractorRationalesStatus": "individualized_clinical_explanations",
   "answerDistribution": {
     "A": 5,
@@ -50,7 +55,15 @@
     }
   },
   "correctiveAudit": {
-    "metadataCorrection": "PANCE-0375 clinicalTask normalized to history_taking_physical_examination"
+    "metadataCorrection": "PANCE-0375 clinicalTask normalized to history_taking_physical_examination",
+    "distractorCorrection": "PANCE-0362 correct-answer distractor removed; PANCE-0365 distractor A label corrected.",
+    "sourceCorrections": [
+      "PANCE-0363 updated to 2025 AHA/ACC guideline",
+      "PANCE-0369 updated to 2026 AAP UTI guideline and catheter-only culture wording for 7-month-old",
+      "PANCE-0372 updated to 2025 EULAR PMR recommendations published 2026",
+      "PANCE-0373 updated to 2025 occupational HIV PEP guidance",
+      "PANCE-0380 CDC catch-up schedule clarified as July 2025 current posted version"
+    ]
   },
   "semanticDuplicateReplacements": [
     "PANCE-0362"
@@ -136,5 +149,41 @@
       "id": "PANCE-0380",
       "topic": "Catch-up immunization—validity of delayed vaccine series"
     }
-  ]
+  ],
+  "auditDate": "2027-01-01",
+  "currentnessAndClaimChecks": {
+    "auditDate": "2027-01-01",
+    "all20Checked": true,
+    "answerRationalePearlChecked": true,
+    "all60DistractorsChecked": true,
+    "allReferencesMatchedToClaims": true,
+    "allSourcesCurrentnessReviewed": true,
+    "findings": {
+      "PANCE-0361": "AAP 2014 bronchiolitis CPG remains the principal AAP guidance located for the tested history elements: feeding/hydration, apnea, work of breathing, trajectory, and prematurity/cardiopulmonary risk. It is an older guideline; no replacement final AAP bronchiolitis CPG was located. The question asks for assessment, not an outdated medication recommendation.",
+      "PANCE-0362": "The 2016 review supports the clinical pattern of thyrotoxic periodic paralysis. Corrected QA defect: an empty rationale had been attached to the keyed answer B; removed it. The remaining A/C/D explanations match the three incorrect options.",
+      "PANCE-0363": "Updated to the 2025 AHA/ACC multisociety adult hypertension guideline, which gives a Class 1 recommendation for ABPM or HBPM to confirm suspected hypertension. Device validation and standardized technique are important.",
+      "PANCE-0364": "ACR 2022 suspected appendicitis in children supports MRI or CT as appropriate next imaging after nondiagnostic ultrasound, with clinical reassessment and surgical consultation for persistent focal findings. A nonvisualized appendix does not itself exclude appendicitis.",
+      "PANCE-0365": "The 2026 AHA/ASA acute ischemic stroke guideline endorses either alteplase or tenecteplase in the 4.5-hour window and rapid IV thrombolysis for eligible patients with disabling deficits without advanced-imaging selection. Corrected distractor A's option-label mismatch.",
+      "PANCE-0366": "AGA 2020 guideline recommends bidirectional endoscopy for asymptomatic men with confirmed iron-deficiency anemia. Ferritin 8 ng/mL confirms depleted iron stores; iron replacement does not replace investigation for GI blood loss.",
+      "PANCE-0367": "Replaced secondary Merck source with the AAO-HNSF acute otitis externa guideline. It recommends topical treatment and a non-ototoxic preparation when tympanic membrane perforation is known or suspected; fluoroquinolone drops are appropriate.",
+      "PANCE-0368": "CDC clinical overview supports early systemic antiviral treatment, ideally within 72 hours, particularly in older adults; new lesions still appearing support treatment after that window as well.",
+      "PANCE-0369": "Replaced the retired 2011/2016 AAP UTI guideline citation with the new 2026 AAP CPG for ages 8 days–5 years. For children 2 months–5 years, the guideline specifies catheter culture (or clean catch when feasible in toilet-trained children), with a 10,000 CFU/mL threshold plus pyuria. Corrected answer wording to catheterized specimen only; SPA is not the age-specific culture method in the new guideline.",
+      "PANCE-0370": "CDC guidance specifies Pfizer RSVpreF (Abrysvo) only, at 32 0/7–36 6/7 weeks, seasonally September–January in most of the continental US. Either maternal vaccination or infant monoclonal antibody is recommended for most infants; most do not need both.",
+      "PANCE-0371": "USPSTF 2021 Grade B recommendation supports screening average-risk adults from age 45 through 75 using accepted strategies including annual FIT or colonoscopy every 10 years. No final replacement recommendation was located.",
+      "PANCE-0372": "Replaced the superseded 2015 PMR recommendation with the 2025 EULAR update published July 21, 2026. New-onset PMR initial prednisone-equivalent dose is 15–25 mg/day; changed the keyed option from 12.5–25 mg to 15–25 mg.",
+      "PANCE-0373": "Replaced nonoccupational PEP citation with the 2025 U.S. Public Health Service occupational-exposure guideline and added CDC's 2026 occupational HIV page. Start promptly, no later than 72 hours; do not wait for baseline results; use 28 days of PEP.",
+      "PANCE-0374": "KDIGO 2024 CKD guideline supports G3a for eGFR 45–59 and A3 for ACR ≥300 mg/g; persistence >3 months establishes CKD.",
+      "PANCE-0375": "NIMH adult outpatient Brief Suicide Safety Assessment guide supports direct questioning about ideation, plan, intent, access to means, prior behavior, and protective factors after a positive screen or passive death wish. Assessment must lead to an appropriate safety/disposition plan.",
+      "PANCE-0376": "AAOS 2011 supracondylar humerus guideline remains the AAOS guideline located. A cool hand, delayed capillary refill, and absent pulse indicate threatened perfusion requiring urgent orthopedic/vascular management and prompt reduction; this is not an outpatient follow-up scenario. The source is old and no newer AAOS CPG was located.",
+      "PANCE-0377": "GOLD 2026 supports prednisone 40 mg daily for 5 days for an acute COPD exacerbation when systemic steroids are indicated; longer routine courses are not recommended.",
+      "PANCE-0378": "ATA 2014 remains the principal adult primary-hypothyroidism guideline located. TSH is generally reassessed 4–6 weeks after a dose adjustment; 6–8 weeks is a common practical interval but the question should not overstate a precise universal 6–8 week rule. Corrected rationale below.",
+      "PANCE-0379": "CMS Program Integrity Manual section 3.3.2.5 requires amendments/corrections/delayed entries to be clearly identified, dated, and attributable while preserving the original record/audit trail; never backdate or authenticate care performed by another clinician.",
+      "PANCE-0380": "CDC catch-up schedule dated July 2, 2025 is the schedule currently posted following the March 2026 court order staying subsequent ACIP schedule changes. It explicitly says vaccine series do not need restarting regardless of elapsed time; continue with valid prior doses and age-appropriate intervals."
+    },
+    "remainingClaimChecks": [],
+    "limitations": [
+      "AAP bronchiolitis CPG (2014), AAO-HNSF acute otitis externa CPG (2014), AGA IDA guideline (2020), ACR appendicitis criteria (2022), USPSTF CRC recommendation (2021), AAOS supracondylar CPG (2011), and ATA hypothyroidism guideline (2014) are older sources; no later final replacement was located for the specific tested claims.",
+      "Independent clinician review has not been performed."
+    ]
+  }
 }
