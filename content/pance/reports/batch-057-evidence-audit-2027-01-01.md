@@ -25,7 +25,7 @@ All 20 questions received targeted keyed-answer, rationale, distractor, clinical
 | PANCE-1155 | AAOS rates ultrasound at 4–6 weeks as appropriate for breech infants with normal examination; pelvic radiograph is generally more useful after femoral-head ossification at 4–6 months. [Source: Appropriate Use Criteria for the Detection and Nonoperative Management of Pediatric Developmental Dysplasia of the Hip in Infants Up to Six Months; 2022] |
 | PANCE-1156 | IM epinephrine in the anterolateral thigh is first-line treatment for anaphylaxis; antihistamines, bronchodilators and corticosteroids are adjuncts and must not delay epinephrine. [Source: Anaphylaxis: A 2023 Practice Parameter Update; 2023] |
 | PANCE-1157 | A febrile child refusing to bear weight with a painful hip effusion requires urgent evaluation for septic arthritis, aspiration/cultures and prompt antibiotics; obtain samples first if clinically stable. [Source: Clinical Practice Guideline for Diagnosis and Management of Acute Bacterial Arthritis in Pediatrics; 2023] |
-| PANCE-1158 | Selected hemodynamically stable patients with low and declining hCG, no concerning symptoms and reliable follow-up may be managed expectantly with serial hCG until resolution and clear emergency precautions. Formal bulletin reaffirmation/replacement status remains open. [Source: Practice Bulletin No. 193: Tubal Ectopic Pregnancy; 2018; formal reaffirmation/replacement status not confirmed in this pass] |
+| PANCE-1158 | Expectant management is limited to carefully selected stable patients with low, declining hCG, no concerning symptoms, and reliable serial follow-up; continue hCG until resolution and counsel about rupture symptoms. [Sources: ACOG Practice Bulletin No. 193 (2018; reaffirmed 2025); SASGOG Medical Management of Ectopic Pregnancy (2024; minor revision March 2026).]
 | PANCE-1159 | Eclampsia requires magnesium sulfate for seizure treatment/prevention, urgent control of severe blood pressure, maternal stabilization and delivery after stabilization; do not delay maternal resuscitation for immediate cesarean. [Source: Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia; 2020] |
 | PANCE-1160 | Proptosis, painful/restricted extraocular movements and diplopia are postseptal/orbital signs requiring urgent imaging, IV antibiotics and ophthalmology/ENT assessment. [Source: Clinical Practice Guideline: Periorbital and Orbital Cellulitis; 2024] |
 
@@ -52,3 +52,10 @@ All 20 questions received targeted keyed-answer, rationale, distractor, clinical
 - Pediatric overlay: 4; surgical overlay: 3.
 - No independent clinician review is claimed.
 - Full-bank source-by-source adjudication remains in progress.
+
+
+## Final source-status and structural reconciliation
+
+- PANCE-1158: ACOG Practice Bulletin No. 193 (2018) was confirmed reaffirmed in 2025. Added SASGOG's *Medical Management of Ectopic Pregnancy* (published 2024; minor revision March 2026) for current claim-level support. Expectant management is limited to carefully selected stable patients with low, declining hCG, no concerning symptoms, and reliable serial follow-up; continue hCG until resolution and counsel about rupture symptoms.
+- Removed empty keyed-answer placeholders from all 20 distractor maps; each now contains exactly three nonempty explanations mapped only to incorrect options.
+- Source-status checks are closed for all 20 questions. Older publication dates remain disclosed; reaffirmation does not make the underlying guideline new.
