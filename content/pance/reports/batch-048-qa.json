@@ -21,6 +21,40 @@
   "pediatricCount": 0,
   "surgicalCount": 4,
   "structuralValidation": "passed",
-  "sourceCurrency": "not verified; deferred full-bank source audit",
-  "independentClinicalReview": "not performed"
+  "sourceCurrency": "targeted source-currentness and claim-level verification completed for all 20 questions",
+  "independentClinicalReview": "not performed",
+  "authoringStatus": "audited",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2018 AHA/ACC adult congenital heart disease guideline",
+      "2014 Endocrine Society Paget guideline",
+      "2014 HIVMA/IDSA CKD guideline",
+      "2022 AUA priapism guideline",
+      "2021 ESMO soft tissue sarcoma guideline",
+      "2018 Tokyo Guidelines cholangitis",
+      "2016 IDSA candidiasis guideline"
+    ],
+    "undatedSourcesDisclosed": [
+      "NIOSH occupational health pages",
+      "NIAMS Raynaud page",
+      "AHA renovascular disease page"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified",
+  "corrections": [
+    "0962 updated to ESC 2023 endocarditis surgery indications for acute severe valve regurgitation with pulmonary edema",
+    "0963 expanded secondary Raynaud evaluation to systemic sclerosis antibodies and nailfold capillaroscopy",
+    "0968 verified AUA/SMSNA 2022 acute ischemic priapism first-line treatment",
+    "0970 clarified biopsy must be planned by orthopedic oncology",
+    "0971 clarified early sarcoma-center referral before biopsy",
+    "0972 specified urgent biliary drainage for severe cholangitis",
+    "0973 added antibiotic prophylaxis and public-health rabies risk assessment for high-risk hand bite",
+    "0975/0976 updated to ICC 2022 MPN classification criteria",
+    "0977 updated to ADA Standards of Care 2026",
+    "0979 clarified selective revascularization for recurrent flash pulmonary edema",
+    "0980 clarified urgent MRI with gadolinium, IV antibiotics and surgical consultation"
+  ]
 }
