@@ -290,32 +290,32 @@
   {
     "id": "PANCE-0889",
     "domain": "Neurologic",
-    "subcategory": "Subarachnoid hemorrhage—delayed negative CT",
+    "subcategory": "Bell palsy—early corticosteroid treatment and eye protection",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has thunderclap headache and neck stiffness. Noncontrast CT 18 hours after onset is negative, but suspicion for SAH remains high. Next step?",
+    "stem": "A 42-year-old develops acute unilateral facial weakness involving the forehead and lower face, with incomplete eye closure. There are no other neurologic deficits, vesicles, or signs of stroke. Symptoms began 18 hours ago. What is appropriate management?",
     "options": {
-      "A": "Lumbar puncture to evaluate for xanthochromia and blood when appropriate",
-      "B": "Discharge because CT excludes hemorrhage at any time",
-      "C": "Treat as migraine with a triptan and reassess next week",
-      "D": "Obtain routine outpatient EEG"
+      "A": "Start oral corticosteroids within 72 hours and provide corneal protection",
+      "B": "Start aspirin and arrange routine follow-up only",
+      "C": "Order emergent carotid endarterectomy",
+      "D": "Treat with antibiotics for presumed bacterial facial neuritis"
     },
     "correctAnswer": "A",
-    "rationale": "When CT is negative but suspicion remains, particularly beyond the early high-sensitivity window, further evaluation such as lumbar puncture is appropriate based on context.",
+    "rationale": "Typical acute Bell palsy is treated with oral corticosteroids started within 72 hours; lubrication, ointment, and eye protection are essential when eyelid closure is impaired.",
     "distractorRationales": {
       "A": "",
-      "B": "CT sensitivity decreases with time; a delayed negative scan does not always exclude hemorrhage.",
-      "C": "A thunderclap headache requires exclusion of dangerous secondary causes before migraine treatment.",
-      "D": "EEG does not diagnose or exclude subarachnoid hemorrhage."
+      "B": "Aspirin does not treat idiopathic facial nerve inflammation, and failure to protect the cornea risks exposure keratitis.",
+      "C": "Carotid endarterectomy is not indicated for a peripheral seventh-nerve palsy without evidence of carotid disease or stroke.",
+      "D": "Routine antibiotics do not treat idiopathic Bell palsy; antivirals may be considered in selected severe cases but do not replace corticosteroids."
     },
-    "clinicalPearl": "A thunderclap headache is an emergency; a negative delayed CT does not automatically end SAH evaluation.",
+    "clinicalPearl": "Treat Bell palsy with corticosteroids within 72 hours and protect the eye when closure is incomplete.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Subarachnoid hemorrhage—delayed negative CT",
-        "url": "https://www.acep.org/patient-care/clinical-policies/headache"
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery",
+        "publicationDate": "2013",
+        "title": "Clinical Practice Guideline: Bell’s Palsy",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bells-palsy/"
       }
     ],
     "pediatric": false,
@@ -542,32 +542,32 @@
   {
     "id": "PANCE-0896",
     "domain": "Infectious Diseases",
-    "subcategory": "Endocarditis—blood cultures before antibiotics",
+    "subcategory": "Acute bacterial meningitis—empiric treatment in an older adult",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A stable patient has fever, a new murmur, and peripheral findings concerning for infective endocarditis. What should be done before empiric antibiotics?",
+    "stem": "A 68-year-old presents with fever, headache, neck stiffness, and altered mental status. Bacterial meningitis is suspected. After blood cultures and prompt dexamethasone, which empiric antimicrobial regimen is appropriate?",
     "options": {
-      "D": "Obtain multiple blood culture sets from separate venipunctures",
-      "A": "Obtain one culture after antibiotics",
-      "B": "Wait for echocardiography before cultures",
-      "C": "Obtain a throat culture only"
+      "A": "Cefazolin alone",
+      "B": "Acyclovir alone",
+      "C": "Oral amoxicillin",
+      "D": "IV vancomycin, ceftriaxone, and ampicillin"
     },
     "correctAnswer": "D",
-    "rationale": "In stable suspected endocarditis, obtain multiple blood culture sets before antibiotics to maximize organism recovery and guide targeted therapy.",
+    "rationale": "Empiric adult bacterial meningitis therapy includes vancomycin plus a third-generation cephalosporin; add ampicillin in adults older than 50 or other Listeria-risk groups.",
     "distractorRationales": {
-      "D": "",
-      "A": "Antibiotics can sterilize blood and reduce culture yield.",
-      "B": "Echocardiography is important but should not delay blood cultures.",
-      "C": "A throat culture does not identify the bloodstream pathogen."
+      "A": "Cefazolin does not provide adequate empiric coverage for the major community-acquired meningitis pathogens, including resistant pneumococcus and Listeria.",
+      "B": "Acyclovir treats HSV encephalitis but does not provide empiric bacterial meningitis coverage.",
+      "C": "Oral amoxicillin is inadequate for a critically ill patient with suspected meningitis and does not provide reliable CNS drug concentrations.",
+      "D": ""
     },
-    "clinicalPearl": "When safe, obtain multiple blood culture sets before antibiotics in suspected infective endocarditis.",
+    "clinicalPearl": "Add ampicillin to empiric adult meningitis therapy in older adults to cover Listeria monocytogenes.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Endocarditis—blood cultures before antibiotics",
-        "url": "https://www.heart.org/en/health-topics/infective-endocarditis"
+        "organization": "Infectious Diseases Society of America",
+        "publicationDate": "2004; still referenced pending update",
+        "title": "Practice Guidelines for the Management of Bacterial Meningitis",
+        "url": "https://www.idsociety.org/practice-guideline/bacterial-meningitis/"
       }
     ],
     "pediatric": false,
@@ -614,32 +614,32 @@
   {
     "id": "PANCE-0898",
     "domain": "Pediatrics",
-    "subcategory": "Croup with stridor at rest",
+    "subcategory": "Acute otitis media—first-line antibiotic treatment",
     "clinicalTask": "pharmaceutical_therapeutics",
     "population": "Pediatric",
     "difficulty": "moderate",
-    "stem": "A 2-year-old has barking cough, hoarseness, stridor at rest, and mild-to-moderate retractions. Treatment?",
+    "stem": "A 20-month-old has bilateral bulging tympanic membranes, moderate otalgia, and fever. There is no purulent conjunctivitis and no amoxicillin exposure in the past month. Which antibiotic is first-line if treatment is chosen?",
     "options": {
-      "B": "Dexamethasone and nebulized epinephrine, followed by observation",
-      "A": "Antibiotics for typical viral croup",
-      "C": "Albuterol alone",
-      "D": "Immediate intubation in every case"
+      "A": "Oral azithromycin",
+      "B": "High-dose amoxicillin",
+      "C": "Topical ciprofloxacin ear drops",
+      "D": "Oral fluconazole"
     },
     "correctAnswer": "B",
-    "rationale": "Stridor at rest indicates at least moderate croup; dexamethasone and nebulized epinephrine are indicated, followed by observation.",
+    "rationale": "High-dose amoxicillin is first-line treatment for uncomplicated acute otitis media when there has been no recent amoxicillin exposure, purulent conjunctivitis, or penicillin allergy.",
     "distractorRationales": {
+      "A": "Macrolides have less reliable activity against common AOM pathogens and are generally reserved for selected patients with serious beta-lactam allergy.",
       "B": "",
-      "A": "Routine antibiotics are not indicated for typical viral croup.",
-      "C": "Albuterol targets lower-airway bronchospasm, not subglottic edema.",
-      "D": "Intubation is reserved for impending respiratory failure or severe deterioration."
+      "C": "Topical fluoroquinolone drops treat selected otitis externa or tympanostomy-tube otorrhea, not uncomplicated middle-ear infection with an intact tympanic membrane.",
+      "D": "Fluconazole treats susceptible fungal infections and has no role in routine bacterial acute otitis media."
     },
-    "clinicalPearl": "Croup with stridor at rest warrants dexamethasone plus nebulized epinephrine and observation.",
+    "clinicalPearl": "Use high-dose amoxicillin as first-line antibiotic therapy for uncomplicated pediatric AOM when treatment is indicated.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Croup with stridor at rest",
-        "url": "https://www.cps.ca/en/documents/position/acute-management-of-croup"
+        "organization": "American Academy of Pediatrics",
+        "publicationDate": "2013; reaffirmed",
+        "title": "The Diagnosis and Management of Acute Otitis Media",
+        "url": "https://publications.aap.org/pediatrics/article/131/3/e964/30912"
       }
     ],
     "pediatric": true,
