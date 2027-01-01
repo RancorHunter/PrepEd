@@ -37,6 +37,9 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 ## Corrections and source improvements
 
+- **PANCE-0627:** Expanded the rationale to specify the 2025 Endocrine Society approach to medication interference: minimal-withdrawal or no-withdrawal screening strategies may be used according to safety and feasibility; correct hypokalemia and repeat a negative screen when pretest probability remains high.
+- Removed blank keyed-answer placeholders from the distractor-rationale maps in all 20 items. Each item now has exactly three non-keyed distractor explanations and no keyed-answer map entry.
+
 - Replaced the sole 2022 aortic-dissection citation with the newer **ESVS 2026** guideline while retaining ACC/AHA 2022.
 - Replaced the sole 2022 WSES acute mesenteric ischemia reference with **ESVS 2025** and strengthened the caution against relying on lactate or waiting for peritoneal signs.
 - Replaced generic Crohn disease education as the only source with the **ACG 2025** guideline.
@@ -56,7 +59,7 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 - Exactly 20 questions, IDs PANCE-0621–PANCE-0640, unique and sequential.
 - Four answer choices and one valid keyed answer per question.
-- Three individualized non-keyed distractor explanations per question; keyed answer placeholder retained in the canonical rationale map.
+- Exactly three individualized non-keyed distractor explanations per question; no keyed-answer placeholder or explanation is present in the distractor map.
 - All 20 questions have identifiable HTTPS references.
 - Answer-key distribution remains A5/B5/C5/D5.
 - Targeted source/claim checks completed; semantic duplicate adjudication is tracked separately.
