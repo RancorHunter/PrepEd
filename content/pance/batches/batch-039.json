@@ -24,16 +24,26 @@
     "clinicalPearl": "Basophilia with marked leukocytosis prompts BCR::ABL1 testing.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "CML diagnosis",
-        "url": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+        "organization": "National Cancer Institute",
+        "title": "Chronic Myeloid Leukemia Treatment (PDQ)",
+        "url": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq",
+        "publicationDate": "NCI PDQ online; revision date not displayed"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current NCI PDQ source; page revision date not displayed",
+      "claimAssessment": "CML diagnosis requires identification of BCR::ABL1, usually resulting from t(9;22), in the compatible clinical setting. NCI PDQ confirms the defining molecular abnormality."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "BCR::ABL1 testing by PCR/FISH/cytogenetics is confirmatory; JAK2 and PML::RARA identify different myeloid neoplasms."
+    }
   },
   {
     "id": "PANCE-0782",
@@ -60,16 +70,26 @@
     "clinicalPearl": "Treat CLL for active disease, not lymphocyte count alone.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "CLL observation",
-        "url": "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq"
+        "organization": "National Cancer Institute",
+        "title": "Chronic Lymphocytic Leukemia Treatment (PDQ)",
+        "url": "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq",
+        "publicationDate": "NCI PDQ online; revision date not displayed"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current NCI PDQ source; page revision date not displayed",
+      "claimAssessment": "Asymptomatic or minimally affected CLL is observed; immediate treatment has not shown an overall-survival advantage. Treatment begins with active disease or symptomatic progression."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Watchful waiting is appropriate when no active-disease criteria are present."
+    }
   },
   {
     "id": "PANCE-0783",
@@ -86,7 +106,7 @@
       "D": "Allopurinol alone"
     },
     "correctAnswer": "A",
-    "rationale": "Established high-risk TLS needs supportive care, hydration if appropriate, and rapid urate reduction with rasburicase.",
+    "rationale": "Established tumor lysis syndrome requires urgent management of electrolyte abnormalities, careful IV hydration when clinically appropriate, and rapid urate reduction. Rasburicase rapidly degrades existing uric acid and is used for high-risk or established TLS with hyperuricemia; check for G6PD deficiency because rasburicase can cause hemolysis and methemoglobinemia. Allopurinol prevents formation of new uric acid but does not rapidly remove existing urate.",
     "distractorRationales": {
       "A": "",
       "B": "Potassium worsens hyperkalemia.",
@@ -96,16 +116,32 @@
     "clinicalPearl": "TLS causes hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia, AKI.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Tumor lysis syndrome",
-        "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/tumor-lysis"
+        "organization": "National Cancer Institute",
+        "title": "Tumor Lysis Syndrome",
+        "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/tumor-lysis",
+        "publicationDate": "Current online topic; date not displayed"
+      },
+      {
+        "organization": "Howard et al.",
+        "title": "The Tumor Lysis Syndrome",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMra0904569",
+        "publicationDate": "2011-05-12"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "NCI online guidance plus foundational review; source date not displayed for NCI page",
+      "claimAssessment": "The hyperuricemia and AKI after lymphoma therapy are consistent with established TLS. Rasburicase is appropriate for rapid urate reduction when not contraindicated; hydration must be individualized to renal/cardiac status."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The key is appropriate, with a G6PD safety caveat added. The older NEJM review is retained as foundational, not represented as a current guideline."
+    }
   },
   {
     "id": "PANCE-0784",
@@ -132,16 +168,26 @@
     "clinicalPearl": "Spherocytes, negative DAT, and family history suggest hereditary spherocytosis.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Hereditary spherocytosis",
-        "url": "https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hereditary-spherocytosis"
+        "organization": "Merck Manual Professional Edition",
+        "title": "Hereditary Spherocytosis and Hereditary Elliptocytosis",
+        "url": "https://www.merckmanuals.com/professional/hematology/anemias-caused-by-hemolysis/hereditary-spherocytosis-and-hereditary-elliptocytosis?media=print",
+        "publicationDate": "2026-04"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Merck Manual professional topic reviewed and updated April 2026",
+      "claimAssessment": "Hereditary spherocytosis causes Coombs-negative hemolysis with spherocytes, reticulocytosis, jaundice, splenomegaly and pigment gallstones; a negative DAT helps distinguish it from warm autoimmune hemolysis."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The clinical pattern and negative DAT support hereditary spherocytosis; specialized EMA binding/ektacytometry or osmotic fragility testing may confirm."
+    }
   },
   {
     "id": "PANCE-0785",
@@ -158,7 +204,7 @@
       "D": "Compression fracture"
     },
     "correctAnswer": "B",
-    "rationale": "Inflammatory back pain beginning young and improving with activity supports axial spondyloarthritis.",
+    "rationale": "Inflammatory back pain beginning before age 40–45, prolonged morning stiffness, improvement with exercise, and worsening with rest are characteristic of axial spondyloarthritis. Diagnosis should be made or confirmed by a rheumatologist using the clinical presentation, laboratory and imaging findings, and exclusion of more likely alternatives; classification criteria alone are not diagnostic.",
     "distractorRationales": {
       "A": "Stenosis usually affects older adults with exertional claudication.",
       "B": "",
@@ -168,16 +214,32 @@
     "clinicalPearl": "Inflammatory back pain starts young and improves with movement.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Axial spondyloarthritis",
-        "url": "https://rheumatology.org/patients/spondyloarthritis"
+        "organization": "ASAS/EULAR",
+        "title": "ASAS-EULAR Recommendations for the Management of Axial Spondyloarthritis: 2022 Update",
+        "url": "https://ard.bmj.com/content/early/2022/10/21/ard-2022-223296",
+        "publicationDate": "2022-10-21"
+      },
+      {
+        "organization": "American College of Rheumatology",
+        "title": "Spondyloarthritis",
+        "url": "https://rheumatology.org/patients/spondyloarthritis",
+        "publicationDate": "Current patient information; date not displayed"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "ASAS/EULAR 2022 recommendations plus ACR patient resource",
+      "claimAssessment": "The symptom pattern is compatible with axial spondyloarthritis. ASAS/EULAR specifically cautions that diagnosis should be clinical and confirmed by a rheumatologist, not made solely from classification criteria."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Keyed diagnosis is the most likely condition; rationale now makes clear the vignette is suggestive, not sufficient for definitive diagnosis."
+    }
   },
   {
     "id": "PANCE-0786",
@@ -194,7 +256,7 @@
       "D": "Anti-centromere"
     },
     "correctAnswer": "C",
-    "rationale": "Proximal weakness and elevated CK suggest myopathy; antibodies, MRI, EMG characterize disease; biopsy may be needed.",
+    "rationale": "Progressive symmetric proximal weakness with elevated CK and preserved sensation suggests a primary myopathy. Evaluation includes muscle enzymes, myositis-specific/associated antibodies, and EMG and/or MRI to characterize muscle involvement and guide biopsy when needed; the exact sequence depends on clinical context and suspected subtype.",
     "distractorRationales": {
       "A": "Uric acid evaluates gout.",
       "B": "Nerve conduction alone evaluates peripheral nerves, not primary muscle inflammation.",
@@ -204,16 +266,26 @@
     "clinicalPearl": "Objective proximal weakness and elevated CK point toward myopathy.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Inflammatory myopathy evaluation",
-        "url": "https://rheumatology.org/patients/myositis"
+        "organization": "Merck Manual Professional Edition",
+        "title": "Idiopathic Inflammatory Myopathies",
+        "url": "https://www.merckmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/idiopathic-inflammatory-myopathies",
+        "publicationDate": "Current online topic; review date not displayed"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current Merck Manual professional topic; review date not displayed",
+      "claimAssessment": "Merck describes clinical assessment, CK and other muscle enzymes, myositis antibodies, EMG, MRI and sometimes biopsy as components of inflammatory myopathy evaluation."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The keyed combination is appropriate as a workup, but no single antibody panel or imaging test alone establishes all inflammatory myopathies."
+    }
   },
   {
     "id": "PANCE-0787",
@@ -240,16 +312,26 @@
     "clinicalPearl": "Endometriosis commonly causes dysmenorrhea, dyspareunia, infertility.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Endometriosis treatment",
-        "url": "https://www.acog.org/womens-health/faqs/endometriosis"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "title": "Endometriosis",
+        "url": "https://www.acog.org/womens-health/faqs/endometriosis",
+        "publicationDate": "Current patient information; date not displayed"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current ACOG patient guidance; date not displayed",
+      "claimAssessment": "ACOG describes NSAIDs for pain and hormonal therapies (combined hormonal contraception or progestins) as common medical treatments for endometriosis when pregnancy is not currently desired."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Empiric pain treatment with NSAIDs and hormonal suppression is reasonable for the classic symptom pattern in a patient not seeking pregnancy."
+    }
   },
   {
     "id": "PANCE-0788",
@@ -263,10 +345,10 @@
       "A": "Endometrial ablation",
       "B": "Hysterectomy",
       "C": "Oophorectomy",
-      "D": "Tranexamic acid or hormonal therapy with fertility-preserving planning"
+      "D": "Use tranexamic acid during menses for bleeding control and discuss fertility-preserving myomectomy"
     },
     "correctAnswer": "D",
-    "rationale": "Medical bleeding control and options such as myomectomy may preserve fertility.",
+    "rationale": "For heavy menstrual bleeding from fibroids in a patient who desires future pregnancy, tranexamic acid can reduce menstrual blood loss without suppressing ovulation, while iron deficiency/anemia is treated. Myomectomy is a fertility-preserving procedural option when symptoms, fibroid location, or anemia warrant intervention. Endometrial ablation and hysterectomy are inappropriate when future pregnancy is desired.",
     "distractorRationales": {
       "A": "Ablation compromises endometrium and is inappropriate if pregnancy desired.",
       "B": "Hysterectomy eliminates ability to carry pregnancy.",
@@ -276,16 +358,32 @@
     "clinicalPearl": "Clarify fertility goals; ablation and hysterectomy are not fertility-preserving.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Leiomyoma fertility preservation",
-        "url": "https://www.acog.org/womens-health/faqs/uterine-fibroids"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "title": "Uterine Fibroids",
+        "url": "https://www.acog.org/womens-health/faqs/uterine-fibroids",
+        "publicationDate": "Current patient information; date not displayed"
+      },
+      {
+        "organization": "American College of Obstetricians and Gynecologists",
+        "title": "Practice Bulletin No. 228: Management of Symptomatic Uterine Leiomyomas",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2021/06/management-of-symptomatic-uterine-leiomyomas",
+        "publicationDate": "2021-06"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "ACOG Practice Bulletin 228 (2021) and current patient information",
+      "claimAssessment": "ACOG supports medical management of symptomatic fibroids and myomectomy for patients desiring future pregnancy. Tranexamic acid is a nonhormonal option for heavy menstrual bleeding; endometrial ablation and hysterectomy are incompatible with future childbearing."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Narrowed the answer to tranexamic acid for immediate bleeding control with myomectomy planning, avoiding an ambiguous 'or' between distinct treatment choices."
+    }
   },
   {
     "id": "PANCE-0789",
@@ -302,7 +400,7 @@
       "D": "Antibiotics"
     },
     "correctAnswer": "B",
-    "rationale": "Postmenopausal bleeding requires evaluation; thickness greater than 4 mm warrants sampling or further assessment.",
+    "rationale": "ACOG's April 2026 update recommends both transvaginal ultrasonography and endometrial tissue sampling as part of the initial evaluation for most patients with postmenopausal bleeding. TVUS without biopsy may be used in select patients with a single episode, a fully visualized endometrium ≤4 mm, no major risk factors, and reliable prompt follow-up. An 8-mm endometrium is above that threshold and requires endometrial sampling.",
     "distractorRationales": {
       "A": "Bleeding after menopause is not physiologic.",
       "B": "",
@@ -312,16 +410,26 @@
     "clinicalPearl": "Any postmenopausal bleeding warrants evaluation.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Postmenopausal bleeding",
-        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/the-role-of-transvaginal-ultrasonography-in-evaluating-the-endometrium-of-women-with-postmenopausal-bleeding"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "title": "Role of Transvaginal Ultrasonography in Evaluating the Endometrium of Individuals With Postmenopausal Bleeding",
+        "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2026/04/role-of-transvaginal-ultrasonography-in-evaluating-the-endometrium-of-individuals-with-postmenopausal-bleeding",
+        "publicationDate": "2026-04-16"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Updated ACOG clinical consensus published 2026-04-16; supersedes reliance on 2018 Committee Opinion alone",
+      "claimAssessment": "The 2026 ACOG update recommends combined TVUS and sampling for most patients; TVUS-only triage is reserved for selected low-risk patients with a single episode and endometrium ≤4 mm. An 8-mm endometrium warrants sampling."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The answer remains endometrial sampling; the rationale was updated to current 2026 ACOG guidance rather than relying solely on the older >4-mm threshold."
+    }
   },
   {
     "id": "PANCE-0790",
@@ -330,7 +438,7 @@
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "Recurrent vertigo 1–3 hours with fluctuating unilateral hearing loss, tinnitus, aural fullness. Diagnosis?",
+    "stem": "Recurrent spontaneous vertigo lasting 1–3 hours with fluctuating unilateral aural fullness and tinnitus; audiometry documents fluctuating low-frequency sensorineural hearing loss. Diagnosis?",
     "options": {
       "A": "BPPV",
       "B": "Vestibular neuritis",
@@ -338,7 +446,7 @@
       "D": "Vestibular schwannoma"
     },
     "correctAnswer": "C",
-    "rationale": "Ménière causes episodic vertigo with fluctuating hearing loss, tinnitus, fullness.",
+    "rationale": "Definite Ménière disease requires at least two spontaneous vertigo attacks lasting 20 minutes to 12 hours, audiometrically documented low- to midfrequency sensorineural hearing loss in the affected ear, and fluctuating aural symptoms (hearing loss, tinnitus, or fullness), with other causes excluded.",
     "distractorRationales": {
       "A": "BPPV causes brief positional episodes without hearing loss.",
       "B": "Neuritis causes sustained vertigo without cochlear symptoms.",
@@ -348,16 +456,26 @@
     "clinicalPearl": "Episodic vertigo plus fluctuating hearing loss, tinnitus, fullness is classic Ménière.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Ménière disease",
-        "url": "https://www.nidcd.nih.gov/health/menieres-disease"
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "title": "Clinical Practice Guideline: Ménière's Disease",
+        "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599820909438",
+        "publicationDate": "2020-04"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "AAO-HNSF 2020 clinical practice guideline",
+      "claimAssessment": "The 2020 guideline defines definite Ménière disease by at least two spontaneous vertigo episodes lasting 20 minutes–12 hours, documented low-/midfrequency SNHL, fluctuating aural symptoms, and exclusion of other causes."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Added audiometrically documented hearing loss to the stem so the question meets definite rather than merely probable criteria."
+    }
   },
   {
     "id": "PANCE-0791",
@@ -374,7 +492,7 @@
       "D": "Otitis media"
     },
     "correctAnswer": "A",
-    "rationale": "Vestibular neuritis causes acute continuous vertigo lasting days without cochlear symptoms.",
+    "rationale": "Vestibular neuritis causes an acute vestibular syndrome with continuous vertigo lasting days, typically without hearing loss or tinnitus. A peripheral-pattern bedside vestibular examination by a trained clinician supports the diagnosis, but posterior-circulation stroke must be considered and excluded when clinically indicated.",
     "distractorRationales": {
       "A": "",
       "B": "Ménière causes recurrent attacks with fluctuating auditory symptoms.",
@@ -384,16 +502,26 @@
     "clinicalPearl": "Continuous vertigo without hearing loss suggests neuritis; assess for stroke.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Vestibular neuritis",
-        "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/vestibular-neuronitis"
+        "organization": "Merck Manual Professional Edition",
+        "title": "Vestibular Neuronitis",
+        "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/vestibular-neuronitis",
+        "publicationDate": "Current online topic; review date not displayed"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current Merck Manual professional topic; review date not displayed",
+      "claimAssessment": "Continuous vertigo lasting >24 hours without cochlear symptoms is compatible with vestibular neuritis. Acute vestibular syndrome requires assessment for central causes; history alone is not enough to exclude stroke."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The keyed diagnosis is supported, with a safety note that central causes must be evaluated."
+    }
   },
   {
     "id": "PANCE-0792",
@@ -420,16 +548,26 @@
     "clinicalPearl": "Drooling, neck stiffness, muffled voice, and stridor require airway-first management.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Retropharyngeal abscess airway",
-        "url": "https://www.chop.edu/clinical-pathway/retropharyngeal-abscess-clinical-pathway"
+        "organization": "Children's Hospital of Philadelphia",
+        "title": "Retropharyngeal Abscess Clinical Pathway",
+        "url": "https://www.chop.edu/clinical-pathway/retropharyngeal-abscess-clinical-pathway",
+        "publicationDate": "Current clinical pathway; date not displayed"
       }
     ],
     "pediatric": true,
     "surgical": true,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current pediatric institutional pathway; date not displayed",
+      "claimAssessment": "Drooling, muffled voice, neck stiffness and stridor in a child with suspected deep neck infection signal potential airway compromise. Airway stabilization by experienced clinicians and urgent ENT/anesthesia involvement take priority over imaging or sampling."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The priority is expert airway support and urgent specialist involvement; avoid agitation and do not delay for imaging."
+    }
   },
   {
     "id": "PANCE-0793",
@@ -456,16 +594,26 @@
     "clinicalPearl": "Persistent hoarseness in tobacco-exposed adults warrants visualization.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Laryngeal carcinoma",
-        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/hoarseness-dysphonia/"
+        "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+        "title": "Clinical Practice Guideline: Hoarseness (Dysphonia) Update",
+        "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/10.1177/0194599817751030",
+        "publicationDate": "2018-03"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "AAO-HNSF 2018 guideline; tobacco exposure triggers expedited laryngeal evaluation",
+      "claimAssessment": "The guideline recommends expedited laryngoscopy for dysphonia with tobacco history or other serious-cause risk factors, and laryngoscopy when dysphonia persists without improvement for four weeks."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Seven weeks of progressive hoarseness with heavy tobacco exposure and referred otalgia warrants prompt laryngoscopy rather than empiric reflux therapy or observation."
+    }
   },
   {
     "id": "PANCE-0794",
@@ -492,16 +640,26 @@
     "clinicalPearl": "Rosacea features centrofacial erythema and papules without comedones; avoid facial steroids.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Rosacea treatment",
-        "url": "https://www.aad.org/public/diseases/rosacea/treatment"
+        "organization": "American Academy of Dermatology",
+        "title": "Rosacea: Diagnosis and Treatment",
+        "url": "https://www.aad.org/public/diseases/rosacea/treatment/diagnosis-treat",
+        "publicationDate": "Current online treatment page; date not displayed"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current AAD treatment information; date not displayed",
+      "claimAssessment": "AAD identifies topical azelaic acid as an FDA-approved treatment for acne-like rosacea lesions; topical metronidazole is also an established first-line topical option. The phenotype is papulopustular rosacea."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Topical anti-inflammatory therapy is appropriate; avoid topical corticosteroids that can worsen rosacea."
+    }
   },
   {
     "id": "PANCE-0795",
@@ -528,16 +686,26 @@
     "clinicalPearl": "Stage 1 means intact skin with nonblanchable erythema; do not massage.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Pressure injury stage 1",
-        "url": "https://npiap.com/page/PressureInjuryStages"
+        "organization": "VA/DoD",
+        "title": "Clinical Practice Guideline for the Prevention and Management of Pressure Injuries",
+        "url": "https://www.healthquality.va.gov/HEALTHQUALITY/guidelines/WRC/PIP/PIP-CPG_2026-Guideline_Final_20260904_Updated.pdf",
+        "publicationDate": "2026-09-04"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "2026 VA/DoD final guideline reproduces current NPIAP staging definitions",
+      "claimAssessment": "Stage 1 pressure injury is intact skin with localized nonblanchable erythema; purple or maroon discoloration suggests deep-tissue pressure injury instead."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The findings meet Stage 1 definition. Warmth and tenderness may accompany the pressure injury but are not required for staging."
+    }
   },
   {
     "id": "PANCE-0796",
@@ -564,16 +732,26 @@
     "clinicalPearl": "Refer promptly for assessment and early intervention; do not delay supports.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Autism spectrum recognition",
-        "url": "https://www.cdc.gov/autism/hcp/diagnosis/index.html"
+        "organization": "Centers for Disease Control and Prevention",
+        "title": "Clinical Testing and Diagnosis for Autism Spectrum Disorder",
+        "url": "https://www.cdc.gov/autism/hcp/diagnosis/index.html",
+        "publicationDate": "Current online clinical diagnostic information; date not displayed"
       }
     ],
     "pediatric": true,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "Current CDC DSM-5 diagnostic criteria summary; page date not displayed",
+      "claimAssessment": "ASD requires persistent deficits in all three social communication/interaction domains plus at least two of four restricted/repetitive behavior categories, with symptoms present in the early developmental period."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The combination of poor reciprocal social interaction/joint attention, language delay, repetitive play and distress with change supports ASD; formal evaluation is required."
+    }
   },
   {
     "id": "PANCE-0797",
@@ -590,7 +768,7 @@
       "D": "DSM symptoms and impairment in multiple settings using parent/school data"
     },
     "correctAnswer": "D",
-    "rationale": "ADHD requires symptoms, impairment in more than one setting, multiple informants, and assessment of alternatives.",
+    "rationale": "ADHD diagnosis requires DSM-5 symptoms persisting for at least 6 months, onset before age 12, clinically significant impairment in more than one major setting, and information from multiple informants (typically parents/guardians and teachers). Evaluate alternative causes and screen for common comorbidities; routine neuroimaging or continuous-performance testing is not required.",
     "distractorRationales": {
       "A": "One informant cannot establish cross-setting impairment.",
       "B": "Routine neuroimaging is not indicated.",
@@ -600,16 +778,26 @@
     "clinicalPearl": "ADHD requires impairment in at least two settings; assess learning, sleep, mood.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "ADHD diagnosis",
-        "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/38574/Clinical-Practice-Guideline-for-the-Diagnosis"
+        "organization": "American Academy of Pediatrics",
+        "title": "Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of ADHD in Children and Adolescents",
+        "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/81590/Clinical-Practice-Guideline-for-the-Diagnosis",
+        "publicationDate": "2019-10"
       }
     ],
     "pediatric": true,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "AAP 2019 guideline; current guideline located in this review",
+      "claimAssessment": "AAP KAS 2 requires DSM-5 criteria, symptoms and impairment in more than one setting, information primarily from parents/guardians and teachers, and exclusion of alternative causes."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The key is correct. Added duration/onset criteria and clarified that neuropsychological testing is not routinely required."
+    }
   },
   {
     "id": "PANCE-0798",
@@ -636,16 +824,26 @@
     "clinicalPearl": "Use ultrasound in young infants with risk factors or abnormal exam.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "DDH infant evaluation",
-        "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52642/Evaluation-and-Referral-for-Developmental"
+        "organization": "American Academy of Pediatrics",
+        "title": "Evaluation and Referral for Developmental Dysplasia of the Hip in Infants",
+        "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52642/Evaluation-and-Referral-for-Developmental",
+        "publicationDate": "2016-12"
       }
     ],
     "pediatric": true,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "AAP 2016 clinical report; no newer replacement identified in this pass",
+      "claimAssessment": "Breech presentation is a risk factor for DDH. In infants younger than 4–6 months, ultrasound is preferred over radiography because the femoral head is not yet sufficiently ossified; limited abduction warrants evaluation and referral."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Hip ultrasound and orthopedic referral are appropriate despite negative Barlow/Ortolani maneuvers."
+    }
   },
   {
     "id": "PANCE-0799",
@@ -672,16 +870,26 @@
     "clinicalPearl": "Know minor-consent statutes and explain confidentiality limits.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Minor consent—STI services",
-        "url": "https://publications.aap.org/pediatrics/article/153/5/e2024066326/197268/Confidentiality-in-the-Care-of-Adolescents"
+        "organization": "American Academy of Pediatrics",
+        "title": "Confidentiality in the Care of Adolescents: Technical Report",
+        "url": "https://publications.aap.org/pediatrics/article/doi/10.1542/peds.2024-066327/197125/Confidentiality-in-the-Care-of-Adolescents",
+        "publicationDate": "2024-05"
       }
     ],
     "pediatric": true,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "AAP 2024 technical report",
+      "claimAssessment": "AAP describes broad state-law permission for minors to consent to STI services, but state laws vary regarding age, parental notification, and exceptions. Clinicians should explain confidentiality limits and follow applicable state law."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The response should provide confidential care where state law permits, explain exceptions, and avoid promising absolute confidentiality."
+    }
   },
   {
     "id": "PANCE-0800",
@@ -698,7 +906,7 @@
       "D": "Elevate leg and diurese"
     },
     "correctAnswer": "C",
-    "rationale": "Acute limb ischemia requires immediate heparin unless contraindicated and urgent vascular assessment for revascularization.",
+    "rationale": "Acute limb ischemia is a vascular emergency. In the absence of contraindications, administer systemic IV unfractionated heparin immediately on diagnosis to limit thrombus propagation, and obtain urgent vascular consultation for revascularization planning. Assess limb viability and do not delay definitive vascular management.",
     "distractorRationales": {
       "A": "Compression delays limb-saving treatment.",
       "B": "Outpatient antiplatelet monotherapy is inadequate.",
@@ -708,15 +916,25 @@
     "clinicalPearl": "The six Ps suggest acute limb ischemia; anticoagulate and consult vascular surgery emergently.",
     "references": [
       {
-        "organization": "Authoritative clinical organization",
-        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-        "title": "Acute limb ischemia",
-        "url": "https://www.ejves.com/article/S1078-5884(19)30390-0/fulltext"
+        "organization": "ACC/AHA and collaborating vascular societies",
+        "title": "2024 Guideline for the Management of Lower Extremity Peripheral Artery Disease",
+        "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001251",
+        "publicationDate": "2024-05-14"
       }
     ],
     "pediatric": false,
     "surgical": true,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2026-12-31",
+      "status": "2024 multisociety ACC/AHA PAD guideline",
+      "claimAssessment": "The guideline recommends systemic unfractionated heparin at diagnosis of acute limb ischemia unless contraindicated; all patients should be evaluated for revascularization."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim-level check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "The keyed immediate heparin and urgent vascular consultation are correct; added explicit 'unless contraindicated' and revascularization planning."
+    }
   }
 ]
