@@ -93,3 +93,11 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - The modified batches were re-fetched and structurally checked. PANCE-1103 distractor alignment and PANCE-1140 answer-key alignment were checked and corrected.
 - **The PANCE bank is not release-ready.** Full source-currentness and claim-level evidence verification across all 1,200 questions remains outstanding. The baseline audit flagged 500 references without verified publication/currentness metadata across 408 unique URLs and 124 references dated before 2020 or marked update-in-progress; those figures need regeneration after the latest edits.
 - Independent clinician review has not been performed and requires a qualified human clinician. No release approval is granted.
+
+
+## Source-currentness and claim-level evidence audit — 2026-12-31
+
+- Regenerated reference inventory from all 59 current batch files: 1,200 questions, 1,251 reference records, 986 unique URLs, zero missing URLs.
+- 466 reference records across 387 unique URLs still lack verified publication/currentness metadata; 134 records across 108 unique URLs predate 2020 and need individual adjudication.
+- Targeted question-level verification and source corrections are documented in `content/pance/reports/source-claim-verification-progress-2026-12-31.md`; the audit remains **partial**, not complete.
+- Do not treat the question bank as source-current or release-ready until every remaining reference and clinical claim has been checked.
