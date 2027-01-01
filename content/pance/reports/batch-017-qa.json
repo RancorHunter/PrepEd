@@ -14,7 +14,7 @@
     "structurallyValid": 20,
     "evidenceVerified": 20,
     "pendingEvidenceVerification": 0,
-    "distractorExplanationsSpecific": 61,
+    "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
     "pediatric": 3,
@@ -28,8 +28,8 @@
     "requiredFieldsPresent": true,
     "fourOptionsAtoD": true,
     "answerKeysValid": true,
-    "distractorKeysMatchWrongOptions": false,
-    "all60DistractorExplanationsSpecific": false,
+    "distractorKeysMatchWrongOptions": true,
+    "all60DistractorExplanationsSpecific": true,
     "all20HaveReferences": true
   },
   "evidenceChecks": {
@@ -275,7 +275,8 @@
     "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed.",
     "All 20 QA item/domain/task/topic/source mappings were regenerated from the actual batch JSON; stale mappings for pancreatitis fluid resuscitation, ectopic pregnancy, cellulitis, cholecystitis, informed consent, and testicular torsion were corrected.",
     "Cross-batch duplicate screen must be rerun for revised content IDs; no pass is claimed for that separate check.",
-    "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed."
+    "clinicalReviewStatus remains not_independently_reviewed; no independent clinician review is claimed.",
+    "Removed one stale distractor-rationale entry attached to the correct answer in PANCE-0355; all 20 questions now have exactly three rationales for their incorrect options (60/60 total)."
   ],
   "referenceCurrencyUpdates": [
     {
