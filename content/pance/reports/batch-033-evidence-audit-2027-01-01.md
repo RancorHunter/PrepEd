@@ -24,10 +24,10 @@ This is an AI-assisted evidence audit, not independent clinician review.
 | 0668 | **ACOG Practice Bulletin 217 (2020):** PPROM at 30 weeks without infection, abruption, labor, or fetal compromise supports inpatient expectant management with latency antibiotics, antenatal corticosteroids, and close monitoring. Magnesium sulfate is considered if delivery is imminent before 32 weeks. |
 | 0669 | **Merck Manual Professional postpartum endometritis reference:** postpartum fever, uterine fundal tenderness, and foul lochia, especially after cesarean delivery, support endometritis. |
 | 0670 | **Merck Manual Professional pyloric stenosis reference:** repeated gastric hydrochloric acid loss causes hypochloremic metabolic alkalosis, often with hypokalemia and volume depletion. |
-| 0671 | **ACR 2019 JIA-associated uveitis guideline:** ANA-positive children with JIA are at risk for chronic anterior uveitis that may be asymptomatic and requires scheduled ophthalmologic screening. The guideline is from 2019; no replacement identified in this pass. |
+| 0671 | **ACR 2026 JIA guideline summary:** for children and adolescents with JIA at high risk of chronic anterior uveitis, the current recommendation is ophthalmic screening every three months. The 2019 ACR/Arthritis Foundation uveitis guideline remains useful background; risk assessment is based on JIA subtype and clinical factors, not ANA positivity alone. |
 | 0672 | **AAO 2025 IIH diagnostic review and NINDS resource:** papilledema and compatible symptoms require exclusion of structural lesions and cerebral venous sinus thrombosis, followed by lumbar puncture when safe. The stem now documents opening pressure 31 cm H2O in lateral decubitus position and normal CSF, supporting IIH. |
 | 0673 | **ESC/ERS 2022 pulmonary hypertension guideline:** right-heart catheterization is required to confirm pulmonary hypertension and define hemodynamics; echocardiography estimates probability but does not establish the diagnosis. |
-| 0674 | **AGA 2021 diverticulitis clinical practice update:** selected immunocompetent patients with mild uncomplicated diverticulitis can receive outpatient supportive care without automatic antibiotics; antibiotics are selective based on risk and clinical features. |
+| 0674 | **ACG 2026 and ASCRS 2026 diverticulitis guidance:** selected immunocompetent, hemodynamically stable, nonfrail outpatients without systemic inflammatory response who tolerate oral intake and can follow up reliably may be managed without routine antibiotics; use antibiotics for higher-risk features or complications. AGA 2021 advice remains supporting background. |
 | 0675 | **NCBI Bookshelf renal tubular acidosis reference:** persistent urine pH above 5.5 during systemic acidosis, hypokalemia, and calcium-phosphate stones support distal RTA. The online reference did not expose a specific revision date. |
 | 0676 | **Vanderbilt 2025 SJS/TEN management guideline and MSD Manual:** immediately stop the suspected culprit drug and arrange urgent hospital-level supportive care, with burn/ICU consultation when indicated. |
 | 0677 | **CDC epiglottitis resource:** keep the child calm and arrange controlled airway management with experienced personnel; avoid tongue-depressor examination or unprotected transport for imaging. |
@@ -37,7 +37,7 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 ## Corrections and source improvements
 
-- Updated the IIH diagnostic support with the **AAO 2025** diagnostic review and documented lumbar-puncture opening pressure/normal CSF in PANCE-0672.
+- Updated the IIH diagnostic support with the **AAO 2025** diagnostic review and documented lumbar-puncture opening pressure/normal CSF in PANCE-0672. Updated **PANCE-0671** to the 2026 ACR JIA guideline summary and **PANCE-0674** to the 2026 ACG/ASCRS diverticulitis guidance; clarified the eligibility criteria for outpatient care without antibiotics.
 - Updated PANCE-0680 with **ESVS 2025** guidance and clarified that lactate is not a stand-alone diagnostic or exclusion test.
 - Updated SJS/TEN to a **2025 Vanderbilt management guideline** plus current MSD guidance.
 - Standardized the PANCE-0666 distractor map to the three non-keyed explanations used in the rest of this batch.
@@ -54,8 +54,16 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 - Exactly 20 questions, IDs PANCE-0661–PANCE-0680, unique and sequential.
 - Four answer choices and one valid keyed answer per question.
-- Three individualized non-keyed distractor explanations per question.
+- Exactly three individualized, nonempty non-keyed distractor explanations per question.
 - All 20 questions have identifiable HTTPS references.
 - Answer-key distribution remains A5/B5/C5/D5.
 - Structural and targeted source/claim checks completed; semantic duplicate adjudication is tracked separately.
 - No independent clinician review is claimed.
+
+
+## Final reconciliation — 2027-01-01
+
+- **PANCE-0671:** added the 2026 ACR JIA guideline summary. It recommends ophthalmic screening every three months for children and adolescents with JIA at high risk of chronic anterior uveitis. ANA positivity is a risk clue, not a standalone screening-frequency determinant.
+- **PANCE-0674:** updated to 2026 ACG and ASCRS diverticulitis guidance. The stem now explicitly states immunocompetence, hemodynamic stability, no systemic inflammatory response, nonfrailty, oral tolerance, and reliable follow-up, supporting selective outpatient management without routine antibiotics.
+- Normalized every distractor map to exactly three nonempty explanations mapped only to non-keyed options. Set all 20 authoring statuses to `evidence_based_verified`; independent clinician review remains outstanding.
+- Final validation: 20 unique sequential IDs, four options and valid key per question, three non-keyed distractors, A5/B5/C5/D5, and rationale/pearl/HTTPS references present for all 20.
