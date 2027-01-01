@@ -707,3 +707,16 @@ These counts do not establish that every dated source is current. All undated an
 - Currentness caveats remain explicit for older guidance, including the 2017 AAO-HNSF cerumen guideline and 2008 Endocrine Society Cushing diagnostic guideline. Independent clinician review has not been performed.
 
 **Status remains partial.** Full source-by-source adjudication of every reference and claim across all 1,200 questions, complete bank-wide semantic duplicate review, and independent clinician review remain outstanding.
+
+
+## Batch 019 — PANCE-0381–PANCE-0400 continuation audit (2027-01-01)
+
+- Screened all 20 questions against the 380 prior questions in the inventory using lexical similarity triage followed by manual tested-decision review.
+- Replaced PANCE-0398 because it repeated the annual comprehensive diabetic foot-examination decision in PANCE-0253. The replacement tests observation and reassessment for isolated Tanner B2 development at ages 7–8, based on the 2026 Endocrine Society central precocious puberty guideline.
+- Replaced PANCE-0400 because signed-note correction/addendum was already tested in PANCE-0340 and PANCE-0379. The replacement tests the HIPAA right-of-access response deadline: 30 calendar days, with one additional 30-day extension only after written notice within the initial period.
+- Removed redundant option-letter prefixes from distractor rationales throughout Batch 019; keyed options and the balanced A5/B5/C5/D5 distribution remain unchanged.
+- Verified the 2025 ACS guideline supports an inpatient invasive strategy for intermediate/high-risk NSTE-ACS candidates; ACOG's 2026 update supports combined TVUS and endometrial sampling for most patients with postmenopausal bleeding; ACG's July 2026 guideline supports selective rather than routine antibiotics for low-risk uncomplicated diverticulitis; and the AAP 2022 hyperbilirubinemia guideline retains age-, gestational-age-, and risk-specific phototherapy thresholds.
+- Exam 2 cumulative pediatric overlay after this batch is 17/300 (5.67%); surgical overlay remains 12/300 (4.00%).
+- Batch QA records 20 questions, 20 evidence-verified items, 60 distractor rationales, unique sequential IDs, four options per item, and answer distribution A5/B5/C5/D5. Clinical review remains not independently performed.
+
+**Outstanding:** continue the bank-wide semantic duplicate review and source-by-source adjudication. The inventory still records 520/1,200 question-level targeted audits; this batch review does not change that historical count unless all prior batch records are reconciled. Independent clinician review remains outstanding.
