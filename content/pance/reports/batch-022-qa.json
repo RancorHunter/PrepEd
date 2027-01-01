@@ -31,7 +31,7 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author review against cited professional guidance; not independently clinician-reviewed.",
+  "evidenceReview": "Complete targeted source-currentness, keyed-answer, rationale, clinical-pearl, and all 60 distractor checks for 20/20 questions. Corrected PANCE-0453 TSH reassessment interval to 4–6 weeks, refreshed PANCE-0450 to WHO 2025 PPH guidance, and clarified AAP 29–60-day urine-testing sequence. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Compared by topic and clinical decision against known topics in Batches 015–021; no direct duplicate identified. No full-bank automated semantic scan.",
   "correctiveAudit": {
@@ -48,5 +48,52 @@
       "id": "PANCE-0456",
       "note": "Updated acute pericarditis treatment to the 2025 ESC myocarditis/pericarditis guideline."
     }
+  ],
+  "sourceAuditStatus": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
+  "evidenceChecks": {
+    "questionContentAndAnswerRationaleReviewedForAll20": true,
+    "all60DistractorExplanationsReviewed": true,
+    "officialSourceAndExactClaimChecksCompletedFor": [
+      "PANCE-0441",
+      "PANCE-0442",
+      "PANCE-0443",
+      "PANCE-0444",
+      "PANCE-0445",
+      "PANCE-0446",
+      "PANCE-0447",
+      "PANCE-0448",
+      "PANCE-0449",
+      "PANCE-0450",
+      "PANCE-0451",
+      "PANCE-0452",
+      "PANCE-0453",
+      "PANCE-0454",
+      "PANCE-0455",
+      "PANCE-0456",
+      "PANCE-0457",
+      "PANCE-0458",
+      "PANCE-0459",
+      "PANCE-0460"
+    ],
+    "remainingSourceChecks": [],
+    "corrections": [
+      "PANCE-0447: clarified AAP 29–60-day algorithm: urinalysis with urine culture when indicated, blood culture, and inflammatory markers.",
+      "PANCE-0450: replaced superseded 2023 WHO PPH source with the 2025 consolidated guideline and expanded the rationale/pearl to reflect the first-response bundle including TXA and IV fluids.",
+      "PANCE-0453: corrected TSH reassessment from 6–8 weeks to 4–6 weeks, matching the ATA recommendation."
+    ]
+  },
+  "sourceCurrentnessQualifications": [
+    "PANCE-0443: BSH hereditary spherocytosis guideline is from 2011; the EMA-binding claim remains supported, but a newer BSH replacement was not identified in this pass.",
+    "PANCE-0444: ACOG Committee Opinion 797 (2020) remains the posted US recommendation for universal GBS screening at 36 0/7–37 6/7 weeks.",
+    "PANCE-0445: 2020 ACC/AHA valvular guideline cited; no newer US valvular guideline replacing its IE blood-culture recommendation identified in this pass.",
+    "PANCE-0447: AAP 2021 febrile-infant guideline applies to well-appearing, term infants 8–60 days meeting inclusion criteria; exclusions and clinical judgment remain essential.",
+    "PANCE-0453: ATA 2014 guideline remains the cited source; its explicit interval is 4–6 weeks, not 6–8 weeks.",
+    "PANCE-0457: Baveno VII (2022) remains a key consensus source; AASLD portal-hypertension guidance also supports early vasoactive therapy and antibiotic prophylaxis."
+  ],
+  "corrections": [
+    "Completed item-level evidence/currentness verification for all 20 questions and 60 distractors.",
+    "Corrected PANCE-0453 to the ATA 4–6-week TSH reassessment interval.",
+    "Updated PANCE-0450 to WHO 2025 consolidated PPH guidance and expanded first-response bundle details.",
+    "Clarified PANCE-0447 AAP urine culture indication."
   ]
 }
