@@ -107,3 +107,5 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - Continued source audit: Batch 002 (PANCE-0051–0070) inspected; 14 official source/claim checks completed; updated PANCE-0055 to ADA 2027 Standards. Six items still need source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-002-qa.json`.
 
 - Continued source audit: Batch 003 (PANCE-0071–0090) inspected; 15 official source/claim checks completed; updated HCM reaffirmation metadata and added newer acute-cholecystitis sources. Five items remain pending source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-003-qa.json`.
+
+- Continued source audit: Batch 004 (PANCE-0091–0110) inspected; 15 official source/claim checks completed; clarified 2026 NICE review status and added KDIGO 2024 chapter-updated GN source. Five items remain pending source-specific adjudication. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-004-qa.json`.
