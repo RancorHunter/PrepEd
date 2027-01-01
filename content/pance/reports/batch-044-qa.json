@@ -23,10 +23,11 @@
     "sequentialIds": true,
     "sourceCurrentnessVerified": true,
     "claimLevelVerification": true,
-    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified"
+    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified",
+    "distractorRationalesExactlyThreeNonkeyed": true
   },
   "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
-  "authoringStatus": "audited",
+  "authoringStatus": "evidence_based_verified",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
     "PANCE-0834",
@@ -123,7 +124,7 @@
       "note": "Removed the archived IDSA 2004 bacterial meningitis guideline and replaced it with WHO 2025. Stem now specifies local cephalosporin-resistant pneumococcal prevalence, matching WHO's conditional addition of vancomycin; age over 60 supports ampicillin for Listeria."
     }
   ],
-  "sourceCurrency": "targeted claim-level checks completed for listed questions only; whole-batch source-currentness audit remains incomplete",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20 questions; 2026 ASCRS diverticular abscess guidance and 2025 ILAE seizure classification incorporated.",
   "sourceCurrentnessAndClaimVerification": {
     "completed": true,
     "questionsAudited": 20,
@@ -152,6 +153,28 @@
     "0896 verified WHO 2025 empiric meningitis regimen with Listeria and resistant pneumococcus additions",
     "0897 added current CDC diagnostic and LTBI treatment references",
     "0899 added IDSA 2017 reduced-osmolarity ORS recommendation",
-    "0900 updated CDC MIS-C clinical overview through Dec 2025"
-  ]
+    "0900 updated CDC MIS-C clinical overview through Dec 2025",
+    "0886 updated to 2026 ASCRS diverticulitis guideline; drainage consideration threshold revised from >3 cm (2020) to >4 cm or clinical deterioration (2026)",
+    "0890 updated to 2025 ILAE seizure classification; replaced outdated focal impaired-awareness terminology with focal seizure with impaired consciousness and clarified impaired responsiveness",
+    "0893 added 2024 ESMO melanoma guideline published 2025 supporting complete full-thickness narrow-margin biopsy",
+    "0883 checked against ATA official guideline index; 2015 adult thyroid-nodule guideline remains published final guidance, distinct from 2025 DTC guideline",
+    "removed blank keyed-answer placeholders from all 20 distractor maps; exactly three nonempty non-keyed explanations remain per question"
+  ],
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "sequentialIds": true,
+    "fourOptionsPerQuestion": true,
+    "validAnswerKeys": true,
+    "threeNonemptyNonkeyedDistractorRationalesPerQuestion": true,
+    "rationalesPearlsReferencesPresent": true,
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
