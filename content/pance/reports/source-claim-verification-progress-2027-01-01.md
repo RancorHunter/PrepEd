@@ -137,3 +137,17 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Added `batch-026-evidence-audit-2027-01-01.md` and reconciled `batch-026-qa.json`.
 - The machine-readable full-bank inventory has not been regenerated after Batches 020–026. Do not infer an authoritative full-bank audited-question total from the earlier 891 count or provisional arithmetic.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
+
+
+## Continued evidence verification — Batch 027
+
+- **Batch 027 (PANCE-0541–PANCE-0560):** rechecked all 20 keyed answers, rationales, clinical pearls, references, source currency, blueprint mappings, and all 60 distractor explanations.
+- Added the AAFP 2023 acute otitis externa evidence review and documented that the AAO-HNSF 2014 guideline remains published and was reaffirmed by AAFP in 2019.
+- Corrected the EULAR gout diagnostic recommendation bibliographic year to its 2019 publication of the 2018 update; crystal identification remains the diagnostic gold standard.
+- Replaced the CKD management guideline citations on renal autoregulation and aldosterone physiology with topic-matched NCBI StatPearls physiology references (updated 2023); retained KDIGO potassium physiology material as supplementary support.
+- Specified an adolescent in PANCE-0558 to match the ACOG adolescent torsion guidance and clarified that preserved Doppler arterial flow does not exclude torsion.
+- Corrected PANCE-0559's HIPAA nuance: HIPAA permits public-health disclosures but does not itself mandate them; applicable state or other law may require disease reporting.
+- PANCE-0557 retains the published USPSTF 2018 final recommendation, explicitly marked as under update; no superseding final recommendation was found.
+- Structural review: 20 sequential unique IDs, four options per item, one valid keyed answer, three nonempty distractor rationales mapped only to incorrect options, and balanced key distribution A5/B5/C5/D5. Independent clinician review remains outstanding.
+- Added `batch-027-evidence-audit-2027-01-01.md` and reconciled `batch-027-qa.json`. The full-bank inventory has not been regenerated after recent batches; no aggregate completion count is claimed.
+- Full-bank semantic duplicate adjudication and independent clinician review remain outstanding.
