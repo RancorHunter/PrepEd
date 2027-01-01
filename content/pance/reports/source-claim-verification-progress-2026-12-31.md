@@ -645,3 +645,27 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 720 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 058 — PANCE-1161–PANCE-1180 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Updated PANCE-1175 to ASGE 2021/WSES 2020 acute cholangitis guidance; PANCE-1173/1176 to ACG 2025 ulcerative colitis guidance; PANCE-1169 to CDC/NIOSH 2026; PANCE-1172 to NIH 2026; and PANCE-1174/1179 to Merck 2025.
+- Three older-source qualifications remain open: PANCE-1167 (AUA stone guideline 2014/amended 2019), PANCE-1171 (ATS/JRS LAM guideline 2016), and PANCE-1177 (ACOG CO 713 reaffirmed 2020).
+- Batch evidence report: `content/pance/reports/batch-058-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-058-qa.json`.
+
+### Regenerated inventory through Batch 058
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1024 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 252 |
+| Pre-2020 reference records | 231 |
+| Unique pre-2020 URLs | 167 |
+| Questions with recorded targeted source/claim review | 500 |
+| Questions still without a recorded targeted source/claim review | 700 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
