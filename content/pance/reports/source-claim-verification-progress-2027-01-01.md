@@ -81,3 +81,12 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 6. Independent clinician review remains unperformed and is not represented as complete.
 
 **Status: partial.** No release approval, deployment, or independent clinician review is claimed.
+
+
+## Continued evidence verification — Batches 020–022
+
+- **Batch 020 (PANCE-0401–PANCE-0420):** completed targeted answer, rationale, clinical-pearl, all 60 distractor, source-currentness, and claim-level checks. Corrected PANCE-0406 and PANCE-0413 references/content; verified the US Andexxa withdrawal implications for PANCE-0401.
+- **Batch 021 (PANCE-0421–PANCE-0440):** completed targeted checks for all 20 questions and 60 distractors; replaced 12 repeated clinical decisions and verified current-source claims.
+- **Batch 022 (PANCE-0441–PANCE-0460):** completed targeted checks for all 20 questions and 60 distractors. Corrected PANCE-0453 TSH reassessment from 6–8 to 4–6 weeks; updated PANCE-0450 to WHO 2025 postpartum hemorrhage guidance; clarified PANCE-0447 urine-culture indication; rebalanced answer positions and verified all rationale-key mappings. Final key distribution A5/B5/C5/D5.
+- The previously recorded 891/1,200 inventory count predates these three batches. Pending a full inventory regeneration, the working audit count is **951/1,200**, leaving **249** questions without a recorded complete targeted audit. This arithmetic assumes Batches 020–022 were not included in the prior 891 count; the machine-readable inventory must be regenerated to establish the authoritative total.
+- Source-age qualifications remain explicit for older recommendations. Independent clinician review remains outstanding.
