@@ -30,7 +30,8 @@
     "answerKeysValid": true,
     "distractorKeysMatchWrongOptions": true,
     "all60DistractorExplanationsSpecific": true,
-    "all20HaveReferences": true
+    "all20HaveReferences": true,
+    "answerPositionsBalanced": true
   },
   "evidenceChecks": {
     "correctAnswerCheckedForAll20": true,
@@ -122,10 +123,10 @@
     "exam2SurgicalPercentage": 1.67
   },
   "answerPositions": {
-    "D": 5,
-    "C": 5,
     "A": 5,
-    "B": 5
+    "B": 5,
+    "C": 5,
+    "D": 5
   },
   "items": [
     {
@@ -425,6 +426,19 @@
         "PANCE-0359"
       ],
       "reason": "Cross-batch semantic review found three repeated tested decisions. Replaced them with first-recurrence CDI treatment, urgent biliary decompression for severe cholangitis, and parathyroidectomy eligibility in asymptomatic PHPT. Re-reviewed all keyed answers, rationales, distractors, and sources."
+    },
+    {
+      "date": "2027-01-01",
+      "ids": [
+        "PANCE-0341"
+      ],
+      "reason": "Rebalanced answer-position distribution after three semantic duplicate replacements; option labels and distractor rationale keys were remapped together, with clinical content unchanged.",
+      "postChangeCounts": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      }
     }
   ]
 }
