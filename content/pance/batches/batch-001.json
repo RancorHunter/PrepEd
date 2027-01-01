@@ -571,7 +571,7 @@
       "references": [
         {
           "organization": "ACR",
-          "publicationDate": "2020",
+          "publicationDate": "2020; final ACR guideline status confirmed 2027-01-01",
           "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
           "url": "https://rheumatology.org/gout-guideline"
         }
@@ -828,7 +828,7 @@
         },
         {
           "organization": "Infectious Diseases Society of America",
-          "publicationDate": "2014",
+          "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
           "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
           "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
@@ -1053,6 +1053,12 @@
           "publicationDate": "2015",
           "title": "MDS Clinical Diagnostic Criteria for Parkinson's Disease",
           "url": "https://doi.org/10.1002/mds.26424"
+        },
+        {
+          "organization": "International Parkinson and Movement Disorder Society",
+          "publicationDate": "2023-03-01",
+          "title": "MDS Position Paper: Diagnosis of Parkinson's Disease",
+          "url": "https://www.movementdisorders.org/MDS/News/Newsroom/Position-Papers/MDS-Position-Diagnosis-of-PD.htm"
         }
       ],
       "pediatric": false,
@@ -1081,7 +1087,7 @@
         "C": "Routine emergent MRI is not recommended in a neurologically healthy child who has a simple febrile seizure and returns to baseline without focal findings.",
         "D": "A single brief generalized fever-associated seizure in the stated age range does not establish epilepsy; the described event meets the simple febrile seizure pattern."
       },
-      "clinicalPearl": "Assess for meningitis or complex features; simple febrile seizures usually have an excellent prognosis.",
+      "clinicalPearl": "The AAP neurodiagnostic guideline dates to 2011 and remains an older source; no superseding AAP guideline was identified in this pass. The described simple febrile seizure does not require routine EEG or neuroimaging in a neurologically healthy child.",
       "references": [
         {
           "organization": "American Academy of Pediatrics",
@@ -1303,7 +1309,7 @@
         "B": "Postrenal obstruction remains part of the AKI evaluation but is not supported as the leading explanation by the provided volume-depletion findings; assess for retention/obstruction when clinically indicated.",
         "C": "Glomerulonephritis typically has evidence of glomerular inflammation such as hematuria, proteinuria, casts, or systemic features; those findings are not supplied here."
       },
-      "clinicalPearl": "Assess volume status, medications, and obstruction; interpret urine indices in context.",
+      "clinicalPearl": "Low FENa supports prerenal physiology but is not definitive. KDIGO's 2012 document remains the current final AKI guideline while the 2026 update is a public-review draft; do not cite the draft as final guidance.",
       "references": [
         {
           "organization": "KDIGO",
@@ -1322,6 +1328,12 @@
           "publicationDate": "Current online guidance",
           "title": "Evaluation of the Patient With Renal Issues: Fractional Excretion of Sodium",
           "url": "https://www.msdmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues"
+        },
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2026 public-review draft; not final",
+          "title": "Acute Kidney Injury and Acute Kidney Disease Guideline Update—Draft Status",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
         }
       ],
       "pediatric": false,
@@ -1379,7 +1391,7 @@
         "D": "Furosemide alone"
       },
       "correctAnswer": "B",
-      "rationale": "IV calcium rapidly stabilizes cardiac membranes; it does not lower potassium, so shifting and removal therapies must follow.",
+      "rationale": "With severe hyperkalemia and toxic ECG changes, give IV calcium promptly to stabilize the myocardium, then urgently shift and remove potassium. The UKKA July 2026 guideline retains IV calcium for ECG changes but downgraded the recommendation strength to a suggestion (2C); calcium does not lower serum potassium.",
       "distractorRationales": {
         "A": "Oral potassium would worsen severe hyperkalemia and can precipitate fatal arrhythmia in a patient with ECG changes.",
         "C": "Potassium binders do not act rapidly enough to serve as the sole initial treatment for ECG-toxic hyperkalemia; membrane stabilization with IV calcium is urgent, followed by intracellular shifting and potassium removal.",
@@ -1389,9 +1401,15 @@
       "references": [
         {
           "organization": "UK Kidney Association",
-          "publicationDate": "2023-10",
-          "title": "Clinical Practice Guideline: Management of Hyperkalaemia in Adults",
-          "url": "https://www.ukkidney.org/sites/default/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223.pdf"
+          "publicationDate": "2026-07; reviewed 2026-10",
+          "title": "Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults",
+          "url": "https://guidelines.ukkidney.org/hyperkalaemia/"
+        },
+        {
+          "organization": "UK Kidney Association",
+          "publicationDate": "2026-07",
+          "title": "UKKA Hyperkalaemia Guideline—Updated July 2026 (Full PDF)",
+          "url": "https://www.ukkidney.org/wp-content/uploads/drupal-archive/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026.pdf"
         }
       ],
       "pediatric": false,
@@ -1558,7 +1576,7 @@
       "clinicalTask": "health_maintenance_prevention",
       "population": "Adult",
       "difficulty": "moderate",
-      "stem": "A 27-year-old average-risk patient with a cervix asks about screening. Which USPSTF strategy applies?",
+      "stem": "A 27-year-old average-risk patient with a cervix asks about screening. Which current screening strategy is recommended?",
       "options": {
         "C": "Cytology every 3 years for ages 21–29",
         "A": "Annual Pap testing",
@@ -1566,7 +1584,7 @@
         "D": "Annual HPV testing for all ages 21–29"
       },
       "correctAnswer": "C",
-      "rationale": "USPSTF recommends cytology every 3 years for ages 21–29; intervals and modalities change with age and guideline updates.",
+      "rationale": "The 2026 ACOG statement and HRSA-supported WPSI recommendation specify cervical cytology every 3 years for average-risk patients aged 21–29; HPV co-testing is not recommended in this age group.",
       "distractorRationales": {
         "A": "Annual cytology is more frequent than the USPSTF interval for average-risk patients aged 21–29 and increases false-positive testing without established added benefit.",
         "B": "Screening begins before age 30 for average-risk patients under the cited USPSTF recommendation; deferring all screening until 30 would miss recommended screening.",
@@ -1575,10 +1593,16 @@
       "clinicalPearl": "Do not apply average-risk intervals to prior CIN2+, immunocompromise, or cervical cancer.",
       "references": [
         {
-          "organization": "USPSTF",
-          "publicationDate": "2018; update in progress",
-          "title": "Cervical Cancer: Screening — Final Recommendation Statement",
-          "url": "https://uspstf.ahrq.gov/uspstf/recommendation/cervical-cancer-screening"
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2026-04-24",
+          "title": "Screening for Cervical Cancer",
+          "url": "https://www.guidelinecentral.com/guideline/5213580"
+        },
+        {
+          "organization": "Health Resources and Services Administration / Women's Preventive Services Initiative",
+          "publicationDate": "2025-12-29; effective for plan years beginning 2027",
+          "title": "Updated Women's Preventive Services Guideline: Cervical Cancer Screening",
+          "url": "https://www.hrsa.gov/womens-guidelines"
         }
       ],
       "pediatric": false,
@@ -1794,7 +1818,7 @@
         "D": "Epinephrine for every uncomplicated case"
       },
       "correctAnswer": "A",
-      "rationale": "Second-generation H1 antihistamines are first-line for uncomplicated acute urticaria.",
+      "rationale": "A second-generation H1 antihistamine is first-line symptomatic treatment for uncomplicated acute urticaria; avoid routine first-generation sedating agents when a non-sedating option is suitable. The 2026 international urticaria guideline supersedes the 2022 edition.",
       "distractorRationales": {
         "B": "Systemic antibiotics do not treat histamine-mediated uncomplicated urticaria unless a separate bacterial infection is present.",
         "C": "Topical antifungals treat fungal disease, not transient pruritic wheals caused by mast-cell mediator release.",
@@ -1803,10 +1827,10 @@
       "clinicalPearl": "Airway compromise or hypotension indicates anaphylaxis and changes management.",
       "references": [
         {
-          "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI",
-          "publicationDate": "2022",
-          "title": "International Guideline for the Definition, Classification, Diagnosis, and Management of Urticaria",
-          "url": "https://onlinelibrary.wiley.com/doi/10.1111/all.15090"
+          "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI and partner societies",
+          "publicationDate": "2026-02-06; published in Allergy 2026",
+          "title": "The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/"
         }
       ],
       "pediatric": false,
@@ -1845,7 +1869,7 @@
         },
         {
           "organization": "IDSA",
-          "publicationDate": "2014",
+          "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
           "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
           "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
         }
