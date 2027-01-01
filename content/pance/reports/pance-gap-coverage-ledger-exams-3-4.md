@@ -547,3 +547,31 @@ Structural QA passed. Source currency, semantic duplicate screening, and indepen
 | Ectopic pregnancy—pregnancy of unknown location | Written | PANCE-1000 |
 
 Structural QA passed. Source currency, semantic duplicate screening, and independent clinician review remain outstanding.
+
+
+## Written in Exam 4 Batch 050
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Short bowel syndrome | Written | PANCE-1001 |
+| Celiac disease—serologic evaluation | Written | PANCE-1002 |
+| Postoperative ileus—supportive management | Written | PANCE-1003 |
+| Lambert-Eaton myasthenic syndrome | Written | PANCE-1004 |
+| Guillain-Barré syndrome—autonomic instability | Written | PANCE-1005 |
+| Multiple sclerosis—acute relapse treatment | Written | PANCE-1006 |
+| Struvite nephrolithiasis | Written | PANCE-1007 |
+| Nephrogenic diabetes insipidus—lithium | Written | PANCE-1008 |
+| Vertebral osteomyelitis—microbiologic diagnosis | Written | PANCE-1009 |
+| Clostridioides difficile—fulminant disease | Written | PANCE-1010 |
+| Sickle cell disease—acute splenic sequestration | Written | PANCE-1011 |
+| TTP—urgent plasma exchange | Written | PANCE-1012 |
+| Menopause—hormone-sensitive breast cancer | Written | PANCE-1013 |
+| Postpartum contraception—progestin-only method | Written | PANCE-1014 |
+| Ectopic pregnancy—methotrexate eligibility | Written | PANCE-1015 |
+| Occupational asthma—serial peak flow | Written | PANCE-1016 |
+| Alpha-1 antitrypsin deficiency | Written | PANCE-1017 |
+| Acute rheumatic fever—secondary prophylaxis | Written | PANCE-1018 |
+| Septic arthritis—urgent drainage and antibiotics | Written | PANCE-1019 |
+| Retinopathy of prematurity—screening | Written | PANCE-1020 |
+
+Batch 050 prioritizes previously underrepresented GI/nutrition, neurologic, renal, infectious, hematologic, reproductive, pulmonary, and pediatric preventive-care topics. Structural QA passed. Source currency, semantic duplicate screening, and independent clinician review remain outstanding.
