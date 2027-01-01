@@ -51,7 +51,7 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author-level evidence and source-currency review completed for all 20 items; current branch authoringStatus is evidence_based_verified for 20/20. Not independently clinician-reviewed.",
+  "evidenceReview": "Re-audited all 20 current questions, keyed answers, rationales, clinical pearls, reference-to-claim fit and source currency, and all 60 distractor explanations. Refined PANCE-0481 to CDC's Nov 2026 Lyme diagnostic guidance; qualified PANCE-0486's 2025 AUA/SUFU microhematuria citation as supporting shared malignancy risk factors only, not as a gross-hematuria guideline; made PANCE-0496's catch-up dose precise for a healthy person who started at age 12; and updated PANCE-0497 with ADA Standards of Care in Diabetes—2027 and its preconception A1C target. Author-level evidence verification only; not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Manual cross-exam semantic duplicate adjudication completed for the previously identified clusters; see content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md. This does not establish that no other semantic overlap exists in the full 600-item bank.",
   "replacement": "All 20 items in Batch 024 were substantively replaced while preserving IDs PANCE-0481–PANCE-0500 and the 300-question inventory. The replacement set adds history/examination, diagnosis, foundational science, and health-maintenance decisions while removing seven infectious-disease items and older pharmacotherapy-heavy content.",
@@ -96,14 +96,48 @@
       "id": "PANCE-0497",
       "change": "Updated preconception diabetes reference to ADA Standards of Care in Diabetes—2026.",
       "status": "2026 recommendations support preconception counseling, A1c optimization, medication review, and complication assessment. Final audit: item is evidence_based_verified after author-level claim/source review; not independently clinician-reviewed."
+    },
+    {
+      "id": "PANCE-0481",
+      "change": "Updated to CDC Clinical Testing and Diagnosis for Lyme Disease, dated November 2, 2026; confirms endemic exposure and compatible clinical features as key assessment factors and that a classic erythema migrans lesion can be diagnosed clinically."
+    },
+    {
+      "id": "PANCE-0486",
+      "change": "Qualified the AUA/SUFU 2025 microhematuria guideline citation: used only for shared urothelial-cancer risk factors (tobacco, occupational exposures, irritative symptoms, prior gross hematuria), not represented as a gross-hematuria guideline. The AUA hematuria curriculum remains the direct gross-hematuria educational source."
+    },
+    {
+      "id": "PANCE-0496",
+      "change": "Clarified that a healthy patient whose first HPV dose was given at age 12 needs one additional dose to complete the 2-dose schedule, provided the minimum 5-month interval is met; no restart after long interval."
+    },
+    {
+      "id": "PANCE-0497",
+      "change": "Added ADA Standards of Care in Diabetes—2027, including preconception A1C goal <6.5% when achievable without significant hypoglycemia, complication screening, medication review, and folic acid supplementation."
     }
   ],
   "limitations": "All 20 items remain not_independently_reviewed. No independent clinician review, release approval, merge, or deployment is claimed.",
   "sourceCurrencyAudit": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "itemsReviewed": 20,
     "itemsWithCurrentTopicMatchedSources": 20,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
-  }
+  },
+  "correctiveAudit": {
+    "all20QuestionsRechecked": true,
+    "distractorExplanationsChecked": 60,
+    "corrections": [
+      "PANCE-0481: replaced the older CDC Lyme symptom page with CDC's November 2026 clinical testing/diagnosis guidance.",
+      "PANCE-0486: explicitly limited the AUA/SUFU 2025 microhematuria citation to shared malignancy risk factors; it is not cited as a gross-hematuria guideline.",
+      "PANCE-0496: made the correct catch-up action specific—one additional dose completes the 2-dose series initiated at age 12, assuming minimum interval met.",
+      "PANCE-0497: added ADA Standards of Care in Diabetes—2027 and clarified the preconception A1C target and associated risk-reduction steps."
+    ],
+    "answerDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "structuralValidation": "PASS"
+  },
+  "status": "EVIDENCE_VERIFIED_NOT_INDEPENDENTLY_REVIEWED"
 }
