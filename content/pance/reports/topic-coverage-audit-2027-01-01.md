@@ -220,3 +220,27 @@ Batch 055 (PANCE-1101–PANCE-1120) has been explicitly mapped to primary taxono
 The mapping includes Waldenström macroglobulinemia, sickle-cell aplastic crisis, hemophilia inhibitor disease, systemic vasculitis, obstetric emergencies, postpartum thyroiditis, pediatric Hirschsprung disease and Crohn disease, pediatric acute liver failure, neuromuscular disease, pulmonary alveolar proteinosis and bronchiectasis, lupus nephritis, renal vein thrombosis, and retinal/corneal disorders. Repeated diagnoses or clusters are retained when the item tests a distinct clinical task.
 
 Across Batches 055–062, **160 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,100 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
+
+
+## Addendum — Batch 054 mapping (2027-01-01)
+
+Batch 054 (PANCE-1081–PANCE-1100) has been explicitly mapped to primary taxonomy clusters using the clinical objective in each item. All 20 question records carry a valid `topicInventoryId`, with matching reverse associations in the topic inventory.
+
+| Primary cluster | Batch 054 question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-001 | PANCE-1081, PANCE-1082, PANCE-1084 | 3 |
+| PANCE-HEMAT-002 | PANCE-1083 | 1 |
+| PANCE-MUSCU-006 | PANCE-1085, PANCE-1086 | 2 |
+| PANCE-REPRO-002 | PANCE-1087, PANCE-1089 | 2 |
+| PANCE-REPRO-001 | PANCE-1088 | 1 |
+| PANCE-GASTR-008 | PANCE-1090, PANCE-1091, PANCE-1092 | 3 |
+| PANCE-NEURO-005 | PANCE-1093, PANCE-1094 | 2 |
+| PANCE-PULMO-001 | PANCE-1095 | 1 |
+| PANCE-PULMO-005 | PANCE-1096 | 1 |
+| PANCE-RENAL-002 | PANCE-1097 | 1 |
+| PANCE-RENAL-004 | PANCE-1098 | 1 |
+| PANCE-EENT-001 | PANCE-1099, PANCE-1100 | 2 |
+
+The mapping adds hemolytic/anemia and platelet/coagulation presentations, inflammatory myopathy and respiratory compromise, vasa previa and pregnancy cholestasis, postpartum uterine inversion, neonatal necrotizing enterocolitis, biliary atresia and meconium ileus, demyelinating neuropathy and GBS deterioration, asthma-associated ABPA, obesity hypoventilation, hereditary nephritis, renal papillary necrosis, postoperative endophthalmitis, and papilledema evaluation. These are retained as distinct learning tasks even where a subject area recurs.
+
+Across Batches 054–062, **180 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,080 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
