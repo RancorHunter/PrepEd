@@ -289,3 +289,24 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | DDH infant evaluation | Written | PANCE-0798 |
 | Minor consent—STI services | Written | PANCE-0799 |
 | Acute limb ischemia | Written | PANCE-0800 |
+
+| Culture-negative infective endocarditis | Written | PANCE-0801 |
+| Unstable cardiac tamponade | Written | PANCE-0802 |
+| COPD exacerbation requiring NIV | Written | PANCE-0803 |
+| Moderate viral croup | Written | PANCE-0804 |
+| Perforated appendicitis with peritonitis | Written | PANCE-0805 |
+| Intussusception after failed enema | Written | PANCE-0806 |
+| Primary adrenal insufficiency | Written | PANCE-0807 |
+| Postrenal acute kidney injury | Written | PANCE-0808 |
+| Subarachnoid hemorrhage after negative delayed CT | Written | PANCE-0809 |
+| Simple febrile seizure | Written | PANCE-0810 |
+| Open tibial fracture | Written | PANCE-0811 |
+| Sickle cell acute chest syndrome | Written | PANCE-0812 |
+| Bacterial meningitis in young infant | Written | PANCE-0813 |
+| Ovarian torsion | Written | PANCE-0814 |
+| Symptomatic neonatal hypoglycemia | Written | PANCE-0815 |
+| Supracondylar fracture with vascular compromise | Written | PANCE-0816 |
+| Serotonin syndrome | Written | PANCE-0817 |
+| Decision-making capacity: appreciation | Written | PANCE-0818 |
+| Necrotizing soft tissue infection | Written | PANCE-0819 |
+| Testicular torsion | Written | PANCE-0820 |
