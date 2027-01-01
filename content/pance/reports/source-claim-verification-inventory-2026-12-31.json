@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated through Batch 053; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 054; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -28489,7 +28489,7 @@
     },
     {
       "batch": 54,
-      "sha": "329e4ddc931621ea5259fe94af6fa560a885fde7",
+      "sha": "60656a7c663fbcb686f95ac4602acf630ced3b7d",
       "questionCount": 20,
       "questions": [
         {
@@ -28503,30 +28503,64 @@
           "rationale": "PNH is confirmed by flow cytometry demonstrating deficient GPI-anchored proteins, commonly with FLAER and CD55/CD59 assessment.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Paroxysmal nocturnal hemoglobinuria—hemolysis and thrombosis",
-              "url": "https://ashpublications.org/hematology/article/2016/1/208/21021/How-I-treat-paroxysmal-nocturnal-hemoglobinuria"
+              "organization": "British Society for Haematology",
+              "publicationDate": "2023",
+              "title": "Guidelines for the Diagnosis and Management of Adult Aplastic Anaemia",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/bjh.19236"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "A negative antiglobulin test does not demonstrate the clonal GPI-anchor defect.",
+            "C": "Haptoglobin may be reduced in intravascular hemolysis but cannot identify PNH.",
+            "D": "Electrophoresis evaluates hemoglobin variants, not acquired GPI-anchor deficiency."
+          },
+          "clinicalPearl": "Unusual-site thrombosis with Coombs-negative intravascular hemolysis should prompt PNH evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The BSH guideline describes peripheral-blood flow cytometry for GPI-anchor deficiency using FLAER and CD55/CD59; PNH clones cause Coombs-negative intravascular hemolysis and unusual-site thrombosis. Flow cytometry is the confirmatory test."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The BSH guideline describes peripheral-blood flow cytometry for GPI-anchor deficiency using FLAER and CD55/CD59; PNH clones cause Coombs-negative intravascular hemolysis and unusual-site thrombosis. Flow cytometry is the confirmatory test."
+          }
         },
         {
           "id": "PANCE-1082",
           "domain": "Hematologic",
           "topic": "Hereditary hemochromatosis—screening and confirmation",
           "task": "diagnostic_studies",
-          "stem": "A 48-year-old with diabetes, skin hyperpigmentation, and second/third metacarpophalangeal arthropathy has elevated ferritin. Which initial pattern most supports hereditary hemochromatosis?",
+          "stem": "A 48-year-old woman with diabetes, skin hyperpigmentation, and second/third metacarpophalangeal arthropathy has elevated ferritin. Which initial pattern most supports hereditary hemochromatosis?",
           "answer": "B",
           "answerText": "Elevated transferrin saturation, typically at least 45%, with increased ferritin",
           "rationale": "Increased transferrin saturation is the key initial biochemical clue; ferritin estimates iron burden but is also an acute-phase reactant.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Hereditary hemochromatosis—screening and confirmation",
-              "url": "https://www.aasld.org/practice-guidelines"
+              "organization": "European Association for the Study of the Liver",
+              "publicationDate": "2022",
+              "title": "EASL Clinical Practice Guidelines on Haemochromatosis",
+              "url": "https://www.journal-of-hepatology.eu/article/S0168827822002112/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Iron deficiency produces low ferritin and typically low transferrin saturation.",
+            "B": "",
+            "C": "Isolated unconjugated bilirubin suggests impaired conjugation or hemolysis, not iron overload.",
+            "D": "Low iron with increased binding capacity is the usual iron-deficiency pattern."
+          },
+          "clinicalPearl": "Persistently elevated transferrin saturation warrants evaluation for iron overload and possible HFE testing.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "EASL recommends serum transferrin saturation and ferritin as the initial iron panel. Elevated TS is the earliest biochemical clue; thresholds are >45% in women and >50% in men. Specified the patient as a woman to align with the ≥45% option."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "EASL recommends serum transferrin saturation and ferritin as the initial iron panel. Elevated TS is the earliest biochemical clue; thresholds are >45% in women and >50% in men. Specified the patient as a woman to align with the ≥45% option."
+          }
         },
         {
           "id": "PANCE-1083",
@@ -28539,12 +28573,29 @@
           "rationale": "Life-threatening ITP bleeding requires rapid immune-directed therapy with IVIG and corticosteroids; platelet transfusion is added for critical bleeding despite rapid immune-mediated clearance.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Immune thrombocytopenia—intracranial hemorrhage",
+              "organization": "American Society of Hematology",
+              "publicationDate": "2019",
+              "title": "ASH 2019 Guidelines for Immune Thrombocytopenia",
               "url": "https://ashpublications.org/bloodadvances/article/3/23/3829/429213/American-Society-of-Hematology-2019-guidelines-for"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Intracranial hemorrhage with profound thrombocytopenia cannot be managed expectantly.",
+            "B": "Transfused platelets may be rapidly destroyed; support must accompany immune-directed rescue treatment.",
+            "C": "",
+            "D": "Iron replacement does not control immune platelet destruction or acute intracranial bleeding."
+          },
+          "clinicalPearl": "Do not withhold platelet transfusion in critical hemorrhage; combine it with rapid ITP-directed treatment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Critical/life-threatening ITP bleeding requires rapid immune-directed rescue (IVIG and high-dose corticosteroids) with platelet transfusion for immediate hemostatic support despite immune-mediated platelet clearance. The source is older; no replacement guideline identified in this pass."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Critical/life-threatening ITP bleeding requires rapid immune-directed rescue (IVIG and high-dose corticosteroids) with platelet transfusion for immediate hemostatic support despite immune-mediated platelet clearance. The source is older; no replacement guideline identified in this pass."
+          }
         },
         {
           "id": "PANCE-1084",
@@ -28557,12 +28608,29 @@
           "rationale": "Acute ischemic stroke in sickle cell disease requires urgent transfusion, generally exchange transfusion, to rapidly lower HbS while avoiding excessive viscosity.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Sickle cell disease—acute ischemic stroke",
-              "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines/sickle-cell-disease-guidelines"
+              "organization": "American Society of Hematology",
+              "publicationDate": "2020",
+              "title": "ASH 2020 Guidelines for Sickle Cell Disease: Transfusion Support",
+              "url": "https://ashpublications.org/bloodadvances/article/4/2/327/440607/American-Society-of-Hematology-2020-guidelines-for"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Hydroxyurea is preventive disease modification, not adequate acute stroke therapy.",
+            "B": "Iron chelation treats transfusional iron overload, not cerebral ischemia.",
+            "C": "Hydration alone does not rapidly lower HbS or protect ischemic brain tissue.",
+            "D": ""
+          },
+          "clinicalPearl": "Acute neurologic deficits in sickle cell disease are a transfusion emergency.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Acute ischemic stroke in SCD requires urgent transfusion, generally exchange transfusion, to rapidly reduce HbS while avoiding excessive viscosity. Hydroxyurea is preventive, not acute stroke treatment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Acute ischemic stroke in SCD requires urgent transfusion, generally exchange transfusion, to rapidly reduce HbS while avoiding excessive viscosity. Hydroxyurea is preventive, not acute stroke treatment."
+          }
         },
         {
           "id": "PANCE-1085",
@@ -28575,12 +28643,29 @@
           "rationale": "Adult dermatomyositis is associated with increased malignancy risk; perform age-appropriate and risk-informed screening, with further evaluation guided by findings.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Dermatomyositis—malignancy association",
-              "url": "https://www.nature.com/articles/s41423-023-01087-2"
+              "organization": "International Myositis Assessment and Clinical Studies Group",
+              "publicationDate": "2023",
+              "title": "International Guideline for Idiopathic Inflammatory Myopathy-Associated Cancer Screening",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10834225/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Bone marrow biopsy is not a universal screening test for associated solid tumors.",
+            "C": "A characteristic rash supports diagnosis but does not eliminate malignancy risk.",
+            "D": "Routine screening alone may be insufficient when additional risk features warrant evaluation."
+          },
+          "clinicalPearl": "New adult-onset dermatomyositis should trigger malignancy risk assessment alongside myositis evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2023 IMACS guideline identifies adult-onset dermatomyositis as a high-risk factor for IIM-associated cancer and recommends risk stratification using subtype, autoantibodies and clinical features, with age-appropriate/basic or enhanced screening according to risk."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2023 IMACS guideline identifies adult-onset dermatomyositis as a high-risk factor for IIM-associated cancer and recommends risk stratification using subtype, autoantibodies and clinical features, with age-appropriate/basic or enhanced screening according to risk."
+          }
         },
         {
           "id": "PANCE-1086",
@@ -28593,12 +28678,29 @@
           "rationale": "Respiratory muscle weakness can cause ventilatory failure before oxygen saturation falls; assess vital capacity and inspiratory pressures and escalate monitoring/support promptly.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Inflammatory myopathy—respiratory muscle involvement",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK532860"
+              "organization": "British Society for Rheumatology",
+              "publicationDate": "2022",
+              "title": "BSR Guideline on Management of Idiopathic Inflammatory Myopathy in Adults",
+              "url": "https://academic.oup.com/rheumatology/article/61/5/1760/6501931"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Pulse oximetry can remain normal despite worsening hypoventilation.",
+            "B": "",
+            "C": "Orthopnea, weak cough, and falling vital capacity are objective warning signs.",
+            "D": "Exercise training is unsafe as the immediate response to possible respiratory muscle failure."
+          },
+          "clinicalPearl": "Normal pulse oximetry does not exclude impending neuromuscular respiratory failure.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Respiratory muscle weakness and interstitial lung disease are important complications of inflammatory myopathy. Weak cough, orthopnea and declining FVC require urgent assessment of respiratory muscle function and monitored evaluation for ventilatory failure."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Respiratory muscle weakness and interstitial lung disease are important complications of inflammatory myopathy. Weak cough, orthopnea and declining FVC require urgent assessment of respiratory muscle function and monitored evaluation for ventilatory failure."
+          }
         },
         {
           "id": "PANCE-1087",
@@ -28611,12 +28713,29 @@
           "rationale": "Vasa previa is diagnosed when unprotected fetal vessels traverse the membranes over or near the cervical os; rupture can cause rapid fetal exsanguination.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Vasa previa—antenatal diagnosis",
-              "url": "https://www.smfm.org/publications/"
+              "organization": "Society for Maternal-Fetal Medicine",
+              "publicationDate": "2015; reaffirmed 2024",
+              "title": "SMFM Consult Series #37: Diagnosis and Management of Vasa Previa",
+              "url": "https://www.smfm.org/publications/214-society-for-maternal-fetal-medicine-consult-series-37"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Accreta spectrum is abnormal placental adherence or invasion, not fetal vessels over the os.",
+            "B": "Abruption is premature placental separation, not exposed fetal vessels at the cervix.",
+            "C": "",
+            "D": "Circumvallate placenta is a morphologic variant, not fetal vessels crossing the os."
+          },
+          "clinicalPearl": "Color Doppler transvaginal ultrasound identifies fetal vessels near the os; antenatal recognition permits planned cesarean before labor or membrane rupture.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "SMFM defines vasa previa as unprotected fetal vessels traversing the membranes over or near the cervix; velamentous cord insertion is a major risk factor. Transvaginal ultrasound with color Doppler establishes the diagnosis. Reaffirmed 2024."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "SMFM defines vasa previa as unprotected fetal vessels traversing the membranes over or near the cervix; velamentous cord insertion is a major risk factor. Transvaginal ultrasound with color Doppler establishes the diagnosis. Reaffirmed 2024."
+          }
         },
         {
           "id": "PANCE-1088",
@@ -28629,12 +28748,29 @@
           "rationale": "Intrahepatic cholestasis of pregnancy presents with pruritus, often palms and soles, and is evaluated with serum bile acids and liver tests.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Intrahepatic cholestasis of pregnancy—pruritus and bile acids",
-              "url": "https://publications.smfm.org/publications/372-society-for-maternal-fetal-medicine-consult-series-53/"
+              "organization": "Society for Maternal-Fetal Medicine; American College of Obstetricians and Gynecologists",
+              "publicationDate": "2020; reaffirmed 2024",
+              "title": "SMFM Consult Series #53: Intrahepatic Cholestasis of Pregnancy",
+              "url": "https://www.smfm.org/professionals/publications-clinical-guidelines/2020/society-maternal-fetal-medicine-consult-series-53-intrahepatic-cholestasis-pregnancy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Amylase evaluates pancreatic injury, not pregnancy-associated cholestasis.",
+            "B": "Proteinuria may assess preeclampsia but does not diagnose cholestasis.",
+            "C": "D-dimer is nonspecific in pregnancy and has no diagnostic role for cholestasis.",
+            "D": ""
+          },
+          "clinicalPearl": "Pruritus without a primary rash late in pregnancy warrants serum bile-acid testing; fetal risk relates to bile-acid concentration.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "SMFM recommends measuring serum bile acids and liver transaminases in suspected ICP. The guideline is endorsed by ACOG and was reaffirmed in 2024."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "SMFM recommends measuring serum bile acids and liver transaminases in suspected ICP. The guideline is endorsed by ACOG and was reaffirmed in 2024."
+          }
         },
         {
           "id": "PANCE-1089",
@@ -28644,15 +28780,32 @@
           "stem": "Immediately after vaginal delivery, a patient develops profound hemorrhage and shock. The uterine fundus is not palpable abdominally, and a smooth red mass is visible vaginally. What is the immediate priority?",
           "answer": "A",
           "answerText": "Attempt immediate uterine replacement while resuscitating; avoid traction on an attached placenta",
-          "rationale": "Acute uterine inversion is an obstetric emergency requiring simultaneous resuscitation and prompt manual replacement; uterotonics are generally given after replacement.",
+          "rationale": "Acute uterine inversion is an obstetric emergency requiring simultaneous hemorrhage resuscitation and prompt manual uterine replacement. If the placenta remains attached, do not forcibly remove it before replacing the uterus; uterotonics are generally given after replacement.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Uterine inversion—postpartum hemorrhage",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK525971"
+              "organization": "National Library of Medicine, NCBI Bookshelf",
+              "publicationDate": "Current online clinical review; accessed 2027-01-01",
+              "title": "Uterine Inversion",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK525971/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Cord traction can worsen inversion and precipitate additional hemorrhage.",
+            "C": "Uterotonics can make replacement more difficult while the uterus remains inverted.",
+            "D": "Untreated inversion can rapidly cause profound hemorrhagic shock and should not be observed."
+          },
+          "clinicalPearl": "An absent abdominal fundus with a vaginal mass after delivery indicates inversion; prompt replacement is time-critical.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Acute uterine inversion with hemorrhage requires simultaneous resuscitation and prompt manual replacement; do not apply cord traction or give uterotonics before replacement. If placenta remains attached, avoid forcible placental removal before correction."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Acute uterine inversion with hemorrhage requires simultaneous resuscitation and prompt manual replacement; do not apply cord traction or give uterotonics before replacement. If placenta remains attached, avoid forcible placental removal before correction."
+          }
         },
         {
           "id": "PANCE-1090",
@@ -28665,12 +28818,29 @@
           "rationale": "Suspected NEC requires bowel rest, gastric decompression, IV support, antimicrobial therapy, serial assessment, and surgical consultation.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Necrotizing enterocolitis—premature infant",
+              "organization": "Merck Manual Professional Edition",
+              "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+              "title": "Necrotizing Enterocolitis",
               "url": "https://www.merckmanuals.com/professional/pediatrics/gastrointestinal-disorders-in-neonates/necrotizing-enterocolitis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Continuing feeds can worsen bowel injury in suspected NEC.",
+            "B": "",
+            "C": "Antimotility medication is inappropriate in a critically ill neonate with suspected intestinal necrosis.",
+            "D": "Probiotics are not treatment for established NEC and must not delay resuscitation and antibiotics."
+          },
+          "clinicalPearl": "Pneumatosis intestinalis in a premature infant with feeding intolerance strongly supports NEC.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Pneumatosis intestinalis with feeding intolerance, abdominal distention and bloody stools in a premature infant supports NEC. Initial care includes bowel rest, gastric decompression, IV support, broad-spectrum antibiotics, serial assessment and surgical consultation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Pneumatosis intestinalis with feeding intolerance, abdominal distention and bloody stools in a premature infant supports NEC. Initial care includes bowel rest, gastric decompression, IV support, broad-spectrum antibiotics, serial assessment and surgical consultation."
+          }
         },
         {
           "id": "PANCE-1091",
@@ -28683,12 +28853,29 @@
           "rationale": "Conjugated hyperbilirubinemia with acholic stools suggests cholestasis and possible biliary atresia; urgent evaluation is needed because timely Kasai portoenterostomy improves outcomes.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Biliary atresia—persistent neonatal jaundice",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Biliary Atresia",
               "url": "https://www.niddk.nih.gov/health-information/liver-disease/biliary-atresia"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Acholic stools and conjugated hyperbilirubinemia are pathologic clues to cholestasis.",
+            "B": "Phototherapy treats unconjugated hyperbilirubinemia, not extrahepatic obstruction.",
+            "C": "",
+            "D": "Breast-milk jaundice is generally unconjugated and does not cause pale stools."
+          },
+          "clinicalPearl": "Pale stools and conjugated hyperbilirubinemia in an infant are never routine physiologic jaundice.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Conjugated hyperbilirubinemia, pale/acholic stools and dark urine in an infant require urgent cholestasis evaluation and referral for possible biliary atresia; earlier Kasai portoenterostomy improves outcomes."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Conjugated hyperbilirubinemia, pale/acholic stools and dark urine in an infant require urgent cholestasis evaluation and referral for possible biliary atresia; earlier Kasai portoenterostomy improves outcomes."
+          }
         },
         {
           "id": "PANCE-1092",
@@ -28701,12 +28888,29 @@
           "rationale": "Meconium ileus is strongly associated with cystic fibrosis due to inspissated meconium obstructing the distal ileum.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Meconium ileus—cystic fibrosis",
+              "organization": "Cystic Fibrosis Foundation",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Meconium Ileus",
               "url": "https://www.cff.org/intro-cf/about-cystic-fibrosis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Hirschsprung disease causes distal functional obstruction but not the classic inspissated meconium pattern.",
+            "B": "Pyloric stenosis causes nonbilious vomiting in an older infant, not neonatal distal ileal obstruction.",
+            "C": "Diaphragmatic hernia presents with respiratory compromise and intrathoracic bowel.",
+            "D": ""
+          },
+          "clinicalPearl": "Meconium ileus in a newborn should prompt cystic fibrosis testing even if newborn screening is pending.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Meconium ileus is a classic neonatal presentation associated with cystic fibrosis; inspissated meconium obstructs the distal ileum and should prompt CF testing."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Meconium ileus is a classic neonatal presentation associated with cystic fibrosis; inspissated meconium obstructs the distal ileum and should prompt CF testing."
+          }
         },
         {
           "id": "PANCE-1093",
@@ -28719,12 +28923,29 @@
           "rationale": "CIDP causes progressive or relapsing sensorimotor weakness over at least 8 weeks with hyporeflexia and electrodiagnostic demyelination.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Chronic inflammatory demyelinating polyradiculoneuropathy",
-              "url": "https://www.ninds.nih.gov/health-information/disorders/chronic-inflammatory-demyelinating-polyneuropathy"
+              "organization": "European Academy of Neurology / Peripheral Nerve Society",
+              "publicationDate": "2021",
+              "title": "EAN/PNS Guideline on Diagnosis and Treatment of CIDP: Second Revision",
+              "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1111/ene.14959"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Typical GBS reaches nadir within 4 weeks; a 4-month course favors CIDP.",
+            "C": "Myasthenia causes fatigable motor weakness without sensory loss or reduced reflexes.",
+            "D": "ALS generally spares sensory function and does not produce demyelinating nerve-conduction features."
+          },
+          "clinicalPearl": "Progression beyond 8 weeks favors CIDP over typical Guillain-Barré syndrome.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The guideline advises considering CIDP in progressive symmetric or multifocal sensorimotor polyradiculoneuropathy progressing for more than 8 weeks, with sensory symptoms, proximal weakness, areflexia and electrodiagnostic demyelination."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The guideline advises considering CIDP in progressive symmetric or multifocal sensorimotor polyradiculoneuropathy progressing for more than 8 weeks, with sensory symptoms, proximal weakness, areflexia and electrodiagnostic demyelination."
+          }
         },
         {
           "id": "PANCE-1094",
@@ -28737,12 +28958,29 @@
           "rationale": "GBS can progress to respiratory failure and dangerous autonomic instability; serial respiratory measurements and ICU monitoring are indicated when deterioration emerges.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Guillain-Barré syndrome—autonomic and respiratory monitoring",
-              "url": "https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome"
+              "organization": "European Academy of Neurology / Peripheral Nerve Society",
+              "publicationDate": "2023",
+              "title": "EAN/PNS Guideline on Diagnosis and Treatment of Guillain–Barré Syndrome",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/ene.16073"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Progressive weakness with respiratory decline and dysautonomia is unsafe for outpatient management.",
+            "B": "",
+            "C": "Routine ward observation may be insufficient when ventilatory failure and arrhythmias can develop rapidly.",
+            "D": "Corticosteroids alone have not demonstrated benefit as definitive GBS treatment."
+          },
+          "clinicalPearl": "Declining vital capacity or autonomic instability in GBS warrants escalation before hypoxemia or arrest occurs.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "GBS can progress to respiratory failure and autonomic instability; declining FVC and labile blood pressure warrant escalation to ICU-level respiratory and cardiac/hemodynamic monitoring. Corticosteroids alone are not effective definitive therapy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "GBS can progress to respiratory failure and autonomic instability; declining FVC and labile blood pressure warrant escalation to ICU-level respiratory and cardiac/hemodynamic monitoring. Corticosteroids alone are not effective definitive therapy."
+          }
         },
         {
           "id": "PANCE-1095",
@@ -28755,12 +28993,29 @@
           "rationale": "ABPA is an allergic hypersensitivity response to Aspergillus in asthma or cystic fibrosis, associated with elevated IgE, eosinophilia, and bronchiectasis or mucus plugging.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Allergic bronchopulmonary aspergillosis",
-              "url": "https://www.cdc.gov/fungal/diseases/aspergillosis/"
+              "organization": "International Society for Human and Animal Mycology",
+              "publicationDate": "2024",
+              "title": "Revised ISHAM-ABPA Working Group Clinical Practice Guidelines",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10991853/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Invasive aspergillosis usually occurs in immunocompromised hosts with tissue invasion, not the allergic asthma-associated pattern.",
+            "B": "A bacterial abscess causes focal suppurative cavitation rather than recurrent fleeting infiltrates with Aspergillus sensitization.",
+            "C": "",
+            "D": "IPF causes restrictive fibrosis, not eosinophilia, mucus plugging, and markedly elevated IgE."
+          },
+          "clinicalPearl": "Consider ABPA in asthma with recurrent infiltrates, mucus plugs, eosinophilia, and elevated IgE.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "2024 ISHAM criteria require a predisposing condition, positive A. fumigatus-specific IgE and total IgE ≥500 IU/mL, plus two additional components such as eosinophilia and compatible imaging/mucus plugging. The stem includes the essential and supporting findings."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "2024 ISHAM criteria require a predisposing condition, positive A. fumigatus-specific IgE and total IgE ≥500 IU/mL, plus two additional components such as eosinophilia and compatible imaging/mucus plugging. The stem includes the essential and supporting findings."
+          }
         },
         {
           "id": "PANCE-1096",
@@ -28773,12 +29028,29 @@
           "rationale": "Obesity hypoventilation syndrome requires obesity, awake daytime hypercapnia (PaCO2 at least 45 mm Hg), and exclusion of other causes.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Obesity hypoventilation syndrome—diagnostic distinction",
-              "url": "https://www.thoracic.org/statements/resources/sleep-medicine/obesity-hypoventilation-syndrome.pdf"
+              "organization": "American Thoracic Society",
+              "publicationDate": "2019",
+              "title": "Evaluation and Management of Obesity Hypoventilation Syndrome: Official ATS Clinical Practice Guideline",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680300/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Central sleep apnea is not defined by obesity with persistent awake hypercapnia after exclusion of other causes.",
+            "B": "ARDS is an acute hypoxemic respiratory failure syndrome, not chronic stable daytime hypercapnia.",
+            "C": "Exercise-induced bronchoconstriction causes episodic airflow limitation, not chronic awake CO2 retention.",
+            "D": ""
+          },
+          "clinicalPearl": "Daytime hypercapnia distinguishes obesity hypoventilation syndrome from uncomplicated obstructive sleep apnea.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "OHS is defined by obesity, sleep-disordered breathing and awake PaCO2 ≥45 mm Hg after excluding other causes. BMI 42 and awake PaCO2 52 meet the key physiologic criteria."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "OHS is defined by obesity, sleep-disordered breathing and awake PaCO2 ≥45 mm Hg after excluding other causes. BMI 42 and awake PaCO2 52 meet the key physiologic criteria."
+          }
         },
         {
           "id": "PANCE-1097",
@@ -28791,12 +29063,29 @@
           "rationale": "Alport syndrome results from type IV collagen abnormalities and can cause progressive nephritis, sensorineural hearing loss, and characteristic ocular findings.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Alport syndrome—hereditary nephritis",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Alport Syndrome",
               "url": "https://www.niddk.nih.gov/health-information/kidney-disease/alport-syndrome"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "IgA nephropathy can cause hematuria but does not characteristically combine it with hearing loss and lenticonus.",
+            "C": "Thin basement membrane nephropathy usually causes isolated hematuria without progressive hearing or ocular abnormalities.",
+            "D": "Poststreptococcal GN follows infection after a latent interval and does not explain inherited hearing and eye findings."
+          },
+          "clinicalPearl": "Hematuria plus hearing and ocular abnormalities suggests a type IV collagen disorder.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Persistent hematuria with sensorineural hearing loss and ocular abnormalities such as anterior lenticonus is characteristic of Alport syndrome, a type IV collagen disorder."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Persistent hematuria with sensorineural hearing loss and ocular abnormalities such as anterior lenticonus is characteristic of Alport syndrome, a type IV collagen disorder."
+          }
         },
         {
           "id": "PANCE-1098",
@@ -28809,12 +29098,29 @@
           "rationale": "Renal papillary necrosis is associated with diabetes, sickle cell disease, pyelonephritis, and analgesic exposure; sloughed papillae can cause hematuria and obstruction.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Renal papillary necrosis—analgesic nephropathy",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK436021"
+              "organization": "National Library of Medicine, NCBI Bookshelf",
+              "publicationDate": "Current online clinical review; accessed 2027-01-01",
+              "title": "Renal Papillary Necrosis",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK436021/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Renal artery stenosis causes renovascular hypertension and ischemic nephropathy, not sloughed papillary tissue.",
+            "B": "",
+            "C": "Minimal change disease causes nephrotic-range proteinuria and edema rather than papillary sloughing.",
+            "D": "UPJ obstruction causes hydronephrosis and impaired drainage, not papillary necrosis."
+          },
+          "clinicalPearl": "Think papillary necrosis when hematuria and sloughed papillae occur in a patient with diabetes or analgesic exposure.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Diabetes and chronic analgesic exposure are established causes of renal papillary necrosis; sloughed papillae can cause gross hematuria, colic and collecting-system obstruction."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Diabetes and chronic analgesic exposure are established causes of renal papillary necrosis; sloughed papillae can cause gross hematuria, colic and collecting-system obstruction."
+          }
         },
         {
           "id": "PANCE-1099",
@@ -28827,12 +29133,29 @@
           "rationale": "Acute postoperative endophthalmitis is a vision-threatening emergency requiring immediate ophthalmologic management, typically intravitreal antibiotics after appropriate sampling.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Endophthalmitis—postoperative infection",
-              "url": "https://www.aao.org/eyenet/article/diagnosis-management-of-endophthalmitis"
+              "organization": "American Academy of Ophthalmology",
+              "publicationDate": "2025 Preferred Practice Pattern",
+              "title": "Cataract in the Adult Eye Preferred Practice Pattern",
+              "url": "https://www.aao.org/Assets/a7c4e054-2b43-4ac9-869a-d858ed48bb21/638876828052630000/cataract-in-the-adult-eye-ppp-7-9-25-pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Lubricants do not treat infection within the vitreous cavity; delay risks permanent vision loss.",
+            "B": "An antihistamine cannot treat an intraocular bacterial infection after surgery.",
+            "C": "",
+            "D": "Viral conjunctivitis does not cause postoperative hypopyon, vitritis, severe pain, and profound visual decline."
+          },
+          "clinicalPearl": "Painful vision loss and hypopyon after intraocular surgery should be treated as endophthalmitis until proven otherwise.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The AAO Preferred Practice Pattern states that suspected postoperative endophthalmitis requires immediate retina-specialist referral; if specialist review is not available within 24 hours, obtain an intraocular sample and administer intravitreal antibiotics. Severe pain, hypopyon and vitritis after cataract surgery are an emergency."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The AAO Preferred Practice Pattern states that suspected postoperative endophthalmitis requires immediate retina-specialist referral; if specialist review is not available within 24 hours, obtain an intraocular sample and administer intravitreal antibiotics. Severe pain, hypopyon and vitritis after cataract surgery are an emergency."
+          }
         },
         {
           "id": "PANCE-1100",
@@ -28845,14 +29168,38 @@
           "rationale": "Papilledema indicates raised intracranial pressure; neuroimaging is required before lumbar puncture to assess for a mass lesion or obstructive process.",
           "refs": [
             {
-              "organization": "Clinical reference",
-              "publicationDate": "",
-              "title": "Papilledema—raised intracranial pressure",
-              "url": "https://www.aao.org/eyenet/article/idiopathic-intracranial-hypertension"
+              "organization": "Practical Neurology",
+              "publicationDate": "2026",
+              "title": "How to Diagnose Papilloedema",
+              "url": "https://pn.bmj.com/content/early/2026/01/13/pn-2025-004784"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Topical glaucoma therapy does not address bilateral disc edema from raised intracranial pressure.",
+            "B": "Lumbar puncture before imaging can precipitate herniation if a mass lesion or obstructive process is present.",
+            "C": "Papilledema is potentially vision- and life-threatening and requires urgent investigation, not delayed follow-up.",
+            "D": ""
+          },
+          "clinicalPearl": "Do not perform lumbar puncture before appropriate imaging when papilledema is present.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2026 review states that papilledema requires urgent neuroimaging to exclude mass lesion, obstructive hydrocephalus and cerebral venous sinus thrombosis; MRI with venous imaging is preferred, and lumbar puncture follows only after safe imaging."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2026 review states that papilledema requires urgent neuroimaging to exclude mass lesion, obstructive hydrocephalus and cerebral venous sinus thrombosis; MRI with venous imaging is preferred, and lumbar puncture follows only after safe imaging."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit completed for 20 questions",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "openSourceStatusIds": [],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 55,
@@ -30694,13 +31041,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1034,
+    "uniqueUrls": 1032,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 277,
-    "pre2020ReferenceRecords": 230,
-    "uniquePre2020Urls": 170,
-    "questionLevelAuditsRecorded": 400,
-    "answerRationaleDistractorAuditsRecorded": 400,
+    "referencesWithoutPublicationDate": 263,
+    "pre2020ReferenceRecords": 233,
+    "uniquePre2020Urls": 171,
+    "questionLevelAuditsRecorded": 420,
+    "answerRationaleDistractorAuditsRecorded": 420,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -30708,6 +31055,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 053. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 400 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 054. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 420 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
