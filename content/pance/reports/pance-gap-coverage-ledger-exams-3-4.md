@@ -575,3 +575,29 @@ Structural QA passed. Source currency, semantic duplicate screening, and indepen
 | Retinopathy of prematurity—screening | Written | PANCE-1020 |
 
 Batch 050 prioritizes previously underrepresented GI/nutrition, neurologic, renal, infectious, hematologic, reproductive, pulmonary, and pediatric preventive-care topics. Structural QA passed. Source currency, semantic duplicate screening, and independent clinician review remain outstanding.
+
+
+## Written in Exam 4 Batch 051
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Atrial septal defect | Written | PANCE-1021 |
+| VSD with Eisenmenger physiology | Written | PANCE-1022 |
+| Patent ductus arteriosus | Written | PANCE-1023 |
+| Ebstein anomaly | Written | PANCE-1024 |
+| Arrhythmogenic right ventricular cardiomyopathy | Written | PANCE-1025 |
+| Congenital long QT syndrome | Written | PANCE-1026 |
+| Pulmonary arteriovenous malformation | Written | PANCE-1027 |
+| Allergic bronchopulmonary aspergillosis | Written | PANCE-1028 |
+| CTEPH screening | Written | PANCE-1029 |
+| LTOT in COPD | Written | PANCE-1030 |
+| Light criteria | Written | PANCE-1031 |
+| NSCLC mediastinal staging | Written | PANCE-1032 |
+| Alpha-1 antitrypsin deficiency | Written | PANCE-1033 |
+| Obesity hypoventilation syndrome | Written | PANCE-1034 |
+| Occupational asthma | Written | PANCE-1035 |
+| Restrictive ventilatory defect | Written | PANCE-1036 |
+| Coarctation associated lesion | Written | PANCE-1037 |
+| HCM family screening | Written | PANCE-1038 |
+| Marfan aortic root surveillance | Written | PANCE-1039 |
+| Pulmonary hypertension confirmation | Written | PANCE-1040 |
