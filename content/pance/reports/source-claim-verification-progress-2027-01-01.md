@@ -264,3 +264,13 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Added the 2026 RCOG placenta praevia guideline and 2026 ACR imaging criteria to PANCE-0865; added the ACOG 2025 interim hypertension update and clarified uncertainty around de novo postpartum magnesium initiation for PANCE-0866.
 - Added adult-inclusive BMJ 2023 and current MSD sources to PANCE-0868; explicitly qualified ACOG CO 783 as adolescent-specific.
 - Reconciled QA to evidence_based_verified for all 20 questions. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and inventory regeneration remain outstanding.
+
+
+## Batch 044 final reconciliation — 2027-01-01
+
+- Completed the whole-batch source-currentness and exact-claim audit for PANCE-0881–PANCE-0900, resolving the previous QA conflict that marked only selected questions audited.
+- Updated PANCE-0886 to the 2026 ASCRS diverticulitis guideline: consider drainage for abscesses >4 cm or clinical deterioration; a 5-cm abscess supports drainage when feasible. This supersedes the old >3-cm threshold.
+- Updated PANCE-0890 to the 2025 ILAE seizure classification, replacing focal impaired-awareness with focal seizure with impaired consciousness and clarifying the clinical evidence of impaired responsiveness.
+- Added the 2025-published ESMO melanoma guideline to PANCE-0893 and checked PANCE-0883 against the ATA official guideline index.
+- Removed blank keyed-answer placeholders from all 20 distractor maps; exactly three nonempty non-keyed explanations remain per item (60/60).
+- QA and evidence report now consistently record 20/20 source/claim/distractor checks. Independent clinician review, full-bank semantic duplicate adjudication and inventory regeneration remain outstanding.
