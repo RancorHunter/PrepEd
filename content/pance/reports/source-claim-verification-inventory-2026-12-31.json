@@ -131,7 +131,7 @@
           "stem": "A patient with a moderate COPD exacerbation has increased dyspnea, sputum volume, and purulence without pneumonia. Which treatment is appropriate?",
           "answer": "C",
           "answerText": "Short-acting bronchodilators, systemic corticosteroid, and indicated antibiotics",
-          "rationale": "Acute exacerbations are initially treated with short-acting inhaled bronchodilators; systemic corticosteroids are recommended for up to 5 days in moderate/severe exacerbations. GOLD 2027 recommends antibiotics when sputum is purulent, prior sputum culture was positive, or ventilatory support is required.",
+          "rationale": "The increased dyspnea, sputum volume, and sputum purulence meet the GOLD 2027 antibiotic criterion: at least two of the four cardinal symptoms, with increased purulence among them. Short-acting bronchodilators are initial therapy, and a short systemic corticosteroid course is recommended for moderate/severe exacerbations.",
           "refs": [
             {
               "organization": "GOLD",
@@ -139,7 +139,10 @@
               "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2027 Report",
               "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antibiotics are indicated here because the patient has at least two cardinal symptoms and increased sputum purulence. Purulence by itself is not the full symptom-count rule in the GOLD 2027 report; prior positive sputum culture during a previous exacerbation or need for mechanical ventilation are separate indications."
+          }
         },
         {
           "id": "PANCE-0008",
@@ -1005,7 +1008,9 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "PARTIAL_SOURCE_VERIFICATION",
+      "sourceAuditSummary": "All 50 question claims and distractor explanations inspected. Official issuing-body currentness checks completed for selected questions only; claim-level source verification remains incomplete for all 50."
     },
     {
       "batch": 2,
