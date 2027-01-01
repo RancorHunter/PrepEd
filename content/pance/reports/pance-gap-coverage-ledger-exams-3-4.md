@@ -806,3 +806,10 @@ Batch 057 adds hematologic, rheumatologic, pulmonary/occupational, gastrointesti
 | Medication reconciliation—transitions of care | Written | PANCE-1200 |
 
 Batches 058–059 complete the 1,200-question draft inventory. These batches deliberately address remaining candidate gaps across endocrine, renal, occupational/pulmonary, gastrointestinal, obstetric, pediatric, neurologic, psychiatric, dermatologic, ophthalmologic, and professional-practice content. The earlier “Remaining gap-candidate checklist” is a historical planning list; topics listed there that appear in subsequent Written tables above are now covered. Structural QA is recorded separately for each batch. Source currency, semantic duplicate screening, and independent clinical review remain outstanding.
+
+
+## Semantic duplicate correction pass — 2026-12-31
+
+Fifty repeated clinical decisions identified in the full-bank high-similarity candidate screen were replaced with distinct objectives while preserving question IDs and balanced batch answer keys. The complete replacement register and rationale are in `content/pance/reports/semantic-duplicate-adjudication-2026-12-31.md`.
+
+**Outstanding:** source-by-source currentness and claim verification across the full bank; independent review by a qualified human clinician. The question bank remains draft and is not release-approved.
