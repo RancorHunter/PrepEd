@@ -302,3 +302,12 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Anchored PANCE-0950 to APA 2023 explicit hospitalization factors; added SOGC 2023 adenomyosis guidance to PANCE-0954. Updated PANCE-0955 to ACOG 2026 and made both TVUS and sampling explicit in the answer option.
 - Updated PANCE-0956 to ACOG Clinical Practice Guideline No. 13 (2026); replaced physician-specific AMA ethics sources with AAPA PA-profession ethical guidance for PANCE-0957/0958. Clarified ATS/ERS disagreement in PANCE-0960.
 - Reconciled QA to evidence_based_verified for all 20 items. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain outstanding.
+
+
+## Batch 048 final reconciliation — 2027-01-01
+
+- Rechecked PANCE-0961–PANCE-0980 for exact claim, key, rationale, pearl, reference currentness and all distractor explanations; removed blank keyed-answer placeholders from all 20 maps (60/60 non-keyed explanations retained).
+- Updated PANCE-0961 to the 2025 ACC/AHA/HRS/ISACHD/SCAI adult congenital heart disease guideline. Added the 2026 AHA endocarditis scientific statement to PANCE-0962.
+- Added 2025 NCCN bone-cancer guidance to PANCE-0970; made spinal MRI explicit for new focal lumbar pain with persistent candidemia in PANCE-0974; updated diabetic eye-screening source to ADA 2027 for PANCE-0977.
+- Clarified marrow/molecular requirements for ET and primary myelofibrosis classification. Rechecked HIVMA/IDSA CKD-in-HIV guidance and disclosed that the latest published guideline located remains 2014.
+- Reconciled QA to evidence_based_verified for all 20 questions. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain outstanding.
