@@ -546,7 +546,7 @@
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 68-year-old presents with fever, headache, neck stiffness, and altered mental status. Bacterial meningitis is suspected. After blood cultures and prompt dexamethasone, which empiric antimicrobial regimen is appropriate?",
+    "stem": "A 68-year-old presents with fever, headache, neck stiffness, and altered mental status. Bacterial meningitis is suspected. Blood cultures have been obtained, dexamethasone is given promptly, and local surveillance shows substantial cephalosporin-resistant pneumococcal disease. Which empiric antimicrobial regimen is appropriate?",
     "options": {
       "A": "Cefazolin alone",
       "B": "Acyclovir alone",
@@ -554,26 +554,27 @@
       "D": "IV vancomycin, ceftriaxone, and ampicillin"
     },
     "correctAnswer": "D",
-    "rationale": "Empiric adult bacterial meningitis therapy includes vancomycin plus a third-generation cephalosporin; add ampicillin in adults older than 50 or other Listeria-risk groups.",
+    "rationale": "Empiric therapy must cover resistant pneumococcus and Listeria in this older adult. Give IV ceftriaxone plus vancomycin when local pneumococcal resistance warrants it, and add ampicillin for Listeria risk in adults older than 60 years.",
     "distractorRationales": {
       "A": "Cefazolin does not provide adequate empiric coverage for the major community-acquired meningitis pathogens, including resistant pneumococcus and Listeria.",
       "B": "Acyclovir treats HSV encephalitis but does not provide empiric bacterial meningitis coverage.",
       "C": "Oral amoxicillin is inadequate for a critically ill patient with suspected meningitis and does not provide reliable CNS drug concentrations.",
       "D": ""
     },
-    "clinicalPearl": "Add ampicillin to empiric adult meningitis therapy in older adults to cover Listeria monocytogenes.",
+    "clinicalPearl": "For suspected bacterial meningitis, start parenteral therapy immediately; add ampicillin for Listeria risk and vancomycin when local resistant pneumococcal prevalence warrants it.",
     "references": [
       {
-        "organization": "Infectious Diseases Society of America",
-        "publicationDate": "2004; still referenced pending update",
-        "title": "Practice Guidelines for the Management of Bacterial Meningitis",
-        "url": "https://www.idsociety.org/practice-guideline/bacterial-meningitis/"
+        "organization": "World Health Organization",
+        "publicationDate": "2025",
+        "title": "WHO Guidelines on Meningitis Diagnosis, Treatment and Care",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK614844/"
       }
     ],
     "pediatric": false,
     "surgical": false,
     "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceClaimReview": "source-currentness and claim-level evidence checked 2026-12-31; see content/pance/reports/source-claim-verification-progress-2026-12-31.md"
   },
   {
     "id": "PANCE-0897",
