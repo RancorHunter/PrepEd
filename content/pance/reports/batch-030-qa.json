@@ -43,5 +43,16 @@
     "classificationPresent": true,
     "booleanOverlayFlags": true
   },
-  "status": "Draft authoring; item-level source verification remains incomplete. No evidence_based_verified claim."
+  "status": "Draft authoring; targeted source-currentness, keyed-claim, and distractor verification completed for all 20 questions.",
+  "sourceCurrency": "Targeted source-currentness and claim-level evidence verification completed for 20/20 questions; see batch-030-evidence-audit-2027-01-01.md. Explicit undated-source qualifications are recorded.",
+  "evidenceStatus": "complete targeted source/claim verification for 20/20 questions; not independent clinician review.",
+  "distractorReview": "All 60 non-keyed distractor explanations individually rewritten and matched to the actual option; keyed options have no distractor explanation.",
+  "auditReport": "content/pance/reports/batch-030-evidence-audit-2027-01-01.md",
+  "overall": "structural checks and targeted evidence/distractor verification pass for all 20 questions; semantic duplicate adjudication is tracked separately; independent clinical review not performed.",
+  "corrections": [
+    "Rewrote all 60 non-keyed distractor explanations after detecting incorrect option-to-rationale mappings.",
+    "Replaced generic source placeholders with identifiable sources and explicit currentness metadata.",
+    "Strengthened PANCE-0605 to specify IV pulse glucocorticoids for GCA with threatened vision.",
+    "Corrected malformed age text in PANCE-0620."
+  ]
 }
