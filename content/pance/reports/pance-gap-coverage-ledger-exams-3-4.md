@@ -753,3 +753,56 @@ Batch 056 adds cardiovascular, gastrointestinal, endocrine, infectious disease, 
 | Orbital cellulitis—postseptal signs | Written | PANCE-1160 |
 
 Batch 057 adds hematologic, rheumatologic, pulmonary/occupational, gastrointestinal, neurologic, pediatric, reproductive, and ophthalmologic coverage. Structural QA passed. Source currency and semantic duplicate screening remain deferred; independent clinician review has not been performed.
+
+
+## Written in Exam 4 Batch 058
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Cushing syndrome—initial screening | Written | PANCE-1161 |
+| MEN1—associated endocrine tumors | Written | PANCE-1162 |
+| Hyperosmolar hyperglycemic state—initial fluids | Written | PANCE-1163 |
+| Insulinoma—endogenous hyperinsulinemic hypoglycemia | Written | PANCE-1164 |
+| Postsurgical hypoparathyroidism—symptomatic hypocalcemia | Written | PANCE-1165 |
+| Focal segmental glomerulosclerosis—secondary causes | Written | PANCE-1166 |
+| Calcium oxalate stones—24-hour urine evaluation | Written | PANCE-1167 |
+| Type 4 renal tubular acidosis | Written | PANCE-1168 |
+| Coal workers’ pneumoconiosis—progressive massive fibrosis | Written | PANCE-1169 |
+| Chronic beryllium disease—BeLPT | Written | PANCE-1170 |
+| Lymphangioleiomyomatosis—diffuse cystic lung disease | Written | PANCE-1171 |
+| Pulmonary hypertension—right-heart catheterization | Written | PANCE-1172 |
+| Perforated peptic ulcer—urgent source control | Written | PANCE-1173 |
+| Gastric outlet obstruction—initial stabilization | Written | PANCE-1174 |
+| Hepatorenal syndrome-AKI—vasoconstrictor and albumin | Written | PANCE-1175 |
+| Lower GI bleeding—hemodynamic instability | Written | PANCE-1176 |
+| Preterm labor—antenatal corticosteroids | Written | PANCE-1177 |
+| Very preterm birth—magnesium neuroprotection | Written | PANCE-1178 |
+| Meconium aspiration syndrome | Written | PANCE-1179 |
+| Recurrent febrile pediatric UTI—VCUG evaluation | Written | PANCE-1180 |
+
+## Written in Exam 4 Batch 059
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Medullary thyroid carcinoma—MEN2/pheochromocytoma assessment | Written | PANCE-1181 |
+| Primary hyperaldosteronism—confirmatory testing | Written | PANCE-1182 |
+| Renal cell carcinoma—EPO-associated erythrocytosis | Written | PANCE-1183 |
+| Infected obstructing ureteral stone—urgent drainage | Written | PANCE-1184 |
+| Behavioral-variant frontotemporal dementia | Written | PANCE-1185 |
+| Myotonic dystrophy—cardiac conduction surveillance | Written | PANCE-1186 |
+| Anorexia nervosa—medical instability | Written | PANCE-1187 |
+| Bulimia nervosa—eating-disorder-focused CBT | Written | PANCE-1188 |
+| PTSD—trauma-focused psychotherapy | Written | PANCE-1189 |
+| Schizophrenia—clozapine for treatment resistance | Written | PANCE-1190 |
+| Pemphigus vulgaris—mucosal erosions and flaccid bullae | Written | PANCE-1191 |
+| Cutaneous small-vessel vasculitis—systemic evaluation | Written | PANCE-1192 |
+| Contact lens-associated bacterial keratitis | Written | PANCE-1193 |
+| Central retinal vein occlusion | Written | PANCE-1194 |
+| Endometrial cancer—postmenopausal bleeding evaluation | Written | PANCE-1195 |
+| Adenomyosis—heavy bleeding and dysmenorrhea | Written | PANCE-1196 |
+| Congenital hypothyroidism—newborn screening follow-up | Written | PANCE-1197 |
+| Developmental dysplasia of hip—older infant radiography | Written | PANCE-1198 |
+| Medical error disclosure | Written | PANCE-1199 |
+| Medication reconciliation—transitions of care | Written | PANCE-1200 |
+
+Batches 058–059 complete the 1,200-question draft inventory. These batches deliberately address remaining candidate gaps across endocrine, renal, occupational/pulmonary, gastrointestinal, obstetric, pediatric, neurologic, psychiatric, dermatologic, ophthalmologic, and professional-practice content. The earlier “Remaining gap-candidate checklist” is a historical planning list; topics listed there that appear in subsequent Written tables above are now covered. Structural QA is recorded separately for each batch. Source currency, semantic duplicate screening, and independent clinical review remain outstanding.
