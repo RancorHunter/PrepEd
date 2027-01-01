@@ -1,8 +1,8 @@
 {
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated from current batch files; source-level verification in progress",
+  "status": "inventory regenerated after Batch 049–050 source corrections; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -24903,7 +24903,7 @@
     },
     {
       "batch": 49,
-      "sha": "331fdce6dacd989f26bfe808cac0d40ae5d54774",
+      "sha": "4946091a401cf7cffaf4a5b0dce0f6424867d9a2",
       "questionCount": 20,
       "questions": [
         {
@@ -24917,12 +24917,29 @@
           "rationale": "A fixed narrowing near the aortic isthmus produces upper-extremity hypertension and diminished lower-extremity perfusion.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Adult coarctation of the aorta",
-              "url": "https://www.heart.org/en/health-topics/congenital-heart-defects/about-congenital-heart-defects/coarctation-of-the-aorta"
+              "organization": "American College of Cardiology / American Heart Association",
+              "publicationDate": "2025",
+              "title": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease",
+              "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Aortic regurgitation causes a widened pulse pressure, not delayed femoral pulses.",
+            "B": "",
+            "C": "Venous disease does not cause an arm-leg pressure gradient.",
+            "D": "HCM causes dynamic outflow obstruction, not lower-body hypoperfusion."
+          },
+          "clinicalPearl": "Check four-extremity blood pressures and femoral pulses when coarctation is suspected.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 adult congenital heart disease guideline recommends upper- and lower-extremity blood-pressure assessment in adults with coarctation. The arm–leg pressure gradient and delayed/weak femoral pulses support the diagnosis; cross-sectional imaging characterizes anatomy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2025 adult congenital heart disease guideline; no correction to answer required."
+          }
         },
         {
           "id": "PANCE-0982",
@@ -24935,12 +24952,29 @@
           "rationale": "TEE provides improved visualization of prosthetic valves and perivalvular complications.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Prosthetic valve endocarditis",
-              "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Endocarditis"
+              "organization": "European Society of Cardiology",
+              "publicationDate": "2023",
+              "title": "2023 ESC Guidelines for the management of endocarditis",
+              "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Stress testing is inappropriate in suspected active endocarditis.",
+            "B": "",
+            "C": "Coronary calcium scoring does not evaluate valve infection.",
+            "D": "Carotid ultrasound does not assess prosthetic valve vegetations."
+          },
+          "clinicalPearl": "A negative or limited TTE does not exclude prosthetic-valve endocarditis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "TEE is recommended when IE is suspected with a prosthetic valve and when TTE is negative or nondiagnostic. If suspicion remains high after inconclusive imaging, repeat TTE/TEE and consider cardiac CT or nuclear imaging."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ESC 2023 endocarditis guideline; TEE is indicated for suspected prosthetic-valve IE when TTE is nondiagnostic."
+          }
         },
         {
           "id": "PANCE-0983",
@@ -24953,12 +24987,29 @@
           "rationale": "Dihydropyridine calcium-channel blockers reduce vasospasm and are first-line pharmacotherapy for symptomatic Raynaud phenomenon.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Raynaud phenomenon—initial management",
-              "url": "https://www.niams.nih.gov/health-topics/raynauds-phenomenon"
+              "organization": "American Heart Association",
+              "publicationDate": "2026",
+              "title": "Primary and Secondary Raynaud: A Scientific Statement From the American Heart Association",
+              "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001464"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Nonselective beta blockade may aggravate peripheral vasospasm.",
+            "B": "Anticoagulation is not routine treatment for primary Raynaud.",
+            "C": "",
+            "D": "A glucocorticoid is not first-line treatment for uncomplicated primary Raynaud."
+          },
+          "clinicalPearl": "Cold avoidance and a dihydropyridine calcium-channel blocker are common initial measures.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2026 AHA scientific statement describes dihydropyridine calcium-channel blockers as first-line pharmacotherapy for clinically significant Raynaud phenomenon. Nifedipine is a reasonable answer; cold avoidance remains foundational."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2026 AHA scientific statement; nifedipine is a dihydropyridine first-line option."
+          }
         },
         {
           "id": "PANCE-0984",
@@ -24971,12 +25022,29 @@
           "rationale": "Silica exposure and silicosis increase susceptibility to active tuberculosis.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Silicosis and tuberculosis risk",
-              "url": "https://www.cdc.gov/niosh/silica/about/index.html"
+              "organization": "World Health Organization",
+              "publicationDate": "2021",
+              "title": "WHO consolidated guidelines on tuberculosis: systematic screening for tuberculosis disease",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK569336/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Pertussis risk is not specifically increased by silicosis.",
+            "B": "Legionella is not the classic occupational association.",
+            "C": "Pneumocystis is associated primarily with substantial cellular immunodeficiency.",
+            "D": ""
+          },
+          "clinicalPearl": "Screen for tuberculosis in people with significant silica exposure or silicosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "WHO identifies silica exposure and silicosis as major TB risk factors and recommends systematic TB disease screening for current and former workers exposed to silica. The keyed answer is supported."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against WHO TB screening guidance; silica exposure/silicosis is a strong TB risk factor."
+          }
         },
         {
           "id": "PANCE-0985",
@@ -24989,12 +25057,29 @@
           "rationale": "Repeated inhaled antigen exposure can cause immune-mediated bronchiolocentric and interstitial inflammation.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Hypersensitivity pneumonitis",
-              "url": "https://www.thoracic.org/statements/resources/interstitial-lung-disease/hypersensitivity-pneumonitis.pdf"
+              "organization": "American Thoracic Society / Japanese Respiratory Society / Asociación Latinoamericana de Tórax",
+              "publicationDate": "2020",
+              "title": "Diagnosis of Hypersensitivity Pneumonitis in Adults: An Official ATS/JRS/ALAT Clinical Practice Guideline",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "IPF usually causes progressive fibrotic disease rather than exposure-linked episodes.",
+            "C": "Lobar pneumonia usually presents with focal consolidation and acute infection.",
+            "D": "Pulmonary embolism does not explain recurrent antigen-linked symptoms and HRCT pattern."
+          },
+          "clinicalPearl": "Ask about birds, mold, and occupational antigens in unexplained interstitial lung disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Bird antigens are recognized inciting exposures. A compatible nonfibrotic HP HRCT pattern includes diffuse infiltration plus small-airway features such as ill-defined centrilobular nodules and expiratory air trapping. Exposure history and imaging support HP, but the stem does not establish certainty without multidisciplinary integration."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ATS/JRS/ALAT 2020 diagnostic guideline; the exposure and HRCT pattern are supportive but diagnosis should be integrated with clinical/radiologic/multidisciplinary assessment."
+          }
         },
         {
           "id": "PANCE-0986",
@@ -25007,12 +25092,29 @@
           "rationale": "Organic dust toxic syndrome is an acute febrile, flu-like response after heavy organic dust exposure.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Organic dust toxic syndrome",
-              "url": "https://www.cdc.gov/niosh/"
+              "organization": "American Journal of Respiratory and Critical Care Medicine review",
+              "publicationDate": "2024",
+              "title": "Respiratory Diseases Associated with Organic Dust Exposure",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11316665/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Silica exposure causes chronic pneumoconiosis, not an acute flu-like syndrome after hay handling.",
+            "B": "",
+            "C": "Asbestos disease is chronic and generally develops after long latency.",
+            "D": "Lung cancer does not cause reproducible acute symptoms after dust exposure."
+          },
+          "clinicalPearl": "A flu-like illness after heavy moldy organic dust exposure suggests organic dust toxic syndrome.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ODTS can begin within hours after heavy organic-dust exposure, with fever, malaise, myalgias and cough; it is generally self-limited over 1–5 days and differs from antigen-specific hypersensitivity pneumonitis. The hay exposure and short-lived flu-like illness support ODTS."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2024 occupational respiratory review; acute onset after heavy organic dust exposure and short self-limited course fit ODTS rather than antigen-specific HP."
+          }
         },
         {
           "id": "PANCE-0987",
@@ -25025,12 +25127,29 @@
           "rationale": "Diabetes, analgesic nephropathy, sickle cell disease, and severe pyelonephritis can cause papillary ischemia and necrosis.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Renal papillary necrosis",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK553103/"
+              "organization": "National Library of Medicine, NCBI Bookshelf",
+              "publicationDate": "Current online clinical review; page update metadata checked 2027-01-01",
+              "title": "Analgesic Nephropathy",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK541101/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Minimal change disease causes nephrotic-range proteinuria, not sloughed papillae.",
+            "B": "Renal infarction causes acute ischemic injury but not classic papillary sloughing.",
+            "C": "Glomerulonephritis typically causes glomerular hematuria and casts.",
+            "D": ""
+          },
+          "clinicalPearl": "Think of papillary necrosis with hematuria and sloughed tissue in an at-risk patient.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The current NCBI Bookshelf review describes analgesic-related medullary ischemia and papillary necrosis, with hematuria, renal colic and sloughed papillary tissue. Diabetes is an additional established cause of papillary necrosis; the combination in the stem supports the diagnosis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against current NCBI Bookshelf review; papillary sloughing, hematuria and diabetes/analgesic exposure support papillary necrosis."
+          }
         },
         {
           "id": "PANCE-0988",
@@ -25043,12 +25162,29 @@
           "rationale": "Type IV collagen disease affects glomerular basement membranes, cochlea, and ocular structures.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Alport syndrome",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "publicationDate": "Current online resource; date not displayed, accessed 2027-01-01",
+              "title": "Alport Syndrome",
               "url": "https://www.niddk.nih.gov/health-information/kidney-disease/alport-syndrome"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "IgA nephropathy does not explain the hearing and ocular abnormalities.",
+            "C": "ADPKD causes renal cysts and often hypertension, not this triad.",
+            "D": "Membranous nephropathy typically presents with nephrotic syndrome."
+          },
+          "clinicalPearl": "Persistent hematuria with hearing loss and ocular findings suggests Alport syndrome.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The classic combination of persistent hematuria, sensorineural hearing loss and ocular abnormalities is consistent with type IV collagen disease/Alport syndrome. The online page does not display a publication date; absence of a date is not evidence of obsolescence."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against current NIDDK online resource; date is not displayed."
+          }
         },
         {
           "id": "PANCE-0989",
@@ -25061,18 +25197,29 @@
           "rationale": "Fournier gangrene is a necrotizing soft-tissue infection of the perineum and requires immediate broad-spectrum IV antibiotics, resuscitation, and urgent surgical debridement.",
           "refs": [
             {
-              "organization": "Infectious Diseases Society of America",
-              "publicationDate": "2014; listed as current by IDSA as of 2026-12-31",
-              "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
+              "organization": "Infectious Diseases Society of America; World Society of Emergency Surgery / Surgical Infection Society Europe",
+              "publicationDate": "IDSA 2014 guideline remains posted as current on the IDSA guideline site; WSES/SIS-E 2018 consensus",
+              "title": "IDSA Practice Guidelines for Skin and Soft Tissue Infections; WSES/SIS-E Consensus Recommendations for Skin and Soft-Tissue Infections",
               "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
-            },
-            {
-              "organization": "World Society of Emergency Surgery / Surgical Infection Society Europe",
-              "publicationDate": "2018",
-              "title": "2018 WSES/SIS-E Consensus Conference: Recommendations for the Management of Skin and Soft-Tissue Infections",
-              "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-018-0219-9"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient oral therapy is unsafe in a rapidly progressive necrotizing infection with systemic toxicity.",
+            "B": "",
+            "C": "A superficial fungal infection does not explain crepitus, severe pain, shock, or rapidly spreading tissue necrosis.",
+            "D": "Surgical source control must not be delayed for culture results; obtain cultures during evaluation and treatment."
+          },
+          "clinicalPearl": "Suspected Fournier gangrene is a surgical emergency; do not delay debridement for imaging or culture results.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Necrotizing perineal infection requires immediate broad-spectrum IV antimicrobials, resuscitation and urgent surgical source control. The IDSA guideline supports broad empiric therapy for necrotizing fasciitis; WSES/SIS-E supports prompt debridement. Older guideline dates are disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against IDSA and WSES/SIS-E; urgent debridement and broad-spectrum IV antibiotics are required. Older guideline dates disclosed."
+          }
         },
         {
           "id": "PANCE-0990",
@@ -25085,12 +25232,29 @@
           "rationale": "Empiric therapy should cover gonorrhea and chlamydia when sexually transmitted epididymitis is likely.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Epididymitis in a sexually active young adult",
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "2021; current CDC STI Treatment Guidelines page accessed 2027-01-01",
+              "title": "Sexually Transmitted Infections Treatment Guidelines: Epididymitis",
               "url": "https://www.cdc.gov/std/treatment-guidelines/epididymitis.htm"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Cephalexin does not reliably cover the likely sexually transmitted pathogens.",
+            "B": "Antifungal therapy is not indicated for typical bacterial STI-associated epididymitis.",
+            "C": "Steroids do not eradicate the infection.",
+            "D": ""
+          },
+          "clinicalPearl": "Treat presumptive STI-associated epididymitis promptly and test for gonorrhea and chlamydia.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "For likely gonococcal/chlamydial acute epididymitis, CDC recommends ceftriaxone plus doxycycline. The stem supports presumptive STI coverage; add testing for gonorrhea/chlamydia and HIV/syphilis in clinical management."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against CDC STI Treatment Guidelines; ceftriaxone plus doxycycline is appropriate for likely gonococcal/chlamydial epididymitis."
+          }
         },
         {
           "id": "PANCE-0991",
@@ -25103,12 +25267,29 @@
           "rationale": "Osteoid osteoma is a small benign osteoblastic tumor with nocturnal pain responsive to NSAIDs.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Osteoid osteoma",
-              "url": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoid-osteoma/"
+              "organization": "American Academy of Orthopaedic Surgeons",
+              "publicationDate": "Current OrthoInfo online resource; date not displayed, accessed 2027-01-01",
+              "title": "Osteoid Osteoma",
+              "url": "https://orthoinfo.org/diseases--conditions/tumors/osteoid-osteoma"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Osteosarcoma is an aggressive malignant lesion, not a small nidus with classic NSAID response.",
+            "B": "",
+            "C": "Ewing sarcoma typically causes a destructive diaphyseal lesion and systemic symptoms.",
+            "D": "Osteomyelitis may cause fever and inflammatory changes, not a classic nidus."
+          },
+          "clinicalPearl": "Night pain relieved by NSAIDs and a small nidus strongly suggest osteoid osteoma.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "AAOS describes osteoid osteoma as a small nidus with reactive sclerosis, common in ages 4–25, with pain often worse at night and relieved by NSAIDs. The clinical and CT findings support the answer. Corrected population metadata to adolescent and pediatric overlay true."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against current AAOS OrthoInfo; adolescent population metadata corrected."
+          }
         },
         {
           "id": "PANCE-0992",
@@ -25121,12 +25302,29 @@
           "rationale": "Osteochondroma is a benign cartilage-capped exostosis with continuity of cortex and medullary canal.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
+              "organization": "American Academy of Orthopaedic Surgeons",
+              "publicationDate": "Current OrthoInfo online resource; date not displayed, accessed 2027-01-01",
               "title": "Osteochondroma",
-              "url": "https://orthoinfo.aaos.org/en/diseases--conditions/osteochondroma/"
+              "url": "https://orthoinfo.org/diseases--conditions/tumors/osteochondroma/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Ewing sarcoma is an aggressive malignant bone tumor.",
+            "C": "Osteomyelitis causes infection-related bone changes, not a classic exostosis.",
+            "D": "Osteoporosis causes reduced bone density, not a focal projection."
+          },
+          "clinicalPearl": "A cartilage-capped metaphyseal exostosis is the classic osteochondroma appearance.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "AAOS describes osteochondroma as a benign cartilage-capped bony outgrowth arising near a growth plate during childhood/adolescence. Cortical and medullary continuity is the classic radiographic distinction. Corrected population metadata to adolescent and pediatric overlay true."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against current AAOS OrthoInfo; adolescent population metadata corrected."
+          }
         },
         {
           "id": "PANCE-0993",
@@ -25139,12 +25337,29 @@
           "rationale": "Infected obstruction requires urgent source control with ureteral stent or nephrostomy in addition to antimicrobial therapy.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Sepsis—urinary source and obstruction",
-              "url": "https://www.auanet.org/guidelines-and-quality/guidelines/kidney-stones"
+              "organization": "European Association of Urology",
+              "publicationDate": "2025",
+              "title": "EAU Guidelines on Urolithiasis",
+              "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient care is unsafe in sepsis with obstruction.",
+            "B": "Waiting for spontaneous passage leaves the infected collecting system obstructed.",
+            "C": "",
+            "D": "Steroids worsen infection risk and do not relieve obstruction."
+          },
+          "clinicalPearl": "An infected obstructed collecting system is a urologic emergency requiring drainage.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "EAU identifies an infected obstructed kidney as a urologic emergency and recommends urgent decompression by ureteral stent or percutaneous nephrostomy, with antimicrobial therapy. The prior AUA general kidney-stone link was not sufficiently specific and has been replaced."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against EAU 2025; infected obstruction requires urgent decompression."
+          }
         },
         {
           "id": "PANCE-0994",
@@ -25157,12 +25372,29 @@
           "rationale": "Cat punctures inoculate organisms deeply; amoxicillin-clavulanate covers Pasteurella and common oral flora.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Animal bite—cat bite prophylaxis",
+              "organization": "Infectious Diseases Society of America",
+              "publicationDate": "2014 guideline remains posted on current IDSA guideline page; accessed 2027-01-01",
+              "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
               "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Cephalexin alone has unreliable Pasteurella coverage.",
+            "C": "Metronidazole alone lacks adequate aerobic coverage.",
+            "D": "Azithromycin is not preferred empiric prophylaxis for cat-bite polymicrobial flora."
+          },
+          "clinicalPearl": "Cat bites to the hand are high risk; provide irrigation and amoxicillin-clavulanate when indicated.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "IDSA recommends 3–5 days of preemptive antibiotics for moderate/severe hand bites and other high-risk bite wounds; amoxicillin-clavulanate provides aerobic and anaerobic coverage including Pasteurella. Older guideline date is disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against IDSA; hand bite is a high-risk wound for which preemptive amoxicillin-clavulanate is appropriate."
+          }
         },
         {
           "id": "PANCE-0995",
@@ -25171,16 +25403,33 @@
           "task": "pharmaceutical_therapeutics",
           "stem": "Patient with confirmed polycythemia vera and no contraindication to antiplatelet therapy. Standard baseline thrombosis prevention?",
           "answer": "D",
-          "answerText": "Clopidogrel plus thrombolysis",
+          "answerText": "Low-dose aspirin and phlebotomy to hematocrit below 45%",
           "rationale": "Low-dose aspirin and phlebotomy to maintain hematocrit below 45% reduce thrombotic risk in most patients.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Polycythemia vera—thrombosis prevention",
+              "organization": "National Comprehensive Cancer Network; European LeukemiaNet",
+              "publicationDate": "NCCN Myeloproliferative Neoplasms guideline, version 1.2025; CYTO-PV 2013 and ECLAP 2004 foundational trials",
+              "title": "NCCN Guidelines: Myeloproliferative Neoplasms; CYTO-PV and ECLAP evidence",
               "url": "https://www.nccn.org/guidelines/category_1"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine full-dose anticoagulation is not indicated for every patient without another indication.",
+            "B": "Clopidogrel plus thrombolysis is not baseline thrombosis prevention for polycythemia vera.",
+            "C": "Observation alone leaves preventable thrombotic risk untreated.",
+            "D": "Full-dose anticoagulation is not indicated for every patient without another indication."
+          },
+          "clinicalPearl": "In polycythemia vera, control hematocrit below 45% and use low-dose aspirin if appropriate.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Low-dose aspirin when not contraindicated and phlebotomy to maintain hematocrit below 45% are standard baseline thrombosis-risk reduction for most patients with PV. Full-dose anticoagulation is not routine absent another indication. Detected an answer-key/options mismatch and corrected the option mapping while preserving the existing D key."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Corrected answer-option mapping: D now contains low-dose aspirin plus phlebotomy; B is the distractor full-dose anticoagulation. Correct key remains D."
+          }
         },
         {
           "id": "PANCE-0996",
@@ -25193,30 +25442,64 @@
           "rationale": "The BCR::ABL1 fusion defines CML and drives constitutive tyrosine kinase activity.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Chronic myeloid leukemia",
-              "url": "https://www.cancer.gov/types/leukemia/patient/cml-treatment-pdq"
+              "organization": "National Cancer Institute",
+              "publicationDate": "Current NCI PDQ online resource; accessed 2027-01-01",
+              "title": "Chronic Myeloid Leukemia Treatment (PDQ®)",
+              "url": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CLL is a mature lymphoid neoplasm and does not produce BCR::ABL1.",
+            "B": "AML is an acute myeloid neoplasm with blast proliferation.",
+            "C": "",
+            "D": "Hairy cell leukemia usually causes cytopenias and splenomegaly, not marked granulocytic leukocytosis."
+          },
+          "clinicalPearl": "Confirm suspected CML with BCR::ABL1 testing.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NCI describes BCR::ABL1 as the defining molecular abnormality and includes cytogenetic/FISH/RT-PCR testing in diagnostic evaluation. The leukocytosis, left shift, basophilia and splenomegaly are consistent with CML. Current page has no explicit publication date in the retrieved view."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against NCI PDQ; BCR::ABL1 establishes CML in the stated clinical context."
+          }
         },
         {
           "id": "PANCE-0997",
           "domain": "Psychiatry/Behavioral",
           "topic": "Illness anxiety disorder",
           "task": "most_likely_diagnosis",
-          "stem": "Patient has minimal physical symptoms but persistent fear of serious disease despite repeated reassuring evaluations and frequent body checking. Diagnosis?",
+          "stem": "Patient has minimal physical symptoms but persistent fear of serious disease for 8 months despite repeated reassuring evaluations and frequent body checking. Diagnosis?",
           "answer": "B",
           "answerText": "Illness anxiety disorder",
           "rationale": "Illness anxiety disorder features preoccupation with serious illness despite absent or mild somatic symptoms.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Illness anxiety disorder",
-              "url": "https://www.psychiatry.org/patients-families/illness-anxiety-disorder"
+              "organization": "American Psychological Association",
+              "publicationDate": "Updated 2023-11-15",
+              "title": "APA Dictionary of Psychology: Illness Anxiety Disorder",
+              "url": "https://dictionary.apa.org/illness-anxiety-disorder"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Somatic symptom disorder centers on distressing physical symptoms and excessive thoughts or behaviors about them.",
+            "B": "",
+            "C": "Factitious disorder involves intentional falsification or induction of symptoms.",
+            "D": "Panic disorder features recurrent panic attacks rather than persistent disease preoccupation."
+          },
+          "clinicalPearl": "Illness anxiety is dominated by fear of disease, often with minimal somatic symptoms.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "APA describes illness anxiety as excessive preoccupation with having/acquiring illness, high health anxiety and minimal or no significant somatic symptoms, often with checking behaviors. Added an 8-month duration to support the DSM-5-TR minimum duration criterion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against APA definition; added duration of 8 months to align with DSM-5-TR duration criterion."
+          }
         },
         {
           "id": "PANCE-0998",
@@ -25229,30 +25512,64 @@
           "rationale": "Delusional disorder involves persistent delusions without the broader characteristic syndrome of schizophrenia.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Delusional disorder",
-              "url": "https://www.psychiatry.org/patients-families/schizophrenia"
+              "organization": "Merck Manual Professional Edition",
+              "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+              "title": "Delusional Disorder",
+              "url": "https://www.merckmanuals.com/professional/psychiatric-disorders/schizophrenia-and-related-disorders/delusional-disorder"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Schizophrenia requires a broader symptom pattern and functional impairment.",
+            "C": "Brief psychotic disorder lasts less than one month.",
+            "D": "Schizoaffective disorder requires prominent mood episodes alongside schizophrenia-spectrum symptoms."
+          },
+          "clinicalPearl": "A circumscribed persistent delusion with otherwise preserved functioning suggests delusional disorder.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The DSM-5-TR criteria summarized by Merck require at least one delusion for at least one month, no prior schizophrenia criterion, no significant functional impairment, and exclusion of other causes. The 8-month duration and preserved function support the keyed diagnosis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against DSM-5-TR criteria summarized by Merck; no correction required."
+          }
         },
         {
           "id": "PANCE-0999",
           "domain": "Reproductive",
-          "topic": "Ovarian torsion",
+          "topic": "Uterine rupture during trial of labor after cesarean",
           "task": "clinical_intervention",
-          "stem": "Patient with known ovarian cyst develops sudden severe unilateral pelvic pain and vomiting. Best next step?",
+          "stem": "A patient undergoing a trial of labor after a prior cesarean suddenly develops persistent fetal bradycardia, vaginal bleeding, and loss of fetal station. Uterine rupture is suspected. What is the immediate management?",
           "answer": "C",
-          "answerText": "Urgent gynecologic evaluation for possible operative detorsion",
-          "rationale": "Ovarian torsion threatens ovarian viability and requires urgent gynecologic assessment; Doppler flow does not reliably exclude torsion.",
+          "answerText": "Proceed with emergent operative delivery and laparotomy",
+          "rationale": "Suspected uterine rupture with fetal bradycardia requires emergent operative delivery as quickly as safely possible; do not delay for confirmatory imaging.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Ovarian torsion",
-              "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2025",
+              "title": "ACOG Clinical Practice Guideline No. 22: Intrapartum Fetal Heart Rate Monitoring: Interpretation and Management",
+              "url": "https://www.acog.org/clinical/clinical-guidance/clinical-practice-guideline/articles/2025/09/intrapartum-fetal-heart-rate-monitoring-interpretation-and-management"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Continued labor risks catastrophic maternal hemorrhage and fetal hypoxia.",
+            "B": "Tocolysis does not treat uterine rupture and would dangerously delay definitive management.",
+            "C": "",
+            "D": "Ultrasound must not delay operative management when uterine rupture is suspected with persistent fetal bradycardia."
+          },
+          "clinicalPearl": "During TOLAC, sudden fetal bradycardia with loss of station or bleeding should prompt immediate concern for uterine rupture and emergency operative delivery.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 ACOG guideline states that when uterine rupture is likely and fetal bradycardia is present, emergent operative delivery is the best approach. Replaced a probable duplicate ovarian-torsion item with a distinct uterine-rupture emergency scenario."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Replaced duplicate torsion decision with a distinct uterine-rupture scenario and updated source to ACOG 2025 CPG No. 22."
+          }
         },
         {
           "id": "PANCE-1000",
@@ -25265,18 +25582,44 @@
           "rationale": "A stable pregnancy of unknown location requires serial assessment; one low hCG and nondiagnostic scan do not establish location.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Ectopic pregnancy—pregnancy of unknown location",
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2018; currentness status requires confirmation against the live ACOG guideline index",
+              "title": "Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
               "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A single nondiagnostic scan does not prove ectopic pregnancy.",
+            "B": "Empiric methotrexate risks interrupting a potentially viable intrauterine pregnancy without adequate diagnosis.",
+            "C": "Follow-up is essential because rupture can occur despite initially mild symptoms.",
+            "D": ""
+          },
+          "clinicalPearl": "In a stable pregnancy of unknown location, arrange close serial follow-up and clear emergency precautions.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted check completed; formal guideline reaffirmation/update status remains open",
+            "claimAssessment": "ACOG describes pregnancy of unknown location as a transient state rather than a final diagnosis; in a stable patient, serial quantitative hCG and repeat transvaginal ultrasound are appropriate to establish location and avoid inappropriate methotrexate. The bulletin is older; no replacement was confirmed in this pass, so formal reaffirmation/update status remains an explicit open currentness check."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; currentness caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "Keyed management is appropriate for a stable pregnancy of unknown location; older ACOG bulletin status remains open for explicit reaffirmation check."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted item-level evidence audit completed for 20 questions; 19 currentness records closed and one ACOG source-status caveat remains",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 19,
+        "openSourceStatusIds": [
+          "PANCE-1000"
+        ],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 50,
-      "sha": "0e0edd582dc58a92a32aaa9ba11e4b9316e6e060",
+      "sha": "e5e81cde959f69fd45c3234d874e964c8f414c28",
       "questionCount": 20,
       "questions": [
         {
@@ -25290,12 +25633,29 @@
           "rationale": "Short bowel syndrome reduces absorptive surface and often accelerates transit, impairing fluid, nutrient, and micronutrient absorption. Effects depend on remaining bowel and colonic continuity.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Short bowel syndrome",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Short Bowel Syndrome",
               "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/short-bowel-syndrome"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Parietal-cell loss affects acid and intrinsic factor but does not explain broad malabsorption after intestinal resection.",
+            "B": "Colonic fermentation may salvage energy; its failure is not the primary mechanism.",
+            "C": "Excess bicarbonate is not the defining consequence of bowel resection and does not explain loss of absorptive capacity.",
+            "D": ""
+          },
+          "clinicalPearl": "Assess hydration, weight, electrolytes, fat-soluble vitamins, and trace elements after major small-bowel resection.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NIDDK describes malabsorption, diarrhea, dehydration and nutrient deficiencies after loss of functional small intestine. The remaining bowel length, ileum/colon preservation and adaptation determine the clinical pattern."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Keyed mechanism and rationale confirmed; nutrient deficiencies reflect reduced functional absorptive bowel length and rapid transit, modified by remaining ileum and colon."
+          }
         },
         {
           "id": "PANCE-1002",
@@ -25308,12 +25668,29 @@
           "rationale": "Type 1 autoimmune pancreatitis is an IgG4-related disease that may cause painless jaundice, diffuse pancreatic enlargement, and elevated serum IgG4; malignancy must be carefully excluded before treatment.",
           "refs": [
             {
-              "organization": "American College of Gastroenterology",
-              "publicationDate": "",
-              "title": "Clinical Guideline: Diagnosis and Management of Autoimmune Pancreatitis",
-              "url": "https://journals.lww.com/ajg/"
+              "organization": "Japan Pancreas Society / Japanese Society of Gastroenterology",
+              "publicationDate": "2020 guideline; amendment published 2022",
+              "title": "Amendment of the Japanese consensus guidelines for autoimmune pancreatitis, 2020",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8938398/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Pancreatic adenocarcinoma can cause painless jaundice but more often produces a focal mass and does not explain the characteristic diffuse enlargement and IgG4-related pattern.",
+            "B": "",
+            "C": "Acute gallstone pancreatitis usually presents with acute epigastric pain and elevated pancreatic enzymes rather than painless obstructive jaundice with diffuse enlargement.",
+            "D": "Chronic calcific pancreatitis is associated with pancreatic calcifications, chronic pain, and exocrine or endocrine insufficiency rather than the described IgG4 pattern."
+          },
+          "clinicalPearl": "Consider IgG4-related autoimmune pancreatitis with painless jaundice and diffuse pancreatic enlargement, but exclude pancreatic malignancy before steroid therapy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2020 consensus describes elevated IgG4 and a capsule-like rim/diffuse enlargement as supportive of type 1 autoimmune pancreatitis. IgG4 can also be elevated in pancreatic cancer, so malignancy cannot be excluded by IgG4 alone; the existing rationale correctly requires careful cancer exclusion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2020 Japanese consensus amended 2022; retained explicit warning that high IgG4 does not exclude pancreatic cancer."
+          }
         },
         {
           "id": "PANCE-1003",
@@ -25326,12 +25703,29 @@
           "rationale": "Diffuse dilation without a transition point early after surgery supports postoperative ileus. Initial care is supportive: correct fluids and electrolytes, mobilize, minimize opioids, and advance diet as bowel function returns.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Postoperative ileus—supportive management",
-              "url": "https://fascrs.org/"
+              "organization": "American Society of Colon and Rectal Surgeons / Society of American Gastrointestinal and Endoscopic Surgeons",
+              "publicationDate": "2023",
+              "title": "Clinical Practice Guidelines for Enhanced Recovery After Colon and Rectal Surgery",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9839829/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "An antimotility agent can worsen ileus and is not appropriate treatment.",
+            "B": "There is no evidence of mechanical obstruction, ischemia, perforation, or indication for immediate laparotomy.",
+            "C": "",
+            "D": "Colonoscopic decompression is for selected acute colonic pseudo-obstruction, not uncomplicated generalized ileus."
+          },
+          "clinicalPearl": "A transition point suggests mechanical obstruction; diffuse postoperative dilation without one supports ileus.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2023 ERAS guideline supports early mobilization, early feeding, opioid-sparing care and appropriate perioperative fluid/electrolyte management. These are consistent with supportive management of uncomplicated postoperative ileus; exclude mechanical obstruction and complications."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ASCRS/SAGES 2023 ERAS recommendations; no indication for immediate surgery in uncomplicated ileus without transition point or complication."
+          }
         },
         {
           "id": "PANCE-1004",
@@ -25344,12 +25738,29 @@
           "rationale": "Lambert-Eaton is a presynaptic neuromuscular-junction disorder caused by antibodies to voltage-gated calcium channels. Autonomic symptoms, hyporeflexia, proximal weakness, and postexercise facilitation are characteristic; it is associated with small-cell lung carcinoma.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Lambert-Eaton myasthenic syndrome",
+              "organization": "National Institute of Neurological Disorders and Stroke",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Lambert-Eaton Myasthenic Syndrome",
               "url": "https://www.ninds.nih.gov/health-information/disorders/lambert-eaton-myasthenic-syndrome"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Myasthenia gravis typically worsens with repeated use and often causes ocular or bulbar symptoms; reflexes remain intact.",
+            "B": "ALS causes upper and lower motor-neuron findings, not exercise-related facilitation and autonomic symptoms.",
+            "C": "Polymyositis causes inflammatory proximal myopathy but not facilitation or reflexes that improve after exercise.",
+            "D": ""
+          },
+          "clinicalPearl": "In an older smoker with Lambert-Eaton syndrome, evaluate for small-cell lung cancer.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The clinical pattern of proximal weakness, autonomic symptoms, hyporeflexia with postexercise facilitation and association with small-cell lung cancer is characteristic of LEMS. The NINDS page is an educational resource rather than a formal practice guideline."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Clinical pattern supports presynaptic neuromuscular junction disorder; screen for associated small-cell lung cancer."
+          }
         },
         {
           "id": "PANCE-1005",
@@ -25362,12 +25773,29 @@
           "rationale": "GBS can cause life-threatening autonomic dysfunction, including labile pressure, arrhythmias, and urinary retention. Close rhythm, hemodynamic, and respiratory monitoring is essential; IVIG or plasma exchange is considered according to severity.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Guillain-Barré syndrome—autonomic instability",
-              "url": "https://www.ninds.nih.gov/health-information/disorders/guillain-barre-syndrome"
+              "organization": "European Academy of Neurology / Peripheral Nerve Society",
+              "publicationDate": "2023",
+              "title": "European Academy of Neurology/Peripheral Nerve Society Guideline on diagnosis and treatment of Guillain–Barré syndrome",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1111/ene.16073"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Corticosteroids have not demonstrated benefit as routine disease-modifying treatment for GBS.",
+            "B": "",
+            "C": "A single rate-control drug does not address unpredictable autonomic instability and could worsen hypotension or bradycardia.",
+            "D": "Unmonitored activity is unsafe with evolving autonomic and neuromuscular complications."
+          },
+          "clinicalPearl": "Monitor forced vital capacity, inspiratory force, cardiac rhythm, and blood pressure in GBS.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "GBS may cause severe autonomic dysfunction, including blood-pressure instability and arrhythmias, in addition to respiratory failure. Continuous cardiac/hemodynamic monitoring and serial respiratory assessment are appropriate in a hospitalized patient with these features."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2023 EAN/PNS GBS guidance; autonomic instability warrants monitored inpatient care."
+          }
         },
         {
           "id": "PANCE-1006",
@@ -25380,12 +25808,29 @@
           "rationale": "A functionally significant acute MS relapse is commonly treated with high-dose corticosteroids to accelerate recovery. Steroids shorten relapse duration but do not alter long-term disease course.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Multiple sclerosis—acute relapse treatment",
-              "url": "https://www.nationalmssociety.org/"
+              "organization": "National Institute for Health and Care Excellence",
+              "publicationDate": "2022; current NICE NG220 online guideline accessed 2027-01-01",
+              "title": "Multiple sclerosis in adults: management (NG220)",
+              "url": "https://www.nice.org.uk/guidance/ng220/chapter/Recommendations"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "There is no evidence of bacterial infection; antibiotics do not treat inflammatory demyelination.",
+            "C": "Opioids do not treat the inflammatory relapse or restore optic-nerve function.",
+            "D": "Aspirin has no role in treating acute demyelination."
+          },
+          "clinicalPearl": "Exclude pseudo-relapse triggers such as infection or fever before treating a presumed MS relapse.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NICE recommends high-dose methylprednisolone for functionally significant MS relapses after excluding infection/pseudo-relapse. Steroids accelerate recovery but do not change long-term disease progression; not every mild relapse requires treatment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against NICE NG220; high-dose corticosteroids are appropriate for functionally significant relapse after infection excluded."
+          }
         },
         {
           "id": "PANCE-1007",
@@ -25398,12 +25843,29 @@
           "rationale": "Urease-producing organisms such as Proteus hydrolyze urea, increasing ammonia and urinary alkalinity. This promotes magnesium ammonium phosphate stones, which can form staghorn calculi.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Struvite nephrolithiasis",
-              "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones"
+              "organization": "European Association of Urology",
+              "publicationDate": "2025",
+              "title": "EAU Guidelines on Urolithiasis",
+              "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Calcium oxalate stones are common but not specifically associated with urease infection and alkaline urine.",
+            "B": "Uric acid stones are favored by acidic urine, opposite this presentation.",
+            "C": "Cystine stones result from inherited cystinuria, not urease infection.",
+            "D": ""
+          },
+          "clinicalPearl": "A staghorn calculus with recurrent Proteus infection strongly suggests struvite.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "EAU describes infection stones as struvite and/or carbonate apatite/ammonium urate associated with urease-producing bacteria; Proteus is a common urease-positive organism and alkaline urine supports struvite precipitation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against EAU 2025; urease-producing Proteus and alkaline urine support struvite composition."
+          }
         },
         {
           "id": "PANCE-1008",
@@ -25416,12 +25878,29 @@
           "rationale": "Lithium impairs collecting-duct responsiveness to ADH, causing nephrogenic DI. Failure of urine osmolality to rise after desmopressin supports renal resistance rather than deficient ADH secretion.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Nephrogenic diabetes insipidus—lithium",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "publicationDate": "Current online resource; accessed 2027-01-01",
+              "title": "Diabetes Insipidus",
               "url": "https://www.niddk.nih.gov/health-information/kidney-disease/diabetes-insipidus"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Central DI generally shows a substantial rise in urine osmolality after desmopressin because the kidney can respond.",
+            "B": "",
+            "C": "SIADH causes water retention and usually hyponatremia, not hypernatremic dilute polyuria.",
+            "D": "Primary polydipsia usually suppresses plasma osmolality and does not explain hypernatremia with renal concentrating failure."
+          },
+          "clinicalPearl": "Lithium is a classic cause of acquired nephrogenic DI; assess volume status and sodium carefully.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "NIDDK identifies lithium and other medicines as causes of nephrogenic DI, in which the kidney fails to respond to vasopressin. Hypernatremic dilute polyuria with minimal desmopressin response supports nephrogenic rather than central DI."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against NIDDK; lithium is a cause of nephrogenic DI and poor desmopressin response indicates renal resistance."
+          }
         },
         {
           "id": "PANCE-1009",
@@ -25434,12 +25913,29 @@
           "rationale": "In stable suspected native vertebral osteomyelitis, obtain blood cultures and, when these do not establish the pathogen, image-guided biopsy before empiric antibiotics when safe. Treat immediately if sepsis or neurologic compromise occurs.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Vertebral osteomyelitis—microbiologic diagnosis",
+              "organization": "Infectious Diseases Society of America",
+              "publicationDate": "2015; guideline remains posted by IDSA as current on its guideline site, accessed 2027-01-01",
+              "title": "IDSA Clinical Practice Guidelines for the Diagnosis and Treatment of Native Vertebral Osteomyelitis in Adults",
               "url": "https://www.idsociety.org/practice-guideline/vertebral-osteomyelitis/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "A superficial skin swab is not representative of infected vertebral disc or bone.",
+            "C": "Sputum culture is not appropriate for localized spinal infection without a pulmonary source.",
+            "D": "MRI identifies anatomy but cannot determine the causative organism or susceptibility."
+          },
+          "clinicalPearl": "For stable vertebral osteomyelitis, secure microbiology before antibiotics when safe; never delay therapy in sepsis or neurologic compromise.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "IDSA recommends blood cultures and image-guided aspiration/biopsy when a microbiologic diagnosis is not established. In hemodynamically stable patients with a stable neurologic examination, empiric antibiotics may be withheld until microbiology is obtained; do not delay treatment in sepsis or neurologic compromise. Older guideline date disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against IDSA 2015; stable patient should have blood cultures and biopsy when blood cultures do not establish the organism before empiric antibiotics if safe."
+          }
         },
         {
           "id": "PANCE-1010",
@@ -25452,12 +25948,29 @@
           "rationale": "Fulminant CDI requires high-dose enteral vancomycin plus IV metronidazole; rectal vancomycin may be added when ileus limits colonic delivery. Seek urgent surgical input for megacolon, perforation, or deterioration.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Clostridioides difficile—fulminant disease",
-              "url": "https://www.idsociety.org/practice-guideline/clostridioides-difficile/"
+              "organization": "Infectious Diseases Society of America / Society for Healthcare Epidemiology of America",
+              "publicationDate": "2017 guideline; 2021 focused update did not replace the fulminant CDI regimen",
+              "title": "Clinical Practice Guideline for Clostridioides difficile Infection in Adults and Children",
+              "url": "https://www.idsociety.org/practice-guideline/clostridium-difficile/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Metronidazole alone is inadequate for fulminant CDI.",
+            "B": "This combination does not appropriately treat C. difficile colitis.",
+            "C": "",
+            "D": "Antimotility treatment is unsafe in severe colitis with ileus and systemic toxicity."
+          },
+          "clinicalPearl": "Hypotension, shock, ileus, or megacolon defines fulminant CDI and requires urgent escalation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The fulminant CDI regimen remains high-dose oral/enteral vancomycin plus IV metronidazole; add rectal vancomycin when ileus limits enteral delivery. Hypotension and ileus meet fulminant criteria. The 2017 source age is disclosed; 2021 update focused on fidaxomicin and bezlotoxumab."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against IDSA/SHEA 2017 fulminant CDI regimen; 2021 update did not replace this regimen."
+          }
         },
         {
           "id": "PANCE-1011",
@@ -25470,12 +25983,29 @@
           "rationale": "Acute splenic sequestration causes rapid pooling of blood in the spleen, acute anemia, and potentially shock. Stabilize circulation and transfuse packed red cells cautiously; reassess because sequestered cells may re-enter circulation and cause hyperviscosity.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Sickle cell disease—acute splenic sequestration",
-              "url": "https://www.nhlbi.nih.gov/health-topics/evidence-based-management-sickle-cell-disease"
+              "organization": "American Academy of Pediatrics; Canadian Paediatric Society",
+              "publicationDate": "AAP clinical report 2024; CPS position statement 2022",
+              "title": "Health Supervision for Children and Adolescents With Sickle Cell Disease; Acute Complications in Children With Sickle Cell Disease",
+              "url": "https://publications.aap.org/pediatrics/article/154/2/e2024066842/197803/Health-Supervision-for-Children-and-Adolescents"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Oral iron does not correct acute life-threatening sequestration and must not delay stabilization.",
+            "B": "",
+            "C": "Hydroxyurea is preventive therapy, not sole treatment for acute hemodynamic compromise.",
+            "D": "The primary problem is red-cell sequestration, not thrombocytopenia requiring platelet replacement."
+          },
+          "clinicalPearl": "Teach caregivers to recognize sudden splenic enlargement and pallor as an emergency in young children with sickle cell disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Acute splenic sequestration is a potentially fatal pediatric emergency. Prompt stabilization and cautious packed red-cell transfusion are appropriate for severe/symptomatic anemia; transfuse in small aliquots and reassess because sequestered red cells may return to circulation and cause hyperviscosity. The option and rationale correctly emphasize cautious transfusion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against AAP 2024 and CPS 2022; urgent cautious transfusion with reassessment is appropriate due risk of rapid autotransfusion/hyperviscosity."
+          }
         },
         {
           "id": "PANCE-1012",
@@ -25488,12 +26018,29 @@
           "rationale": "Suspected immune TTP is a hematologic emergency. Begin plasma exchange promptly without waiting for ADAMTS13 results, alongside immunosuppression; caplacizumab and rituximab may be incorporated per specialist guidance.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "TTP—urgent plasma exchange",
-              "url": "https://www.hematology.org/education/patients/anemia/thrombotic-thrombocytopenic-purpura"
+              "organization": "International Society on Thrombosis and Haemostasis",
+              "publicationDate": "2020",
+              "title": "ISTH Guidelines for the Diagnosis and Treatment of Thrombotic Thrombocytopenic Purpura",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting for confirmation risks fatal progression; treat based on clinical suspicion.",
+            "B": "Platelet transfusion is generally avoided unless life-threatening bleeding is present because it may worsen microvascular thrombosis.",
+            "C": "Steroids alone are inadequate initial therapy and do not replace plasma exchange.",
+            "D": ""
+          },
+          "clinicalPearl": "Do not delay plasma exchange for ADAMTS13 confirmation when clinical suspicion is high.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "For high clinical suspicion of immune TTP, obtain ADAMTS13 samples before plasma therapy, then start therapeutic plasma exchange and corticosteroids without waiting for results; consider early caplacizumab and specialist consultation. The answer is supported."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ISTH 2020; sample ADAMTS13 before plasma, then initiate TPE and steroids without waiting for result in high-suspicion iTTP."
+          }
         },
         {
           "id": "PANCE-1013",
@@ -25506,12 +26053,35 @@
           "rationale": "A history of estrogen-sensitive breast cancer is a major contraindication to systemic menopausal hormone therapy in routine practice. Offer nonhormonal treatment and coordinate with oncology, accounting for concurrent endocrine therapy and interactions.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Menopause—hormone-sensitive breast cancer",
-              "url": "https://menopause.org/"
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2021",
+              "title": "Clinical Consensus No. 2: Treatment of Urogenital Symptoms in Individuals With a History of Estrogen-dependent Breast Cancer",
+              "url": "https://www.acog.org/clinical/clinical-guidance/clinical-consensus/articles/2021/12/treatment-of-urogenital-symptoms-in-individuals-with-a-history-of-estrogen-dependent-breast-cancer"
+            },
+            {
+              "organization": "The North American Menopause Society",
+              "publicationDate": "2023-06",
+              "title": "The 2023 Nonhormone Therapy Position Statement of The North American Menopause Society",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37252752/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Systemic estrogen may stimulate hormone-sensitive disease and should not be prescribed routinely here.",
+            "C": "Adding progestogen does not make systemic therapy safe after ER-positive breast cancer.",
+            "D": "Compounded bioidentical products are not proven safer and do not remove estrogen-related risk."
+          },
+          "clinicalPearl": "For vasomotor symptoms after hormone-sensitive breast cancer, prioritize nonhormonal therapy and coordinate with oncology.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Systemic menopausal hormone therapy is generally avoided after estrogen-receptor-positive breast cancer; the 2023 Menopause Society position statement identifies history of estrogen-sensitive cancer as a contraindication to hormone therapy and supports evidence-based nonhormonal options for vasomotor symptoms. ACOG 2021 consensus provides breast-cancer survivor treatment context but is focused on urogenital symptoms."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against ACOG 2021 breast-cancer survivor consensus and The Menopause Society 2023 nonhormone position statement; avoid routine systemic estrogen after ER-positive cancer and discuss evidence-based nonhormonal vasomotor therapies with oncology coordination."
+          }
         },
         {
           "id": "PANCE-1014",
@@ -25524,12 +26094,29 @@
           "rationale": "Progestin-only methods are generally suitable in the early postpartum period, including during breastfeeding, when no method-specific contraindication exists. Estrogen-containing combined methods are restricted early postpartum because of VTE risk and may affect lactation.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Postpartum contraception—progestin-only method",
-              "url": "https://www.cdc.gov/contraception/hcp/usmec/index.html"
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "2024",
+              "title": "U.S. Medical Eligibility Criteria for Contraceptive Use, 2024",
+              "url": "https://www.cdc.gov/mmwr/volumes/73/rr/rr7304a1.htm"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Combined oral contraception contains estrogen and is not preferred early postpartum because of elevated VTE risk.",
+            "B": "The vaginal ring is combined hormonal contraception and carries the same early-postpartum concern.",
+            "C": "",
+            "D": "The patch is also an estrogen-containing combined method and is not appropriate at 3 weeks postpartum."
+          },
+          "clinicalPearl": "Assess postpartum timing, breastfeeding, and VTE risk; progestin-only options are often appropriate early.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "At 3 weeks postpartum while breastfeeding, estrogen-containing combined hormonal contraception is contraindicated before 21 days and remains restricted thereafter according to VTE risk; progestin-only methods are generally suitable when method-specific contraindications are absent."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against CDC US MEC 2024; combined estrogen-containing methods are not appropriate at 3 weeks postpartum while breastfeeding; progestin-only methods are acceptable in absence of contraindications."
+          }
         },
         {
           "id": "PANCE-1015",
@@ -25542,12 +26129,29 @@
           "rationale": "A stable patient with appropriately selected unruptured ectopic pregnancy may receive methotrexate. Eligibility depends on stability, ectopic size and hCG, absence of contraindications, and reliable follow-up; provide emergency precautions.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Ectopic pregnancy—methotrexate eligibility",
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2018; currentness/reaffirmation status not confirmed in this pass",
+              "title": "Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
               "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Hysterectomy is not indicated for a stable medically eligible patient with unruptured tubal ectopic pregnancy.",
+            "B": "",
+            "C": "Serial hCG is essential to confirm resolution and detect failure; rupture can occur during follow-up.",
+            "D": "Oxytocin treats uterine atony and does not resolve ectopic pregnancy."
+          },
+          "clinicalPearl": "Methotrexate requires follow-up until hCG is undetectable; worsening pain, syncope, or instability requires emergency reassessment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; formal ACOG guideline reaffirmation/replacement status remains open",
+            "claimAssessment": "ACOG supports methotrexate for appropriately selected hemodynamically stable patients with unruptured ectopic pregnancy and no contraindications, with serial hCG follow-up and emergency precautions. The bulletin is older; explicit reaffirmation/replacement status remains an open source-currentness item."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source status caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "Clinical claim confirmed against ACOG PB193; formal source reaffirmation/replacement status remains open."
+          }
         },
         {
           "id": "PANCE-1016",
@@ -25560,12 +26164,29 @@
           "rationale": "Serial peak flow recorded several times daily during work and away periods can demonstrate reproducible work-related decline and recovery. Normal spirometry between episodes does not exclude occupational asthma.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Occupational asthma—serial peak flow",
-              "url": "https://www.cdc.gov/niosh/asthma/about/index.html"
+              "organization": "Centers for Disease Control and Prevention / National Institute for Occupational Safety and Health",
+              "publicationDate": "Current CDC/NIOSH clinical resource; page updated 2026, accessed 2027-01-01",
+              "title": "Diagnosing Work-related Asthma",
+              "url": "https://www.cdc.gov/niosh/asthma/hcp/diagnosing/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A chest radiograph is often normal in asthma and cannot establish temporal workplace association.",
+            "B": "D-dimer evaluates possible venous thromboembolism, not occupational asthma.",
+            "C": "A resting blood gas is usually nondiagnostic in intermittent asthma.",
+            "D": ""
+          },
+          "clinicalPearl": "Document work-exposure relationship objectively while arranging exposure reduction and occupational evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "CDC/NIOSH recommends serial peak expiratory flow recordings several times daily at work and away from work over several weeks to assess work-related asthma. The prior generic NIOSH homepage link was replaced with the specific clinical resource."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against current CDC/NIOSH clinical page; specific peak-flow schedule now cited."
+          }
         },
         {
           "id": "PANCE-1017",
@@ -25578,12 +26199,29 @@
           "rationale": "Early-onset emphysema, especially basilar-predominant panacinar disease in a nonsmoker, suggests alpha-1 antitrypsin deficiency. Measure serum level and confirm with phenotype or genotype when indicated; assess liver involvement and counsel on exposures.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Alpha-1 antitrypsin deficiency",
-              "url": "https://www.alpha1.org/"
+              "organization": "Canadian Thoracic Society",
+              "publicationDate": "2024",
+              "title": "Alpha-1-Antitrypsin Deficiency Targeted Testing and Augmentation Therapy: A Canadian Thoracic Society Meta-Analysis and Clinical Practice Guideline",
+              "url": "https://journal.chestnet.org/article/S0012-3692(24)05129-8/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Sweat chloride evaluates cystic fibrosis and is not the initial test for this adult emphysema pattern.",
+            "C": "ACE level is nonspecific and does not diagnose alpha-1 antitrypsin deficiency.",
+            "D": "Tuberculosis testing does not explain this emphysema pattern."
+          },
+          "clinicalPearl": "Test adults with COPD or unexplained fixed obstruction for alpha-1 antitrypsin deficiency, especially with early onset or basilar emphysema.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2024 CTS guideline recommends AATD testing in all individuals with COPD and supports serum AAT plus confirmatory genetic/phenotypic testing according to clinical suspicion. The stem's early-onset basilar panacinar emphysema makes testing particularly appropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2024 CTS AATD guideline; serum level plus confirmatory genetic/phenotypic testing appropriate."
+          }
         },
         {
           "id": "PANCE-1018",
@@ -25596,12 +26234,29 @@
           "rationale": "Recurrent group A streptococcal infection can trigger recurrent rheumatic fever and progressive valve injury. Secondary antibiotic prophylaxis is indicated for years; duration is guided by carditis and residual valvular disease.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Acute rheumatic fever—secondary prophylaxis",
-              "url": "https://www.heart.org/"
+              "organization": "American College of Cardiology / American Heart Association",
+              "publicationDate": "2020",
+              "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
+              "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000000923"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Without secondary prophylaxis, recurrent streptococcal infection can cause further rheumatic fever and worsen valve damage.",
+            "B": "Aspirin treats acute inflammation but does not prevent streptococcal reinfection.",
+            "C": "",
+            "D": "Influenza vaccination does not prevent streptococcal-triggered rheumatic fever."
+          },
+          "clinicalPearl": "Duration depends on prior carditis, residual valve disease, age, and time since the last attack.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The guideline's secondary rheumatic fever prophylaxis table recommends long-term penicillin prophylaxis for carditis with residual valvular disease, generally at least 10 years or until age 40 (whichever is longer); longer/lifelong prophylaxis may be considered in high-risk exposure settings."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against 2020 ACC/AHA valvular guideline; persistent residual valvular disease requires prolonged secondary penicillin prophylaxis."
+          }
         },
         {
           "id": "PANCE-1019",
@@ -25614,12 +26269,29 @@
           "rationale": "Septic arthritis is an orthopedic emergency. Prompt drainage by serial aspiration or operative washout, depending on joint and clinical factors, plus empiric IV antibiotics reduces cartilage destruction and systemic complications.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Septic arthritis—urgent drainage and antibiotics",
-              "url": "https://www.aaos.org/"
+              "organization": "European Bone and Joint Infection Society",
+              "publicationDate": "2023",
+              "title": "Guideline for management of septic arthritis in native joints (SANJO)",
+              "url": "https://jbji.copernicus.org/articles/8/29/2023/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Steroid injection into an infected joint can worsen infection and is contraindicated.",
+            "B": "",
+            "C": "Delaying treatment risks rapid irreversible cartilage damage and sepsis.",
+            "D": "Allopurinol prevents gout flares long term and does not treat bacterial joint infection."
+          },
+          "clinicalPearl": "Obtain synovial fluid promptly, but do not delay antibiotics and drainage in an unstable patient or when infection is strongly established.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "SANJO recommends aspiration and blood cultures before empiric antibiotics in patients without sepsis, followed by empiric antibiotics and joint drainage; arthroscopic lavage is recommended particularly for larger joints. A purulent Gram-stain-positive knee requires urgent drainage and IV antimicrobial treatment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against SANJO 2023; aspiration/cultures precede antibiotics if stable, then urgent drainage and antimicrobial therapy."
+          }
         },
         {
           "id": "PANCE-1020",
@@ -25632,14 +26304,40 @@
           "rationale": "Very preterm or very-low-birth-weight infants require scheduled retinal examinations based on gestational age, birth weight, and clinical risk. Disease may be asymptomatic until advanced; timely screening permits treatment before irreversible visual loss.",
           "refs": [
             {
-              "organization": "Authoritative clinical guidance",
-              "publicationDate": "",
-              "title": "Retinopathy of prematurity—screening",
-              "url": "https://publications.aap.org/pediatrics"
+              "organization": "American Academy of Pediatrics / American Academy of Ophthalmology / American Association for Pediatric Ophthalmology and Strabismus / American Association of Certified Orthoptists",
+              "publicationDate": "2018 policy statement; current page accessed 2027-01-01",
+              "title": "Screening Examination of Premature Infants for Retinopathy of Prematurity",
+              "url": "https://publications.aap.org/pediatrics/article/142/6/e20183061/37478/Screening-Examination-of-Premature-Infants-for"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Waiting for symptoms misses the window to detect and treat potentially blinding retinopathy.",
+            "C": "Screening is required in the neonatal period, well before one year.",
+            "D": "Red-reflex examination does not replace dilated retinal examination for ROP."
+          },
+          "clinicalPearl": "Schedule the first ROP examination and follow-up before discharge or transfer.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The joint screening statement specifies the first examination for an infant born at 27 weeks at 31 weeks postmenstrual age (4 weeks chronologic age). Screening and follow-up must be scheduled before discharge/transfer; waiting for symptoms is unsafe. The 2018 source age is disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Confirmed against AAP/AAO 2018 schedule; 27-week infant's first exam is at 31 weeks PMA/4 weeks chronological."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted item-level evidence audit completed for 20 questions; 19 currentness records closed and one ACOG source-status caveat remains",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 19,
+        "openSourceStatusIds": [
+          "PANCE-1015"
+        ],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 51,
@@ -28949,13 +29647,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1048,
+    "uniqueUrls": 1047,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 341,
-    "pre2020ReferenceRecords": 220,
-    "uniquePre2020Urls": 164,
-    "questionLevelAuditsRecorded": 300,
-    "answerRationaleDistractorAuditsRecorded": 300,
+    "referencesWithoutPublicationDate": 316,
+    "pre2020ReferenceRecords": 224,
+    "uniquePre2020Urls": 166,
+    "questionLevelAuditsRecorded": 340,
+    "answerRationaleDistractorAuditsRecorded": 340,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -28963,6 +29661,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 048. Publication-date counts exclude non-date placeholders. Missing dates are not treated as evidence of outdatedness. Targeted source-currentness and claim-level checks are recorded for audited questions; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 050. Publication-date completeness counts both blank fields and non-date placeholders such as current online resources without displayed dates. Missing dates are not evidence of obsolescence. 340 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
