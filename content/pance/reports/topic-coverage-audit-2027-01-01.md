@@ -1,0 +1,56 @@
+# PANCE topic-coverage audit — 2027-01-01
+
+## Governing scope
+
+This audit restores the original PANCE expanded study taxonomy to the active question-bank branch. It is a working study taxonomy mapped to the NCCPA PANCE Content Blueprint effective January 2025; it is not an NCCPA-endorsed exhaustive disease list.
+
+- Official medical-content categories: **15**
+- Official illustrative topic-area headings represented in the taxonomy: **164**
+- Expanded clinical topic clusters: **89**
+- Existing authored questions: **1,200** (PANCE-0001–PANCE-1200)
+- Sum of the topic inventory's planned coverage allocations: **1,202** (two-question rounding overage against a 1,200-item bank)
+- Pediatric overlay target: **12–15%**
+- General-surgery overlay target: **8–10%**
+
+The 89 clusters are the detailed coverage planning units. The 164 official illustrative headings are a separate traceability layer. Questions may and should recur within a subject when they assess different presentations, diagnostic work, treatment decisions, severity levels, special populations, or follow-up tasks.
+
+## Important correction to duplicate-screening policy
+
+Subject overlap is not a defect. A question is a duplicate only when it substantially repeats the same clinical scenario, tested decision/objective, and answer. A shared diagnosis, organ system, or topic is not enough. The active high-similarity candidate list must be reviewed under this stricter rule; it must not be used as a reason to remove useful topic coverage.
+
+## Coverage status: what can and cannot be claimed
+
+The current question index records each question's free-text topic and stem, but does not carry a stable taxonomy topic ID. Therefore a fully reliable 89-cluster count and 164-heading traceability matrix cannot be generated from category labels or keyword matches alone. A lexical screen is a candidate-finding aid, not proof that a cluster is covered or uncovered. The taxonomy's `associatedQuestionIds` remain unpopulated pending explicit question-to-cluster mapping.
+
+### High-priority candidate gaps found by manual topic-label review
+
+| Cluster | Current direct evidence in the question index | Coverage judgment |
+|---|---|---|
+| EENT trauma and foreign bodies | No question title directly identifies open-globe injury, hyphema, chemical eye injury, auricular hematoma, button-battery insertion, or airway foreign body. | **Likely no dedicated question; add coverage.** |
+| Head and neck neoplasms/congenital disorders | Laryngeal carcinoma is present (PANCE-0793); no direct question title found for oral cavity/nasopharyngeal cancer, neck-mass evaluation, thyroglossal duct cyst, or branchial cleft cyst. | **Partial; add a distinct head/neck presentation.** |
+| Diarrhea, constipation, toxic ingestion, and foreign bodies | C. difficile questions are present (PANCE-0100, PANCE-0698, PANCE-1010); no direct title found for acute infectious diarrhea beyond C. difficile, constipation/fecal impaction, toxic alcohol, caustic ingestion, or foreign-body ingestion. | **Partial; expand beyond C. difficile.** |
+| Transfusion medicine and immunohematology | One acute transfusion reaction item is present (PANCE-0218). | **Partial; add distinct reaction recognition/management and compatibility/threshold decisions.** |
+| Parasitic, travel-related, and perinatal infections | Group B streptococcal prenatal screening is present (PANCE-0444); no direct topic title found for malaria, giardiasis, toxoplasmosis, strongyloidiasis, congenital CMV, or congenital syphilis. | **Likely undercovered; add dedicated cases.** |
+| Nephrolithiasis, dialysis, and renal replacement care | Multiple stone items are present (including PANCE-0039, PANCE-0319, PANCE-0487, PANCE-0705, PANCE-1007, PANCE-1167, PANCE-1184); no direct dialysis complication/access-management title found. | **Stone coverage exists; dialysis subtopics need coverage.** |
+
+### Topics with existing repeated coverage that must be preserved
+
+These examples demonstrate why topic repetition is acceptable:
+
+- Substance-use disorders: alcohol withdrawal, opioid-use-disorder treatment, tobacco cessation, naloxone, and alcohol-use-disorder maintenance therapy appear in multiple questions. Preserve them when the tested task differs.
+- Endocrine neoplasia: pheochromocytoma, adrenal incidentaloma, MEN2, insulinoma, acromegaly, and medullary thyroid carcinoma are represented across different diagnostic, screening, and preoperative decisions.
+- PA role/scope and professional responsibilities: boundaries, competence limits, impaired-colleague response, and patient-safety responsibilities are distinct objectives.
+- Nephrolithiasis: diagnosis, imaging, prevention/metabolic evaluation, stone composition, and infected obstruction are different learning objectives.
+
+## Required next mapping work
+
+1. Add a stable `topicInventoryId` to every question, using its primary clinical objective; allow a secondary topic ID where a question genuinely spans two clusters.
+2. Populate each inventory topic's `associatedQuestionIds` from those explicit tags.
+3. Map each of the 164 official illustrative headings to one or more expanded clusters and question IDs.
+4. Count coverage by cluster and heading. Compare against each cluster's `expectedQuestionCoverage`; mark adequate only when the required variety and expected count are actually met.
+5. Add questions for confirmed zero/undercovered subtopics. Do not reduce the bank to eliminate repeated subjects.
+6. Verify category, clinical-task, pediatric, and general-surgery overlays independently of topic coverage.
+
+## Limitations
+
+This is the first restored coverage audit and prioritization pass, not a completed question-to-topic mapping. No cluster is declared adequate solely from a lexical hit. The expanded taxonomy still requires qualified PA subject-matter review. Independent clinician review has not been performed.
