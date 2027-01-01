@@ -359,3 +359,22 @@ These counts do not establish that every dated source is current. All undated an
 - Manually compared 20 additional high-similarity candidate pairs across full stems, keyed answers, and clinical tasks. All 20 were false positives caused by shared terminology or related-but-distinct clinical stages/tasks; they have been removed from the active candidate queue with reasons recorded in the full-bank audit.
 - One confirmed duplicate pair, PANCE-0814/PANCE-0868, was resolved by replacing PANCE-0814 with a hemorrhagic ovarian cyst question.
 - The active automated candidate queue is now 27 pairs. These remaining pairs still require manual adjudication; no full-bank duplicate-free claim is made.
+
+
+## Current reconciled reference inventory snapshot — 2027-01-01
+
+The following figures supersede earlier per-batch snapshot tables above after the PANCE-0814 reference replacement and inventory synchronization:
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1,343 |
+| Unique reference URLs | 1,044 |
+| Missing URLs | 0 |
+| References without parseable publication year | 96 |
+| Pre-2020 reference records | 225 |
+| Unique pre-2020 URLs | 163 |
+| Questions with recorded targeted answer/rationale/distractor audit | 560 |
+| Questions without a recorded targeted answer/rationale/distractor audit | 640 |
+
+Publication-year completeness is not the same as source-currentness verification. Full source-by-source adjudication remains in progress; independent clinician review has not been performed.
