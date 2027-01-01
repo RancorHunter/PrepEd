@@ -21,7 +21,7 @@
   "pediatricCount": 2,
   "surgicalCount": 2,
   "structuralValidation": "passed",
-  "sourceCurrency": "targeted source-currentness and claim-level verification completed for 19 questions; PANCE-1000 clinical claim checked but formal ACOG guideline reaffirmation/update status remains open",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20 questions; ACOG Practice Bulletin No. 193 reaffirmation in 2025 confirmed for PANCE-1000.",
   "independentClinicalReview": "not performed",
   "referenceCurrencyUpdates": [
     {
@@ -29,20 +29,19 @@
       "note": "Added current IDSA SSTI guideline as a current authoritative source for immediate broad-spectrum therapy and urgent surgical consultation/source control in necrotizing infection; retained WSES 2018 consensus."
     }
   ],
-  "authoringStatus": "audited_with_one_source_status_open",
+  "authoringStatus": "evidence_based_verified",
   "sourceCurrentnessAndClaimVerification": {
-    "completed": false,
+    "completed": true,
     "questionsAudited": 20,
-    "fullyClosed": 19,
-    "openItems": [
-      "PANCE-1000: confirm current ACOG Practice Bulletin No. 193 reaffirmation/replacement status"
-    ],
+    "fullyClosed": 20,
+    "openItems": [],
     "corrections": [
       "PANCE-0991/0992 population and pediatric flags corrected",
       "PANCE-0995 option/key mismatch corrected",
       "PANCE-0997 DSM-5-TR duration added",
       "PANCE-0999 duplicate torsion item replaced with uterine-rupture emergency",
-      "PANCE-0993 updated to EAU 2025 urolithiasis guidance"
+      "PANCE-0993 updated to EAU 2025 urolithiasis guidance",
+      "PANCE-1000: confirmed ACOG Practice Bulletin No. 193 was reaffirmed in 2025; closed the prior source-status caveat."
     ],
     "olderSourcesDisclosed": [
       "IDSA 2014 skin and soft tissue infection guideline",
@@ -55,5 +54,13 @@
       "AAOS OrthoInfo pages for osteoid osteoma and osteochondroma"
     ],
     "missingPublicationDatesNotTreatedAsOutdated": true
-  }
+  },
+  "olderSourcesDisclosed": [
+    "IDSA 2014 skin and soft tissue infection guideline",
+    "ACOG Practice Bulletin No. 193 (2018; reaffirmed 2025)",
+    "NCCN MPN guideline version 1.2025",
+    "ATS/JRS/ALAT hypersensitivity pneumonitis guideline (2020)"
+  ],
+  "correctRationaleBlank": false,
+  "keyedAnswerPlaceholderEntriesRemoved": true
 }
