@@ -543,3 +543,34 @@ This batch adds acute lymphoblastic leukemia diagnosis and essential thrombocyth
 PANCE-0880 (diagnostic test spectrum effect) is assigned to the nearest professional-practice cluster for traceability, but the taxonomy lacks a dedicated clinical epidemiology/diagnostic accuracy concept. This is a taxonomy-granularity gap and does not establish adequate coverage of test characteristics or interpretation.
 
 Across Batches 043–062, **400 of 1,260 questions** now have explicit primary taxonomy assignments; **860 remain**. Primary associations do not demonstrate adequate condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the coverage target; repeated subjects are appropriate when the clinical scenarios and tested objectives differ.
+
+
+## Addendum — Batch 042 mapping (2027-01-01)
+
+Batch 042 (PANCE-0841–PANCE-0860) is mapped by primary clinical objective. Each question now has a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0841, PANCE-0842 | 2 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0843, PANCE-0860 | 2 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0844 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0845 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0846, PANCE-0847 | 2 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0848 | 1 |
+| PANCE-INFEC-006 — Parasitic, travel-related, and perinatal infections | PANCE-0849 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0850 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0851 | 1 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0852 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0853 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0854 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0855 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0856 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0857 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0858 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0859 | 1 |
+
+The batch includes marrow failure and immune hemolysis; obstetric antiphospholipid syndrome; systemic sclerosis-associated ILD and RA cervical instability; magnesium toxicity, placenta accreta spectrum, postpartum endometritis, and neonatal sepsis; pediatric OSA, nephrotic syndrome, bacterial tracheitis, Kawasaki treatment escalation, childhood ITP, and rheumatic-fever prophylaxis; pregnancy-associated PE, acute angle-closure glaucoma, compartment syndrome, mesenteric ischemia, and postpartum DVT treatment during breastfeeding. Repeated hematologic and obstetric clusters are retained because the conditions and decisions differ.
+
+PANCE-0853 (IVIG-resistant Kawasaki disease) is assigned to the nearest inflammatory/rheumatologic cluster because the taxonomy has no dedicated systemic vasculitis/Kawasaki concept. PANCE-0855 is assigned to valvular/inflammatory heart disease because the tested prevention decision concerns recurrence in a patient with residual rheumatic valvular disease. These are primary traceability choices, not proof of complete topic coverage.
+
+Across Batches 042–062, **420 of 1,260 questions** now have explicit primary taxonomy assignments; **840 remain**. This first-pass mapping does not establish adequate condition-level coverage or coverage of all 164 illustrative headings. The original outlined topics remain the target, and repeated subjects are acceptable where distinct clinical scenarios or tasks are tested.
