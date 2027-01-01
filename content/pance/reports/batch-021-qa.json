@@ -11,6 +11,7 @@
     "fourOptionsEach": true,
     "oneKeyedAnswerEach": true,
     "distractorExplanations": 60,
+    "distractorKeysAligned": true,
     "rationalePearlReferenceEach": true
   },
   "answerDistribution": {
@@ -31,11 +32,40 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author review against cited professional guidance; not independently clinician-reviewed.",
+  "evidenceReview": "Targeted author verification of answer keys, rationales, distractor explanations, clinical pearls, source currentness, and claim-level support for all 20 questions; not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Compared against recent batches 018–020; no full-bank automated semantic scan.",
+  "duplicateReview": "Compared all 20 questions against all 1,180 other question records in the full 1,200-question inventory using lexical similarity triage followed by manual tested-decision adjudication. Twelve repeated decisions were replaced; remaining high-similarity pairs were reviewed and found to test distinct decisions.",
   "correctiveAudit": {
-    "clinicalPearls": "20/20 rewritten as topic-specific clinical guidance",
-    "populationMetadata": "PANCE-0431 normalized to Pediatric"
+    "duplicateReplacements": [
+      "PANCE-0423",
+      "PANCE-0424",
+      "PANCE-0425",
+      "PANCE-0426",
+      "PANCE-0427",
+      "PANCE-0429",
+      "PANCE-0430",
+      "PANCE-0431",
+      "PANCE-0433",
+      "PANCE-0434",
+      "PANCE-0435",
+      "PANCE-0440"
+    ],
+    "otherCorrections": [
+      "PANCE-0421 now specifies two adequate benzodiazepine doses before second-line therapy.",
+      "PANCE-0425 now reflects the 2025 ATS CAP antibiotic-duration recommendation.",
+      "PANCE-0435 now reflects the 2026 ATA pregnancy guideline.",
+      "PANCE-0436 adds the 2024 treatment-standard source alongside the 2014 society guideline.",
+      "PANCE-0439 now references the current 2026 CDC adult schedule.",
+      "All distractor explanations are nonempty, keyed to the three incorrect options, and omit redundant option-letter prefixes."
+    ],
+    "clinicalPearls": "20/20 topic-specific and consistent with the final keyed clinical decision",
+    "populationMetadata": "Pediatric flags rechecked against the final patient populations"
+  },
+  "sourceAuditStatus": "targeted source-currentness and claim-level audit completed for all 20 questions",
+  "sourceAuditSummary": {
+    "questionsAudited": 20,
+    "fullyClosed": 20,
+    "openSourceStatusIds": [],
+    "independentClinicalReview": "not performed"
   }
 }
