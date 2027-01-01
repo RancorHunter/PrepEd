@@ -11,17 +11,19 @@
     "fourOptionsEach": true,
     "oneKeyedAnswerEach": true,
     "distractorExplanations": 60,
-    "rationalePearlReferenceEach": true
+    "rationalePearlReferenceEach": true,
+    "noEmptyDistractorExplanations": true,
+    "noCorrectAnswerInDistractorMap": true
   },
   "answerDistribution": {
+    "D": 5,
     "A": 5,
     "B": 5,
-    "C": 5,
-    "D": 5
+    "C": 5
   },
   "overlays": {
     "pediatric": 4,
-    "surgical": 6,
+    "surgical": 4,
     "exam2CumulativeAfterBatch020": {
       "pediatric": 20,
       "surgical": 18
@@ -31,11 +33,19 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "Author review against cited professional guidance; not independently clinician-reviewed.",
+  "evidenceReview": "Targeted answer, rationale, clinical-pearl, distractor, and source-claim checks completed for all 20 questions. Current guidance incorporated where available, including FDA's December 2025 Andexxa withdrawal and 2026 ACR OA update. Older still-cited sources are qualified in the evidence report. This is not independent clinician review.",
   "clinicalReviewStatus": "not_independently_reviewed",
-  "duplicateReview": "Manual comparison with Exam 2 batches 015–019; no full-bank automated semantic scan.",
+  "duplicateReview": "Compared all 20 items against the full 1,200-question inventory using lexical similarity triage followed by manual tested-decision adjudication. Replaced nine repeated decisions: IV thrombolysis eligibility (PANCE-0365), HFrEF four-class therapy (PANCE-0342), cholecystitis inpatient treatment (PANCE-0077), warm AIHA DAT confirmation (PANCE-0139), simple febrile seizure evaluation (PANCE-0030), initial RA DMARD therapy (PANCE-0102/0264), tension pneumothorax decompression (PANCE-0010), gestational diabetes screening window (PANCE-0088), and AF anticoagulation decision (PANCE-0131/0321). Other high-similarity pairs were adjudicated as distinct clinical decisions.",
   "semanticDuplicateReplacements": [
-    "PANCE-0406"
+    "PANCE-0401",
+    "PANCE-0404",
+    "PANCE-0408",
+    "PANCE-0409",
+    "PANCE-0412",
+    "PANCE-0414",
+    "PANCE-0416",
+    "PANCE-0418",
+    "PANCE-0420"
   ],
   "topics": [
     {
