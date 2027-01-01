@@ -1,41 +1,44 @@
-# PANCE Batch 043 — source-currentness and claim-level evidence audit
+# PANCE Batch 043 — final evidence and structural reconciliation
 
-**Audit date:** 2027-01-01  
-**Scope:** PANCE-0861–PANCE-0880
+**Date:** 2027-01-01  
+**Scope:** PANCE-0861–PANCE-0880  
+**Branch:** `feat/pance-question-bank`
 
-All 20 questions received targeted source-currentness and keyed-claim verification. Generic deferred-audit placeholders were replaced with identifiable sources. Clinical nuance and selected rationales/options were corrected.
+All 20 items were rechecked against the existing source/claim audit. This reconciliation also inspected the saved distractor maps rather than relying on the earlier QA assertion: every map contained a blank keyed-answer placeholder. Those placeholders have now been removed, leaving exactly three nonempty explanations mapped only to the incorrect options.
 
-| ID | Source and claim finding |
-|---|---|
-| 0861 | Updated to the NCI professional Adult ALL PDQ. Precursor B-ALL expresses B-lineage markers and TdT; flow cytometry distinguishes ALL from AML. |
-| 0862 | Replaced broad NCI patient page with ICC 2022 diagnostic criteria: enlarged mature hyperlobulated megakaryocytes without significant granulocytic/erythroid proliferation or relevant fibrosis. |
-| 0863 | NINDS myositis information retained; EULAR/ACR 2017 classification criteria added as supporting framework. Classification criteria do not replace clinical diagnosis; antibody testing, MRI/EMG and biopsy are adjuncts. |
-| 0864 | Material correction: seizure in SLE is not automatically inflammatory NPSLE. Added exclusion of infection, metabolic/toxic causes and aPL-related thrombosis. 2025/2026 lupus guidance supports pulse glucocorticoids plus immunosuppressive therapy for severe inflammatory NPSLE, alongside seizure treatment. |
-| 0865 | ACOG PB 192 supports ultrasound placental localization and avoidance of digital cervical examination until previa is excluded. The 2018 bulletin is older; no newer ACOG replacement was identified in this focused check. |
-| 0866 | ACOG guidance supports prompt treatment of persistent severe-range postpartum BP. Magnesium is for seizure prophylaxis when postpartum preeclampsia with severe features/neurologic symptoms is suspected, not an antihypertensive. |
-| 0867 | Two prior painless second-trimester losses after cervical dilation support history-indicated cerclage. Clarified usual placement planning around 12–14 weeks after viability/contraindication review. ACOG PB 142 is from 2014. |
-| 0868 | ACOG states Doppler flow alone cannot guide decision-making and suspected torsion warrants timely diagnostic laparoscopy with detorsion. The cited committee opinion addresses adolescents; the 27-year-old vignette applies the same core surgical principle, but population mismatch is disclosed. |
-| 0869 | Added 2026 AASLD/AST transplant-candidate guideline: all patients with acute liver failure warrant urgent transplant-center referral. NAC is considered according to etiology and clinical context; it does not replace transfer. |
-| 0870 | Major update: added 2026 joint AGA/AASLD PBC guideline. Cholestatic ALP elevation plus AMA after excluding obstruction supports diagnosis; the new guideline addresses AMA-negative testing and UDCA first-line treatment. |
-| 0871 | Major update: added 2026 STS expert consensus. CT esophagram is favored over conventional fluoroscopic esophagram for suspected perforation; early diagnosis and individualized multidisciplinary management are emphasized. |
-| 0872 | AASLD clinical education supports lactulose as first-line overt HE therapy, titrated to about three soft stools daily, and treatment of precipitating factors. |
-| 0873 | 2022 ESC/ERS guideline recommends V/Q scanning in suspected/new pulmonary hypertension to detect or exclude CTEPH. |
-| 0874 | ATS 2019 guideline supports daytime PaCO₂ measurement to confirm OHS; awake hypercapnia ≥45 mm Hg with obesity and sleep-disordered breathing after exclusions is consistent. |
-| 0875 | MSD clinical reference supports BAL eosinophils >25% as characteristic of acute eosinophilic pneumonia; early peripheral eosinophilia may be absent. |
-| 0876 | KDIGO 2021: suspected anti-GBM disease should be treated without delay; plasma exchange until antibodies are undetectable, with cyclophosphamide and glucocorticoids. |
-| 0877 | AHA 2022 statement supports considering revascularization for recurrent pulmonary edema/heart failure with atherosclerotic renovascular disease; routine stenting does not benefit most stable patients. |
-| 0878 | 2023 myasthenic syndrome guideline recommends thoracic CT or MRI in every MG patient to assess for thymoma. |
-| 0879 | 2023 EAN/PNS guideline recommends serial FVC and respiratory pressure measurements; normal pulse oximetry does not exclude impending respiratory failure. |
-| 0880 | AHRQ methods reference defines spectrum effect as variation in test performance across patient samples/disease severity. The foundational 2012 source is disclosed. |
+## Additional currentness and claim corrections
 
-## Corrections and validation
+- **PANCE-0865 — placenta previa:** Added the 2026 fifth-edition RCOG placenta praevia guideline and 2026 ACR second/third-trimester bleeding imaging criteria. Ultrasound is the initial localization study; digital cervical examination remains contraindicated until previa is excluded. The older ACOG bulletin is retained as US specialty context, not described as newly issued guidance.
+- **PANCE-0866 — postpartum severe hypertension:** Added the 2025 ACOG interim update to Practice Bulletin 222. Clarified that severe-range BP requires urgent antihypertensive therapy; magnesium is for seizure prophylaxis, not BP control. Evidence for initiating magnesium in a de novo postpartum presentation is limited, so the decision is individualized with urgent obstetric assessment.
+- **PANCE-0868 — adult ovarian torsion:** Added an adult-inclusive 2023 BMJ clinical review and the current MSD Professional reference. The prior ACOG Committee Opinion is adolescent-specific and is now explicitly scoped. Suspected torsion in this 27-year-old warrants urgent gynecologic assessment and timely surgical evaluation; preserved Doppler flow does not exclude torsion.
+- **PANCE-0864 — inflammatory neuropsychiatric lupus:** Retained the 2025/2026 GLADEL–PANLAR and ACR guidance. Treatment is appropriate only after attribution to active inflammatory NPSLE and exclusion of infection, metabolic/toxic causes, and thrombotic mechanisms; glucocorticoids plus immunosuppression are recommended, with regimen individualized to clinical context.
+- **PANCE-0870 — primary biliary cholangitis:** Retained the 2026 joint AGA/AASLD guideline. Positive AMA with cholestatic ALP elevation and exclusion of obstruction supports diagnosis; UDCA is first-line treatment.
 
-- Exactly 20 questions: **PANCE-0861–PANCE-0880**, 20 unique sequential IDs.
-- Four options, one keyed answer, three individualized distractor explanations and a clinical pearl per question.
-- JSON parsing and required-field checks passed.
-- Targeted source-currentness and keyed-claim checks recorded for all 20 questions.
-- Material revisions: 0864 inflammatory NPSLE attribution/treatment; 0866 postpartum magnesium nuance; 0867 cerclage timing; 0869 acute liver failure transfer; 0870 updated PBC guideline; 0871 2026 esophageal perforation consensus; 0876 anti-GBM emergency therapy; 0879 respiratory monitoring.
-- Older and undated sources are disclosed; missing dates are not treated as evidence of obsolescence.
-- No independent clinician review is claimed.
+## Existing source/claim audit findings retained
 
-Full-bank source-by-source adjudication remains in progress.
+- **0861:** NCI professional Adult ALL PDQ; precursor B-ALL lineage and TdT, with flow cytometry to distinguish lineage.
+- **0862:** ICC 2022 marrow morphology for essential thrombocythemia.
+- **0863:** NINDS myositis information and EULAR/ACR 2017 classification criteria, with classification criteria distinguished from clinical diagnosis.
+- **0867:** ACOG 2014 cerclage bulletin; two prior painless second-trimester losses support history-indicated cerclage, usually planned around 12–14 weeks after viability/contraindication review.
+- **0869:** 2026 AASLD/AST transplant-candidate guideline; all acute liver failure patients require urgent transplant-center referral.
+- **0871:** 2026 STS esophageal perforation consensus; CT esophagram is favored over fluoroscopic esophagram.
+- **0872:** AASLD education supports lactulose titration to approximately three soft stools daily and treatment of precipitants.
+- **0873:** 2022 ESC/ERS guidance supports V/Q scanning to screen for CTEPH.
+- **0874:** ATS 2019 OHS guideline; awake PaCO₂ ≥45 mm Hg after excluding other causes.
+- **0875:** MSD professional reference; BAL eosinophils >25% support acute eosinophilic pneumonia.
+- **0876:** KDIGO 2021 anti-GBM guidance; urgent plasma exchange, glucocorticoids, and cyclophosphamide when suspected.
+- **0877:** AHA 2022 renovascular revascularization statement; recurrent flash pulmonary edema is a high-risk presentation.
+- **0878:** 2023 multisociety myasthenic syndrome guideline; chest CT or MRI to assess for thymoma.
+- **0879:** 2023 EAN/PNS GBS guideline; serial FVC and respiratory pressures despite normal oxygen saturation.
+- **0880:** AHRQ 2012 diagnostic spectrum-effect methods reference; foundational date disclosed.
+
+## Validation
+
+- 20 unique sequential IDs, PANCE-0861–PANCE-0880.
+- Four answer choices and one valid keyed answer per question.
+- Exactly three nonempty distractor explanations per question, mapped only to non-keyed options (60 total).
+- All rationales, clinical pearls, and HTTPS references present.
+- Answer distribution: A5 / B5 / C5 / D5.
+- All authoring statuses: `evidence_based_verified`.
+- Independent clinician review: **not performed**.
+- Semantic duplicate review remains limited to the prior targeted within-batch screen; no full-bank semantic duplicate adjudication is claimed.
