@@ -694,3 +694,16 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 680 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Continued verification and semantic duplicate correction — 2027-01-01
+
+- Corrected PANCE-0007 to the GOLD 2027 COPD antibiotic criteria in the question file, QA record, and Batch 001 evidence report. The keyed answer did not change.
+- Corrected PANCE-0205 population metadata to Pediatric for the 17-year-old case; reconciled Batch 009 QA and its Exam 1 pediatric allocation.
+- Rebalanced Batch 011 answer positions after finding a stale QA distribution that showed no correct answers at D. Option labels and distractor-rationale keys were remapped together; the final distribution is A5/B5/C5/D5.
+- Re-screened Batch 017 against 340 earlier questions and Batch 018 against 360 earlier questions using lexical similarity triage followed by manual tested-decision review. Replaced three repeated decisions in Batch 017 (initial CDI treatment, acute mesenteric ischemia diagnosis, and PHPT biochemical diagnosis) and four in Batch 018 (hypertension confirmation, acute otitis externa topical-drop selection, colorectal screening initiation age, and TSH follow-up timing after levothyroxine adjustment). The replacements test distinct decisions: first-recurrence CDI therapy, urgent ERCP for severe cholangitis, parathyroidectomy eligibility, stable regular narrow-complex tachycardia treatment, safe cerumen removal with suspected nonintact tympanic membrane, colonoscopy after positive FIT, and initial biochemical screening for Cushing syndrome.
+- Rebalanced answer positions in Batches 017 and 018 to A5/B5/C5/D5. Re-fetched and structurally checked both batch files and QA reports; each has 20 questions, 20 evidence-verified items, zero pending evidence checks, aligned option/distractor keys, and updated source-currentness/claim records.
+- Synchronized the inventory's question content, answers, rationales, and references from Batches 001, 009, 011, 017, and 018 (130 unique question records). The regenerated inventory contains 1,333 reference records across 1,032 unique URLs, with zero missing URLs; 233 reference records have publication years before 2020 (170 unique URLs). These counts are descriptive and do not establish currentness. The existing 520/1,200 recorded targeted question-level evidence audits remain the documented count; 680 questions still lack a recorded targeted audit.
+- Currentness caveats remain explicit for older guidance, including the 2017 AAO-HNSF cerumen guideline and 2008 Endocrine Society Cushing diagnostic guideline. Independent clinician review has not been performed.
+
+**Status remains partial.** Full source-by-source adjudication of every reference and claim across all 1,200 questions, complete bank-wide semantic duplicate review, and independent clinician review remain outstanding.
