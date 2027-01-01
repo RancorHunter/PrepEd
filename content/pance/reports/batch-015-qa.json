@@ -40,7 +40,55 @@
     "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS",
-    "crossBatchDuplicateScreen": "Compared topic, clinical scenario, and tested decision against Batches 001–014; no repeated clinical decision identified."
+    "crossBatchDuplicateScreen": "Compared topic, clinical scenario, and tested decision against Batches 001–014; no repeated clinical decision identified.",
+    "claimLevelChecksCompletedForAll20": true,
+    "sourceCurrentnessAuditDate": "2027-01-01",
+    "currentnessFindings": {
+      "PANCE-0301": "ACC 2026 HFpEF consensus supersedes the 2023 pathway; orthopnea and paroxysmal nocturnal dyspnea remain classic congestion symptoms supporting HF evaluation, but require objective corroboration for HFpEF diagnosis.",
+      "PANCE-0302": "ACC 2026 HFpEF pathway recommends SGLT2 inhibitor and nonsteroidal MRA for eligible patients without contraindications. SGLT2 inhibitor remains the only appropriate choice among the four options; no diabetes is required.",
+      "PANCE-0303": "AAPA 2024–2025 Guidelines for Ethical Conduct are the current ethics document listed on AAPA's governance page; competence and patient safety supersede staffing pressure.",
+      "PANCE-0304": "AAD 2024 acne guideline is current; topical retinoids and benzoyl peroxide are strongly recommended, and topical antibiotics should not be used alone.",
+      "PANCE-0305": "Endocrine Society 2008 remains the foundational Cushing syndrome screening guideline located; Pituitary Society 2021 consensus supplements the disease-specific workup for Cushing disease. The 1-mg overnight dexamethasone suppression test is an accepted initial test.",
+      "PANCE-0306": "AAO 2023 conjunctivitis Preferred Practice Pattern is current; watery discharge, URI association and household exposure support viral conjunctivitis; avoid routine antibiotics in uncomplicated viral disease.",
+      "PANCE-0307": "AASLD 2021 ascites/SBP practice guidance remains the current AASLD guidance listed; PMN count >250/mm3 supports SBP and empiric antibiotics should begin promptly after fluid cultures.",
+      "PANCE-0308": "ACG 2021 IBS guideline remains the current ACG clinical guideline listed in 2026; recurrent abdominal pain associated with defecation and change in stool frequency/form is consistent with IBS in the absence of alarm features.",
+      "PANCE-0309": "USPSTF 2018 prostate screening recommendation remains posted and is update in progress; for men aged 55–69 use shared decision-making, and do not recommend routine screening at age 70 or older.",
+      "PANCE-0310": "The 2024 PV review is current; JAK2 V617F is the most common mutation and low erythropoietin supports PV.",
+      "PANCE-0311": "CDC shingles vaccination page updated 2025-08-19; immunocompetent adults aged 50 years and older should receive two RZV doses 2–6 months apart.",
+      "PANCE-0312": "2019 ATS/IDSA guideline remains the relevant source for outpatient empiric antibiotic-regimen selection with comorbidities. ATS's 2025-published/2026-issue update is limited to four selected questions and does not replace the 2019 outpatient regimen recommendation.",
+      "PANCE-0313": "EULAR 2025 PMR recommendations were published July 2026 and are current; the 2012 ACR/EULAR classification criteria remain a classification tool, not a stand-alone diagnostic test.",
+      "PANCE-0314": "ACR/Vasculitis Foundation 2021 GCA guideline remains the current ACR guideline located; threatened vision supports immediate pulse IV glucocorticoids, without delaying for biopsy.",
+      "PANCE-0315": "MDS 2018 tremor classification consensus remains the current international classification source located; bilateral action tremor without parkinsonism supports essential tremor.",
+      "PANCE-0316": "AASM 2021 behavioral/psychological chronic insomnia guideline remains the relevant AASM treatment guideline located; CBT-I is first-line, and history should assess schedule, duration, daytime impairment and contributors.",
+      "PANCE-0317": "ATS/ERS/JRS/ALAT 2022 IPF/PPF guideline remains current; UIP pattern plus exclusion of alternative causes supports IPF.",
+      "PANCE-0318": "AASM 2019 PAP guideline remains current for adult OSA with excessive sleepiness; CPAP or APAP is recommended, with objective testing and follow-up.",
+      "PANCE-0319": "Endotext nephrolithiasis review updated 2025 supports citrate complexing calcium and inhibiting calcium crystal formation.",
+      "PANCE-0320": "Endotext postmenopausal women review updated 2025 supports low estradiol and elevated gonadotropins after ovarian follicular decline; FSH typically rises more than LH."
+    },
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0301",
+      "PANCE-0302",
+      "PANCE-0303",
+      "PANCE-0304",
+      "PANCE-0305",
+      "PANCE-0306",
+      "PANCE-0307",
+      "PANCE-0308",
+      "PANCE-0309",
+      "PANCE-0310",
+      "PANCE-0311",
+      "PANCE-0312",
+      "PANCE-0313",
+      "PANCE-0314",
+      "PANCE-0315",
+      "PANCE-0316",
+      "PANCE-0317",
+      "PANCE-0318",
+      "PANCE-0319",
+      "PANCE-0320"
+    ],
+    "remainingSourceChecks": [],
+    "note": "Reconciled Batch 015 source currentness and exact claims. Added the ACC 2026 HFpEF pathway to both HFpEF questions; updated PA ethics to the currently listed AAPA 2024–2025 guideline; clarified the scope of the 2025-published/2026-issue ATS CAP update so it is not incorrectly treated as replacing the 2019 outpatient antibiotic-regimen guidance. Reviewed EULAR PMR recommendation publication date."
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -87,14 +135,14 @@
       "domain": "Cardiovascular",
       "clinicalTask": "history_taking_physical_examination",
       "subcategory": "Heart failure with preserved ejection fraction—symptom history",
-      "source": "2023 ACC Expert Consensus Decision Pathway on Management of Heart Failure With Preserved Ejection Fraction"
+      "source": "2026 ACC Expert Consensus Decision Pathway on Management of Heart Failure With Preserved Ejection Fraction"
     },
     {
       "id": "PANCE-0302",
       "domain": "Cardiovascular",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Heart failure with preserved ejection fraction—SGLT2 inhibitor therapy",
-      "source": "2023 ACC Expert Consensus Decision Pathway on Management of Heart Failure With Preserved Ejection Fraction"
+      "source": "2026 ACC Expert Consensus Decision Pathway on Management of Heart Failure With Preserved Ejection Fraction"
     },
     {
       "id": "PANCE-0303",
@@ -115,7 +163,7 @@
       "domain": "Endocrine",
       "clinicalTask": "diagnostic_laboratory_studies",
       "subcategory": "Cushing syndrome—initial biochemical screening",
-      "source": "The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline"
+      "source": "The Diagnosis of Cushing’s Syndrome: An Endocrine Society Clinical Practice Guideline"
     },
     {
       "id": "PANCE-0306",
@@ -164,14 +212,14 @@
       "domain": "Infectious diseases",
       "clinicalTask": "pharmaceutical_therapeutics",
       "subcategory": "Community-acquired pneumonia—outpatient antibiotic selection with comorbidities",
-      "source": "Diagnosis and Treatment of Adults with Community-acquired Pneumonia: An Official Clinical Practice Guideline"
+      "source": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline"
     },
     {
       "id": "PANCE-0313",
       "domain": "Musculoskeletal",
       "clinicalTask": "most_likely_diagnosis",
       "subcategory": "Polymyalgia rheumatica—clinical recognition",
-      "source": "Recognition and Management of Polymyalgia Rheumatica and Giant Cell Arteritis"
+      "source": "2025 EULAR Recommendations for the Management of Polymyalgia Rheumatica and Primary Large Vessel Vasculitis"
     },
     {
       "id": "PANCE-0314",
@@ -238,5 +286,7 @@
       "id": "PANCE-0305",
       "note": "Added the 2021 Pituitary Society consensus on Cushing disease diagnosis alongside the Endocrine Society diagnostic guideline."
     }
-  ]
+  ],
+  "sourceCurrency": "All 20 references and exact claims rechecked as of 2027-01-01; older guidelines and update scope are explicitly qualified.",
+  "overall": "Structural checks and targeted evidence review pass; source-currentness and claim-level verification complete for all 20; full semantic duplicate adjudication remains separate."
 }
