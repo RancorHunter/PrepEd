@@ -700,3 +700,28 @@ Source currency and semantic duplicate screening remain deferred; no independent
 | Renal vein thrombosis—nephrotic syndrome | Written | PANCE-1118 |
 | Acute retinal necrosis—herpetic retinitis | Written | PANCE-1119 |
 | Keratoconus—irregular astigmatism | Written | PANCE-1120 |
+
+## Written in Exam 4 Batch 056
+
+| Chronic aortic regurgitation—indication for valve intervention | Written | PANCE-1121 |
+| Helicobacter pylori—confirmation of eradication | Written | PANCE-1122 |
+| Primary biliary cholangitis—cholestatic laboratory pattern | Written | PANCE-1123 |
+| Acute liver failure—N-acetylcysteine and transplant referral | Written | PANCE-1124 |
+| Papillary thyroid carcinoma—cervical lymph node metastasis | Written | PANCE-1125 |
+| Pheochromocytoma—preoperative alpha blockade | Written | PANCE-1126 |
+| Adrenal incidentaloma—initial hormonal assessment | Written | PANCE-1127 |
+| Diabetic peripheral neuropathy—foot ulcer prevention | Written | PANCE-1128 |
+| Syphilis—latent infection of unknown duration | Written | PANCE-1129 |
+| Herpes simplex encephalitis—empiric acyclovir | Written | PANCE-1130 |
+| Acute ischemic stroke—thrombolysis eligibility | Written | PANCE-1131 |
+| Migraine prevention—indication for preventive therapy | Written | PANCE-1132 |
+| Poststreptococcal glomerulonephritis—complement pattern | Written | PANCE-1133 |
+| Nephrotic syndrome—thromboembolism risk | Written | PANCE-1134 |
+| Atopic dermatitis—moderate flare treatment | Written | PANCE-1135 |
+| Acute otitis media—observation option | Written | PANCE-1136 |
+| Cervical insufficiency—history-indicated cerclage | Written | PANCE-1137 |
+| Febrile urinary tract infection—imaging after first episode | Written | PANCE-1138 |
+| Medical decision-making—capacity and informed refusal | Written | PANCE-1139 |
+| Abdominal aortic aneurysm—one-time screening | Written | PANCE-1140 |
+
+Batch 056 adds cardiovascular, gastrointestinal, endocrine, infectious disease, neurologic, renal, dermatologic, EENT, reproductive, pediatric, preventive, and professional-practice coverage. Structural QA passed. Source currency and semantic duplicate screening remain deferred; independent clinician review has not been performed.
