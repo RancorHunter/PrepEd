@@ -357,3 +357,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Acute compartment syndrome | Written | PANCE-0858 |
 | Acute mesenteric ischemia | Written | PANCE-0859 |
 | Postpartum DVT during breastfeeding | Written | PANCE-0860 |
+
+
+## Written in Exam 3 Batch 043
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Acute lymphoblastic leukemia—initial presentation | Written | PANCE-0861 |
+| Essential thrombocythemia—marrow morphology | Written | PANCE-0862 |
+| Inflammatory myopathy—diagnostic evaluation | Written | PANCE-0863 |
+| Neuropsychiatric lupus with seizure | Written | PANCE-0864 |
+| Placenta previa—third-trimester bleeding | Written | PANCE-0865 |
+| Postpartum preeclampsia with severe hypertension | Written | PANCE-0866 |
+| Cervical insufficiency—history-indicated cerclage | Written | PANCE-0867 |
+| Ovarian torsion—urgent management | Written | PANCE-0868 |
+| Acute liver failure—initial management | Written | PANCE-0869 |
+| Primary biliary cholangitis | Written | PANCE-0870 |
+| Boerhaave syndrome | Written | PANCE-0871 |
+| Hepatic encephalopathy—precipitant management | Written | PANCE-0872 |
+| Chronic thromboembolic pulmonary hypertension | Written | PANCE-0873 |
+| Obesity hypoventilation syndrome | Written | PANCE-0874 |
+| Acute eosinophilic pneumonia | Written | PANCE-0875 |
+| Anti-GBM disease | Written | PANCE-0876 |
+| Renal artery stenosis—high-risk revascularization | Written | PANCE-0877 |
+| Myasthenia gravis—thymoma evaluation | Written | PANCE-0878 |
+| Guillain-Barré syndrome—respiratory monitoring | Written | PANCE-0879 |
+| Diagnostic test interpretation—spectrum effect | Written | PANCE-0880 |
