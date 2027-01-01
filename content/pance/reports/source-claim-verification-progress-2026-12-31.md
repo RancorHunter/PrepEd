@@ -258,3 +258,39 @@ The remaining Batch 001 citations and exact claim mappings are still open for ad
 | Unique pre-2020 URLs | 112 |
 
 The remaining 294 metadata-unverified records and 140 pre-2020 references require individual adjudication. Pre-2020 does not itself mean superseded. These 20 checks are targeted and do not establish that every distractor claim in those questions, or every question in the batches, has been exhaustively checked.
+
+
+## Continuation pass: batch 033 (PANCE-0661–PANCE-0680)
+
+All 20 records had their generic placeholder citations replaced with named sources and publication/currentness metadata. The keyed clinical decision or diagnosis was checked against the cited source's scope. This is a targeted check, not a complete review of all distractor claims.
+
+| Questions | Source-currentness / claim note |
+|---|---|
+| PANCE-0661–0665 | Updated to NCI Hodgkin lymphoma PDQ; CDC 2024 hemophilia diagnostic guidance; NHLBI aplastic anemia; Merck autoimmune hemolytic anemia; and NIAMS Sjögren disease information. These sources support the tested diagnosis/clinical features; current online references are marked as accessed on the audit date rather than assigned an invented publication year. |
+| PANCE-0666 | Added the 2021 ACR/Vasculitis Foundation guideline covering Takayasu arteritis. The pulse deficit, interarm pressure difference, and large-vessel imaging pattern support the diagnosis. |
+| PANCE-0667 | Added ACOG Practice Bulletin 193 (2018). It explicitly identifies hemodynamically unstable tubal ectopic pregnancy as an emergency requiring prompt surgical intervention. |
+| PANCE-0668 | Added ACOG Practice Bulletin 217 (2020) for PPROM. The stable 30-week scenario is within the expectant inpatient-management window absent infection, labor, abruption, or fetal compromise; latency antibiotics, antenatal corticosteroids, and surveillance are appropriate. |
+| PANCE-0669–0670 | Replaced generic citations with current Merck Professional references for postpartum endometritis and infantile hypertrophic pyloric stenosis. The clinical patterns and expected electrolyte/acid-base findings are consistent with the keyed answers. |
+| PANCE-0671 | Added the 2019 ACR JIA-associated uveitis screening guideline. It supports ophthalmologic screening in asymptomatic children, with frequency determined by risk category. |
+| PANCE-0672 | Replaced generic citation with current NINDS IIH clinical information. The papilledema, transient visual obscurations, and pulsatile tinnitus pattern is consistent with IIH after exclusion of structural and venous causes. |
+| PANCE-0673 | Added the 2022 ESC/ERS pulmonary hypertension guideline. Right-heart catheterization is the gold standard for hemodynamic diagnosis and classification. |
+| PANCE-0674 | Added the AGA diverticulitis clinical practice update (2021). Antibiotics may be used selectively rather than routinely in immunocompetent patients with mild uncomplicated diverticulitis. |
+| PANCE-0675–0677 | Replaced generic citations with NCBI Bookshelf renal tubular acidosis review, NCBI Bookshelf SJS/TEN review, and current CDC epiglottitis information. The diagnostic/initial-management claims are consistent with those references. |
+| PANCE-0678 | Added the 2020 ASAM alcohol withdrawal guideline. Benzodiazepines are first-line for severe withdrawal; thiamine and monitored supportive care are appropriate. |
+| PANCE-0679 | Replaced generic citation with current Merck Professional ethics/capacity guidance. Appreciation is the ability to recognize how the information applies to oneself and one's situation. |
+| PANCE-0680 | Added the 2022 WSES acute mesenteric ischemia guideline, supporting recognition of pain out of proportion and urgent CTA when AMI is suspected. |
+
+### Regenerated inventory after batch 033
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1,261 |
+| Unique URLs | 989 |
+| Missing URLs | 0 |
+| Records without publication/currentness metadata | 274 |
+| Unique URLs without verified metadata | 250 |
+| Pre-2020 records | 142 |
+| Unique pre-2020 URLs | 113 |
+
+The outstanding metadata-unverified and pre-2020 records remain to be adjudicated individually. A current web page without an explicit publication date is recorded as a current online resource with the access date, not treated as a newly published guideline.
