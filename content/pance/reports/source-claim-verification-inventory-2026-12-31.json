@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated through Batch 056; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 057; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -30618,7 +30618,7 @@
     },
     {
       "batch": 57,
-      "sha": "b8358ba0839acae75ae670cda303978811f5ea58",
+      "sha": "e0924694249be16799a12974bc0f62fe3074f715",
       "questionCount": 20,
       "questions": [
         {
@@ -30632,12 +30632,29 @@
           "rationale": "Immune TTP results from inhibitory ADAMTS13 autoantibodies, allowing ultra-large vWF multimers to cause platelet-rich microthrombi.",
           "refs": [
             {
-              "organization": "ISTH",
+              "organization": "International Society on Thrombosis and Haemostasis",
               "publicationDate": "2025",
               "title": "2025 Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Factor VIII inhibitors cause bleeding and isolated aPTT prolongation, not microangiopathic hemolysis.",
+            "C": "C1 inhibitor deficiency causes bradykinin-mediated angioedema, not platelet microthrombi.",
+            "D": "Vitamin K deficiency prolongs coagulation times and does not cause schistocytes or platelet consumption."
+          },
+          "clinicalPearl": "Suspected TTP is an emergency; do not wait for ADAMTS13 results before urgent treatment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Immune TTP results from severe ADAMTS13 deficiency, commonly due to inhibitory autoantibodies, causing ultra-large vWF multimers and platelet-rich microthrombi. Schistocytes, thrombocytopenia and normal PT/aPTT support TTP."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Immune TTP results from severe ADAMTS13 deficiency, commonly due to inhibitory autoantibodies, causing ultra-large vWF multimers and platelet-rich microthrombi. Schistocytes, thrombocytopenia and normal PT/aPTT support TTP."
+          }
         },
         {
           "id": "PANCE-1142",
@@ -30652,10 +30669,27 @@
             {
               "organization": "International Society on Thrombosis and Haemostasis",
               "publicationDate": "2025",
-              "title": "Updated Definition and Scoring of Disseminated Intravascular Coagulation in 2025: Communication from the ISTH SSC Subcommittee on Disseminated Intravascular Coagulation",
+              "title": "Updated Definition and Scoring of Disseminated Intravascular Coagulation in 2025: ISTH SSC Communication",
               "url": "https://www.jthjournal.org/article/S1538-7836(25)00220-X/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "ITP causes isolated thrombocytopenia with usually normal coagulation tests.",
+            "B": "",
+            "C": "Hemophilia A causes isolated aPTT prolongation, not low platelets and fibrinogen.",
+            "D": "TTP usually has normal PT/aPTT and fibrinogen."
+          },
+          "clinicalPearl": "Thrombocytopenia plus prolonged PT/aPTT, falling fibrinogen, and high D-dimer in critical illness strongly suggests DIC.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 ISTH updated DIC framework uses platelet count, D-dimer/FDP, PT/INR and fibrinogen. Sepsis-associated oozing, thrombocytopenia, prolonged PT/aPTT, low fibrinogen and high D-dimer support consumptive coagulopathy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 ISTH updated DIC framework uses platelet count, D-dimer/FDP, PT/INR and fibrinogen. Sepsis-associated oozing, thrombocytopenia, prolonged PT/aPTT, low fibrinogen and high D-dimer support consumptive coagulopathy."
+          }
         },
         {
           "id": "PANCE-1143",
@@ -30668,12 +30702,29 @@
           "rationale": "Sjögren syndrome increases risk of B-cell non-Hodgkin lymphoma, especially marginal-zone/MALT lymphoma; persistent gland enlargement, purpura, and low complement are warning features.",
           "refs": [
             {
-              "organization": "NIAMS",
-              "publicationDate": "2024",
-              "title": "Sjögren’s Disease",
-              "url": "https://www.niams.nih.gov/health-topics/sjogrens-disease"
+              "organization": "British Society for Rheumatology",
+              "publicationDate": "2025",
+              "title": "BSR Guideline on Management of Adult and Juvenile Onset Sjögren Disease",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12013823/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "AML is not the lymphoma-associated complication suggested by persistent salivary-gland enlargement.",
+            "C": "Papillary thyroid cancer is not the characteristic Sjögren-associated malignancy.",
+            "D": "Osteosarcoma is unrelated to Sjögren-associated B-cell activation."
+          },
+          "clinicalPearl": "Persistent parotid enlargement, purpura, or low C4 in Sjögren syndrome warrants lymphoma evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 BSR guideline identifies persistent salivary-gland enlargement, low C4, purpura, lymphadenopathy, cryoglobulinemia and monoclonal gammopathy as lymphoma-risk features; new persistent gland swelling warrants early investigation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 BSR guideline identifies persistent salivary-gland enlargement, low C4, purpura, lymphadenopathy, cryoglobulinemia and monoclonal gammopathy as lymphoma-risk features; new persistent gland swelling warrants early investigation."
+          }
         },
         {
           "id": "PANCE-1144",
@@ -30686,12 +30737,29 @@
           "rationale": "New seizures in SLE require assessment for infection, metabolic derangement, medication toxicity, stroke, and structural CNS disease before attributing the event to lupus.",
           "refs": [
             {
-              "organization": "American College of Rheumatology",
-              "publicationDate": "2025",
-              "title": "Systemic Lupus Erythematosus",
-              "url": "https://rheumatology.org/patients/systemic-lupus-erythematosus"
+              "organization": "GLADEL / PANLAR",
+              "publicationDate": "2025 update; published 2026",
+              "title": "GLADEL–PANLAR Clinical Practice Guidelines for the Management of Systemic Lupus Erythematosus: 2025 Update",
+              "url": "https://www.nature.com/articles/s41584-026-01450-x"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Immunosuppression without excluding infection can be harmful.",
+            "B": "Primary epilepsy should not be diagnosed before evaluating provoking causes.",
+            "C": "ANA does not determine the cause of a new seizure in established SLE.",
+            "D": ""
+          },
+          "clinicalPearl": "Do not automatically attribute a new neurologic event in SLE to lupus; exclude dangerous alternatives.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2025 update emphasizes confirming whether neurologic manifestations are immune-mediated and excluding infection, metabolic disturbance, drug toxicity and thrombotic mechanisms before attributing seizures to NPSLE. This supports the keyed diagnostic approach."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2025 update emphasizes confirming whether neurologic manifestations are immune-mediated and excluding infection, metabolic disturbance, drug toxicity and thrombotic mechanisms before attributing seizures to NPSLE. This supports the keyed diagnostic approach."
+          }
         },
         {
           "id": "PANCE-1145",
@@ -30709,7 +30777,24 @@
               "title": "Inflammatory Myopathies",
               "url": "https://www.ninds.nih.gov/health-information/disorders/inflammatory-myopathies"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Sensory loss and areflexia suggest neuropathy rather than primary muscle disease.",
+            "C": "Isolated alkaline phosphatase elevation does not support muscle inflammation.",
+            "D": "Hypocalcemia causes tetany, not progressive proximal myopathy."
+          },
+          "clinicalPearl": "Symmetric proximal weakness with elevated CK points toward myopathy; sensation is usually preserved.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Inflammatory myopathy causes proximal weakness with elevated muscle enzymes and may show myopathic motor-unit changes on EMG; sensation is generally preserved."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Inflammatory myopathy causes proximal weakness with elevated muscle enzymes and may show myopathic motor-unit changes on EMG; sensation is generally preserved."
+          }
         },
         {
           "id": "PANCE-1146",
@@ -30724,10 +30809,27 @@
             {
               "organization": "American College of Rheumatology",
               "publicationDate": "2020",
-              "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+              "title": "2020 ACR Guideline for the Management of Gout",
               "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24180"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Stopping established therapy can destabilize serum urate.",
+            "B": "",
+            "C": "Allopurinol is not an acute anti-inflammatory; dose escalation does not replace flare treatment.",
+            "D": "Switching urate-lowering drugs during a flare is unnecessary."
+          },
+          "clinicalPearl": "Continue established allopurinol during an acute flare; manage inflammation separately.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "ACR supports continuing established urate-lowering therapy during an acute flare; treat inflammation separately with an NSAID, colchicine or glucocorticoid as appropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "ACR supports continuing established urate-lowering therapy during an acute flare; treat inflammation separately with an NSAID, colchicine or glucocorticoid as appropriate."
+          }
         },
         {
           "id": "PANCE-1147",
@@ -30740,12 +30842,29 @@
           "rationale": "Variable airflow obstruction that worsens with workplace exposure and improves away from work is characteristic of occupational asthma.",
           "refs": [
             {
-              "organization": "CDC/NIOSH",
+              "organization": "CDC / National Institute for Occupational Safety and Health",
               "publicationDate": "2024",
               "title": "Work-related Asthma",
               "url": "https://www.cdc.gov/niosh/asthma/about/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "IPF causes progressive restriction, not reversible episodic obstruction.",
+            "B": "Coal workers' pneumoconiosis is an interstitial dust disease, not variable bronchospasm.",
+            "C": "",
+            "D": "CTEPH causes persistent vascular limitation, not reversible work-linked wheezing."
+          },
+          "clinicalPearl": "A work-shift pattern should prompt objective evaluation for occupational asthma.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Variable airflow obstruction that worsens during workplace exposure and improves away from work is characteristic of occupational asthma. Objective serial peak-flow measurements at work and away from work help confirm the relationship."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Variable airflow obstruction that worsens during workplace exposure and improves away from work is characteristic of occupational asthma. Objective serial peak-flow measurements at work and away from work help confirm the relationship."
+          }
         },
         {
           "id": "PANCE-1148",
@@ -30758,12 +30877,29 @@
           "rationale": "Asbestosis causes lower-lobe-predominant subpleural fibrosis; pleural plaques and compatible occupational exposure strongly support asbestos-related disease.",
           "refs": [
             {
-              "organization": "CDC/NIOSH",
+              "organization": "CDC / National Institute for Occupational Safety and Health",
               "publicationDate": "2024",
               "title": "Asbestos",
               "url": "https://www.cdc.gov/niosh/asbestos/about/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Sarcoidosis more often causes perihilar adenopathy and upper-lobe disease.",
+            "B": "Hypersensitivity pneumonitis is linked to organic antigens and a different exposure/imaging pattern.",
+            "C": "Silicosis classically causes upper-lobe nodules and may show eggshell hilar-node calcification.",
+            "D": ""
+          },
+          "clinicalPearl": "Pleural plaques mark prior asbestos exposure; asbestosis typically causes lower-lobe fibrosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Asbestos exposure can cause pleural plaques and lower-lobe subpleural interstitial fibrosis (asbestosis). Shipyard exposure plus restrictive physiology and compatible CT findings support the diagnosis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Asbestos exposure can cause pleural plaques and lower-lobe subpleural interstitial fibrosis (asbestosis). Shipyard exposure plus restrictive physiology and compatible CT findings support the diagnosis."
+          }
         },
         {
           "id": "PANCE-1149",
@@ -30776,12 +30912,29 @@
           "rationale": "Lactulose is first-line treatment for overt hepatic encephalopathy; it reduces intestinal ammonia absorption and should be titrated to approximately 2–3 soft bowel movements daily while precipitating factors are addressed.",
           "refs": [
             {
-              "organization": "AASLD",
+              "organization": "American Association for the Study of Liver Diseases",
               "publicationDate": "2022",
-              "title": "Hepatic Encephalopathy in Chronic Liver Disease: 2014 Practice Guideline and 2022 Update",
+              "title": "Hepatic Encephalopathy in Chronic Liver Disease: Practice Guideline and 2022 Update",
               "url": "https://www.aasld.org/practice-guidelines/hepatic-encephalopathy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Routine protein restriction is not recommended and can worsen malnutrition and sarcopenia in cirrhosis.",
+            "C": "Benzodiazepines can worsen encephalopathy and should generally be avoided unless there is a separate compelling indication.",
+            "D": "Loperamide worsens constipation, a potential precipitant, and does not reduce ammonia absorption."
+          },
+          "clinicalPearl": "Treat overt hepatic encephalopathy with lactulose and identify precipitants such as constipation, infection, GI bleeding, dehydration, or sedatives.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Lactulose is first-line for overt hepatic encephalopathy and is titrated to approximately 2–3 soft bowel movements daily while precipitating factors such as constipation, infection, GI bleeding, dehydration and sedatives are addressed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Lactulose is first-line for overt hepatic encephalopathy and is titrated to approximately 2–3 soft bowel movements daily while precipitating factors such as constipation, infection, GI bleeding, dehydration and sedatives are addressed."
+          }
         },
         {
           "id": "PANCE-1150",
@@ -30799,7 +30952,24 @@
               "title": "2020 WSES Guidelines for the Diagnosis and Treatment of Acute Calculous Cholecystitis",
               "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-020-00336-x"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antibiotics alone do not provide definitive treatment for a fit patient with acute calculous cholecystitis and leave substantial risk of recurrence or progression.",
+            "B": "",
+            "C": "Percutaneous cholecystostomy is reserved mainly for patients who are poor operative candidates or require drainage because of severe illness; it is not routine for every patient.",
+            "D": "Delaying surgery exposes the patient to recurrent inflammation and biliary complications without a clinical reason to defer definitive treatment."
+          },
+          "clinicalPearl": "For most medically fit patients with acute calculous cholecystitis, perform early laparoscopic cholecystectomy during the index admission.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "WSES recommends early laparoscopic cholecystectomy during the index admission for medically fit patients with acute calculous cholecystitis; percutaneous drainage is reserved for selected high-risk/critically ill patients."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "WSES recommends early laparoscopic cholecystectomy during the index admission for medically fit patients with acute calculous cholecystitis; percutaneous drainage is reserved for selected high-risk/critically ill patients."
+          }
         },
         {
           "id": "PANCE-1151",
@@ -30817,7 +30987,24 @@
               "title": "ACG Clinical Guideline: Diagnosis and Management of Celiac Disease",
               "url": "https://journals.lww.com/ajg/fulltext/2023/01000/american_college_of_gastroenterology_guidelines.17.aspx"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Repeating IgA-based testing may remain falsely negative; gluten restriction lowers sensitivity.",
+            "B": "Wheat-specific IgE evaluates immediate allergy, not celiac disease.",
+            "C": "",
+            "D": "A negative tTG-IgA does not exclude celiac disease when total IgA is deficient."
+          },
+          "clinicalPearl": "Check total IgA with tTG-IgA; in IgA deficiency, use IgG-based assays and maintain gluten intake.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "In IgA deficiency, IgA-based serology may be falsely negative; use IgG-based tTG or deamidated gliadin peptide while the patient continues gluten."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "In IgA deficiency, IgA-based serology may be falsely negative; use IgG-based tTG or deamidated gliadin peptide while the patient continues gluten."
+          }
         },
         {
           "id": "PANCE-1152",
@@ -30832,10 +31019,27 @@
             {
               "organization": "World Society of Emergency Surgery",
               "publicationDate": "2022",
-              "title": "Acute mesenteric ischemia: updated guidelines",
+              "title": "Acute Mesenteric Ischemia: Updated Guidelines",
               "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-022-00443-x"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "IBS does not cause abrupt severe pain or elevated lactate.",
+            "B": "Appendicitis usually localizes to the right lower quadrant and does not fit this embolic-risk presentation.",
+            "C": "Constipation does not explain abrupt severe pain with biochemical ischemia.",
+            "D": ""
+          },
+          "clinicalPearl": "Obtain urgent CT angiography and involve surgical/vascular specialists when mesenteric ischemia is suspected.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Abrupt severe abdominal pain out of proportion to early examination in a patient with atrial fibrillation strongly suggests acute arterial mesenteric ischemia; urgent CT angiography and specialist intervention are required."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Abrupt severe abdominal pain out of proportion to early examination in a patient with atrial fibrillation strongly suggests acute arterial mesenteric ischemia; urgent CT angiography and specialist intervention are required."
+          }
         },
         {
           "id": "PANCE-1153",
@@ -30848,12 +31052,29 @@
           "rationale": "Foodborne botulism results from ingestion of preformed botulinum neurotoxin and causes cranial nerve palsies followed by descending flaccid paralysis and autonomic dysfunction with preserved sensation.",
           "refs": [
             {
-              "organization": "CDC",
-              "publicationDate": "",
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "Current CDC clinical guidance; accessed 2027-01-01",
               "title": "Clinical Guidelines for Diagnosis and Treatment of Botulism",
               "url": "https://www.cdc.gov/botulism/hcp/clinical-guidance/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Guillain-Barré syndrome usually causes ascending weakness with areflexia and often follows infection; the cranial-first descending pattern and food exposure favor botulism.",
+            "B": "Myasthenia gravis causes fatigable weakness but typically spares pupils and autonomic function and does not cause a foodborne descending paralysis syndrome.",
+            "C": "",
+            "D": "Lambert-Eaton syndrome is usually associated with malignancy or autoimmunity and causes proximal weakness with facilitation after exercise rather than acute foodborne cranial neuropathies."
+          },
+          "clinicalPearl": "Suspected foodborne botulism requires immediate public-health notification, antitoxin consultation, respiratory monitoring, and supportive care; do not wait for confirmatory testing.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Foodborne botulism causes cranial nerve palsies followed by symmetric descending flaccid paralysis and autonomic dysfunction with preserved sensation. Notify public health, obtain antitoxin consultation and monitor respiratory function without waiting for confirmatory testing."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Foodborne botulism causes cranial nerve palsies followed by symmetric descending flaccid paralysis and autonomic dysfunction with preserved sensation. Notify public health, obtain antitoxin consultation and monitor respiratory function without waiting for confirmatory testing."
+          }
         },
         {
           "id": "PANCE-1154",
@@ -30866,12 +31087,29 @@
           "rationale": "Assess reversible contributors and rationalize Parkinson medications, reducing agents with greater psychosis risk when feasible while preserving motor function.",
           "refs": [
             {
-              "organization": "Parkinson's Foundation",
+              "organization": "German Society of Neurology",
               "publicationDate": "2024",
-              "title": "Hallucinations and Delusions in Parkinson’s Disease",
-              "url": "https://www.parkinson.org/understanding-parkinsons/non-movement-symptoms/hallucinations-delusions"
+              "title": "Guideline on Parkinson's Disease: Recommendations for Psychosis, Delirium and Impulse-Control Disorders",
+              "url": "https://link.springer.com/article/10.1007/s00415-024-12576-x"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Haloperidol blocks dopamine and can markedly worsen parkinsonism.",
+            "B": "",
+            "C": "Abrupt dopaminergic withdrawal can precipitate severe akinesia and a dangerous withdrawal syndrome.",
+            "D": "Metoclopramide blocks dopamine receptors and can worsen parkinsonism."
+          },
+          "clinicalPearl": "For Parkinson-related psychosis, exclude delirium and carefully simplify the regimen; avoid typical dopamine blockers.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The 2024 guideline recommends reviewing and simplifying Parkinson medication when psychosis develops, reducing psychosis-provoking agents as motor symptoms allow; avoid typical dopamine antagonists and abrupt withdrawal of all dopaminergic therapy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 2024 guideline recommends reviewing and simplifying Parkinson medication when psychosis develops, reducing psychosis-provoking agents as motor symptoms allow; avoid typical dopamine antagonists and abrupt withdrawal of all dopaminergic therapy."
+          }
         },
         {
           "id": "PANCE-1155",
@@ -30884,12 +31122,29 @@
           "rationale": "Breech presentation is a major DDH risk factor. Ultrasound is preferred in infants younger than about 4–6 months, even with a normal examination.",
           "refs": [
             {
-              "organization": "American Academy of Pediatrics",
-              "publicationDate": "2016",
-              "title": "Evaluation and Referral for Developmental Dysplasia of the Hip in Infants",
-              "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52673/Evaluation-and-Referral-for-Developmental"
+              "organization": "American Academy of Orthopaedic Surgeons",
+              "publicationDate": "2022",
+              "title": "Appropriate Use Criteria for the Detection and Nonoperative Management of Pediatric Developmental Dysplasia of the Hip in Infants Up to Six Months",
+              "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/ddh-auc_generalist-2022-reissue.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Normal examination does not eliminate increased DDH risk from breech presentation.",
+            "B": "At this age the femoral head is largely cartilaginous, making radiography less useful.",
+            "C": "",
+            "D": "CT adds radiation and is not a DDH screening modality."
+          },
+          "clinicalPearl": "Breech infants warrant targeted DDH imaging; ultrasound is preferred before femoral-head ossification supports radiography.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "AAOS rates ultrasound at 4–6 weeks as appropriate for breech infants with normal examination; pelvic radiograph is generally more useful after femoral-head ossification at 4–6 months."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "AAOS rates ultrasound at 4–6 weeks as appropriate for breech infants with normal examination; pelvic radiograph is generally more useful after femoral-head ossification at 4–6 months."
+          }
         },
         {
           "id": "PANCE-1156",
@@ -30907,7 +31162,24 @@
               "title": "Anaphylaxis: A 2023 Practice Parameter Update",
               "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist-Resources/Statements-and-Practice-Parameters/Anaphylaxis-Practice-Parameter-2023.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antihistamines may relieve cutaneous symptoms but do not reverse airway edema, bronchospasm, or shock and must not delay epinephrine.",
+            "B": "Albuterol may help persistent bronchospasm as an adjunct but does not treat systemic vasodilation or upper-airway edema.",
+            "C": "Corticosteroids have delayed onset and are not first-line acute rescue therapy; giving them first delays lifesaving epinephrine.",
+            "D": ""
+          },
+          "clinicalPearl": "Give IM epinephrine immediately for suspected anaphylaxis; adjuncts must never delay it.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "IM epinephrine in the anterolateral thigh is first-line treatment for anaphylaxis; antihistamines, bronchodilators and corticosteroids are adjuncts and must not delay epinephrine."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "IM epinephrine in the anterolateral thigh is first-line treatment for anaphylaxis; antihistamines, bronchodilators and corticosteroids are adjuncts and must not delay epinephrine."
+          }
         },
         {
           "id": "PANCE-1157",
@@ -30920,12 +31192,29 @@
           "rationale": "Fever, inability to bear weight, and painful restricted hip motion raise concern for septic arthritis, requiring urgent aspiration/drainage and antimicrobial therapy.",
           "refs": [
             {
-              "organization": "PIDS/IDSA",
+              "organization": "Pediatric Infectious Diseases Society / Infectious Diseases Society of America",
               "publicationDate": "2023",
               "title": "Clinical Practice Guideline for Diagnosis and Management of Acute Bacterial Arthritis in Pediatrics",
               "url": "https://www.idsociety.org/practice-guideline/acute-bacterial-arthritis-in-pediatrics/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Delay risks rapid cartilage destruction and permanent joint damage.",
+            "C": "Transient synovitis is less toxic and does not explain strong infectious red flags; septic arthritis must be excluded.",
+            "D": "Bone density testing does not evaluate an acute joint infection."
+          },
+          "clinicalPearl": "A febrile child refusing to bear weight with painful hip effusion needs urgent septic arthritis evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "A febrile child refusing to bear weight with a painful hip effusion requires urgent evaluation for septic arthritis, aspiration/cultures and prompt antibiotics; obtain samples first if clinically stable."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "A febrile child refusing to bear weight with a painful hip effusion requires urgent evaluation for septic arthritis, aspiration/cultures and prompt antibiotics; obtain samples first if clinically stable."
+          }
         },
         {
           "id": "PANCE-1158",
@@ -30938,12 +31227,29 @@
           "rationale": "Selected stable patients with low declining hCG and no concerning symptoms may undergo expectant management with close serial hCG until resolution.",
           "refs": [
             {
-              "organization": "ACOG",
-              "publicationDate": "2018",
-              "title": "Tubal Ectopic Pregnancy",
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2018; formal reaffirmation/replacement status not confirmed in this pass",
+              "title": "Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
               "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Methotrexate is not automatic when hCG is already low and declining.",
+            "B": "",
+            "C": "Laparotomy is for instability, rupture, or urgent surgical indications, which are absent.",
+            "D": "A falling hCG does not eliminate rupture risk until resolution is documented."
+          },
+          "clinicalPearl": "Expectant management requires stability, low declining hCG, reliable follow-up, and explicit return precautions.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; formal ACOG bulletin reaffirmation/replacement status remains open",
+            "claimAssessment": "Selected hemodynamically stable patients with low and declining hCG, no concerning symptoms and reliable follow-up may be managed expectantly with serial hCG until resolution and clear emergency precautions. Formal bulletin reaffirmation/replacement status remains open."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-status caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "Selected hemodynamically stable patients with low and declining hCG, no concerning symptoms and reliable follow-up may be managed expectantly with serial hCG until resolution and clear emergency precautions. Formal bulletin reaffirmation/replacement status remains open."
+          }
         },
         {
           "id": "PANCE-1159",
@@ -30958,10 +31264,27 @@
             {
               "organization": "American College of Obstetricians and Gynecologists",
               "publicationDate": "2020",
-              "title": "Gestational Hypertension and Preeclampsia—Practice Bulletin No. 222",
+              "title": "Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia",
               "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Magnesium sulfate is superior to phenytoin for eclamptic seizure treatment and prevention; expectant continuation of pregnancy is not appropriate at 35 weeks after eclampsia.",
+            "B": "Antihypertensives reduce stroke risk but do not replace magnesium sulfate for seizure control; delivery is required after stabilization.",
+            "C": "",
+            "D": "Maternal resuscitation and seizure control take priority; proceeding to delivery before stabilizing the mother increases risk."
+          },
+          "clinicalPearl": "In eclampsia, stabilize the mother, give magnesium sulfate, treat severe hypertension, and proceed to delivery once stabilized.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Eclampsia requires magnesium sulfate for seizure treatment/prevention, urgent control of severe blood pressure, maternal stabilization and delivery after stabilization; do not delay maternal resuscitation for immediate cesarean."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Eclampsia requires magnesium sulfate for seizure treatment/prevention, urgent control of severe blood pressure, maternal stabilization and delivery after stabilization; do not delay maternal resuscitation for immediate cesarean."
+          }
         },
         {
           "id": "PANCE-1160",
@@ -30976,12 +31299,38 @@
             {
               "organization": "Royal Children's Hospital Melbourne",
               "publicationDate": "2024",
-              "title": "Periorbital and Orbital Cellulitis",
+              "title": "Clinical Practice Guideline: Periorbital and Orbital Cellulitis",
               "url": "https://www.rch.org.au/clinicalguide/guideline_index/Periorbital_and_orbital_cellulitis/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Preseptal cellulitis is anterior to the septum and should not cause proptosis or painful restricted movements.",
+            "B": "Allergic conjunctivitis causes itching and watery discharge, not fever and ophthalmoplegia.",
+            "C": "A hordeolum is a localized eyelid infection, not postseptal disease.",
+            "D": ""
+          },
+          "clinicalPearl": "Proptosis or painful/restricted eye movements distinguishes orbital from preseptal cellulitis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Proptosis, painful/restricted extraocular movements and diplopia are postseptal/orbital signs requiring urgent imaging, IV antibiotics and ophthalmology/ENT assessment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Proptosis, painful/restricted extraocular movements and diplopia are postseptal/orbital signs requiring urgent imaging, IV antibiotics and ophthalmology/ENT assessment."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit recorded for 20 questions; one formal ACOG source-status caveat remains",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 19,
+        "openSourceStatusIds": [
+          "PANCE-1158"
+        ],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 58,
@@ -31725,10 +32074,10 @@
     "uniqueUrls": 1024,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 251,
-    "pre2020ReferenceRecords": 233,
-    "uniquePre2020Urls": 169,
-    "questionLevelAuditsRecorded": 460,
-    "answerRationaleDistractorAuditsRecorded": 460,
+    "pre2020ReferenceRecords": 232,
+    "uniquePre2020Urls": 168,
+    "questionLevelAuditsRecorded": 480,
+    "answerRationaleDistractorAuditsRecorded": 480,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31736,6 +32085,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 056. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 460 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 057. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 480 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
