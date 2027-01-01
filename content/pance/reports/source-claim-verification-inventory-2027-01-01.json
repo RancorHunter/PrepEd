@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "Refreshed after complete Batch 001 audit and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
+  "status": "Refreshed after complete Batch 001–002 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
   "batches": [
     {
       "batch": 1,
@@ -1045,7 +1045,7 @@
     },
     {
       "batch": 2,
-      "sha": "a263c4d8a83fc5274ed938363df1d08e86c82918",
+      "sha": "17ad34f973d0af8aa0e8a560c710f1f6f5c7a854",
       "questionCount": 20,
       "questions": [
         {
@@ -1105,6 +1105,12 @@
               "publicationDate": "2026",
               "title": "Hypertension—Renin-Angiotensin-Aldosterone System",
               "url": "https://www.merckmanuals.com/professional/cardiovascular-disorders/hypertension/hypertension"
+            },
+            {
+              "organization": "NCBI Bookshelf",
+              "publicationDate": "2026-02-21",
+              "title": "Physiology, Renin Angiotensin System",
+              "url": "https://www.ncbi.nlm.nih.gov/books/NBK470410/"
             }
           ]
         },
@@ -1206,19 +1212,19 @@
           "stem": "A 72-year-old reports years of progressively weaker urinary stream, hesitancy, nocturia, and incomplete emptying. He has no fever, dysuria, hematuria, or back pain. Digital rectal examination finds a symmetrically enlarged, smooth, nontender prostate. Which diagnosis best explains the presentation?",
           "answer": "D",
           "answerText": "Benign prostatic hyperplasia",
-          "rationale": "Progressive lower urinary tract symptoms with a symmetrically enlarged, smooth, nontender prostate are typical of benign prostatic hyperplasia. Urinalysis and appropriate prostate-cancer risk assessment remain part of evaluation.",
+          "rationale": "Progressive lower urinary tract symptoms with a symmetrically enlarged, smooth, nontender prostate are consistent with BPH. The AUA 2026 guideline emphasizes that LUTS do not automatically prove bladder-outlet obstruction; evaluate with history, symptom assessment, examination, and urinalysis, with additional testing as indicated.",
           "refs": [
+            {
+              "organization": "American Urological Association",
+              "publicationDate": "2026-05",
+              "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline (2026)",
+              "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline"
+            },
             {
               "organization": "MSD Manual Professional Edition",
               "publicationDate": "2025",
               "title": "Benign Prostatic Hyperplasia",
               "url": "https://www.msdmanuals.com/professional/genitourinary-disorders/benign-prostate-disease/benign-prostatic-hyperplasia"
-            },
-            {
-              "organization": "American Urological Association",
-              "publicationDate": "2023",
-              "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline",
-              "url": "https://www.auanet.org/documents/Guidelines/PDF/2023%20Guidelines/BPH%20Unabridged%2009-05-23%20Final.pdf"
             }
           ]
         },
@@ -1428,19 +1434,24 @@
           "stem": "A long-term patient offers a clinician an expensive watch as a personal gift after receiving care. The patient says the gift is intended to create a friendship outside the clinical relationship. What is the most appropriate response?",
           "answer": "B",
           "answerText": "Explain the professional boundary, respectfully decline the high-value personal gift, and follow organizational policy for documenting or handling the offer",
-          "rationale": "Professional ethics require clinicians to maintain appropriate boundaries and avoid gifts that may influence, or appear to influence, clinical judgment or create an inappropriate personal relationship. A respectful explanation and consistent institutional policy protect the patient and clinician.",
+          "rationale": "AMA Opinion 1.2.8 advises physicians to consider a gift's value and the relationship context; disproportionately large or inappropriate gifts should be declined, and gifts must never influence care. The expensive watch and request for an outside friendship warrant a respectful boundary-setting refusal consistent with organizational policy.",
           "refs": [
             {
               "organization": "American Medical Association",
-              "publicationDate": "2024",
+              "publicationDate": "Current Code of Medical Ethics, Opinion 1.2.8; accessed 2027-01-01",
               "title": "Gifts from Patients",
               "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/gifts-patients"
             }
           ]
         }
       ],
-      "sourceAuditStatus": "PARTIAL_SOURCE_VERIFICATION",
-      "sourceAuditSummary": "All 20 question stems, keyed answers, rationales, and distractor explanations inspected; official source-currentness/claim checks completed for 14 questions. ADA 2027 source replaced ADA 2026 for PANCE-0055."
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all 20 questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-002-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 3,
@@ -31359,14 +31370,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1344,
-    "uniqueUrls": 1040,
+    "referenceRecords": 1345,
+    "uniqueUrls": 1039,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 231,
+    "referencesWithoutPublicationDate": 232,
     "pre2020ReferenceRecords": 228,
     "uniquePre2020Urls": 165,
-    "questionLevelAuditsRecorded": 605,
-    "answerRationaleDistractorAuditsRecorded": 605,
+    "questionLevelAuditsRecorded": 625,
+    "answerRationaleDistractorAuditsRecorded": 625,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31374,7 +31385,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Regenerated from current batch JSON files. 605 questions have recorded targeted source/claim/rationale/distractor checks; 595 questions remain without a recorded complete targeted audit. Three Batch 001 source-status caveats remain open (USPSTF HIV update in progress, older AAP febrile seizure guidance without explicit reaffirmation, and KDIGO 2026 AKI draft not yet final). Publication-date gaps and older dates are flags for adjudication, not proof of obsolescence.",
-    "uniqueUrlsWithoutPublicationDate": 209
+    "interpretation": "Regenerated from current batch JSON files. 625 questions have recorded targeted source/claim/rationale/distractor checks; 575 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain explicitly listed in per-batch evidence reports.",
+    "uniqueUrlsWithoutPublicationDate": 210
   }
 }
