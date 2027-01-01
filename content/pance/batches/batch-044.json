@@ -16,7 +16,6 @@
     "correctAnswer": "A",
     "rationale": "An inadequate cortisol response to cosyntropin supports adrenal insufficiency; ACTH helps distinguish primary from secondary disease.",
     "distractorRationales": {
-      "A": "",
       "B": "Dexamethasone suppression evaluates hypercortisolism.",
       "C": "Glucose tolerance testing evaluates dysglycemia, not adrenal reserve.",
       "D": "Water deprivation evaluates diabetes insipidus, not cortisol production."
@@ -32,7 +31,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -64,8 +63,7 @@
     "distractorRationales": {
       "B": "Hypoparathyroidism causes low PTH and typically hypocalcemia.",
       "A": "Malignancy-associated hypercalcemia generally suppresses PTH.",
-      "C": "Vitamin D excess usually suppresses PTH.",
-      "D": ""
+      "C": "Vitamin D excess usually suppresses PTH."
     },
     "clinicalPearl": "In hypercalcemia, PTH should be suppressed; nonsuppressed PTH suggests a PTH-mediated cause.",
     "references": [
@@ -84,7 +82,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -114,7 +112,6 @@
     "correctAnswer": "C",
     "rationale": "TSH is the initial laboratory test; a suppressed value prompts radionuclide scanning, while ultrasound guides FNA decisions in other patients.",
     "distractorRationales": {
-      "C": "",
       "A": "Calcitonin may be considered selectively but is not the universal initial test.",
       "B": "Thyroglobulin is not a screening test for an initial thyroid nodule.",
       "D": "Radionuclide scanning is generally guided by a low TSH."
@@ -126,16 +123,22 @@
         "publicationDate": "2015",
         "title": "Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
+      },
+      {
+        "organization": "American Thyroid Association",
+        "publicationDate": "Official guideline index accessed 2027-01-01",
+        "title": "ATA Guidelines and Statements",
+        "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "ATA guideline recommends serum TSH in initial thyroid nodule evaluation; radionuclide scan is indicated if TSH is subnormal. Tg is not a routine initial test and calcitonin is not universally required."
+      "status": "Official ATA guideline index checked; published adult thyroid-nodule guideline remains the 2015 guideline. The 2025 differentiated thyroid cancer guideline is separate and does not replace nodule evaluation.",
+      "claimAssessment": "Serum TSH remains the initial laboratory test for a newly discovered thyroid nodule. Suppressed TSH prompts radionuclide scanning; ultrasound features and size guide FNA."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
@@ -160,7 +163,6 @@
     "correctAnswer": "D",
     "rationale": "Insulin shifts potassium intracellularly, and fluids/acidosis correction can further lower serum potassium. The 2024 multi-society consensus recommends delaying insulin when potassium is below 3.5 mmol/L until it is corrected above that threshold; at 2.9 mEq/L, replace potassium first.",
     "distractorRationales": {
-      "D": "",
       "A": "Insulin at this potassium level can worsen hypokalemia and trigger arrhythmia.",
       "B": "Bicarbonate does not correct the immediate potassium hazard and is not routinely indicated.",
       "C": "Fluid resuscitation remains necessary; do not withhold it solely because potassium is low."
@@ -176,7 +178,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -206,7 +208,6 @@
     "correctAnswer": "A",
     "rationale": "CT with IV contrast has high diagnostic accuracy for appendicitis in nonpregnant adults and can identify alternative diagnoses and complications.",
     "distractorRationales": {
-      "A": "",
       "B": "Plain radiographs are insensitive and nonspecific.",
       "C": "Barium enema is not a contemporary first-line study and may be harmful in suspected perforation.",
       "D": "Upper endoscopy does not evaluate the appendix."
@@ -222,7 +223,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -250,35 +251,40 @@
       "D": "Loperamide and observation without antibiotics"
     },
     "correctAnswer": "B",
-    "rationale": "A sizable diverticular abscess generally requires inpatient management, antimicrobial therapy, and consideration of percutaneous drainage.",
+    "rationale": "A 5-cm diverticular abscess requires antibiotics and hospital-level management. The 2026 ASCRS guideline recommends antibiotics for diverticular abscesses and typically considers image-guided percutaneous drainage when the abscess is larger than 4 cm or the patient deteriorates; drainage feasibility and clinical status guide the decision.",
     "distractorRationales": {
-      "B": "",
       "A": "Fiber alone is inadequate for an established abscess.",
       "C": "Colonoscopy during acute diverticulitis can increase perforation risk and is deferred until recovery when indicated.",
       "D": "Antimotility therapy does not treat the abscess."
     },
-    "clinicalPearl": "A stable patient with a diverticular abscess larger than 3 cm generally needs antibiotics and image-guided drainage when feasible.",
+    "clinicalPearl": "Treat diverticular abscesses with antibiotics. Under 2026 ASCRS guidance, consider percutaneous drainage for abscesses >4 cm or clinical deterioration; smaller abscesses may be managed selectively without drainage.",
     "references": [
       {
         "organization": "American Society of Colon and Rectal Surgeons",
-        "publicationDate": "2020",
-        "title": "Treatment of Left-Sided Colonic Diverticulitis",
-        "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Toolkit/2851063/all/Treatment_of_Left_Sided_Colonic_Diverticulitis__2020_"
+        "publicationDate": "2026",
+        "title": "Management of Left-Sided Colonic Diverticulitis: 2026 Clinical Practice Guideline",
+        "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management_of_Left_Sided_Colonic_Diverticulitis__2026_"
+      },
+      {
+        "organization": "American College of Gastroenterology",
+        "publicationDate": "2026-07-01",
+        "title": "ACG Clinical Guideline: Colonic Diverticulitis",
+        "url": "https://webfiles.gi.org/GuidelineHighlights/Diverticulitis_Guideline_Highlight.pdf"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "ASCRS 2020 recommends image-guided percutaneous drainage for stable patients with diverticular abscesses >3 cm; 5 cm supports antibiotics and drainage when feasible."
+      "status": "Updated from ASCRS 2020 to ASCRS 2026 and added ACG 2026 guideline.",
+      "claimAssessment": "A 5-cm abscess exceeds the 2026 ASCRS >4-cm threshold at which percutaneous drainage should typically be considered, alongside antibiotics. Clinical status, accessibility, and response guide management."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
       "correctAnswerConfirmed": true,
-      "finding": "ASCRS 2020 recommends image-guided percutaneous drainage for stable patients with diverticular abscesses >3 cm; 5 cm supports antibiotics and drainage when feasible."
+      "finding": "2026 ASCRS guideline specifies antibiotics for diverticular abscesses and typically considers image-guided drainage for >4 cm or clinical deterioration. The 5-cm vignette supports admission, antibiotics, and drainage when feasible."
     }
   },
   {
@@ -298,7 +304,6 @@
     "correctAnswer": "C",
     "rationale": "Minimal change disease is the most common cause of nephrotic syndrome in young children and presents with edema, heavy proteinuria, and hypoalbuminemia.",
     "distractorRationales": {
-      "C": "",
       "A": "Poststreptococcal GN usually causes nephritic hematuria, hypertension, and low complement.",
       "B": "IgA nephropathy commonly presents with episodic hematuria.",
       "D": "Alport syndrome causes hereditary nephritis with hematuria, hearing loss, and ocular findings."
@@ -314,7 +319,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -344,7 +349,6 @@
     "correctAnswer": "D",
     "rationale": "Medication exposure followed by AKI, sterile pyuria, and WBC casts supports acute interstitial nephritis; fever, rash, and eosinophilia may be absent.",
     "distractorRationales": {
-      "D": "",
       "A": "Prerenal azotemia usually has bland sediment and volume depletion.",
       "B": "ATN is associated with muddy brown granular casts and ischemic or toxic injury.",
       "C": "Obstruction requires evidence of urinary tract blockage and does not typically produce this inflammatory sediment."
@@ -360,7 +364,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -390,7 +394,6 @@
     "correctAnswer": "A",
     "rationale": "Typical acute Bell palsy is treated with oral corticosteroids started within 72 hours; lubrication, ointment, and eye protection are essential when eyelid closure is impaired.",
     "distractorRationales": {
-      "A": "",
       "B": "Aspirin does not treat idiopathic facial nerve inflammation, and failure to protect the cornea risks exposure keratitis.",
       "C": "Carotid endarterectomy is not indicated for a peripheral seventh-nerve palsy without evidence of carotid disease or stroke.",
       "D": "Routine antibiotics do not treat idiopathic Bell palsy; antivirals may be considered in selected severe cases but do not replace corticosteroids."
@@ -406,7 +409,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -426,43 +429,48 @@
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has recurrent rising epigastric sensations, behavioral arrest, lip smacking, and post-event confusion. Seizure type?",
+    "stem": "A patient has recurrent episodes beginning with a rising epigastric sensation, followed by behavioral arrest and lip smacking. During the episodes, the patient does not respond to questions and cannot recall the event afterward. What is the most appropriate seizure classification?",
     "options": {
-      "B": "Focal impaired-awareness seizure, likely temporal onset",
+      "B": "Focal seizure with impaired consciousness, likely temporal-lobe localization",
       "A": "Generalized absence seizure",
       "C": "Atonic seizure",
       "D": "Psychogenic nonepileptic event by definition"
     },
     "correctAnswer": "B",
-    "rationale": "An epigastric aura, automatisms, impaired awareness, and postictal confusion are characteristic of focal temporal-lobe seizures.",
+    "rationale": "The 2025 ILAE classification uses focal seizure with impaired consciousness (FIC), replacing the 2017 term focal impaired-awareness seizure. Impaired consciousness is established by impaired awareness and/or responsiveness. A rising epigastric aura followed by oroalimentary automatisms strongly suggests a temporal-lobe seizure network.",
     "distractorRationales": {
-      "B": "",
       "A": "Absence seizures are brief generalized events without a typical aura or prolonged postictal confusion.",
       "C": "Atonic seizures cause sudden loss of muscle tone rather than automatisms.",
       "D": "Stereotyped aura and postictal state support epilepsy; nonepileptic events cannot be diagnosed from these features alone."
     },
-    "clinicalPearl": "Stereotyped epigastric aura, oral automatisms, and postictal confusion suggest temporal-lobe seizures.",
+    "clinicalPearl": "The 2025 ILAE classification uses consciousness (awareness plus responsiveness) rather than awareness alone; focal seizures are classified as having preserved or impaired consciousness.",
     "references": [
       {
         "organization": "International League Against Epilepsy",
-        "publicationDate": "2017",
-        "title": "Operational Classification of Seizure Types",
-        "url": "https://www.ilae.org/guidelines/definition-and-classification/operational-classification-2017/ilae-2017-classification-of-seizure-types-checklist/ilae-2017-classification-of-seizure-types-checklist"
+        "publicationDate": "2025-04-23",
+        "title": "Updated Classification of Epileptic Seizures: Position Paper",
+        "url": "https://www.ilae.org/guidelines/definition-and-classification/updated-classification-of-epileptic-seizures-2025"
+      },
+      {
+        "organization": "International League Against Epilepsy",
+        "publicationDate": "2025-04-23",
+        "title": "Updated Classification of Epileptic Seizures: Position Paper (full text)",
+        "url": "https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "ILAE 2017 classification supports focal impaired-awareness seizures when awareness is impaired at any point; automatisms and postictal confusion fit focal temporal onset."
+      "status": "Updated from superseded ILAE 2017 seizure terminology to the 2025 ILAE classification.",
+      "claimAssessment": "2025 ILAE classification replaces awareness with consciousness as the classifier, defined by both awareness and responsiveness. The described impaired recall and unresponsiveness support focal seizure with impaired consciousness; epigastric aura and oral automatisms support temporal-lobe localization."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
       "correctAnswerConfirmed": true,
-      "finding": "ILAE 2017 classification supports focal impaired-awareness seizures when awareness is impaired at any point; automatisms and postictal confusion fit focal temporal onset."
+      "finding": "The updated 2025 ILAE classification uses focal seizure with impaired consciousness (FIC), not the 2017 term focal impaired-awareness seizure. The vignette now explicitly documents impaired responsiveness and recall."
     }
   },
   {
@@ -482,7 +490,6 @@
     "correctAnswer": "C",
     "rationale": "Acute mania requires prompt treatment with an evidence-based mood stabilizer and/or antipsychotic, plus safety and hospitalization assessment.",
     "distractorRationales": {
-      "C": "",
       "A": "Antidepressant monotherapy can worsen or precipitate mania.",
       "B": "Stimulants may exacerbate manic symptoms and are not acute mania treatment.",
       "D": "Untreated mania can cause serious harm; duration criteria do not justify withholding care."
@@ -498,7 +505,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -528,7 +535,6 @@
     "correctAnswer": "D",
     "rationale": "Benzodiazepines are first-line for clinically significant alcohol withdrawal because they reduce symptoms and prevent seizures and delirium tremens.",
     "distractorRationales": {
-      "D": "",
       "A": "SSRIs do not treat acute withdrawal or prevent seizures.",
       "B": "Beta-blockers may reduce autonomic symptoms but do not prevent seizures or delirium and can mask severity.",
       "C": "Antipsychotics may be adjunctive but do not replace benzodiazepines for seizure prevention."
@@ -544,7 +550,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -574,7 +580,6 @@
     "correctAnswer": "A",
     "rationale": "Complete full-thickness excision with narrow margins when feasible preserves assessment of Breslow depth and prognostic features.",
     "distractorRationales": {
-      "A": "",
       "B": "Cryotherapy destroys tissue and prevents histopathologic diagnosis.",
       "C": "A superficial sample may transect the lesion and compromise depth assessment.",
       "D": "Delaying diagnosis of a changing suspicious lesion risks progression."
@@ -586,21 +591,27 @@
         "publicationDate": "Current guideline page; guideline publication date not displayed on page",
         "title": "Guidelines of Care for the Management of Primary Cutaneous Melanoma",
         "url": "https://www.aad.org/member/clinical-quality/guidelines/melanoma"
+      },
+      {
+        "organization": "European Society for Medical Oncology",
+        "publicationDate": "2024 (published 2025)",
+        "title": "Cutaneous Melanoma: ESMO Clinical Practice Guideline for Diagnosis, Treatment and Follow-up",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/39550033/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "AAD melanoma guideline page supports diagnostic biopsy that permits Breslow-depth assessment; complete narrow-margin excisional biopsy is preferred when feasible. The guideline page does not clearly display a publication date."
+      "status": "Added 2024 ESMO melanoma guideline (published 2025) to complement the AAD guideline page whose publication date is not displayed.",
+      "claimAssessment": "ESMO recommends full-thickness complete excision with a minimal margin of clinically uninvolved skin when feasible to establish diagnosis and Breslow thickness; incisional biopsy is acceptable when complete excision is not feasible."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
       "correctAnswerConfirmed": true,
-      "finding": "AAD melanoma guideline page supports diagnostic biopsy that permits Breslow-depth assessment; complete narrow-margin excisional biopsy is preferred when feasible. The guideline page does not clearly display a publication date."
+      "finding": "Current ESMO guideline supports full-thickness complete excision with narrow margins when feasible, preserving histopathologic staging including Breslow depth."
     }
   },
   {
@@ -620,7 +631,6 @@
     "correctAnswer": "B",
     "rationale": "Classic raised acral target lesions following HSV support erythema multiforme; extensive epidermal detachment suggests SJS/TEN.",
     "distractorRationales": {
-      "B": "",
       "A": "SJS typically features widespread painful dusky macules, mucosal erosions, and epidermal detachment.",
       "C": "Bullous pemphigoid causes tense pruritic bullae, usually in older adults.",
       "D": "Pemphigus vulgaris causes flaccid bullae and erosions from intraepidermal acantholysis."
@@ -636,7 +646,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -666,7 +676,6 @@
     "correctAnswer": "C",
     "rationale": "Symptoms persisting more than 10 days without improvement meet a clinical criterion for acute bacterial rhinosinusitis. For an uncomplicated adult with reliable follow-up, CDC supports watchful waiting; if antibiotics are chosen or symptoms worsen/fail to improve, amoxicillin or amoxicillin-clavulanate is first-line.",
     "distractorRationales": {
-      "C": "",
       "A": "The duration supports bacterial disease; the absolute claim is incorrect.",
       "B": "Surgery is not first-line for uncomplicated acute bacterial rhinosinusitis.",
       "D": "Fungal sinusitis is not suggested by this uncomplicated presentation."
@@ -682,7 +691,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -714,8 +723,7 @@
     "distractorRationales": {
       "A": "Cefazolin does not provide adequate empiric coverage for the major community-acquired meningitis pathogens, including resistant pneumococcus and Listeria.",
       "B": "Acyclovir treats HSV encephalitis but does not provide empiric bacterial meningitis coverage.",
-      "C": "Oral amoxicillin is inadequate for a critically ill patient with suspected meningitis and does not provide reliable CNS drug concentrations.",
-      "D": ""
+      "C": "Oral amoxicillin is inadequate for a critically ill patient with suspected meningitis and does not provide reliable CNS drug concentrations."
     },
     "clinicalPearl": "For suspected bacterial meningitis, start parenteral therapy immediately; add ampicillin for Listeria risk and vancomycin when local resistant pneumococcal prevalence warrants it.",
     "references": [
@@ -728,7 +736,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceClaimReview": "source-currentness and claim-level evidence checked 2026-12-31; see content/pance/reports/source-claim-verification-progress-2026-12-31.md",
     "sourceCurrentnessAdjudication": {
@@ -759,7 +767,6 @@
     "correctAnswer": "A",
     "rationale": "IGRA indicates TB infection but does not distinguish latent from active disease; assess symptoms and imaging, then treat latent infection if active disease is excluded.",
     "distractorRationales": {
-      "A": "",
       "B": "Active-TB treatment is not indicated without evidence of active disease; evaluate first.",
       "C": "IGRA is not used to monitor treatment response and often remains positive.",
       "D": "BCG vaccination does not generally cause a positive IGRA; a positive result requires evaluation."
@@ -781,7 +788,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -812,7 +819,6 @@
     "rationale": "High-dose amoxicillin is first-line treatment for uncomplicated acute otitis media when there has been no recent amoxicillin exposure, purulent conjunctivitis, or penicillin allergy.",
     "distractorRationales": {
       "A": "Macrolides have less reliable activity against common AOM pathogens and are generally reserved for selected patients with serious beta-lactam allergy.",
-      "B": "",
       "C": "Topical fluoroquinolone drops treat selected otitis externa or tympanostomy-tube otorrhea, not uncomplicated middle-ear infection with an intact tympanic membrane.",
       "D": "Fluconazole treats susceptible fungal infections and has no role in routine bacterial acute otitis media."
     },
@@ -833,7 +839,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -863,7 +869,6 @@
     "correctAnswer": "C",
     "rationale": "Oral rehydration solution is preferred for mild-to-moderate dehydration when the child can drink and has no shock; small frequent volumes improve tolerance.",
     "distractorRationales": {
-      "C": "",
       "A": "IV fluids are for shock, severe dehydration, or failed oral/enteral rehydration.",
       "B": "Replacement should begin despite vomiting, using small frequent amounts.",
       "D": "Plain water does not adequately replace sodium and glucose losses."
@@ -879,7 +884,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -910,7 +915,6 @@
     "rationale": "MIS-C is a postinfectious hyperinflammatory syndrome occurring after SARS-CoV-2 infection, with persistent fever, multisystem involvement, gastrointestinal symptoms, mucocutaneous findings, shock, and possible myocardial dysfunction.",
     "distractorRationales": {
       "A": "Acute COVID-19 is temporally closer to infection and does not typically produce this delayed hyperinflammatory syndrome with shock and myocardial dysfunction.",
-      "B": "",
       "C": "Scarlet fever is associated with group A streptococcal infection and a characteristic rash but does not explain post-COVID timing and myocardial dysfunction.",
       "D": "Kawasaki disease overlaps in mucocutaneous features, but the prominent GI involvement, shock, myocardial dysfunction, and recent SARS-CoV-2 infection favor MIS-C."
     },
@@ -931,7 +935,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
