@@ -745,3 +745,11 @@ These counts do not establish that every dated source is current. All undated an
 - Final QA: 20 sequential unique IDs, four options each, one keyed answer each, 60 nonempty distractor explanations aligned to the three incorrect options, and balanced answer distribution A5/B5/C5/D5. Final overlay counts after population/metadata reconciliation are pediatric 3 and surgical 1 for this batch; Exam 2 cumulative counts are pediatric 23/300 and surgical 19/300.
 - Inventory synchronized through Batch 021: 190 unique question records across batches 001, 009, 011, 017, 018, 019, 020, and 021. Regenerated source totals and recorded 560/1,200 question-level targeted audits (640 without a recorded targeted audit). Full source-by-source adjudication remains incomplete; 1,200-question complete source currentness is not claimed.
 - Independent clinician review has not been performed. No merge, deployment, or CI validation is claimed.
+
+
+## Batch 049 source-status closure — 2027-01-01
+
+- Confirmed that ACOG Practice Bulletin No. 193 (2018) was reaffirmed in 2025; no replacement was identified in the current guideline indexes. Closed the outstanding source-status item for PANCE-1000.
+- Reconciled all 20 questions: removed empty keyed-answer placeholders from distractor maps, leaving exactly three nonempty explanations mapped only to incorrect options. Corrected the duplicate distractor explanation in PANCE-0995.
+- Batch 049 now has 20/20 targeted source-currentness and claim-level checks closed. ACOG's reaffirmation does not make the 2018 evidence base new; its publication age remains disclosed.
+- No independent clinician review is claimed; full-bank source adjudication and semantic duplicate review remain partial.
