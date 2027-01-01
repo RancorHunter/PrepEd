@@ -16,7 +16,6 @@
     "correctAnswer": "A",
     "rationale": "An SGLT2 inhibitor. Four foundational HFrEF groups: ARNI/ACEi/ARB, evidence-based beta blocker, MRA, and SGLT2 inhibitor.",
     "distractorRationales": {
-      "A": "",
       "B": "Thiazolidinediones cause fluid retention and can worsen HF.",
       "C": "Verapamil and diltiazem have negative inotropic effects and are generally avoided in HFrEF.",
       "D": "Class I antiarrhythmics are not foundational disease-modifying HFrEF therapy and may be proarrhythmic."
@@ -28,16 +27,22 @@
         "publicationDate": "2022",
         "title": "2022 AHA/ACC/HFSA Guideline for the Management of Heart Failure",
         "url": "https://www.jacc.org/doi/10.1016/j.jacc.2021.12.012"
+      },
+      {
+        "organization": "European Society of Cardiology",
+        "publicationDate": "2026",
+        "title": "2026 ESC Guidelines for the Management of Heart Failure",
+        "url": "https://academic.oup.com/eurheartj/article/47/38/5346/8766302"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "2022 AHA/ACC/HFSA guideline supports SGLT2 inhibitors as one of four foundational HFrEF medication classes, reducing HF hospitalization and cardiovascular death regardless of diabetes status."
+      "status": "Retained current 2022 AHA/ACC/HFSA US guideline and added the 2026 ESC update as current international corroboration.",
+      "claimAssessment": "Four foundational HFrEF groups remain RAS inhibition/ARNI, evidence-based beta blocker, MRA, and SGLT2 inhibitor. SGLT2 inhibitors reduce HF hospitalization and CV mortality irrespective of diabetes status."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
@@ -52,7 +57,7 @@
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 32-year-old man has unexplained nocturnal syncope. ECG shows coved ST elevation followed by a negative T wave in V1–V2; echocardiography is normal. Diagnosis?",
+    "stem": "A 32-year-old man has unexplained nocturnal syncope. ECG shows at least 2-mm coved ST-segment elevation followed by a negative T wave in V1–V2, consistent with a spontaneous type 1 Brugada pattern. Echocardiography is normal. What is the diagnosis?",
     "options": {
       "A": "Arrhythmogenic right ventricular cardiomyopathy",
       "B": "Brugada syndrome",
@@ -60,14 +65,13 @@
       "D": "Wolff-Parkinson-White syndrome"
     },
     "correctAnswer": "B",
-    "rationale": "Brugada syndrome. A type 1 Brugada pattern with syncope warrants urgent electrophysiology assessment and ICD risk evaluation.",
+    "rationale": "A spontaneous type 1 Brugada ECG pattern in the right precordial leads with unexplained syncope is consistent with Brugada syndrome and warrants urgent electrophysiology risk assessment. ICD decisions depend on whether syncope is likely arrhythmic and other risk features; the ECG alone does not mandate an ICD in every patient.",
     "distractorRationales": {
       "A": "ARVC typically has structural or tissue abnormalities and different ECG features.",
-      "B": "",
       "C": "Acute anterior infarction presents with an acute ischemic syndrome and does not explain the characteristic Brugada pattern.",
       "D": "WPW produces a short PR interval and delta wave, not coved right-precordial ST elevation."
     },
-    "clinicalPearl": "A type 1 Brugada pattern with syncope warrants urgent electrophysiology assessment and ICD risk evaluation.",
+    "clinicalPearl": "A spontaneous type 1 Brugada ECG pattern plus likely arrhythmic syncope requires urgent electrophysiology assessment; ICD candidacy depends on clinical risk stratification.",
     "references": [
       {
         "organization": "European Society of Cardiology",
@@ -78,17 +82,17 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "ESC 2022 guideline recognizes type 1 Brugada ECG pattern; syncope in suspected Brugada warrants specialist risk stratification and assessment for ICD indications. A coved type 1 pattern is diagnostic ECG morphology."
+      "status": "Rechecked against ESC 2022 ventricular-arrhythmia guideline; clarified type 1 ECG amplitude and that ICD is not automatic for every patient.",
+      "claimAssessment": "A spontaneous type 1 Brugada pattern includes coved ST elevation ≥2 mm in V1 or V2 with negative T wave. Unexplained syncope requires careful differentiation of arrhythmic from nonarrhythmic causes and specialist risk assessment."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
       "correctAnswerConfirmed": true,
-      "finding": "ESC 2022 guideline recognizes type 1 Brugada ECG pattern; syncope in suspected Brugada warrants specialist risk stratification and assessment for ICD indications. A coved type 1 pattern is diagnostic ECG morphology."
+      "finding": "The stem now specifies a spontaneous type 1 ECG pattern (≥2 mm coved ST elevation with negative T wave); unexplained syncope warrants urgent EP assessment, not automatic ICD implantation."
     }
   },
   {
@@ -110,7 +114,6 @@
     "distractorRationales": {
       "A": "Inhaled corticosteroids do not treat bacterial exacerbations.",
       "B": "Bronchiectasis commonly involves chronic airway infection; increased purulence supports exacerbation.",
-      "C": "",
       "D": "There is no evidence of fungal disease; antifungals are not standard empiric therapy."
     },
     "clinicalPearl": "During a bronchiectasis exacerbation, obtain sputum before antibiotics when feasible and guide treatment by prior microbiology, local susceptibility, and severity.",
@@ -130,7 +133,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceClaimReview": "source-currentness and claim-level evidence checked 2026-12-31; see content/pance/reports/source-claim-verification-progress-2026-12-31.md",
     "sourceCurrentnessAdjudication": {
@@ -163,8 +166,7 @@
     "distractorRationales": {
       "A": "Chest radiography has not shown the mortality benefit of low-dose CT in eligible patients.",
       "B": "Sputum cytology is not a recommended screening test.",
-      "C": "Screening is intended for eligible asymptomatic high-risk patients.",
-      "D": ""
+      "C": "Screening is intended for eligible asymptomatic high-risk patients."
     },
     "clinicalPearl": "Apply age, pack-year, smoking-status, and treatment-candidacy criteria before annual low-dose CT.",
     "references": [
@@ -177,7 +179,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -205,9 +207,8 @@
       "D": "Lactulose and rifaximin alone"
     },
     "correctAnswer": "A",
-    "rationale": "Vasoactive therapy such as octreotide plus prophylactic antibiotics. Start vasoactive therapy and antibiotics early; arrange urgent endoscopic therapy after stabilization.",
+    "rationale": "In suspected acute variceal hemorrhage, start vasoactive therapy (e.g., octreotide) and IV antibiotic prophylaxis as soon as possible while resuscitating the patient. Arrange upper endoscopy within 12 hours after stabilization; endoscopic band ligation is first-line for esophageal variceal bleeding.",
     "distractorRationales": {
-      "A": "",
       "B": "A PPI does not replace vasoactive therapy and antibiotic prophylaxis for suspected variceal bleeding.",
       "C": "Beta blockers are used for prevention, not sole acute treatment in hypotensive active hemorrhage.",
       "D": "Lactulose and rifaximin treat encephalopathy and do not control variceal hemorrhage."
@@ -219,16 +220,22 @@
         "publicationDate": "2022",
         "title": "Renewing Consensus in Portal Hypertension",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/"
+      },
+      {
+        "organization": "American Association for the Study of Liver Diseases",
+        "publicationDate": "2024",
+        "title": "Practice Guidance on Risk Stratification and Management of Portal Hypertension and Varices in Cirrhosis",
+        "url": "https://www.aasld.org/practice-guidelines/portal-hypertension-and-varices-cirrhosis"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "Baveno VII supports early vasoactive therapy and antibiotic prophylaxis in suspected acute variceal bleeding, with endoscopy after resuscitation, generally within 12 hours."
+      "status": "Added AASLD 2024 portal-hypertension/variceal bleeding practice guidance alongside Baveno VII.",
+      "claimAssessment": "AASLD recommends vasoactive therapy and IV antibacterial therapy as soon as possible for suspected cirrhotic acute GI bleeding, followed by upper endoscopy within 12 hours after stabilization."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
@@ -251,10 +258,9 @@
       "D": "Immediate ERCP in every patient regardless of evidence of biliary obstruction"
     },
     "correctAnswer": "B",
-    "rationale": "Initial acute pancreatitis care includes appropriately monitored IV crystalloid resuscitation, analgesia, symptom control, and early oral feeding as tolerated; routine prophylactic antibiotics and prolonged bowel rest are not recommended.",
+    "rationale": "Initial acute pancreatitis care includes appropriately monitored, reassessment-guided IV crystalloid resuscitation, analgesia, symptom control, and early oral feeding as tolerated. Routine prophylactic antibiotics, prolonged bowel rest, and urgent ERCP without cholangitis or persistent biliary obstruction are not recommended.",
     "distractorRationales": {
       "A": "Prophylactic antibiotics do not prevent infection in sterile acute pancreatitis and are reserved for documented or strongly suspected infection.",
-      "B": "",
       "C": "Prolonged fasting and routine parenteral nutrition are unnecessary; early oral or enteral nutrition is preferred when tolerated.",
       "D": "ERCP is reserved for selected patients with cholangitis or persistent biliary obstruction, not every case of acute pancreatitis."
     },
@@ -269,7 +275,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -301,7 +307,6 @@
     "distractorRationales": {
       "A": "Oral glucose tolerance is not preferred for suspected fasting hypoglycemia.",
       "B": "Cortisol does not establish endogenous hyperinsulinism.",
-      "C": "",
       "D": "A1c cannot identify episodic endogenous hyperinsulinemic hypoglycemia."
     },
     "clinicalPearl": "If spontaneous hypoglycemia cannot be captured, a supervised fast with paired glucose, insulin, C-peptide and proinsulin can establish endogenous hyperinsulinism.",
@@ -321,7 +326,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceClaimReview": "source-currentness and claim-level evidence checked 2026-12-31; see source-claim-verification-progress-2026-12-31.md",
     "sourceCurrentnessAdjudication": {
@@ -354,8 +359,7 @@
     "distractorRationales": {
       "A": "JAK2 evaluates selected myeloproliferative neoplasms, not iron overload.",
       "B": "Direct antiglobulin testing evaluates immune hemolysis, not hereditary iron loading.",
-      "C": "Ceruloplasmin evaluates Wilson disease, not HFE-related hemochromatosis.",
-      "D": ""
+      "C": "Ceruloplasmin evaluates Wilson disease, not HFE-related hemochromatosis."
     },
     "clinicalPearl": "Transferrin saturation is a key initial marker of iron overload; ferritin can also rise with inflammation.",
     "references": [
@@ -368,7 +372,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -398,7 +402,6 @@
     "correctAnswer": "A",
     "rationale": "Hospital admission for cardiac monitoring and IV ceftriaxone. Suspected Lyme carditis with high-grade AV block requires monitoring and inpatient IV therapy.",
     "distractorRationales": {
-      "A": "",
       "B": "Outpatient therapy is inappropriate for symptomatic high-grade conduction disease.",
       "C": "Conduction often recovers with antibiotics; permanent pacing is not automatically first-line.",
       "D": "Treatment should not be delayed with dangerous conduction abnormality and compatible presentation."
@@ -414,7 +417,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -442,10 +445,9 @@
       "D": "Anti-CCP antibody"
     },
     "correctAnswer": "B",
-    "rationale": "Anti-PLA2R antibody. Anti-PLA2R supports primary membranous nephropathy; assess for secondary causes too.",
+    "rationale": "Anti-PLA2R antibody supports primary membranous nephropathy in a patient with nephrotic syndrome. A positive result may establish the diagnosis without biopsy in selected patients with preserved kidney function and no atypical features, but evaluate for secondary causes and interpret serology in clinical context.",
     "distractorRationales": {
       "A": "Anti-centromere is associated with limited systemic sclerosis.",
-      "B": "",
       "C": "Anti-mitochondrial antibodies are associated with primary biliary cholangitis.",
       "D": "Anti-CCP supports rheumatoid arthritis, not membranous nephropathy."
     },
@@ -460,7 +462,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -492,7 +494,6 @@
     "distractorRationales": {
       "A": "Serum uric acid cannot distinguish septic from aseptic bursitis.",
       "B": "Steroid injection before excluding infection risks worsening infection.",
-      "C": "",
       "D": "Localized prepatellar swelling with preserved passive motion suggests bursitis; septic arthritis requires joint assessment."
     },
     "clinicalPearl": "When septic bursitis is suspected, aspirate for microbiology before antibiotics when clinically safe.",
@@ -506,7 +507,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -538,8 +539,7 @@
     "distractorRationales": {
       "A": "Persistent symptoms with an adnexal mass and ascites are concerning.",
       "B": "Ovulation induction is inappropriate in a postmenopausal patient with a suspicious mass.",
-      "C": "A year-long delay risks progression of malignancy.",
-      "D": ""
+      "C": "A year-long delay risks progression of malignancy."
     },
     "clinicalPearl": "A suspicious adnexal mass with ascites or fixed/irregular features warrants prompt gynecologic-oncology referral.",
     "references": [
@@ -548,16 +548,22 @@
         "publicationDate": "2016-11",
         "title": "Practice Bulletin No. 174: Evaluation and Management of Adnexal Masses",
         "url": "https://pubmed.ncbi.nlm.nih.gov/27776072/"
+      },
+      {
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2023",
+        "title": "Executive Summary of the Ovarian Cancer Evidence Review Conference",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37486663/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "ACOG PB 174 lists ascites and a nodular/fixed pelvic mass among features warranting gynecologic-oncology referral in postmenopausal women. Source is 2016 and disclosed."
+      "status": "Added ACOG 2023 ovarian cancer evidence review to supplement older PB 174.",
+      "claimAssessment": "ACOG referral criteria include postmenopausal adnexal mass with ascites or nodular/fixed pelvic mass; prompt consultation/referral to gynecologic oncology is appropriate."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
@@ -582,7 +588,6 @@
     "correctAnswer": "A",
     "rationale": "Trauma-focused cognitive behavioral therapy. Offer trauma-focused psychotherapy; SSRIs or venlafaxine are medication options when indicated.",
     "distractorRationales": {
-      "A": "",
       "B": "Benzodiazepines are not recommended for PTSD and may impair recovery or cause dependence.",
       "C": "Non-trauma-focused supportive counseling is not the best-supported specific first-line psychotherapy.",
       "D": "Antipsychotics are not first-line monotherapy without another indication."
@@ -598,7 +603,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -626,10 +631,9 @@
       "D": "Chest physiotherapy every 4 hours"
     },
     "correctAnswer": "B",
-    "rationale": "Supportive care with nasal suction, hydration monitoring, and oxygen only for persistent hypoxemia. Assess work of breathing, oxygenation, hydration, and feeding; use supportive care.",
+    "rationale": "Typical infant bronchiolitis is managed supportively with nasal suction as needed, hydration and feeding assessment, and oxygen only for persistent hypoxemia below the age-appropriate threshold. At 4 months, SpO₂ 93% alone does not require oxygen. Routine albuterol, systemic corticosteroids, antibiotics, and chest physiotherapy are not recommended.",
     "distractorRationales": {
       "A": "Routine albuterol and corticosteroids do not improve typical bronchiolitis outcomes.",
-      "B": "",
       "C": "Bronchiolitis is usually viral; antibiotics require suspected bacterial infection.",
       "D": "Chest physiotherapy is not routinely recommended."
     },
@@ -650,7 +654,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceClaimReview": "source-currentness and claim-level evidence checked 2026-12-31; see content/pance/reports/source-claim-verification-progress-2026-12-31.md",
     "sourceCurrentnessAdjudication": {
@@ -683,7 +687,6 @@
     "distractorRationales": {
       "A": "Well appearance does not eliminate invasive bacterial infection risk under 60 days.",
       "B": "Cultures and risk stratification should precede empiric treatment when feasible.",
-      "C": "",
       "D": "Chest radiography and stool testing are not routine without related symptoms."
     },
     "clinicalPearl": "At 29–60 days, evaluate well-appearing febrile infants with urine testing, blood culture and inflammatory markers; use results and shared decision-making to guide LP and disposition.",
@@ -697,7 +700,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -729,8 +732,7 @@
     "distractorRationales": {
       "A": "Iron does not treat unconjugated hyperbilirubinemia.",
       "B": "Visual assessment is unreliable for treatment thresholds; use measured bilirubin.",
-      "C": "Exchange transfusion is reserved for escalation thresholds or encephalopathy.",
-      "D": ""
+      "C": "Exchange transfusion is reserved for escalation thresholds or encephalopathy."
     },
     "clinicalPearl": "Use the AAP bilirubin threshold based on age in hours, gestational age and neurotoxicity risk factors; do not use visual jaundice extent alone.",
     "references": [
@@ -743,7 +745,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -773,7 +775,6 @@
     "correctAnswer": "A",
     "rationale": "Observation with periodic examination and radiographs during growth. Management depends on Cobb angle, skeletal maturity, and documented progression.",
     "distractorRationales": {
-      "A": "",
       "B": "Fusion is reserved for substantially larger or progressive curves.",
       "C": "Curves can progress during growth, especially with skeletal immaturity.",
       "D": "MRI is reserved for atypical features such as neurologic abnormalities or significant pain."
@@ -789,7 +790,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -820,7 +821,6 @@
     "rationale": "Start levothyroxine promptly and arrange pediatric endocrinology follow-up. Start levothyroxine promptly after biochemical confirmation; do not delay for imaging.",
     "distractorRationales": {
       "A": "Delay risks permanent neurodevelopmental injury.",
-      "B": "",
       "C": "Iodine restriction is not treatment and may worsen hormone deficiency.",
       "D": "Imaging can define etiology but should not delay replacement therapy."
     },
@@ -835,7 +835,7 @@
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
@@ -863,11 +863,10 @@
       "D": "Treat as uncomplicated conjunctivitis with antihistamines"
     },
     "correctAnswer": "C",
-    "rationale": "Urgent ophthalmology evaluation and intensive topical antibiotic therapy. Contact lens use with pain, photophobia, and corneal infiltrate is an ophthalmic emergency; consider Pseudomonas.",
+    "rationale": "A painful corneal infiltrate with epithelial defect in a contact lens wearer is a sight-threatening microbial keratitis emergency. Arrange urgent ophthalmology assessment and start intensive topical antimicrobial therapy; obtain corneal smears/cultures before antibiotics when the ulcer is central, large, deep, multiple, atypical, or otherwise severe.",
     "distractorRationales": {
       "A": "Patching and delayed review can worsen sight-threatening infection.",
       "B": "Steroid monotherapy can worsen infection and should not precede antimicrobial treatment and specialist guidance.",
-      "C": "",
       "D": "Pain, photophobia, visual reduction, and infiltrate are not uncomplicated conjunctivitis."
     },
     "clinicalPearl": "A painful corneal infiltrate in a contact lens wearer is an ophthalmic emergency; urgent ophthalmology assessment and intensive topical antibiotics are needed.",
@@ -877,16 +876,22 @@
         "publicationDate": "2024",
         "title": "Bacterial Keratitis Preferred Practice Pattern",
         "url": "https://www.aao.org/education/preferred-practice-pattern/bacterial-keratitis-ppp"
+      },
+      {
+        "organization": "American Academy of Ophthalmology",
+        "publicationDate": "2023 (published 2024)",
+        "title": "Bacterial Keratitis Preferred Practice Pattern",
+        "url": "https://www.aaojournal.org/article/S0161-6420(24)00007-1/fulltext"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
-      "status": "targeted source-currentness review completed",
-      "claimAssessment": "AAO 2024 guidance supports urgent ophthalmology assessment and intensive topical antimicrobial therapy for bacterial keratitis; contact lens wear raises concern for Pseudomonas."
+      "status": "Added the AAO Bacterial Keratitis Preferred Practice Pattern (2023; published 2024) and refined culture criteria.",
+      "claimAssessment": "Contact lens wear is a major risk factor. AAO recommends smears/cultures before treatment for central/large/deep or multiple infiltrates, anterior chamber reaction, atypical features, and often in contact-lens-associated cases; urgent topical antibiotic therapy and specialist follow-up are needed."
     },
     "answerAndRationaleVerification": {
       "status": "targeted source and keyed-claim verification completed",
@@ -913,8 +918,7 @@
     "distractorRationales": {
       "A": "A child should not interpret high-stakes information; accuracy, confidentiality, and undue burden are concerns.",
       "B": "A signature without understandable disclosure does not establish informed consent.",
-      "C": "Arrange appropriate language assistance rather than abandon care.",
-      "D": ""
+      "C": "Arrange appropriate language assistance rather than abandon care."
     },
     "clinicalPearl": "Use qualified medical interpreters for informed consent and consequential clinical discussions; speak directly to the patient.",
     "references": [
@@ -927,7 +931,7 @@
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "audited",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed",
     "sourceCurrentnessAdjudication": {
       "checkedOn": "2027-01-01",
