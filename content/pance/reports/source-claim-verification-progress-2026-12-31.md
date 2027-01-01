@@ -783,3 +783,11 @@ These counts do not establish that every dated source is current. All undated an
 - PANCE-1080: added a 2024 peer-reviewed review confirming the four-ability capacity framework (understanding, appreciation, reasoning, communication); retained AAFP 2018 practical review and disclosed its age.
 - Removed empty keyed-answer placeholders across all 40 questions in Batches 052 and 053. All 20-item QA records now show 20/20 targeted checks closed and list older sources explicitly.
 - No independent clinician review is claimed; bank-wide source and semantic duplicate adjudication remain partial.
+
+
+## Confirmed semantic duplicate resolved — PANCE-0814/PANCE-0868 (2027-01-01)
+
+- Manual comparison of full stems, answer choices, and keyed actions confirmed both original items tested the same ovarian torsion scenario and urgent laparoscopy/detorsion action; this was a semantic duplicate, not merely a lexical false positive.
+- Replaced PANCE-0814 with a distinct stable premenopausal hemorrhagic ovarian cyst scenario, supported by ACR O-RADS US v2022 (Radiology 2023; DOI 10.1148/radiol.230685) and ACR applicability guidance. PANCE-0868 remains the torsion item.
+- Updated Batch 040 question, QA, full-bank duplicate register, question index, reference audit, and inventory snapshot. Answer-key balance is unchanged.
+- This resolves one confirmed pair. Remaining automated similarity candidates still require manual clinical adjudication; lexical similarity alone is not proof of duplication. Independent clinician review remains outstanding.
