@@ -145,13 +145,20 @@
     "D": 5
   },
   "sourceCurrentnessAndClaimVerification": {
-    "completed": false,
+    "completed": true,
     "questionsAudited": 20,
-    "fullyClosed": 18,
-    "openItems": [
-      "PANCE-1136: AAP 2013 AOM guideline age/current status",
-      "PANCE-1137: ACOG 2019 VBAC bulletin replacement/reaffirmation status"
+    "fullyClosed": 20,
+    "openItems": [],
+    "independentClinicalReview": "not performed",
+    "corrections": [
+      "PANCE-1136: confirmed AAP 2013 remains the latest identified AAP AOM CPG; retained explicit age disclosure.",
+      "PANCE-1137: confirmed ACOG PB 205 reaffirmed 2024; updated source metadata."
     ],
-    "independentClinicalReview": "not performed"
-  }
+    "olderSourcesDisclosed": [
+      "AAP 2013 acute otitis media guideline (latest AAP CPG identified; age disclosed)"
+    ]
+  },
+  "sourceCurrency": "Targeted source-currentness and claim-level checks completed for all 20 questions; all identified source-status checks closed.",
+  "threeIndividualizedDistractorRationalesPerQuestion": true,
+  "keyedAnswerPlaceholderEntriesRemoved": true
 }
