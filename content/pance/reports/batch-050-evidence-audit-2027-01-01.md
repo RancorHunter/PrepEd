@@ -22,7 +22,7 @@ All 20 items received targeted keyed-answer and claim checks. References were re
 | PANCE-1012 | Confirmed against ISTH 2020; sample ADAMTS13 before plasma, then initiate TPE and steroids without waiting for result in high-suspicion iTTP. [Source: ISTH Guidelines for the Diagnosis and Treatment of Thrombotic Thrombocytopenic Purpura; 2020] |
 | PANCE-1013 | Avoid systemic estrogen after ER-positive breast cancer in routine practice; nonhormonal vasomotor options and oncology coordination are appropriate. Source selection refined to include menopause-specific nonhormonal guidance. [Source: Treatment of Urogenital Symptoms in Individuals With a History of Estrogen-dependent Breast Cancer; The 2023 Nonhormone Therapy Position Statement; ACOG Clinical Consensus 2, 2021; The Menopause Society nonhormone position statement, 2023] |
 | PANCE-1014 | Confirmed against CDC US MEC 2024; combined estrogen-containing methods are not appropriate at 3 weeks postpartum while breastfeeding; progestin-only methods are acceptable in absence of contraindications. [Source: U.S. Medical Eligibility Criteria for Contraceptive Use, 2024; 2024] |
-| PANCE-1015 | Clinical claim confirmed against ACOG PB193; formal source reaffirmation/replacement status remains open. [Source: Practice Bulletin No. 193: Tubal Ectopic Pregnancy; 2018; currentness/reaffirmation status not confirmed in this pass] |
+| PANCE-1015 | Methotrexate is appropriate only after confirming all eligibility criteria and excluding contraindications; serial hCG and emergency precautions are required. [Sources: ACOG Practice Bulletin No. 193 (2018; reaffirmed 2025); SASGOG Medical Management of Ectopic Pregnancy (2024; minor revision March 2026).]
 | PANCE-1016 | Confirmed against current CDC/NIOSH clinical page; specific peak-flow schedule now cited. [Source: Diagnosing Work-related Asthma; Current CDC/NIOSH clinical resource; page updated 2026, accessed 2027-01-01] |
 | PANCE-1017 | Confirmed against 2024 CTS AATD guideline; serum level plus confirmatory genetic/phenotypic testing appropriate. [Source: Alpha-1-Antitrypsin Deficiency Targeted Testing and Augmentation Therapy: A Canadian Thoracic Society Meta-Analysis and Clinical Practice Guideline; 2024] |
 | PANCE-1018 | Confirmed against 2020 ACC/AHA valvular guideline; persistent residual valvular disease requires prolonged secondary penicillin prophylaxis. [Source: 2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease; 2020] |
@@ -62,3 +62,10 @@ All 20 items received targeted keyed-answer and claim checks. References were re
 - Pediatric overlay: 3; surgical overlay: 1.
 - No independent clinician review is claimed.
 - Full-bank source-by-source adjudication remains in progress.
+
+
+## Final source-status and structural reconciliation
+
+- PANCE-1015: ACOG Practice Bulletin No. 193 (2018) was confirmed reaffirmed in 2025. Added SASGOG's *Medical Management of Ectopic Pregnancy* (published 2024; minor revision March 2026) for current claim-level support. Methotrexate is appropriate only after confirming all eligibility criteria and excluding contraindications; serial hCG and emergency precautions are required.
+- Removed empty keyed-answer placeholders from all 20 distractor maps; each now contains exactly three nonempty explanations mapped only to incorrect options.
+- Source-status checks are closed for all 20 questions. Older publication dates remain disclosed; reaffirmation does not make the underlying guideline new.
