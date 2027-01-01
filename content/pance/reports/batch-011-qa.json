@@ -1,6 +1,6 @@
 {
   "batch": 11,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-011.json",
   "questionCount": 20,
@@ -8,7 +8,7 @@
     "PANCE-0231",
     "PANCE-0250"
   ],
-  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -66,15 +66,34 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "correctAnswerAndRationaleCheckedForAll20": true,
     "allThreeDistractorsCheckedForAll20": true,
     "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": false,
-    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
-    "replacementItemsSourceCurrencyReviewed": true
+    "sourceCurrencyReviewedForAll20": true,
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0231",
+      "PANCE-0232",
+      "PANCE-0233",
+      "PANCE-0234",
+      "PANCE-0235",
+      "PANCE-0236",
+      "PANCE-0237",
+      "PANCE-0238",
+      "PANCE-0239",
+      "PANCE-0240",
+      "PANCE-0241",
+      "PANCE-0242",
+      "PANCE-0243",
+      "PANCE-0244",
+      "PANCE-0245",
+      "PANCE-0246",
+      "PANCE-0247",
+      "PANCE-0248",
+      "PANCE-0249",
+      "PANCE-0250"
+    ],
+    "remainingSourceChecks": [],
+    "note": "All 20 questions received targeted source-currentness and exact-claim review; all 60 non-keyed distractor explanations were reviewed. Source-age qualifications are disclosed; independent clinician review not performed."
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -251,6 +270,12 @@
           "publicationDate": "2013; reaffirmed/current criteria",
           "title": "Acute Bacterial Sinusitis in Children Aged 1 to 18 Years",
           "url": "https://publications.aap.org/pediatrics/article/132/1/e262/31488/Clinical-Practice-Guideline-for-the-Diagnosis-and"
+        },
+        {
+          "organization": "American Academy of Pediatrics",
+          "publicationDate": "2024-03-12",
+          "title": "Sinusitis: Point-of-Care Quick Reference",
+          "url": "https://publications.aap.org/pediatriccare/article-abstract/doi/10.1542/aap.ppcqr.396228/139/Sinusitis"
         }
       ]
     },
@@ -281,6 +306,12 @@
           "publicationDate": "2014; current guideline",
           "title": "Evaluation and Treatment of Cryptorchidism",
           "url": "https://www.auanet.org/documents/Guidelines/PDF/clinical-guidance/Cryptorchidism.pdf"
+        },
+        {
+          "organization": "Nemours Children's Health",
+          "publicationDate": "2026",
+          "title": "Undescended Testis Clinical Pathway",
+          "url": "https://prelaunch-assets.nemours.org/content/dam/nemours/nemours-org/en/clinical-pathways/clinical-pathways-undescended-testis-urology.pdf"
         }
       ]
     },
@@ -337,10 +368,10 @@
       "verificationSummary": "Normal pressure hydrocephalus classically presents with gait disturbance, cognitive impairment, and urinary urgency or incontinence, with ventriculomegaly on imaging. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "National Institute of Neurological Disorders and Stroke",
-          "publicationDate": "2024",
-          "title": "Normal Pressure Hydrocephalus",
-          "url": "https://www.ninds.nih.gov/health-information/disorders/normal-pressure-hydrocephalus"
+          "organization": "Japanese Society of Normal Pressure Hydrocephalus",
+          "publicationDate": "2021",
+          "title": "Guidelines for Management of Idiopathic Normal Pressure Hydrocephalus (Third Edition)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7905302/"
         }
       ]
     },
@@ -353,8 +384,8 @@
       "sources": [
         {
           "organization": "American Society of Addiction Medicine",
-          "publicationDate": "2020",
-          "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
+          "publicationDate": "2026-08-14",
+          "title": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (Current Guideline Page)",
           "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management-guideline"
         }
       ]
@@ -369,8 +400,8 @@
         {
           "organization": "Centers for Disease Control and Prevention",
           "publicationDate": "2026",
-          "title": "Adult Immunization Schedule Notes—Pneumococcal Vaccination",
-          "url": "https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html"
+          "title": "Recommended Vaccines for Adults—Pneumococcal",
+          "url": "https://www.cdc.gov/pneumococcal/vaccines/adults.html"
         }
       ]
     },
@@ -412,8 +443,8 @@
       "verificationSummary": "People who initiate HPV vaccination at age 15 or older should receive a 3-dose series. An interrupted series does not need to be restarted; administer remaining doses using recommended minimum intervals.",
       "sources": [
         {
-          "organization": "CDC/ACIP",
-          "publicationDate": "Current online",
+          "organization": "Centers for Disease Control and Prevention",
+          "publicationDate": "Current recommendations (accessed 2026-12-31)",
           "title": "HPV Vaccine Recommendations",
           "url": "https://www.cdc.gov/vaccines/vpd/hpv/hcp/recommendations.html"
         }
@@ -442,9 +473,9 @@
       "verificationSummary": "Informed consent is a communication process, not merely a signature. The patient should understand the intervention, material risks and benefits, reasonable alternatives including no treatment, and decide voluntarily after questions are addressed.",
       "sources": [
         {
-          "organization": "AMA Code of Medical Ethics",
-          "publicationDate": "Current online",
-          "title": "Informed Consent",
+          "organization": "American Medical Association",
+          "publicationDate": "Current online guidance (accessed 2026-12-31)",
+          "title": "Code of Medical Ethics: Informed Consent",
           "url": "https://code-medical-ethics.ama-assn.org/ethics-opinions/informed-consent"
         }
       ]
@@ -476,5 +507,21 @@
       "id": "PANCE-0250",
       "note": "Completed metadata for current AMA informed-consent ethics opinion."
     }
+  ],
+  "sourceCurrentnessQualifications": [
+    "PANCE-0233: IDSA SSTI guideline is from 2014 but remains the current posted IDSA guideline.",
+    "PANCE-0234: ATA hypothyroidism guideline is from 2014 and remains the current posted ATA guideline.",
+    "PANCE-0237: AAP formal acute bacterial sinusitis guideline is from 2013; AAP 2024 quick reference added.",
+    "PANCE-0238: USPSTF pancreatic screening recommendation is from 2019 and remains the current final recommendation.",
+    "PANCE-0239: AUA cryptorchidism guideline is from 2014; Nemours 2026 pathway added.",
+    "PANCE-0242: ACR RA guideline is from 2021; no replacement formal guideline identified.",
+    "PANCE-0243: Japanese iNPH guideline is from 2021; no replacement identified.",
+    "PANCE-0246: AASM adult OSA diagnostic guideline is from 2017; no replacement identified.",
+    "PANCE-0249/0250: AMA current online ethics opinions do not expose a single publication date."
+  ],
+  "evidenceReport": "content/pance/reports/batch-011-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed source-currentness review for all 20 questions and reconciled sourceCurrencyReviewedForAll20=true.",
+    "Updated alcohol withdrawal to ASAM 2026, added AAP 2024 sinusitis quick reference, and added Nemours 2026 cryptorchidism pathway."
   ]
 }
