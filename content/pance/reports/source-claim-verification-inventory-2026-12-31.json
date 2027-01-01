@@ -16825,212 +16825,420 @@
     },
     {
       "batch": 38,
-      "sha": "7ea7d96f15e4d2a5e10fb6aa5648a85de100ca2b",
+      "sha": "b394433806e883d1c82ce914ca20bef5a475c4dc",
       "questionCount": 20,
       "questions": [
         {
           "id": "PANCE-0761",
           "domain": "Cardiovascular",
           "topic": "Chronic venous insufficiency",
-          "task": "history_and_physical",
           "stem": "Chronic bilateral ankle edema, medial malleolar pigmentation, shallow irregular ulcers, palpable pulses. Diagnosis?",
           "answer": "A",
           "answerText": "Chronic venous insufficiency",
           "rationale": "Venous hypertension causes dependent edema, hemosiderin staining, and gaiter ulcers.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Chronic venous insufficiency",
-              "url": "https://www.jvsvenous.org/article/S2213-333X(19)30446-3/fulltext"
+              "organization": "Society for Vascular Surgery, American Venous Forum, American Vein and Lymphatic Society",
+              "publicationDate": "2023",
+              "title": "2023 Clinical Practice Guidelines for the Management of Varicose Veins of the Lower Extremities, Part II",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11523430/"
+            },
+            {
+              "organization": "Society for Vascular Surgery, American Venous Forum, American Vein and Lymphatic Society",
+              "publicationDate": "2022",
+              "title": "2022 Clinical Practice Guidelines for the Management of Varicose Veins of the Lower Extremities, Part I",
+              "url": "https://www.jvsvenous.org/article/S2213-333X(21)00780-5/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "PAD ulcers are distal and punched out, often with reduced pulses.",
+            "C": "DVT is usually acute and unilateral, not chronic bilateral stasis.",
+            "D": "Lymphedema is often nonpitting with skin thickening."
+          },
+          "clinicalPearl": "Venous ulcers favor the medial malleolus; assess arterial perfusion before compression.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current guideline source identified",
+            "claimAssessment": "Chronic venous insufficiency is advanced chronic venous disease (CEAP C3-C6) characterized by edema, skin changes, and/or venous ulceration. The bilateral dependent edema, hemosiderin pigmentation and gaiter ulcers with preserved pulses support CVI.",
+            "sourceDate": "2022 and 2023"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "SVS/AVF/AVLS 2022 Part I and 2023 Part II guidelines remain the current guideline set identified in this review."
+          }
         },
         {
           "id": "PANCE-0762",
           "domain": "Cardiovascular",
           "topic": "Cardiogenic shock after MI",
-          "task": "clinical_intervention",
           "stem": "Post-MI hypotension, cool extremities, crackles, and severe LV dysfunction on echo. Priority?",
           "answer": "B",
           "answerText": "Urgent revascularization with vasoactive support as needed",
           "rationale": "MI-associated cardiogenic shock requires urgent reperfusion and hemodynamic stabilization.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Cardiogenic shock after MI",
-              "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001029"
+              "organization": "ACC/AHA/ACEP/NAEMSP/SCAI",
+              "publicationDate": "2025-02",
+              "title": "2025 Guideline for the Management of Patients With Acute Coronary Syndromes",
+              "url": "https://www.jacc.org/doi/10.1016/j.jacc.2024.11.009"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Large fluid boluses can worsen pulmonary edema in LV failure.",
+            "B": "",
+            "C": "Beta blockade can worsen low-output shock during instability.",
+            "D": "Outpatient treatment is unsafe in shock."
+          },
+          "clinicalPearl": "Prioritize urgent revascularization; avoid large fluid boluses in a congested patient.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current guideline",
+            "claimAssessment": "In ACS with cardiogenic shock or hemodynamic instability, emergency revascularization of the culprit vessel by PCI or CABG is indicated irrespective of time from symptom onset. Avoid routine immediate nonculprit-vessel PCI.",
+            "sourceDate": "2025"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "2025 multisociety ACS guideline supersedes older cardiogenic-shock statements; urgent culprit revascularization is a Class 1 recommendation."
+          }
         },
         {
           "id": "PANCE-0763",
           "domain": "Dermatologic",
           "topic": "Pemphigus vulgaris",
-          "task": "most_likely_diagnosis",
           "stem": "Painful oral erosions and fragile flaccid bullae; biopsy shows suprabasal acantholysis and intercellular IgG. Diagnosis?",
           "answer": "C",
           "answerText": "Pemphigus vulgaris",
           "rationale": "Pemphigus vulgaris causes intraepidermal acantholysis, mucosal erosions, flaccid bullae, and intercellular IgG.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Pemphigus vulgaris",
-              "url": "https://www.aad.org/member/clinical-quality/guidelines/pemphigus"
+              "organization": "American Academy of Dermatology",
+              "title": "Pemphigus: Diagnosis and Treatment",
+              "url": "https://www.aad.org/public/diseases/a-z/pemphigus-treatment"
+            },
+            {
+              "organization": "International Pemphigus Committee",
+              "publicationDate": "2020",
+              "title": "Diagnosis and Management of Pemphigus: Recommendations by an International Panel of Experts",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7313440/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Bullous pemphigoid causes tense subepidermal bullae and linear basement staining.",
+            "B": "Dermatitis herpetiformis causes pruritic grouped vesicles and granular IgA.",
+            "C": "",
+            "D": "Epidermolysis bullosa acquisita is subepidermal with type VII collagen antibodies."
+          },
+          "clinicalPearl": "Flaccid bullae plus oral erosions and intercellular IgG suggest pemphigus vulgaris.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current educational source plus expert consensus",
+            "claimAssessment": "Flaccid bullae and painful mucosal erosions with suprabasal acantholysis and intercellular IgG are characteristic of pemphigus vulgaris. The international consensus is used for disease diagnosis and management; AAD provides current patient/clinician educational information.",
+            "sourceDate": "2020 consensus; AAD page undated"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The combination of histology and direct immunofluorescence findings is specific for pemphigus vulgaris; differential diagnoses have distinct subepidermal or granular IgA patterns."
+          }
         },
         {
           "id": "PANCE-0764",
           "domain": "Endocrine",
           "topic": "Myxedema coma",
-          "task": "clinical_intervention",
           "stem": "Untreated hypothyroidism with obtundation, hypothermia, bradycardia, hypotension, hyponatremia, and hypoglycemia. Treatment?",
           "answer": "D",
-          "answerText": "IV thyroid hormone, stress-dose glucocorticoid, and ICU support",
-          "rationale": "Myxedema coma requires IV thyroid hormone and empiric glucocorticoids until adrenal insufficiency is excluded.",
+          "answerText": "Give stress-dose IV glucocorticoid first, then IV levothyroxine, with ICU supportive care",
+          "rationale": "Myxedema coma is a life-threatening endocrine emergency. Give empiric stress-dose IV glucocorticoids before IV levothyroxine to avoid precipitating adrenal crisis in unrecognized adrenal insufficiency; provide ICU-level supportive care and careful correction of associated abnormalities.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Myxedema coma",
-              "url": "https://www.endocrine.org/clinical-practice-guidelines/hypothyroidism-in-adults"
+              "organization": "American Thyroid Association",
+              "publicationDate": "2014-11",
+              "title": "Guidelines for the Treatment of Hypothyroidism: Recommendation 21a–b (Myxedema Coma)",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Oral outpatient therapy is inadequate for shock and altered mental status.",
+            "B": "Antithyroid drugs and beta blockers worsen severe hypothyroidism.",
+            "C": "Rewarming alone does not correct hormone deficiency.",
+            "D": ""
+          },
+          "clinicalPearl": "Treat immediately with IV thyroid hormone and empiric glucocorticoids.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Older final guideline; specific recommendation remains applicable",
+            "claimAssessment": "ATA recommends IV levothyroxine for myxedema coma and empiric IV glucocorticoid coverage before thyroid hormone. The guideline is older (2014) but is the source containing the explicit myxedema-coma recommendations located in this review.",
+            "sourceDate": "2014"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Corrected answer sequence to make clear that stress-dose glucocorticoid precedes IV levothyroxine."
+          }
         },
         {
           "id": "PANCE-0765",
           "domain": "Eyes/Ears/Nose/Throat",
           "topic": "Acute mastoiditis",
-          "task": "most_likely_diagnosis",
           "stem": "Febrile child with worsening otalgia after AOM, postauricular swelling, tenderness, and outward pinna displacement. Diagnosis?",
           "answer": "A",
           "answerText": "Acute mastoiditis",
           "rationale": "Postauricular inflammation and pinna displacement after AOM indicate acute mastoiditis.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Acute mastoiditis",
-              "url": "https://www.aap.org/en/patient-care/acute-otitis-media/"
+              "organization": "Children's Hospital of Philadelphia",
+              "title": "Acute Otitis Media Clinical Pathway — Complications Including Mastoiditis",
+              "url": "https://www.chop.edu/clinical-pathway/acute-otitis-media-children-2-months-12-years-old-complications"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Otitis externa causes canal inflammation and tragal tenderness, not postauricular swelling.",
+            "C": "Cholesteatoma is usually chronic with foul otorrhea and conductive hearing loss.",
+            "D": "Serous effusion does not cause fever or postauricular cellulitis."
+          },
+          "clinicalPearl": "Postauricular swelling with pinna protrusion after AOM requires urgent evaluation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current institutional clinical pathway",
+            "claimAssessment": "Mastoiditis is a clinical diagnosis characterized by postauricular erythema, swelling, fluctuance and/or tenderness, often with auricular protrusion. The vignette's postauricular swelling and pinna displacement following AOM support acute mastoiditis.",
+            "sourceDate": "Online pathway; date not displayed"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Replaced the broad AAP AOM landing page with a specific pediatric mastoiditis clinical pathway. The question asks diagnosis, not definitive management."
+          }
         },
         {
           "id": "PANCE-0766",
           "domain": "Gastrointestinal/Nutrition",
           "topic": "Spontaneous bacterial peritonitis",
-          "task": "diagnostic_studies",
           "stem": "Cirrhosis with ascites and fever; ascitic PMN count is 420/mm3. Next step?",
           "answer": "B",
           "answerText": "Treat presumptive SBP with empiric antibiotics",
-          "rationale": "Ascitic PMN ≥250/mm3 establishes presumptive SBP and warrants prompt antibiotics.",
+          "rationale": "An ascitic fluid PMN count ≥250 cells/mm³ establishes presumptive spontaneous bacterial peritonitis and warrants prompt empiric IV antibiotics. Obtain ascitic fluid cultures at the bedside before antibiotics when feasible, but do not delay treatment while awaiting culture results. Community-acquired SBP is generally treated initially with an IV third-generation cephalosporin, adjusted for local resistance and clinical context.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Spontaneous bacterial peritonitis",
-              "url": "https://www.aasld.org/practice-guidelines"
+              "organization": "American Association for the Study of Liver Diseases",
+              "publicationDate": "2021-08",
+              "title": "Diagnosis, Evaluation, and Management of Ascites, Spontaneous Bacterial Peritonitis and Hepatorenal Syndrome: 2021 Practice Guidance",
+              "url": "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.31884"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Culture positivity is not required when PMN threshold is met.",
+            "B": "",
+            "C": "Waiting risks sepsis and renal failure.",
+            "D": "Low glucose may suggest secondary peritonitis but is not required for SBP."
+          },
+          "clinicalPearl": "Start SBP treatment when ascitic PMN is at least 250/mm3.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current practice guidance identified",
+            "claimAssessment": "AASLD 2021 guidance uses ascitic PMN >250/mm³ to diagnose SBP and recommends empiric antibiotics before culture results; bedside inoculation into blood culture bottles should occur before antibiotics.",
+            "sourceDate": "2021"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The patient's PMN count of 420/mm³ meets the treatment threshold; clarified culture-before-antibiotics workflow."
+          }
         },
         {
           "id": "PANCE-0767",
           "domain": "Gastrointestinal/Nutrition",
           "topic": "Achalasia confirmation",
-          "task": "diagnostic_studies",
           "stem": "Dysphagia to solids and liquids with nocturnal regurgitation; endoscopy excludes obstruction. Confirmatory test?",
           "answer": "C",
           "answerText": "High-resolution esophageal manometry",
           "rationale": "Manometry demonstrates impaired EGJ relaxation and absent or abnormal peristalsis.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Achalasia confirmation",
-              "url": "https://www.gastro.org/clinical-guidance/clinical-guidance/clinical-guidelines"
+              "organization": "American College of Gastroenterology",
+              "publicationDate": "2020-09",
+              "title": "ACG Clinical Guidelines: Diagnosis and Management of Achalasia",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9896940/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "pH monitoring evaluates reflux rather than esophageal motor function.",
+            "B": "Ultrasound does not assess esophageal motility.",
+            "C": "",
+            "D": "Stool blood testing does not investigate dysphagia."
+          },
+          "clinicalPearl": "High-resolution manometry confirms achalasia after obstruction is excluded.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current guideline identified",
+            "claimAssessment": "ACG identifies high-resolution esophageal manometry as the gold-standard confirmatory test for achalasia after endoscopy excludes mechanical obstruction.",
+            "sourceDate": "2020"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Keyed high-resolution manometry is correct; dysphagia to solids and liquids with regurgitation is consistent with achalasia."
+          }
         },
         {
           "id": "PANCE-0768",
           "domain": "Hematologic",
           "topic": "Beta-thalassemia trait",
-          "task": "diagnostic_studies",
           "stem": "Marked microcytosis, relatively high RBC count, normal ferritin, and target cells. Best test?",
           "answer": "D",
           "answerText": "Hemoglobin analysis/electrophoresis",
           "rationale": "Hemoglobin analysis can show elevated HbA2 in beta-thalassemia trait.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Beta-thalassemia trait",
-              "url": "https://www.aafp.org/pubs/afp/issues/2010/1101/p1117.html"
+              "organization": "American Academy of Family Physicians",
+              "publicationDate": "2022-03",
+              "title": "Alpha- and Beta-thalassemia: Rapid Evidence Review",
+              "url": "https://www.aafp.org/afp/2022/0300/p272"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "B12 deficiency causes macrocytosis, not marked microcytosis.",
+            "B": "DAT evaluates immune hemolysis, not thalassemia.",
+            "C": "Bone marrow biopsy is unnecessarily invasive as an initial test.",
+            "D": ""
+          },
+          "clinicalPearl": "Microcytosis with normal iron and high RBC count suggests thalassemia; HbA2 often rises in beta trait.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current secondary evidence review identified",
+            "claimAssessment": "The 2022 AAFP review states that beta-thalassemia trait commonly shows increased HbA2 on hemoglobin electrophoresis/analysis; microcytosis with normal ferritin and target cells supports testing for thalassemia.",
+            "sourceDate": "2022"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Replaced the 2010 AAFP source with the 2022 rapid evidence review. Hemoglobin analysis is appropriate for suspected beta-thalassemia trait."
+          }
         },
         {
           "id": "PANCE-0769",
           "domain": "Infectious Diseases",
           "topic": "Human monocytic ehrlichiosis",
-          "task": "most_likely_diagnosis",
           "stem": "After hiking in the Southeast, fever, headache, leukopenia, thrombocytopenia, and transaminitis occur without rash. Diagnosis?",
           "answer": "A",
           "answerText": "Ehrlichiosis",
-          "rationale": "Ehrlichiosis commonly causes fever with leukopenia, thrombocytopenia, and elevated aminotransferases.",
+          "rationale": "Ehrlichiosis commonly presents with fever, headache, leukopenia, thrombocytopenia, and elevated aminotransferases after tick exposure in an endemic region; rash may be absent. Whole-blood PCR is most sensitive during the first week, but treatment with doxycycline should begin as soon as ehrlichiosis is suspected and must not await test results.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Human monocytic ehrlichiosis",
-              "url": "https://www.cdc.gov/ehrlichiosis/hcp/clinical-overview/index.html"
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "2026-11-12 reviewed",
+              "title": "Clinical Testing and Diagnosis for Ehrlichiosis",
+              "url": "https://www.cdc.gov/ehrlichiosis/hcp/diagnosis-testing/index.html"
+            },
+            {
+              "organization": "Centers for Disease Control and Prevention",
+              "publicationDate": "2026-11-12 reviewed",
+              "title": "Clinical Care of Ehrlichiosis",
+              "url": "https://www.cdc.gov/ehrlichiosis/hcp/clinical-care/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Lyme disease more often causes erythema migrans and lacks this cytopenia pattern.",
+            "C": "RMSF can overlap, but leukopenia and transaminitis favor ehrlichiosis.",
+            "D": "Babesiosis more typically causes hemolytic anemia."
+          },
+          "clinicalPearl": "Treat suspected ehrlichiosis promptly with doxycycline; do not wait for serology or rash.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "CDC provider guidance reviewed 2026-11-12",
+            "claimAssessment": "CDC describes the compatible clinical syndrome and advises prompt doxycycline for suspected ehrlichiosis without waiting for testing. PCR on whole blood is most sensitive in the first week; negative early serology does not exclude disease.",
+            "sourceDate": "CDC pages reviewed 2026-11-12"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The syndrome supports ehrlichiosis. Added current diagnostic/treatment nuance to avoid implying clinical diagnosis is a definitive laboratory confirmation."
+          }
         },
         {
           "id": "PANCE-0770",
           "domain": "Infectious Diseases",
           "topic": "Cryptococcal meningitis",
-          "task": "clinical_intervention",
           "stem": "Advanced HIV, subacute headache, elevated CSF opening pressure, and positive CSF cryptococcal antigen. Initial treatment?",
           "answer": "B",
           "answerText": "Amphotericin B plus flucytosine induction",
-          "rationale": "CNS cryptococcosis requires fungicidal induction with amphotericin B plus flucytosine.",
+          "rationale": "CNS cryptococcosis in advanced HIV requires fungicidal induction therapy. NIH guidance includes amphotericin B plus flucytosine regimens; liposomal amphotericin B plus flucytosine is a preferred approach in many settings, with regimen selection based on resource availability and patient factors. Measure CSF opening pressure and manage raised intracranial pressure with therapeutic lumbar punctures.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Cryptococcal meningitis",
+              "organization": "National Institutes of Health, HIV Clinical Guidelines",
+              "publicationDate": "2024-10-29; reviewed 2026-11-18",
+              "title": "Cryptococcosis: Adult and Adolescent Opportunistic Infections",
               "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cryptococcosis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Fluconazole alone is inadequate induction for cryptococcal meningitis.",
+            "B": "",
+            "C": "Penicillin treats syphilis, not cryptococcosis.",
+            "D": "Waiting for culture risks neurologic deterioration."
+          },
+          "clinicalPearl": "Use amphotericin-based induction and manage raised intracranial pressure with therapeutic LPs when indicated.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "NIH guideline updated 2024 and reviewed 2026",
+            "claimAssessment": "NIH OI guidance retains amphotericin B plus flucytosine as an induction regimen for cryptococcal meningitis and emphasizes inpatient monitoring and active management of raised intracranial pressure.",
+            "sourceDate": "Updated 2024; reviewed 2026"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed induction combination is appropriate; rationale now includes ICP management and acknowledges regimen-specific alternatives."
+          }
         },
         {
           "id": "PANCE-0771",
           "domain": "Musculoskeletal",
           "topic": "Polymyalgia rheumatica",
-          "task": "history_and_physical",
           "stem": "Older adult with bilateral shoulder/hip aching, prolonged morning stiffness, elevated ESR/CRP, and preserved strength. Diagnosis?",
           "answer": "C",
           "answerText": "Polymyalgia rheumatica",
           "rationale": "Age over 50, proximal aching, prolonged stiffness, raised inflammatory markers, and preserved strength support PMR.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Polymyalgia rheumatica",
-              "url": "https://www.rheumatology.org/Practice-Quality/Clinical-Support/Clinical-Practice-Guidelines"
+              "organization": "ACR/EULAR",
+              "publicationDate": "2012-04",
+              "title": "2012 Provisional Classification Criteria for Polymyalgia Rheumatica",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3298664/"
+            },
+            {
+              "organization": "EULAR/ACR",
+              "publicationDate": "2015",
+              "title": "2015 Recommendations for the Management of Polymyalgia Rheumatica",
+              "url": "https://ard.bmj.com/content/74/10/1799"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Polymyositis causes objective weakness and often elevated CK.",
+            "B": "RA usually has peripheral synovitis, often small joints.",
+            "C": "",
+            "D": "Fibromyalgia does not usually elevate inflammatory markers."
+          },
+          "clinicalPearl": "Ask suspected PMR patients about headache, jaw claudication, and visual symptoms of GCA.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Consensus classification and management recommendations",
+            "claimAssessment": "Age ≥50, bilateral shoulder pain, prolonged morning stiffness, raised ESR/CRP, and preserved muscle strength are compatible with PMR. Classification criteria support but do not replace clinical diagnosis and exclusion of mimics.",
+            "sourceDate": "2012 criteria; 2015 recommendations"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The vignette supports PMR; objective weakness would suggest myopathy, while peripheral synovitis or normal inflammatory markers would prompt alternative diagnoses."
+          }
         },
         {
           "id": "PANCE-0772",
           "domain": "Musculoskeletal",
           "topic": "Achilles tendon rupture—Thompson test",
-          "task": "history_and_physical",
           "stem": "A 39-year-old feels a sudden pop in the posterior ankle while playing basketball and has difficulty pushing off. Calf compression produces no plantar flexion. Which diagnosis is most likely?",
           "answer": "D",
           "answerText": "Achilles tendon rupture",
@@ -17042,151 +17250,321 @@
               "title": "Achilles Tendon Rupture",
               "url": "https://orthoinfo.aaos.org/en/diseases--conditions/achilles-tendon-rupture/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "An ankle sprain causes ligament tenderness and instability but does not produce an absent plantar-flexion response with calf squeeze.",
+            "B": "A gastrocnemius strain causes calf pain but usually preserves the Thompson response and tendon continuity.",
+            "C": "DVT can cause calf swelling and pain but does not explain the acute pop and absent plantar-flexion response.",
+            "D": ""
+          },
+          "clinicalPearl": "A positive Thompson test indicates Achilles tendon rupture and warrants immobilization in plantar flexion and prompt orthopedic assessment.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "AAOS current patient/clinical educational guidance",
+            "claimAssessment": "AAOS describes the calf-squeeze Thompson test and loss of plantar flexion response as examination findings supporting Achilles tendon rupture. The acute pop and impaired push-off are concordant.",
+            "sourceDate": "2024"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Keyed diagnosis is supported by classic examination; imaging is not required to recognize the typical clinical presentation."
+          }
         },
         {
           "id": "PANCE-0773",
           "domain": "Neurologic",
           "topic": "Cluster headache",
-          "task": "history_and_physical",
           "stem": "Severe unilateral orbital pain lasting 45 minutes with ipsilateral tearing, nasal congestion, and restlessness. Diagnosis?",
           "answer": "A",
           "answerText": "Cluster headache",
           "rationale": "Unilateral orbital pain lasting 15–180 minutes with autonomic signs and restlessness is typical.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Cluster headache",
-              "url": "https://ichd-3.org/3-trigeminal-autonomic-cephalalgias-tacs/3-1-cluster-headache/"
+              "organization": "International Headache Society",
+              "publicationDate": "2018",
+              "title": "International Classification of Headache Disorders, 3rd edition (ICHD-3): Cluster Headache",
+              "url": "https://ichd-3.org/3-trigeminal-autonomic-cephalalgias/3-1-cluster-headache/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Migraine usually lasts 4–72 hours and patients often prefer stillness.",
+            "C": "Trigeminal neuralgia causes seconds-long electric pains triggered by touch.",
+            "D": "Tension headache is usually bilateral without prominent autonomic symptoms."
+          },
+          "clinicalPearl": "Cluster attacks are short and autonomic; high-flow oxygen and triptans are acute treatments.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current diagnostic classification",
+            "claimAssessment": "ICHD-3 defines cluster attacks as severe strictly unilateral orbital/supraorbital/temporal pain lasting 15–180 minutes with ipsilateral autonomic symptoms and/or restlessness.",
+            "sourceDate": "2018"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "A 45-minute unilateral orbital attack with tearing, nasal congestion and restlessness fits the diagnostic pattern."
+          }
         },
         {
           "id": "PANCE-0774",
           "domain": "Neurologic",
           "topic": "Behavioral-variant frontotemporal dementia",
-          "task": "most_likely_diagnosis",
           "stem": "A 59-year-old develops disinhibition, loss of empathy, compulsive routines, and dietary changes; memory relatively preserved early. Diagnosis?",
           "answer": "B",
           "answerText": "Behavioral-variant frontotemporal dementia",
-          "rationale": "Early personality, social-conduct, and executive changes with relative memory preservation suggest behavioral-variant FTD.",
+          "rationale": "Progressive early disinhibition, loss of empathy, compulsive/ritualistic behavior, hyperorality or dietary change, and executive dysfunction with relative sparing of episodic memory support behavioral-variant frontotemporal dementia. Formal criteria require a progressive syndrome and at least three of six core behavioral/cognitive features for possible bvFTD; probable bvFTD additionally requires functional decline and compatible imaging.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Behavioral-variant frontotemporal dementia",
-              "url": "https://www.theaftd.org/what-is-ftd/behavioral-variant-ftd/"
+              "organization": "Rascovsky et al., International Frontotemporal Dementia Criteria Consortium",
+              "publicationDate": "2011-09",
+              "title": "Sensitivity of Revised Diagnostic Criteria for the Behavioural Variant of Frontotemporal Dementia",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3170532/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Alzheimer disease commonly begins with episodic memory impairment.",
+            "B": "",
+            "C": "Lewy body dementia is suggested by hallucinations, fluctuations, REM sleep behavior disorder, and parkinsonism.",
+            "D": "NPH classically causes gait disorder, urinary incontinence, and cognitive decline."
+          },
+          "clinicalPearl": "Prominent early disinhibition and loss of empathy in middle age suggest FTD.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "International consensus diagnostic criteria",
+            "claimAssessment": "The 2011 international consensus criteria list disinhibition, apathy/inertia, loss of empathy, compulsive behavior, hyperorality/dietary change, and dysexecutive profile; at least three are needed for possible bvFTD. Probable bvFTD also requires functional decline and imaging.",
+            "sourceDate": "2011"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The vignette has multiple core features, but the rationale now distinguishes a suggestive clinical syndrome from formal possible/probable criteria."
+          }
         },
         {
           "id": "PANCE-0775",
           "domain": "Pulmonary",
           "topic": "Cystic fibrosis confirmation",
-          "task": "diagnostic_studies",
           "stem": "Bronchiectasis, recurrent infections, pancreatic insufficiency, and two CFTR disease-causing variants. Physiologic confirmation?",
           "answer": "C",
           "answerText": "Sweat chloride testing",
-          "rationale": "Sweat chloride ≥60 mmol/L on a validated test supports CF with compatible phenotype.",
+          "rationale": "A sweat chloride concentration ≥60 mmol/L on a properly performed quantitative pilocarpine iontophoresis test is consistent with CF. Two CF-causing CFTR variants support the diagnosis, but sweat chloride testing is still necessary for confirmation in the guideline pathway. Interpret results with phenotype and specialist assessment.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Cystic fibrosis confirmation",
+              "organization": "Cystic Fibrosis Foundation",
+              "publicationDate": "2017",
+              "title": "CF Diagnosis Clinical Care Guidelines",
               "url": "https://www.cff.org/medical-professionals/cf-diagnosis-clinical-care-guidelines"
+            },
+            {
+              "organization": "Cystic Fibrosis Foundation",
+              "publicationDate": "Current online guideline; date not displayed",
+              "title": "Sweat Test Clinical Care Guidelines",
+              "url": "https://www.cff.org/medical-professionals/sweat-test-clinical-care-guidelines"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Methacholine evaluates airway hyperresponsiveness in asthma.",
+            "B": "Peak flow monitors variable airflow obstruction, not CFTR function.",
+            "C": "",
+            "D": "Alpha-1 antitrypsin evaluates a different emphysema/liver disease cause."
+          },
+          "clinicalPearl": "CF diagnosis integrates phenotype, genetics, and sweat chloride; ≥60 mmol/L supports CF.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "CFF diagnostic consensus and current sweat-test guidance",
+            "claimAssessment": "CFF states that sweat chloride ≥60 mmol/L is consistent with CF and that two CF-causing variants are consistent with diagnosis, while sweat testing is still necessary to confirm the diagnosis in the relevant screening pathway.",
+            "sourceDate": "2017 consensus; current online test guidance"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed sweat chloride test is correct. The stem says two variants but asks physiologic confirmation; rationale now explicitly explains why sweat testing remains needed."
+          }
         },
         {
           "id": "PANCE-0776",
           "domain": "Renal",
           "topic": "Atherosclerotic renal artery stenosis",
-          "task": "history_and_physical",
           "stem": "Smoker with diffuse atherosclerosis, resistant hypertension, abdominal bruit, and creatinine rise after ACE inhibitor. Diagnosis?",
           "answer": "D",
           "answerText": "Atherosclerotic renal artery stenosis",
-          "rationale": "Resistant hypertension, bruit, atherosclerosis, and creatinine rise after RAAS blockade suggest renal artery stenosis.",
+          "rationale": "Atherosclerotic renal artery stenosis should be suspected with resistant hypertension, diffuse atherosclerotic disease, an abdominal bruit, and a substantial creatinine rise after ACE inhibitor/ARB initiation, especially with bilateral disease or a solitary functioning kidney. These findings warrant evaluation; ACE inhibitors are tolerated by many patients with unilateral disease, so the creatinine rise is a clue rather than proof.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Atherosclerotic renal artery stenosis",
-              "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000065"
+              "organization": "American Heart Association",
+              "publicationDate": "2022-05",
+              "title": "Revascularization for Renovascular Disease: A Scientific Statement From the American Heart Association",
+              "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000217"
+            },
+            {
+              "organization": "American Heart Association",
+              "publicationDate": "2018",
+              "title": "Resistant Hypertension: Detection, Evaluation, and Management: A Scientific Statement",
+              "url": "https://www.ahajournals.org/doi/10.1161/HYP.0000000000000084"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Primary aldosteronism does not explain bruit and ACE inhibitor-associated creatinine rise.",
+            "B": "Pheochromocytoma causes episodic headache, diaphoresis, and palpitations.",
+            "C": "ADPKD is suggested by cystic enlarged kidneys and family history.",
+            "D": ""
+          },
+          "clinicalPearl": "Marked creatinine increase after ACE inhibitor/ARB in a high-risk patient raises concern for bilateral stenosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "AHA scientific statement identified",
+            "claimAssessment": "AHA renovascular disease statement describes renovascular hypertension, renal function decline with RAAS blockade in susceptible patients, and selective revascularization considerations. Resistant hypertension and atherosclerosis raise suspicion but do not alone establish diagnosis.",
+            "sourceDate": "2022; 2018"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The vignette's combined findings support renal artery stenosis. Rationale now avoids overinterpreting ACE inhibitor-associated creatinine rise as diagnostic on its own."
+          }
         },
         {
           "id": "PANCE-0777",
           "domain": "Reproductive",
           "topic": "Ectopic pregnancy recurrence risk",
-          "task": "history_and_physical",
           "stem": "Patient with pelvic pain and spotting is seven weeks from LMP. Which history most strongly raises ectopic risk?",
           "answer": "A",
           "answerText": "Prior ectopic pregnancy",
           "rationale": "A previous ectopic pregnancy is a major risk factor for recurrence.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Ectopic pregnancy recurrence risk",
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2018-03",
+              "title": "Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
               "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Cystitis does not confer a comparable risk of tubal implantation.",
+            "C": "Candidiasis is not a recognized major ectopic risk factor.",
+            "D": "Prenatal vitamins do not affect implantation location."
+          },
+          "clinicalPearl": "Test pregnancy in reproductive-age patients with pelvic pain or bleeding; prior ectopic raises suspicion.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Older final practice bulletin; recurrence risk claim directly supported",
+            "claimAssessment": "ACOG reports increased recurrence risk after prior ectopic pregnancy (approximately 10% after one ectopic pregnancy and >25% after two or more).",
+            "sourceDate": "2018"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Prior ectopic pregnancy is a major recurrence risk factor. No newer replacement bulletin was identified in this source check."
+          }
         },
         {
           "id": "PANCE-0778",
           "domain": "Psychiatry/Behavioral",
           "topic": "Alcohol withdrawal treatment",
-          "task": "pharmaceutical_therapeutics",
           "stem": "Heavy daily drinker stopped 18 hours ago with tremor, diaphoresis, tachycardia, and visual misperceptions. Medication class to prevent seizures?",
           "answer": "B",
           "answerText": "Benzodiazepines",
-          "rationale": "Benzodiazepines reduce withdrawal severity and prevent seizures and delirium.",
+          "rationale": "Benzodiazepines are first-line pharmacotherapy for moderate or severe alcohol withdrawal and reduce the risk of withdrawal seizures and delirium. Assess severity and risk (for example, with CIWA-Ar when appropriate), monitor vital signs and mental status, and give thiamine and supportive care. Hallucinations and autonomic activation warrant supervised management.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Alcohol withdrawal treatment",
-              "url": "https://www.asam.org/quality-care/clinical-guidelines/alcohol-withdrawal-management"
+              "organization": "American Society of Addiction Medicine",
+              "publicationDate": "2020-01",
+              "title": "The ASAM Clinical Practice Guideline on Alcohol Withdrawal Management",
+              "url": "https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "SSRIs do not treat acute withdrawal or prevent seizures.",
+            "B": "",
+            "C": "Antipsychotics may be adjuncts but do not replace benzodiazepines.",
+            "D": "Opioid agonists treat opioid use disorder, not alcohol withdrawal."
+          },
+          "clinicalPearl": "Use benzodiazepines based on severity; assess thiamine and complications.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "ASAM 2020 clinical practice guideline",
+            "claimAssessment": "ASAM recommends benzodiazepines as first-line treatment for moderate withdrawal and for patients at risk of severe/complicated withdrawal; they reduce withdrawal symptoms and seizure risk. Adjuncts do not replace benzodiazepines in high-risk withdrawal.",
+            "sourceDate": "2020"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The patient has autonomic activation and perceptual disturbance after cessation; benzodiazepines are the appropriate class to prevent seizures."
+          }
         },
         {
           "id": "PANCE-0779",
           "domain": "Professional Practice",
           "topic": "Decision-making capacity—appreciation",
-          "task": "professional_practice",
           "stem": "Patient refuses surgery and repeats risks but says risks cannot apply because diagnosis is fabricated. Which capacity element is impaired?",
           "answer": "C",
           "answerText": "Appreciation of situation and consequences",
-          "rationale": "Appreciation is recognizing how disclosed facts and consequences apply personally.",
+          "rationale": "Decision-making capacity is assessed for the specific decision and commonly includes communicating a choice, understanding relevant information, appreciating how the information and consequences apply personally, and reasoning about options. The patient can repeat disclosed risks (understanding) and communicates a choice, but the fixed belief that the diagnosis cannot apply to them demonstrates impaired appreciation. Assess for reversible causes and do not equate disagreement with incapacity.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Decision-making capacity—appreciation",
-              "url": "https://www.ama-assn.org/delivering-care/ethics/decisions-adults-who-lack-capacity"
+              "organization": "American Medical Association",
+              "title": "Opinion 2.1.2: Decisions for Adult Patients Who Lack Capacity",
+              "url": "https://code-medical-ethics.ama-assn.org/chapters/consent-communication-decision-making"
+            },
+            {
+              "organization": "Appelbaum PS",
+              "publicationDate": "2007-11-01",
+              "title": "Assessment of Patients' Competence to Consent to Treatment",
+              "url": "https://www.nejm.org/doi/full/10.1056/NEJMcp074045"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "The patient communicates a consistent choice.",
+            "B": "Repeating risks demonstrates factual understanding.",
+            "C": "",
+            "D": "The deficit is failure to apply information personally, not comparison of options."
+          },
+          "clinicalPearl": "Capacity includes choice, understanding, appreciation, and reasoning; disagreement alone is not incapacity.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "AMA ethics guidance plus established clinical capacity framework",
+            "claimAssessment": "The clinical capacity framework distinguishes choice, understanding, appreciation, and reasoning. Denial that disclosed facts and consequences apply personally indicates impaired appreciation, not simply disagreement or lack of understanding.",
+            "sourceDate": "AMA online; Appelbaum 2007"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed capacity element is appreciation. Rationale adds the important safeguard that refusal or disagreement alone does not establish incapacity."
+          }
         },
         {
           "id": "PANCE-0780",
           "domain": "Pediatrics",
           "topic": "Infantile hypertrophic pyloric stenosis",
-          "task": "history_and_physical",
           "stem": "A 5-week-old has forceful nonbilious vomiting, remains hungry after emesis, and has an epigastric olive. Expected acid-base pattern?",
           "answer": "D",
           "answerText": "Hypochloremic hypokalemic metabolic alkalosis",
           "rationale": "Loss of gastric HCl causes hypochloremic metabolic alkalosis; volume depletion commonly causes hypokalemia.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization",
-              "publicationDate": "",
-              "title": "Infantile hypertrophic pyloric stenosis",
+              "organization": "Merck Manual Professional Edition",
+              "title": "Hypertrophic Pyloric Stenosis",
               "url": "https://www.merckmanuals.com/professional/pediatrics/congenital-gastrointestinal-anomalies/hypertrophic-pyloric-stenosis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Acidosis is not expected from isolated gastric acid loss.",
+            "B": "Respiratory alkalosis does not explain chloride depletion.",
+            "C": "Hypercalcemia is not characteristic; chloride and potassium deficits are typical.",
+            "D": ""
+          },
+          "clinicalPearl": "Correct volume and electrolyte deficits before pyloromyotomy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current online clinical reference; date not displayed",
+            "claimAssessment": "Repeated vomiting of gastric contents in pyloric stenosis causes hypochloremic metabolic alkalosis; volume depletion and renal potassium loss commonly produce hypokalemia. The exact electrolyte pattern may vary with severity and duration.",
+            "sourceDate": "Date not displayed"
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The expected classic pattern is hypochloremic, hypokalemic metabolic alkalosis. Source date is not displayed, so it is not assigned an inferred publication date."
+          }
         }
       ]
     },
@@ -24925,14 +25303,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1272,
-    "uniqueUrls": 1002,
+    "referenceRecords": 1279,
+    "uniqueUrls": 1010,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 198,
-    "pre2020ReferenceRecords": 160,
-    "uniquePre2020Urls": 130,
-    "questionLevelAuditsRecorded": 81,
-    "answerRationaleDistractorAuditsRecorded": 81,
+    "referencesWithoutPublicationDate": 182,
+    "pre2020ReferenceRecords": 118,
+    "uniquePre2020Urls": 97,
+    "questionLevelAuditsRecorded": 100,
+    "answerRationaleDistractorAuditsRecorded": 100,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -24940,6 +25318,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts updated through Batch 037. All 20 questions in Batch 037 received source/currentness and claim-level checks. The KDIGO 2026 AKI document and USPSTF 2024 cervical-screening statement are drafts, not final guidelines; the prior final guidelines remain identified as such. One statistical reference lacks a displayed publication date; no date was inferred. The source-by-source currentness backlog for the full bank remains unresolved and is not estimated from missing-date counts."
+    "interpretation": "Counts regenerated from the inventory's per-question snapshots through Batch 038. Missing publication dates are not treated as evidence of outdatedness. Source currentness is explicitly adjudicated per audited question; full source-by-source adjudication across all references remains in progress, so unresolved full-bank metadata totals remain null."
   }
 }
