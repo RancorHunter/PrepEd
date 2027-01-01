@@ -78,18 +78,18 @@
     "difficulty": "moderate",
     "stem": "Continuous machinery murmur below left clavicle with bounding pulses. Diagnosis?",
     "options": {
-      "A": "ASD",
+      "A": "PDA",
       "B": "Pulmonary stenosis",
       "C": "VSD",
-      "D": "PDA"
+      "D": "ASD"
     },
-    "correctAnswer": "D",
+    "correctAnswer": "A",
     "rationale": "Persistent aorta-to-pulmonary artery flow through systole and diastole produces a continuous murmur and may widen pulse pressure.",
     "distractorRationales": {
-      "A": "ASD typically produces fixed split S2 and a systolic flow murmur.",
+      "A": "",
       "B": "Pulmonary stenosis causes a systolic ejection murmur.",
       "C": "VSD causes a holosystolic rather than continuous murmur.",
-      "D": ""
+      "D": "ASD typically produces fixed split S2 and a systolic flow murmur."
     },
     "clinicalPearl": "A continuous infraclavicular murmur is classic for PDA.",
     "references": [
@@ -286,28 +286,27 @@
     "clinicalTask": "diagnostic_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A pregnant patient has pleuritic chest pain and unexplained dyspnea concerning for pulmonary embolism. Chest radiograph is normal. Which imaging approach is a reasonable option when thoracic imaging is indicated?",
+    "stem": "A pregnant patient has pleuritic chest pain and unexplained dyspnea. Pregnancy-adapted YEARS assessment indicates thoracic imaging is required, the chest radiograph is normal, and there is no iodinated-contrast allergy or renal contraindication. Which imaging approach is preferred by current adult PE guidance?",
     "options": {
-      "A": "Ventilation-perfusion scan",
-      "B": "Routine noncontrast head CT",
-      "C": "Lower-extremity radiograph",
-      "D": "No imaging because pregnancy excludes PE"
+      "A": "Low-dose perfusion scintigraphy (V/Q scan)",
+      "B": "Routine noncontrast chest CT",
+      "C": "No imaging because pregnancy excludes PE",
+      "D": "Low-radiation-dose CT pulmonary angiography"
     },
-    "correctAnswer": "A",
-    "rationale": "With a normal chest radiograph, a V/Q scan is a reasonable imaging option in pregnancy and may reduce maternal breast radiation compared with CTPA; local protocols and availability guide selection.",
+    "correctAnswer": "D",
+    "rationale": "The 2026 AHA/ACC acute PE guideline states that in pregnant patients with symptoms, YEARS criteria suggesting PE, and a normal chest radiograph, low-radiation-dose CTPA is reasonable in preference to low-dose perfusion scintigraphy. Imaging choice should still account for maternal/fetal radiation, contrast risks, local expertise, and shared decision-making.",
     "distractorRationales": {
-      "A": "",
-      "B": "Head CT does not evaluate pulmonary embolism and exposes the patient to unrelated radiation.",
-      "C": "A lower-extremity radiograph does not diagnose PE; compression ultrasonography is used when DVT symptoms are present.",
-      "D": "Pregnancy increases thromboembolic risk and does not exclude PE; objective evaluation is required when suspicion warrants."
+      "A": "Low-dose perfusion scintigraphy is a potential alternative, but the 2026 AHA/ACC recommendation favors low-radiation-dose CTPA in the specified pregnancy-adapted YEARS and normal chest-radiograph scenario.",
+      "B": "A noncontrast chest CT does not adequately opacify pulmonary arteries and is not the diagnostic CTPA protocol for PE.",
+      "C": "Pregnancy increases thromboembolic risk and does not exclude PE; when the validated pathway indicates imaging, objective imaging is required."
     },
-    "clinicalPearl": "For suspected PE in pregnancy, select imaging using chest radiograph findings, clinical context, local expertise, and shared risk-benefit discussion.",
+    "clinicalPearl": "For suspected PE in pregnancy, use a validated pregnancy-adapted pathway; when imaging is indicated and the chest radiograph is normal, 2026 AHA/ACC guidance favors low-radiation-dose CTPA over low-dose perfusion scintigraphy.",
     "references": [
       {
-        "organization": "American College of Obstetricians and Gynecologists",
-        "publicationDate": "2018; reaffirmed",
-        "title": "Thromboembolism in Pregnancy—Practice Bulletin No. 196",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/07/thromboembolism-in-pregnancy"
+        "organization": "American College of Cardiology / American Heart Association and partner societies",
+        "publicationDate": "2026",
+        "title": "2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+        "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.11.005"
       }
     ],
     "pediatric": false,
