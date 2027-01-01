@@ -514,3 +514,32 @@ Batch 044 (PANCE-0881–PANCE-0900) is mapped to primary expanded-taxonomy clust
 The mapped scenarios include adrenal reserve testing, primary hyperparathyroidism, thyroid nodule evaluation, DKA with severe hypokalemia, appendicitis imaging, diverticular abscess source control, pediatric minimal-change disease, drug-induced interstitial nephritis, Bell palsy treatment, focal impaired-awareness seizures, acute mania, alcohol-withdrawal seizure prevention, melanoma biopsy, erythema multiforme, bacterial rhinosinusitis, empiric meningitis therapy, latent TB evaluation, pediatric otitis media, pediatric oral rehydration, and MIS-C. MIS-C is placed in the nearest viral-infection cluster; the taxonomy lacks a dedicated postinfectious pediatric inflammatory syndrome concept. This assignment does not establish adequate coverage of MIS-C.
 
 Across Batches 044–062, **380 of 1,260 questions** now have explicit primary taxonomy assignments; **880 remain**. Repeated subject matter remains valid where questions test distinct decisions or tasks. Primary-cluster counts do not demonstrate condition-level coverage or traceability across all 164 illustrative headings.
+
+
+## Addendum — Batch 043 mapping (2027-01-01)
+
+Batch 043 (PANCE-0861–PANCE-0880) is mapped by each question's primary tested clinical objective. All 20 records now carry a valid `topicInventoryId`, with matching reverse associations in the topic inventory.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0861 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0862 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0863, PANCE-0864 | 2 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0865, PANCE-0866 | 2 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0867 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0868 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0869, PANCE-0870, PANCE-0872 | 3 |
+| PANCE-GASTR-001 — Esophageal and gastric disorders | PANCE-0871 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0873 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0874 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0875 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0876 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0877 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0878, PANCE-0879 | 2 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0880 | 1 |
+
+This batch adds acute lymphoblastic leukemia diagnosis and essential thrombocythemia marrow criteria; inflammatory myopathy and severe inflammatory neuropsychiatric lupus management; placenta previa, postpartum severe hypertension, cervical insufficiency prevention, and ovarian torsion; acute liver failure, primary biliary cholangitis, Boerhaave syndrome, and hepatic encephalopathy; chronic thromboembolic pulmonary hypertension, obesity hypoventilation, and acute eosinophilic pneumonia; anti-GBM disease, high-risk renovascular intervention, thymoma evaluation in myasthenia gravis, and respiratory monitoring in Guillain-Barré syndrome. Repeated hematologic, reproductive, hepatic, and neuromuscular clusters are retained because the questions test different diagnoses or clinical decisions.
+
+PANCE-0880 (diagnostic test spectrum effect) is assigned to the nearest professional-practice cluster for traceability, but the taxonomy lacks a dedicated clinical epidemiology/diagnostic accuracy concept. This is a taxonomy-granularity gap and does not establish adequate coverage of test characteristics or interpretation.
+
+Across Batches 043–062, **400 of 1,260 questions** now have explicit primary taxonomy assignments; **860 remain**. Primary associations do not demonstrate adequate condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the coverage target; repeated subjects are appropriate when the clinical scenarios and tested objectives differ.
