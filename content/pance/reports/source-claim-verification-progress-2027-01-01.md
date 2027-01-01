@@ -10,8 +10,8 @@
 |---|---:|
 | Questions | 1200 |
 | Batches | 59 |
-| Reference records | 1382 |
-| Unique reference URLs | 1066 |
+| Reference records | 1387 |
+| Unique reference URLs | 1067 |
 | References without URLs | 0 |
 | References without verified publication-date metadata | 244 |
 | Unique URLs without verified publication-date metadata | 221 |
@@ -49,6 +49,7 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 - Updated mesenteric ischemia to ESVS 2025, pyelonephritis to EAU 2025, erythema multiforme to MSD 2026, and renal glucose handling to ASN 2025.
 - Completed Batch 008 (PANCE-0171–PANCE-0190): 20/20 source-currentness and claim checks; corrected stale QA mappings for erythema nodosum and sickle-cell hemoglobin fractionation.
 - Completed Batch 010 (PANCE-0211–PANCE-0230): 20/20 source-currentness and claim checks; corrected stale QA mappings for cervical myelopathy and telehealth, and updated sources for aortic stenosis, Achilles rupture, placenta previa, HUS and telehealth.
+- Completed Batch 012 (PANCE-0251–PANCE-0270): 20/20 source-currentness and claim checks; updated ASCRS 2026, AASLD 2024/2025, ISTH 2025, Surviving Sepsis 2026, GINA 2026 and cervical-screening recommendations, and corrected the RA QA mapping.
 
 - Completed source-currentness reconciliation for Batches 008–011 (79 new question audits; PANCE-0176 was already in the prior register).
 - Updated ASAM alcohol withdrawal to 2026, added ESC/EACTS 2025 valvular guidance, AO Spine 2025 cervical myelopathy guidance, and ACOEM 2026 Achilles diagnostic recommendations.
@@ -66,7 +67,7 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 
 ## Remaining work
 
-1. Complete source-by-source currentness and claim-level verification for the remaining 398 questions.
+1. Complete source-by-source currentness and claim-level verification for the remaining 369 questions.
 2. Resolve every older/undated source qualification across already audited questions, replacing sources only when an authoritative current replacement exists.
 3. Regenerate the source inventory and per-batch QA after each audit wave; keep counts derived from actual batch JSON files.
 4. Continue checking answer keys, all distractor explanations, clinical pearls, and question claims against cited sources.
