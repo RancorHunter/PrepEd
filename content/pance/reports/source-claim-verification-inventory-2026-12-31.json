@@ -19494,36 +19494,41 @@
         {
           "id": "PANCE-0814",
           "domain": "Reproductive",
-          "topic": "Ovarian torsion",
+          "topic": "Hemorrhagic ovarian cyst—conservative management",
           "task": "clinical_intervention",
-          "stem": "A woman has sudden unilateral pelvic pain and vomiting. Ultrasound shows enlarged ovary with peripheral follicles and reduced venous flow. Pregnancy test is negative. Next step?",
+          "stem": "A 29-year-old nonpregnant woman has sudden moderate unilateral pelvic pain. She is afebrile and hemodynamically stable, has no guarding or rebound, and her pain improves with oral analgesia. Transvaginal ultrasound shows a 4.2-cm unilocular ovarian cyst with fine reticular internal echoes and a retractile avascular clot, without internal vascularity; there is only trace pelvic fluid and no sonographic evidence of torsion. What is the most appropriate management?",
           "answer": "C",
-          "answerText": "Urgent gynecologic consultation for laparoscopy and detorsion",
-          "rationale": "Ovarian torsion is time-sensitive; preserved Doppler flow does not exclude it. Urgent operative evaluation and ovarian-preserving detorsion are indicated.",
+          "answerText": "Conservative management with analgesia and clear return precautions; routine imaging follow-up is not required for a typical hemorrhagic cyst ≤5 cm in a premenopausal patient",
+          "rationale": "The reticular fibrin pattern/retractile clot and absent internal vascularity are classic for a hemorrhagic cyst. In a premenopausal patient, a typical hemorrhagic cyst measuring ≤5 cm generally requires no routine imaging follow-up. Because she is stable, has no peritoneal signs or sonographic evidence of torsion, and pain is controlled, conservative symptom management and explicit return precautions are appropriate. Escalate if pain worsens, syncope, fever, heavy bleeding, or instability develops.",
           "refs": [
             {
-              "organization": "American College of Obstetricians and Gynecologists",
-              "title": "Committee Opinion No. 783: Adnexal Torsion in Adolescents",
-              "url": "https://pubmed.ncbi.nlm.nih.gov/31348223/",
-              "publicationDate": "2019-08"
+              "organization": "American College of Radiology O-RADS US Committee",
+              "publicationDate": "2023-09",
+              "title": "O-RADS US v2022: An Update from the American College of Radiology's Ovarian-Adnexal Reporting and Data System US Committee",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/37698472/"
+            },
+            {
+              "organization": "American College of Radiology",
+              "publicationDate": "Current online guidance; accessed 2027-01-01",
+              "title": "O-RADS Ultrasound: Applicability Criteria and Management",
+              "url": "https://radssupport.acr.org/support/solutions/articles/11000124649-applicability-criteria-and-management"
             }
           ],
           "distractorRationales": {
-            "A": "Observation risks ovarian ischemia.",
-            "B": "PID does not fit the classic acute torsion presentation.",
-            "C": "",
-            "D": "Endometrial biopsy has no role in acute adnexal torsion."
+            "A": "Immediate laparoscopy is not indicated solely for a typical small hemorrhagic cyst in a stable patient; surgery is considered for suspected torsion, significant ongoing hemorrhage, instability, or uncontrolled symptoms.",
+            "B": "The vignette lacks fever, abnormal discharge, cervical motion tenderness, or other findings supporting PID; the ultrasound morphology instead describes a typical hemorrhagic cyst.",
+            "D": "Oophorectomy is not indicated for a typical benign-appearing hemorrhagic cyst and would unnecessarily sacrifice ovarian tissue."
           },
-          "clinicalPearl": "Preserved arterial Doppler flow does not rule out ovarian torsion.",
+          "clinicalPearl": "A typical hemorrhagic cyst is unilocular, internally avascular, and has a reticular fibrin pattern or retractile clot; in a premenopausal patient, a lesion ≤5 cm generally needs no routine imaging follow-up.",
           "sourceCurrentnessAdjudication": {
-            "checkedOn": "2026-12-31",
-            "status": "ACOG 2019 committee opinion; no newer replacement identified in this pass",
-            "claimAssessment": "ACOG states Doppler flow alone should not guide decision-making and suspected torsion warrants timely diagnostic laparoscopy with detorsion and preservation of ovarian tissue."
+            "checkedOn": "2027-01-01",
+            "status": "replaced confirmed semantic duplicate; updated to ACR O-RADS US v2022 guidance and current ACR applicability clarification",
+            "claimAssessment": "ACR O-RADS US v2022 defines a typical hemorrhagic cyst as unilocular, without internal vascularity, and with a reticular pattern and/or retractile clot. For premenopausal patients, typical hemorrhagic cysts ≤5 cm require no routine imaging follow-up. ACR clarifies that O-RADS management recommendations were developed for average-risk patients without acute symptoms and should be modified according to clinical context; this vignette therefore explicitly establishes hemodynamic stability, controlled pain, no peritoneal signs, and no clinical/sonographic suspicion of torsion. The prior torsion scenario duplicated PANCE-0868 and has been replaced."
           },
           "answerAndRationaleVerification": {
-            "status": "targeted source and claim-level check completed",
+            "status": "targeted source and claim-level verification completed",
             "correctAnswerConfirmed": true,
-            "finding": "Acute unilateral pain, vomiting and enlarged ovary support urgent gynecologic consultation and laparoscopy despite the limitations of Doppler."
+            "finding": "The typical hemorrhagic cyst morphology and ≤5-cm premenopausal size threshold support conservative management without routine imaging follow-up, provided clinical assessment does not indicate torsion, significant hemorrhage, or another acute process."
           }
         },
         {
@@ -33459,12 +33464,12 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1342,
-    "uniqueUrls": 1043,
+    "referenceRecords": 1343,
+    "uniqueUrls": 1044,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 96,
-    "pre2020ReferenceRecords": 226,
-    "uniquePre2020Urls": 164,
+    "pre2020ReferenceRecords": 225,
+    "uniquePre2020Urls": 163,
     "questionLevelAuditsRecorded": 560,
     "answerRationaleDistractorAuditsRecorded": 560,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
@@ -33478,17 +33483,10 @@
   },
   "lastContentSynchronization": {
     "date": "2027-01-01",
-    "batches": [
-      1,
-      9,
-      11,
-      17,
-      18,
-      19,
-      20,
-      21
+    "batch": "040",
+    "questionIds": [
+      "PANCE-0814"
     ],
-    "questionRecordsSynchronized": 190,
-    "note": "190 unique question records synchronized from batches 001, 009, 011, 017, 018, 019, 020, and 021. Batch 021 includes 12 semantic duplicate replacements, full-bank comparison against 1,180 prior questions, and targeted source-currentness/claim-level checks for all 20 questions."
+    "note": "Synchronized duplicate replacement and two current ACR O-RADS references into inventory snapshot."
   }
 }
