@@ -64,6 +64,8 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 - **Batch 038:** 20 draft questions saved, IDs `PANCE-0761`–`PANCE-0780`; answer keys A=5/B=5/C=5/D=5; pediatric 2, surgical 2. Source verification remains outstanding.
 - **Batch 038 QA:** `content/pance/reports/batch-038-qa.json`.
+- **Batch 039:** 20/20 draft questions saved, IDs `PANCE-0781`–`PANCE-0800`; answer keys A=5/B=5/C=5/D=5; pediatric 5, surgical 2. Source verification remains outstanding.
+- **Batch 039 QA:** `content/pance/reports/batch-039-qa.json`.
 
 ## Current inventory (2026-12-31)
 
