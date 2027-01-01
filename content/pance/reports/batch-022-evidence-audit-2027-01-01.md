@@ -57,3 +57,5 @@ All 20 questions received targeted keyed-answer, rationale, clinical-pearl, sour
 
 - Rebalanced option labels and corresponding distractor-rationale keys in PANCE-0448 and PANCE-0449 after regenerated validation found the batch's pre-correction distribution differed from the QA record.
 - Final answer distribution: A=5, B=5, C=5, D=5. The correct clinical answer text in both questions is unchanged; only option positions and matching rationale keys were remapped.
+
+- Rechecked the option/distractor remapping: added specific explanations for the newly relabeled distractors in PANCE-0448 and PANCE-0449. All 60 distractor explanations now align with the three incorrect options.
