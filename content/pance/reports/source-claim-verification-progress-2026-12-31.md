@@ -215,3 +215,46 @@ The remaining Batch 001 citations and exact claim mappings are still open for ad
 - **PANCE-0130:** HHS 2024 Section 1557 language-access rule supports qualified interpreter access for limited-English-proficiency patients; the patient should not be required to supply an interpreter in a nonemergency consent encounter. Source: [HHS Section 1557 Language Access Rule](https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf).
 
 **Still pending in Batch 005:** PANCE-0113, 0122, 0124, and 0125 require additional source-specific currentness adjudication. The full batch remains partial.
+
+
+## Continuation pass: batches 031–032
+
+**Date:** 2026-12-31. Targeted source-currentness and keyed-claim checks were completed for 20 questions; generic placeholder references were replaced with named issuing-organization sources where possible.
+
+| Question | Current source and claim finding |
+|---|---|
+| PANCE-0621 — tamponade | Replaced generic ESC link with the 2025 ESC myocarditis/pericarditis guideline. It states drainage should not be delayed in unstable tamponade. |
+| PANCE-0622 — acute aortic dissection | Added the 2022 ACC/AHA aortic disease guideline. It recommends initial IV beta blockade for acute aortic syndromes, with vasodilator only after rate control if needed. |
+| PANCE-0623 — infective endocarditis with acute severe MR | Added the 2023 ESC endocarditis guideline. Acute severe mitral regurgitation with pulmonary edema/hemodynamic compromise is an emergency surgical indication alongside IV antimicrobial treatment. |
+| PANCE-0624 — pleural empyema | Added the 2023 BTS pleural disease guideline. Pleural pH ≤7.2 supports intercostal drainage in suspected complicated parapneumonic effusion; pH 7.08 and positive Gram stain support chest-tube drainage. |
+| PANCE-0625 — fistulizing Crohn disease | Replaced generic placeholder with current NIDDK Crohn disease clinical information; the diagnostic pattern is consistent with transmural disease and perianal fistula. |
+| PANCE-0626 — acute mesenteric ischemia | Added the 2022 WSES guideline, which strongly recommends CTA without delay when acute mesenteric ischemia is suspected. |
+| PANCE-0627 — primary aldosteronism | Updated to the Endocrine Society 2025 guideline. Screening includes aldosterone, renin, and the aldosterone-to-renin ratio; potassium informs interpretation. |
+| PANCE-0628 — adrenal crisis | Added the Endocrine Society primary adrenal insufficiency guideline. It recommends immediate IV hydrocortisone before test results in adrenal crisis; fluid resuscitation and correction of hypoglycemia are appropriate. |
+| PANCE-0629 — membranous nephropathy | Added KDIGO 2021 glomerular disease guideline. Anti-PLA2R positivity in a compatible nephrotic presentation can establish primary membranous nephropathy in selected adults. |
+| PANCE-0632 — septic arthritis | Retained AAFP 2021. Prompt arthrocentesis for synovial studies/culture before antibiotics is appropriate in a stable patient when sampling can occur without delay. |
+| PANCE-0633 — scleroderma renal crisis | Updated to EULAR 2023 recommendations (published 2024), which retain immediate ACE inhibitor use at diagnosis. |
+| PANCE-0634 — febrile neutropenia | Added IDSA 2018 outpatient FN guidance alongside the 2011 high-risk guideline. It explicitly lists cefepime among antipseudomonal beta-lactam options; immediate empiric treatment is required. |
+| PANCE-0636 — placental abruption | Replaced uncertain ACOG citation with SMFM Consult Series #44 and a 2024 BJA Education review. Maternal stabilization and expedited delivery are supported when maternal or fetal status is compromised. |
+| PANCE-0644 — primary spontaneous pneumothorax | Updated to BTS 2023 pleural disease guideline, supporting conservative management for selected minimally symptomatic, stable primary spontaneous pneumothorax patients. |
+| PANCE-0645 — celiac disease | Replaced generic placeholder with current NIDDK testing guidance. Initial serology uses tTG-IgA with total IgA assessment while the patient continues gluten. |
+| PANCE-0646 — acute severe ulcerative colitis | Updated to ACG 2025 adult UC guideline. Hospitalized ASUC warrants IV corticosteroids, C. difficile testing, VTE prophylaxis, and response assessment. |
+| PANCE-0648 — pheochromocytoma preoperative blockade | Replaced generic placeholder with NCI PDQ. It states alpha blockade first and beta blockade only afterward if tachycardia persists. |
+| PANCE-0649 — rapidly progressive glomerulonephritis | Added KDIGO 2021 glomerular disease guidance for urgent nephrology evaluation, serologic workup, and biopsy-based assessment. |
+| PANCE-0652 — trigeminal neuralgia | Replaced generic placeholder with NICE CG173, which recommends carbamazepine as initial pharmacologic treatment. |
+| PANCE-0653 — pediatric acute hematogenous osteomyelitis | Added PIDS/IDSA 2021 guideline. It recommends blood cultures before antimicrobials; empiric therapy follows promptly, with timing individualized to clinical stability and sampling. |
+
+### Regenerated inventory after this continuation
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1,261 |
+| Unique URLs | 989 |
+| Missing URLs | 0 |
+| Records without publication/currentness metadata | 294 |
+| Unique URLs without verified metadata | 266 |
+| Pre-2020 records | 140 |
+| Unique pre-2020 URLs | 112 |
+
+The remaining 294 metadata-unverified records and 140 pre-2020 references require individual adjudication. Pre-2020 does not itself mean superseded. These 20 checks are targeted and do not establish that every distractor claim in those questions, or every question in the batches, has been exhaustively checked.
