@@ -2,32 +2,32 @@
   {
     "id": "PANCE-1161",
     "domain": "Endocrine",
-    "subcategory": "Cushing syndrome—initial screening test",
+    "subcategory": "Acromegaly—biochemical screening",
     "clinicalTask": "diagnostic_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has progressive proximal weakness, easy bruising, facial plethora, and wide violaceous striae. Which test is an appropriate initial screen for endogenous hypercortisolism?",
+    "stem": "A 48-year-old has progressive enlargement of hands and feet, coarse facial features, and new obstructive sleep apnea. Which initial laboratory test is most appropriate to screen for acromegaly?",
     "options": {
-      "A": "24-hour urinary free cortisol",
-      "B": "Random serum cortisol",
-      "C": "Plasma ACTH alone",
-      "D": "Adrenal CT before biochemical testing"
+      "A": "Age-adjusted serum IGF-1",
+      "B": "Random growth hormone level",
+      "C": "Plasma ACTH",
+      "D": "Serum cortisol after dexamethasone"
     },
     "correctAnswer": "A",
-    "rationale": "A validated first-line screen includes 24-hour urinary free cortisol, late-night salivary cortisol, or a 1-mg overnight dexamethasone suppression test; random cortisol and imaging are not screening tests.",
+    "rationale": "Age-adjusted serum IGF-1 is the preferred initial biochemical test because it reflects integrated GH secretion; confirm an elevated result with GH suppression testing after oral glucose when appropriate.",
     "distractorRationales": {
       "A": "",
-      "B": "Random cortisol varies with circadian rhythm and stress and cannot reliably screen for Cushing syndrome.",
-      "C": "ACTH helps classify confirmed hypercortisolism as ACTH-dependent or independent; it is not the initial screening test.",
-      "D": "Imaging before biochemical confirmation risks finding an incidental lesion unrelated to the phenotype."
+      "B": "Random GH secretion is pulsatile and a single random value can be misleading; it is not the preferred screening test.",
+      "C": "ACTH evaluates pituitary-adrenal signaling and does not screen for GH excess.",
+      "D": "Dexamethasone suppression evaluates hypercortisolism, not acromegaly."
     },
-    "clinicalPearl": "Confirm hypercortisolism biochemically before pursuing ACTH classification or imaging.",
+    "clinicalPearl": "Use age-adjusted IGF-1 as the initial biochemical screen for suspected acromegaly; confirm abnormal findings and assess pituitary anatomy.",
     "references": [
       {
-        "organization": "Endocrine Society",
-        "publicationDate": "2008",
-        "title": "The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline",
-        "url": "https://www.endocrine.org/clinical-practice-guidelines/diagnosis-of-cushing-syndrome"
+        "organization": "Pituitary Society / International Acromegaly Consensus Group",
+        "publicationDate": "2025",
+        "title": "Consensus on Acromegaly Therapeutic Outcomes: An Update",
+        "url": "https://www.nature.com/articles/s41574-025-01148-2"
       }
     ],
     "pediatric": false,
@@ -74,32 +74,32 @@
   {
     "id": "PANCE-1163",
     "domain": "Endocrine",
-    "subcategory": "Hyperosmolar hyperglycemic state—initial fluid resuscitation",
+    "subcategory": "Severe hypoglycemia—immediate treatment in an unconscious patient",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An older adult with type 2 diabetes has glucose 920 mg/dL, marked hyperosmolality, dehydration, and minimal ketonemia. After initial assessment, which intervention is the immediate priority?",
+    "stem": "A patient with diabetes is found unconscious with a glucose of 34 mg/dL and cannot safely swallow. IV access is available. What is the immediate treatment?",
     "options": {
-      "A": "Begin isotonic crystalloid resuscitation",
-      "B": "Give an IV insulin bolus before fluids",
-      "C": "Administer sodium bicarbonate",
-      "D": "Restrict fluids until sodium normalizes"
+      "A": "Administer IV dextrose and recheck glucose",
+      "B": "Give oral glucose gel by mouth",
+      "C": "Administer the usual rapid-acting insulin dose",
+      "D": "Wait for repeat glucose in 30 minutes"
     },
     "correctAnswer": "A",
-    "rationale": "HHS produces profound volume depletion. Begin isotonic crystalloid, assess corrected sodium and potassium, and initiate insulin after initial fluid and potassium assessment.",
+    "rationale": "Severe hypoglycemia with altered consciousness requires immediate parenteral glucose when IV access is available, followed by repeat glucose assessment and evaluation of the cause.",
     "distractorRationales": {
       "A": "",
-      "B": "Insulin before volume and potassium assessment can cause rapid osmotic shifts and dangerous hypokalemia.",
-      "C": "Bicarbonate is not indicated for HHS without severe acidemia.",
-      "D": "Fluid restriction worsens hypovolemia and renal hypoperfusion."
+      "B": "Oral glucose is unsafe in an unconscious patient because of aspiration risk; use IV dextrose or glucagon when IV access is unavailable.",
+      "C": "Insulin would worsen profound hypoglycemia and can cause seizures, coma, or death.",
+      "D": "Treatment must not be delayed for repeat testing when severe hypoglycemia is already documented."
     },
-    "clinicalPearl": "In HHS, restore intravascular volume first and assess potassium before insulin.",
+    "clinicalPearl": "If a patient cannot safely take oral carbohydrate, treat severe hypoglycemia with IV dextrose or glucagon.",
     "references": [
       {
-        "organization": "ADA/EASD/JBDS/AACE/DTS",
-        "publicationDate": "2024",
-        "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
-        "url": "https://diabetesjournals.org/care/article/47/8/1257/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes"
+        "organization": "American Diabetes Association",
+        "publicationDate": "2026",
+        "title": "Standards of Care in Diabetes—Hypoglycemia and Hyperglycemic Crises",
+        "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic-Crises"
       }
     ],
     "pediatric": false,
@@ -110,32 +110,32 @@
   {
     "id": "PANCE-1164",
     "domain": "Endocrine",
-    "subcategory": "Insulinoma—biochemical confirmation during hypoglycemia",
+    "subcategory": "Graves disease—etiologic testing in thyrotoxicosis",
     "clinicalTask": "diagnostic_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient without diabetes has recurrent fasting diaphoresis and confusion relieved by eating. During symptoms, plasma glucose is 42 mg/dL with inappropriately elevated insulin and C-peptide. Which diagnosis is most likely?",
+    "stem": "A patient has suppressed TSH and elevated free T4 with a diffusely enlarged thyroid but no clear orbitopathy. Which test can help establish Graves disease as the cause of thyrotoxicosis?",
     "options": {
-      "A": "Insulinoma",
-      "B": "Exogenous insulin administration",
-      "C": "Adrenal insufficiency",
-      "D": "Sulfonylurea-independent starvation"
+      "A": "TSH-receptor antibody",
+      "B": "Anti-double-stranded DNA antibody",
+      "C": "Serum calcitonin",
+      "D": "Plasma aldosterone-renin ratio"
     },
     "correctAnswer": "A",
-    "rationale": "Endogenous hyperinsulinemic hypoglycemia with elevated insulin and C-peptide supports insulinoma after excluding secretagogue exposure; exogenous insulin suppresses C-peptide.",
+    "rationale": "TSH-receptor antibodies support Graves disease when the etiology of thyrotoxicosis is not clinically apparent; radioactive iodine uptake or thyroid blood-flow assessment may also help.",
     "distractorRationales": {
       "A": "",
-      "B": "Injected insulin raises insulin but suppresses endogenous C-peptide.",
-      "C": "Adrenal insufficiency may cause hypoglycemia but does not produce inappropriately elevated insulin and C-peptide.",
-      "D": "Starvation hypoglycemia should suppress insulin rather than produce endogenous hyperinsulinemia."
+      "B": "Anti-dsDNA supports systemic lupus erythematosus and does not identify the cause of thyrotoxicosis.",
+      "C": "Calcitonin is a marker associated with medullary thyroid carcinoma, not Graves disease.",
+      "D": "The aldosterone-renin ratio evaluates primary aldosteronism and is unrelated to thyroid hormone excess."
     },
-    "clinicalPearl": "During hypoglycemia, elevated insulin with elevated C-peptide indicates endogenous insulin secretion.",
+    "clinicalPearl": "When Graves disease is not clinically obvious, use TRAb, radioactive iodine uptake, or thyroid Doppler flow to determine the cause of thyrotoxicosis.",
     "references": [
       {
-        "organization": "Endotext",
-        "publicationDate": "2024",
-        "title": "Insulinoma",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK278981/"
+        "organization": "American Thyroid Association",
+        "publicationDate": "2016; summary updated 2026",
+        "title": "Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
+        "url": "https://journals.sagepub.com/doi/full/10.1089/thy.2016.0229"
       }
     ],
     "pediatric": false,
@@ -398,32 +398,32 @@
   {
     "id": "PANCE-1172",
     "domain": "Pulmonary",
-    "subcategory": "Pulmonary hypertension—right-heart catheterization confirmation",
+    "subcategory": "Pneumocystis jirovecii pneumonia—definitive diagnosis",
     "clinicalTask": "diagnostic_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "Echocardiography suggests pulmonary hypertension in a patient with unexplained exertional dyspnea. Which test definitively establishes the hemodynamic diagnosis?",
+    "stem": "A patient with advanced HIV has progressive dyspnea, hypoxemia, diffuse ground-glass opacities, and elevated serum beta-D-glucan. Which test provides a definitive microbiologic diagnosis when induced sputum is nondiagnostic?",
     "options": {
-      "A": "Repeat chest radiograph",
-      "B": "Exercise ECG alone",
-      "C": "Right-heart catheterization",
-      "D": "D-dimer"
+      "A": "Routine bacterial sputum culture",
+      "B": "Serum galactomannan alone",
+      "C": "Bronchoalveolar lavage with organism staining and/or PCR",
+      "D": "Tuberculin skin test"
     },
     "correctAnswer": "C",
-    "rationale": "Right-heart catheterization directly measures pulmonary artery pressures, wedge pressure, and pulmonary vascular resistance and is required to confirm pulmonary hypertension and classify hemodynamics.",
+    "rationale": "Demonstration of Pneumocystis organisms in respiratory specimens is required for definitive diagnosis; BAL has high diagnostic sensitivity and PCR is widely used, interpreted with clinical context because colonization can occur.",
     "distractorRationales": {
-      "A": "Chest radiography may show indirect signs but cannot establish pulmonary hemodynamics.",
-      "B": "Exercise ECG evaluates ischemia and does not measure pulmonary pressures.",
+      "A": "Routine bacterial culture does not detect Pneumocystis and may be negative despite active PCP.",
+      "B": "Galactomannan is used primarily in evaluation for invasive aspergillosis and does not establish PCP.",
       "C": "",
-      "D": "D-dimer is used in selected thromboembolism evaluations and cannot diagnose pulmonary hypertension."
+      "D": "A tuberculin skin test evaluates TB infection and cannot diagnose Pneumocystis pneumonia."
     },
-    "clinicalPearl": "Echocardiography estimates probability; right-heart catheterization confirms pulmonary hypertension.",
+    "clinicalPearl": "Use induced sputum or BAL with staining/PCR for definitive PCP diagnosis; beta-D-glucan is sensitive but nonspecific.",
     "references": [
       {
-        "organization": "ESC/ERS",
-        "publicationDate": "2022",
-        "title": "2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension",
-        "url": "https://academic.oup.com/eurheartj/article/43/38/3618/6673929"
+        "organization": "U.S. Department of Health and Human Services / NIH",
+        "publicationDate": "2026",
+        "title": "Pneumocystis Pneumonia: Adult and Adolescent Opportunistic Infections",
+        "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis"
       }
     ],
     "pediatric": false,
@@ -434,32 +434,32 @@
   {
     "id": "PANCE-1173",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Perforated peptic ulcer—urgent operative evaluation",
+    "subcategory": "Toxic megacolon—initial multidisciplinary management",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with sudden severe epigastric pain has a rigid abdomen and free intraperitoneal air. What is the appropriate management?",
+    "stem": "A hospitalized patient with acute severe ulcerative colitis develops fever, tachycardia, abdominal distention, tenderness, and colonic dilation to 7 cm. There is no free air. Which management is appropriate?",
     "options": {
-      "A": "Oral proton-pump inhibitor and discharge",
-      "B": "Immediate upper endoscopy before stabilization",
-      "C": "Urgent surgical consultation, IV resuscitation, broad-spectrum antibiotics, and source control",
-      "D": "High-dose NSAIDs"
+      "A": "Give loperamide to reduce stool frequency",
+      "B": "Perform immediate full colonoscopy to assess mucosa",
+      "C": "Bowel rest, IV fluids, electrolyte correction, appropriate IV therapy, and urgent colorectal surgical consultation",
+      "D": "Discharge with oral mesalamine"
     },
     "correctAnswer": "C",
-    "rationale": "Perforated peptic ulcer is a surgical emergency. Resuscitate, keep NPO, administer IV antibiotics and acid suppression, and obtain urgent surgical source-control evaluation.",
+    "rationale": "Toxic megacolon is a life-threatening complication requiring inpatient resuscitation, bowel rest, correction of fluid/electrolyte abnormalities, treatment of the underlying colitis and infection when indicated, close monitoring, and early surgical involvement.",
     "distractorRationales": {
-      "A": "Outpatient acid suppression cannot treat perforation or peritonitis.",
-      "B": "Endoscopy may worsen contamination and must not delay resuscitation and operative management.",
+      "A": "Antimotility agents can worsen colonic dilation and increase the risk of perforation in toxic megacolon.",
+      "B": "Full colonoscopy risks perforation in a severely dilated inflamed colon and should not delay stabilization or surgical assessment.",
       "C": "",
-      "D": "NSAIDs impair mucosal protection and can worsen ulcer disease."
+      "D": "Outpatient oral therapy is unsafe in a patient with systemic toxicity and marked colonic dilation."
     },
-    "clinicalPearl": "Free intraperitoneal air with peritonitis requires resuscitation, antibiotics, and urgent source control.",
+    "clinicalPearl": "Toxic megacolon requires close inpatient monitoring and early surgical consultation; perforation, deterioration, or failure of medical therapy may require colectomy.",
     "references": [
       {
-        "organization": "World Society of Emergency Surgery",
-        "publicationDate": "2020",
-        "title": "Perforated and bleeding peptic ulcer: WSES guidelines",
-        "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-019-0283-9"
+        "organization": "American College of Gastroenterology",
+        "publicationDate": "2025",
+        "title": "ACG Clinical Guideline: Ulcerative Colitis in Adults",
+        "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/"
       }
     ],
     "pediatric": false,
@@ -506,32 +506,32 @@
   {
     "id": "PANCE-1175",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Hepatorenal syndrome-AKI—initial treatment",
+    "subcategory": "Acute cholangitis—urgent biliary decompression",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with decompensated cirrhosis and ascites develops acute kidney injury without shock, nephrotoxins, or structural renal findings. After volume assessment and albumin challenge, HRS-AKI remains likely. Which therapy is appropriate?",
+    "stem": "A patient with fever, jaundice, right upper-quadrant pain, hypotension, and a common bile duct stone has acute cholangitis with septic shock. After immediate resuscitation and IV antibiotics, what is the next essential intervention?",
     "options": {
-      "A": "NSAIDs",
-      "B": "High-dose loop diuretic alone",
-      "C": "Terlipressin plus albumin",
-      "D": "Routine aminoglycoside therapy"
+      "A": "Schedule outpatient cholecystectomy after discharge",
+      "B": "Treat with oral antibiotics alone",
+      "C": "Urgent biliary decompression, preferably by ERCP",
+      "D": "Delay intervention until bilirubin normalizes"
     },
     "correctAnswer": "C",
-    "rationale": "HRS-AKI is treated with a vasoconstrictor such as terlipressin plus albumin, with transplant evaluation; stop precipitating medications and address triggers.",
+    "rationale": "Severe acute cholangitis with septic shock requires urgent source control by biliary drainage, typically ERCP, in addition to resuscitation and antibiotics.",
     "distractorRationales": {
-      "A": "NSAIDs reduce renal perfusion and can precipitate or worsen AKI in cirrhosis.",
-      "B": "Diuresis alone does not reverse HRS physiology and may worsen effective arterial underfilling.",
+      "A": "Definitive gallbladder surgery does not provide immediate decompression of an infected obstructed common bile duct and must not delay drainage.",
+      "B": "Oral antibiotics alone are inadequate for septic shock with ongoing biliary obstruction; source control is required.",
       "C": "",
-      "D": "Aminoglycosides are nephrotoxic and have no role without a specific infection indication."
+      "D": "Waiting for bilirubin to normalize leaves the obstructed infected system untreated and increases mortality risk."
     },
-    "clinicalPearl": "Treat HRS-AKI with a vasoconstrictor plus albumin and assess for liver transplantation.",
+    "clinicalPearl": "In severe acute cholangitis, resuscitate, start IV antibiotics, and obtain urgent biliary drainage for source control.",
     "references": [
       {
-        "organization": "ADQI/ICA",
-        "publicationDate": "2024",
-        "title": "Acute kidney injury in patients with cirrhosis: ADQI and ICA joint multidisciplinary consensus meeting",
-        "url": "https://gut.bmj.com/content/73/5/838"
+        "organization": "Tokyo Guidelines",
+        "publicationDate": "2018",
+        "title": "Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection and Flowchart for Acute Cholangitis",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.509"
       }
     ],
     "pediatric": false,
@@ -542,32 +542,32 @@
   {
     "id": "PANCE-1176",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Lower gastrointestinal bleeding—hemodynamic instability",
+    "subcategory": "Acute severe ulcerative colitis—rescue therapy after steroid failure",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "An older adult has large-volume hematochezia, tachycardia, hypotension, and ongoing bleeding. What is the immediate priority?",
+    "stem": "A patient with acute severe ulcerative colitis has received appropriate IV corticosteroids for 3 days. Stool frequency, bleeding, inflammatory markers, and systemic symptoms remain severe. Which next treatment is recommended if there is no immediate surgical indication?",
     "options": {
-      "A": "Outpatient colonoscopy next month",
-      "B": "Start oral iron and discharge",
-      "C": "Give antidiarrheal medication",
-      "D": "Resuscitate with IV access, blood products as indicated, and urgent source evaluation"
+      "A": "Continue the same IV steroid regimen indefinitely",
+      "B": "Add loperamide and discharge",
+      "C": "Begin long-term oral antibiotics",
+      "D": "Initiate rescue therapy with infliximab or cyclosporine and involve colorectal surgery"
     },
     "correctAnswer": "D",
-    "rationale": "Hemodynamic instability from acute GI bleeding requires immediate resuscitation, large-bore IV access, type and crossmatch, transfusion based on clinical status, and urgent localization/source control.",
+    "rationale": "For acute severe UC that fails to respond adequately to IV corticosteroids by approximately 3 days, the 2025 ACG guideline recommends medical rescue therapy with infliximab or cyclosporine; surgical consultation remains important.",
     "distractorRationales": {
-      "A": "Delayed outpatient evaluation is unsafe in active hemorrhage with shock.",
-      "B": "Oral iron does not treat acute blood loss or restore circulating volume.",
-      "C": "Antidiarrheals do not address hemorrhage and can delay definitive care.",
+      "A": "Prolonging ineffective IV corticosteroids increases complications and delays effective rescue therapy or necessary surgery.",
+      "B": "Antimotility treatment and discharge are unsafe in ongoing acute severe colitis with systemic illness.",
+      "C": "Routine long-term antibiotics do not induce remission in steroid-refractory acute severe UC and may cause harm.",
       "D": ""
     },
-    "clinicalPearl": "Stabilization takes priority over endoscopic scheduling in hemodynamically significant GI bleeding.",
+    "clinicalPearl": "Reassess response to IV corticosteroids by day 3 in acute severe UC; use infliximab or cyclosporine as rescue therapy when appropriate.",
     "references": [
       {
         "organization": "American College of Gastroenterology",
-        "publicationDate": "2023",
-        "title": "Management of Patients With Acute Lower Gastrointestinal Bleeding: An Updated ACG Guideline",
-        "url": "https://journals.lww.com/ajg/fulltext/2023/02000/management_of_patients_with_acute_lower.14.aspx"
+        "publicationDate": "2025",
+        "title": "ACG Clinical Guideline: Ulcerative Colitis in Adults",
+        "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/"
       }
     ],
     "pediatric": false,
