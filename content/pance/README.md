@@ -85,3 +85,11 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Total authored inventory: 1,200/1,200.** Exam 4 is complete at 300/300 questions.
 - The final two batches address additional endocrine, renal, occupational/pulmonary, gastrointestinal, obstetric, pediatric, neurologic, psychiatric, dermatologic, ophthalmologic, and professional-practice gap candidates.
 - Source currency, semantic duplicate screening, and independent clinical review remain outstanding. These are draft questions, not independently clinician-reviewed or evidence-verified items.
+
+
+## Final audit correction pass — 2026-12-31
+
+- A semantic duplicate adjudication pass replaced 50 repeated clinical decisions with distinct question objectives while preserving IDs and balanced answer keys. See `content/pance/reports/semantic-duplicate-adjudication-2026-12-31.md`.
+- The modified batches were re-fetched and structurally checked. PANCE-1103 distractor alignment and PANCE-1140 answer-key alignment were checked and corrected.
+- **The PANCE bank is not release-ready.** Full source-currentness and claim-level evidence verification across all 1,200 questions remains outstanding. The baseline audit flagged 500 references without verified publication/currentness metadata and 124 references dated before 2020 or marked update-in-progress; those figures need regeneration after the latest edits.
+- Independent clinician review has not been performed and requires a qualified human clinician. No release approval is granted.
