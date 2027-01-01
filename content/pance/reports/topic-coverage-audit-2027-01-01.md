@@ -99,3 +99,10 @@ Batch 060 (PANCE-1201–PANCE-1220) has now been explicitly mapped to primary ta
 | PANCE-CARDI-003 | PANCE-1219 | 1 |
 
 Across Batches 060–062, the three newest batches contain **60 questions with explicit primary taxonomy assignments**. This is still only a small subset of the 1,260-question bank; the remaining earlier questions must be mapped before a reliable full-bank coverage matrix can be reported. A taxonomy association indicates the primary objective only and does not by itself establish adequate multi-task coverage of the cluster or complete coverage of its component conditions.
+
+
+## Addendum — Batch 059 mapping (2027-01-01)
+
+Batch 059 (PANCE-1181–PANCE-1200) is now mapped to its primary taxonomy clusters. All 20 question records have a valid `topicInventoryId`, and every corresponding topic's `associatedQuestionIds` contains the question ID. The saved batch and taxonomy were re-fetched after the commits; validation found 20/20 mapped, 20 unique IDs, and zero missing or mismatched associations.
+
+The mapping adds endocrine neoplasia/adrenal disease, renal neoplasm and stone complications, movement and neuromuscular disease, psychiatric disorders, severe dermatologic disease, EENT disease, reproductive disorders, scoliosis, and professional-practice topics. Across Batches 059–062, **80 questions** now have explicit primary cluster assignments. This does not establish adequacy of those clusters, nor does it complete the 1,260-question crosswalk or the 164-heading traceability layer.
