@@ -826,3 +826,11 @@ These counts do not establish that every dated source is current. All undated an
 - Topics include Strongyloides screening/treatment/hyperinfection, congenital syphilis evaluation/treatment, malaria chemoprophylaxis, dialysis indications/access complications, AABB transfusion thresholds, EENT trauma, nasal foreign bodies, infectious diarrhea, toxic alcohol ingestion, and transfusion reactions/alloimmunization.
 - Evidence report: `content/pance/reports/batch-061-evidence-audit-2027-01-01.md`. Companion QA: `content/pance/reports/batch-061-qa.json`.
 - Source age disclosed for CDC congenital syphilis 2021, IDSA infectious diarrhea 2017, KDOQI 2019, AABB 2023, and ACOG PB 192 (2018). ACOG reaffirmation/current status requires follow-up before reuse. No independent clinician review is claimed.
+
+
+## Batches 061–062 topic-gap extensions — 2027-01-01
+
+- Corrected batch sizing to two exact 20-question batches: PANCE-1221–PANCE-1240 and PANCE-1241–PANCE-1260. The bank now contains 1,260 questions.
+- Every new question carries an explicit primary topic-inventory ID and is associated with its original expanded topic cluster.
+- Evidence reports: `batch-061-evidence-audit-2027-01-01.md` and `batch-062-evidence-audit-2027-01-01.md`; QA JSON files accompany each.
+- Publication age disclosed for older CDC congenital syphilis, IDSA diarrhea, KDOQI vascular access, and ACOG alloimmunization guidance. No independent clinician review is claimed.
