@@ -523,3 +523,28 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 820 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 053 — PANCE-1061–PANCE-1080 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Clarified the APS obstetric history and corrected distractor rationale mapping for PANCE-1065, PANCE-1070 and PANCE-1079.
+- Updated PANCE-1065/1066 to the 2025 AAFP late-pregnancy bleeding review (corrected 2026), and PANCE-1075 to KDIGO 2025 IgA nephropathy guidance.
+- Three older-source qualifications remain open: PANCE-1067 (2014 ESPGHAN criteria), PANCE-1070 (2013 IDSA PJI guideline), and PANCE-1080 (2018 AAFP capacity review).
+- Batch evidence report: `content/pance/reports/batch-053-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-053-qa.json`.
+
+### Regenerated inventory through Batch 053
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1034 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 277 |
+| Pre-2020 reference records | 230 |
+| Unique pre-2020 URLs | 170 |
+| Questions with recorded targeted source/claim review | 400 |
+| Questions still without a recorded targeted source/claim review | 800 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
