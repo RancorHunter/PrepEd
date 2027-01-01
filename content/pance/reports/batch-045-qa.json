@@ -23,10 +23,11 @@
     "sequentialIds": true,
     "sourceCurrentnessVerified": true,
     "claimLevelVerification": true,
-    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified"
+    "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified",
+    "distractorRationalesExactlyThreeNonkeyed": true
   },
   "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
-  "authoringStatus": "audited",
+  "authoringStatus": "evidence_based_verified",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
     "PANCE-0906"
@@ -131,7 +132,7 @@
       "note": "Retained the formal Endocrine Society 2009 guideline and added current Endotext chapter supporting a supervised 72-hour fast and paired biochemical testing when spontaneous hypoglycemia is not documented."
     }
   ],
-  "sourceCurrency": "targeted question-level source verification updated for listed items; full batch source audit remains incomplete",
+  "sourceCurrency": "Full targeted source-currentness and claim-level verification completed for all 20 questions; batch QA and evidence report reconciled.",
   "sourceCurrentnessAndClaimVerification": {
     "completed": true,
     "questionsAudited": 20,
@@ -165,6 +166,29 @@
     "0914 confirmed oxygen not indicated solely for SpO2 93% in otherwise stable 4-month-old",
     "0915 aligned evaluation with AAP 29–60 day pathway",
     "0916 verified AAP 2022 age/risk-specific phototherapy thresholds",
-    "0918 confirmed prompt levothyroxine after biochemical confirmation"
-  ]
+    "0918 confirmed prompt levothyroxine after biochemical confirmation",
+    "0901 added 2026 ESC heart-failure guideline as international corroboration for four foundational HFrEF therapy groups",
+    "0902 clarified spontaneous type 1 Brugada ECG definition (≥2-mm coved ST elevation) and individualized ICD risk assessment",
+    "0905 added AASLD 2024 variceal bleeding guidance",
+    "0912 added ACOG 2023 ovarian cancer evidence review referral criteria",
+    "0919 added AAO bacterial keratitis PPP and clarified corneal culture indications",
+    "removed keyed-answer placeholders from all 20 distractor maps; exactly three nonempty non-keyed explanations remain per question"
+  ],
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "sequentialIds": true,
+    "fourOptionsPerQuestion": true,
+    "validAnswerKeys": true,
+    "threeNonemptyNonkeyedDistractorRationalesPerQuestion": true,
+    "rationalesPearlsReferencesPresent": true,
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
