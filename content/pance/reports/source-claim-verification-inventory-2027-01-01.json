@@ -2,11 +2,11 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "Refreshed after targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
+  "status": "Refreshed after complete Batch 001 audit and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
   "batches": [
     {
       "batch": 1,
-      "sha": "469de2201e2cec9c96350db9b73cba0ca9a5c149",
+      "sha": "1e1781c3dbfa42d92cda91db8eedd00da2fbb7f4",
       "questionCount": 50,
       "questions": [
         {
@@ -131,7 +131,7 @@
           "stem": "A patient with a moderate COPD exacerbation has increased dyspnea, sputum volume, and purulence without pneumonia. Which treatment is appropriate?",
           "answer": "C",
           "answerText": "Short-acting bronchodilators, systemic corticosteroid, and indicated antibiotics",
-          "rationale": "The increased dyspnea, sputum volume, and sputum purulence meet the GOLD 2027 antibiotic criterion: at least two of the four cardinal symptoms, with increased purulence among them. Short-acting bronchodilators are initial therapy, and a short systemic corticosteroid course is recommended for moderate/severe exacerbations.",
+          "rationale": "The increased dyspnea, sputum volume, and sputum purulence meet the GOLD 2027 antibiotic criterion: at least two of the four cardinal symptoms (increased dyspnea, fever, sputum volume, sputum purulence), with increased purulence among them. Short-acting bronchodilators are initial therapy, and a short systemic corticosteroid course is recommended for moderate/severe exacerbations.",
           "refs": [
             {
               "organization": "GOLD",
@@ -139,10 +139,7 @@
               "title": "Global Strategy for the Diagnosis, Management, and Prevention of COPD: 2027 Report",
               "url": "https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf"
             }
-          ],
-          "distractorRationales": {
-            "A": "Antibiotics are indicated here because the patient has at least two cardinal symptoms and increased sputum purulence. Purulence by itself is not the full symptom-count rule in the GOLD 2027 report; prior positive sputum culture during a previous exacerbation or need for mechanical ventilation are separate indications."
-          }
+          ]
         },
         {
           "id": "PANCE-0008",
@@ -306,7 +303,7 @@
           "refs": [
             {
               "organization": "ACR",
-              "publicationDate": "2020",
+              "publicationDate": "2020; final ACR guideline status confirmed 2027-01-01",
               "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
               "url": "https://rheumatology.org/gout-guideline"
             }
@@ -444,7 +441,7 @@
             },
             {
               "organization": "Infectious Diseases Society of America",
-              "publicationDate": "2014",
+              "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
               "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
               "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
             }
@@ -567,6 +564,12 @@
               "publicationDate": "2015",
               "title": "MDS Clinical Diagnostic Criteria for Parkinson's Disease",
               "url": "https://doi.org/10.1002/mds.26424"
+            },
+            {
+              "organization": "International Parkinson and Movement Disorder Society",
+              "publicationDate": "2023-03-01",
+              "title": "MDS Position Paper: Diagnosis of Parkinson's Disease",
+              "url": "https://www.movementdisorders.org/MDS/News/Newsroom/Position-Papers/MDS-Position-Diagnosis-of-PD.htm"
             }
           ]
         },
@@ -717,6 +720,12 @@
               "publicationDate": "Current online guidance",
               "title": "Evaluation of the Patient With Renal Issues: Fractional Excretion of Sodium",
               "url": "https://www.msdmanuals.com/professional/nephrology/approach-to-the-patient-with-renal-issues/evaluation-of-the-patient-with-renal-issues"
+            },
+            {
+              "organization": "KDIGO",
+              "publicationDate": "2026 public-review draft; not final",
+              "title": "Acute Kidney Injury and Acute Kidney Disease Guideline Update—Draft Status",
+              "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
             }
           ]
         },
@@ -746,13 +755,19 @@
           "stem": "A patient with renal failure has K 7.1 and peaked T waves with QRS widening. Which medication first stabilizes myocardium?",
           "answer": "B",
           "answerText": "IV calcium gluconate",
-          "rationale": "IV calcium rapidly stabilizes cardiac membranes; it does not lower potassium, so shifting and removal therapies must follow.",
+          "rationale": "With severe hyperkalemia and toxic ECG changes, give IV calcium promptly to stabilize the myocardium, then urgently shift and remove potassium. The UKKA July 2026 guideline retains IV calcium for ECG changes but downgraded the recommendation strength to a suggestion (2C); calcium does not lower serum potassium.",
           "refs": [
             {
               "organization": "UK Kidney Association",
-              "publicationDate": "2023-10",
-              "title": "Clinical Practice Guideline: Management of Hyperkalaemia in Adults",
-              "url": "https://www.ukkidney.org/sites/default/files/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20191223.pdf"
+              "publicationDate": "2026-07; reviewed 2026-10",
+              "title": "Clinical Practice Guideline: Treatment of Acute Hyperkalaemia in Adults",
+              "url": "https://guidelines.ukkidney.org/hyperkalaemia/"
+            },
+            {
+              "organization": "UK Kidney Association",
+              "publicationDate": "2026-07",
+              "title": "UKKA Hyperkalaemia Guideline—Updated July 2026 (Full PDF)",
+              "url": "https://www.ukkidney.org/wp-content/uploads/drupal-archive/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026.pdf"
             }
           ]
         },
@@ -845,16 +860,22 @@
           "domain": "Reproductive",
           "topic": "Cervical screening",
           "task": "health_maintenance_prevention",
-          "stem": "A 27-year-old average-risk patient with a cervix asks about screening. Which USPSTF strategy applies?",
+          "stem": "A 27-year-old average-risk patient with a cervix asks about screening. Which current screening strategy is recommended?",
           "answer": "C",
           "answerText": "Cytology every 3 years for ages 21–29",
-          "rationale": "USPSTF recommends cytology every 3 years for ages 21–29; intervals and modalities change with age and guideline updates.",
+          "rationale": "The 2026 ACOG statement and HRSA-supported WPSI recommendation specify cervical cytology every 3 years for average-risk patients aged 21–29; HPV co-testing is not recommended in this age group.",
           "refs": [
             {
-              "organization": "USPSTF",
-              "publicationDate": "2018; update in progress",
-              "title": "Cervical Cancer: Screening — Final Recommendation Statement",
-              "url": "https://uspstf.ahrq.gov/uspstf/recommendation/cervical-cancer-screening"
+              "organization": "American College of Obstetricians and Gynecologists",
+              "publicationDate": "2026-04-24",
+              "title": "Screening for Cervical Cancer",
+              "url": "https://www.guidelinecentral.com/guideline/5213580"
+            },
+            {
+              "organization": "Health Resources and Services Administration / Women's Preventive Services Initiative",
+              "publicationDate": "2025-12-29; effective for plan years beginning 2027",
+              "title": "Updated Women's Preventive Services Guideline: Cervical Cancer Screening",
+              "url": "https://www.hrsa.gov/womens-guidelines"
             }
           ]
         },
@@ -974,13 +995,13 @@
           "stem": "An adult has itchy wheals without airway symptoms, hypotension, or angioedema. First-line symptomatic therapy?",
           "answer": "A",
           "answerText": "Second-generation H1 antihistamine",
-          "rationale": "Second-generation H1 antihistamines are first-line for uncomplicated acute urticaria.",
+          "rationale": "A second-generation H1 antihistamine is first-line symptomatic treatment for uncomplicated acute urticaria; avoid routine first-generation sedating agents when a non-sedating option is suitable. The 2026 international urticaria guideline supersedes the 2022 edition.",
           "refs": [
             {
-              "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI",
-              "publicationDate": "2022",
-              "title": "International Guideline for the Definition, Classification, Diagnosis, and Management of Urticaria",
-              "url": "https://onlinelibrary.wiley.com/doi/10.1111/all.15090"
+              "organization": "EAACI/GA²LEN/EuroGuiDerm/APAAACI and partner societies",
+              "publicationDate": "2026-02-06; published in Allergy 2026",
+              "title": "The International Guideline for the Definition, Classification, Diagnosis and Management of Urticaria",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13466004/"
             }
           ]
         },
@@ -1002,15 +1023,25 @@
             },
             {
               "organization": "IDSA",
-              "publicationDate": "2014",
+              "publicationDate": "2014; remains the current posted IDSA SSTI guideline as of 2027-01-01",
               "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections",
               "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
             }
           ]
         }
       ],
-      "sourceAuditStatus": "PARTIAL_SOURCE_VERIFICATION",
-      "sourceAuditSummary": "All 50 question claims and distractor explanations inspected. Official issuing-body currentness checks completed for selected questions only; claim-level source verification remains incomplete for all 50."
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all 50 questions; three source-status caveats remain explicitly documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 50,
+        "fullyClosed": 47,
+        "openSourceStatusIds": [
+          "PANCE-0024",
+          "PANCE-0030",
+          "PANCE-0036"
+        ],
+        "evidenceReport": "content/pance/reports/batch-001-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 2,
@@ -31328,14 +31359,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1340,
-    "uniqueUrls": 1037,
+    "referenceRecords": 1344,
+    "uniqueUrls": 1040,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 231,
-    "pre2020ReferenceRecords": 229,
+    "pre2020ReferenceRecords": 228,
     "uniquePre2020Urls": 165,
-    "questionLevelAuditsRecorded": 560,
-    "answerRationaleDistractorAuditsRecorded": 560,
+    "questionLevelAuditsRecorded": 605,
+    "answerRationaleDistractorAuditsRecorded": 605,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31343,7 +31374,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Regenerated from current content/pance/batches/batch-001.json through batch-059.json. Publication-date metadata gaps and pre-2020 dates are audit flags, not proof of obsolescence. 560 questions have recorded targeted source/claim/rationale/distractor checks; 640 questions do not yet have a recorded complete targeted audit. Source-age/status caveats remain even in audited batches.",
+    "interpretation": "Regenerated from current batch JSON files. 605 questions have recorded targeted source/claim/rationale/distractor checks; 595 questions remain without a recorded complete targeted audit. Three Batch 001 source-status caveats remain open (USPSTF HIV update in progress, older AAP febrile seizure guidance without explicit reaffirmation, and KDIGO 2026 AKI draft not yet final). Publication-date gaps and older dates are flags for adjudication, not proof of obsolescence.",
     "uniqueUrlsWithoutPublicationDate": 209
   }
 }
