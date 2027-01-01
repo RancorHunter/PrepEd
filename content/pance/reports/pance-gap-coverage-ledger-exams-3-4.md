@@ -435,3 +435,31 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Congenital hypothyroidism—newborn screening follow-up | Written | PANCE-0918 |
 | Acute bacterial keratitis—contact lens wearer | Written | PANCE-0919 |
 | Communication access—qualified medical interpreter | Written | PANCE-0920 |
+
+
+## Written in Exam 4 Batch 046
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Mechanical small-bowel obstruction—initial management | Written | PANCE-0921 |
+| Perforated peptic ulcer—urgent management | Written | PANCE-0922 |
+| Wilson disease—diagnostic evaluation | Written | PANCE-0923 |
+| Hepatorenal syndrome—AKI in cirrhosis | Written | PANCE-0924 |
+| Acute lower GI bleeding—initial stabilization | Written | PANCE-0925 |
+| Cushing syndrome—initial screening | Written | PANCE-0926 |
+| MEN2—exclude pheochromocytoma before thyroid surgery | Written | PANCE-0927 |
+| Hyperosmolar hyperglycemic state—initial sequence | Written | PANCE-0928 |
+| Postsurgical hypoparathyroidism—biochemical pattern | Written | PANCE-0929 |
+| Focal segmental glomerulosclerosis—adult nephrotic syndrome | Written | PANCE-0930 |
+| Testicular cancer—painless intratesticular mass | Written | PANCE-0931 |
+| Bladder cancer—painless gross hematuria | Written | PANCE-0932 |
+| Renal cell carcinoma—solid renal mass imaging | Written | PANCE-0933 |
+| Metastatic spinal cord compression—emergency management | Written | PANCE-0934 |
+| Duchenne muscular dystrophy—diagnostic recognition | Written | PANCE-0935 |
+| Anaplasmosis—tick-borne febrile illness | Written | PANCE-0936 |
+| Histoplasmosis—pulmonary exposure and diagnosis | Written | PANCE-0937 |
+| Candidemia—initial management | Written | PANCE-0938 |
+| Rabies postexposure prophylaxis—unvaccinated patient | Written | PANCE-0939 |
+| Non-Hodgkin lymphoma—tissue diagnosis and classification | Written | PANCE-0940 |
+
+Batch 046 deliberately prioritizes previously uncredited gap candidates. Structural QA passed. Source currency and semantic duplicate screening remain part of the deferred full-bank audit; independent clinician review has not been performed.
