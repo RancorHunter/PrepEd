@@ -297,3 +297,25 @@ Batch 052 (PANCE-1041–PANCE-1060) has been explicitly mapped to primary taxono
 Coverage includes sickle-cell disease and iron deficiency response, TTP and hemophilia treatment, lupus/rheumatologic care, gout, ectopic pregnancy and postpartum emergencies, pediatric appendicitis and intussusception, developmental hip dysplasia, neonatal sepsis, Parkinson wearing-off and myasthenia evaluation, B12 neurologic disease, alpha-1 antitrypsin-associated obstruction, and opioid safety. Developmental dysplasia of the hip is not named in the assigned MSK cluster; PANCE-MUSCU-002 is the nearest available cluster and this is recorded as a taxonomy-granularity gap rather than evidence of complete DDH coverage.
 
 Across Batches 052–062, **220 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,040 questions remain to be mapped. Cluster association is an index of the primary objective, not proof that all component conditions, clinical tasks, or 164 illustrative headings are adequately covered.
+
+
+## Addendum — Batch 051 mapping (2027-01-01)
+
+Batch 051 (PANCE-1021–PANCE-1040) has been mapped to primary taxonomy clusters using the specific clinical objective tested by each question. All 20 question records now carry a valid `topicInventoryId`, and the corresponding `associatedQuestionIds` arrays have been updated.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-1021, PANCE-1022, PANCE-1023, PANCE-1024, PANCE-1037 | 5 |
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-1025, PANCE-1038 | 2 |
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-1026 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-1027, PANCE-1029, PANCE-1031, PANCE-1040 | 4 |
+| PANCE-INFEC-005 — Fungal, mycobacterial, and opportunistic infections | PANCE-1028 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-1030, PANCE-1033 | 2 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-1032 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-1034 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-1035, PANCE-1036 | 2 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-1039 | 1 |
+
+This batch adds distinct congenital and structural cardiac diagnoses, cardiomyopathy and inherited arrhythmia management/surveillance, pulmonary vascular disease and PE imaging, oxygen therapy, pleural-fluid classification, lung-cancer nodal staging, alpha-1 antitrypsin deficiency, occupational/restrictive lung assessment, and pulmonary hypertension confirmation. Repeated cardiovascular and pulmonary subjects are retained because these questions test different diagnoses, diagnostic procedures, treatment decisions, or surveillance tasks.
+
+Across Batches 051–062, **240 of 1,260 questions** now have explicit primary taxonomy assignments. The other 1,020 questions remain to be mapped. These primary associations do not prove that all component conditions, clinical tasks, or the 164 illustrative headings are adequately covered. The original topic outline remains the coverage target; do not remove repeated subjects merely to reduce repetition.
