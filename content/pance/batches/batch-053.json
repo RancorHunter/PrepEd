@@ -107,31 +107,32 @@
   {
     "id": "PANCE-1064",
     "domain": "Musculoskeletal",
-    "subcategory": "Systemic sclerosis—renal crisis",
+    "subcategory": "Acute gout flare in advanced CKD—glucocorticoid treatment",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with diffuse systemic sclerosis develops abrupt severe hypertension, rising creatinine, and microangiopathic hemolysis. Which medication should be started promptly?",
+    "stem": "A patient with stage 4 chronic kidney disease and a history of peptic ulcer disease develops an acute crystal-proven gout flare in the knee. Which treatment is most appropriate?",
     "options": {
-      "A": "Calcium-channel blocker alone",
-      "B": "High-dose glucocorticoids",
-      "C": "Loop diuretic monotherapy",
-      "D": "ACE inhibitor"
+      "A": "Full-dose NSAID therapy",
+      "B": "Stop all urate-lowering therapy and use no anti-inflammatory medication",
+      "C": "Empiric antibiotics without evaluating for infection",
+      "D": "A short course of oral glucocorticoid after excluding septic arthritis"
     },
     "correctAnswer": "D",
-    "rationale": "An ACE inhibitor, commonly captopril, is the cornerstone of scleroderma renal crisis treatment, even when creatinine is elevated.",
+    "rationale": "For an acute gout flare in advanced CKD with peptic ulcer disease, glucocorticoids are an appropriate anti-inflammatory option when NSAIDs are unsafe; assess for septic arthritis before treatment.",
     "distractorRationales": {
-      "A": "A calcium-channel blocker alone lacks the disease-specific renal protection of ACE inhibition.",
-      "B": "High-dose glucocorticoids may increase renal-crisis risk and are not treatment.",
-      "C": "Loop diuretics alone do not address the underlying renin–angiotensin activation.",
+      "A": "NSAIDs increase renal and gastrointestinal risk in this patient with advanced CKD and prior peptic ulcer disease.",
+      "B": "An acute flare still requires anti-inflammatory treatment; established urate-lowering therapy is generally continued rather than stopped.",
+      "C": "Antibiotics do not treat crystal-induced inflammation and should be used only when infection is suspected or confirmed.",
       "D": ""
     },
-    "clinicalPearl": "Start ACE inhibition promptly when scleroderma renal crisis is suspected.",
+    "clinicalPearl": "Choose acute gout therapy based on renal function and comorbidities; glucocorticoids are useful when NSAIDs or colchicine are unsuitable.",
     "references": [
       {
-        "organization": "Clinical reference",
-        "title": "Systemic sclerosis—renal crisis",
-        "url": "https://www.ncbi.nlm.nih.gov/books/NBK482424/"
+        "organization": "American College of Rheumatology",
+        "publicationDate": "2020",
+        "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+        "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24180"
       }
     ],
     "pediatric": false,
@@ -177,31 +178,32 @@
   {
     "id": "PANCE-1066",
     "domain": "Reproductive",
-    "subcategory": "Shoulder dystocia—initial maneuver",
+    "subcategory": "Placenta previa with significant bleeding—maternal stabilization and delivery",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "During delivery, the fetal head delivers but retracts against the perineum and the shoulders do not deliver with gentle traction. What is the recommended initial maneuver?",
+    "stem": "A patient at 35 weeks with known complete placenta previa develops heavy vaginal bleeding, tachycardia, and hypotension. What is the appropriate management?",
     "options": {
-      "A": "Fundal pressure",
-      "B": "McRoberts maneuver with suprapubic pressure",
-      "C": "Immediate cesarean delivery after head delivery",
-      "D": "Forceful downward traction"
+      "A": "Perform a digital cervical examination to assess dilation",
+      "B": "Resuscitate the mother and proceed to urgent cesarean delivery when stabilized",
+      "C": "Discharge after bleeding slows and arrange routine follow-up",
+      "D": "Induce vaginal delivery with oxytocin"
     },
     "correctAnswer": "B",
-    "rationale": "Call for help and perform McRoberts positioning, often with suprapubic pressure; avoid fundal pressure.",
+    "rationale": "Significant hemorrhage with complete placenta previa requires maternal resuscitation and prompt cesarean delivery once the patient is stabilized; avoid digital cervical examination.",
     "distractorRationales": {
-      "A": "Fundal pressure worsens impaction and must not be used.",
+      "A": "Digital examination can disrupt the placenta and precipitate catastrophic hemorrhage in placenta previa.",
       "B": "",
-      "C": "After the head has delivered, use intrapartum maneuvers rather than cesarean delivery.",
-      "D": "Forceful traction risks brachial plexus injury and is not the initial maneuver."
+      "C": "Ongoing or hemodynamically significant bleeding is an obstetric emergency and cannot be managed with routine outpatient follow-up.",
+      "D": "Vaginal induction is contraindicated with complete placenta previa because the placenta obstructs the cervical os and bleeding can be severe."
     },
-    "clinicalPearl": "McRoberts positioning is the usual first-line maneuver for shoulder dystocia.",
+    "clinicalPearl": "With placenta previa and significant bleeding, stabilize the mother and deliver by cesarean; never perform a digital cervical examination.",
     "references": [
       {
-        "organization": "Clinical reference",
-        "title": "Shoulder dystocia—initial maneuver",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/10/shoulder-dystocia"
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2018; reaffirmed",
+        "title": "Placenta Accreta Spectrum and Placenta Previa guidance",
+        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/11/placenta-accreta-spectrum"
       }
     ],
     "pediatric": false,
@@ -352,31 +354,32 @@
   {
     "id": "PANCE-1071",
     "domain": "Neurologic",
-    "subcategory": "Optic neuritis—typical demyelinating presentation",
+    "subcategory": "Neuromyelitis optica spectrum disorder—AQP4-IgG and longitudinal myelitis",
     "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 29-year-old has painful monocular visual loss, impaired color vision, and a relative afferent pupillary defect. Funduscopic examination is initially normal. Which diagnosis is most likely?",
+    "stem": "A 34-year-old has recurrent severe bilateral optic neuritis and a longitudinally extensive transverse myelitis lesion spanning five vertebral segments. Which diagnosis is most likely?",
     "options": {
-      "A": "Central retinal artery occlusion",
-      "B": "Acute angle-closure glaucoma",
-      "C": "Typical demyelinating optic neuritis",
-      "D": "Retinal detachment"
+      "A": "Typical multiple sclerosis",
+      "B": "Myasthenia gravis",
+      "C": "Neuromyelitis optica spectrum disorder",
+      "D": "Amyotrophic lateral sclerosis"
     },
     "correctAnswer": "C",
-    "rationale": "Typical demyelinating optic neuritis causes subacute painful monocular visual loss, dyschromatopsia, and an afferent pupillary defect; the disc may initially appear normal.",
+    "rationale": "Severe optic neuritis with longitudinally extensive transverse myelitis strongly suggests NMOSD, particularly when serum aquaporin-4 IgG is positive.",
     "distractorRationales": {
-      "A": "Central retinal artery occlusion is typically sudden and painless with retinal whitening.",
-      "B": "Acute angle-closure glaucoma usually causes severe ocular pain, red eye, and elevated pressure.",
+      "A": "Typical MS more often causes shorter spinal cord lesions and unilateral optic neuritis; longitudinally extensive myelitis is a red flag for NMOSD.",
+      "B": "Myasthenia gravis causes fatigable weakness and ocular/bulbar symptoms but does not cause optic nerve inflammation or spinal cord lesions.",
       "C": "",
-      "D": "Retinal detachment commonly causes flashes, floaters, and a curtain-like field defect."
+      "D": "ALS causes progressive motor neuron dysfunction without sensory, optic nerve, or inflammatory spinal cord lesions."
     },
-    "clinicalPearl": "A normal-appearing optic disc does not exclude retrobulbar optic neuritis.",
+    "clinicalPearl": "Bilateral severe optic neuritis plus longitudinally extensive myelitis should prompt AQP4-IgG testing for NMOSD.",
     "references": [
       {
-        "organization": "Clinical reference",
-        "title": "Optic neuritis—typical demyelinating presentation",
-        "url": "https://www.ninds.nih.gov/health-information/disorders/optic-neuritis"
+        "organization": "Neuromyelitis Optica Study Group",
+        "publicationDate": "2023",
+        "title": "NEMOS Recommendations for Diagnosis and Differential Diagnosis of NMOSD",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10267280/"
       }
     ],
     "pediatric": false,
@@ -387,31 +390,32 @@
   {
     "id": "PANCE-1072",
     "domain": "Neurologic",
-    "subcategory": "Myasthenia gravis—impending crisis",
+    "subcategory": "Lambert-Eaton myasthenic syndrome—symptomatic pharmacotherapy",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient with myasthenia gravis develops worsening dysphagia, weak cough, and declining forced vital capacity. Which action is the priority?",
+    "stem": "A patient with small-cell lung cancer has proximal leg weakness, dry mouth, reduced reflexes that improve after brief exercise, and a presynaptic neuromuscular-junction disorder on testing. Which medication improves neuromuscular transmission?",
     "options": {
-      "A": "Increase outpatient pyridostigmine and discharge",
-      "B": "Monitored/ICU care, serial respiratory assessment, and airway readiness",
-      "C": "Administer sedatives for anxiety",
-      "D": "Discharge with close outpatient follow-up"
+      "A": "Pyridostigmine as sole preferred therapy",
+      "B": "Amifampridine",
+      "C": "High-dose corticosteroids as immediate symptomatic therapy",
+      "D": "Dantrolene"
     },
     "correctAnswer": "B",
-    "rationale": "Admit to monitored or intensive care, assess respiratory mechanics serially, prepare for airway support, and treat crisis with IVIG or plasma exchange.",
+    "rationale": "Amifampridine blocks presynaptic voltage-gated potassium channels, prolonging depolarization and increasing acetylcholine release; it is an established symptomatic treatment for LEMS.",
     "distractorRationales": {
-      "A": "Outpatient dose adjustment is unsafe when respiratory failure is evolving.",
+      "A": "Pyridostigmine may provide limited adjunctive benefit but is generally less effective than amifampridine for symptomatic LEMS.",
       "B": "",
-      "C": "Sedatives can worsen respiratory compromise.",
-      "D": "Discharge risks sudden respiratory decompensation."
+      "C": "Glucocorticoids are not immediate symptomatic therapy for LEMS and do not replace amifampridine; immunotherapy may be considered in selected cases.",
+      "D": "Dantrolene treats malignant hyperthermia and selected muscle hypermetabolic syndromes, not presynaptic acetylcholine-release failure."
     },
-    "clinicalPearl": "Bulbar weakness and declining respiratory mechanics signal impending myasthenic crisis.",
+    "clinicalPearl": "Amifampridine improves neuromuscular transmission in LEMS; also evaluate for an associated malignancy, especially small-cell lung cancer.",
     "references": [
       {
-        "organization": "Clinical reference",
-        "title": "Myasthenia gravis—impending crisis",
-        "url": "https://myasthenia.org/What-is-MG/MG-Emergencies"
+        "organization": "U.S. Food and Drug Administration",
+        "publicationDate": "2024",
+        "title": "Firdapse (amifampridine) Prescribing Information",
+        "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/208078s010lbl.pdf"
       }
     ],
     "pediatric": false,
