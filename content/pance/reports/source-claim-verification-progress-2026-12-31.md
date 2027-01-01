@@ -808,3 +808,12 @@ These counts do not establish that every dated source is current. All undated an
 - Existing repeated coverage in substance use, endocrine neoplasia, PA scope/professional responsibilities, and nephrolithiasis is retained; those are not duplicate-removal targets merely because subjects recur.
 - The current question index lacks stable taxonomy IDs. Full coverage counts remain unverified until explicit primary/secondary topic IDs are mapped to questions and official illustrative headings.
 - Detailed report: `content/pance/reports/topic-coverage-audit-2027-01-01.md`.
+
+
+## Batch 060 topic-gap extension — 2027-01-01
+
+- Added 20 new PANCE questions (PANCE-1201–PANCE-1220), extending the bank to 1,220; the minimum target is not a cap.
+- Explicitly tagged each new item to one of the original 89 expanded study-topic clusters. The inventory's associatedQuestionIds are updated for these 20 new IDs; the earlier 1,200 questions still require primary/secondary topic mapping.
+- New items address open-globe injury, traumatic hyphema, chemical ocular injury, esophageal button battery, adult neck masses, infectious diarrhea/rehydration, Giardia, malaria, congenital CMV, congenital toxoplasmosis, transfusion reactions, thrombosed dialysis access, and Mobitz II AV block.
+- Batch QA: 20/20 structural checks; A5/B5/C5/D5. Nineteen questions marked evidence_based_verified; PANCE-1217 remains complete_draft pending additional source-currentness/access-pathway verification. No independent clinician review is claimed.
+- Evidence report: `content/pance/reports/batch-060-evidence-audit-2027-01-01.md`.
