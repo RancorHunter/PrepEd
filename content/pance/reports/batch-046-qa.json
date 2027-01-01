@@ -21,9 +21,43 @@
   "pediatricCount": 1,
   "surgicalCount": 2,
   "structuralValidation": "passed",
-  "sourceCurrency": "not verified; deferred full-bank source audit",
+  "sourceCurrency": "targeted source-currentness and claim-level verification completed for all 20 questions",
   "independentClinicalReview": "not performed",
   "notes": [
     "Selected from remaining gap-candidate topics, emphasizing GI complications, endocrine disease, renal/GU malignancy, neurologic emergencies, muscular dystrophy, and infectious diseases."
+  ],
+  "authoringStatus": "audited",
+  "sourceCurrentnessAndClaimVerification": {
+    "completed": true,
+    "questionsAudited": 20,
+    "olderSourcesDisclosed": [
+      "2017 WSES SBO guideline",
+      "2020 WSES perforated ulcer guideline",
+      "2008 Endocrine Society Cushing screening guideline",
+      "2015 ATA medullary thyroid carcinoma guideline",
+      "2021 KDIGO glomerular disease guideline",
+      "2019 AUA testicular cancer guideline",
+      "2020 AUA hematuria curriculum",
+      "2016 IDSA candidiasis guideline"
+    ],
+    "undatedSourcesDisclosed": [
+      "ACR renal mass criteria page",
+      "GeneReviews DMD chapter"
+    ],
+    "missingPublicationDatesNotTreatedAsOutdated": true
+  },
+  "semanticDuplicateAudit": "targeted within-batch review completed; no obvious duplicates identified",
+  "corrections": [
+    "0924 replaced older albumin challenge wording with 2024 ADQI/ICA HRS-AKI criteria; no routine 48-hour albumin requirement",
+    "0925 updated to ACG 2023 lower-GI bleeding guidance",
+    "0927 added ATA MEN2/pheochromocytoma exclusion before thyroidectomy",
+    "0928 added 2024 hyperglycemic-crisis consensus and clarified fluid/potassium/insulin sequence",
+    "0929 added 2022 International Workshop hypoparathyroidism guidance",
+    "0931 added AUA testicular cancer guideline",
+    "0932 replaced microhematuria-only citation with AUA hematuria curriculum for visible hematuria workup",
+    "0934 clarified dexamethasone 16 mg and MRI within 24 hours",
+    "0936/0937 updated CDC tick-borne/histoplasmosis guidance to 2026",
+    "0938 verified IDSA candidemia management",
+    "0939 verified current CDC PEP schedule"
   ]
 }
