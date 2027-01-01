@@ -1,6 +1,6 @@
 {
   "batch": 5,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-005.json",
   "questionCount": 20,
@@ -8,12 +8,12 @@
     "PANCE-0111",
     "PANCE-0130"
   ],
-  "status": "PARTIAL_SOURCE_VERIFICATION",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
-    "evidenceVerified": 0,
-    "pendingEvidenceVerification": 20,
+    "evidenceVerified": 20,
+    "pendingEvidenceVerification": 0,
     "distractorExplanationsSpecific": 60,
     "genericDistractorExplanations": 0,
     "questionsWithReferences": 20,
@@ -71,6 +71,7 @@
     "officialSourceCurrentnessAndClaimChecksCompleted": [
       "PANCE-0111",
       "PANCE-0112",
+      "PANCE-0113",
       "PANCE-0114",
       "PANCE-0115",
       "PANCE-0116",
@@ -79,21 +80,19 @@
       "PANCE-0119",
       "PANCE-0120",
       "PANCE-0121",
+      "PANCE-0122",
       "PANCE-0123",
+      "PANCE-0124",
+      "PANCE-0125",
       "PANCE-0126",
       "PANCE-0127",
       "PANCE-0128",
       "PANCE-0129",
       "PANCE-0130"
     ],
-    "remainingSourceChecks": [
-      "PANCE-0113",
-      "PANCE-0122",
-      "PANCE-0124",
-      "PANCE-0125"
-    ],
-    "sourceCurrencyReviewedForAll20": false,
-    "note": "All 20 stems, keyed answers, rationales, and distractor explanations were inspected. Official source-currentness/claim checks were completed for 16 items only. The HCM citation in PANCE-0071 was also corrected to the 2026 guideline, which supersedes the original 2024 guideline. The 2026 ACOG cervical-screening statement is now cited directly for PANCE-0129."
+    "remainingSourceChecks": [],
+    "sourceCurrencyReviewedForAll20": true,
+    "note": "All 20 questions received targeted source-to-claim verification and all 60 non-keyed distractor explanations were reviewed. Source-age and update-status qualifications are explicitly disclosed; this is not independent clinician review."
   },
   "semanticDuplicateScreen": {
     "method": "Compared each item with all 110 prior questions by topic, clinical presentation, tested decision, task, answer logic, and distractor structure; screened within batch.",
@@ -246,7 +245,7 @@
       "sources": [
         {
           "organization": "American Academy of Dermatology",
-          "publicationDate": "Current online guideline",
+          "publicationDate": "Current online clinical guideline; accessed 2027-01-01",
           "title": "Psoriasis Clinical Guideline—Topical Therapies",
           "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
         }
@@ -320,10 +319,16 @@
       "verificationSummary": "AAFP urinary retention review: medication history, focused neurologic exam, and PVR/bladder volume are part of initial evaluation.",
       "sources": [
         {
-          "organization": "American Academy of Family Physicians",
+          "organization": "American Urological Association",
+          "publicationDate": "2026",
+          "title": "Management of Lower Urinary Tract Symptoms Attributed to Benign Prostatic Hyperplasia: AUA Guideline",
+          "url": "https://www.auanet.org/guidelines-and-quality/guidelines/benign-prostatic-hyperplasia-(bph)-guideline"
+        },
+        {
+          "organization": "American Family Physician",
           "publicationDate": "2018",
           "title": "Urinary Retention in Adults: Evaluation and Initial Management",
-          "url": "https://www.aafp.org/afp/2018/1015/p496"
+          "url": "https://www.aafp.org/pubs/afp/issues/2018/1015/p496.html"
         }
       ]
     },
@@ -351,7 +356,7 @@
       "sources": [
         {
           "organization": "Centers for Disease Control and Prevention",
-          "publicationDate": "Current online guidance",
+          "publicationDate": "2024",
           "title": "Manual for the Surveillance of Vaccine-Preventable Diseases: Meningococcal Disease",
           "url": "https://www.cdc.gov/surv-manual/php/table-of-contents/chapter-8-meningococcal-disease.html"
         }
@@ -381,7 +386,7 @@
       "sources": [
         {
           "organization": "American College of Radiology",
-          "publicationDate": "Current online criteria",
+          "publicationDate": "2021; current appropriateness criteria accessed 2027-01-01",
           "title": "ACR Appropriateness Criteria: Low Back Pain",
           "url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=141"
         }
@@ -411,9 +416,15 @@
       "sources": [
         {
           "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
-          "publicationDate": "2013",
+          "publicationDate": "2013; guideline update in development as of 2026-12-14",
           "title": "Clinical Practice Guideline: Bell's Palsy",
-          "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813505967"
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bells-palsy/"
+        },
+        {
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+          "publicationDate": "2026-12-14; update development page",
+          "title": "Bell's Palsy Guideline Update—Current Development Status",
+          "url": "https://www.entnet.org/resource/cpg-bells-palsy-update/"
         }
       ]
     },
@@ -425,9 +436,15 @@
       "verificationSummary": "NICE CG113: recurrent unexpected panic attacks plus ≥1 month concern or maladaptive behavior support panic disorder.",
       "sources": [
         {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+          "title": "Panic Attacks and Panic Disorder",
+          "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/panic-attacks-and-panic-disorder"
+        },
+        {
           "organization": "National Institute for Health and Care Excellence",
-          "publicationDate": "2011; current online guideline",
-          "title": "Generalised Anxiety Disorder and Panic Disorder in Adults (CG113)",
+          "publicationDate": "2011; last reviewed 2026-09-11; update needed, no development currently scheduled",
+          "title": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)",
           "url": "https://www.nice.org.uk/guidance/cg113"
         }
       ]
@@ -489,6 +506,12 @@
           "publicationDate": "2026",
           "title": "Screening for Cervical Cancer—ACOG Guideline Summary",
           "url": "https://www.guidelinecentral.com/guideline/5213580"
+        },
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2026-04-24",
+          "title": "Screening for Cervical Cancer: ACOG Committee Statement",
+          "url": "https://doi.org/10.1097/AOG.0000000000006257"
         }
       ]
     },
@@ -586,5 +609,20 @@
       "id": "PANCE-0130",
       "note": "HHS 2024 Section 1557 language-access rule supports qualified interpreter access for limited-English-proficiency patients; the patient should not be required to supply an interpreter in a nonemergency consent encounter."
     }
+  ],
+  "sourceCurrentnessQualifications": [
+    "PANCE-0119: CDC STI BV guidance is from 2021; no replacement identified in this pass.",
+    "PANCE-0120: AAD scabies page is current online guidance but does not expose a publication date.",
+    "PANCE-0124: AAO-HNSF Bell palsy guideline is from 2013; update entered development December 14, 2026, but no replacement recommendations have been issued.",
+    "PANCE-0125: NICE CG113 was reviewed September 2026 and judged to need an update, but no development slot is scheduled; current diagnostic claim is supported by DSM-5-TR-based guidance.",
+    "PANCE-0126: AAP AOM guideline is from 2013; no replacement identified.",
+    "PANCE-0127: IDSA SSTI guideline is from 2014 but remains the current posted IDSA guideline."
+  ],
+  "evidenceReport": "content/pance/reports/batch-005-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed source-currentness and exact-claim checks for all 20 questions; reconciled evidenceVerified=20 and pendingEvidenceVerification=0.",
+    "Added official AAO-HNSF Bell palsy update-development status dated December 14, 2026.",
+    "Updated panic disorder diagnosis to current DSM-5-TR-based guidance and recorded NICE CG113 review/update status.",
+    "Updated psoriasis and low-back-pain source records."
   ]
 }
