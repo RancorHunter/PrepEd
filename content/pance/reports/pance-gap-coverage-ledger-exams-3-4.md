@@ -409,3 +409,29 @@ Batch 030 is a 20-question draft batch. Its structural QA register is `content/p
 | Croup with stridor at rest | Written | PANCE-0898 |
 | Mild-to-moderate dehydration | Written | PANCE-0899 |
 | Kawasaki disease—coronary prevention | Written | PANCE-0900 |
+
+
+## Written in Exam 4 Batch 045
+
+| Topic | Status | Saved question |
+|---|---|---|
+| HFrEF—foundational guideline-directed therapy | Written | PANCE-0901 |
+| Brugada syndrome—risk recognition | Written | PANCE-0902 |
+| Bronchiectasis—acute exacerbation | Written | PANCE-0903 |
+| Lung cancer screening—eligibility | Written | PANCE-0904 |
+| Acute esophageal variceal hemorrhage—initial management | Written | PANCE-0905 |
+| Acute liver failure—early management | Written | PANCE-0906 |
+| Insulinoma—diagnostic confirmation | Written | PANCE-0907 |
+| Hereditary hemochromatosis—diagnostic evaluation | Written | PANCE-0908 |
+| Lyme carditis—high-grade AV block | Written | PANCE-0909 |
+| Adult nephrotic syndrome—membranous nephropathy | Written | PANCE-0910 |
+| Septic prepatellar bursitis—diagnostic confirmation | Written | PANCE-0911 |
+| Suspected epithelial ovarian cancer—referral | Written | PANCE-0912 |
+| PTSD—first-line psychotherapy | Written | PANCE-0913 |
+| Infant bronchiolitis—supportive management | Written | PANCE-0914 |
+| Febrile infant 29–60 days—initial evaluation | Written | PANCE-0915 |
+| Neonatal hyperbilirubinemia—phototherapy threshold | Written | PANCE-0916 |
+| Adolescent idiopathic scoliosis—observation threshold | Written | PANCE-0917 |
+| Congenital hypothyroidism—newborn screening follow-up | Written | PANCE-0918 |
+| Acute bacterial keratitis—contact lens wearer | Written | PANCE-0919 |
+| Communication access—qualified medical interpreter | Written | PANCE-0920 |
