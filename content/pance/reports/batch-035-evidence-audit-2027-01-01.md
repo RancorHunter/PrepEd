@@ -14,14 +14,14 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 | ID | Source/currentness and claim result |
 |---|---|
-| 0701 | **SVS AAA surveillance recommendations:** an asymptomatic 4.2-cm infrarenal AAA in a man is monitored with ultrasound at 12-month intervals; repair is not indicated solely at this size absent symptoms, rapid growth, or other high-risk factors. |
+| 0701 | **SVS recommendations and ESVS 2024 AAA guideline:** an asymptomatic 4.2-cm infrarenal AAA in a man is monitored with annual ultrasound; repair is not indicated solely at this size absent symptoms, rapid growth, or other high-risk factors. |
 | 0702 | **NCBI Bookshelf lung abscess review:** aspiration-related lung abscess is commonly polymicrobial with anaerobic oral flora; ampicillin-sulbactam or another appropriate beta-lactam/beta-lactamase inhibitor is reasonable empiric therapy. The online review did not display a specific revision date. |
 | 0703 | **ACG 2021 upper-GI bleeding guideline:** hemodynamic stabilization and blood-product support as indicated precede endoscopy; transfusion thresholds and resuscitation are guided by clinical status and hemoglobin. |
 | 0704 | **MD Anderson 2025 acute hypercalcemia algorithm**, alongside Society for Endocrinology guidance: severe symptomatic hypercalcemia requires prompt isotonic IV hydration with careful monitoring; antiresorptive/calcitonin therapy may be added based on cause, severity, and response. The rationale was strengthened to include monitoring and escalation. |
 | 0705 | **AUA 2026 kidney-stone medical management update:** increase fluid intake to produce ≥2.5 L urine/day, reduce sodium, and maintain normal dietary calcium; severe calcium restriction can increase oxalate absorption. |
 | 0706 | **NINDS transverse myelitis resource:** subacute bilateral motor, sensory, and autonomic dysfunction with an intramedullary spinal cord lesion supports acute transverse myelitis. The online page did not display a publication date. |
 | 0707 | **AAOS/ARCO osteonecrosis guideline (2019):** MRI is the most sensitive imaging modality for early femoral-head osteonecrosis when radiographs are normal and clinical suspicion remains high. |
-| 0708 | **ASH/ISTH/NHF/WFH 2021 VWD guideline:** lifelong mucocutaneous bleeding with normal platelet count and possible mild aPTT prolongation supports VWD; specific VWF antigen/activity and factor VIII testing are required for diagnosis. |
+| 0708 | **ASH/ISTH/NHF/WFH 2021 VWD guideline plus 2025 monitoring report:** lifelong mucocutaneous bleeding with normal platelet count and possible mild aPTT prolongation supports VWD; specific VWF antigen/activity and factor VIII testing are required. The 2025 monitoring report reviewed whether guideline revision was needed. |
 | 0709 | **NCCN 2026 cutaneous SCC guidance** and AAD guideline: invasive SCC on the lip is high risk; definitive excision with complete margin assessment is appropriate, with Mohs/PDEMA preferred for very-high-risk lesions. |
 | 0710 | **APA 2020 schizophrenia practice guideline:** VMAT2 inhibitors such as valbenazine are evidence-based treatment for moderate-to-severe or functionally significant tardive dyskinesia; anticholinergics can worsen it. |
 | 0711 | **AAO uveitis clinical review:** anterior chamber cells/flare and ciliary flush require prompt ophthalmologic evaluation; topical corticosteroids and cycloplegics are used under specialist guidance after infectious keratitis is excluded. The online review did not display a publication date. |
@@ -33,7 +33,7 @@ This is an AI-assisted evidence audit, not independent clinician review.
 | 0717 | **NIH Adult and Adolescent OI guidelines:** in a patient not on ART with CD4 145 cells/mm³ and detectable HIV RNA, TMP-SMX is indicated for primary PCP prophylaxis. Toxoplasma prophylaxis is generally indicated for seropositive patients when CD4 is <100 cells/mm³. The stem now states detectable HIV RNA. |
 | 0718 | **HHS Children's Bureau mandatory-reporting resource:** report promptly when the jurisdiction's reasonable-suspicion statutory threshold is met; proof and caregiver permission are not required. Requirements vary by jurisdiction. |
 | 0719 | **NCBI Bookshelf NNT reference:** absolute risk reduction is 0.05; NNT = 1/0.05 = 20 over one year. |
-| 0720 | **SMFM 2026 red-cell antigen cfDNA statement**, endorsed by ACOG, plus ACOG RhD alloimmunization guidance: unsensitized RhD-negative patients with an RhD-positive or unknown partner should receive routine antenatal RhIg at 26–28 weeks; postpartum RhIg is indicated when the newborn is RhD-positive. |
+| 0720 | **SMFM 2026 red-cell antigen cfDNA statement**, endorsed by ACOG, plus ACOG RhD alloimmunization guidance: unsensitized RhD-negative patients with an RhD-positive or unknown partner should receive routine antenatal RhIg at 26–28 weeks; postpartum RhIg is indicated when the newborn is RhD-positive. Routine cfDNA fetal RhD screening is not recommended when RhIg is readily available. |
 
 ## Corrections and source improvements
 
@@ -60,8 +60,17 @@ This is an AI-assisted evidence audit, not independent clinician review.
 
 - Exactly 20 questions, IDs PANCE-0701–PANCE-0720, unique and sequential.
 - Four answer choices and one valid keyed answer per question.
-- Three individualized non-keyed distractor explanations per question; canonical keyed-answer placeholder retained.
+- Exactly three individualized, nonempty non-keyed distractor explanations per question; keyed-answer placeholders removed during final reconciliation.
 - All 20 questions have identifiable HTTPS references.
 - Answer-key distribution remains A5/B5/C5/D5.
 - Structural and targeted source/claim checks completed; semantic duplicate adjudication is tracked separately.
 - No independent clinician review is claimed.
+
+
+## Final reconciliation — 2027-01-01
+
+- **PANCE-0701:** added the 2024 ESVS AAA guideline, which supports annual ultrasound surveillance for men with 40–49 mm aneurysms.
+- **PANCE-0708:** added the 2025 ASH/ISTH/NBDF/WFH monitoring report; it reviewed the 2021 VWD recommendations, which remain the identified diagnostic guideline.
+- **PANCE-0720:** specified an RhD-positive or unknown reproductive partner and no established fetal RhD genotype. The 2026 SMFM statement endorsed by ACOG supports antenatal RhIg at 26–28 weeks and postpartum dosing if the newborn is RhD-positive; routine cfDNA fetal RhD screening is not recommended when RhIg is readily available.
+- Removed keyed-answer placeholders from all distractor maps; each question now has exactly three nonempty explanations mapped only to incorrect options. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
+- Final validation: 20 unique sequential IDs, four options and valid key per question, three non-keyed distractors, A5/B5/C5/D5, and rationale/pearl/HTTPS references present for all 20.
