@@ -32,6 +32,8 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Batch status
 
+- **Batch 044:** 20/20 draft questions, IDs `PANCE-0881`–`PANCE-0900`; structural checks passed. Source currentness and semantic duplicate audit deferred; not independently clinician-reviewed.
+
 - **Batch 043:** 20/20 draft questions, IDs `PANCE-0861`–`PANCE-0880`; structural checks passed. Source currentness and semantic duplicate audit deferred; not independently clinician-reviewed.
 
 - **Batch 001:** 50/50 evidence-verified, IDs `PANCE-0001`–`PANCE-0050`.
