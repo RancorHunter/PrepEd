@@ -14,10 +14,10 @@ All 20 items received targeted keyed-answer, rationale, distractor, clinical-pea
 | PANCE-1064 | ACR supports glucocorticoids as a first-line flare treatment option when NSAIDs/colchicine are unsuitable; advanced CKD and peptic ulcer disease make NSAIDs undesirable. Continue established urate-lowering therapy during a flare. [Source: 2020 ACR Guideline for the Management of Gout; 2020] |
 | PANCE-1065 | The 2025 review states that digital cervical examination should be avoided when placenta previa is present or placental location is unknown; sterile speculum examination and transvaginal ultrasound are safe. Maternal stabilization and fetal assessment are appropriate. [Source: Late Pregnancy Bleeding; 2025; corrected 2026-03-06] |
 | PANCE-1066 | Significant bleeding with complete placenta previa requires maternal resuscitation and cesarean delivery; do not perform a digital cervical examination. The question's stabilization-then-urgent-cesarean pathway is appropriate. [Source: Late Pregnancy Bleeding; Placenta Previa/Placenta Accreta Spectrum Guidance; AAFP 2025; ACOG placenta previa guidance 2018] |
-| PANCE-1067 | The revised Porto criteria recommend upper endoscopy and ileocolonoscopy with biopsies, plus small-bowel imaging in most suspected pediatric IBD cases (which may be deferred in typical UC after endoscopy/histology). Growth failure and delayed puberty are important pediatric presentations. Source age disclosed; no newer diagnostic criteria identified in this pass. [Source: ESPGHAN Revised Porto Criteria for the Diagnosis of Inflammatory Bowel Disease in Children and Adolescents; 2014; Revised Porto Criteria] |
+| PANCE-1067 | 2014 ESPGHAN Revised Porto Criteria remain the latest formal diagnostic criteria identified; current WGO guidance continues to reference the endoscopic and small-bowel imaging pathway.
 | PANCE-1068 | In North American practice, positive tTG-IgA with normal total IgA is generally followed by upper endoscopy and duodenal biopsies while the child continues gluten, unless a validated no-biopsy pathway is specifically met. The stem does not provide a high titer/second-sample EMA criterion. [Source: Diagnosis of Celiac Disease; Current online resource; accessed 2027-01-01] |
 | PANCE-1069 | An unstable SCFE with inability to bear weight requires non-weight-bearing and urgent orthopedic stabilization. Avoid forceful reduction in the emergency department. [Source: Slipped Capital Femoral Epiphysis (SCFE); Current OrthoInfo resource; accessed 2027-01-01] |
-| PANCE-1070 | For a medically stable patient with suspected PJI, obtain synovial fluid aspiration for cell count/culture and blood cultures when indicated before antibiotics to improve organism recovery; involve orthopedics promptly. The IDSA guideline is older; the 2021 EBJIS definition supplements diagnostic framework. [Source: Diagnosis and Management of Prosthetic Joint Infection; EBJIS Definition of Periprosthetic Joint Infection; IDSA 2013 guideline; EBJIS 2021 definition/practical guide] |
+| PANCE-1070 | Removed the archived IDSA 2013 PJI citation; replaced it with AAOS 2021 and EBJIS 2021 guidance supporting prompt aspiration/culture before antibiotics in stable patients.
 | PANCE-1071 | Severe bilateral/recurrent optic neuritis with longitudinally extensive transverse myelitis is strongly suggestive of NMOSD; AQP4-IgG testing is central to diagnosis and differential evaluation. [Source: NEMOS Recommendations for Diagnosis and Differential Diagnosis of NMOSD; 2023] |
 | PANCE-1072 | Amifampridine is FDA-approved for symptomatic treatment of LEMS; it blocks presynaptic voltage-gated potassium channels, increasing acetylcholine release. [Source: Firdapse (Amifampridine) Prescribing Information; 2024] |
 | PANCE-1073 | CDC/NIOSH supports serial peak expiratory flow measurements several times daily during work and away from work over multiple weeks to establish objective work-related airflow variation. [Source: Diagnosing Work-related Asthma; Current clinical resource; page updated 2026, accessed 2027-01-01] |
@@ -27,7 +27,7 @@ All 20 items received targeted keyed-answer, rationale, distractor, clinical-pea
 | PANCE-1077 | AHA identifies acute CRAO as an ischemic stroke and medical emergency requiring rapid triage to emergency/stroke care and urgent vascular risk evaluation. The pale retina and cherry-red spot support CRAO. [Source: Management of Central Retinal Artery Occlusion: A Scientific Statement From the AHA; 2021] |
 | PANCE-1078 | New flashes, numerous floaters and a curtain-like field defect are retinal detachment warning symptoms requiring immediate same-day ophthalmologic assessment. [Source: Retinal Detachment; Current online patient/clinical resource; accessed 2027-01-01] |
 | PANCE-1079 | IDSA recommends atovaquone plus azithromycin (preferred) or clindamycin plus quinine. In selected severe disease, exchange transfusion may be considered for parasitemia >10% or severe hemolytic anemia/pulmonary, renal or hepatic compromise. Corrected distractor rationale mapping. [Source: IDSA 2020 Guideline on Diagnosis and Management of Babesiosis; 2020] |
-| PANCE-1080 | Capacity assessment addresses understanding, appreciation, reasoning and communicating a choice; first identify communication barriers and reversible causes such as infection, hypoxia, medication effects and delirium. The source is older but the core framework remains standard; age disclosed. [Source: Evaluating Medical Decision-Making Capacity in Practice; 2018] |
+| PANCE-1080 | Added a 2024 peer-reviewed review supporting the four-ability capacity framework; retained AAFP 2018 as an older practical clinical reference.
 
 ## Corrections
 
@@ -54,3 +54,12 @@ All 20 items received targeted keyed-answer, rationale, distractor, clinical-pea
 - Pediatric overlay: 3; surgical overlay: 5.
 - No independent clinician review is claimed.
 - Full-bank source-by-source adjudication remains in progress.
+
+
+## Final source-currentness reconciliation
+
+- **PANCE-1067:** 2014 ESPGHAN Revised Porto Criteria remain the latest formal diagnostic criteria identified; current WGO guidance continues to reference the endoscopic and small-bowel imaging pathway.
+- **PANCE-1070:** Removed the archived IDSA 2013 PJI citation; replaced it with AAOS 2021 and EBJIS 2021 guidance supporting prompt aspiration/culture before antibiotics in stable patients.
+- **PANCE-1080:** Added a 2024 peer-reviewed review supporting the four-ability capacity framework; retained AAFP 2018 as an older practical clinical reference.
+- Removed empty keyed-answer placeholders throughout the batch; every distractor map now has exactly three nonempty explanations mapped only to incorrect options.
+- All 20 questions have recorded targeted claim-level checks. Older-source qualifications remain explicit; no independent clinician review is claimed.
