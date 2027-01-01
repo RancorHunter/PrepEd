@@ -7,10 +7,10 @@
   "questionCount": 20,
   "evidenceVerified": 20,
   "answerKeyDistribution": {
-    "A": 6,
+    "A": 5,
     "B": 5,
-    "C": 3,
-    "D": 6
+    "C": 5,
+    "D": 5
   },
   "pediatricCount": 5,
   "surgicalCount": 2,
@@ -34,13 +34,13 @@
     "Occupational HIV exposure now cites the 2025 U.S. Public Health Service guideline, not the 2025 nonoccupational PEP recommendation.",
     "PANCE-0378 rationale now states reassessment generally at 4–6 weeks rather than presenting 6–8 weeks as a strict universal interval."
   ],
-  "optionKeyAlignment": "All answer texts and distractor explanations were rechecked against the final option lettering. PANCE-0362's erroneous correct-answer distractor was removed; PANCE-0365's A distractor label was corrected.",
+  "optionKeyAlignment": true,
   "distractorRationalesStatus": "individualized_clinical_explanations",
   "answerDistribution": {
-    "A": 6,
+    "A": 5,
     "B": 5,
-    "C": 3,
-    "D": 6
+    "C": 5,
+    "D": 5
   },
   "overlays": {
     "pediatric": 5,
@@ -64,7 +64,21 @@
       "PANCE-0373 updated to 2025 occupational HIV PEP guidance",
       "PANCE-0380 CDC catch-up schedule clarified as July 2025 current posted version"
     ],
-    "semanticDuplicateAudit": "Four repeated tested decisions were replaced on 2027-01-01; see semanticDuplicateReplacements and currentnessAndClaimChecks.findings."
+    "semanticDuplicateAudit": "Four repeated tested decisions were replaced on 2027-01-01; see semanticDuplicateReplacements and currentnessAndClaimChecks.findings.",
+    "answerPositionRebalance": {
+      "date": "2027-01-01",
+      "questions": [
+        "PANCE-0364",
+        "PANCE-0369"
+      ],
+      "postChangeCounts": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      "method": "Swapped option labels and remapped correctAnswer/distractorRationales together; no clinical content changed."
+    }
   },
   "semanticDuplicateReplacements": [
     "PANCE-0362",
@@ -167,12 +181,12 @@
       "PANCE-0361": "AAP 2014 bronchiolitis CPG remains the principal AAP guidance located for the tested history elements: feeding/hydration, apnea, work of breathing, trajectory, and prematurity/cardiopulmonary risk. It is an older guideline; no replacement final AAP bronchiolitis CPG was located. The question asks for assessment, not an outdated medication recommendation.",
       "PANCE-0362": "The 2016 review supports the clinical pattern of thyrotoxic periodic paralysis. Corrected QA defect: an empty rationale had been attached to the keyed answer B; removed it. The remaining A/C/D explanations match the three incorrect options.",
       "PANCE-0363": "The 2025 AHA Adult Advanced Life Support guideline recommends vagal maneuvers and adenosine for acute treatment of stable regular narrow-complex tachycardia. After unsuccessful vagal maneuvers, rapid IV adenosine is appropriate; synchronized cardioversion is indicated for instability or when pharmacologic therapy is ineffective or contraindicated.",
-      "PANCE-0364": "ACR 2022 suspected appendicitis in children supports MRI or CT as appropriate next imaging after nondiagnostic ultrasound, with clinical reassessment and surgical consultation for persistent focal findings. A nonvisualized appendix does not itself exclude appendicitis.",
+      "PANCE-0364": "ACR 2022 suspected appendicitis in children supports MRI or CT as appropriate next imaging after nondiagnostic ultrasound, with clinical reassessment and surgical consultation for persistent focal findings. The option labels and distractor mapping were rebalanced without changing the clinical answer.",
       "PANCE-0365": "The 2026 AHA/ASA acute ischemic stroke guideline endorses either alteplase or tenecteplase in the 4.5-hour window and rapid IV thrombolysis for eligible patients with disabling deficits without advanced-imaging selection. Corrected distractor A's option-label mismatch.",
       "PANCE-0366": "AGA 2020 guideline recommends bidirectional endoscopy for asymptomatic men with confirmed iron-deficiency anemia. Ferritin 8 ng/mL confirms depleted iron stores; iron replacement does not replace investigation for GI blood loss.",
       "PANCE-0367": "The AAO-HNSF 2017 cerumen-impaction guideline remains the current published guideline located. A history of tympanic membrane perforation or ear surgery should prompt avoidance of irrigation; manual removal under direct visualization is preferred when a nonintact membrane is suspected.",
       "PANCE-0368": "CDC clinical overview supports early systemic antiviral treatment, ideally within 72 hours, particularly in older adults; new lesions still appearing support treatment after that window as well.",
-      "PANCE-0369": "Replaced the retired 2011/2016 AAP UTI guideline citation with the new 2026 AAP CPG for ages 8 days–5 years. For children 2 months–5 years, the guideline specifies catheter culture (or clean catch when feasible in toilet-trained children), with a 10,000 CFU/mL threshold plus pyuria. Corrected answer wording to catheterized specimen only; SPA is not the age-specific culture method in the new guideline.",
+      "PANCE-0369": "Replaced the retired 2011/2016 AAP UTI guideline citation with the new 2026 AAP CPG for ages 8 days–5 years. For children 2 months–5 years, the guideline specifies catheter culture (or clean catch when feasible in toilet-trained children), with a 10,000 CFU/mL threshold plus pyuria. Corrected answer wording to catheterized specimen only; SPA is not the age-specific culture method in the new guideline. Option labels and distractor mapping were rebalanced without changing the clinical answer.",
       "PANCE-0370": "CDC guidance specifies Pfizer RSVpreF (Abrysvo) only, at 32 0/7–36 6/7 weeks, seasonally September–January in most of the continental US. Either maternal vaccination or infant monoclonal antibody is recommended for most infants; most do not need both.",
       "PANCE-0371": "The USPSTF 2021 final colorectal screening recommendation and 2026 American Cancer Society guideline update support colonoscopy after a positive stool-based screening result; repeating FIT is not an appropriate substitute. The item now tests follow-up of an abnormal result rather than screening initiation age.",
       "PANCE-0372": "Replaced the superseded 2015 PMR recommendation with the 2025 EULAR update published July 21, 2026. New-onset PMR initial prednisone-equivalent dose is 15–25 mg/day; changed the keyed option from 12.5–25 mg to 15–25 mg.",
