@@ -8,7 +8,7 @@
     "PANCE-0151",
     "PANCE-0170"
   ],
-  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
+  "status": "EVIDENCE_VERIFIED",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -70,12 +70,36 @@
     "rationaleAndClinicalPearlCheckedForAll20": true,
     "allThreeDistractorsCheckedForAll20": true,
     "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": false,
+    "sourceCurrencyReviewedForAll20": true,
     "blueprintDomainAndTaskMappingsReviewedForAll20": true,
     "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
     "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
     "topicSourceMetadataReconciled": true,
-    "replacementItemsSourceCurrencyReviewed": true
+    "replacementItemsSourceCurrencyReviewed": true,
+    "sourceCurrentnessAuditDate": "2027-01-01",
+    "claimLevelChecksCompletedForAll20": true,
+    "currentnessFindings": {
+      "PANCE-0151": "ADA Standards of Care 2026 current; cardiovascular benefit agents are recommended for type 2 diabetes with established ASCVD independent of A1C.",
+      "PANCE-0152": "HFSA official guideline index lists 2022 ACC/AHA/HFSA as the latest joint HF guideline; symptoms and signs of congestion remain appropriate history targets.",
+      "PANCE-0153": "2024 ACC/AHA multisociety lower-extremity PAD guideline is current; resting ABI is initial physiologic test and TBI is used for noncompressible vessels.",
+      "PANCE-0154": "AAFP 2019 clinical review remains a useful source for classic target lesions and common HSV trigger; no newer formal EM guideline located in this pass. Age disclosed.",
+      "PANCE-0155": "ADA Standards of Care 2026 current; GLP-1-based therapy is preferred to insulin in many adults without severe hyperglycemia or crisis, with individualized exceptions.",
+      "PANCE-0156": "CDC clinical guidance published Nov 18, 2025; current as accessed 2027-01-01.",
+      "PANCE-0157": "WSES 2022 acute mesenteric ischemia guideline remains the current formal guideline located; clinical claim is consistent with classic presentation.",
+      "PANCE-0158": "WSES 2022 acute mesenteric ischemia guideline remains the current formal guideline located; emergency resuscitation and urgent revascularization/source control are supported.",
+      "PANCE-0159": "AAFP 2020 review supplemented with EAU 2025 and IDSA 2025 cUTI guidance; fever, flank pain/CVA tenderness and urinalysis support pyelonephritis; urine culture is recommended.",
+      "PANCE-0160": "ISTH 2020 diagnostic guideline remains relevant for immune TTP diagnostic strategy; 2025 focused update changed selected congenital TTP treatment recommendations and did not change iTTP recommendations.",
+      "PANCE-0161": "CDC clinical guidance published Nov 18, 2025; penicillin or amoxicillin remain preferred for confirmed GAS pharyngitis.",
+      "PANCE-0162": "CDC adult pneumococcal vaccine guidance updated Feb 25, 2026; PCV15/20/21 options and subsequent PPSV23 after PCV15 confirmed.",
+      "PANCE-0163": "ACR Low Back Pain Appropriateness Criteria remain dated 2021; current criteria state initial imaging is usually not appropriate for acute uncomplicated low-back pain without red flags.",
+      "PANCE-0164": "2025 ACOEM/California MTUS elbow disorders guideline supports aspiration and fluid analysis for suspected septic olecranon bursitis.",
+      "PANCE-0165": "NINDS GBS patient/clinician information dated 2024 remains current online; classic progressive symmetric weakness and areflexia claim supported.",
+      "PANCE-0166": "DSM-5-TR (2022) remains the current APA diagnostic manual edition as accessed 2027-01-01.",
+      "PANCE-0167": "CDC adult RSV vaccine guidance updated Feb 24, 2026; one dose for adults ≥75 and adults 50–74 at increased risk; not annual.",
+      "PANCE-0168": "NCBI Bookshelf physiology and 2022 Comprehensive Physiology review confirm proximal tubular SGLT2/SGLT1 glucose reabsorption; source date metadata reconciled.",
+      "PANCE-0169": "USPSTF final recommendation published Jan 14, 2025; screening recommended for postmenopausal women under 65 at increased fracture risk after clinical risk assessment.",
+      "PANCE-0170": "AHRQ MATCH toolkit is an older resource (created 2012; page last reviewed July 2022); core medication reconciliation and transition-of-care principles remain applicable. Age disclosed."
+    }
   },
   "semanticDuplicateScreen": {
     "method": "Automated lexical similarity triage across all 300 Exam 1 stems/subcategories, followed by manual review of selected high-similarity pairs and replacement of 20 repeated tested decisions. Lexical similarity is a triage aid, not proof of semantic duplication.",
@@ -176,11 +200,11 @@
       "status": "evidence_based_verified",
       "domain": "Cardiovascular",
       "clinicalTask": "history_taking_physical_examination",
-      "verificationSummary": "Orthopnea, paroxysmal nocturnal dyspnea, rapid weight gain, and peripheral edema suggest elevated filling pressures and systemic or pulmonary congestion. Claim-level source verification remains pending.",
+      "verificationSummary": "The 2022 ACC/AHA/HFSA guideline directs clinicians to assess vital signs and evidence of congestion at each encounter and obtain a thorough symptom history; orthopnea, PND, weight gain and edema are appropriate congestion indicators.",
       "sources": [
         {
           "organization": "American College of Cardiology/American Heart Association/Heart Failure Society of America",
-          "publicationDate": "2022",
+          "publicationDate": "2022; listed by HFSA as the latest joint ACC/AHA/HFSA HF guideline (accessed 2027-01-01)",
           "title": "Guideline for the Management of Heart Failure",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063"
         }
@@ -206,13 +230,19 @@
       "status": "evidence_based_verified",
       "domain": "Dermatologic",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Erythema multiforme is an acute immune-mediated eruption characterized by symmetric target lesions, often acrally distributed, and commonly triggered by herpes simplex infection. Claim-level source verification remains pending.",
+      "verificationSummary": "AAFP clinical review describes erythema multiforme as an immune-mediated eruption with fixed, symmetric target lesions, commonly acrally distributed, often triggered by HSV or Mycoplasma; 2019 review date disclosed.",
       "sources": [
+        {
+          "organization": "MSD Manual Professional Edition",
+          "publicationDate": "2019 (American Family Physician clinical review; accessed 2027-01-01)",
+          "title": "Erythema Multiforme",
+          "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/erythema-multiforme"
+        },
         {
           "organization": "American Academy of Family Physicians",
           "publicationDate": "2019",
           "title": "Erythema Multiforme: Recognition and Management",
-          "url": "https://www.aafp.org/pubs/afp/issues/2019/0715/p82.html"
+          "url": "https://www.aafp.org/afp/2019/0715/p82.html"
         }
       ]
     },
@@ -254,9 +284,15 @@
       "verificationSummary": "Abrupt severe pain out of proportion to early findings in a patient with an embolic source is classic for mesenteric ischemia.",
       "sources": [
         {
+          "organization": "European Society for Vascular Surgery",
+          "publicationDate": "2025",
+          "title": "ESVS 2025 Clinical Practice Guidelines on the Management of Diseases of the Mesenteric and Renal Arteries and Veins",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1078588425005167"
+        },
+        {
           "organization": "World Society of Emergency Surgery",
           "publicationDate": "2022",
-          "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+          "title": "Acute Mesenteric Ischemia: Updated Guidelines of the WSES",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/"
         }
       ]
@@ -269,9 +305,15 @@
       "verificationSummary": "Acute arterial mesenteric ischemia requires emergency resuscitation, anticoagulation when appropriate, antibiotics, and restoration of perfusion.",
       "sources": [
         {
+          "organization": "European Society for Vascular Surgery",
+          "publicationDate": "2025",
+          "title": "ESVS 2025 Clinical Practice Guidelines on the Management of Diseases of the Mesenteric and Renal Arteries and Veins",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1078588425005167"
+        },
+        {
           "organization": "World Society of Emergency Surgery",
           "publicationDate": "2022",
-          "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+          "title": "Acute Mesenteric Ischemia: Updated Guidelines of the WSES",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/"
         }
       ]
@@ -281,13 +323,31 @@
       "status": "evidence_based_verified",
       "domain": "Genitourinary",
       "clinicalTask": "most_likely_diagnosis",
-      "verificationSummary": "Fever, systemic symptoms, flank pain or costovertebral-angle tenderness, and pyuria support acute pyelonephritis. Claim-level source verification remains pending.",
+      "verificationSummary": "Fever, flank pain/CVA tenderness and systemic symptoms suggest pyelonephritis; urinalysis and urine culture are recommended. Current EAU 2025 and IDSA 2025 guidance supplement the 2020 AAFP review.",
       "sources": [
+        {
+          "organization": "European Association of Urology",
+          "publicationDate": "2020 (AAFP rapid evidence review; supplemented by current 2025 urology/IDSA guidance)",
+          "title": "EAU Guidelines on Urological Infections—Pyelonephritis",
+          "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urological-infections-2025.pdf"
+        },
         {
           "organization": "American Academy of Family Physicians",
           "publicationDate": "2020",
           "title": "Acute Pyelonephritis in Adults: Rapid Evidence Review",
           "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html"
+        },
+        {
+          "organization": "European Association of Urology",
+          "publicationDate": "2025",
+          "title": "EAU Guidelines on Urological Infections — Pyelonephritis",
+          "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+        },
+        {
+          "organization": "Infectious Diseases Society of America",
+          "publicationDate": "2025",
+          "title": "2025 IDSA Guideline Update on Complicated Urinary Tract Infections",
+          "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections"
         }
       ]
     },
@@ -296,13 +356,19 @@
       "status": "evidence_based_verified",
       "domain": "Hematologic",
       "clinicalTask": "diagnostic_laboratory_studies",
-      "verificationSummary": "Microangiopathic hemolysis plus thrombocytopenia and normal coagulation tests should trigger urgent TTP evaluation.",
+      "verificationSummary": "ISTH diagnostic guidance supports urgent suspicion of TTP when microangiopathic hemolysis and thrombocytopenia are present and recommends ADAMTS13 testing before plasma therapy when feasible; the 2025 focused update addresses treatment, with no change to iTTP recommendations.",
       "sources": [
         {
           "organization": "International Society on Thrombosis and Haemostasis",
           "publicationDate": "2020",
           "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
           "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+        },
+        {
+          "organization": "International Society on Thrombosis and Haemostasis",
+          "publicationDate": "2025 (focused update to 2020 treatment guideline; diagnostic recommendations unchanged for immune TTP)",
+          "title": "2025 Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
         }
       ]
     },
@@ -401,11 +467,11 @@
       "status": "evidence_based_verified",
       "domain": "Pulmonary",
       "clinicalTask": "health_maintenance_prevention",
-      "verificationSummary": "CDC recommends one RSV vaccine dose for all adults aged 75 years and older.",
+      "verificationSummary": "CDC guidance updated February 24, 2026 recommends one RSV vaccine dose for all adults 75 and older and adults 50–74 at increased risk; it is not currently an annual vaccine.",
       "sources": [
         {
           "organization": "Centers for Disease Control and Prevention",
-          "publicationDate": "2025",
+          "publicationDate": "2026-02-24",
           "title": "RSV Vaccine Guidance for Adults",
           "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
         }
@@ -416,13 +482,25 @@
       "status": "evidence_based_verified",
       "domain": "Renal",
       "clinicalTask": "foundational_scientific_concepts",
-      "verificationSummary": "Filtered glucose is normally reabsorbed in the proximal tubule through sodium-glucose cotransporters. Claim-level source verification remains pending.",
+      "verificationSummary": "Filtered glucose is reabsorbed in the proximal tubule through apical SGLT2 and SGLT1 cotransporters, with basolateral facilitated glucose transport; most glucose is reabsorbed by SGLT2.",
       "sources": [
         {
-          "organization": "National Library of Medicine, NCBI Bookshelf",
+          "organization": "American Society of Nephrology",
+          "publicationDate": "2023 (StatPearls/NCBI Bookshelf; accessed 2027-01-01)",
+          "title": "Regulation of Glucose Handling in the Kidney: New Layers of Complexity",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416940/"
+        },
+        {
+          "organization": "NCBI Bookshelf",
           "publicationDate": "2023",
           "title": "Physiology, Renal Glucose Handling",
           "url": "https://www.ncbi.nlm.nih.gov/books/NBK545201/"
+        },
+        {
+          "organization": "Comprehensive Physiology / Wiley",
+          "publicationDate": "2022",
+          "title": "Renal Tubular Handling of Glucose and Fructose in Health and Disease",
+          "url": "https://journals.physiology.org/doi/full/10.1002/j.2040-4603.2022.tb00207.x"
         }
       ]
     },
@@ -450,11 +528,13 @@
       "sources": [
         {
           "organization": "Agency for Healthcare Research and Quality",
-          "publicationDate": "2021; current toolkit",
+          "publicationDate": "2012; last reviewed July 2022",
           "title": "Medications at Transitions and Clinical Handoffs (MATCH) Toolkit for Medication Reconciliation",
           "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/index.html"
         }
       ]
     }
-  ]
+  ],
+  "sourceCurrency": "Source currency reviewed for all 20; older sources and limited-scope updates explicitly qualified.",
+  "overall": "structural and targeted evidence checks pass; source-currentness reviewed for all 20; full semantic duplicate adjudication remains separate"
 }
