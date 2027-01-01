@@ -23,12 +23,13 @@
     "pediatric": 3,
     "surgical": 1
   },
-  "evidenceStatus": "complete targeted source/claim verification for 20/20 questions; not independent clinician review.",
+  "evidenceStatus": "complete targeted source/claim/distractor verification for 20/20 questions; not independent clinician review.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateScreen": "deferred until Exams 3 and 4 are complete",
   "notes": [
-    "Structural QA only; source currentness and clinical claims remain for the deferred comprehensive audit.",
-    "Pediatric and surgical flags are overlapping exam-planning overlays."
+    "Structural QA and targeted source/claim/distractor verification completed; semantic duplicate adjudication remains separate.",
+    "Pediatric and surgical flags are overlapping exam-planning overlays.",
+    "Independent clinician review has not been performed."
   ],
   "semanticDuplicateReplacements": [
     "PANCE-0704"
@@ -122,20 +123,19 @@
     "D": 5
   },
   "sourceCurrentnessAdjudication": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "questionsReviewed": 20,
     "allReferencesReplacedOrReadjudicated": true,
-    "notes": "All 20 source entries now identify issuing organization, title, URL, publication/access metadata, and currentness status. Identified 2026 AUA kidney-stone guideline and 2025 AAP faltering-weight guideline as newer guidance; corrected question wording/claims accordingly."
+    "notes": "All 20 question references and source-to-claim relationships were rechecked; older and undated sources are explicitly qualified. Current 2024 ESVS AAA, 2025 VWD monitoring, and 2026 SMFM/ACOG RhD guidance were incorporated."
   },
   "answerRationaleVerification": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "questionsReviewed": 20,
     "correctAnswersChecked": 20,
     "rationalesChecked": 20,
     "distractorExplanationsChecked": 60,
-    "notes": "Three clinical/content corrections: PANCE-0705 urine output target aligned to ≥2.5 L/day per 2026 AUA; PANCE-0717 corrected to PCP prophylaxis only at CD4 145 with ART status specified; PANCE-0718 clarified jurisdiction-specific statutory reporting threshold. Full findings are in the batch questions and audit report."
+    "notes": "All 20 keyed answers, rationales, and 60 distractor explanations were checked. Content refinements include explicit DKA insulin/potassium thresholds, PCP prophylaxis criteria, jurisdiction-specific reporting, complete mole follow-up, and RhD partner-status criteria."
   },
-  "releaseStatus": "Not release-approved; whole-bank audit remains incomplete.",
   "structuralChecks": {
     "fourOptions": true,
     "validAnswerKeys": true,
@@ -145,7 +145,7 @@
     "classificationPresent": true,
     "booleanOverlayFlags": true
   },
-  "status": "Draft authoring; targeted source-currentness, keyed-claim, and distractor verification completed for all 20 questions.",
+  "status": "Targeted source-currentness, keyed-claim, rationale, and distractor verification completed for all 20 questions.",
   "sourceCurrency": "Targeted source-currentness and claim-level evidence verification completed for 20/20 questions; see batch-035-evidence-audit-2027-01-01.md. Older and undated resources are qualified in the report.",
   "auditReport": "content/pance/reports/batch-035-evidence-audit-2027-01-01.md",
   "overall": "structural checks and targeted source/claim verification pass for all 20 questions; semantic duplicate adjudication is tracked separately; independent clinical review not performed.",
@@ -153,6 +153,28 @@
     "Updated PANCE-0712 to FIGO 2025 gestational trophoblastic disease guidance.",
     "Updated PANCE-0704 to MD Anderson 2025 acute hypercalcemia algorithm and PANCE-0709 to NCCN 2026 cutaneous SCC guidance.",
     "Strengthened pediatric DKA insulin timing/potassium threshold and documented detectable HIV RNA for the PCP prophylaxis indication.",
-    "Added SMFM 2026/ACOG-endorsed red-cell antigen guidance to RhIg prophylaxis."
-  ]
+    "Added SMFM 2026/ACOG-endorsed red-cell antigen guidance to RhIg prophylaxis.",
+    "Updated PANCE-0701 with 2024 ESVS AAA guidance confirming annual ultrasound surveillance for men with 40–49 mm AAA.",
+    "Added the 2025 ASH/ISTH/NBDF/WFH monitoring report for the VWD guideline; the 2021 diagnostic recommendations remain the identified guidance.",
+    "Refined PANCE-0720 to specify an RhD-positive or unknown reproductive partner and no established fetal RhD genotype, aligning with 2026 SMFM guidance endorsed by ACOG.",
+    "Removed keyed-answer placeholders from all distractor maps and reconciled QA to the completed targeted audit."
+  ],
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "firstId": "PANCE-0701",
+    "lastId": "PANCE-0720",
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "allFourOptions": true,
+    "allKeysValid": true,
+    "exactlyThreeNonkeyedDistractors": true,
+    "allRationalesPearlsReferences": true,
+    "allEvidenceVerified": true,
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
