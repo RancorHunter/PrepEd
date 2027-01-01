@@ -86,7 +86,7 @@ The candidate list in `full-bank-audit-2026-12-31.json` predates this correction
 
 This pass corrected the most obvious generic or mismatched references in the edited batches and added topic-matched references to replacement questions. It did **not** complete a source-by-source verification of every clinical claim and every one of the 1,200 reference records.
 
-The baseline full-bank reference inventory recorded 1,248 references, with 500 question references lacking verified publication/currentness metadata and 124 references dated before 2020 or marked as update-in-progress. That baseline inventory predates this pass and requires regeneration. Older guidelines are not automatically obsolete, but each must be checked against the issuing organization’s current status and any superseding update.
+The baseline full-bank reference inventory recorded 1,248 references, with 500 question references lacking verified publication/currentness metadata across 408 unique URLs; 124 references were dated before 2020 or marked as update-in-progress. That baseline inventory predates this pass and requires regeneration. The 408-URL pending count is a source-inventory workload, not 408 proven outdated sources. Older guidelines are not automatically obsolete, but each must be checked against the issuing organization’s current status and any superseding update.
 
 **No question should be labelled fully evidence-current solely because it has a URL or a publication date.** A completed evidence audit must verify the source is current, the specific recommendation supports the answer and distractor explanations, and the recommendation is applicable to the population and clinical context in the stem.
 
