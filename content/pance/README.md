@@ -396,8 +396,10 @@ Publication-year completeness is not the same as source-currentness verification
 - Report: `content/pance/reports/batch-060-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-060-qa.json`.
 
 
-## Batch 061 — topic-gap extension (2027-01-01)
 
-- Added 27 questions, PANCE-1221–PANCE-1247; bank now contains 1,247 questions.
-- Coverage includes Strongyloides, congenital syphilis, malaria prophylaxis, dialysis indications/access complications, transfusion thresholds/reactions/alloimmunization, EENT trauma, nasal foreign bodies, infectious diarrhea, and toxic alcohols.
-- Every question is explicitly tagged to a primary topic cluster. See `content/pance/reports/batch-061-evidence-audit-2027-01-01.md` and `content/pance/reports/batch-061-qa.json`.
+
+## Batches 061–062 — topic-gap extensions (2027-01-01)
+
+- Added 40 questions, PANCE-1221–PANCE-1260, in two batches of exactly 20; bank now contains 1,260 questions.
+- Coverage includes Strongyloides, congenital syphilis, malaria, dialysis indications/access complications, transfusion thresholds/reactions/alloimmunization, EENT trauma, nasal foreign bodies, infectious diarrhea, and toxic alcohols.
+- Every item has a primary topicInventoryId. See `content/pance/reports/batch-061-evidence-audit-2027-01-01.md`, `batch-062-evidence-audit-2027-01-01.md`, and their QA JSON files.
