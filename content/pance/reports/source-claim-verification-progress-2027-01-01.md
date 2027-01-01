@@ -225,3 +225,11 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Strengthened PANCE-0681's amyloid diagnostic sequence: exclude AL using serum free light chains and serum/urine immunofixation; only then use bone-tracer SPECT for noninvasive ATTR diagnosis when no monoclonal protein is present. Abnormal monoclonal screening requires tissue typing. Added the ASH 2026 light-chain amyloidosis guideline.
 - Corrected the AGA CDI update publication metadata to year-only (2026), avoiding an unsupported month designation.
 - Removed keyed-answer placeholders from all distractor maps; each item has exactly three nonempty non-keyed rationales. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
+
+
+## Batch 035 final reconciliation — 2027-01-01
+
+- Reconciled PANCE-0701–PANCE-0720 after checking all keyed claims, rationales, pearls, references, and distractor explanations.
+- Added the 2024 ESVS AAA guideline for annual surveillance of a 4.0–4.9 cm male AAA and the 2025 ASH/ISTH/NBDF/WFH monitoring report for the 2021 VWD guideline.
+- Clarified PANCE-0720 eligibility for routine antenatal RhIg: unsensitized RhD-negative patient with an RhD-positive or unknown partner; added the 2026 SMFM/ACOG guidance that routine cfDNA fetal RhD screening is not recommended when RhIg is readily available.
+- Removed keyed-answer placeholders from all distractor maps; all 20 authoring statuses are evidence_based_verified. Independent clinician review remains outstanding.
