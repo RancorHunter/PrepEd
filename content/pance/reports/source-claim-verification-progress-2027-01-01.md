@@ -90,3 +90,14 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - **Batch 022 (PANCE-0441–PANCE-0460):** completed targeted checks for all 20 questions and 60 distractors. Corrected PANCE-0453 TSH reassessment from 6–8 to 4–6 weeks; updated PANCE-0450 to WHO 2025 postpartum hemorrhage guidance; clarified PANCE-0447 urine-culture indication; rebalanced answer positions and verified all rationale-key mappings. Final key distribution A5/B5/C5/D5.
 - The previously recorded 891/1,200 inventory count predates these three batches. Pending a full inventory regeneration, the working audit count is **951/1,200**, leaving **249** questions without a recorded complete targeted audit. This arithmetic assumes Batches 020–022 were not included in the prior 891 count; the machine-readable inventory must be regenerated to establish the authoritative total.
 - Source-age qualifications remain explicit for older recommendations. Independent clinician review remains outstanding.
+
+
+## Continued evidence verification — Batch 023
+
+- **Batch 023 (PANCE-0461–PANCE-0480):** rechecked all 20 current questions, 20 keyed answers/rationales/clinical pearls/references, and all 60 distractor explanations. Confirmed 20 sequential unique IDs, four options per item, exactly three nonempty distractor explanations mapped to incorrect options, and balanced answer distribution A5/B5/C5/D5.
+- Corrected **PANCE-0466** to separate the determination of possible direct bat contact from prior vaccination status, which affects the PEP regimen only after an exposure is established, consistent with CDC 2026 assessment guidance.
+- Corrected **PANCE-0470** by removing an empty distractor rationale attached to the keyed answer and recording DermNet's March 2022 page update metadata.
+- Updated **PANCE-0479** to ADA Standards of Care in Diabetes—2027; recommendation 11.1 retains at least annual eGFR and UACR assessment for all people with type 2 diabetes.
+- Added `batch-023-evidence-audit-2027-01-01.md` and reconciled `batch-023-qa.json`.
+- The machine-readable full-bank inventory has not yet been regenerated after Batches 020–023. Do not treat the older 891/1,200 inventory count or the provisional arithmetic in this progress log as authoritative until the inventory is regenerated from current batch records and QA registers.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
