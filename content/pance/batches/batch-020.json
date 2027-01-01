@@ -2,31 +2,43 @@
   {
     "id": "PANCE-0401",
     "domain": "Neurologic",
-    "subcategory": "Acute ischemic stroke—IV thrombolysis",
+    "subcategory": "Anticoagulant-associated intracerebral hemorrhage—factor Xa inhibitor reversal",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "Disabling aphasia and arm weakness began 90 minutes ago; CT excludes hemorrhage, glucose is normal, and no contraindication exists. Next step?",
+    "stem": "A 76-year-old taking apixaban for atrial fibrillation presents with sudden headache, vomiting, and hemiparesis. CT shows an acute intraparenchymal hemorrhage. The last apixaban dose was taken this morning. In the United States in 2027, which reversal strategy is appropriate?",
     "options": {
-      "A": "Give aspirin and observe",
-      "B": "Obtain outpatient MRI first",
-      "C": "Withhold because NIHSS is low",
-      "D": "Administer IV thrombolysis promptly"
+      "A": "Give intravenous vitamin K and fresh frozen plasma",
+      "B": "Administer idarucizumab",
+      "C": "Give protamine sulfate",
+      "D": "Stop apixaban and promptly administer 4-factor prothrombin complex concentrate (or activated PCC) per institutional protocol"
     },
     "correctAnswer": "D",
-    "rationale": "Eligible patients with disabling ischemic deficits within 4.5 hours should receive prompt IV thrombolysis after hemorrhage is excluded. Alteplase or tenecteplase may be used; advanced imaging should not delay treatment.",
+    "rationale": "Anticoagulation should be stopped and rapidly reversed in anticoagulant-associated spontaneous intracerebral hemorrhage. Although the 2022 AHA/ASA guideline discussed andexanet alfa as a specific factor Xa reversal agent, it is no longer FDA-licensed or commercially available in the United States after December 2025; 4-factor PCC or activated PCC may be considered for factor Xa inhibitor-associated ICH. Do not delay reversal while waiting for a drug level when recent clinically significant exposure is likely.",
     "distractorRationales": {
-      "A": "A: Aspirin is not equivalent reperfusion treatment for eligible disabling stroke.",
-      "B": "B: MRI is not required after suitable CT and would delay time-sensitive therapy.",
-      "C": "D: Low NIHSS does not exclude treatment when the deficit is disabling."
+      "A": "Vitamin K reverses vitamin K antagonists such as warfarin, not apixaban; plasma is not the preferred reversal strategy.",
+      "B": "Idarucizumab reverses dabigatran, a direct thrombin inhibitor, not apixaban.",
+      "C": "Protamine reverses unfractionated heparin and partially reverses low-molecular-weight heparin, not apixaban."
     },
-    "clinicalPearl": "Treat disabling deficits, not the NIHSS number alone; do not delay eligible thrombolysis.",
+    "clinicalPearl": "In apixaban-associated ICH in the United States, Andexxa is no longer an available FDA-licensed product; urgent reversal with 4-factor PCC or activated PCC may be considered.",
     "references": [
       {
         "organization": "AHA/ASA",
+        "publicationDate": "2022",
+        "title": "Guideline for the Management of Patients With Spontaneous Intracerebral Hemorrhage",
+        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000407"
+      },
+      {
+        "organization": "U.S. Food and Drug Administration",
+        "publicationDate": "2025",
+        "title": "Update on the Safety of Andexxa by AstraZeneca: FDA Safety Communication",
+        "url": "https://www.fda.gov/safety/medical-product-safety-information/update-safety-andexxa-astrazeneca-fda-safety-communication"
+      },
+      {
+        "organization": "U.S. Food and Drug Administration",
         "publicationDate": "2026",
-        "title": "Acute Ischemic Stroke Guideline",
-        "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513"
+        "title": "Permanent Discontinuations—Andexxa",
+        "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/cber-regulated-products-permanent-discontinuations"
       }
     ],
     "pediatric": false,
@@ -51,9 +63,9 @@
     "correctAnswer": "A",
     "rationale": "The presentation is concerning for appendicitis. Ultrasound is generally first-line imaging in children when indicated; clinical risk and timely surgical assessment guide care.",
     "distractorRationales": {
-      "B": "B: Migratory pain and focal tenderness suggest appendicitis, not simple constipation.",
-      "C": "C: Colonoscopy is not an initial test for acute appendicitis.",
-      "D": "D: Antibiotics without assessing severity or complications are not a safe diagnostic substitute."
+      "B": "Migratory pain and focal tenderness suggest appendicitis, not simple constipation.",
+      "C": "Colonoscopy is not an initial test for acute appendicitis.",
+      "D": "Antibiotics without assessing severity or complications are not a safe diagnostic substitute."
     },
     "clinicalPearl": "Use risk assessment and ultrasound-first imaging in children with suspected appendicitis.",
     "references": [
@@ -107,31 +119,31 @@
   {
     "id": "PANCE-0404",
     "domain": "Cardiovascular",
-    "subcategory": "HFrEF—foundational therapy",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "HFrEF—primary-prevention implantable cardioverter-defibrillator eligibility",
+    "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A stable patient has symptomatic HFrEF, LVEF 30%, eGFR 68, potassium 4.3, and is euvolemic on furosemide alone. Best survival strategy?",
+    "stem": "A 59-year-old with nonischemic dilated cardiomyopathy has an LVEF of 30% and NYHA class II symptoms despite chronic guideline-directed medical therapy. There has been no recent myocardial infarction, and meaningful survival beyond 1 year is expected. Which intervention reduces the risk of sudden cardiac death?",
     "options": {
-      "A": "Loop diuretic alone",
-      "B": "Verapamil",
-      "C": "Non-dihydropyridine calcium-channel blocker",
-      "D": "ARNI (or ACEi/ARB), evidence-based beta blocker, MRA, and SGLT2 inhibitor"
+      "A": "Implant a pacemaker solely because the LVEF is reduced",
+      "B": "Refer for routine coronary angiography despite no ischemic indication",
+      "C": "Begin long-term amiodarone without device evaluation",
+      "D": "Offer an implantable cardioverter-defibrillator for primary prevention"
     },
     "correctAnswer": "D",
-    "rationale": "Foundational HFrEF therapy includes ARNI (or ACEi/ARB), evidence-based beta blocker, MRA, and SGLT2 inhibitor. Loop diuretics relieve congestion but do not replace mortality-reducing treatment.",
+    "rationale": "For patients with nonischemic dilated cardiomyopathy or ischemic heart disease at least 40 days after MI, LVEF 35% or less, NYHA class II or III symptoms on chronic guideline-directed medical therapy, and expected meaningful survival greater than 1 year, an ICD is recommended for primary prevention of sudden cardiac death.",
     "distractorRationales": {
-      "A": "A: Loop diuretics relieve congestion but alone do not reduce mortality as foundational therapies do.",
-      "B": "B: Verapamil has negative inotropic effects and can worsen systolic heart failure.",
-      "C": "C: Non-dihydropyridine calcium-channel blockers are generally avoided in HFrEF due to negative inotropy."
+      "A": "A conventional pacemaker treats symptomatic bradyarrhythmias or conduction disease; reduced LVEF alone is not a pacemaker indication.",
+      "B": "Coronary angiography is not a substitute for sudden-death risk reduction in a patient with established nonischemic cardiomyopathy and no ischemic indication.",
+      "C": "Amiodarone does not provide the same mortality benefit as an indicated primary-prevention ICD and is not a substitute for device assessment."
     },
-    "clinicalPearl": "Use the four foundational HFrEF medication classes when tolerated; diuretics treat congestion.",
+    "clinicalPearl": "Consider a primary-prevention ICD when LVEF remains 35% or less with NYHA II–III symptoms despite chronic GDMT and meaningful survival beyond 1 year is expected.",
     "references": [
       {
         "organization": "AHA/ACC/HFSA",
         "publicationDate": "2022",
-        "title": "Heart Failure Guideline",
-        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063"
+        "title": "Guideline for the Management of Heart Failure",
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2021.12.012"
       }
     ],
     "pediatric": false,
@@ -156,9 +168,9 @@
     "correctAnswer": "D",
     "rationale": "Fever and flank tenderness suggest pyelonephritis. Obtain urinalysis and culture, then start empiric therapy based on severity, resistance, and patient factors. Nitrofurantoin lacks adequate renal tissue penetration.",
     "distractorRationales": {
-      "A": "A: Nitrofurantoin treats selected lower UTIs but is inadequate for renal parenchymal infection.",
-      "B": "B: Culture guides treatment and detects resistance.",
-      "C": "D: Phenazopyridine is symptomatic only and does not treat renal infection."
+      "A": "Nitrofurantoin treats selected lower UTIs but is inadequate for renal parenchymal infection.",
+      "B": "Culture guides treatment and detects resistance.",
+      "C": "Phenazopyridine is symptomatic only and does not treat renal infection."
     },
     "clinicalPearl": "Pyelonephritis requires culture and an antibiotic with adequate renal tissue penetration.",
     "references": [
@@ -189,25 +201,24 @@
       "D": "Arrange prompt manual removal of the retained placenta with appropriate analgesia/anesthesia and hemorrhage readiness"
     },
     "correctAnswer": "D",
-    "rationale": "A retained placenta with ongoing hemorrhage requires prompt manual removal in an appropriate setting with analgesia/anesthesia and readiness to manage hemorrhage; do not delay source control.",
+    "rationale": "Ongoing postpartum hemorrhage with retained placenta requires immediate first-response hemorrhage care, including uterine massage, uterotonic therapy, tranexamic acid, IV fluids, examination, and escalation, together with prompt manual removal of the retained placenta under appropriate analgesia/anesthesia. Do not delay source control.",
     "distractorRationales": {
-      "A": "Prolonged delay in a bleeding patient increases risk of severe postpartum hemorrhage and does not address retained placental tissue.",
+      "A": "Prolonged delay in a patient with ongoing hemorrhage increases the risk of severe postpartum blood loss and does not address retained placental tissue.",
       "B": "Iron does not control active hemorrhage or remove retained placenta; discharge is unsafe.",
-      "C": "Endometrial ablation is not an acute postpartum intervention and is inappropriate in a patient with retained placental tissue.",
-      "D": ""
+      "C": "Endometrial ablation is not an acute postpartum intervention and is inappropriate with retained placental tissue."
     },
-    "clinicalPearl": "Ongoing postpartum bleeding with retained placenta requires prompt manual removal and active hemorrhage management.",
+    "clinicalPearl": "For retained placenta with active postpartum hemorrhage, initiate the full first-response PPH bundle and arrange prompt manual removal under appropriate anesthesia; WHO 2025 recommends antibiotic prophylaxis for manual removal.",
     "references": [
       {
-        "organization": "American College of Obstetricians and Gynecologists",
-        "publicationDate": "2017; reaffirmed",
-        "title": "Practice Bulletin: Postpartum Hemorrhage",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2017/10/postpartum-hemorrhage"
+        "organization": "World Health Organization",
+        "publicationDate": "2025",
+        "title": "Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
+    "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
   {
@@ -227,9 +238,9 @@
     "correctAnswer": "B",
     "rationale": "Pyloric stenosis causes gastric outlet obstruction and chloride-depletion alkalosis. Correct dehydration and electrolyte abnormalities with IV fluids before pyloromyotomy.",
     "distractorRationales": {
-      "A": "A: Correct volume and electrolyte abnormalities before anesthesia and surgery.",
-      "C": "C: Acid suppression does not relieve obstruction; discharge is unsafe.",
-      "D": "D: Thickened feeds do not treat the hypertrophied pylorus or metabolic derangements."
+      "A": "Correct volume and electrolyte abnormalities before anesthesia and surgery.",
+      "C": "Acid suppression does not relieve obstruction; discharge is unsafe.",
+      "D": "Thickened feeds do not treat the hypertrophied pylorus or metabolic derangements."
     },
     "clinicalPearl": "Correct dehydration and hypochloremic alkalosis before pyloromyotomy.",
     "references": [
@@ -248,31 +259,31 @@
   {
     "id": "PANCE-0408",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Acute cholecystitis—management",
+    "subcategory": "Mild gallstone pancreatitis—timing of cholecystectomy",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has persistent RUQ pain, fever, Murphy sign, gallstones, wall thickening, and pericholecystic fluid. Management?",
+    "stem": "A 46-year-old is hospitalized with mild acute biliary pancreatitis. Pain and lipase are improving, oral intake is tolerated, and there is no pancreatic necrosis, cholangitis, or persistent common bile duct obstruction. When should definitive gallbladder surgery generally occur?",
     "options": {
-      "A": "Discharge as incidental stones",
-      "B": "Antacids and imaging in one year",
-      "C": "ERCP in every case",
-      "D": "Supportive care, antibiotics as indicated, early surgical consultation for cholecystectomy"
+      "A": "Defer cholecystectomy for at least 6 months in every patient",
+      "B": "Perform ERCP routinely before surgery despite no evidence of ductal obstruction",
+      "C": "Discharge without surgical follow-up because the stone has likely passed",
+      "D": "Perform laparoscopic cholecystectomy during the same admission, preferably before discharge"
     },
     "correctAnswer": "D",
-    "rationale": "Findings support acute calculous cholecystitis. Provide fluids, analgesia, appropriate antibiotics, and early laparoscopic cholecystectomy when suitable. ERCP is reserved for ductal obstruction or cholangitis.",
+    "rationale": "For mild acute biliary pancreatitis, early laparoscopic cholecystectomy during the index hospitalization, preferably before discharge, reduces recurrent gallstone-related events. Routine ERCP is not indicated in the absence of cholangitis or persistent biliary obstruction.",
     "distractorRationales": {
-      "A": "A: Fever, Murphy sign, and inflammatory ultrasound findings indicate acute cholecystitis.",
-      "B": "B: Antacids do not treat gallbladder inflammation; delayed imaging is inappropriate.",
-      "C": "D: ERCP treats selected ductal pathology, not routine isolated cholecystitis."
+      "A": "Routine prolonged delay exposes the patient to recurrent biliary pancreatitis and other gallstone complications.",
+      "B": "Routine diagnostic ERCP is not appropriate without cholangitis or evidence of persistent common bile duct obstruction.",
+      "C": "Discharge without definitive management leaves the patient at risk for recurrent biliary events."
     },
-    "clinicalPearl": "Acute calculous cholecystitis generally requires early cholecystectomy; reserve ERCP for ductal disease.",
+    "clinicalPearl": "In mild gallstone pancreatitis without necrosis or persistent obstruction, perform cholecystectomy during the same hospitalization, preferably before discharge.",
     "references": [
       {
-        "organization": "Tokyo Guidelines",
-        "publicationDate": "2018",
-        "title": "Acute Cholecystitis",
-        "url": "https://www.jshbps.jp/modules/en/index.php?content_id=47"
+        "organization": "American College of Gastroenterology",
+        "publicationDate": "2024",
+        "title": "ACG Clinical Guideline: Management of Acute Pancreatitis",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/"
       }
     ],
     "pediatric": false,
@@ -283,31 +294,43 @@
   {
     "id": "PANCE-0409",
     "domain": "Hematologic",
-    "subcategory": "Warm autoimmune hemolytic anemia—diagnostic testing",
+    "subcategory": "Acquired hemophilia A—diagnostic evaluation of isolated prolonged aPTT",
     "clinicalTask": "diagnostic_laboratory_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 42-year-old presents with fatigue, jaundice, and dark urine. Hemoglobin is reduced, reticulocyte count and indirect bilirubin are elevated, LDH is high, and haptoglobin is low. Which test is most useful to evaluate suspected warm autoimmune hemolytic anemia?",
+    "stem": "A 71-year-old with no personal or family bleeding history develops spontaneous extensive ecchymoses and a deep muscle hematoma. Platelet count and PT/INR are normal, but aPTT is markedly prolonged. Which test combination best confirms the suspected acquired coagulation inhibitor?",
     "options": {
-      "A": "Serum ferritin alone",
-      "B": "Direct antiglobulin (direct Coombs) test",
-      "C": "Hemoglobin A1c",
-      "D": "Serum vitamin B12 concentration"
+      "A": "Direct antiglobulin test and serum haptoglobin",
+      "B": "Factor VIII activity plus a factor VIII inhibitor assay (Bethesda or Nijmegen-modified Bethesda); a time-dependent mixing study may support but cannot establish the diagnosis",
+      "C": "D-dimer and fibrinogen alone",
+      "D": "Platelet aggregation studies"
     },
     "correctAnswer": "B",
-    "rationale": "The direct antiglobulin test detects immunoglobulin or complement bound to erythrocytes and supports autoimmune hemolysis in a patient with laboratory evidence of hemolysis. Warm autoimmune hemolytic anemia is commonly IgG-mediated. Additional evaluation should assess medications, lymphoproliferative disease, autoimmune conditions, and other secondary causes.",
+    "rationale": "Acquired hemophilia A should be suspected in new-onset bleeding without a prior bleeding history and an otherwise unexplained isolated prolonged aPTT. Confirm with factor VIII activity and inhibitor quantification using a Bethesda-based assay or anti-factor VIII immunoassay. Factor VIII inhibitors are often time- and temperature-dependent; an immediate mixing study alone can miss the inhibitor and should not be used to rule out the disorder.",
     "distractorRationales": {
-      "A": "Ferritin evaluates iron stores and does not identify antibody-coated erythrocytes or confirm immune-mediated hemolysis.",
-      "C": "Hemoglobin A1c assesses average glycemia and is unrelated to the hemolysis pattern.",
-      "D": "Vitamin B12 deficiency causes ineffective hematopoiesis and macrocytosis rather than the described immune hemolysis pattern."
+      "A": "The direct antiglobulin test and haptoglobin assess immune hemolysis, not an acquired factor VIII inhibitor.",
+      "C": "D-dimer and fibrinogen may contribute to evaluation for disseminated intravascular coagulation but do not confirm acquired hemophilia A.",
+      "D": "Platelet aggregation testing evaluates platelet function and does not explain an isolated prolonged aPTT with deep soft-tissue bleeding."
     },
-    "clinicalPearl": "In suspected autoimmune hemolytic anemia, confirm hemolysis and obtain a direct antiglobulin test to detect RBC-bound antibody or complement.",
+    "clinicalPearl": "Unexplained isolated aPTT prolongation with new soft-tissue bleeding warrants urgent factor VIII activity and inhibitor testing; an immediate mixing study alone does not exclude acquired hemophilia A.",
     "references": [
       {
         "organization": "American Society of Hematology",
-        "publicationDate": "2024",
-        "title": "Autoimmune Hemolytic Anemia",
-        "url": "https://www.hematology.org/education/patients/anemia/autoimmune-hemolytic-anemia"
+        "publicationDate": "2023",
+        "title": "Diagnosis and Laboratory Monitoring of Acquired Hemophilia A",
+        "url": "https://ashpublications.org/hematology/article-pdf/2023/1/11/2313155/11platton.pdf"
+      },
+      {
+        "organization": "International Recommendations",
+        "publicationDate": "2020",
+        "title": "International Recommendations on the Diagnosis and Treatment of Acquired Hemophilia A",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7327664/"
+      },
+      {
+        "organization": "Swiss Society of Hematology",
+        "publicationDate": "2025",
+        "title": "How to Diagnose and Treat Acquired Hemophilia: Consensus Statement",
+        "url": "https://www.sgh-ssh.ch/wp-content/uploads/How-to-diagnose-and-treat-acquired-hemophilia_v3.pdf"
       }
     ],
     "pediatric": false,
@@ -332,9 +355,9 @@
     "correctAnswer": "A",
     "rationale": "CDC recommends low threshold for empiric PID treatment in at-risk patients with pelvic pain and cervical motion, uterine, or adnexal tenderness without a better cause.",
     "distractorRationales": {
-      "B": "B: Waiting for results delays therapy and risks reproductive sequelae.",
-      "C": "C: Fluconazole treats candidiasis and lacks antibacterial PID coverage.",
-      "D": "D: Fever is not required; absence of fever does not exclude PID."
+      "B": "Waiting for results delays therapy and risks reproductive sequelae.",
+      "C": "Fluconazole treats candidiasis and lacks antibacterial PID coverage.",
+      "D": "Fever is not required; absence of fever does not exclude PID."
     },
     "clinicalPearl": "Treat empirically when pelvic pain and pelvic-organ tenderness meet minimum PID criteria.",
     "references": [
@@ -367,9 +390,9 @@
     "correctAnswer": "B",
     "rationale": "New infiltrate with fever or respiratory symptoms in sickle cell disease is acute chest syndrome. Treat with oxygen for hypoxemia, careful analgesia, incentive spirometry, antibiotics, and transfusion for severe or worsening disease as indicated.",
     "distractorRationales": {
-      "A": "A: New infiltrate and respiratory symptoms indicate a potentially life-threatening complication.",
-      "C": "C: Diuresis alone does not treat acute chest syndrome and may worsen volume depletion.",
-      "D": "D: Asthma does not explain new infiltrate and systemic illness; inpatient assessment is needed."
+      "A": "New infiltrate and respiratory symptoms indicate a potentially life-threatening complication.",
+      "C": "Diuresis alone does not treat acute chest syndrome and may worsen volume depletion.",
+      "D": "Asthma does not explain new infiltrate and systemic illness; inpatient assessment is needed."
     },
     "clinicalPearl": "New respiratory symptoms plus infiltrate in sickle cell disease should prompt treatment for acute chest syndrome.",
     "references": [
@@ -388,31 +411,31 @@
   {
     "id": "PANCE-0412",
     "domain": "Neurologic",
-    "subcategory": "Simple febrile seizure—evaluation",
-    "clinicalTask": "most_likely_diagnosis",
+    "subcategory": "Infantile epileptic spasms syndrome—recognition and urgent treatment",
+    "clinicalTask": "clinical_intervention",
     "population": "Pediatric",
     "difficulty": "moderate",
-    "stem": "A healthy 20-month-old has a generalized seizure lasting 3 minutes with fever, returns to baseline, no focal deficit or recurrence. Approach?",
+    "stem": "A 7-month-old has clusters of brief symmetric flexor movements involving the trunk and arms, often shortly after awakening. The caregiver reports loss of previously acquired rolling and social engagement. EEG demonstrates hypsarrhythmia. There is no known tuberous sclerosis complex. Which treatment approach is most appropriate?",
     "options": {
-      "A": "Diagnose epilepsy and start daily medication",
-      "B": "MRI and EEG in every case",
-      "C": "Simple febrile seizure; evaluate fever source, educate caregivers; no routine EEG/imaging",
-      "D": "Lumbar puncture in every child"
+      "A": "Reassure the family; these are benign sleep myoclonus episodes",
+      "B": "Start ethosuximide as first-line treatment",
+      "C": "Urgently initiate hormonal therapy with high-dose prednisolone or ACTH and arrange prompt specialist follow-up",
+      "D": "Use a routine outpatient EEG in 6 months before considering treatment"
     },
     "correctAnswer": "C",
-    "rationale": "A brief generalized seizure in a healthy child aged 6–60 months without recurrence in 24 hours and with return to baseline is simple febrile seizure. Focus on fever source; routine EEG, imaging, and chronic antiseizure medication are not indicated.",
+    "rationale": "The presentation is infantile epileptic spasms syndrome, a time-sensitive epileptic encephalopathy associated with developmental regression. Treatment should begin promptly after diagnosis. Hormonal therapy with high-dose prednisolone or ACTH is a first-line option; vigabatrin is particularly preferred for spasms associated with tuberous sclerosis complex. Treatment response should be assessed clinically and with EEG.",
     "distractorRationales": {
-      "A": "A: A simple febrile seizure does not establish epilepsy or warrant daily medication.",
-      "B": "B: Routine EEG and imaging are not recommended after a typical simple febrile seizure.",
-      "D": "D: LP depends on meningitis suspicion and context, not every simple febrile seizure."
+      "A": "Clusters of spasms, developmental regression, and hypsarrhythmia are pathologic and require urgent treatment, not reassurance.",
+      "B": "Ethosuximide is used for absence seizures and is not an appropriate first-line therapy for infantile spasms.",
+      "D": "Delaying treatment risks ongoing developmental harm; this condition requires prompt treatment and response assessment."
     },
-    "clinicalPearl": "Simple febrile seizure is brief, generalized, and nonrecurrent within 24 hours.",
+    "clinicalPearl": "Infantile spasms with hypsarrhythmia and developmental regression are a neurologic emergency; initiate appropriate hormonal therapy promptly, with vigabatrin favored when associated with tuberous sclerosis complex.",
     "references": [
       {
-        "organization": "AAP",
-        "publicationDate": "2011; reaffirmed",
-        "title": "Febrile Seizures Guideline",
-        "url": "https://publications.aap.org/pediatrics/article/127/2/389/65045"
+        "organization": "German-Speaking Society of Neuropediatrics",
+        "publicationDate": "2022",
+        "title": "Treatment of Infantile Spasm Syndrome: Interdisciplinary Guideline",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9643068/"
       }
     ],
     "pediatric": true,
@@ -446,8 +469,8 @@
       {
         "organization": "American College of Rheumatology",
         "publicationDate": "2026",
-        "title": "Osteoarthritis Clinical Practice Guideline",
-        "url": "https://rheumatology.org/osteoarthritis-guideline"
+        "title": "Osteoarthritis Clinical Practice Guideline Update",
+        "url": "https://rheumatology.org/press-releases/american-college-of-rheumatology-updates-osteoarthritis-guidance-reinforcing-personalized-comprehensive-care"
       }
     ],
     "pediatric": false,
@@ -458,31 +481,37 @@
   {
     "id": "PANCE-0414",
     "domain": "Musculoskeletal",
-    "subcategory": "Rheumatoid arthritis—early DMARD treatment",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Calcium pyrophosphate crystal arthritis—synovial fluid diagnosis",
+    "clinicalTask": "diagnostic_laboratory_studies",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has 4 months of symmetric MCP/PIP synovitis, prolonged morning stiffness, and positive anti-CCP. Strategy?",
+    "stem": "A 76-year-old develops an acutely painful, warm, swollen knee. Arthrocentesis shows inflammatory synovial fluid. Compensated polarized-light microscopy identifies rhomboid-shaped crystals with weak positive birefringence. Which diagnosis is most likely?",
     "options": {
-      "A": "Start DMARD, commonly methotrexate if appropriate, with treat-to-target follow-up",
-      "B": "Opioids alone",
-      "C": "Wait for erosions",
-      "D": "Chronic high-dose prednisone alone"
+      "A": "Acute calcium pyrophosphate crystal arthritis",
+      "B": "Acute gout due to monosodium urate crystals",
+      "C": "Rheumatoid arthritis",
+      "D": "Septic arthritis is confirmed by crystal morphology alone"
     },
     "correctAnswer": "A",
-    "rationale": "Persistent inflammatory small-joint synovitis with anti-CCP supports RA. Early DMARD therapy, commonly methotrexate when appropriate, reduces progression; monitor toward remission or low disease activity.",
+    "rationale": "Calcium pyrophosphate crystals are typically rhomboid or rod-shaped and weakly positively birefringent or sometimes nonbirefringent. Synovial fluid crystal analysis supports CPP crystal arthritis. Crystal identification does not exclude concomitant septic arthritis; Gram stain and culture should still be assessed when clinically indicated.",
     "distractorRationales": {
-      "B": "B: Opioids do not modify synovitis or prevent structural damage.",
-      "C": "C: Waiting for erosions delays treatment that can prevent damage.",
-      "D": "D: Long-term high-dose steroids are toxic and do not replace DMARD therapy."
+      "B": "Monosodium urate crystals are needle-shaped and strongly negatively birefringent.",
+      "C": "Rheumatoid arthritis is a chronic inflammatory polyarthritis and does not produce the described CPP crystal morphology.",
+      "D": "Crystals do not establish septic arthritis. Infection must be assessed with synovial-fluid Gram stain and culture when suspected."
     },
-    "clinicalPearl": "Start DMARD therapy early in active RA and use treat-to-target monitoring.",
+    "clinicalPearl": "CPP crystals are usually rhomboid and weakly positively birefringent; always consider and evaluate for concomitant joint infection.",
     "references": [
       {
-        "organization": "ACR",
-        "publicationDate": "2021",
-        "title": "Rheumatoid Arthritis Guideline",
-        "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24596"
+        "organization": "American College of Rheumatology/European Alliance of Associations for Rheumatology",
+        "publicationDate": "2023",
+        "title": "Classification Criteria for Calcium Pyrophosphate Deposition Disease",
+        "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.42619"
+      },
+      {
+        "organization": "MSD Manual Professional Edition",
+        "publicationDate": "2025",
+        "title": "Calcium Pyrophosphate Deposition Disease",
+        "url": "https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/crystal-induced-arthritides/calcium-pyrophosphate-deposition-disease"
       }
     ],
     "pediatric": false,
@@ -527,36 +556,36 @@
   },
   {
     "id": "PANCE-0416",
-    "domain": "Pulmonary",
-    "subcategory": "Tension pneumothorax—immediate management",
+    "domain": "Emergency Medicine",
+    "subcategory": "Anaphylaxis—first-line emergency pharmacotherapy",
     "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has sudden dyspnea, hypotension, hypoxemia, absent unilateral breath sounds, and distended neck veins. Immediate action?",
+    "stem": "Within minutes of receiving an antibiotic, a patient develops generalized urticaria, wheezing, throat tightness, and hypotension. What is the immediate first-line treatment?",
     "options": {
-      "A": "Outpatient spirometry",
-      "B": "Wait for radiograph",
-      "C": "Immediate pleural decompression followed by definitive drainage",
-      "D": "Oral antibiotics and observe"
+      "A": "Intravenous diphenhydramine alone",
+      "B": "Inhaled albuterol alone",
+      "C": "Intramuscular epinephrine in the anterolateral thigh",
+      "D": "Intravenous corticosteroid before any other treatment"
     },
     "correctAnswer": "C",
-    "rationale": "Hemodynamic instability with unilateral absent breath sounds and obstructive shock indicates tension pneumothorax. Decompress immediately without waiting for imaging, then provide definitive drainage.",
+    "rationale": "Anaphylaxis is a clinical emergency. Intramuscular epinephrine in the anterolateral thigh is first-line treatment and should be given promptly; repeat dosing may be required. Airway support, oxygen, IV crystalloid for hypotension, and additional therapies are adjuncts, not substitutes for epinephrine.",
     "distractorRationales": {
-      "A": "A: Spirometry has no role in an unstable patient.",
-      "B": "B: Imaging must not delay decompression in an unstable patient with suspected tension physiology.",
-      "D": "D: Antibiotics do not relieve intrapleural pressure; decompression is lifesaving."
+      "A": "Antihistamines may reduce cutaneous symptoms but do not reverse airway compromise or shock and must not delay epinephrine.",
+      "B": "Albuterol may help persistent bronchospasm as an adjunct but does not treat systemic vasodilation or upper-airway edema.",
+      "D": "Corticosteroids have delayed onset and are not first-line rescue treatment for acute anaphylaxis."
     },
-    "clinicalPearl": "Decompress suspected tension pneumothorax immediately in an unstable patient.",
+    "clinicalPearl": "Give IM epinephrine promptly for anaphylaxis; antihistamines, bronchodilators, and corticosteroids are adjunctive therapies.",
     "references": [
       {
-        "organization": "BTS",
+        "organization": "AAAAI/ACAAI Joint Task Force",
         "publicationDate": "2023",
-        "title": "Pleural Disease Guideline",
-        "url": "https://thorax.bmj.com/content/78/Suppl_3/s1"
+        "title": "Anaphylaxis: A 2023 Practice Parameter Update",
+        "url": "https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist-Resources/Statements%20and%20Practice%20Parameters/Anaphylaxis-Practice-Paramaters-2023.pdf"
       }
     ],
     "pediatric": false,
-    "surgical": true,
+    "surgical": false,
     "authoringStatus": "evidence_based_verified",
     "clinicalReviewStatus": "not_independently_reviewed"
   },
@@ -598,31 +627,31 @@
   {
     "id": "PANCE-0418",
     "domain": "Reproductive",
-    "subcategory": "Prenatal care—gestational diabetes screening",
+    "subcategory": "Gestational diabetes—postpartum diabetes screening",
     "clinicalTask": "health_maintenance_prevention",
-    "population": "Pregnant adult",
+    "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 31-year-old with no known diabetes has an uncomplicated pregnancy and is now 26 weeks' gestation. Which preventive screening is routinely recommended at this stage?",
+    "stem": "A 32-year-old is seen 6 weeks after delivery. Gestational diabetes was diagnosed during pregnancy and managed with diet. Which test is recommended now to assess for persistent diabetes or prediabetes?",
     "options": {
-      "A": "Annual fasting insulin measurement",
-      "B": "Routine pancreatic CT",
-      "C": "Screening for gestational diabetes",
-      "D": "No glucose assessment until labor"
+      "A": "Hemoglobin A1c alone, because it is unaffected by pregnancy or delivery",
+      "B": "Fasting insulin concentration",
+      "C": "A 75-g oral glucose tolerance test using nonpregnancy diagnostic criteria",
+      "D": "No testing unless symptoms of hyperglycemia develop"
     },
     "correctAnswer": "C",
-    "rationale": "Screening for gestational diabetes is routinely performed at 24 to 28 weeks in pregnant patients not already known to have diabetes. Identifying hyperglycemia allows treatment to reduce maternal and fetal complications. Earlier testing may be appropriate when risk factors or suspected preexisting diabetes are present.",
+    "rationale": "The ADA recommends screening individuals with recent gestational diabetes at 4–12 weeks postpartum using a 75-g oral glucose tolerance test and nonpregnancy diagnostic criteria. The OGTT is preferred over A1c during this period because pregnancy-related red-cell turnover and delivery blood loss can make A1c less reliable. Lifelong screening every 1–3 years is recommended thereafter.",
     "distractorRationales": {
-      "A": "Fasting insulin is not a validated routine screening test for gestational diabetes.",
-      "B": "Pancreatic imaging has no role in routine gestational diabetes screening.",
-      "D": "Deferring assessment until labor misses the opportunity to identify and treat hyperglycemia during pregnancy."
+      "A": "A1c may be misleading at 4–12 weeks postpartum because pregnancy-related changes in red-cell turnover and blood loss can lower the result.",
+      "B": "Fasting insulin is not the recommended postpartum screening test for persistent dysglycemia.",
+      "D": "Postpartum testing is recommended even when the patient is asymptomatic because persistent dysglycemia may be clinically silent."
     },
-    "clinicalPearl": "Screen for gestational diabetes at 24–28 weeks when preexisting diabetes has not already been diagnosed.",
+    "clinicalPearl": "After gestational diabetes, perform a 75-g OGTT at 4–12 weeks postpartum; A1c is less reliable during this interval.",
     "references": [
       {
-        "organization": "American College of Obstetricians and Gynecologists",
-        "publicationDate": "2024",
-        "title": "Screening for Gestational and Pregestational Diabetes in Pregnancy",
-        "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin"
+        "organization": "American Diabetes Association",
+        "publicationDate": "2026",
+        "title": "Standards of Care in Diabetes—2026: Management of Diabetes in Pregnancy",
+        "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S015"
       }
     ],
     "pediatric": false,
@@ -668,30 +697,30 @@
   {
     "id": "PANCE-0420",
     "domain": "Cardiovascular",
-    "subcategory": "Atrial fibrillation—stroke prevention",
-    "clinicalTask": "pharmaceutical_therapeutics",
+    "subcategory": "Pre-excited atrial fibrillation—avoidance of AV-nodal blockers",
+    "clinicalTask": "clinical_intervention",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A 73-year-old man with nonvalvular AF, hypertension, and diabetes has no mechanical valve, significant mitral stenosis, or contraindication. Preferred stroke prevention?",
+    "stem": "A 28-year-old with known Wolff-Parkinson-White syndrome presents with palpitations. ECG shows an irregular, wide-complex tachycardia with varying QRS morphology. The patient is currently hemodynamically stable. Which medication should be avoided because it may accelerate conduction over the accessory pathway and precipitate ventricular fibrillation?",
     "options": {
-      "A": "Aspirin alone",
-      "B": "Oral anticoagulant, generally a DOAC after renal and bleeding assessment",
-      "C": "Clopidogrel alone",
-      "D": "No therapy until stroke occurs"
+      "A": "Procainamide",
+      "B": "Diltiazem",
+      "C": "Ibutilide",
+      "D": "Synchronized cardioversion if the patient becomes unstable"
     },
     "correctAnswer": "B",
-    "rationale": "Age 65–74, hypertension, and diabetes yield CHA₂DS₂-VASc 3 in a man, supporting anticoagulation. A DOAC is generally preferred in eligible nonvalvular AF; aspirin or clopidogrel alone is inadequate.",
+    "rationale": "This is pre-excited atrial fibrillation. AV-nodal blocking drugs—including diltiazem, verapamil, beta blockers, digoxin, adenosine, and amiodarone—can increase conduction through the accessory pathway and precipitate ventricular fibrillation or hemodynamic deterioration. In a stable patient, procainamide or ibutilide may be used; perform synchronized cardioversion if instability develops.",
     "distractorRationales": {
-      "A": "A: Aspirin is less effective than anticoagulation and is not an equivalent alternative.",
-      "C": "C: DOACs are preferred for most eligible patients without mechanical valves or significant mitral stenosis.",
-      "D": "D: Anticoagulation is based on prospective risk; prior stroke is not required."
+      "A": "Procainamide is an accepted pharmacologic option for stable pre-excited AF.",
+      "C": "Ibutilide is an accepted pharmacologic option for stable pre-excited AF.",
+      "D": "Synchronized cardioversion is appropriate if the patient becomes hemodynamically unstable; it is not the medication contraindication being asked about."
     },
-    "clinicalPearl": "Base AF stroke prevention on thromboembolic risk; DOACs are preferred for most eligible patients.",
+    "clinicalPearl": "In pre-excited AF, avoid AV-nodal blockers because they can accelerate accessory-pathway conduction; use procainamide or ibutilide when stable and cardioversion if unstable.",
     "references": [
       {
-        "organization": "AHA/ACC",
+        "organization": "AHA/ACC/ACCP/HRS",
         "publicationDate": "2023",
-        "title": "Atrial Fibrillation Guideline",
+        "title": "Guideline for the Diagnosis and Management of Atrial Fibrillation",
         "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193"
       }
     ],
