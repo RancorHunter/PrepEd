@@ -283,3 +283,12 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Refined the acute pancreatitis, membranous nephropathy and bronchiolitis rationales to reflect current clinical qualifications.
 - Removed blank keyed-answer placeholders from all 20 distractor maps; exactly three nonempty non-keyed explanations remain per item (60/60).
 - QA and evidence report now consistently record 20/20 targeted source/claim/distractor checks. Independent clinician review, full-bank semantic duplicate adjudication and source inventory regeneration remain outstanding.
+
+
+## Batch 046 final reconciliation — 2027-01-01
+
+- Rechecked all 20 items PANCE-0921–PANCE-0940 for source currency, keyed claim, rationale, clinical pearl and all distractor explanations.
+- Removed the empty keyed-answer entry from every distractor map; each item now has exactly three nonempty explanations mapped only to incorrect options (60/60).
+- Clarified PANCE-0930: obesity alone does not establish secondary FSGS. Specified CT without and with contrast in PANCE-0933. Updated GeneReviews dystrophinopathy chapter metadata to its 2026-09-10 revision for PANCE-0935.
+- Reviewed IDSA's 2026 histoplasmosis update for PANCE-0937 and documented that its scope is treatment, not replacement diagnostic testing guidance. Updated CDC rabies PEP metadata for PANCE-0939 to 2026-11-30 and added explicit public-health exposure assessment. Added the 2025 ESMO lymphoma guideline to PANCE-0940.
+- Reconciled QA to evidence_based_verified for all 20 questions. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and source inventory regeneration remain outstanding.
