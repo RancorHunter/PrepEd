@@ -491,3 +491,31 @@ Batch 046 deliberately prioritizes previously uncredited gap candidates. Structu
 | Palliative care—opioid treatment of refractory dyspnea | Written | PANCE-0960 |
 
 Batch 047 prioritizes previously uncredited pulmonary, dermatologic, psychiatric, reproductive, and professional-practice topics. Structural QA passed. Source currency and semantic duplicate screening remain deferred; independent clinician review has not been performed.
+
+
+## Written in Exam 4 Batch 048
+
+| Topic | Status | Saved question |
+|---|---|---|
+| Eisenmenger syndrome | Written | PANCE-0961 |
+| Endocarditis—acute valve failure | Written | PANCE-0962 |
+| Secondary Raynaud phenomenon | Written | PANCE-0963 |
+| Coal workers' pneumoconiosis | Written | PANCE-0964 |
+| Occupational asthma | Written | PANCE-0965 |
+| HIV-associated nephropathy | Written | PANCE-0966 |
+| Peyronie disease | Written | PANCE-0967 |
+| Ischemic priapism | Written | PANCE-0968 |
+| Paget disease of bone | Written | PANCE-0969 |
+| Osteosarcoma | Written | PANCE-0970 |
+| Soft-tissue sarcoma | Written | PANCE-0971 |
+| Sepsis—biliary source | Written | PANCE-0972 |
+| Dog bite—rabies risk | Written | PANCE-0973 |
+| Persistent candidemia | Written | PANCE-0974 |
+| Essential thrombocythemia | Written | PANCE-0975 |
+| Primary myelofibrosis | Written | PANCE-0976 |
+| Diabetic retinopathy screening | Written | PANCE-0977 |
+| Proliferative diabetic retinopathy | Written | PANCE-0978 |
+| Renal artery stenosis—flash pulmonary edema | Written | PANCE-0979 |
+| Spinal epidural abscess | Written | PANCE-0980 |
+
+Structural QA passed. Source currency, semantic duplicate screening, and independent clinician review remain outstanding.
