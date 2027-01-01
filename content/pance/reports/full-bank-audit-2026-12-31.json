@@ -1713,7 +1713,7 @@
     },
     {
       "batch": 53,
-      "sha": "bb49e612b6f04ca1558df2e98e6bf72d1b8c9994",
+      "sha": "308ccb85398e4f0fd742b699f09885fea6cfd2c5",
       "count": 20,
       "first": "PANCE-1061",
       "last": "PANCE-1080",
@@ -19233,13 +19233,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1036,
+    "uniqueUrls": 1034,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 286,
-    "pre2020ReferenceRecords": 228,
-    "uniquePre2020Urls": 168,
-    "questionLevelAuditsRecorded": 380,
-    "answerRationaleDistractorAuditsRecorded": 380,
+    "referencesWithoutPublicationDate": 277,
+    "pre2020ReferenceRecords": 230,
+    "uniquePre2020Urls": 170,
+    "questionLevelAuditsRecorded": 400,
+    "answerRationaleDistractorAuditsRecorded": 400,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -19247,11 +19247,11 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 052. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 380 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 053. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 400 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   },
   "sourceVerificationPass": {
     "date": "2027-01-01",
-    "status": "PARTIAL — targeted source, answer/rationale, and distractor audits recorded for selected batches; 380 questions have documented targeted checks. The remaining questions and references require source-by-source adjudication.",
+    "status": "PARTIAL — targeted source, answer/rationale, and distractor audits recorded for selected batches; 400 questions have documented targeted checks. The remaining questions and references require source-by-source adjudication.",
     "directClaimLevelQuestionsReviewed": [
       "PANCE-0176",
       "PANCE-0327",
@@ -19343,7 +19343,27 @@
       "PANCE-1057",
       "PANCE-1058",
       "PANCE-1059",
-      "PANCE-1060"
+      "PANCE-1060",
+      "PANCE-1061",
+      "PANCE-1062",
+      "PANCE-1063",
+      "PANCE-1064",
+      "PANCE-1065",
+      "PANCE-1066",
+      "PANCE-1067",
+      "PANCE-1068",
+      "PANCE-1069",
+      "PANCE-1070",
+      "PANCE-1071",
+      "PANCE-1072",
+      "PANCE-1073",
+      "PANCE-1074",
+      "PANCE-1075",
+      "PANCE-1076",
+      "PANCE-1077",
+      "PANCE-1078",
+      "PANCE-1079",
+      "PANCE-1080"
     ],
     "additionalSourceStatusChecks": [
       "PANCE-0021",
@@ -19387,11 +19407,11 @@
       "PANCE-1188"
     ],
     "remainingSourceVerificationWorkload": {
-      "questionsWithoutRecordedCompleteSourceAndClaimAdjudication": 820,
-      "referenceRecordsWithoutPublicationDateMetadata": 286,
-      "uniqueUrlsWithoutPublicationDateMetadata": 261,
-      "pre2020ReferenceRecords": 228,
-      "uniquePre2020Urls": 168,
+      "questionsWithoutRecordedCompleteSourceAndClaimAdjudication": 800,
+      "referenceRecordsWithoutPublicationDateMetadata": 277,
+      "uniqueUrlsWithoutPublicationDateMetadata": 252,
+      "pre2020ReferenceRecords": 230,
+      "uniquePre2020Urls": 170,
       "additionalCurrentnessAdjudicationRequiredForAllUndatedOrOlderSources": true
     },
     "independentClinicianReview": "not performed",
@@ -19533,6 +19553,18 @@
         "sourceCurrentnessAndClaimLevelAuditComplete": false,
         "qaPath": "content/pance/reports/batch-052-qa.json",
         "evidenceReport": "content/pance/reports/batch-052-evidence-audit-2027-01-01.md"
+      },
+      {
+        "batch": 53,
+        "questionRange": [
+          "PANCE-1061",
+          "PANCE-1080"
+        ],
+        "questionCount": 20,
+        "status": "targeted source and claim audit recorded for all 20; three older-source qualifications remain open",
+        "sourceCurrentnessAndClaimLevelAuditComplete": false,
+        "qaPath": "content/pance/reports/batch-053-qa.json",
+        "evidenceReport": "content/pance/reports/batch-053-evidence-audit-2027-01-01.md"
       }
     ],
     "targetedBatchQuestionIds": [
