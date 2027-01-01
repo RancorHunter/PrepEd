@@ -1647,7 +1647,7 @@
     },
     {
       "batch": 51,
-      "sha": "72e8c19d8368f9eccb5125c1fcc5efb54184552a",
+      "sha": "f9f7fd2823c3c30ad938843122f5b62b22a47a4a",
       "count": 20,
       "first": "PANCE-1021",
       "last": "PANCE-1040",
@@ -8111,7 +8111,7 @@
       "id": "PANCE-1028",
       "batch": 51,
       "topic": "Allergic bronchopulmonary aspergillosis",
-      "stem": "Asthma with recurrent fleeting infiltrates, central bronchiectasis, eosinophilia, and markedly elevated IgE. Diagnosis?"
+      "stem": "Asthma with recurrent fleeting infiltrates, central bronchiectasis, eosinophilia, positive Aspergillus fumigatus-specific IgE, and total IgE of 1,800 IU/mL. Diagnosis?"
     },
     {
       "id": "PANCE-1029",
@@ -19233,13 +19233,13 @@
     "questionCount": 1200,
     "batchCount": 59,
     "referenceRecords": 1324,
-    "uniqueUrls": 1047,
+    "uniqueUrls": 1040,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 316,
-    "pre2020ReferenceRecords": 224,
-    "uniquePre2020Urls": 166,
-    "questionLevelAuditsRecorded": 340,
-    "answerRationaleDistractorAuditsRecorded": 340,
+    "referencesWithoutPublicationDate": 300,
+    "pre2020ReferenceRecords": 226,
+    "uniquePre2020Urls": 167,
+    "questionLevelAuditsRecorded": 360,
+    "answerRationaleDistractorAuditsRecorded": 360,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -19247,11 +19247,11 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 050. Publication-date completeness counts both blank fields and non-date placeholders such as current online resources without displayed dates. Missing dates are not evidence of obsolescence. 340 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 051. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 360 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   },
   "sourceVerificationPass": {
     "date": "2027-01-01",
-    "status": "PARTIAL — targeted source, answer/rationale, and distractor audits recorded for selected batches; 340 questions have documented targeted checks. The remaining questions and references require source-by-source adjudication.",
+    "status": "PARTIAL — targeted source, answer/rationale, and distractor audits recorded for selected batches; 360 questions have documented targeted checks. The remaining questions and references require source-by-source adjudication.",
     "directClaimLevelQuestionsReviewed": [
       "PANCE-0176",
       "PANCE-0327",
@@ -19304,7 +19304,26 @@
       "PANCE-1017",
       "PANCE-1018",
       "PANCE-1019",
-      "PANCE-1020"
+      "PANCE-1020",
+      "PANCE-1021",
+      "PANCE-1022",
+      "PANCE-1023",
+      "PANCE-1024",
+      "PANCE-1025",
+      "PANCE-1026",
+      "PANCE-1027",
+      "PANCE-1028",
+      "PANCE-1030",
+      "PANCE-1031",
+      "PANCE-1032",
+      "PANCE-1033",
+      "PANCE-1034",
+      "PANCE-1035",
+      "PANCE-1036",
+      "PANCE-1037",
+      "PANCE-1038",
+      "PANCE-1039",
+      "PANCE-1040"
     ],
     "additionalSourceStatusChecks": [
       "PANCE-0021",
@@ -19348,11 +19367,11 @@
       "PANCE-1188"
     ],
     "remainingSourceVerificationWorkload": {
-      "questionsWithoutRecordedCompleteSourceAndClaimAdjudication": 860,
-      "referenceRecordsWithoutPublicationDateMetadata": 316,
-      "uniqueUrlsWithoutPublicationDateMetadata": 287,
-      "pre2020ReferenceRecords": 224,
-      "uniquePre2020Urls": 166,
+      "questionsWithoutRecordedCompleteSourceAndClaimAdjudication": 840,
+      "referenceRecordsWithoutPublicationDateMetadata": 300,
+      "uniqueUrlsWithoutPublicationDateMetadata": 273,
+      "pre2020ReferenceRecords": 226,
+      "uniquePre2020Urls": 167,
       "additionalCurrentnessAdjudicationRequiredForAllUndatedOrOlderSources": true
     },
     "independentClinicianReview": "not performed",
@@ -19470,6 +19489,18 @@
         "sourceCurrentnessAndClaimLevelAuditComplete": false,
         "qaPath": "content/pance/reports/batch-050-qa.json",
         "evidenceReport": "content/pance/reports/batch-050-evidence-audit-2027-01-01.md"
+      },
+      {
+        "batch": 51,
+        "questionRange": [
+          "PANCE-1021",
+          "PANCE-1040"
+        ],
+        "questionCount": 20,
+        "status": "targeted source and claim audit completed for all 20 questions",
+        "sourceCurrentnessAndClaimLevelAuditComplete": true,
+        "qaPath": "content/pance/reports/batch-051-qa.json",
+        "evidenceReport": "content/pance/reports/batch-051-evidence-audit-2027-01-01.md"
       }
     ],
     "targetedBatchQuestionIds": [
