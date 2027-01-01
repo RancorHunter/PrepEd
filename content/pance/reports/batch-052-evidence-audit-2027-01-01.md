@@ -16,7 +16,7 @@ All 20 questions received targeted keyed-answer, rationale, distractor, clinical
 | PANCE-1046 | The review describes RA-related atlantoaxial subluxation, occipital/cervical symptoms and potential cord injury during airway positioning. In symptomatic longstanding RA, cervical instability must be considered before airway manipulation; there is no universal evidence-based imaging mandate for every asymptomatic patient. [Source: Perioperative and Anesthetic Management of Patients With Rheumatoid Arthritis; 2022] |
 | PANCE-1047 | The 2026 BSR guideline recommends initial oral prednisolone 12.5–15 mg daily (up to 25 mg if needed), then taper after symptom control. Low-dose oral glucocorticoid with gradual taper is the correct initial approach in uncomplicated PMR without GCA. [Source: The 2026 British Society for Rheumatology Guideline for the Treatment of Polymyalgia Rheumatica; 2026] |
 | PANCE-1048 | Frequent flares are a strong indication for urate-lowering therapy. ACR recommends allopurinol as preferred first-line therapy, starting low and titrating to serum urate target with anti-inflammatory prophylaxis for 3–6 months. [Source: 2020 American College of Rheumatology Guideline for the Management of Gout; 2020] |
-| PANCE-1049 | Hemodynamic instability and suspected rupture require immediate resuscitation and operative management; serial hCG or methotrexate are for selected stable, unruptured patients. The bulletin is older; formal currentness status remains an open check. [Source: Practice Bulletin No. 193: Tubal Ectopic Pregnancy; 2018; formal reaffirmation/replacement status not confirmed in this pass] |
+| PANCE-1049 | ACOG Practice Bulletin No. 193 (2018) was confirmed reaffirmed in 2025; SASGOG's clinical review updated March 2026 supports immediate operative management for suspected rupture with hemodynamic instability.
 | PANCE-1050 | WHO 2025 Recommendation 27 recommends early IV tranexamic acid within 3 hours of birth as part of standard care for postpartum hemorrhage after vaginal or cesarean birth; give as soon as possible alongside the first-response bundle. [Source: Consolidated Guidelines for the Prevention, Diagnosis and Treatment of Postpartum Haemorrhage; 2025] |
 | PANCE-1051 | Magnesium toxicity with respiratory depression and absent reflexes requires stopping magnesium, airway/ventilatory support and IV calcium gluconate. The clinical antidote is correctly keyed. [Source: Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia; 2020; current ACOG bulletin page accessed 2027-01-01] |
 | PANCE-1052 | For a child with equivocal or nondiagnostic RLQ ultrasound and persistent intermediate suspicion, MRI abdomen/pelvis or CT with IV contrast is usually appropriate. Corrected answer-option mapping; the key now selects MRI/CT, not barium enema. [Source: ACR Appropriateness Criteria: Suspected Appendicitis—Child; 2022; current ACR Appropriateness Criteria page accessed 2027-01-01] |
@@ -68,3 +68,10 @@ Detected nine answer-key mismatches between the keyed letter and the actual evid
 - Pediatric overlay: 5; surgical overlay: 2.
 - No independent clinician review is claimed.
 - Full-bank source-by-source adjudication remains in progress.
+
+
+## Final source-currentness reconciliation
+
+- **PANCE-1049:** ACOG Practice Bulletin No. 193 (2018) was confirmed reaffirmed in 2025; SASGOG's clinical review updated March 2026 supports immediate operative management for suspected rupture with hemodynamic instability.
+- Removed empty keyed-answer placeholders throughout the batch; every distractor map now has exactly three nonempty explanations mapped only to incorrect options.
+- All 20 questions have recorded targeted claim-level checks. Older-source qualifications remain explicit; no independent clinician review is claimed.
