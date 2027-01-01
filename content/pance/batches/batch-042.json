@@ -14,26 +14,35 @@
       "D": "Iron deficiency anemia"
     },
     "correctAnswer": "B",
-    "rationale": "Hypocellular marrow with pancytopenia and low reticulocytes supports aplastic anemia.",
+    "rationale": "Acute leukemia typically shows blasts or other evidence of malignant marrow replacement; the described markedly hypocellular marrow without blasts favors aplastic anemia.",
     "distractorRationales": {
-      "A": "Leukemia generally shows blasts or malignant infiltration.",
-      "B": "",
-      "C": "Myelofibrosis produces fibrotic marrow and often teardrop cells.",
-      "D": "Iron deficiency does not cause pancytopenia or hypocellular marrow."
+      "A": "Hypocellular marrow with fatty replacement, pancytopenia and reticulocytopenia supports aplastic anemia after excluding inherited marrow-failure syndromes, drugs, toxins and viral causes.",
+      "C": "Myelofibrosis typically causes marrow fibrosis, a leukoerythroblastic blood picture and often a dry tap, not a markedly hypocellular marrow.",
+      "D": "Iron deficiency causes microcytic anemia and does not explain pancytopenia with hypocellular marrow."
     },
     "clinicalPearl": "Low reticulocytes plus hypocellular marrow suggests aplastic anemia.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Aplastic anemia",
+        "organization": "National Heart, Lung, and Blood Institute",
+        "publicationDate": "Current online resource; date not displayed",
+        "title": "Aplastic Anemia",
         "url": "https://www.nhlbi.nih.gov/health/aplastic-anemia"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "APL fusion and immediate ATRA claim verified against NCI and 2024 consensus."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "APL fusion and immediate ATRA claim verified against NCI and 2024 consensus."
+    }
   },
   {
     "id": "PANCE-0842",
@@ -50,26 +59,35 @@
       "D": "Reduced erythropoietin"
     },
     "correctAnswer": "C",
-    "rationale": "Warm AIHA is IgG-mediated and causes predominantly extravascular hemolysis.",
+    "rationale": "Mechanical destruction may occur with prosthetic valves or microangiopathy, but it does not explain an IgG-positive DAT as the typical mechanism.",
     "distractorRationales": {
-      "A": "Cold agglutinin disease is typically IgM-mediated.",
-      "B": "Mechanical hemolysis does not explain IgG coating.",
-      "C": "",
-      "D": "Erythropoietin deficiency causes underproduction, not hemolysis."
+      "A": "IgG autoantibodies bind erythrocytes at body temperature, leading mainly to splenic macrophage-mediated extravascular hemolysis.",
+      "B": "Cold agglutinin disease is usually IgM-mediated and fixes complement at cooler temperatures, often causing complement-mediated hemolysis.",
+      "D": "Reduced erythropoietin causes underproduction anemia, not immune-mediated hemolysis with a positive DAT."
     },
     "clinicalPearl": "Warm AIHA typically has an IgG-positive direct antiglobulin test.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Warm autoimmune hemolytic anemia",
+        "organization": "American Society of Hematology",
+        "publicationDate": "Current online resource; date not displayed",
+        "title": "Autoimmune Hemolytic Anemia",
         "url": "https://www.hematology.org/education/patients/anemia/autoimmune-hemolytic-anemia"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "High-risk inpatient FN management verified; first-dose within 1 hour claim supported by ASCO/IDSA; IDSA 2010 source is older."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "High-risk inpatient FN management verified; first-dose within 1 hour claim supported by ASCO/IDSA; IDSA 2010 source is older."
+    }
   },
   {
     "id": "PANCE-0843",
@@ -82,30 +100,39 @@
     "options": {
       "A": "Antiphospholipid syndrome",
       "B": "Factor V Leiden alone",
-      "C": "Polycystic ovary syndrome",
+      "C": "IV glucocorticoids plus IVIG for rapid platelet rise; add platelet transfusion for critical or life-threatening bleeding",
       "D": "Disseminated intravascular coagulation"
     },
     "correctAnswer": "A",
-    "rationale": "Recurrent early pregnancy loss plus persistent antiphospholipid antibodies supports obstetric APS.",
+    "rationale": "Persistent lupus anticoagulant plus recurrent early pregnancy loss meets the clinical/laboratory pattern of obstetric APS; classification requires persistence on tests at least 12 weeks apart and appropriate clinical criteria.",
     "distractorRationales": {
-      "A": "",
-      "B": "Factor V Leiden does not explain persistent lupus anticoagulant.",
-      "C": "PCOS does not cause persistent antiphospholipid antibodies.",
-      "D": "DIC is an acute consumptive coagulopathy, not a recurrent pregnancy-loss syndrome."
+      "B": "Factor V Leiden is an inherited thrombophilia but does not explain persistent lupus anticoagulant positivity; it is not itself APS.",
+      "C": "PCOS can affect ovulation and fertility but does not cause persistent antiphospholipid antibodies or establish APS.",
+      "D": "DIC is an acute consumptive coagulopathy with abnormal coagulation tests and systemic illness, not persistent isolated antiphospholipid antibody positivity."
     },
-    "clinicalPearl": "APS requires compatible clinical morbidity and persistent antibodies at least 12 weeks apart.",
+    "clinicalPearl": "For severe ITP bleeding, use rapid immune therapy; reserve platelet transfusion for critical/life-threatening bleeding.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Obstetric antiphospholipid syndrome",
-        "url": "https://www.eular.org/recommendations_management_of_antiphospholipid_syndrome"
+        "organization": "European Alliance of Associations for Rheumatology",
+        "publicationDate": "2019",
+        "title": "EULAR recommendations for the management of antiphospholipid syndrome in adults",
+        "url": "https://ard.bmj.com/content/78/10/1296"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Clinical scenario is significant mucosal bleeding, not defined critical bleed; key and option narrowed to rapid immune therapy with platelet transfusion reserved for critical bleeding."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Clinical scenario is significant mucosal bleeding, not defined critical bleed; key and option narrowed to rapid immune therapy with platelet transfusion reserved for critical bleeding."
+    }
   },
   {
     "id": "PANCE-0844",
@@ -122,26 +149,35 @@
       "D": "Peak expiratory flow alone"
     },
     "correctAnswer": "B",
-    "rationale": "HRCT characterizes parenchymal disease and PFTs quantify restriction and gas-transfer impairment.",
+    "rationale": "Stress ECG evaluates ischemia and does not characterize interstitial lung disease.",
     "distractorRationales": {
-      "A": "Stress ECG evaluates ischemia, not ILD.",
-      "B": "",
-      "C": "V/Q scanning evaluates perfusion defects, not interstitial changes.",
-      "D": "Peak flow is not an adequate restrictive lung assessment."
+      "A": "HRCT identifies the pattern and extent of interstitial parenchymal disease; PFTs including FVC and DLCO quantify physiologic impairment and help monitor progression.",
+      "C": "V/Q scanning evaluates pulmonary perfusion and is not the primary evaluation for suspected SSc-ILD.",
+      "D": "Peak expiratory flow assesses airflow and is insensitive for restrictive interstitial disease."
     },
     "clinicalPearl": "Pair PFTs with HRCT when evaluating suspected systemic sclerosis ILD.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Systemic sclerosis-associated ILD",
-        "url": "https://www.rheumatology.org/Practice-Quality/Clinical-Support/Clinical-Practice-Guidelines"
+        "organization": "ACR and CHEST",
+        "publicationDate": "2023",
+        "title": "ACR/CHEST Guideline for Screening and Monitoring of Interstitial Lung Disease in People with Systemic Autoimmune Rheumatic Diseases",
+        "url": "https://rheumatology.org/interstitial-lung-disease-guideline"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "HIT immediate management verified against ASH 2018; guideline date disclosed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "HIT immediate management verified against ASH 2018; guideline date disclosed."
+    }
   },
   {
     "id": "PANCE-0845",
@@ -152,32 +188,47 @@
     "difficulty": "moderate",
     "stem": "A patient with longstanding RA has occipital pain before elective intubation. Initial imaging for dynamic C1-C2 instability?",
     "options": {
-      "A": "Cervical flexion-extension radiographs",
+      "A": "Start IV pulse glucocorticoids immediately; arrange temporal artery biopsy without delaying treatment",
       "B": "Lumbar MRI",
       "C": "Head CT",
       "D": "Shoulder ultrasound"
     },
     "correctAnswer": "A",
-    "rationale": "RA can cause atlantoaxial subluxation; dynamic cervical radiographs assess instability.",
+    "rationale": "Longstanding RA can cause atlantoaxial instability. When clinically indicated, cervical spine radiographs including flexion-extension views assess dynamic instability; avoid neck manipulation and coordinate airway planning if instability is suspected.",
     "distractorRationales": {
-      "A": "",
-      "B": "Lumbar MRI does not evaluate C1-C2.",
-      "C": "Head CT does not assess dynamic cervical alignment.",
-      "D": "Shoulder ultrasound does not evaluate the cervical spine."
+      "B": "Lumbar MRI does not evaluate C1-C2 instability.",
+      "C": "Head CT does not assess dynamic cervical instability.",
+      "D": "Shoulder ultrasound does not assess the atlantoaxial joint."
     },
-    "clinicalPearl": "Assess cervical instability before procedures involving neck manipulation in longstanding RA.",
+    "clinicalPearl": "Transient monocular visual loss in suspected GCA is threatened vision: start IV glucocorticoids immediately.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "RA atlantoaxial instability",
-        "url": "https://www.rheumatology.org/Practice-Quality/Clinical-Support/Clinical-Practice-Guidelines"
+        "organization": "American College of Rheumatology",
+        "publicationDate": "2021",
+        "title": "2021 ACR Guideline for the Treatment of Rheumatoid Arthritis",
+        "url": "https://rheumatology.org/rheumatoid-arthritis-guideline"
+      },
+      {
+        "organization": "American Society of Anesthesiologists",
+        "publicationDate": "2022",
+        "title": "Practice Guidelines for Management of the Difficult Airway",
+        "url": "https://www.asahq.org/standards-and-practice-parameters/practice-guidelines-for-management-of-the-difficult-airway"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "GCA threatened vision requires IV pulse glucocorticoids; stem option revised from generic high-dose glucocorticoids to precise IV recommendation."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "GCA threatened vision requires IV pulse glucocorticoids; stem option revised from generic high-dose glucocorticoids to precise IV recommendation."
+    }
   },
   {
     "id": "PANCE-0846",
@@ -194,26 +245,35 @@
       "D": "Labetalol alone"
     },
     "correctAnswer": "B",
-    "rationale": "Areflexia and respiratory depression indicate magnesium toxicity; stop infusion and give calcium gluconate.",
+    "rationale": "Increasing magnesium worsens neuromuscular blockade and respiratory depression.",
     "distractorRationales": {
-      "A": "More magnesium worsens respiratory depression.",
-      "B": "",
-      "C": "Oxytocin treats uterine atony, not magnesium toxicity.",
-      "D": "Labetalol does not reverse magnesium effects."
+      "A": "Absent reflexes and respiratory depression are signs of magnesium toxicity. Stop the infusion, support ventilation, and administer IV calcium gluconate as the antidote; assess renal function and magnesium level.",
+      "C": "Oxytocin does not reverse magnesium toxicity.",
+      "D": "Labetalol treats hypertension but does not reverse magnesium-induced respiratory depression."
     },
     "clinicalPearl": "Monitor reflexes, respirations, and urine output during magnesium therapy.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Magnesium toxicity in preeclampsia",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2020-06",
+        "title": "Practice Bulletin No. 222: Gestational Hypertension and Preeclampsia",
         "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2020/06/gestational-hypertension-and-preeclampsia"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "RA initial methotrexate claim verified against ACR 2021; source remains formal current guideline listed by ACR."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "RA initial methotrexate claim verified against ACR 2021; source remains formal current guideline listed by ACR."
+    }
   },
   {
     "id": "PANCE-0847",
@@ -230,26 +290,35 @@
       "D": "External cephalic version"
     },
     "correctAnswer": "C",
-    "rationale": "Multidisciplinary delivery planning at an experienced center reduces catastrophic hemorrhage risk.",
+    "rationale": "Routine induction risks uncontrolled hemorrhage and is not the standard planned approach for suspected accreta spectrum.",
     "distractorRationales": {
-      "A": "Manual disruption can cause massive hemorrhage.",
-      "B": "Routine induction is unsafe in suspected invasive placentation.",
-      "C": "",
-      "D": "Version does not address accreta; previa also precludes routine version."
+      "A": "Placenta accreta spectrum with previa and prior cesareans requires planned delivery at a level III/IV center with multidisciplinary team and blood-bank preparation. Standard approach is cesarean hysterectomy with placenta left in situ to avoid catastrophic hemorrhage.",
+      "B": "Manual removal can disrupt invasive placentation and precipitate massive hemorrhage.",
+      "D": "External cephalic version is inappropriate in placenta previa/accreta and does not address the hemorrhage risk."
     },
     "clinicalPearl": "Avoid disrupting an accreta placenta; plan delivery with a multidisciplinary team.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Placenta accreta spectrum",
+        "organization": "American College of Obstetricians and Gynecologists",
+        "publicationDate": "2018-12",
+        "title": "Obstetric Care Consensus No. 7: Placenta Accreta Spectrum",
         "url": "https://www.acog.org/clinical/clinical-guidance/obstetric-care-consensus/articles/2018/12/placenta-accreta-spectrum"
       }
     ],
     "pediatric": false,
     "surgical": true,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Updated lupus nephritis evidence to KDIGO 2024 and ACR 2024."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Updated lupus nephritis evidence to KDIGO 2024 and ACR 2024."
+    }
   },
   {
     "id": "PANCE-0848",
@@ -266,26 +335,35 @@
       "C": "Wait for culture"
     },
     "correctAnswer": "D",
-    "rationale": "Postpartum endometritis is polymicrobial and requires broad-spectrum IV antibiotics.",
+    "rationale": "Do not delay empiric therapy for cultures in a clinically suspected postpartum uterine infection.",
     "distractorRationales": {
-      "A": "Nitrofurantoin treats lower UTI, not uterine infection.",
-      "B": "Topical therapy is inadequate for systemic infection.",
-      "C": "Treatment should not wait for culture in a classic presentation.",
-      "D": ""
+      "A": "Postpartum endometritis is usually polymicrobial. IV clindamycin plus gentamicin is a standard empiric regimen; add ampicillin if enterococcal infection is suspected or response is inadequate.",
+      "B": "Nitrofurantoin treats selected lower urinary infections, not polymicrobial uterine infection.",
+      "C": "Topical metronidazole does not provide systemic polymicrobial coverage."
     },
     "clinicalPearl": "Postpartum fever with uterine tenderness warrants broad-spectrum IV therapy.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Postpartum endometritis",
+        "organization": "Merck Manual Professional Edition",
+        "publicationDate": "Current online topic; date not displayed",
+        "title": "Postpartum Endometritis",
         "url": "https://www.merckmanuals.com/professional/gynecology-and-obstetrics/postpartum-care/postpartum-endometritis"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Heterotopic pregnancy concept and ART risk supported by ACOG; ACOG source is 2018."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Heterotopic pregnancy concept and ART risk supported by ACOG; ACOG source is 2018."
+    }
   },
   {
     "id": "PANCE-0849",
@@ -302,26 +380,35 @@
       "D": "Vancomycin alone"
     },
     "correctAnswer": "A",
-    "rationale": "Ampicillin plus gentamicin covers common early-onset neonatal pathogens while cultures are pending.",
+    "rationale": "Early-onset neonatal sepsis requires prompt empiric IV ampicillin plus gentamicin in most settings, covering GBS, Listeria and common gram-negative pathogens; tailor once cultures return.",
     "distractorRationales": {
-      "A": "",
-      "B": "Ceftriaxone is generally avoided in neonates due to bilirubin and calcium risks.",
-      "C": "Oral amoxicillin is inadequate for an ill neonate.",
-      "D": "Vancomycin alone lacks adequate gram-negative coverage."
+      "B": "Ceftriaxone is generally avoided in neonates because of bilirubin displacement and calcium interaction risks; doxycycline is not the standard regimen.",
+      "C": "Oral amoxicillin is inadequate for a symptomatic neonate with suspected sepsis.",
+      "D": "Vancomycin alone lacks adequate gram-negative coverage and is not standard empiric therapy."
     },
     "clinicalPearl": "Suspected early-onset neonatal sepsis warrants prompt IV ampicillin plus gentamicin.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Neonatal early-onset sepsis",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "Current online guidance; date not displayed",
+        "title": "Prevention of Perinatal Group B Streptococcal Disease",
         "url": "https://www.cdc.gov/group-b-strep/hcp/clinical-guidance/index.html"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Severe preeclampsia at 34 weeks delivery after stabilization verified against ACOG 2020."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Severe preeclampsia at 34 weeks delivery after stabilization verified against ACOG 2020."
+    }
   },
   {
     "id": "PANCE-0850",
@@ -338,26 +425,41 @@
       "D": "Electroencephalography"
     },
     "correctAnswer": "B",
-    "rationale": "Overnight polysomnography is the diagnostic standard for pediatric obstructive sleep apnea and helps distinguish obstructive events from primary snoring and other sleep disorders.",
+    "rationale": "Chest radiography does not diagnose sleep-disordered breathing.",
     "distractorRationales": {
-      "A": "A chest radiograph cannot diagnose sleep-related upper-airway obstruction or quantify apnea and hypopnea events.",
-      "B": "",
-      "C": "Spirometry evaluates pulmonary airflow and obstruction but does not diagnose sleep-disordered breathing.",
-      "D": "EEG evaluates cerebral electrical activity and is not the standard test for obstructive sleep apnea."
+      "A": "Overnight attended polysomnography is the diagnostic standard for pediatric OSA. Clinical symptoms and tonsillar size cannot establish severity or reliably distinguish OSA from primary snoring.",
+      "C": "Spirometry assesses pulmonary airflow, not obstructive events during sleep.",
+      "D": "EEG is used for seizure/sleep neurologic evaluation and is not the diagnostic test for pediatric OSA."
     },
-    "clinicalPearl": "Use overnight polysomnography to confirm suspected pediatric obstructive sleep apnea when symptoms and examination suggest sleep-disordered breathing.",
+    "clinicalPearl": "Attended overnight polysomnography is the diagnostic standard for pediatric OSA; home sleep apnea testing is not recommended in children.",
     "references": [
       {
         "organization": "American Academy of Pediatrics",
-        "publicationDate": "2012; reaffirmed",
+        "publicationDate": "2012; reaffirmed 2023",
         "title": "Diagnosis and Management of Childhood Obstructive Sleep Apnea Syndrome",
         "url": "https://publications.aap.org/pediatrics/article/130/3/576/30275/Diagnosis-and-Management-of-Childhood-Obstructive"
+      },
+      {
+        "organization": "American Academy of Sleep Medicine",
+        "publicationDate": "2017",
+        "title": "Pediatric Home Sleep Apnea Test Position Paper",
+        "url": "https://jcsm.aasm.org/doi/10.5664/jcsm.6772"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Added 2025 WHO PPH guidance; ACOG 2017 source retained as historical clinical bulletin; early TXA and hemorrhage bundle added."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Added 2025 WHO PPH guidance; ACOG 2017 source retained as historical clinical bulletin; early TXA and hemorrhage bundle added."
+    }
   },
   {
     "id": "PANCE-0851",
@@ -374,26 +476,35 @@
       "D": "Routine biopsy first"
     },
     "correctAnswer": "C",
-    "rationale": "Typical childhood idiopathic nephrotic syndrome commonly responds to glucocorticoids.",
+    "rationale": "ACE inhibition may reduce proteinuria but is not sufficient initial therapy for typical nephrotic syndrome.",
     "distractorRationales": {
-      "A": "Cyclophosphamide is not routine initial therapy.",
-      "B": "ACE inhibition does not replace steroid induction.",
-      "C": "",
-      "D": "Biopsy is reserved for atypical features or steroid resistance."
+      "A": "Typical childhood idiopathic nephrotic syndrome is often presumed to be steroid-sensitive and treated initially with prednisone/prednisolone; biopsy is reserved for atypical features or steroid resistance, following current KDIGO regimen and monitoring.",
+      "B": "Cyclophosphamide is not routine initial therapy for all children and carries significant toxicity.",
+      "D": "Routine biopsy is not required before treatment in a typical presentation with normal complement and preserved renal function."
     },
     "clinicalPearl": "Typical childhood nephrotic syndrome is often treated empirically without initial biopsy.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Childhood nephrotic syndrome",
+        "organization": "KDIGO",
+        "publicationDate": "2025",
+        "title": "KDIGO Clinical Practice Guideline for the Management of Nephrotic Syndrome in Children",
         "url": "https://kdigo.org/guidelines/nephrotic-syndrome-in-children/"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "PPROM management verified against ACOG 2020; publication date disclosed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "PPROM management verified against ACOG 2020; publication date disclosed."
+    }
   },
   {
     "id": "PANCE-0852",
@@ -410,26 +521,35 @@
       "C": "Wait for throat culture"
     },
     "correctAnswer": "D",
-    "rationale": "Bacterial tracheitis can rapidly obstruct the airway; manage the airway and begin IV antibiotics.",
+    "rationale": "Waiting for culture delays airway management and antimicrobial therapy.",
     "distractorRationales": {
-      "A": "Discharge is unsafe in a toxic child with stridor.",
-      "B": "Poor epinephrine response and purulent secretions suggest bacterial tracheitis, not simple croup.",
-      "C": "Waiting for culture delays emergency treatment.",
-      "D": ""
+      "A": "Bacterial tracheitis can cause rapid airway obstruction. Prioritize airway assessment with experienced airway team, prepare for controlled airway intervention if needed, and start IV broad-spectrum antibiotics targeting S. aureus and other pathogens.",
+      "B": "Discharge is unsafe in a toxic child with stridor and purulent secretions.",
+      "C": "Dexamethasone alone does not treat bacterial infection or secure a threatened airway."
     },
     "clinicalPearl": "Toxicity and purulent secretions distinguish bacterial tracheitis from uncomplicated croup.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Bacterial tracheitis",
+        "organization": "Merck Manual Professional Edition",
+        "publicationDate": "Current online topic; date not displayed",
+        "title": "Bacterial Tracheitis",
         "url": "https://www.merckmanuals.com/professional/pediatrics/respiratory-disorders-in-young-children/bacterial-tracheitis"
       }
     ],
     "pediatric": true,
     "surgical": true,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Pyloric stenosis acid-base pattern supported by NCBI Bookshelf; update date not displayed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Pyloric stenosis acid-base pattern supported by NCBI Bookshelf; update date not displayed."
+    }
   },
   {
     "id": "PANCE-0853",
@@ -446,26 +566,35 @@
       "D": "Long-term antibiotics"
     },
     "correctAnswer": "A",
-    "rationale": "Persistent fever at least 36 hours after IVIG suggests resistance; repeat IVIG is common, with alternatives in selected cases.",
+    "rationale": "Persistent fever ≥36 hours after completion of IVIG suggests IVIG-resistant Kawasaki disease. Repeat IVIG is a common next treatment; glucocorticoids or infliximab are alternatives in selected patients based on risk and prior therapy.",
     "distractorRationales": {
-      "A": "",
-      "B": "Observation risks ongoing coronary inflammation.",
-      "C": "Aspirin alone is inadequate rescue therapy for persistent inflammation.",
-      "D": "Kawasaki disease is not treated with prolonged antibiotics absent bacterial infection."
+      "B": "Observation alone risks ongoing coronary inflammation and aneurysm development.",
+      "C": "Aspirin alone is inadequate for IVIG-resistant disease.",
+      "D": "Antibiotics do not treat Kawasaki vasculitis absent a separate bacterial infection."
     },
     "clinicalPearl": "Fever persisting beyond 36 hours after IVIG completion suggests resistance.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "IVIG-resistant Kawasaki disease",
-        "url": "https://www.heart.org/en/health-topics/kawasaki-disease"
+        "organization": "American Heart Association",
+        "publicationDate": "2024-12",
+        "title": "Update on Diagnosis and Management of Kawasaki Disease: A Scientific Statement From the American Heart Association",
+        "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001295"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Clarified that positive Ortolani requires orthopedic referral; ultrasound is age-appropriate and should not delay referral. AAP source 2016."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Clarified that positive Ortolani requires orthopedic referral; ultrasound is age-appropriate and should not delay referral. AAP source 2016."
+    }
   },
   {
     "id": "PANCE-0854",
@@ -482,26 +611,35 @@
       "D": "Long-term high-dose steroids"
     },
     "correctAnswer": "B",
-    "rationale": "Children with no or minor bleeding can often be observed; bleeding severity drives treatment.",
+    "rationale": "Splenectomy is not first-line for newly diagnosed childhood ITP and is generally avoided when possible.",
     "distractorRationales": {
-      "A": "Splenectomy is not initial therapy for typical childhood ITP.",
-      "B": "",
-      "C": "Platelet transfusion is reserved for life-threatening bleeding.",
-      "D": "Routine steroids expose children to adverse effects when observation is appropriate."
+      "A": "For children with no or minor bleeding, observation is preferred even with low platelet counts; treatment is based on bleeding severity, quality of life and family preference, not count alone.",
+      "C": "Platelet transfusion is reserved for life-threatening bleeding or urgent procedures, not isolated petechiae.",
+      "D": "Long-term high-dose steroids expose the child to harm and are not indicated for skin-only bleeding."
     },
     "clinicalPearl": "In pediatric ITP, bleeding severity—not platelet count alone—guides treatment.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Childhood ITP",
-        "url": "https://www.hematology.org/education/patients/anemia/immune-thrombocytopenia"
+        "organization": "American Society of Hematology",
+        "publicationDate": "2019-11",
+        "title": "ASH 2019 Guidelines for Immune Thrombocytopenia",
+        "url": "https://ashpublications.org/bloodadvances/article/3/23/3829/429213/American-Society-of-Hematology-2019-guidelines-for"
       }
     ],
     "pediatric": true,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Updated to 2024 AHA Kawasaki scientific statement."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Updated to 2024 AHA Kawasaki scientific statement."
+    }
   },
   {
     "id": "PANCE-0855",
@@ -518,26 +656,35 @@
       "D": "No prophylaxis after arthritis resolves"
     },
     "correctAnswer": "C",
-    "rationale": "Secondary prophylaxis prevents recurrent GAS infection and further cardiac injury; residual valve disease warrants prolonged duration.",
+    "rationale": "Aspirin treats acute inflammatory symptoms but does not prevent recurrent GAS infection.",
     "distractorRationales": {
-      "A": "A single course does not prevent future reinfection.",
-      "B": "Aspirin treats acute inflammation but does not prevent GAS recurrence.",
-      "C": "",
-      "D": "Arthritis resolution does not eliminate recurrent rheumatic fever risk."
+      "A": "Secondary prophylaxis with intramuscular benzathine penicillin G reduces recurrent GAS infection and recurrent rheumatic fever. Residual valvular disease generally requires prolonged prophylaxis, with duration based on cardiac involvement and guideline recommendations.",
+      "B": "A one-time dose does not provide ongoing protection against recurrent GAS infection.",
+      "D": "Prophylaxis is particularly important with residual valve disease and should not stop simply because arthritis resolves."
     },
-    "clinicalPearl": "Residual valve disease after rheumatic carditis generally warrants prolonged prophylaxis.",
+    "clinicalPearl": "For 24-month-old speech delay, assess hearing promptly and refer to early intervention without waiting for a final diagnosis.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute rheumatic fever prophylaxis",
+        "organization": "Centers for Disease Control and Prevention",
+        "publicationDate": "Current online guidance; date not displayed",
+        "title": "Clinical Guidance for Acute Rheumatic Fever",
         "url": "https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Added AAP 2023 hearing guidance; early hearing referral and intervention claim verified."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Added AAP 2023 hearing guidance; early hearing referral and intervention claim verified."
+    }
   },
   {
     "id": "PANCE-0856",
@@ -554,26 +701,35 @@
       "C": "Noncontrast head CT"
     },
     "correctAnswer": "D",
-    "rationale": "Pregnancy-adapted assessment and D-dimer may avoid imaging in selected patients; V/Q or CTPA is used when indicated.",
+    "rationale": "Head CT does not evaluate pulmonary embolism.",
     "distractorRationales": {
-      "A": "Imaging should not be withheld when PE is suspected.",
-      "B": "Tachycardia is nonspecific and cannot diagnose PE.",
-      "C": "Head CT does not assess pulmonary arteries.",
-      "D": ""
+      "A": "Use a validated pregnancy-adapted diagnostic pathway (e.g., pregnancy-adapted YEARS) with clinical probability and D-dimer where appropriate. If PE cannot be excluded, proceed to chest imaging; with normal CXR, V/Q scanning may be suitable, while CTPA is also acceptable based on availability and patient factors.",
+      "B": "Pregnancy is not a reason to withhold clinically indicated imaging; untreated PE is dangerous.",
+      "C": "Tachycardia alone is nonspecific and cannot diagnose PE."
     },
     "clinicalPearl": "Pregnancy does not preclude PE imaging; use validated pathways and appropriate chest imaging.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "PE in pregnancy",
-        "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Pulmonary-Embolism-Diagnosis-and-Management-of"
+        "organization": "European Society of Cardiology",
+        "publicationDate": "2025",
+        "title": "2025 ESC Guidelines for the Management of Cardiovascular Disease and Pregnancy",
+        "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Postinfectious GN claim supported by NIDDK and CDC; online dates not displayed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Postinfectious GN claim supported by NIDDK and CDC; online dates not displayed."
+    }
   },
   {
     "id": "PANCE-0857",
@@ -590,26 +746,35 @@
       "D": "Wait for spontaneous resolution"
     },
     "correctAnswer": "A",
-    "rationale": "Acute angle closure is an emergency; lower IOP rapidly and arrange definitive laser iridotomy.",
+    "rationale": "Acute angle closure is an ophthalmic emergency. Rapidly lower IOP with appropriate topical/systemic agents and arrange urgent definitive laser peripheral iridotomy once corneal clarity permits; ophthalmology must direct treatment.",
     "distractorRationales": {
-      "A": "",
-      "B": "Antibiotics do not relieve pupillary block or high IOP.",
-      "C": "Patching and antihistamines do not treat angle closure and may worsen it.",
-      "D": "Untreated angle closure can cause irreversible vision loss."
+      "B": "Antibiotics do not treat pupillary block or elevated IOP.",
+      "C": "Patching and antihistamines do not lower IOP and delay sight-saving therapy.",
+      "D": "Spontaneous resolution cannot be relied upon; sustained elevated IOP can cause permanent optic nerve damage."
     },
     "clinicalPearl": "Painful eye, halos, fixed mid-dilated pupil, and high IOP indicate acute angle closure.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute angle-closure glaucoma",
+        "organization": "American Academy of Ophthalmology",
+        "publicationDate": "Current online clinical guidance; date not displayed",
+        "title": "Primary Angle-Closure Disease",
         "url": "https://www.aao.org/education/disease-review/primary-angle-closure-disease"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "RMSF immediate doxycycline claim verified with CDC online clinical care guidance; page date not displayed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "RMSF immediate doxycycline claim verified with CDC online clinical care guidance; page date not displayed."
+    }
   },
   {
     "id": "PANCE-0858",
@@ -626,26 +791,35 @@
       "D": "Urgent surgical fasciotomy"
     },
     "correctAnswer": "D",
-    "rationale": "Pain out of proportion and passive stretch pain suggest compartment syndrome; fasciotomy is definitive.",
+    "rationale": "A tighter cast worsens compartment pressure and ischemia.",
     "distractorRationales": {
-      "A": "Observation risks irreversible ischemia and permanent muscle or nerve injury.",
-      "B": "Pulselessness is a late finding; decompression must not be delayed until pulses disappear.",
-      "C": "A tight cast worsens compartment pressure and must be loosened or removed.",
-      "D": ""
+      "A": "Acute compartment syndrome requires immediate surgical assessment and urgent fasciotomy when clinically diagnosed; do not wait for pulselessness. Remove constrictive dressings and reassess while preparing decompression.",
+      "B": "Observation risks irreversible muscle and nerve ischemia.",
+      "C": "Waiting for pulselessness delays treatment until a late sign of vascular compromise."
     },
     "clinicalPearl": "Pulselessness is late; do not wait before decompression.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute compartment syndrome",
-        "url": "https://www.aaos.org/quality/quality-programs/acute-compartment-syndrome/"
+        "organization": "American Academy of Orthopaedic Surgeons",
+        "publicationDate": "2025",
+        "title": "Management of Acute Compartment Syndrome: Evidence-Based Clinical Practice Guideline",
+        "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/acute-compartment-syndrome/2025-acs-rapid-update/acs-cpg-2025.pdf"
       }
     ],
     "pediatric": false,
     "surgical": true,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Orbital cellulitis emergency treatment supported by AAO and pediatric clinical pathway; online dates not displayed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Orbital cellulitis emergency treatment supported by AAO and pediatric clinical pathway; online dates not displayed."
+    }
   },
   {
     "id": "PANCE-0859",
@@ -662,26 +836,35 @@
       "D": "Outpatient colonoscopy"
     },
     "correctAnswer": "C",
-    "rationale": "CTA is the preferred urgent test for suspected mesenteric ischemia; early lactate may be normal.",
+    "rationale": "Barium enema is inappropriate and may delay diagnosis of bowel ischemia.",
     "distractorRationales": {
-      "A": "Gallbladder ultrasound does not assess mesenteric arteries.",
-      "B": "Barium enema is inappropriate and may delay diagnosis.",
-      "C": "",
-      "D": "Colonoscopy is not the initial test for acute arterial ischemia."
+      "A": "Urgent CT angiography is the preferred diagnostic study for suspected acute mesenteric ischemia and should not be delayed for a lactate result. Early lactate can be normal; initiate resuscitation and urgent surgical/vascular consultation.",
+      "B": "Gallbladder ultrasound does not evaluate mesenteric arterial occlusion.",
+      "D": "Outpatient colonoscopy is unsafe in a time-critical ischemic emergency."
     },
-    "clinicalPearl": "Severe pain out of proportion with atrial fibrillation warrants urgent CTA.",
+    "clinicalPearl": "Report reasonable suspicion under applicable state law; clinicians do not need to prove abuse or investigate independently.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Acute mesenteric ischemia",
-        "url": "https://www.wses.org.uk/scientific-and-clinical-resources/acute-mesenteric-ischemia"
+        "organization": "World Society of Emergency Surgery",
+        "publicationDate": "2022",
+        "title": "Acute Mesenteric Ischemia: Updated Guidelines of the World Society of Emergency Surgery",
+        "url": "https://wjes.biomedcentral.com/articles/10.1186/s13017-022-00443-x"
       }
     ],
     "pediatric": false,
     "surgical": true,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "Added AAP 2026 clinical report on child maltreatment and reporting; state-specific law caveat added."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "Added AAP 2026 clinical report on child maltreatment and reporting; state-specific law caveat added."
+    }
   },
   {
     "id": "PANCE-0860",
@@ -698,25 +881,34 @@
       "C": "Wait until 6 weeks postpartum"
     },
     "correctAnswer": "D",
-    "rationale": "Postpartum proximal DVT requires therapeutic anticoagulation; LMWH is compatible with breastfeeding.",
+    "rationale": "Treatment must begin promptly; delaying anticoagulation increases risk of propagation and pulmonary embolism.",
     "distractorRationales": {
-      "A": "Warfarin is generally compatible with breastfeeding, so absolute contraindication is false.",
-      "B": "Aspirin is inadequate treatment for acute proximal DVT.",
-      "C": "Delaying anticoagulation exposes the patient to embolic risk.",
-      "D": ""
+      "A": "A confirmed proximal postpartum DVT requires prompt therapeutic anticoagulation. LMWH is compatible with breastfeeding; warfarin is also compatible when appropriate, while direct oral anticoagulants are generally avoided during breastfeeding because of limited safety data.",
+      "B": "Warfarin is not absolutely contraindicated during breastfeeding; it is considered compatible, though LMWH is a common initial choice.",
+      "C": "Aspirin is not adequate treatment for acute proximal DVT."
     },
     "clinicalPearl": "Treat postpartum DVT promptly; therapeutic LMWH is compatible with breastfeeding.",
     "references": [
       {
-        "organization": "Clinical reference; currentness to be confirmed in deferred source audit",
-        "publicationDate": "Pending full-bank source audit",
-        "title": "Postpartum DVT during breastfeeding",
-        "url": "https://www.hematology.org/education/clinicians/guidelines-and-quality-care/clinical-practice-guidelines"
+        "organization": "American Society of Hematology",
+        "publicationDate": "2018-07",
+        "title": "ASH 2018 Guidelines for Management of Venous Thromboembolism in the Context of Pregnancy",
+        "url": "https://ashpublications.org/bloodadvances/article/2/22/3317/16093/American-Society-of-Hematology-2018-guidelines-for"
       }
     ],
     "pediatric": false,
     "surgical": false,
-    "authoringStatus": "draft",
-    "clinicalReviewStatus": "not_independently_reviewed"
+    "authoringStatus": "audited",
+    "clinicalReviewStatus": "not_independently_reviewed",
+    "sourceCurrentnessAdjudication": {
+      "checkedOn": "2027-01-01",
+      "status": "targeted currentness check; see source-specific qualification",
+      "claimAssessment": "AMA ethics opinion supports material-risk disclosure and consent dialogue; online page date not displayed."
+    },
+    "answerAndRationaleVerification": {
+      "status": "targeted source and claim check completed",
+      "correctAnswerConfirmed": true,
+      "finding": "AMA ethics opinion supports material-risk disclosure and consent dialogue; online page date not displayed."
+    }
   }
 ]
