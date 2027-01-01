@@ -374,3 +374,29 @@ Batch 049 (PANCE-0981–PANCE-1000) has been mapped by the primary clinical obje
 This batch includes adult congenital and prosthetic-valve disease, peripheral vasospasm, occupational lung disease, hereditary and analgesic-associated renal disease, male genitourinary emergencies and STI treatment, benign bone neoplasms, infected urinary obstruction, bite prophylaxis, myeloproliferative and leukemic disorders, psychiatric diagnoses, and obstetric emergencies/early pregnancy evaluation. Osteoid osteoma and osteochondroma are assigned to the closest musculoskeletal cluster because the current taxonomy has no dedicated bone-neoplasm cluster; this is a taxonomy-granularity gap, not evidence that those conditions are fully represented. Fournier gangrene is likewise assigned to the closest male genitourinary cluster and should be explicitly represented in the condition-level traceability review.
 
 Across Batches 049–062, **280 of 1,260 questions** now have explicit primary taxonomy assignments. The other 980 questions remain to be mapped. These primary associations do not establish adequate coverage of every condition, clinical task, or the 164 illustrative headings.
+
+
+## Addendum — Batch 048 mapping (2027-01-01)
+
+Batch 048 (PANCE-0961–PANCE-0980) has been mapped according to each question's primary clinical decision or learning objective. All 20 records have valid `topicInventoryId` values and matching reverse associations in the topic inventory.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0961, PANCE-0962 | 2 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0963, PANCE-0979 | 2 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0964, PANCE-0965 | 2 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0966 | 1 |
+| PANCE-GENIT-004 — Bladder, penile, and urethral disorders | PANCE-0967, PANCE-0968 | 2 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0969 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0970, PANCE-0971 | 2 |
+| PANCE-INFEC-001 — Sepsis, bacteremia, and systemic infection | PANCE-0972 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0973 | 1 |
+| PANCE-INFEC-005 — Fungal, mycobacterial, and opportunistic infections | PANCE-0974 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0975 | 1 |
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0976 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0977, PANCE-0978 | 2 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0980 | 1 |
+
+The batch adds congenital-shunt pulmonary vascular disease, urgent surgical management of endocarditis complications, connective-tissue-associated peripheral vasospasm, occupational pneumoconiosis/asthma, HIV-associated glomerular disease, penile disorders, Paget disease and bone/soft-tissue neoplasm workup, biliary-source sepsis, rabies exposure management, persistent fungal bloodstream infection, myeloproliferative disorders, diabetic eye screening/treatment, renovascular hypertension, and spinal epidural abscess. Several topics require more explicit taxonomy granularity: secondary Raynaud phenomenon/connective-tissue disease, Paget disease, primary bone/soft-tissue tumors, and rabies post-exposure management are assigned to the closest available clusters. These assignments are not claims that the relevant condition-level coverage is complete.
+
+Across Batches 048–062, **300 of 1,260 questions** now have explicit primary taxonomy assignments. The other 960 questions remain to be mapped. This mapping does not establish adequate coverage of all conditions, clinical tasks, or the 164 illustrative headings.
