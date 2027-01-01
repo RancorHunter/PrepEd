@@ -101,3 +101,15 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Added `batch-023-evidence-audit-2027-01-01.md` and reconciled `batch-023-qa.json`.
 - The machine-readable full-bank inventory has not yet been regenerated after Batches 020–023. Do not treat the older 891/1,200 inventory count or the provisional arithmetic in this progress log as authoritative until the inventory is regenerated from current batch records and QA registers.
 - Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
+
+
+## Continued evidence verification — Batch 024
+
+- **Batch 024 (PANCE-0481–PANCE-0500):** rechecked all 20 current questions, keyed answers, rationales, clinical pearls, reference-to-claim fit, source currency, and all 60 distractor explanations. Confirmed sequential unique IDs, four options per item, exactly three nonempty distractor explanations mapped only to incorrect options, and balanced answer distribution A5/B5/C5/D5.
+- Updated **PANCE-0481** to CDC's November 2, 2026 Lyme clinical testing/diagnosis guidance.
+- Qualified **PANCE-0486**: the 2025 AUA/SUFU source is a microhematuria guideline and is used only for overlapping urothelial malignancy risk factors, not misrepresented as a gross-hematuria guideline.
+- Clarified **PANCE-0496**: for a healthy patient who initiated HPV vaccination at age 12, one additional dose completes the two-dose series (minimum interval satisfied); no restart is needed after a long gap.
+- Updated **PANCE-0497** with ADA Standards of Care in Diabetes—2027, including the preconception A1C target (<6.5% if achievable without significant hypoglycemia), medication and complication review, and folic acid.
+- Added `batch-024-evidence-audit-2027-01-01.md` and reconciled `batch-024-qa.json`.
+- The machine-readable full-bank inventory has not yet been regenerated after Batches 020–024. Do not treat 891/1,200 or the provisional arithmetic of 991/1,200 as an authoritative count until inventory regeneration from current batch records and QA registers.
+- Independent clinician review and full-bank semantic duplicate adjudication remain outstanding.
