@@ -41,7 +41,9 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 
 - Completed Batch 004 (PANCE-0091–PANCE-0110): 20/20 source-currentness and claim checks, 60/60 distractor checks, QA reconciled.
 - Updated variceal bleeding to AASLD 2024, CDI to AGA 2026, and documented NICE/RCOG guideline update status.
-- Completed Batch 005 (PANCE-0111–PANCE-0130): 20/20 source-currentness and claim checks and 60/60 distractor checks; reconciled the four previously open checks for psoriasis, low-back-pain imaging, Bell palsy, and panic disorder.
+- Completed Batch 005 (PANCE-0111–PANCE-0130): 20/20 source-currentness and claim checks and 60/60 distractor checks; reconciled four previously open checks.
+- Completed Batch 006 (PANCE-0131–PANCE-0150): existing QA records 20/20 evidence checks and 60/60 distractor checks.
+- Completed Batch 007 (PANCE-0151–PANCE-0170): 20/20 source-currentness checks; closed four outstanding claim-level checks and updated sources for pyelonephritis, TTP, RSV and renal glucose handling.
 
 ## What the regenerated counts mean
 
@@ -53,7 +55,7 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 
 ## Remaining work
 
-1. Complete source-by-source currentness and claim-level verification for the remaining 535 questions.
+1. Complete source-by-source currentness and claim-level verification for the remaining 515 questions.
 2. Resolve every older/undated source qualification across already audited questions, replacing sources only when an authoritative current replacement exists.
 3. Regenerate the source inventory and per-batch QA after each audit wave; keep counts derived from actual batch JSON files.
 4. Continue checking answer keys, all distractor explanations, clinical pearls, and question claims against cited sources.
