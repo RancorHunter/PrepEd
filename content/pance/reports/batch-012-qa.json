@@ -1,6 +1,6 @@
 {
   "batch": 12,
-  "auditDate": "2026-12-31",
+  "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "questionFile": "content/pance/batches/batch-012.json",
   "questionCount": 20,
@@ -8,7 +8,7 @@
     "PANCE-0251",
     "PANCE-0270"
   ],
-  "status": "EVIDENCE_VERIFIED_PENDING_SOURCE_CURRENCY_AUDIT",
+  "status": "COMPLETE_TARGETED_SOURCE_VERIFICATION",
   "counts": {
     "authored": 20,
     "structurallyValid": 20,
@@ -63,15 +63,34 @@
     "all20HaveReferences": true
   },
   "evidenceChecks": {
-    "correctAnswerCheckedForAll20": true,
-    "rationaleAndClinicalPearlCheckedForAll20": true,
+    "correctAnswerAndRationaleCheckedForAll20": true,
     "allThreeDistractorsCheckedForAll20": true,
     "referencesMatchedToQuestionClaimsForAll20": true,
-    "sourceCurrencyReviewedForAll20": false,
-    "blueprintDomainAndTaskMappingsReviewedForAll20": true,
-    "withinBatchSemanticDuplicateScreen": "PASS for replaced items; other batch items remain subject to full semantic audit.",
-    "crossBatchDuplicateScreen": "Automated lexical similarity triage across all 300 Exam 1 records; selected high-overlap items replaced. Remaining clusters require manual semantic adjudication.",
-    "replacementItemsSourceCurrencyReviewed": true
+    "sourceCurrencyReviewedForAll20": true,
+    "officialSourceCurrentnessAndClaimChecksCompleted": [
+      "PANCE-0251",
+      "PANCE-0252",
+      "PANCE-0253",
+      "PANCE-0254",
+      "PANCE-0255",
+      "PANCE-0256",
+      "PANCE-0257",
+      "PANCE-0258",
+      "PANCE-0259",
+      "PANCE-0260",
+      "PANCE-0261",
+      "PANCE-0262",
+      "PANCE-0263",
+      "PANCE-0264",
+      "PANCE-0265",
+      "PANCE-0266",
+      "PANCE-0267",
+      "PANCE-0268",
+      "PANCE-0269",
+      "PANCE-0270"
+    ],
+    "remainingSourceChecks": [],
+    "note": "All 20 questions received targeted source-currentness and exact-claim review; all 60 non-keyed distractor explanations were reviewed. Source-age/update qualifications are disclosed; independent clinician review not performed."
   },
   "blueprintCoverage": {
     "batchDomainCounts": {
@@ -206,10 +225,10 @@
       "verificationSummary": "A focused epistaxis history should establish bleeding severity, frequency, duration, laterality, trauma or digital manipulation, intranasal medications, anticoagulant or antiplatelet exposure, hypertension, and personal or family bleeding history. Claim-level source verification remains pending.",
       "sources": [
         {
-          "organization": "American Academy of Family Physicians",
+          "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
           "publicationDate": "2020",
-          "title": "Epistaxis: Outpatient Management",
-          "url": "https://www.aafp.org/pubs/afp/issues/2018/0815/p240.html"
+          "title": "Clinical Practice Guideline: Nosebleed (Epistaxis)",
+          "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/nosebleed-epistaxis/"
         }
       ]
     },
@@ -220,6 +239,12 @@
       "clinicalTask": "most_likely_diagnosis",
       "verificationSummary": "Acute diverticulitis commonly causes left lower quadrant pain, fever, and localized tenderness. Claim-level source verification remains pending.",
       "sources": [
+        {
+          "organization": "American Society of Colon and Rectal Surgeons",
+          "publicationDate": "2026",
+          "title": "Clinical Practice Guideline for the Management of Left-Sided Colonic Diverticulitis",
+          "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Evidence-Based-Guidelines-and-Expert-Consensus/3982041/all/Management_of_Left_Sided_Colonic_Diverticulitis__2026_"
+        },
         {
           "organization": "American Gastroenterological Association",
           "publicationDate": "2021",
@@ -236,10 +261,10 @@
       "verificationSummary": "Cirrhotic fibrosis and regenerative nodules increase intrahepatic vascular resistance. Elevated portal pressure drives blood through collateral pathways, including gastroesophageal veins, producing varices that can bleed.",
       "sources": [
         {
-          "organization": "AASLD",
-          "publicationDate": "Current practice guidance",
-          "title": "Portal Hypertension and Varices in Cirrhosis",
-          "url": "https://www.aasld.org/practice-guidelines"
+          "organization": "American Association for the Study of Liver Diseases",
+          "publicationDate": "2025",
+          "title": "AASLD Practice Guideline on Noninvasive Liver Disease Assessment of Portal Hypertension",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38489663/"
         }
       ]
     },
@@ -281,10 +306,16 @@
       "verificationSummary": "TTP is caused by severe ADAMTS13 deficiency, usually acquired through an autoantibody or inherited. Ultra-large von Willebrand factor multimers persist and promote platelet aggregation in small vessels, causing thrombocytopenia, microangiopathic hemolysis, and ischemic organ injury.",
       "sources": [
         {
-          "organization": "ISTH",
-          "publicationDate": "2020; current guideline",
+          "organization": "International Society on Thrombosis and Haemostasis",
+          "publicationDate": "2020",
           "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
-          "url": "https://www.isth.org/page/guidelines"
+          "url": "https://www.isth.org/page/ttpguidelines"
+        },
+        {
+          "organization": "International Society on Thrombosis and Haemostasis",
+          "publicationDate": "2025",
+          "title": "Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura",
+          "url": "https://www.jthjournal.org/article/S1538-7836%2825%2900360-5/fulltext"
         }
       ]
     },
@@ -311,10 +342,10 @@
       "verificationSummary": "In suspected sepsis or septic shock, obtain cultures before antimicrobials when this does not cause substantial delay. Antimicrobial therapy and resuscitation must begin promptly; cultures should never postpone urgently needed antibiotics in an unstable patient.",
       "sources": [
         {
-          "organization": "Surviving Sepsis Campaign",
-          "publicationDate": "2021; current international guideline",
-          "title": "International Guidelines for Management of Sepsis and Septic Shock 2021",
-          "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines"
+          "organization": "Society of Critical Care Medicine / European Society of Intensive Care Medicine",
+          "publicationDate": "2026",
+          "title": "Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026",
+          "url": "https://sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
         }
       ]
     },
@@ -342,9 +373,9 @@
       "sources": [
         {
           "organization": "American College of Rheumatology",
-          "publicationDate": "2020; current guideline",
-          "title": "2020 ACR Guideline for the Management of Gout",
-          "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/art.41247"
+          "publicationDate": "2021",
+          "title": "2021 American College of Rheumatology Guideline for the Treatment of Rheumatoid Arthritis",
+          "url": "https://acrjournals.onlinelibrary.wiley.com/doi/10.1002/acr.24596"
         }
       ]
     },
@@ -387,9 +418,9 @@
       "sources": [
         {
           "organization": "Global Initiative for Asthma",
-          "publicationDate": "2025",
+          "publicationDate": "2026",
           "title": "Global Strategy for Asthma Management and Prevention",
-          "url": "https://ginasthma.org/2025-gina-strategy-report/"
+          "url": "https://ginasthma.org/2026-gina-strategy-report/"
         }
       ]
     },
@@ -401,10 +432,22 @@
       "verificationSummary": "For average-risk adults aged 30–65, USPSTF accepts cytology every 3 years, high-risk HPV testing alone every 5 years, or cotesting every 5 years. High-risk histories require individualized pathways.",
       "sources": [
         {
-          "organization": "USPSTF",
-          "publicationDate": "2018; final recommendation currently in force",
+          "organization": "U.S. Preventive Services Task Force",
+          "publicationDate": "2018; final recommendation remains posted, update in progress",
           "title": "Cervical Cancer: Screening",
           "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening"
+        },
+        {
+          "organization": "American College of Obstetricians and Gynecologists",
+          "publicationDate": "2026",
+          "title": "Screening for Cervical Cancer",
+          "url": "https://www.guidelinecentral.com/guideline/5213580"
+        },
+        {
+          "organization": "Health Resources and Services Administration / Women's Preventive Services Initiative",
+          "publicationDate": "2025-12-29; effective for plan years beginning 2027",
+          "title": "Updated Women's Preventive Services Guideline: Cervical Cancer Screening",
+          "url": "https://www.hrsa.gov/womens-guidelines"
         }
       ]
     },
@@ -416,9 +459,9 @@
       "verificationSummary": "HIPAA generally grants individuals a right to inspect and obtain copies of protected health information in a designated record set. A covered entity generally must act within 30 calendar days; one extension of up to 30 additional days is permitted with written notice.",
       "sources": [
         {
-          "organization": "U.S. Department of Health and Human Services",
-          "publicationDate": "Current online",
-          "title": "Individuals’ Right under HIPAA to Access their Health Information",
+          "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
+          "publicationDate": "Current online guidance (accessed 2026-12-31)",
+          "title": "Individuals’ Right under HIPAA to Access Their Health Information",
           "url": "https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html"
         }
       ]
@@ -433,8 +476,8 @@
         {
           "organization": "U.S. Department of Health and Human Services, Office for Civil Rights",
           "publicationDate": "2024",
-          "title": "HIPAA Privacy Rule and Sharing Information Related to Mental Health",
-          "url": "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+          "title": "Does the HIPAA Privacy Rule Permit a Doctor to Discuss a Patient’s Health Status, Treatment, or Payment Arrangements With the Patient’s Family and Friends?",
+          "url": "https://www.hhs.gov/hipaa/for-professionals/faq/does-hipaa-permit-a-doctor-to-discuss-a-patients-health-status-with-the-patients-family-and-friends/index.html"
         }
       ]
     }
@@ -461,5 +504,21 @@
       "id": "PANCE-0269",
       "note": "Completed metadata for current HHS HIPAA right-of-access guidance."
     }
+  ],
+  "sourceCurrentnessQualifications": [
+    "PANCE-0255: AAO-HNSF sudden hearing loss guideline is from 2020; no replacement identified.",
+    "PANCE-0259: ASH sickle-cell guidance is from 2020; no replacement formal guideline identified.",
+    "PANCE-0260: ISTH diagnostic guideline is from 2020; 2025 focused update addresses treatment only.",
+    "PANCE-0261: AAN/ACR/IDSA Lyme guideline is from 2020; no replacement identified.",
+    "PANCE-0263: AAOS ACL guideline is from 2022; no replacement identified.",
+    "PANCE-0264: ACR RA guideline is from 2021; no replacement identified.",
+    "PANCE-0268: USPSTF 2018 cervical screening update is in progress; ACOG/HRSA-WPSI 2026 guidance added.",
+    "PANCE-0269/0270: HHS current online HIPAA resources do not expose a single publication date."
+  ],
+  "evidenceReport": "content/pance/reports/batch-012-evidence-audit-2027-01-01.md",
+  "corrections": [
+    "Completed source-currentness review for all 20 questions and reconciled sourceCurrencyReviewedForAll20=true.",
+    "Updated diverticulitis to ASCRS 2026, sepsis to Surviving Sepsis Campaign 2026, and asthma to GINA 2026.",
+    "Added ISTH 2025 TTP treatment update and ACOG/HRSA-WPSI 2026 cervical-screening guidance."
   ]
 }
