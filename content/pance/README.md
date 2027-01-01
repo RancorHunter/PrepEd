@@ -344,3 +344,11 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 680 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Semantic duplicate correction — PANCE-0814 (2027-01-01)
+
+- Confirmed PANCE-0814 and PANCE-0868 were duplicate ovarian-torsion vignettes testing the same urgent laparoscopy decision.
+- Replaced PANCE-0814 with a distinct stable premenopausal hemorrhagic ovarian cyst management item, using ACR O-RADS US v2022 criteria and the ACR applicability clarification.
+- Preserved PANCE-0868 as the ovarian-torsion item. Updated Batch 040 QA, the full-bank candidate register, and the source inventory snapshot.
+- Batch 040 answer-key distribution remains A5/B5/C5/D5. No independent clinician review is claimed.
