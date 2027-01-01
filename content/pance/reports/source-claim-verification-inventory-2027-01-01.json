@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "Refreshed after complete Batch 001–004 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
+  "status": "Refreshed after complete Batch 001–005 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
   "batches": [
     {
       "batch": 1,
@@ -2317,7 +2317,7 @@
     },
     {
       "batch": 5,
-      "sha": "af21c00769db32405b609c868b5d7f850da53969",
+      "sha": "e603068fe2540baf270878230d74986b0cbbb166",
       "questionCount": 20,
       "questions": [
         {
@@ -2368,7 +2368,7 @@
           "refs": [
             {
               "organization": "American Academy of Dermatology",
-              "publicationDate": "Current online guideline (accessed 2026-12-31)",
+              "publicationDate": "2019 AAD-NPF topical-therapy guideline; current AAD guideline page accessed 2027-01-01",
               "title": "Psoriasis Clinical Guideline—Topical Therapies",
               "url": "https://www.aad.org/member/clinical-quality/guidelines/psoriasis"
             }
@@ -2536,7 +2536,7 @@
           "refs": [
             {
               "organization": "American College of Radiology",
-              "publicationDate": "2021; current appropriateness criteria",
+              "publicationDate": "2021; current appropriateness criteria accessed 2027-01-01",
               "title": "ACR Appropriateness Criteria: Low Back Pain",
               "url": "https://acsearch.acr.org/list/TopicNarrativePdf?topicId=141"
             }
@@ -2568,13 +2568,19 @@
           "stem": "A 46-year-old awakens with new left facial weakness that developed over several hours. The patient cannot wrinkle the left forehead, close the left eye tightly, or raise the left corner of the mouth. Limb strength, speech, sensation, coordination, and gait are normal. There are no ear vesicles or other focal neurologic findings. Which diagnosis is most likely?",
           "answer": "A",
           "answerText": "Bell palsy",
-          "rationale": "Acute unilateral weakness involving upper and lower face, without other neurologic deficits or an alternative cause, is characteristic of peripheral facial nerve palsy (Bell palsy). A central hemispheric lesion classically spares forehead movement, although atypical findings require urgent stroke evaluation.",
+          "rationale": "Rapid-onset unilateral weakness involving both upper and lower facial muscles, without other focal neurologic findings or an alternative cause, supports peripheral facial nerve palsy (Bell palsy). The 2013 AAO-HNSF guideline remains the published guideline; an update entered development in December 2026 but no replacement recommendations have been issued.",
           "refs": [
             {
               "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
-              "publicationDate": "2013",
+              "publicationDate": "2013; guideline update in development as of 2026-12-14",
               "title": "Clinical Practice Guideline: Bell's Palsy",
-              "url": "https://aao-hnsfjournals.onlinelibrary.wiley.com/doi/full/10.1177/0194599813505967"
+              "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/bells-palsy/"
+            },
+            {
+              "organization": "American Academy of Otolaryngology–Head and Neck Surgery Foundation",
+              "publicationDate": "2026-12-14; update development page",
+              "title": "Bell's Palsy Guideline Update—Current Development Status",
+              "url": "https://www.entnet.org/resource/cpg-bells-palsy-update/"
             }
           ]
         },
@@ -2586,12 +2592,18 @@
           "stem": "A 29-year-old has experienced several abrupt episodes of intense fear with palpitations, sweating, trembling, chest tightness, and fear of dying. The episodes are unexpected. For 6 weeks, the patient has persistently worried about another attack and stopped using public transportation. Medical and substance-related causes have been excluded. Which diagnosis is most likely?",
           "answer": "D",
           "answerText": "Panic disorder",
-          "rationale": "Panic disorder involves recurrent unexpected panic attacks followed by at least one month of persistent concern about further attacks or their consequences and/or maladaptive behavioral change. The sustained worry and avoidance meet the post-attack criterion.",
+          "rationale": "Panic disorder requires recurrent unexpected panic attacks followed by at least one month of persistent concern about further attacks or their consequences and/or maladaptive behavioral change. The six-week anticipatory worry and avoidance meet this criterion after medical and substance causes are excluded. NICE CG113 was reviewed in September 2026 and judged to need an update, but no work is scheduled.",
           "refs": [
             {
+              "organization": "MSD Manual Professional Edition",
+              "publicationDate": "Current online clinical reference; accessed 2027-01-01",
+              "title": "Panic Attacks and Panic Disorder",
+              "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/anxiety-and-trauma-and-stressor-related-disorders/panic-attacks-and-panic-disorder"
+            },
+            {
               "organization": "National Institute for Health and Care Excellence",
-              "publicationDate": "2011; current online guideline",
-              "title": "Generalised Anxiety Disorder and Panic Disorder in Adults (CG113)",
+              "publicationDate": "2011; last reviewed 2026-09-11; update needed, no development currently scheduled",
+              "title": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)",
               "url": "https://www.nice.org.uk/guidance/cg113"
             }
           ]
@@ -2693,8 +2705,13 @@
           ]
         }
       ],
-      "sourceAuditStatus": "PARTIAL_SOURCE_VERIFICATION",
-      "sourceAuditSummary": "All 20 stems, keyed answers, rationales, and distractor explanations inspected; 16 official source/claim checks completed. Added primary ACOG 2026 cervical screening statement for PANCE-0129."
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all 20 questions; source-age/update qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-005-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 6,
@@ -31446,14 +31463,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1356,
-    "uniqueUrls": 1045,
+    "referenceRecords": 1358,
+    "uniqueUrls": 1048,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 238,
-    "pre2020ReferenceRecords": 229,
-    "uniquePre2020Urls": 166,
-    "questionLevelAuditsRecorded": 665,
-    "answerRationaleDistractorAuditsRecorded": 665,
+    "pre2020ReferenceRecords": 230,
+    "uniquePre2020Urls": 168,
+    "questionLevelAuditsRecorded": 684,
+    "answerRationaleDistractorAuditsRecorded": 684,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31461,7 +31478,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Regenerated from current batch JSON files. 665 questions have recorded targeted source/claim/rationale/distractor checks; 535 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain explicitly listed in per-batch evidence reports.",
-    "uniqueUrlsWithoutPublicationDate": 214
+    "interpretation": "Regenerated from current batch JSON files. 684 questions have recorded targeted source/claim/rationale/distractor checks; 516 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain explicitly listed in per-batch evidence reports.",
+    "uniqueUrlsWithoutPublicationDate": 215
   }
 }
