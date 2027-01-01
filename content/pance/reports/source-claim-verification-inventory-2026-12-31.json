@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "inventory regenerated through Batch 057; source-level verification remains in progress",
+  "status": "inventory regenerated through Batch 058; source-level verification remains in progress",
   "batches": [
     {
       "batch": 1,
@@ -31334,7 +31334,7 @@
     },
     {
       "batch": 58,
-      "sha": "7afc0b3c761a7d1b5208bf6b81cad4fefc9f62fe",
+      "sha": "e7740b2ebff7ae789fc4b5180c65d215eb1671b1",
       "questionCount": 20,
       "questions": [
         {
@@ -31353,7 +31353,24 @@
               "title": "Consensus on Acromegaly Therapeutic Outcomes: An Update",
               "url": "https://www.nature.com/articles/s41574-025-01148-2"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Random GH secretion is pulsatile and a single random value can be misleading; it is not the preferred screening test.",
+            "C": "ACTH evaluates pituitary-adrenal signaling and does not screen for GH excess.",
+            "D": "Dexamethasone suppression evaluates hypercortisolism, not acromegaly."
+          },
+          "clinicalPearl": "Use age-adjusted IGF-1 as the initial biochemical screen for suspected acromegaly; confirm abnormal findings and assess pituitary anatomy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Age-adjusted serum IGF-1 is the preferred initial biochemical screen for acromegaly because it reflects integrated GH secretion; elevated IGF-1 is followed by confirmatory GH suppression testing as appropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Age-adjusted serum IGF-1 is the preferred initial biochemical screen for acromegaly because it reflects integrated GH secretion; elevated IGF-1 is followed by confirmatory GH suppression testing as appropriate."
+          }
         },
         {
           "id": "PANCE-1162",
@@ -31366,12 +31383,29 @@
           "rationale": "MEN1 classically involves parathyroid, pancreatic/duodenal neuroendocrine, and anterior pituitary tumors.",
           "refs": [
             {
-              "organization": "GeneReviews",
+              "organization": "GeneReviews, National Center for Biotechnology Information",
               "publicationDate": "2023",
               "title": "Multiple Endocrine Neoplasia Type 1",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK1538/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "MEN2A is associated with medullary thyroid carcinoma, pheochromocytoma, and parathyroid disease, not the characteristic pituitary-pancreatic combination.",
+            "C": "VHL predisposes to hemangioblastomas, clear-cell renal carcinoma, and pancreatic lesions but does not explain the parathyroid-pituitary pattern.",
+            "D": "NF1 is associated with neurofibromas, café-au-lait macules, and optic pathway gliomas rather than this endocrine tumor triad."
+          },
+          "clinicalPearl": "The MEN1 triad is parathyroid, pancreatic/duodenal neuroendocrine, and pituitary disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "MEN1 classically involves parathyroid, pancreatic/duodenal neuroendocrine and anterior pituitary tumors. Recurrent nephrolithiasis from hyperparathyroidism, insulinoma and prolactinoma form the characteristic triad."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "MEN1 classically involves parathyroid, pancreatic/duodenal neuroendocrine and anterior pituitary tumors. Recurrent nephrolithiasis from hyperparathyroidism, insulinoma and prolactinoma form the characteristic triad."
+          }
         },
         {
           "id": "PANCE-1163",
@@ -31386,10 +31420,27 @@
             {
               "organization": "American Diabetes Association",
               "publicationDate": "2026",
-              "title": "Standards of Care in Diabetes—Hypoglycemia and Hyperglycemic Crises",
+              "title": "Standards of Care in Diabetes—2026: Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises",
               "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S132/163927/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic-Crises"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Oral glucose is unsafe in an unconscious patient because of aspiration risk; use IV dextrose or glucagon when IV access is unavailable.",
+            "C": "Insulin would worsen profound hypoglycemia and can cause seizures, coma, or death.",
+            "D": "Treatment must not be delayed for repeat testing when severe hypoglycemia is already documented."
+          },
+          "clinicalPearl": "If a patient cannot safely take oral carbohydrate, treat severe hypoglycemia with IV dextrose or glucagon.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Severe hypoglycemia with impaired consciousness requires immediate parenteral glucose when IV access is available; oral carbohydrate is unsafe in an unconscious patient. Recheck glucose and address the cause."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Severe hypoglycemia with impaired consciousness requires immediate parenteral glucose when IV access is available; oral carbohydrate is unsafe in an unconscious patient. Recheck glucose and address the cause."
+          }
         },
         {
           "id": "PANCE-1164",
@@ -31403,11 +31454,28 @@
           "refs": [
             {
               "organization": "American Thyroid Association",
-              "publicationDate": "2016; summary updated 2026",
+              "publicationDate": "2016 guideline; summary updated 2026",
               "title": "Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis",
               "url": "https://journals.sagepub.com/doi/full/10.1089/thy.2016.0229"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Anti-dsDNA supports systemic lupus erythematosus and does not identify the cause of thyrotoxicosis.",
+            "C": "Calcitonin is a marker associated with medullary thyroid carcinoma, not Graves disease.",
+            "D": "The aldosterone-renin ratio evaluates primary aldosteronism and is unrelated to thyroid hormone excess."
+          },
+          "clinicalPearl": "When Graves disease is not clinically obvious, use TRAb, radioactive iodine uptake, or thyroid Doppler flow to determine the cause of thyrotoxicosis.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "TSH-receptor antibodies help establish Graves disease when clinical findings do not make the cause of thyrotoxicosis clear. RAI uptake or thyroid Doppler flow are alternatives in appropriate settings."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "TSH-receptor antibodies help establish Graves disease when clinical findings do not make the cause of thyrotoxicosis clear. RAI uptake or thyroid Doppler flow are alternatives in appropriate settings."
+          }
         },
         {
           "id": "PANCE-1165",
@@ -31422,10 +31490,27 @@
             {
               "organization": "International Task Force",
               "publicationDate": "2022",
-              "title": "Evaluation and Management of Hypoparathyroidism Summary Statement and Guidelines",
+              "title": "Evaluation and Management of Hypoparathyroidism: Summary Statement and Guidelines",
               "url": "https://academic.oup.com/jbmr/article/37/12/2568/7516432"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Phosphate can further lower serum calcium and worsen symptoms.",
+            "C": "Calcitonin lowers calcium and is used for hypercalcemia, the opposite problem.",
+            "D": "Loop diuretics increase urinary calcium loss and may worsen hypocalcemia."
+          },
+          "clinicalPearl": "Treat severe symptomatic hypocalcemia with IV calcium; correct concurrent magnesium deficiency.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Symptomatic acute hypocalcemia with tetany or QT prolongation requires prompt IV calcium gluconate with ECG monitoring; assess and correct concurrent magnesium deficiency."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Symptomatic acute hypocalcemia with tetany or QT prolongation requires prompt IV calcium gluconate with ECG monitoring; assess and correct concurrent magnesium deficiency."
+          }
         },
         {
           "id": "PANCE-1166",
@@ -31438,12 +31523,29 @@
           "rationale": "FSGS may be primary or secondary; HIV, obesity, reduced nephron mass, heroin exposure, and selected medications are recognized associations.",
           "refs": [
             {
-              "organization": "KDIGO",
+              "organization": "Kidney Disease: Improving Global Outcomes",
               "publicationDate": "2021",
-              "title": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases",
+              "title": "KDIGO Clinical Practice Guideline for the Management of Glomerular Diseases",
               "url": "https://kdigo.org/guidelines/gd/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Lower urinary tract infection does not cause the podocyte injury pattern of FSGS.",
+            "B": "",
+            "C": "Hyperuricemia alone is not a typical secondary cause of FSGS.",
+            "D": "Allergic rhinitis does not explain a glomerular proteinuric lesion."
+          },
+          "clinicalPearl": "FSGS requires evaluation for secondary causes, particularly HIV and adaptive hyperfiltration states.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "FSGS may be primary or secondary. HIV, obesity/adaptive hyperfiltration, reduced nephron mass, heroin and selected medications are recognized secondary associations requiring evaluation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "FSGS may be primary or secondary. HIV, obesity/adaptive hyperfiltration, reduced nephron mass, heroin and selected medications are recognized secondary associations requiring evaluation."
+          }
         },
         {
           "id": "PANCE-1167",
@@ -31457,11 +31559,28 @@
           "refs": [
             {
               "organization": "American Urological Association",
-              "publicationDate": "2014; amended 2019",
+              "publicationDate": "2014; amended 2019; current guideline page accessed 2027-01-01",
               "title": "Medical Management of Kidney Stones",
               "url": "https://www.auanet.org/guidelines-and-quality/guidelines/kidney-stones-medical-management-guideline"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Amylase evaluates pancreatic injury and does not identify urinary stone risk factors.",
+            "B": "",
+            "C": "Culture is useful when infection is suspected but does not characterize metabolic calcium oxalate risk.",
+            "D": "Renal biopsy is not indicated for routine metabolic stone evaluation."
+          },
+          "clinicalPearl": "Recurrent nephrolithiasis warrants stone analysis and 24-hour urine-directed prevention.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older guideline/source-currentness qualification remains open",
+            "claimAssessment": "AUA recommends additional metabolic testing for recurrent/high-risk stone formers, including one or two 24-hour urine collections measuring volume, pH, calcium, oxalate, uric acid, citrate, sodium, potassium and creatinine. Guideline age is disclosed; no replacement identified."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "AUA recommends additional metabolic testing for recurrent/high-risk stone formers, including one or two 24-hour urine collections measuring volume, pH, calcium, oxalate, uric acid, citrate, sodium, potassium and creatinine. Guideline age is disclosed; no replacement identified."
+          }
         },
         {
           "id": "PANCE-1168",
@@ -31474,12 +31593,29 @@
           "rationale": "Type 4 RTA results from hypoaldosteronism or aldosterone resistance, causing impaired ammonium generation and hyperkalemic non-anion-gap metabolic acidosis.",
           "refs": [
             {
-              "organization": "NIDDK",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
               "publicationDate": "2024",
               "title": "Renal Tubular Acidosis",
               "url": "https://www.niddk.nih.gov/health-information/kidney-disease/renal-tubular-acidosis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Type 1 distal RTA typically causes hypokalemia and impaired urine acidification.",
+            "B": "",
+            "C": "Type 2 proximal RTA usually causes hypokalemia and bicarbonate wasting.",
+            "D": "Respiratory alkalosis is a primary low-CO2 disorder, not hyperkalemic non-anion-gap metabolic acidosis."
+          },
+          "clinicalPearl": "Hyperkalemic non-anion-gap acidosis in diabetes suggests type 4 RTA.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Type 4 RTA is associated with hypoaldosteronism/aldosterone resistance, common in diabetic kidney disease, and produces hyperkalemic non-anion-gap metabolic acidosis with impaired ammonium excretion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Type 4 RTA is associated with hypoaldosteronism/aldosterone resistance, common in diabetic kidney disease, and produces hyperkalemic non-anion-gap metabolic acidosis with impaired ammonium excretion."
+          }
         },
         {
           "id": "PANCE-1169",
@@ -31492,12 +31628,29 @@
           "rationale": "Coal workers’ pneumoconiosis can progress to progressive massive fibrosis, characterized by large upper-lobe fibrotic opacities and worsening respiratory impairment.",
           "refs": [
             {
-              "organization": "CDC/NIOSH",
+              "organization": "CDC / National Institute for Occupational Safety and Health",
               "publicationDate": "2026",
               "title": "Black Lung",
               "url": "https://www.cdc.gov/niosh/mining/topics/black-lung.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Mesothelioma is strongly associated with asbestos exposure and typically presents with pleural disease.",
+            "B": "",
+            "C": "Acute eosinophilic pneumonia is an acute inflammatory syndrome, not a chronic occupational fibrotic progression.",
+            "D": "Pulmonary alveolar proteinosis has a different radiographic pattern and is not the classic coal-dust complication."
+          },
+          "clinicalPearl": "Coal dust exposure can cause progressive massive fibrosis with large upper-lobe opacities.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Coal workers' pneumoconiosis may progress to progressive massive fibrosis, with large upper-lobe conglomerate opacities, surrounding nodules and progressive respiratory impairment."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Coal workers' pneumoconiosis may progress to progressive massive fibrosis, with large upper-lobe conglomerate opacities, surrounding nodules and progressive respiratory impairment."
+          }
         },
         {
           "id": "PANCE-1170",
@@ -31510,12 +31663,29 @@
           "rationale": "The beryllium lymphocyte proliferation test demonstrates beryllium sensitization and supports chronic beryllium disease in an exposed worker with compatible lung disease.",
           "refs": [
             {
-              "organization": "ATSDR",
+              "organization": "Agency for Toxic Substances and Disease Registry",
               "publicationDate": "2024",
               "title": "Beryllium Toxicity: Clinical Assessment and BeLPT",
               "url": "https://archive.cdc.gov/www_atsdr_cdc_gov/csem/beryllium/patient_education.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Alpha-1 antitrypsin testing evaluates inherited protease-inhibitor deficiency, not metal sensitization.",
+            "B": "",
+            "C": "Sweat chloride evaluates cystic fibrosis.",
+            "D": "Anti-GBM antibody supports pulmonary-renal anti-GBM disease, not occupational beryllium granulomatosis."
+          },
+          "clinicalPearl": "Chronic beryllium disease can mimic sarcoidosis; establish sensitization with BeLPT.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The beryllium lymphocyte proliferation test demonstrates sensitization and supports chronic beryllium disease in an exposed worker with compatible granulomatous lung disease; it distinguishes disease from sarcoidosis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The beryllium lymphocyte proliferation test demonstrates sensitization and supports chronic beryllium disease in an exposed worker with compatible granulomatous lung disease; it distinguishes disease from sarcoidosis."
+          }
         },
         {
           "id": "PANCE-1171",
@@ -31528,12 +31698,29 @@
           "rationale": "LAM predominantly affects women and causes diffuse thin-walled cysts, airflow obstruction, and recurrent pneumothorax; serum VEGF-D can support diagnosis.",
           "refs": [
             {
-              "organization": "ATS/JRS",
+              "organization": "American Thoracic Society / Japanese Respiratory Society",
               "publicationDate": "2016",
               "title": "LAM Diagnosis and Management: Official ATS/JRS Clinical Practice Guidelines",
               "url": "https://www.atsjournals.org/doi/10.1164/rccm.201607-1384ST"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "IPF causes basilar subpleural reticulation and honeycombing rather than diffuse uniform thin-walled cysts.",
+            "B": "Sarcoidosis more often causes perilymphatic nodules and hilar/mediastinal adenopathy.",
+            "C": "",
+            "D": "Asbestosis causes basilar interstitial fibrosis and pleural plaques, not diffuse cystic lung disease."
+          },
+          "clinicalPearl": "In a woman with diffuse thin-walled lung cysts and pneumothorax, consider LAM.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older guideline/source-currentness qualification remains open",
+            "claimAssessment": "LAM predominantly affects women and causes diffuse, round, thin-walled lung cysts, airflow obstruction and recurrent pneumothorax; VEGF-D can support diagnosis. The 2016 guideline remains the identified formal ATS/JRS guideline; age disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "LAM predominantly affects women and causes diffuse, round, thin-walled lung cysts, airflow obstruction and recurrent pneumothorax; VEGF-D can support diagnosis. The 2016 guideline remains the identified formal ATS/JRS guideline; age disclosed."
+          }
         },
         {
           "id": "PANCE-1172",
@@ -31551,7 +31738,24 @@
               "title": "Pneumocystis Pneumonia: Adult and Adolescent Opportunistic Infections",
               "url": "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/pneumocystis"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine bacterial culture does not detect Pneumocystis and may be negative despite active PCP.",
+            "B": "Galactomannan is used primarily in evaluation for invasive aspergillosis and does not establish PCP.",
+            "C": "",
+            "D": "A tuberculin skin test evaluates TB infection and cannot diagnose Pneumocystis pneumonia."
+          },
+          "clinicalPearl": "Use induced sputum or BAL with staining/PCR for definitive PCP diagnosis; beta-D-glucan is sensitive but nonspecific.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "When induced sputum is nondiagnostic, BAL with organism staining and/or PCR provides a high-sensitivity microbiologic diagnosis; PCR must be interpreted with clinical context because colonization can occur."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "When induced sputum is nondiagnostic, BAL with organism staining and/or PCR provides a high-sensitivity microbiologic diagnosis; PCR must be interpreted with clinical context because colonization can occur."
+          }
         },
         {
           "id": "PANCE-1173",
@@ -31569,7 +31773,24 @@
               "title": "ACG Clinical Guideline: Ulcerative Colitis in Adults",
               "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antimotility agents can worsen colonic dilation and increase the risk of perforation in toxic megacolon.",
+            "B": "Full colonoscopy risks perforation in a severely dilated inflamed colon and should not delay stabilization or surgical assessment.",
+            "C": "",
+            "D": "Outpatient oral therapy is unsafe in a patient with systemic toxicity and marked colonic dilation."
+          },
+          "clinicalPearl": "Toxic megacolon requires close inpatient monitoring and early surgical consultation; perforation, deterioration, or failure of medical therapy may require colectomy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Toxic megacolon requires inpatient resuscitation, bowel rest, correction of fluid/electrolyte abnormalities, treatment of colitis and infection when indicated, close monitoring and early colorectal surgical consultation; avoid antimotility agents and full colonoscopy in a severely dilated colon."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Toxic megacolon requires inpatient resuscitation, bowel rest, correction of fluid/electrolyte abnormalities, treatment of colitis and infection when indicated, close monitoring and early colorectal surgical consultation; avoid antimotility agents and full colonoscopy in a severely dilated colon."
+          }
         },
         {
           "id": "PANCE-1174",
@@ -31587,7 +31808,24 @@
               "title": "Gastric Outlet Obstruction",
               "url": "https://www.merckmanuals.com/professional/gastrointestinal-disorders/gastritis-and-peptic-ulcer-disease/gastric-outlet-obstruction"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Oral intake worsens gastric retention and aspiration risk.",
+            "B": "Diuretics worsen volume depletion, hypokalemia, and metabolic alkalosis.",
+            "C": "",
+            "D": "Loperamide treats diarrhea and does not relieve mechanical gastric obstruction."
+          },
+          "clinicalPearl": "Decompress first and correct chloride, potassium, and volume deficits in gastric outlet obstruction.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Initial management includes nasogastric decompression, isotonic fluid resuscitation and correction of chloride/potassium deficits, followed by evaluation and treatment of the cause."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Initial management includes nasogastric decompression, isotonic fluid resuscitation and correction of chloride/potassium deficits, followed by evaluation and treatment of the cause."
+          }
         },
         {
           "id": "PANCE-1175",
@@ -31600,12 +31838,29 @@
           "rationale": "Severe acute cholangitis with septic shock requires urgent source control by biliary drainage, typically ERCP, in addition to resuscitation and antibiotics.",
           "refs": [
             {
-              "organization": "Tokyo Guidelines",
-              "publicationDate": "2018",
-              "title": "Tokyo Guidelines 2018: Initial Management of Acute Biliary Infection and Flowchart for Acute Cholangitis",
-              "url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.509"
+              "organization": "American Society for Gastrointestinal Endoscopy; World Society of Emergency Surgery",
+              "publicationDate": "ASGE 2021; WSES 2020",
+              "title": "ASGE Guideline on the Role of Endoscopy in the Evaluation and Management of Cholangitis; WSES Guidelines for Acute Calculous Cholecystitis",
+              "url": "https://www.giejournal.org/article/S0016-5107(20)34885-1/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Definitive gallbladder surgery does not provide immediate decompression of an infected obstructed common bile duct and must not delay drainage.",
+            "B": "Oral antibiotics alone are inadequate for septic shock with ongoing biliary obstruction; source control is required.",
+            "C": "",
+            "D": "Waiting for bilirubin to normalize leaves the obstructed infected system untreated and increases mortality risk."
+          },
+          "clinicalPearl": "In severe acute cholangitis, resuscitate, start IV antibiotics, and obtain urgent biliary drainage for source control.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Severe acute cholangitis with septic shock requires urgent biliary decompression/source control, typically ERCP, in addition to resuscitation and IV antibiotics. The 2021 ASGE guideline supports endoscopic drainage, generally within 48 hours and sooner when clinically necessary."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Severe acute cholangitis with septic shock requires urgent biliary decompression/source control, typically ERCP, in addition to resuscitation and IV antibiotics. The 2021 ASGE guideline supports endoscopic drainage, generally within 48 hours and sooner when clinically necessary."
+          }
         },
         {
           "id": "PANCE-1176",
@@ -31623,7 +31878,24 @@
               "title": "ACG Clinical Guideline: Ulcerative Colitis in Adults",
               "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Prolonging ineffective IV corticosteroids increases complications and delays effective rescue therapy or necessary surgery.",
+            "B": "Antimotility treatment and discharge are unsafe in ongoing acute severe colitis with systemic illness.",
+            "C": "Routine long-term antibiotics do not induce remission in steroid-refractory acute severe UC and may cause harm.",
+            "D": ""
+          },
+          "clinicalPearl": "Reassess response to IV corticosteroids by day 3 in acute severe UC; use infliximab or cyclosporine as rescue therapy when appropriate.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "For acute severe UC not responding adequately to IV corticosteroids by approximately day 3, rescue therapy with infliximab or cyclosporine is recommended when no immediate surgical indication exists; involve colorectal surgery."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "For acute severe UC not responding adequately to IV corticosteroids by approximately day 3, rescue therapy with infliximab or cyclosporine is recommended when no immediate surgical indication exists; involve colorectal surgery."
+          }
         },
         {
           "id": "PANCE-1177",
@@ -31641,7 +31913,24 @@
               "title": "Committee Opinion No. 713: Antenatal Corticosteroid Therapy for Fetal Maturation",
               "url": "https://pubmed.ncbi.nlm.nih.gov/28742678/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Estrogen is not used to mature fetal lungs and is inappropriate in this setting.",
+            "B": "Delivery is not automatically indicated solely by preterm labor when maternal-fetal status permits expectant management.",
+            "C": "Corticosteroids are specifically beneficial before 34 weeks when preterm birth is anticipated.",
+            "D": ""
+          },
+          "clinicalPearl": "Give antenatal corticosteroids when preterm birth is likely within the recommended gestational window.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted claim check completed; older guideline/source-currentness qualification remains open",
+            "claimAssessment": "A single course of antenatal corticosteroids is recommended when preterm delivery is likely within 7 days in the appropriate gestational window, including 29 weeks. Source date and reaffirmation metadata are disclosed."
+          },
+          "answerAndRationaleVerification": {
+            "status": "key and clinical claim checked; source-age caveat remains open",
+            "correctAnswerConfirmed": true,
+            "finding": "A single course of antenatal corticosteroids is recommended when preterm delivery is likely within 7 days in the appropriate gestational window, including 29 weeks. Source date and reaffirmation metadata are disclosed."
+          }
         },
         {
           "id": "PANCE-1178",
@@ -31656,10 +31945,27 @@
             {
               "organization": "World Health Organization",
               "publicationDate": "2022",
-              "title": "WHO recommendations on maternal and newborn care for a positive postnatal experience / preterm birth interventions",
+              "title": "WHO Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience / Preterm Birth Interventions",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK615643/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Methotrexate is used for selected ectopic pregnancies and is teratogenic.",
+            "B": "Misoprostol induces cervical ripening and uterine contractions rather than providing neuroprotection.",
+            "C": "Rho(D) immune globulin prevents alloimmunization in eligible patients and does not provide fetal neuroprotection.",
+            "D": ""
+          },
+          "clinicalPearl": "Magnesium sulfate may be used for fetal neuroprotection when very preterm delivery is imminent.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Magnesium sulfate is recommended for fetal neuroprotection when very preterm birth is imminent (typically before 32 weeks), reducing the risk of cerebral palsy; it is distinct from tocolysis and maternal seizure prophylaxis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Magnesium sulfate is recommended for fetal neuroprotection when very preterm birth is imminent (typically before 32 weeks), reducing the risk of cerebral palsy; it is distinct from tocolysis and maternal seizure prophylaxis."
+          }
         },
         {
           "id": "PANCE-1179",
@@ -31677,7 +31983,24 @@
               "title": "Meconium Aspiration Syndrome",
               "url": "https://www.merckmanuals.com/professional/pediatrics/perinatal-problems/meconium-aspiration-syndrome"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Surfactant-deficiency RDS primarily affects premature infants and classically shows low lung volumes with diffuse reticulogranular opacities.",
+            "B": "Transient tachypnea usually follows delayed fetal lung-fluid clearance and shows prominent perihilar markings and fluid in fissures.",
+            "C": "Congenital diaphragmatic hernia shows intrathoracic bowel and mediastinal shift rather than this typical aspiration pattern.",
+            "D": ""
+          },
+          "clinicalPearl": "A term infant with meconium exposure, distress, and hyperinflation suggests meconium aspiration.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "Meconium aspiration causes airway obstruction, chemical pneumonitis and air trapping; term infant respiratory distress with patchy infiltrates and hyperinflation is characteristic."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Meconium aspiration causes airway obstruction, chemical pneumonitis and air trapping; term infant respiratory distress with patchy infiltrates and hyperinflation is characteristic."
+          }
         },
         {
           "id": "PANCE-1180",
@@ -31695,9 +32018,37 @@
               "title": "ACR Appropriateness Criteria: Urinary Tract Infection—Child",
               "url": "https://acsearch.acr.org/docs/69444/Narrative/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "CT adds radiation and is not the standard reflux study.",
+            "B": "Intravenous pyelography is largely obsolete and does not replace VCUG for reflux assessment.",
+            "C": "Renal biopsy is not indicated for recurrent uncomplicated febrile UTI evaluation.",
+            "D": ""
+          },
+          "clinicalPearl": "Use VCUG selectively for recurrent febrile pediatric UTIs or concerning ultrasound findings.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "VCUG evaluates vesicoureteral reflux and is considered in children with recurrent febrile UTIs or abnormal ultrasound findings, depending on age and guideline context."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "VCUG evaluates vesicoureteral reflux and is considered in children with recurrent febrile UTIs or abnormal ultrasound findings, depending on age and guideline context."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit recorded for 20 questions; three older-source qualifications remain open",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 17,
+        "openSourceStatusIds": [
+          "PANCE-1167",
+          "PANCE-1171",
+          "PANCE-1177"
+        ],
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 59,
@@ -32073,11 +32424,11 @@
     "referenceRecords": 1324,
     "uniqueUrls": 1024,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 251,
-    "pre2020ReferenceRecords": 232,
-    "uniquePre2020Urls": 168,
-    "questionLevelAuditsRecorded": 480,
-    "answerRationaleDistractorAuditsRecorded": 480,
+    "referencesWithoutPublicationDate": 252,
+    "pre2020ReferenceRecords": 231,
+    "uniquePre2020Urls": 167,
+    "questionLevelAuditsRecorded": 500,
+    "answerRationaleDistractorAuditsRecorded": 500,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -32085,6 +32436,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 057. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 480 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 058. Publication-date completeness counts blank fields and non-date placeholders. Missing dates are not evidence of obsolescence. 500 questions have recorded targeted answer/rationale/distractor checks; full source-by-source adjudication of remaining references is in progress."
   }
 }
