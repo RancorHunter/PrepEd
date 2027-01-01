@@ -10,13 +10,13 @@
 |---|---:|
 | Questions | 1200 |
 | Batches | 59 |
-| Reference records | 1344 |
-| Unique reference URLs | 1040 |
+| Reference records | 1382 |
+| Unique reference URLs | 1066 |
 | References without URLs | 0 |
-| References without verified publication-date metadata | 231 |
-| Unique URLs without verified publication-date metadata | 209 |
-| Pre-2020 reference records | 228 |
-| Unique pre-2020 URLs | 165 |
+| References without verified publication-date metadata | 244 |
+| Unique URLs without verified publication-date metadata | 221 |
+| Pre-2020 reference records | 234 |
+| Unique pre-2020 URLs | 172 |
 | Questions with recorded targeted source/claim/rationale/distractor checks | 802 |
 | Questions without a recorded complete targeted audit | 398 |
 
@@ -63,7 +63,7 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 
 ## Remaining work
 
-1. Complete source-by-source currentness and claim-level verification for the remaining 477 questions.
+1. Complete source-by-source currentness and claim-level verification for the remaining 398 questions.
 2. Resolve every older/undated source qualification across already audited questions, replacing sources only when an authoritative current replacement exists.
 3. Regenerate the source inventory and per-batch QA after each audit wave; keep counts derived from actual batch JSON files.
 4. Continue checking answer keys, all distractor explanations, clinical pearls, and question claims against cited sources.
