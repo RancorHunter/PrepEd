@@ -426,3 +426,30 @@ Batch 047 (PANCE-0941–PANCE-0960) has been mapped by the primary clinical obje
 This batch covers occupational/environmental pulmonary disease and acute pleural emergencies; inflammatory, pigmentary, hair, vascular and neoplastic skin disease; eating, psychotic and somatic symptom disorders; uterine disease, postmenopausal bleeding and menopause therapy; surrogate decision-making, error disclosure, medication reconciliation and palliative dyspnea treatment. Repeated dermatologic and psychiatric clusters represent different diagnoses and management/diagnostic tasks and are intentionally retained.
 
 Across Batches 047–062, **320 of 1,260 questions** now have explicit primary taxonomy assignments. The other 940 questions remain to be mapped. The mapping is a first-pass primary association, not proof of complete condition-level or 164-heading coverage.
+
+
+## Addendum — Batch 046 mapping (2027-01-01)
+
+Batch 046 (PANCE-0921–PANCE-0940) has been mapped by the primary clinical objective tested. All 20 question records now carry valid `topicInventoryId` assignments, with matching reverse associations in the topic inventory.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0921, PANCE-0922, PANCE-0925 | 3 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0923, PANCE-0924 | 2 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0926 | 1 |
+| PANCE-ENDOC-006 — Endocrine neoplasia and reproductive endocrine disorders | PANCE-0927 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0928 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0929 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0930 | 1 |
+| PANCE-GENIT-002 — Scrotal and testicular emergencies | PANCE-0931 | 1 |
+| PANCE-GENIT-004 — Bladder, penile, and urethral disorders | PANCE-0932 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0933 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0934, PANCE-0935 | 2 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0936 | 1 |
+| PANCE-INFEC-005 — Fungal, mycobacterial, and opportunistic infections | PANCE-0937, PANCE-0938 | 2 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0939 | 1 |
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0940 | 1 |
+
+The batch covers small-bowel obstruction and perforated peptic ulcer initial management, Wilson disease evaluation, hepatorenal syndrome criteria, unstable lower-GI bleeding, Cushing screening, MEN2 perioperative pheochromocytoma exclusion, HHS stabilization, postsurgical hypoparathyroidism, FSGS, testicular/bladder/renal malignancy evaluation, metastatic spinal cord compression, Duchenne muscular dystrophy, anaplasmosis, histoplasmosis, candidemia, rabies prophylaxis, and lymphoma tissue classification. Repeated GI and infectious-disease clusters are retained because the questions test distinct conditions and clinical tasks. Renal cell carcinoma is assigned to the nearest renal structural-disease cluster because the taxonomy has no dedicated renal-neoplasm cluster; this is a taxonomy-granularity gap, not proof of complete renal-cancer coverage.
+
+Across Batches 046–062, **340 of 1,260 questions** now have explicit primary taxonomy assignments. The other 920 questions remain to be mapped. Primary associations do not establish adequate condition-level coverage or coverage of all 164 illustrative headings.
