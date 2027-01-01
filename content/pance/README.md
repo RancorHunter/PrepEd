@@ -32,6 +32,9 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Batch status
 
+- **Batch 050:** 20/20 draft questions, IDs `PANCE-1001`–`PANCE-1020`; structural checks passed. Source currentness and semantic duplicate audit deferred; not independently clinician-reviewed.
+- **Batch 050 QA:** `content/pance/reports/batch-050-qa.json`.
+
 - **Batch 044:** 20/20 draft questions, IDs `PANCE-0881`–`PANCE-0900`; structural checks passed. Source currentness and semantic duplicate audit deferred; not independently clinician-reviewed.
 
 - **Batch 043:** 20/20 draft questions, IDs `PANCE-0861`–`PANCE-0880`; structural checks passed. Source currentness and semantic duplicate audit deferred; not independently clinician-reviewed.
@@ -99,7 +102,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - **Batch 030 QA:** `content/pance/reports/batch-030-qa.json`.
 - **Exam 3–4 topic coverage ledger:** `content/pance/reports/pance-gap-coverage-ledger-exams-3-4.md`.
 
-- **Cumulative inventory:** 800/1,200 populated questions across 39 batches; Exams 1–2 editorial/evidence finalization remains in progress.
+- **Cumulative inventory:** 1,020/1,200 populated questions across 50 batches; Exams 1–2 editorial/evidence finalization remains in progress.
 - **Exam 1:** 300/300 complete (PANCE-0001–PANCE-0300); all 300 source citations have completed source-currency review.
 - **Exam 2:** 300/300 populated (PANCE-0301–PANCE-0600); all eight clinical-task distributions match targets. Small content-domain deviations are recorded transparently in the cross-exam audit; no unsupported relabeling was used.
 - **Cross-exam audit:** `content/pance/reports/cross-exam-duplicate-audit-2026-12-31.md`; manual adjudication of the listed high-overlap clusters is complete. Six Batch 029 replacements and three additional confirmed duplicate replacements are documented. Exam 2 task totals match targets.
