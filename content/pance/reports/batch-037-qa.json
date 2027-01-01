@@ -2,27 +2,61 @@
   "batch": 37,
   "scope": "PANCE-0741–PANCE-0760",
   "questionCount": 20,
+  "uniqueIds": 20,
+  "answerKeyDistribution": {
+    "A": 5,
+    "B": 5,
+    "C": 5,
+    "D": 5
+  },
+  "pediatricCount": 2,
+  "surgicalCount": 2,
   "structuralValidation": "pass",
   "requiredFields": "pass",
   "answerKeyValidation": "pass",
   "duplicateIdCheck": "pass",
-  "sourceCurrentnessAndClaimVerification": "targeted checks completed for all 20 questions",
-  "corrections": [
-    "PANCE-0741 severity wording",
-    "PANCE-0743 2026 PE guideline",
-    "PANCE-0744 2026 GINA and ipratropium",
-    "PANCE-0747 potassium threshold >3.5 mEq/L",
-    "PANCE-0749 FENa limitation and draft status",
-    "PANCE-0751 2026 ASH initial therapy",
-    "PANCE-0758 final-versus-draft USPSTF status",
-    "PANCE-0759 NICE acute mania treatment and valproate restrictions",
-    "PANCE-0760 explicit PPV calculation"
-  ],
+  "sourceCurrentnessAndClaimVerification": "targeted checks completed for all 20 questions; source-to-claim and all 60 distractor explanations checked",
+  "authoringStatus": "evidence_based_verified",
+  "clinicalReviewStatus": "not_independently_reviewed",
+  "semanticDuplicateScreen": "Full-bank semantic duplicate adjudication remains outstanding; not completed in this batch audit.",
+  "sourceCurrency": "Targeted source-currentness and claim-level verification completed for all 20/20 questions; see batch-037-evidence-audit-2027-01-01.md. KDIGO 2026 AKI/AKD and USPSTF 2024 cervical-screening documents remain drafts, not final recommendations; ATA 2015 remains the published adult thyroid-nodule guideline.",
   "limitations": [
-    "KDIGO 2026 AKI document is a public-review draft, not final",
-    "USPSTF 2024 cervical-screening update is a draft, not final",
-    "NCBI Bookshelf statistical table has no publication date displayed"
+    "KDIGO 2026 AKI/AKD document remains a public-review draft, not final; removed it from PANCE-0749 references and added a 2022 FENa meta-analysis.",
+    "USPSTF 2024 cervical-screening update remains a draft; the 2018 final recommendation remains the current final statement as of 2027-01-01.",
+    "The NCBI Bookshelf statistical appendix used for PPV calculation does not display a publication date.",
+    "The 2025 ATA adult differentiated thyroid cancer guideline is distinct from thyroid-nodule evaluation; the ATA guideline index continues to list the 2015 adult nodule guideline."
   ],
-  "independentClinicianReview": "not performed",
-  "checkedOn": "2026-12-31"
+  "corrections": [
+    "PANCE-0741: added the 2025 ESC/EACTS valvular guideline and reinforced that echocardiography is required to confirm and grade aortic stenosis.",
+    "PANCE-0742: replaced an ambiguous verapamil distractor with verapamil as a rhythm-conversion drug; clarified it may be used for rate control in selected preserved-EF patients but does not convert AF.",
+    "PANCE-0743: confirmed the 2026 multisociety acute PE guideline and high-risk PE reperfusion claim.",
+    "PANCE-0744: verified 2026 GINA pediatric oxygen target (92–95%), SABA/ipratropium and early systemic steroid approach.",
+    "PANCE-0746: updated to 2026 ACG and ASCRS diverticulitis guidance.",
+    "PANCE-0748: verified the ATA official index still lists the 2015 adult thyroid-nodule guideline; distinguished it from the 2025 differentiated thyroid cancer guideline.",
+    "PANCE-0749: removed the KDIGO 2026 public-review draft from references and added a 2022 FENa systematic review/meta-analysis; retained the draft status as a caveat.",
+    "PANCE-0751: updated to 2026 ASH adult ITP guidance and added admission consideration for newly diagnosed adults with platelets <20 × 10⁹/L.",
+    "PANCE-0755: added the 2023 EBJIS SANJO guideline and clarified cultures before antibiotics except in sepsis/septic shock.",
+    "PANCE-0756: added the 2023 ACP living guideline supporting bisphosphonates as initial therapy for postmenopausal osteoporosis.",
+    "PANCE-0758: confirmed the 2024 USPSTF cervical-screening draft remains non-final and update-in-progress.",
+    "Removed keyed-answer placeholders from all distractor maps; each question now has exactly three nonempty explanations mapped only to incorrect options."
+  ],
+  "validation": {
+    "questionCount": 20,
+    "uniqueIds": 20,
+    "firstId": "PANCE-0741",
+    "lastId": "PANCE-0760",
+    "sequential": true,
+    "answerKeyDistribution": {
+      "A": 5,
+      "B": 5,
+      "C": 5,
+      "D": 5
+    },
+    "fourOptions": true,
+    "validKeys": true,
+    "exactlyThreeNonkeyedDistractors": true,
+    "rationalesPearlsReferences": true,
+    "allEvidenceVerified": true,
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
 }
