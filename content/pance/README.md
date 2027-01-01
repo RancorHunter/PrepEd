@@ -253,7 +253,7 @@ These counts do not establish that every dated source is current. All undated an
 - 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
 - Updated PANCE-1125 to ATA 2025, PANCE-1126 to the 2025 acromegaly consensus, PANCE-1128 to ADA 2026, PANCE-1130 to the 2026 EAN/ESCMID encephalitis guideline, PANCE-1131 to AHA/ASA 2026, and PANCE-1135 to AAD 2026.
 - Added a 4-month duration to PANCE-1132 to support the triptan medication-overuse threshold.
-- Two older-source qualifications remain open: PANCE-1136 (AAP 2013 AOM guideline) and PANCE-1137 (ACOG 2019 VBAC bulletin).
+- PANCE-1136: AAP 2013 remains the latest identified AOM CPG (age disclosed); PANCE-1137: ACOG PB 205 reaffirmed 2024. Both source-status checks closed.
 - Batch evidence report: `content/pance/reports/batch-056-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-056-qa.json`.
 
 ### Regenerated inventory through Batch 056
@@ -301,7 +301,7 @@ These counts do not establish that every dated source is current. All undated an
 
 - 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
 - Updated PANCE-1175 to ASGE 2021/WSES 2020 acute cholangitis guidance; PANCE-1173/1176 to ACG 2025 ulcerative colitis guidance; PANCE-1169 to CDC/NIOSH 2026; PANCE-1172 to NIH 2026; and PANCE-1174/1179 to Merck 2025.
-- Three older-source qualifications remain open: PANCE-1167 (AUA stone guideline 2014/amended 2019), PANCE-1171 (ATS/JRS LAM guideline 2016), and PANCE-1177 (ACOG CO 713 reaffirmed 2020).
+- PANCE-1167 updated to the 2026 AUA medical stone guideline; PANCE-1171 remains on the latest identified 2016 ATS/JRS LAM CPG (age disclosed); PANCE-1177 ACOG CO 713 reaffirmed 2020, with no later replacement identified for 29-week use.
 - Batch evidence report: `content/pance/reports/batch-058-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-058-qa.json`.
 
 ### Regenerated inventory through Batch 058
