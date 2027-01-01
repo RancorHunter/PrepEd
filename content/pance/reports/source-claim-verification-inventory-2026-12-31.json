@@ -18315,7 +18315,7 @@
     },
     {
       "batch": 40,
-      "sha": "92dca4c5ca53d6c0de8ca5fbb05511959c2ed85c",
+      "sha": "d5e72211108811c86b4a52549743f632620b1157",
       "questionCount": 20,
       "questions": [
         {
@@ -18326,15 +18326,32 @@
           "stem": "A patient with a prosthetic valve has fever and a new regurgitant murmur. Blood cultures remain negative after several days of antibiotics taken before admission. What is the best next diagnostic approach?",
           "answer": "A",
           "answerText": "Obtain additional blood cultures and targeted serology/PCR for fastidious causes such as Coxiella and Bartonella",
-          "rationale": "Prior antibiotics and fastidious pathogens can produce culture-negative endocarditis. Continue a structured workup rather than excluding infection.",
+          "rationale": "Prior antibiotic exposure is a common cause of blood culture-negative infective endocarditis, but fastidious organisms (especially Coxiella burnetii and Bartonella spp.) must also be considered. Repeat blood cultures when clinically appropriate and coordinate a structured workup with microbiology, including targeted serology and PCR based on exposure and epidemiology. In a prosthetic-valve patient, negative cultures do not exclude endocarditis.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Culture-negative infective endocarditis",
-              "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000296"
+              "organization": "European Society of Cardiology",
+              "title": "2023 ESC Guidelines for the Management of Endocarditis",
+              "url": "https://academic.oup.com/eurheartj/article/44/39/3948/7243107",
+              "publicationDate": "2023-08"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Negative cultures after antibiotics do not exclude endocarditis.",
+            "C": "NBTE is a differential, not proven by negative cultures.",
+            "D": "ASO does not identify typical endocarditis pathogens."
+          },
+          "clinicalPearl": "Culture-negative endocarditis requires targeted testing for fastidious organisms and review of prior antimicrobial exposure.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "2023 ESC endocarditis guideline replaces older AHA 2015 source",
+            "claimAssessment": "ESC identifies prior antibiotic treatment as a common cause of culture-negative IE and recommends targeted serology for Coxiella, Bartonella and other fastidious organisms, with PCR as indicated."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed next diagnostic approach is correct; updated source and added epidemiology-guided testing nuance."
+          }
         },
         {
           "id": "PANCE-0802",
@@ -18347,12 +18364,29 @@
           "rationale": "Tamponade causing shock requires immediate pericardial decompression; definitive surgical drainage may be needed depending on cause.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Unstable cardiac tamponade",
-              "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Pericardial-Diseases"
+              "organization": "European Society of Cardiology",
+              "title": "2025 ESC Guidelines for the Management of Myocarditis and Pericarditis",
+              "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+              "publicationDate": "2025-10"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Diuresis reduces preload and worsens tamponade physiology.",
+            "C": "Beta blockade can impair compensatory cardiac output.",
+            "D": "MRI delays lifesaving treatment."
+          },
+          "clinicalPearl": "Tamponade with hemodynamic compromise requires urgent drainage.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "2025 ESC guideline supersedes 2015 pericardial guideline",
+            "claimAssessment": "Cardiac tamponade with shock requires urgent decompression. The 2025 ESC guideline states echo/fluoroscopy-guided pericardiocentesis is indicated for tamponade; surgical drainage is required when percutaneous drainage is not feasible or purulent effusion is present."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The patient is hemodynamically unstable with chamber collapse; urgent ultrasound-guided pericardiocentesis is the appropriate immediate intervention."
+          }
         },
         {
           "id": "PANCE-0803",
@@ -18362,15 +18396,32 @@
           "stem": "A COPD patient remains dyspneic after initial therapy. ABG shows pH 7.27 and PaCO2 68 mm Hg. He is alert and protects his airway. Next step?",
           "answer": "A",
           "answerText": "Start bilevel noninvasive ventilation",
-          "rationale": "Persistent acute hypercapnic respiratory acidosis in a cooperative patient is an indication for NIV.",
+          "rationale": "Acute hypercapnic respiratory failure with respiratory acidosis (pH 7.27, PaCO₂ 68 mm Hg) in an alert patient who can protect the airway is an indication for bilevel noninvasive ventilation. GOLD 2026 recommends NIV for hypercarbic respiratory failure unless contraindicated, with serial blood-gas and clinical reassessment; intubate if NIV fails or the patient deteriorates.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "COPD exacerbation requiring NIV",
-              "url": "https://goldcopd.org/2025-gold-report/"
+              "organization": "Global Initiative for Chronic Obstructive Lung Disease",
+              "title": "GOLD 2026 Report: Global Strategy for the Diagnosis, Management, and Prevention of COPD",
+              "url": "https://goldcopd.org/wp-content/uploads/2026/01/GOLD-REPORT-2026-v1.3-8Dec2025_WMV2.pdf",
+              "publicationDate": "2025-12 (2026 Report)"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Intubation is for NIV failure, contraindications, or deterioration.",
+            "C": "Sedation without ventilation risks worsening hypoventilation.",
+            "D": "Excess oxygen can worsen hypercapnia; use controlled oxygenation."
+          },
+          "clinicalPearl": "NIV is indicated for COPD exacerbation with persistent acute respiratory acidosis when no contraindication exists.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current GOLD 2026 report",
+            "claimAssessment": "GOLD 2026 recommends NIV for hypercarbic respiratory failure unless contraindicated and describes serial gas monitoring; NIV improves gas exchange and reduces intubation and mortality."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed bilevel NIV is correct for acute hypercapnic respiratory acidosis in a cooperative patient."
+          }
         },
         {
           "id": "PANCE-0804",
@@ -18383,12 +18434,29 @@
           "rationale": "Stridor at rest indicates moderate croup. Give corticosteroid and nebulized epinephrine for rapid temporary relief, then observe for recurrence.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Moderate viral croup",
-              "url": "https://www.cps.ca/en/documents/position/acute-management-of-croup"
+              "organization": "Canadian Paediatric Society",
+              "title": "Acute Management of Croup in the Emergency Department",
+              "url": "https://cps.ca/en/documents/position/acute-management-of-croup",
+              "publicationDate": "2017"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Antibiotics are not routine for viral croup.",
+            "C": "Albuterol treats lower-airway bronchospasm, not subglottic edema.",
+            "D": "Symptoms may recur as epinephrine wears off."
+          },
+          "clinicalPearl": "Stridor at rest warrants epinephrine plus corticosteroid and observation.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "CPS position statement published 2017; no replacement identified in this pass",
+            "claimAssessment": "Stridor at rest indicates at least moderate croup. Corticosteroids are recommended; nebulized epinephrine provides rapid temporary relief for moderate/severe symptoms and requires observation for recurrence."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Dexamethasone plus nebulized epinephrine and observation are supported. The CPS source is older; it remains the identified current position statement in this pass."
+          }
         },
         {
           "id": "PANCE-0805",
@@ -18398,15 +18466,38 @@
           "stem": "A patient has diffuse rigidity and CT evidence of perforated appendicitis with free air and fluid. After initial resuscitation, next management?",
           "answer": "A",
           "answerText": "Broad-spectrum IV antibiotics and urgent operative source control",
-          "rationale": "Perforation with generalized peritonitis requires antimicrobial therapy and urgent surgical source control.",
+          "rationale": "Perforated appendicitis with diffuse peritonitis requires prompt broad-spectrum IV antibiotics, resuscitation, and urgent definitive source control. Do not delay source control while waiting for laboratory normalization; antibiotic duration is guided by adequacy of source control and clinical response.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Perforated appendicitis with peritonitis",
-              "url": "https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/"
+              "organization": "Surgical Infection Society",
+              "title": "The Surgical Infection Society Guidelines on the Management of Intra-Abdominal Infection: 2024 Update",
+              "url": "https://journals.sagepub.com/doi/full/10.1089/sur.2024.137",
+              "publicationDate": "2024"
+            },
+            {
+              "organization": "Society of American Gastrointestinal and Endoscopic Surgeons",
+              "title": "Guideline for the Diagnosis and Treatment of Appendicitis",
+              "url": "https://www.sages.org/publications/guidelines/guideline-for-the-diagnosis-and-treatment-of-appendicitis/",
+              "publicationDate": "2024"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Outpatient therapy is unsafe with generalized peritonitis.",
+            "C": "Colonoscopy delays acute treatment.",
+            "D": "Laboratory normalization is not a prerequisite for source control."
+          },
+          "clinicalPearl": "Perforated appendicitis with diffuse peritonitis is a source-control emergency.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "2024 Surgical Infection Society source-control update plus SAGES appendicitis guideline",
+            "claimAssessment": "SIS recommends a source-control procedure to remove infected tissue/fluid or stop ongoing contamination. This patient has perforation and generalized peritonitis, so urgent operative source control with IV broad-spectrum antibiotics is indicated."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed management is correct; updated the supporting source to 2024 intra-abdominal infection guidance."
+          }
         },
         {
           "id": "PANCE-0806",
@@ -18416,15 +18507,37 @@
           "stem": "A stable infant has ultrasound-confirmed ileocolic intussusception. Pneumatic enema reduction fails; there is no free air. Next step?",
           "answer": "B",
           "answerText": "Urgent pediatric surgical consultation for operative reduction",
-          "rationale": "Failed nonoperative reduction requires surgical management; stability permits controlled operative reduction.",
+          "rationale": "When enema reduction of ileocolic intussusception fails, pediatric surgery should direct next management. Depending on the child's stability, degree of reduction, and local expertise, a carefully selected repeat enema may be considered; persistent failure requires operative reduction. The absence of free air does not justify discharge or observation alone.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Intussusception after failed enema",
+              "organization": "NCBI Bookshelf / StatPearls",
+              "title": "Intussusception",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK431078/"
+            },
+            {
+              "organization": "University of Missouri Pediatric Service Line",
+              "title": "Pediatric Ileocolic Intussusception Clinical Practice Guideline",
+              "url": "https://medicine.missouri.edu/sites/default/files/em/Intussusception_CPG.pdf",
+              "publicationDate": "2026-08"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Repeated attempts increase perforation risk.",
+            "B": "",
+            "C": "Antidiarrheals do not treat mechanical obstruction.",
+            "D": "Stable vital signs do not resolve persistent intussusception."
+          },
+          "clinicalPearl": "Failed enema reduction is an indication for operative management.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current institutional pathway updated August 2026 plus NCBI review",
+            "claimAssessment": "Failed enema reduction requires pediatric surgical involvement; repeat enema versus operative reduction is individualized, and persistent intussusception needs surgical reduction."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The answer's urgent surgical consultation is correct. Clarified that a repeat enema can be considered selectively rather than implying every failed first attempt proceeds directly to operation."
+          }
         },
         {
           "id": "PANCE-0807",
@@ -18437,12 +18550,29 @@
           "rationale": "An inadequate cortisol response to synthetic ACTH confirms impaired adrenal reserve; do not delay treatment in adrenal crisis.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Primary adrenal insufficiency",
-              "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency"
+              "organization": "Endocrine Society",
+              "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+              "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency",
+              "publicationDate": "2016-12"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Water deprivation evaluates diabetes insipidus.",
+            "B": "",
+            "C": "Dexamethasone suppression evaluates hypercortisolism.",
+            "D": "Metanephrines screen for catecholamine-secreting tumors."
+          },
+          "clinicalPearl": "Cosyntropin testing confirms adrenal insufficiency; ACTH helps distinguish primary disease.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Endocrine Society 2016 guideline; still the identified formal guideline",
+            "claimAssessment": "The standard-dose 250-μg corticotropin stimulation test is the recommended confirmatory test when the patient's condition allows. In suspected adrenal crisis, IV hydrocortisone must be given immediately before test results are available."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The patient is described as stable, so cosyntropin stimulation is appropriate. Treatment must not be delayed if crisis develops."
+          }
         },
         {
           "id": "PANCE-0808",
@@ -18455,12 +18585,33 @@
           "rationale": "Suspected urinary retention causing postrenal AKI should be rapidly confirmed and relieved, then evaluate for ongoing obstruction and postobstructive diuresis.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Postrenal acute kidney injury",
+              "organization": "National Institute of Diabetes and Digestive and Kidney Diseases",
+              "title": "Urinary Retention",
               "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-retention"
+            },
+            {
+              "organization": "Merck Manual Professional Edition",
+              "title": "Obstructive Uropathy",
+              "url": "https://www.merckmanuals.com/professional/genitourinary-disorders/obstructive-uropathy"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Biopsy is inappropriate before treating obvious obstruction.",
+            "B": "",
+            "C": "Delay risks ongoing obstructive injury.",
+            "D": "Steroids do not treat bladder outlet obstruction."
+          },
+          "clinicalPearl": "Relieve urinary retention promptly in suspected postrenal AKI.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current NIDDK and Merck information; dates not displayed",
+            "claimAssessment": "A distended bladder with oliguria and rising creatinine in a patient with BPH suggests acute urinary retention causing postrenal AKI. Confirm promptly with bladder scan and relieve obstruction with catheterization; monitor for postobstructive diuresis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed initial action is appropriate; confirm retention and decompress without delay."
+          }
         },
         {
           "id": "PANCE-0809",
@@ -18469,16 +18620,33 @@
           "task": "diagnostic_studies",
           "stem": "A patient presents 18 hours after a thunderclap headache with meningismus. Noncontrast CT is negative, but suspicion for SAH remains high. Next step?",
           "answer": "B",
-          "answerText": "Lumbar puncture for xanthochromia and RBCs, unless contraindicated",
-          "rationale": "A negative CT obtained well beyond the early high-sensitivity window does not reliably exclude SAH; additional testing is warranted.",
+          "answerText": "Perform additional SAH testing with lumbar puncture or CT angiography after shared decision-making",
+          "rationale": "A normal noncontrast CT obtained 18 hours after thunderclap headache does not reliably exclude subarachnoid hemorrhage. If risk remains after a negative CT, ACEP's Level C recommendation supports further evaluation with lumbar puncture or CT angiography; choose after discussing diagnostic strengths, limitations and patient factors. LP is appropriate when meningismus is present and there is no contraindication.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Subarachnoid hemorrhage after negative delayed CT",
-              "url": "https://www.acep.org/patient-care/clinical-policies/headache"
+              "organization": "American College of Emergency Physicians",
+              "title": "Clinical Policy: Critical Issues in the Evaluation and Management of Adult Patients Presenting to the Emergency Department With Acute Headache",
+              "url": "https://www.acep.org/siteassets/sites/acep/media/clinical-policies/cp-headache.pdf",
+              "publicationDate": "2019-10; summary updated 2026-08-27"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "A negative delayed CT alone may miss SAH.",
+            "B": "",
+            "C": "EEG does not evaluate suspected aneurysmal bleeding.",
+            "D": "Migraine therapy must not replace exclusion of dangerous secondary headache."
+          },
+          "clinicalPearl": "A negative CT more than 6 hours after onset may require further testing if suspicion persists.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "ACEP 2019 policy; current summary updated 2026",
+            "claimAssessment": "ACEP states that in an adult still at risk for SAH after a negative noncontrast CT, either LP or CTA may be used. A CT within six hours is the high-sensitivity rule-out scenario; this CT was delayed 18 hours."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The original single-answer LP option was overly restrictive because ACEP recognizes CTA as an alternative. Revised option to include LP or CTA after shared decision-making."
+          }
         },
         {
           "id": "PANCE-0810",
@@ -18491,12 +18659,29 @@
           "rationale": "A brief generalized seizure occurring once in 24 hours in a neurologically healthy child aged 6–60 months is simple febrile seizure; testing is guided by clinical findings.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Simple febrile seizure",
-              "url": "https://www.aap.org/en/patient-care/febrile-seizures/"
+              "organization": "American Academy of Pediatrics",
+              "title": "Febrile Seizures: Guideline for the Neurodiagnostic Evaluation of the Child With a Simple Febrile Seizure",
+              "url": "https://publications.aap.org/pediatrics/article/127/2/389/65189/Febrile-Seizures-Guideline-for-the-Neurodiagnostic",
+              "publicationDate": "2011-02"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Chronic antiseizure medication is not indicated.",
+            "B": "",
+            "C": "Routine MRI is unnecessary in an uncomplicated case.",
+            "D": "LP is reserved for concern for meningitis or specific indications."
+          },
+          "clinicalPearl": "Simple febrile seizures do not require routine EEG, neuroimaging, or chronic antiseizure therapy.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "AAP 2011 guideline; no newer replacement identified in this pass",
+            "claimAssessment": "A simple febrile seizure is generalized, lasts <15 minutes, occurs once in 24 hours in a neurologically healthy child 6–60 months old. Routine EEG, neuroimaging and chronic antiseizure therapy are not recommended; evaluation targets the fever source and meningitis signs."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The 3-minute generalized single seizure and return to baseline fit a simple febrile seizure; routine neurologic testing is unnecessary absent other indications."
+          }
         },
         {
           "id": "PANCE-0811",
@@ -18506,15 +18691,38 @@
           "stem": "A contaminated open tibial shaft fracture is identified after trauma. Distal perfusion is intact. Early management?",
           "answer": "C",
           "answerText": "Sterile wound coverage, prompt IV antibiotics, tetanus assessment, immobilization, and urgent orthopedic debridement",
-          "rationale": "Open fractures require prompt antimicrobial prophylaxis, sterile coverage, immobilization, tetanus assessment, and urgent orthopedic management.",
+          "rationale": "For an open tibial fracture, promptly cover the wound with a sterile dressing, immobilize the limb, assess neurovascular status and tetanus status, and administer IV antibiotics as soon as possible (ideally within 1 hour). Arrange urgent orthopedic management and irrigation/debridement; the 2024 trauma consensus recommends washout/debridement within 24 hours. Do not probe the wound or delay antibiotics for cultures.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Open tibial fracture",
-              "url": "https://www.aaos.org/quality/quality-programs/trauma/clinical-practice-guidelines/"
+              "organization": "American Association for the Surgery of Trauma Critical Care Committee",
+              "title": "Antibiotic Prophylaxis in Injury: Clinical Consensus Document",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11149135/",
+              "publicationDate": "2024-06"
+            },
+            {
+              "organization": "American Academy of Orthopaedic Surgeons",
+              "title": "Open Fractures",
+              "url": "https://www.orthoinfo.org/diseases--conditions/broken-bones/open-fractures",
+              "publicationDate": "Current OrthoInfo information; date not displayed"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Repeated probing increases tissue injury and contamination.",
+            "B": "Antibiotics should not be delayed for cultures.",
+            "C": "",
+            "D": "A tight cast impairs swelling assessment and wound access."
+          },
+          "clinicalPearl": "Administer IV antibiotics promptly in open fractures; do not delay for cultures.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "2024 AAST consensus plus AAOS patient information",
+            "claimAssessment": "Open fractures require immediate antibiotic prophylaxis based on Gustilo severity, tetanus assessment, sterile coverage and timely operative washout/debridement. AAST consensus recommends antibiotics within 1 hour and debridement within 24 hours."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed initial management is correct; clarified time-sensitive antibiotic and debridement priorities."
+          }
         },
         {
           "id": "PANCE-0812",
@@ -18528,11 +18736,28 @@
           "refs": [
             {
               "organization": "American Society of Hematology",
-              "publicationDate": "2020",
-              "title": "ASH Guidelines for Sickle Cell Disease: Transfusion Support",
-              "url": "https://ashpublications.org/bloodadvances/article/4/2/327/440607/American-Society-of-Hematology-2020-guidelines-for"
+              "title": "ASH 2020 Guidelines for Sickle Cell Disease: Transfusion Support",
+              "url": "https://ashpublications.org/bloodadvances/article/4/2/327/440607/American-Society-of-Hematology-2020-guidelines-for",
+              "publicationDate": "2020-01"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Iron does not treat acute chest syndrome and may worsen iron overload in a chronically transfused patient.",
+            "B": "Progressive hypoxemia and multilobar disease despite initial treatment require escalation rather than outpatient management.",
+            "C": "",
+            "D": "Anticoagulation does not reverse sickling-related pulmonary injury and is not sole treatment unless a separate thromboembolic indication exists."
+          },
+          "clinicalPearl": "Use red-cell exchange for severe or rapidly progressive acute chest syndrome, especially with worsening hypoxemia or respiratory failure.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "ASH 2020 transfusion guideline; no newer replacement identified in this pass",
+            "claimAssessment": "ASH suggests automated or manual red-cell exchange over simple transfusion for severe acute chest syndrome. Rapidly worsening hypoxemia, multilobar infiltrates and respiratory distress despite initial therapy support exchange transfusion."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The clinical presentation is severe/progressive ACS; urgent exchange is appropriate. Recommendation is conditional and based on very low-certainty evidence."
+          }
         },
         {
           "id": "PANCE-0813",
@@ -18541,16 +18766,39 @@
           "task": "clinical_intervention",
           "stem": "A 7-week-old infant has fever, lethargy, poor feeding, and bulging fontanelle. Blood cultures are obtained. What next?",
           "answer": "C",
-          "answerText": "Start age-appropriate empiric IV antibiotics promptly; do not delay for imaging or LP if unstable",
-          "rationale": "Suspected meningitis in a young infant is an emergency; begin empiric parenteral therapy promptly, with LP/imaging timing determined by stability and contraindications.",
+          "answerText": "Start empiric IV ceftriaxone plus vancomycin promptly; perform LP first only if clinically stable and do not delay therapy for imaging or LP if unstable",
+          "rationale": "A 7-week-old with lethargy and a bulging fontanelle is ill-appearing with suspected meningitis; the AAP well-appearing febrile-infant pathway does not apply to this presentation. Obtain blood cultures and perform LP before antibiotics only if the infant is clinically stable and it will not delay treatment. Start age-appropriate empiric IV therapy promptly (commonly ceftriaxone plus vancomycin for suspected bacterial meningitis at 29–60 days, with acyclovir when HSV is suspected), guided by local protocols and infectious-disease consultation.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Bacterial meningitis in young infant",
-              "url": "https://www.cdc.gov/meningitis/about/index.html"
+              "organization": "American Academy of Pediatrics",
+              "title": "Evaluation and Management of Well-Appearing Febrile Infants 8 to 60 Days Old",
+              "url": "https://publications.aap.org/pediatrics/article/148/2/e2021052228/180223/Clinical-Practice-Guideline-for-the-Management-of",
+              "publicationDate": "2021-08"
+            },
+            {
+              "organization": "UCSF Infectious Diseases Management Program",
+              "title": "Meningitis: Empiric Therapy for Infants 29–60 Days Old",
+              "url": "https://idmp.ucsf.edu/content/meningitis-0",
+              "publicationDate": "Current online guidance; date not displayed"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting for cultures risks rapid deterioration.",
+            "B": "Oral outpatient therapy is inadequate.",
+            "C": "",
+            "D": "Routine CT before antibiotics is not required and can delay care."
+          },
+          "clinicalPearl": "In suspected infant meningitis, avoid diagnostic delays to empiric antibiotics.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "AAP well-appearing infant guideline explicitly not applicable to ill-appearing infant; UCSF 29–60 day meningitis regimen used for age-specific support",
+            "claimAssessment": "Lethargy and bulging fontanelle are concerning neurologic signs. For 29–60 day infants with suspected meningitis, UCSF recommends ceftriaxone plus vancomycin and acyclovir when HSV is suspected; LP precedes antibiotics only if clinically stable."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The generic prompt was made age-specific and safer. It now distinguishes a stable infant eligible for LP before antibiotics from an unstable infant in whom treatment must not be delayed."
+          }
         },
         {
           "id": "PANCE-0814",
@@ -18563,12 +18811,29 @@
           "rationale": "Ovarian torsion is time-sensitive; preserved Doppler flow does not exclude it. Urgent operative evaluation and ovarian-preserving detorsion are indicated.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Ovarian torsion",
-              "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2019/08/adnexal-torsion-in-adolescents"
+              "organization": "American College of Obstetricians and Gynecologists",
+              "title": "Committee Opinion No. 783: Adnexal Torsion in Adolescents",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/31348223/",
+              "publicationDate": "2019-08"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Observation risks ovarian ischemia.",
+            "B": "PID does not fit the classic acute torsion presentation.",
+            "C": "",
+            "D": "Endometrial biopsy has no role in acute adnexal torsion."
+          },
+          "clinicalPearl": "Preserved arterial Doppler flow does not rule out ovarian torsion.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "ACOG 2019 committee opinion; no newer replacement identified in this pass",
+            "claimAssessment": "ACOG states Doppler flow alone should not guide decision-making and suspected torsion warrants timely diagnostic laparoscopy with detorsion and preservation of ovarian tissue."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "Acute unilateral pain, vomiting and enlarged ovary support urgent gynecologic consultation and laparoscopy despite the limitations of Doppler."
+          }
         },
         {
           "id": "PANCE-0815",
@@ -18578,15 +18843,38 @@
           "stem": "A 2-hour-old newborn is jittery and lethargic; glucose is 24 mg/dL and the infant cannot feed safely. Immediate treatment?",
           "answer": "C",
           "answerText": "IV dextrose per neonatal protocol with prompt glucose reassessment",
-          "rationale": "A symptomatic neonate with markedly low glucose and unsafe feeding requires immediate IV glucose and close monitoring.",
+          "rationale": "A symptomatic newborn with glucose 24 mg/dL who cannot feed safely requires immediate IV dextrose (typically D10W 2 mL/kg minibolus followed by an infusion per neonatal protocol) and prompt repeat glucose measurement. Do not delay treatment for confirmatory laboratory results, though obtain a laboratory sample if this does not delay therapy. Continue monitoring and investigate persistent/recurrent hypoglycemia.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Symptomatic neonatal hypoglycemia",
-              "url": "https://publications.aap.org/pediatrics/article/127/3/575/65050/Postnatal-Glucose-Homeostasis-in-Late-Preterm-and"
+              "organization": "American Academy of Pediatrics",
+              "title": "Postnatal Glucose Homeostasis in Late-Preterm and Term Infants",
+              "url": "https://publications.aap.org/pediatrics/article/127/3/e20103851/65026/Postnatal-Glucose-Homeostasis-in-Late-Preterm-and",
+              "publicationDate": "2011-03"
+            },
+            {
+              "organization": "American Academy of Pediatrics",
+              "title": "Hypoglycemia: AAP Pediatric Care Quick Reference",
+              "url": "https://publications.aap.org/pediatriccare/article/doi/10.1542/aap.ppcqr.396259/90/Hypoglycemia",
+              "publicationDate": "2024-10-30"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Honey is unsafe in infants and oral treatment is inappropriate when feeding is unsafe.",
+            "B": "Untreated symptomatic hypoglycemia can cause neurologic injury.",
+            "C": "",
+            "D": "Insulin would worsen hypoglycemia."
+          },
+          "clinicalPearl": "Symptoms plus very low neonatal glucose require immediate IV dextrose.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "AAP 2011 clinical report with 2024 AAP quick reference; formal report is older",
+            "claimAssessment": "AAP's report recommends prompt IV D10W minibolus (200 mg/kg, 2 mL/kg) and/or infusion for symptomatic neonatal hypoglycemia; 2024 AAP quick reference also includes IV dextrose as a treatment option."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "IV dextrose is correct for symptomatic hypoglycemia with unsafe feeding; added dose context and repeat monitoring. The 2011 report's age is disclosed."
+          }
         },
         {
           "id": "PANCE-0816",
@@ -18599,12 +18887,29 @@
           "rationale": "A pulseless, poorly perfused hand is limb-threatening and requires urgent reduction/stabilization followed by reassessment and vascular intervention if needed.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Supracondylar fracture with vascular compromise",
-              "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/supracondylar-humerus-fractures/"
+              "organization": "American Academy of Orthopaedic Surgeons",
+              "title": "Treatment of Pediatric Supracondylar Humerus Fractures: Clinical Practice Guideline",
+              "url": "https://www.aaos.org/quality/quality-programs/upper-extremity-programs/supracondylar-humerus-fractures/",
+              "publicationDate": "2011-05"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine follow-up risks irreversible ischemia.",
+            "B": "Uncontrolled manipulation risks further neurovascular injury.",
+            "C": "Finger movement does not establish adequate perfusion.",
+            "D": ""
+          },
+          "clinicalPearl": "A pale, cool pulseless hand is an emergency even if motor function is preserved.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "AAOS 2011 guideline; no newer replacement identified in this pass",
+            "claimAssessment": "A pale, cool, pulseless hand with delayed refill after supracondylar fracture is a poorly perfused limb and requires urgent reduction/fixation followed by vascular reassessment; persistent inadequate perfusion requires urgent vascular intervention/exploration."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed urgent reduction and reassessment are appropriate; do not confuse a well-perfused pulseless hand with a poorly perfused hand."
+          }
         },
         {
           "id": "PANCE-0817",
@@ -18617,12 +18922,34 @@
           "rationale": "Rapid onset after serotonergic interaction with clonus and hyperreflexia strongly supports serotonin toxicity.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Serotonin syndrome",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK482377/"
+              "organization": "NCBI Bookshelf / StatPearls",
+              "title": "Serotonin Syndrome",
+              "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK482377/"
+            },
+            {
+              "organization": "Irish Association for Emergency Medicine",
+              "title": "Clinical Guideline: Serotonin Syndrome",
+              "url": "https://iaem.ie/wp-content/uploads/2024/04/IAEM-Serotonin-Syndrome-V1.0.pdf",
+              "publicationDate": "2024-04"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "NMS more often has lead-pipe rigidity and hyporeflexia.",
+            "B": "Anticholinergic toxicity causes dry skin and reduced bowel sounds.",
+            "C": "Malignant hyperthermia follows triggering anesthetic exposure.",
+            "D": ""
+          },
+          "clinicalPearl": "Clonus and hyperreflexia are key findings in serotonin syndrome.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "2024 emergency medicine guideline plus current NCBI clinical review",
+            "claimAssessment": "Recent serotonergic exposure with inducible clonus plus agitation/diaphoresis or tremor with hyperreflexia meets Hunter criteria. Sertraline plus linezolid is a high-risk serotonergic interaction."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The rapid onset, inducible clonus and hyperreflexia after linezolid exposure support serotonin syndrome."
+          }
         },
         {
           "id": "PANCE-0818",
@@ -18632,15 +18959,38 @@
           "stem": "A patient can repeat risks and benefits and compare options, but insists that documented internal bleeding cannot harm them because they are uniquely immune to blood loss. Which capacity element is impaired?",
           "answer": "D",
           "answerText": "Appreciation of how information applies personally",
-          "rationale": "Appreciation is recognizing that disclosed facts and consequences apply to oneself; a fixed denial of personal risk can impair this element despite intact understanding.",
+          "rationale": "Decision-making capacity is decision-specific and commonly assessed across four abilities: communicating a choice, understanding relevant information, appreciating how the information and consequences apply personally, and reasoning about options. The patient can repeat and compare information but has a fixed belief that the documented bleeding cannot affect them; this suggests impaired appreciation. Disagreement or an unwise choice alone does not establish incapacity.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Decision-making capacity: appreciation",
-              "url": "https://www.merckmanuals.com/professional/special-subjects/legal-and-ethical-issues/consent-and-capacity"
+              "organization": "Merck Manual Professional Edition",
+              "title": "Consent and Capacity",
+              "url": "https://www.merckmanuals.com/professional/special-subjects/legal-and-ethical-issues/consent-and-capacity",
+              "publicationDate": "Current online topic; update date not displayed"
+            },
+            {
+              "organization": "Appelbaum PS",
+              "title": "Assessment of Patients' Competence to Consent to Treatment",
+              "url": "https://www.nejm.org/doi/full/10.1056/NEJMcp074045",
+              "publicationDate": "2007-11-01"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "The patient communicates a consistent choice.",
+            "B": "The patient can repeat the information.",
+            "C": "The patient compares alternatives; personal application is impaired.",
+            "D": ""
+          },
+          "clinicalPearl": "Capacity includes understanding, appreciation, reasoning, and communicating a choice.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current Merck Manual topic plus Appelbaum 2007 clinical framework",
+            "claimAssessment": "The four-abilities model distinguishes choice, understanding, appreciation and reasoning. A delusional belief that the risk cannot apply personally despite understanding the facts indicates impaired appreciation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed answer is correct; rationale now distinguishes impaired appreciation from intact understanding/reasoning and cautions against equating disagreement with incapacity."
+          }
         },
         {
           "id": "PANCE-0819",
@@ -18653,12 +19003,29 @@
           "rationale": "Necrotizing infection is a surgical emergency; imaging must not delay operative source control.",
           "refs": [
             {
-              "organization": "Authoritative clinical organization or reference",
-              "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
-              "title": "Necrotizing soft tissue infection",
-              "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/"
+              "organization": "Infectious Diseases Society of America",
+              "title": "Practice Guidelines for the Diagnosis and Management of Skin and Soft Tissue Infections: 2014 Update",
+              "url": "https://www.idsociety.org/practice-guideline/skin-and-soft-tissue-infections/",
+              "publicationDate": "2014-07"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "MRI may delay definitive treatment.",
+            "B": "Oral therapy is inadequate for life-threatening infection.",
+            "C": "Limited bedside drainage is not definitive source control.",
+            "D": ""
+          },
+          "clinicalPearl": "Do not delay surgical debridement for imaging when suspicion is high.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "IDSA 2014 guideline; no newer replacement identified in this pass",
+            "claimAssessment": "IDSA recommends prompt surgical consultation for suspected necrotizing fasciitis and broad empiric IV antibiotics because infection may be polymicrobial or monomicrobial. Surgery is the primary treatment and imaging must not delay source control."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The disproportionate pain, systemic toxicity, bullae and crepitus support necrotizing infection; immediate exploration/debridement, broad antibiotics and resuscitation are appropriate."
+          }
         },
         {
           "id": "PANCE-0820",
@@ -18671,12 +19038,28 @@
           "rationale": "Paraphimosis constricts venous and lymphatic drainage and can compromise glans perfusion. Prompt reduction after analgesia and edema control is required; refractory cases need urgent procedural intervention.",
           "refs": [
             {
-              "organization": "National Library of Medicine",
-              "publicationDate": "2024",
+              "organization": "NCBI Bookshelf / StatPearls",
               "title": "Paraphimosis",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK459233/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Delay risks progressive edema, ischemia, and tissue injury; paraphimosis is an urgent condition.",
+            "B": "Antibiotics do not relieve the constricting foreskin and are not indicated without a separate infection.",
+            "C": "Antifungal treatment does not address the mechanical constriction and vascular risk.",
+            "D": ""
+          },
+          "clinicalPearl": "Paraphimosis is a urologic emergency: reduce the retracted foreskin promptly to restore venous and lymphatic drainage.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2026-12-31",
+            "status": "Current NCBI Bookshelf clinical review; update date not displayed",
+            "claimAssessment": "Paraphimosis is diagnosed by a retracted foreskin trapped behind the glans with distal edema and constriction. Prompt manual reduction after analgesia and compression to reduce edema is first-line; refractory cases need urgent procedural/urologic intervention."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level check completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The keyed immediate manual reduction is correct; delay risks vascular compromise."
+          }
         }
       ]
     },
@@ -25681,14 +26064,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1282,
-    "uniqueUrls": 1014,
+    "referenceRecords": 1290,
+    "uniqueUrls": 1022,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 431,
-    "pre2020ReferenceRecords": 122,
-    "uniquePre2020Urls": 100,
-    "questionLevelAuditsRecorded": 120,
-    "answerRationaleDistractorAuditsRecorded": 120,
+    "referencesWithoutPublicationDate": 421,
+    "pre2020ReferenceRecords": 131,
+    "uniquePre2020Urls": 105,
+    "questionLevelAuditsRecorded": 140,
+    "answerRationaleDistractorAuditsRecorded": 140,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -25696,6 +26079,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 039. Non-date placeholders are not counted as publication dates. Missing dates are not treated as evidence of outdatedness. Source-currentness and claim-level checks are recorded for audited questions; full source-by-source adjudication of remaining references is still in progress."
+    "interpretation": "Counts regenerated from per-question inventory snapshots through Batch 040. Publication-date counts exclude non-date placeholders. Missing dates are not treated as evidence of outdatedness. Targeted source-currentness and claim-level checks are recorded for audited questions; full source-by-source adjudication of remaining references is in progress."
   }
 }
