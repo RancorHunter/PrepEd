@@ -817,3 +817,12 @@ These counts do not establish that every dated source is current. All undated an
 - New items address open-globe injury, traumatic hyphema, chemical ocular injury, esophageal button battery, adult neck masses, infectious diarrhea/rehydration, Giardia, malaria, congenital CMV, congenital toxoplasmosis, transfusion reactions, thrombosed dialysis access, and Mobitz II AV block.
 - Batch QA: 20/20 structural checks; A5/B5/C5/D5. Nineteen questions marked evidence_based_verified; PANCE-1217 remains complete_draft pending additional source-currentness/access-pathway verification. No independent clinician review is claimed.
 - Evidence report: `content/pance/reports/batch-060-evidence-audit-2027-01-01.md`.
+
+
+## Batch 061 topic-gap extension — 2027-01-01
+
+- Added 27 questions PANCE-1221–PANCE-1247; total bank count 1,247.
+- All 27 items carry explicit primary topic-inventory IDs and are linked to the corresponding cluster's associatedQuestionIds.
+- Topics include Strongyloides screening/treatment/hyperinfection, congenital syphilis evaluation/treatment, malaria chemoprophylaxis, dialysis indications/access complications, AABB transfusion thresholds, EENT trauma, nasal foreign bodies, infectious diarrhea, toxic alcohol ingestion, and transfusion reactions/alloimmunization.
+- Evidence report: `content/pance/reports/batch-061-evidence-audit-2027-01-01.md`. Companion QA: `content/pance/reports/batch-061-qa.json`.
+- Source age disclosed for CDC congenital syphilis 2021, IDSA infectious diarrhea 2017, KDOQI 2019, AABB 2023, and ACOG PB 192 (2018). ACOG reaffirmation/current status requires follow-up before reuse. No independent clinician review is claimed.
