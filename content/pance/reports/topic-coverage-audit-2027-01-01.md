@@ -133,3 +133,35 @@ Batch 058 (PANCE-1161–PANCE-1180) has been explicitly mapped to primary taxono
 The assignments cover pituitary/adrenal and other endocrine disease, renal glomerular/tubular disease and stone care, occupational/diffuse pulmonary disease, opportunistic infection, inflammatory and obstructive GI disease, biliary disease, preterm labor, neonatal respiratory disease, and pediatric urinary reflux evaluation. Lymphangioleiomyomatosis is mapped to the nearest diffuse-parenchymal pulmonary cluster; the taxonomy does not currently name LAM explicitly, so this is a taxonomy-granularity gap rather than evidence that the cluster fully covers it.
 
 Across Batches 058–062, **100 questions** now have explicit primary cluster assignments. The other 1,160 questions remain to be mapped. Cluster association remains a primary-objective index, not proof that all component conditions, clinical tasks, or the 164 illustrative headings are adequately covered. Repeated topics remain valid when they test distinct decisions.
+
+
+## Addendum — Batch 057 mapping (2027-01-01)
+
+Batch 057 (PANCE-1141–PANCE-1160) has been mapped to primary taxonomy clusters using the clinical decision tested in each stem. All 20 question records now carry a valid `topicInventoryId`, with matching reverse associations in the topic inventory.
+
+| Primary cluster | Batch 057 question IDs | Count |
+|---|---|---:|
+| PANCE-HEMAT-002 | PANCE-1141, PANCE-1142 | 2 |
+| PANCE-MUSCU-006 | PANCE-1143, PANCE-1144, PANCE-1145 | 3 |
+| PANCE-MUSCU-001 | PANCE-1146 | 1 |
+| PANCE-PULMO-001 | PANCE-1147, PANCE-1156 | 2 |
+| PANCE-PULMO-004 | PANCE-1148 | 1 |
+| PANCE-GASTR-004 | PANCE-1149 | 1 |
+| PANCE-GASTR-005 | PANCE-1150 | 1 |
+| PANCE-GASTR-003 | PANCE-1151 | 1 |
+| PANCE-GASTR-002 | PANCE-1152 | 1 |
+| PANCE-INFEC-002 | PANCE-1153 | 1 |
+| PANCE-NEURO-004 | PANCE-1154 | 1 |
+| PANCE-MUSCU-002 | PANCE-1155 | 1 |
+| PANCE-MUSCU-004 | PANCE-1157 | 1 |
+| PANCE-REPRO-001 | PANCE-1158 | 1 |
+| PANCE-REPRO-002 | PANCE-1159 | 1 |
+| PANCE-EENT-001 | PANCE-1160 | 1 |
+
+### Taxonomy-granularity limitations identified
+
+- **PANCE-1155 (developmental dysplasia of the hip):** assigned to the closest musculoskeletal injury/structural cluster, but congenital/developmental hip dysplasia is not explicitly named in that cluster.
+- **PANCE-1156 (pediatric anaphylaxis):** assigned to the closest airway/obstructive respiratory cluster because the item tests immediate airway-threatening emergency treatment; anaphylaxis/allergic emergencies are not explicitly represented in the current 89-cluster taxonomy. This is a genuine taxonomy gap, not evidence that asthma coverage substitutes for anaphylaxis coverage.
+- **PANCE-1153 (botulism):** assigned to bacterial infections by site as a toxin-mediated infectious emergency; botulism is not explicitly named in the cluster's condition list and should be checked in the heading-level traceability pass.
+
+Across Batches 057–062, **120 questions** now have explicit primary cluster assignments. This is a partial index only; the other 1,140 questions remain to be mapped. Cluster associations do not establish complete condition-level, task-level, or 164-heading coverage. Preserve repeated topics when they test distinct learning objectives.
