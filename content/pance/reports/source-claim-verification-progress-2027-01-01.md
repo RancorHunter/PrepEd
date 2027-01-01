@@ -255,3 +255,12 @@ Three Batch 001 source-status caveats remain explicit: the USPSTF HIV screening 
 - Verified PANCE-0748 against the ATA official guideline index: the published adult thyroid-nodule guideline remains 2015; the 2025 differentiated thyroid cancer guideline is separate. Confirmed the USPSTF 2024 cervical-screening draft remains non-final as of 2027-01-01.
 - Removed keyed-answer placeholders from all distractor maps; every question now has exactly three nonempty non-keyed explanations. All 20 authoring statuses are evidence_based_verified; independent clinician review remains outstanding.
 - The full-bank inventory header has been changed to identify its figures as the last recorded inventory; the counts require regeneration after subsequent batches and are not asserted as current.
+
+
+## Batch 043 final reconciliation — 2027-01-01
+
+- Reconciled PANCE-0861–PANCE-0880 after rechecking the saved batch, prior source/claim evidence, and every distractor map.
+- Found and removed a blank keyed-answer placeholder from each of the 20 distractor maps. Each now contains exactly three nonempty rationales mapped only to non-keyed options (60/60).
+- Added the 2026 RCOG placenta praevia guideline and 2026 ACR imaging criteria to PANCE-0865; added the ACOG 2025 interim hypertension update and clarified uncertainty around de novo postpartum magnesium initiation for PANCE-0866.
+- Added adult-inclusive BMJ 2023 and current MSD sources to PANCE-0868; explicitly qualified ACOG CO 783 as adolescent-specific.
+- Reconciled QA to evidence_based_verified for all 20 questions. Independent clinician review remains outstanding; full-bank semantic duplicate adjudication and inventory regeneration remain outstanding.
