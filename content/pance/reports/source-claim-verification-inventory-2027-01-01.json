@@ -2,7 +2,7 @@
   "auditDate": "2027-01-01",
   "branch": "feat/pance-question-bank",
   "scope": "PANCE-0001–PANCE-1200",
-  "status": "Refreshed after complete Batch 001–005 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
+  "status": "Refreshed after complete Batch 001–007 audits and targeted audits for Batches 030–035 and 038; full source-by-source adjudication remains in progress.",
   "batches": [
     {
       "batch": 1,
@@ -3084,11 +3084,18 @@
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all 20 questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-006-evidence-audit-2026-12-30.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 7,
-      "sha": "9f65bcc78937fdcd3eef06ffc09667637aea7a91",
+      "sha": "793142d0d2d9704cbecbb46ce766f95bb18374e2",
       "questionCount": 20,
       "questions": [
         {
@@ -3127,7 +3134,7 @@
           "refs": [
             {
               "organization": "American College of Cardiology/American Heart Association/Heart Failure Society of America",
-              "publicationDate": "2022",
+              "publicationDate": "2022; listed by HFSA as the latest joint ACC/AHA/HFSA HF guideline (accessed 2027-01-01)",
               "title": "Guideline for the Management of Heart Failure",
               "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001063"
             }
@@ -3162,10 +3169,16 @@
           "rationale": "Erythema multiforme is an acute immune-mediated eruption characterized by symmetric target lesions, often acrally distributed, and commonly triggered by herpes simplex infection. Mucosal involvement may occur but is usually limited in erythema multiforme major. Extensive mucosal disease, skin pain, and epidermal detachment suggest SJS/TEN instead.",
           "refs": [
             {
+              "organization": "MSD Manual Professional Edition",
+              "publicationDate": "2019 (American Family Physician clinical review; accessed 2027-01-01)",
+              "title": "Erythema Multiforme",
+              "url": "https://www.msdmanuals.com/professional/dermatologic-disorders/hypersensitivity-and-reactive-skin-disorders/erythema-multiforme"
+            },
+            {
               "organization": "American Academy of Family Physicians",
               "publicationDate": "2019",
               "title": "Erythema Multiforme: Recognition and Management",
-              "url": "https://www.aafp.org/pubs/afp/issues/2019/0715/p82.html"
+              "url": "https://www.aafp.org/afp/2019/0715/p82.html"
             }
           ]
         },
@@ -3213,12 +3226,18 @@
           "stem": "A 76-year-old with atrial fibrillation not anticoagulated develops abrupt severe diffuse abdominal pain. The abdomen is initially soft with minimal tenderness. Which diagnosis must be suspected?",
           "answer": "C",
           "answerText": "Acute mesenteric ischemia from an arterial embolus",
-          "rationale": "Abrupt severe pain out of proportion to early findings in a patient with an embolic source is classic for mesenteric ischemia.",
+          "rationale": "Acute mesenteric ischemia should be suspected with abrupt severe pain out of proportion to early abdominal findings, particularly with an embolic source such as atrial fibrillation. Urgent biphasic CTA is required; a single lactate cannot confirm or exclude the diagnosis.",
           "refs": [
+            {
+              "organization": "European Society for Vascular Surgery",
+              "publicationDate": "2025",
+              "title": "ESVS 2025 Clinical Practice Guidelines on the Management of Diseases of the Mesenteric and Renal Arteries and Veins",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1078588425005167"
+            },
             {
               "organization": "World Society of Emergency Surgery",
               "publicationDate": "2022",
-              "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+              "title": "Acute Mesenteric Ischemia: Updated Guidelines of the WSES",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/"
             }
           ]
@@ -3231,12 +3250,18 @@
           "stem": "A 76-year-old with AF has severe abdominal pain out of proportion to examination. CT angiography shows acute SMA embolus and threatened bowel. Which management is indicated?",
           "answer": "D",
           "answerText": "Immediate resuscitation, broad-spectrum IV antibiotics, anticoagulation when appropriate, and urgent revascularization/surgical assessment",
-          "rationale": "Acute arterial mesenteric ischemia requires emergency resuscitation, anticoagulation when appropriate, antibiotics, and restoration of perfusion.",
+          "rationale": "Acute arterial mesenteric ischemia is a time-critical vascular emergency. Resuscitate, give broad-spectrum antibiotics, use IV unfractionated heparin when appropriate and not contraindicated, and arrange urgent multidisciplinary revascularization/source control. The 2025 ESVS guideline emphasizes urgent arterial- and venous-phase CTA regardless of renal function and revascularization before bowel resection when feasible.",
           "refs": [
+            {
+              "organization": "European Society for Vascular Surgery",
+              "publicationDate": "2025",
+              "title": "ESVS 2025 Clinical Practice Guidelines on the Management of Diseases of the Mesenteric and Renal Arteries and Veins",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1078588425005167"
+            },
             {
               "organization": "World Society of Emergency Surgery",
               "publicationDate": "2022",
-              "title": "Acute mesenteric ischemia: updated guidelines of the World Society of Emergency Surgery",
+              "title": "Acute Mesenteric Ischemia: Updated Guidelines of the WSES",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9580452/"
             }
           ]
@@ -3252,10 +3277,28 @@
           "rationale": "Fever, systemic symptoms, flank pain or costovertebral-angle tenderness, and pyuria support acute pyelonephritis. Obtain urine culture to guide antimicrobial therapy. Assess for sepsis, pregnancy, obstruction, and complicating conditions that change management.",
           "refs": [
             {
+              "organization": "European Association of Urology",
+              "publicationDate": "2020 (AAFP rapid evidence review; supplemented by current 2025 urology/IDSA guidance)",
+              "title": "EAU Guidelines on Urological Infections—Pyelonephritis",
+              "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Urological-infections-2025.pdf"
+            },
+            {
               "organization": "American Academy of Family Physicians",
               "publicationDate": "2020",
               "title": "Acute Pyelonephritis in Adults: Rapid Evidence Review",
               "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html"
+            },
+            {
+              "organization": "European Association of Urology",
+              "publicationDate": "2025",
+              "title": "EAU Guidelines on Urological Infections — Pyelonephritis",
+              "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline"
+            },
+            {
+              "organization": "Infectious Diseases Society of America",
+              "publicationDate": "2025",
+              "title": "2025 IDSA Guideline Update on Complicated Urinary Tract Infections",
+              "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections"
             }
           ]
         },
@@ -3274,6 +3317,12 @@
               "publicationDate": "2020",
               "title": "ISTH Guidelines for the Diagnosis of Thrombotic Thrombocytopenic Purpura",
               "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8146131/"
+            },
+            {
+              "organization": "International Society on Thrombosis and Haemostasis",
+              "publicationDate": "2025 (focused update to 2020 treatment guideline; diagnostic recommendations unchanged for immune TTP)",
+              "title": "2025 Focused Update of the 2020 ISTH Guidelines for Management of Thrombotic Thrombocytopenic Purpura",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13470878/"
             }
           ]
         },
@@ -3397,7 +3446,7 @@
           "refs": [
             {
               "organization": "Centers for Disease Control and Prevention",
-              "publicationDate": "2025",
+              "publicationDate": "2026-02-24",
               "title": "RSV Vaccine Guidance for Adults",
               "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/adults.html"
             }
@@ -3414,10 +3463,22 @@
           "rationale": "Filtered glucose is normally reabsorbed in the proximal tubule through sodium-glucose cotransporters. When the filtered load exceeds the transport maximum, transporters saturate and glucose appears in the urine. The threshold varies among individuals because of nephron heterogeneity and splay.",
           "refs": [
             {
-              "organization": "National Library of Medicine, NCBI Bookshelf",
+              "organization": "American Society of Nephrology",
+              "publicationDate": "2023 (StatPearls/NCBI Bookshelf; accessed 2027-01-01)",
+              "title": "Regulation of Glucose Handling in the Kidney: New Layers of Complexity",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416940/"
+            },
+            {
+              "organization": "NCBI Bookshelf",
               "publicationDate": "2023",
               "title": "Physiology, Renal Glucose Handling",
               "url": "https://www.ncbi.nlm.nih.gov/books/NBK545201/"
+            },
+            {
+              "organization": "Comprehensive Physiology / Wiley",
+              "publicationDate": "2022",
+              "title": "Renal Tubular Handling of Glucose and Fructose in Health and Disease",
+              "url": "https://journals.physiology.org/doi/full/10.1002/j.2040-4603.2022.tb00207.x"
             }
           ]
         },
@@ -3451,13 +3512,20 @@
           "refs": [
             {
               "organization": "Agency for Healthcare Research and Quality",
-              "publicationDate": "2021; current toolkit",
+              "publicationDate": "2012; last reviewed July 2022",
               "title": "Medications at Transitions and Clinical Handoffs (MATCH) Toolkit for Medication Reconciliation",
               "url": "https://www.ahrq.gov/patient-safety/settings/hospital/match/index.html"
             }
           ]
         }
-      ]
+      ],
+      "sourceAuditStatus": "Complete targeted source-currentness, exact-claim, answer/rationale, and distractor verification for all 20 questions; source-age qualifications are documented.",
+      "sourceAuditSummary": {
+        "questionsAudited": 20,
+        "fullyClosed": 20,
+        "evidenceReport": "content/pance/reports/batch-007-evidence-audit-2027-01-01.md",
+        "independentClinicalReview": "not performed"
+      }
     },
     {
       "batch": 8,
@@ -31463,14 +31531,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1358,
-    "uniqueUrls": 1048,
+    "referenceRecords": 1367,
+    "uniqueUrls": 1053,
     "missingUrls": 0,
     "referencesWithoutPublicationDate": 238,
-    "pre2020ReferenceRecords": 230,
-    "uniquePre2020Urls": 168,
-    "questionLevelAuditsRecorded": 684,
-    "answerRationaleDistractorAuditsRecorded": 684,
+    "pre2020ReferenceRecords": 232,
+    "uniquePre2020Urls": 170,
+    "questionLevelAuditsRecorded": 723,
+    "answerRationaleDistractorAuditsRecorded": 723,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -31478,7 +31546,7 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Regenerated from current batch JSON files. 684 questions have recorded targeted source/claim/rationale/distractor checks; 516 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain explicitly listed in per-batch evidence reports.",
+    "interpretation": "Regenerated from current batch JSON files. 723 questions have recorded targeted source/claim/rationale/distractor checks; 477 questions remain without a recorded complete targeted audit. Source-age/currentness qualifications remain in per-batch evidence reports.",
     "uniqueUrlsWithoutPublicationDate": 215
   }
 }
