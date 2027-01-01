@@ -117,7 +117,7 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 
 ## Continued source audit — 2027-01-01
 
-- Batch 049 (PANCE-0981–1000): 20 targeted item audits recorded; 19 source-status checks closed, with PANCE-1000's ACOG guideline reaffirmation/replacement status still open.
+- Batch 049 (PANCE-0981–1000): 20 targeted item audits and source-status checks closed. ACOG Practice Bulletin No. 193 was confirmed reaffirmed in 2025 for PANCE-1000.
 - Batch 050 (PANCE-1001–1020): 20 targeted item audits recorded; 19 source-status checks closed, with PANCE-1015's ACOG guideline reaffirmation/replacement status still open.
 - Regenerated source inventory through Batch 050: 1,324 reference records across 1,047 unique URLs; 316 records lack a verified publication date; 224 reference records predate 2020; 340 questions have targeted answer/rationale/distractor checks recorded.
 - Full-bank source-currentness verification remains partial. These counts do not imply that all dated references are current. Independent clinician review has not been performed.
