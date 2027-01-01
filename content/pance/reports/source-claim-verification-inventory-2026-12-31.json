@@ -15823,7 +15823,7 @@
     },
     {
       "batch": 37,
-      "sha": "fc0505d17da531008976855baa94af54136540e9",
+      "sha": "b58f8c1c0052e20003cc1a252bb274d74eed457b",
       "questionCount": 20,
       "questions": [
         {
@@ -15833,16 +15833,52 @@
           "task": "most_likely_diagnosis",
           "stem": "A 78-year-old reports exertional syncope and angina. Examination reveals a harsh crescendo-decrescendo systolic murmur at the right upper sternal border radiating to the carotids and a delayed, diminished carotid upstroke. Which diagnosis is most likely?",
           "answer": "A",
-          "answerText": "Severe aortic stenosis",
-          "rationale": "The exertional symptom triad and ejection murmur radiating to the carotids with pulsus parvus et tardus are classic for aortic stenosis.",
+          "answerText": "Aortic stenosis",
+          "rationale": "The exertional syncope/angina with a crescendo-decrescendo systolic ejection murmur radiating to the carotids and delayed carotid upstroke strongly suggests aortic stenosis. Symptoms and examination raise concern for clinically significant disease, but transthoracic echocardiography is required to establish and grade severity; the vignette alone cannot prove severe hemodynamic stenosis.",
           "refs": [
             {
-              "organization": "American Heart Association",
-              "publicationDate": "",
-              "title": "Aortic stenosis—classic examination findings",
+              "organization": "American College of Cardiology / American Heart Association",
+              "publicationDate": "2020-12",
+              "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
               "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923"
+            },
+            {
+              "organization": "European Society of Cardiology",
+              "publicationDate": "2019-10",
+              "title": "Physical examination in aortic valve disease: do we still need it in the modern era?",
+              "url": "https://www.escardio.org/communities/councils/cardiology-practice/scientific-documents-and-publications/ejournal/volume-18/physical-examination-in-aortic-valve-disease-do-we-still-need-it-in-the-modern/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Mitral regurgitation produces a holosystolic apical murmur radiating to the axilla, not a carotid-radiating ejection murmur.",
+            "C": "HCM can cause exertional syncope and a systolic murmur, but the murmur usually increases with Valsalva and is not characterized by delayed carotid upstroke.",
+            "D": "Aortic regurgitation produces an early diastolic decrescendo murmur and bounding pulses rather than this systolic pattern."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2020 ACC/AHA guideline remains the cited U.S. comprehensive VHD guideline located in this review. It requires TTE for suspected AS to diagnose and assess hemodynamic severity; ESC educational review supports the classic clinical signs but cautions that physical findings alone do not establish severity.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ACC/AHA; ESC",
+            "claimAssessment": "The key was narrowed from 'severe aortic stenosis' to 'aortic stenosis' because severity requires echocardiographic confirmation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Mitral regurgitation produces a holosystolic apical murmur radiating to the axilla, not a carotid-radiating ejection murmur."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "HCM can cause exertional syncope and a systolic murmur, but the murmur usually increases with Valsalva and is not characterized by delayed carotid upstroke."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Aortic regurgitation produces an early diastolic decrescendo murmur and bounding pulses rather than this systolic pattern."
+            }
+          }
         },
         {
           "id": "PANCE-0742",
@@ -15855,12 +15891,42 @@
           "rationale": "In a hemodynamically stable patient with preserved systolic function, a beta blocker or nondihydropyridine calcium-channel blocker is an appropriate initial rate-control agent.",
           "refs": [
             {
-              "organization": "American Heart Association",
-              "publicationDate": "",
-              "title": "Atrial fibrillation—stable rate control",
-              "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001193"
+              "organization": "American College of Cardiology / American Heart Association",
+              "publicationDate": "2023-11",
+              "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation",
+              "url": "https://www.jacc.org/guidelines/doi/10.1016/j.jacc.2023.08.017"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Defibrillation is not the treatment for stable atrial fibrillation; synchronized cardioversion is considered for instability or selected rhythm-control situations.",
+            "B": "",
+            "C": "Verapamil may be used with preserved EF, but the stem does not describe severe systolic heart failure; the option specifically proposes an unsafe context.",
+            "D": "Adenosine may transiently slow AV conduction for diagnostic purposes but does not provide sustained AF rate control."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2023 AF guideline recommends beta blockers or nondihydropyridine calcium-channel blockers (diltiazem/verapamil when EF >40%) for acute rate control in hemodynamically stable AF with RVR. The EF of 58% and stable blood pressure support metoprolol.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ACC/AHA/ACCP/HRS",
+            "claimAssessment": "The keyed beta blocker is directly supported; verapamil is not contraindicated by the stated EF, but option C specifically says severe systolic HF, which is absent."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Defibrillation is not the treatment for stable atrial fibrillation; synchronized cardioversion is considered for instability or selected rhythm-control situations."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Verapamil may be used with preserved EF, but the stem does not describe severe systolic heart failure; the option specifically proposes an unsafe context."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Adenosine may transiently slow AV conduction for diagnostic purposes but does not provide sustained AF rate control."
+            }
+          }
         },
         {
           "id": "PANCE-0743",
@@ -15873,12 +15939,42 @@
           "rationale": "High-risk PE with persistent hypotension and RV strain requires urgent reperfusion; systemic thrombolysis is appropriate when bleeding risk does not prohibit it.",
           "refs": [
             {
-              "organization": "European Society of Cardiology",
-              "publicationDate": "",
-              "title": "Pulmonary embolism—hemodynamic instability",
-              "url": "https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/Acute-Pulmonary-Embolism-Diagnosis-and-Management-of"
+              "organization": "AHA / ACC / ACCP / ACEP / CHEST and collaborating societies",
+              "publicationDate": "2026-02-19",
+              "title": "2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults",
+              "url": "https://www.ahajournals.org/doi/full/10.1161/CIR.0000000000001415"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Outpatient anticoagulation is unsafe in obstructive shock from high-risk PE.",
+            "B": "A confirmed high-risk PE should not have reperfusion delayed for additional source imaging.",
+            "C": "",
+            "D": "Bronchodilators do not treat pulmonary arterial obstruction or shock."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2026 multisociety PE guideline supersedes reliance on the 2019 ESC source for current U.S. practice. Persistent hypotension/cardiopulmonary failure is Category E; systemic thrombolysis plus anticoagulation is reasonable over anticoagulation alone in E1–E2 patients with acceptable bleeding risk when advanced therapy is being considered.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AHA/ACC and collaborating societies",
+            "claimAssessment": "The patient has persistent hypotension and no stated contraindication, supporting urgent reperfusion with systemic thrombolysis."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Outpatient anticoagulation is unsafe in obstructive shock from high-risk PE."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "A confirmed high-risk PE should not have reperfusion delayed for additional source imaging."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Bronchodilators do not treat pulmonary arterial obstruction or shock."
+            }
+          }
         },
         {
           "id": "PANCE-0744",
@@ -15887,16 +15983,52 @@
           "task": "clinical_intervention",
           "stem": "A 9-year-old with asthma presents with diffuse wheezing, retractions, and oxygen saturation of 91% on room air. He can speak in short phrases and has no silent chest or altered mental status. Which initial treatment is most appropriate?",
           "answer": "D",
-          "answerText": "Inhaled short-acting beta agonist, supplemental oxygen, and early systemic corticosteroid",
-          "rationale": "An acute moderate-to-severe asthma exacerbation is treated promptly with inhaled SABA, oxygen to correct hypoxemia, and early systemic corticosteroids.",
+          "answerText": "Inhaled short-acting beta agonist, oxygen, inhaled ipratropium, and early systemic corticosteroid",
+          "rationale": "For a moderate-to-severe pediatric exacerbation, start inhaled SABA promptly, give controlled supplemental oxygen for hypoxemia (GINA target 92–95% for most patients), add ipratropium for moderate/severe presentations, and start systemic corticosteroids. Reassess frequently and escalate care if response is inadequate.",
           "refs": [
             {
               "organization": "Global Initiative for Asthma",
-              "publicationDate": "",
-              "title": "Asthma exacerbation—initial emergency treatment",
-              "url": "https://ginasthma.org/2025-gina-strategy-report/"
+              "publicationDate": "2026-05",
+              "title": "2026 GINA Strategy Report",
+              "url": "https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf"
+            },
+            {
+              "organization": "Global Initiative for Asthma",
+              "publicationDate": "2026-07",
+              "title": "2026 Summary Guide for Asthma Management and Prevention",
+              "url": "https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antibiotics are not routine unless bacterial infection is suspected; cough suppressants do not reverse bronchospasm.",
+            "B": "A LABA alone is not rescue therapy and does not replace rapid bronchodilation with an appropriate reliever.",
+            "C": "The child has significant distress but no stated impending respiratory arrest; initial aggressive medical treatment is indicated, with escalation if deterioration occurs.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2026 GINA strategy and summary guide supersede the 2025 citation. For children 6–11, acute exacerbation care includes SABA, oxygen if needed, systemic corticosteroids except in mild exacerbations, and ipratropium for moderate presentations or inadequate initial response. The 9-year-old has hypoxemia and retractions, so this is not a mild event.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "GINA",
+            "claimAssessment": "The keyed option was expanded to include ipratropium, consistent with 2026 GINA guidance for moderate/severe presentations."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Antibiotics are not routine unless bacterial infection is suspected; cough suppressants do not reverse bronchospasm."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "A LABA alone is not rescue therapy and does not replace rapid bronchodilation with an appropriate reliever."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "The child has significant distress but no stated impending respiratory arrest; initial aggressive medical treatment is indicated, with escalation if deterioration occurs."
+            }
+          }
         },
         {
           "id": "PANCE-0745",
@@ -15910,11 +16042,41 @@
           "refs": [
             {
               "organization": "American College of Radiology",
-              "publicationDate": "",
-              "title": "Acute appendicitis—diagnostic imaging in pregnancy",
-              "url": "https://www.acr.org/Clinical-Resources/ACR-Appropriateness-Criteria/Right-Lower-Quadrant-Pain"
+              "publicationDate": "2022",
+              "title": "ACR Appropriateness Criteria: Right Lower Quadrant Pain (2022 Update)",
+              "url": "https://www.sciencedirect.com/science/article/pii/S1546144022006433"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Plain radiographs do not adequately evaluate suspected appendicitis and expose the fetus to radiation without useful diagnostic yield.",
+            "C": "CT may be considered if MRI is unavailable and clinical need is urgent, but it is not the preferred routine next test when MRI is available.",
+            "D": "A nondiagnostic ultrasound does not exclude appendicitis; additional imaging is warranted when suspicion persists."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2022 ACR update identifies ultrasound and MRI abdomen/pelvis without IV contrast as usually appropriate imaging in pregnant patients with suspected appendicitis. After a nondiagnostic ultrasound with persistent clinical suspicion, MRI avoids ionizing radiation and is an appropriate next study.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ACR",
+            "claimAssessment": "MRI without gadolinium is a supported next study after nondiagnostic ultrasound in this pregnant patient."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Plain radiographs do not adequately evaluate suspected appendicitis and expose the fetus to radiation without useful diagnostic yield."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "CT may be considered if MRI is unavailable and clinical need is urgent, but it is not the preferred routine next test when MRI is available."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "A nondiagnostic ultrasound does not exclude appendicitis; additional imaging is warranted when suspicion persists."
+            }
+          }
         },
         {
           "id": "PANCE-0746",
@@ -15928,11 +16090,41 @@
           "refs": [
             {
               "organization": "American Gastroenterological Association",
-              "publicationDate": "",
-              "title": "Acute diverticulitis—outpatient management",
-              "url": "https://www.gastrojournal.org/article/S0016-5085(20)35288-5/fulltext"
+              "publicationDate": "2021-02",
+              "title": "AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis: Expert Review",
+              "url": "https://els-jbs-prod-cdn.jbs.elsevierhealth.com/article/S0016-5085(20)35512-8/fulltext"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Surgery is reserved for complications or selected recurrent/complex disease, not uncomplicated first presentations.",
+            "B": "",
+            "C": "Prolonged bowel rest and parenteral nutrition are unnecessary for a stable patient tolerating oral intake.",
+            "D": "Admission and IV antibiotics are not required for every uncomplicated case; assess risk factors and clinical severity."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The AGA expert review supports selective rather than routine antibiotics in immunocompetent patients with mild uncomplicated diverticulitis. Antibiotics are advised for immunocompromise, frailty/comorbidities, refractory symptoms/vomiting, high inflammatory markers, or complicated disease. The stable patient has none of these risk features.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AGA",
+            "claimAssessment": "Outpatient supportive care without routine antibiotics is supported for the described low-risk uncomplicated presentation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Surgery is reserved for complications or selected recurrent/complex disease, not uncomplicated first presentations."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Prolonged bowel rest and parenteral nutrition are unnecessary for a stable patient tolerating oral intake."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Admission and IV antibiotics are not required for every uncomplicated case; assess risk factors and clinical severity."
+            }
+          }
         },
         {
           "id": "PANCE-0747",
@@ -15941,16 +16133,46 @@
           "task": "clinical_intervention",
           "stem": "A 22-year-old with type 1 diabetes has DKA: glucose 510 mg/dL, pH 7.12, bicarbonate 9 mEq/L, and serum potassium 2.8 mEq/L. After initiating isotonic fluids, what should be done next?",
           "answer": "C",
-          "answerText": "Begin potassium replacement and delay insulin until potassium is above 3.3 mEq/L",
-          "rationale": "Insulin drives potassium intracellularly and can precipitate fatal arrhythmias when serum potassium is severely low; replace potassium first and delay insulin until it rises above 3.3 mEq/L.",
+          "answerText": "Begin potassium replacement and delay insulin until potassium is above 3.5 mEq/L",
+          "rationale": "Insulin, correction of acidosis, and volume expansion lower serum potassium. The 2024 international hyperglycemic-crises consensus advises potassium replacement and delaying insulin when potassium is below 3.5 mmol/L until it rises above 3.5 mmol/L, to reduce the risk of life-threatening arrhythmias and respiratory muscle weakness.",
           "refs": [
             {
-              "organization": "American Diabetes Association",
-              "publicationDate": "",
-              "title": "Diabetic ketoacidosis—potassium before insulin",
-              "url": "https://diabetesjournals.org/care/article/47/Supplement_1/S295/153954/16-Diabetes-Care-in-the-Hospital-Standards"
+              "organization": "ADA, EASD, JBDS, AACE, and Diabetes Technology Society",
+              "publicationDate": "2024-08",
+              "title": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+              "url": "https://diabetesjournals.org/care/article/47/8/1257/156811/Hyperglycemic-Crises-in-Adults-With-Diabetes-A"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Immediate insulin at potassium 2.8 mEq/L can worsen hypokalemia and cause life-threatening dysrhythmia.",
+            "B": "Bicarbonate is not routine DKA therapy and does not correct the critical potassium deficit.",
+            "C": "",
+            "D": "Fluid resuscitation is essential; careful monitoring, not fluid restriction, is the appropriate approach in adult DKA."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2024 international consensus report supersedes the older 2024 ADA hospital-care standards citation for DKA potassium management. It specifies delaying insulin until potassium is >3.5 mmol/L, not >3.3 mmol/L, and replacing potassium first when below 3.5.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ADA/EASD/JBDS/AACE/Diabetes Technology Society",
+            "claimAssessment": "The answer threshold was corrected from 3.3 to 3.5 mEq/L to match current consensus."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Immediate insulin at potassium 2.8 mEq/L can worsen hypokalemia and cause life-threatening dysrhythmia."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Bicarbonate is not routine DKA therapy and does not correct the critical potassium deficit."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Fluid resuscitation is essential; careful monitoring, not fluid restriction, is the appropriate approach in adult DKA."
+            }
+          }
         },
         {
           "id": "PANCE-0748",
@@ -15964,11 +16186,41 @@
           "refs": [
             {
               "organization": "American Thyroid Association",
-              "publicationDate": "",
-              "title": "Thyroid nodule—initial evaluation",
-              "url": "https://www.thyroid.org/professionals/ata-professional-guidelines/"
+              "publicationDate": "2016-01 (2015 guideline issue)",
+              "title": "2015 ATA Management Guidelines for Adult Patients with Thyroid Nodules and Differentiated Thyroid Cancer",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4739132/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Surgery is not indicated solely from finding a nodule without suspicious evaluation or other indications.",
+            "B": "Radioiodine is not used empirically for an uncharacterized nodule in a euthyroid patient.",
+            "C": "Serum thyroglobulin is not a stand-alone initial diagnostic test for thyroid nodules.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2015 ATA thyroid-nodule guideline remains the current adult thyroid-nodule guideline located in this pass. It recommends TSH at initial evaluation; with normal/elevated TSH, do not use radionuclide scanning as initial imaging; ultrasound risk pattern and size guide FNA.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ATA",
+            "claimAssessment": "Ultrasound risk stratification is the correct initial evaluation; FNA cannot be decided from size alone without sonographic pattern."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Surgery is not indicated solely from finding a nodule without suspicious evaluation or other indications."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Radioiodine is not used empirically for an uncharacterized nodule in a euthyroid patient."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Serum thyroglobulin is not a stand-alone initial diagnostic test for thyroid nodules."
+            }
+          }
         },
         {
           "id": "PANCE-0749",
@@ -15978,15 +16230,51 @@
           "stem": "A 73-year-old with several days of diarrhea has orthostatic hypotension and oliguria. BUN is 56 mg/dL, creatinine 2.0 mg/dL from a baseline of 0.9, urine sediment is bland, and fractional excretion of sodium is 0.4%. Which mechanism is most likely?",
           "answer": "A",
           "answerText": "Reduced renal perfusion causing prerenal azotemia",
-          "rationale": "Volume depletion with concentrated renal sodium retention, bland sediment, and low FENa supports prerenal azotemia.",
+          "rationale": "Volume depletion with orthostatic hypotension, oliguria, a bland sediment, and low FENa is consistent with hemodynamic (prerenal) AKI. FENa of 0.4% supports this interpretation in context but is not definitive and has limited overall diagnostic utility; integrate history, urine microscopy, and clinical response.",
           "refs": [
             {
               "organization": "KDIGO",
-              "publicationDate": "",
-              "title": "Acute kidney injury—prerenal physiology",
+              "publicationDate": "2012",
+              "title": "KDIGO Clinical Practice Guideline for Acute Kidney Injury",
               "url": "https://kdigo.org/guidelines/acute-kidney-injury/"
+            },
+            {
+              "organization": "KDIGO",
+              "publicationDate": "2026-03 (public-review draft; not final)",
+              "title": "KDIGO 2026 Clinical Practice Guideline for Acute Kidney Injury and Acute Kidney Disease — Public Review Draft",
+              "url": "https://kdigo.org/wp-content/uploads/2026/03/KDIGO-2026-AKI-AKD-Guideline-Public-Review-Draft-Mar-2026.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Acute tubular injury often has muddy brown granular casts and tubular epithelial cells; FENa may vary and should not be used alone to distinguish etiologies.",
+            "C": "Bilateral obstruction can cause AKI but is not suggested by this volume-depletion history and low FENa pattern.",
+            "D": "RPGN usually has hematuria, proteinuria, and active sediment rather than bland urine after fluid loss."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2012 AKI guideline remains the latest final KDIGO guideline; a 2026 update is in public-review draft status, not a final recommendation. The draft states FENa/FEUrea have limited overall utility and should be reserved for selected scenarios. The question's low FENa supports prerenal physiology only in clinical context.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "KDIGO",
+            "claimAssessment": "The keyed mechanism is supported by volume depletion and low FENa, but the rationale now explicitly avoids treating FENa as definitive."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Acute tubular injury often has muddy brown granular casts and tubular epithelial cells; FENa may vary and should not be used alone to distinguish etiologies."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Bilateral obstruction can cause AKI but is not suggested by this volume-depletion history and low FENa pattern."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "RPGN usually has hematuria, proteinuria, and active sediment rather than bland urine after fluid loss."
+            }
+          }
         },
         {
           "id": "PANCE-0750",
@@ -16000,11 +16288,41 @@
           "refs": [
             {
               "organization": "American Academy of Family Physicians",
-              "publicationDate": "",
-              "title": "Acute pyelonephritis—when to image",
-              "url": "https://www.aafp.org/pubs/afp/issues/2020/0801/p173.html"
+              "publicationDate": "2020-08-01",
+              "title": "Acute Pyelonephritis in Adults: Rapid Evidence Review",
+              "url": "https://www.aafp.org/afp/2020/0801/p173"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine CT exposes patients to radiation and contrast without benefit in a typical improving uncomplicated infection.",
+            "B": "",
+            "C": "Renal biopsy is not used to diagnose routine acute bacterial pyelonephritis.",
+            "D": "Cystoscopy is not part of routine acute management in a patient responding to therapy."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2020 AAFP evidence review states that initial imaging is not recommended for uncomplicated pyelonephritis; CT is indicated for sepsis, suspected obstruction, or failure to respond within 48–72 hours. No newer replacement review was identified in this pass.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AAFP",
+            "claimAssessment": "The stable patient is improving within 36 hours, so routine imaging is not indicated."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Routine CT exposes patients to radiation and contrast without benefit in a typical improving uncomplicated infection."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Renal biopsy is not used to diagnose routine acute bacterial pyelonephritis."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Cystoscopy is not part of routine acute management in a patient responding to therapy."
+            }
+          }
         },
         {
           "id": "PANCE-0751",
@@ -16013,16 +16331,52 @@
           "task": "clinical_intervention",
           "stem": "A 31-year-old has petechiae and gingival bleeding. Platelet count is 12,000/µL, hemoglobin and leukocyte count are normal, peripheral smear shows isolated thrombocytopenia without schistocytes, and coagulation studies are normal. Which initial treatment is appropriate?",
           "answer": "C",
-          "answerText": "Corticosteroids, with IVIG considered when a rapid platelet rise is needed or bleeding risk is high",
-          "rationale": "The isolated thrombocytopenia and mucocutaneous bleeding are consistent with ITP; corticosteroids are a standard initial therapy, with IVIG used when a rapid response is needed.",
+          "answerText": "Start corticosteroid-based therapy with IVIG if a rapid platelet rise is needed, and select combination first-line therapy with hematology (rituximab or a thrombopoietin-receptor agonist) per current ASH guidance",
+          "rationale": "The isolated thrombocytopenia and mucocutaneous bleeding are consistent with newly diagnosed ITP; a platelet count of 12,000/µL warrants treatment rather than observation. The 2026 ASH guideline updates initial adult therapy, suggesting rituximab plus corticosteroids or a thrombopoietin-receptor agonist plus corticosteroids over corticosteroids alone. IVIG may be added when a rapid platelet rise is needed. The 2019 treatment threshold for <30 × 10⁹/L remains current.",
           "refs": [
             {
               "organization": "American Society of Hematology",
-              "publicationDate": "",
-              "title": "Immune thrombocytopenia—initial management",
+              "publicationDate": "2026-10",
+              "title": "American Society of Hematology 2026 Guidelines for Immune Thrombocytopenia: Initial and Second-Line Therapy for Adults with Primary ITP",
+              "url": "https://ashpublications.org/bloodadvances/article/10/20/7076/570274/American-Society-of-Hematology-2026-guidelines-for"
+            },
+            {
+              "organization": "American Society of Hematology",
+              "publicationDate": "2019-11",
+              "title": "American Society of Hematology 2019 Guidelines for Immune Thrombocytopenia",
               "url": "https://ashpublications.org/bloodadvances/article/3/23/3829/429213/American-Society-of-Hematology-2019-guidelines"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Platelet transfusion alone is usually transient and is generally reserved for life-threatening bleeding alongside ITP-directed treatment.",
+            "B": "Splenectomy is not first-line initial therapy; it is considered in selected persistent or chronic cases.",
+            "C": "",
+            "D": "Anticoagulation would increase bleeding risk and does not treat immune platelet destruction."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2026 ASH guideline supersedes the 2019 guideline's initial-treatment selection for adults requiring treatment: it suggests rituximab plus corticosteroids or a thrombopoietic agent plus corticosteroids rather than corticosteroids alone. The 2019 threshold recommending treatment below 30 × 10⁹/L with mucocutaneous bleeding has not been updated. IVIG remains useful when a rapid rise is needed.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ASH",
+            "claimAssessment": "The original option's corticosteroid-only first-line framing was outdated; the keyed option now reflects the 2026 combination-therapy recommendation and IVIG's rapid-response role."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Platelet transfusion alone is usually transient and is generally reserved for life-threatening bleeding alongside ITP-directed treatment."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Splenectomy is not first-line initial therapy; it is considered in selected persistent or chronic cases."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Anticoagulation would increase bleeding risk and does not treat immune platelet destruction."
+            }
+          }
         },
         {
           "id": "PANCE-0752",
@@ -16040,7 +16394,37 @@
               "title": "WFH Guidelines for the Management of Hemophilia, 3rd edition",
               "url": "https://www1.wfh.org/publications/files/pdf-1863.pdf"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "The direct antiglobulin test evaluates antibody-mediated red-cell destruction and does not distinguish intrinsic-pathway factor deficiency from inhibitor.",
+            "B": "Ferritin assesses iron stores and does not evaluate the intrinsic coagulation pathway.",
+            "C": "Platelet function testing evaluates primary hemostasis and does not explain an isolated prolonged aPTT.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2020 third-edition WFH guideline remains the current comprehensive WFH guideline located in this pass. An immediate and incubated mixing study distinguishes factor deficiency (correction) from inhibitor (failure to correct or time-dependent loss of correction); confirm with factor assays and inhibitor testing.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "World Federation of Hemophilia",
+            "claimAssessment": "The mixing study is the appropriate next laboratory discriminator in an isolated prolonged aPTT."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "The direct antiglobulin test evaluates antibody-mediated red-cell destruction and does not distinguish intrinsic-pathway factor deficiency from inhibitor."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Ferritin assesses iron stores and does not evaluate the intrinsic coagulation pathway."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Platelet function testing evaluates primary hemostasis and does not explain an isolated prolonged aPTT."
+            }
+          }
         },
         {
           "id": "PANCE-0753",
@@ -16054,11 +16438,41 @@
           "refs": [
             {
               "organization": "Centers for Disease Control and Prevention",
-              "publicationDate": "",
-              "title": "Meningococcal meningitis—empiric treatment",
-              "url": "https://www.cdc.gov/meningococcal/hcp/clinical-guidance/index.html"
+              "publicationDate": "2026-06-04 (updated)",
+              "title": "Clinical Guidance for Meningococcal Disease",
+              "url": "https://www.cdc.gov/meningococcal/hcp/clinical-guidance/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Delaying antibiotics for diagnostic procedures increases risk of death and neurologic injury.",
+            "C": "Oral outpatient therapy is inadequate for suspected invasive meningococcal disease.",
+            "D": "Corticosteroids alone do not treat bacterial meningitis; adjunctive dexamethasone may be indicated with initial antibiotics in selected cases."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "CDC guidance updated June 4, 2026 says suspected meningococcal disease requires prompt empiric treatment with an extended-spectrum cephalosporin such as ceftriaxone or cefotaxime. If LP is delayed for indicated imaging, obtain blood cultures and administer antimicrobials immediately; do not delay therapy.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "CDC",
+            "claimAssessment": "Immediate empiric IV antibiotics after prompt blood cultures, without delaying for CT or LP, is supported."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Delaying antibiotics for diagnostic procedures increases risk of death and neurologic injury."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Oral outpatient therapy is inadequate for suspected invasive meningococcal disease."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Corticosteroids alone do not treat bacterial meningitis; adjunctive dexamethasone may be indicated with initial antibiotics in selected cases."
+            }
+          }
         },
         {
           "id": "PANCE-0754",
@@ -16072,11 +16486,47 @@
           "refs": [
             {
               "organization": "Centers for Disease Control and Prevention",
-              "publicationDate": "",
-              "title": "Lyme disease—erythema migrans",
-              "url": "https://www.cdc.gov/lyme/hcp/clinical-diagnosis-treatment/index.html"
+              "publicationDate": "2026-11-02 (updated)",
+              "title": "Clinical Testing and Diagnosis for Lyme Disease",
+              "url": "https://www.cdc.gov/lyme/hcp/diagnosis-testing/"
+            },
+            {
+              "organization": "IDSA, AAN, and ACR",
+              "publicationDate": "2020",
+              "title": "2020 Guidelines for the Prevention, Diagnosis and Treatment of Lyme Disease",
+              "url": "https://www.idsociety.org/practice-guideline/lyme-disease"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Tinea corporis is usually scaly with an active raised border and does not typically expand rapidly after tick exposure.",
+            "B": "",
+            "C": "Cellulitis is generally warm, tender, and poorly demarcated rather than an expanding annular lesion with central clearing.",
+            "D": "Fixed drug eruption recurs at the same site after medication exposure and is not linked to tick exposure."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "CDC's provider diagnostic page was updated November 2, 2026. The 2020 IDSA/AAN/ACR guideline recommends clinical diagnosis rather than laboratory testing for a typical erythema migrans lesion after likely tick exposure in an endemic area; early serology can be falsely negative.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "CDC; IDSA/AAN/ACR",
+            "claimAssessment": "The expanding annular lesion after endemic exposure is classic erythema migrans; diagnosis is clinical when typical."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Tinea corporis is usually scaly with an active raised border and does not typically expand rapidly after tick exposure."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Cellulitis is generally warm, tender, and poorly demarcated rather than an expanding annular lesion with central clearing."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Fixed drug eruption recurs at the same site after medication exposure and is not linked to tick exposure."
+            }
+          }
         },
         {
           "id": "PANCE-0755",
@@ -16090,11 +16540,41 @@
           "refs": [
             {
               "organization": "American Academy of Family Physicians",
-              "publicationDate": "",
-              "title": "Septic arthritis—synovial fluid interpretation",
-              "url": "https://www.aafp.org/pubs/afp/issues/2021/1200/p589.html"
+              "publicationDate": "2021-12",
+              "title": "Septic Arthritis: Diagnosis and Treatment",
+              "url": "https://www.aafp.org/afp/2021/1200/p589.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Steroid injection into a potentially infected joint can worsen infection and must be avoided.",
+            "B": "Gout can cause marked leukocytosis, but absence of crystals and systemic infection signs require treating septic arthritis as the urgent concern.",
+            "C": "",
+            "D": "Delaying antibiotics and drainage risks rapid cartilage destruction and systemic sepsis."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2021 AAFP review supports urgent arthrocentesis with synovial WBC/differential, Gram stain, culture, and crystal analysis; empiric systemic antibiotics should begin after synovial fluid is obtained when septic arthritis is suspected, with urgent drainage. WBC >50,000/µL increases suspicion but is not independently diagnostic.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "AAFP",
+            "claimAssessment": "The fever, diabetes, acute monoarthritis, and highly inflammatory fluid warrant culture, empiric IV antibiotics, and urgent drainage."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Steroid injection into a potentially infected joint can worsen infection and must be avoided."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Gout can cause marked leukocytosis, but absence of crystals and systemic infection signs require treating septic arthritis as the urgent concern."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Delaying antibiotics and drainage risks rapid cartilage destruction and systemic sepsis."
+            }
+          }
         },
         {
           "id": "PANCE-0756",
@@ -16108,11 +16588,41 @@
           "refs": [
             {
               "organization": "Bone Health and Osteoporosis Foundation",
-              "publicationDate": "",
-              "title": "Osteoporosis—treatment threshold",
-              "url": "https://www.bonehealthandosteoporosis.org/patients/treatment/"
+              "publicationDate": "2022-04-28",
+              "title": "The Clinician’s Guide to Prevention and Treatment of Osteoporosis",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/35478046/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Waiting for a fragility fracture misses the opportunity to reduce fracture risk in established osteoporosis.",
+            "B": "Calcitonin is not preferred first-line long-term therapy because of limited efficacy and safety concerns.",
+            "C": "Bed rest worsens bone loss, deconditioning, and fall risk; weight-bearing activity is generally encouraged as safe.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2022 clinician's guide recommends considering FDA-approved pharmacologic therapy in adults aged 50 or older with a DXA T-score ≤−2.5 at the femoral neck, total hip, or lumbar spine; calcium/vitamin D adequacy, exercise, and fall prevention complement medication.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "BHOF",
+            "claimAssessment": "A femoral-neck T-score of −2.7 meets densitometric criteria for osteoporosis and supports pharmacologic therapy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Waiting for a fragility fracture misses the opportunity to reduce fracture risk in established osteoporosis."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Calcitonin is not preferred first-line long-term therapy because of limited efficacy and safety concerns."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Bed rest worsens bone loss, deconditioning, and fall risk; weight-bearing activity is generally encouraged as safe."
+            }
+          }
         },
         {
           "id": "PANCE-0757",
@@ -16126,11 +16636,41 @@
           "refs": [
             {
               "organization": "American College of Obstetricians and Gynecologists",
-              "publicationDate": "",
-              "title": "Ectopic pregnancy—hemodynamic instability",
-              "url": "https://www.acog.org/clinical/clinical-guidance/practice-bulletin/articles/2018/03/tubal-ectopic-pregnancy"
+              "publicationDate": "2018-03",
+              "title": "ACOG Practice Bulletin No. 193: Tubal Ectopic Pregnancy",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/29470343/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "",
+            "B": "Methotrexate is for selected stable, unruptured ectopic pregnancies and is contraindicated when rupture or instability is suspected.",
+            "C": "Waiting for serial hCG risks fatal hemorrhage in a patient with evidence of rupture.",
+            "D": "Expectant management is inappropriate with instability and suspected active intra-abdominal bleeding."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "ACOG Practice Bulletin 193 (March 2018) explicitly identifies tubal ectopic pregnancy in an unstable patient as a medical emergency requiring prompt surgical intervention. No newer replacement bulletin was identified in this source check; the older date is disclosed.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "ACOG",
+            "claimAssessment": "Hemodynamic instability and hemoperitoneum indicate rupture; resuscitation and emergency operative management are appropriate."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "B": {
+              "status": "reviewed",
+              "finding": "Methotrexate is for selected stable, unruptured ectopic pregnancies and is contraindicated when rupture or instability is suspected."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Waiting for serial hCG risks fatal hemorrhage in a patient with evidence of rupture."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Expectant management is inappropriate with instability and suspected active intra-abdominal bleeding."
+            }
+          }
         },
         {
           "id": "PANCE-0758",
@@ -16140,15 +16680,51 @@
           "stem": "A 34-year-old average-risk patient with a cervix asks about routine cervical cancer screening. She is immunocompetent, has no history of CIN2+, and is not pregnant. Which is an accepted screening strategy?",
           "answer": "B",
           "answerText": "Primary high-risk HPV testing every 5 years, or an accepted cytology/co-testing strategy at recommended intervals",
-          "rationale": "For average-risk patients aged 30–65, primary high-risk HPV testing every 5 years is an accepted strategy; cytology or cotesting alternatives depend on the guideline used.",
+          "rationale": "For average-risk patients aged 30–65, the 2018 final USPSTF recommendation accepts cytology every 3 years, high-risk HPV testing alone every 5 years, or cotesting every 5 years. The December 2024 USPSTF draft proposes primary HPV testing every 5 years (including clinician- or patient-collected samples) with cytology or cotesting alternatives; it is still a draft, not a final replacement as of this audit.",
           "refs": [
             {
               "organization": "U.S. Preventive Services Task Force",
-              "publicationDate": "",
-              "title": "Cervical cancer screening—age 30 to 65",
-              "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cervical-cancer-screening"
+              "publicationDate": "2018-08-21",
+              "title": "Final Recommendation Statement: Cervical Cancer Screening",
+              "url": "https://uspstf.ahrq.gov/uspstf/index.php/recommendation/cervical-cancer-screening"
+            },
+            {
+              "organization": "U.S. Preventive Services Task Force",
+              "publicationDate": "2024-12-10 (draft; not final)",
+              "title": "Draft Recommendation Statement: Cervical Cancer Screening",
+              "url": "https://uspstf.ahrq.gov/uspstf/draft-recommendation/cervical-cancer-screening-adults-adolescents"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Annual cytology is not required for average-risk patients when using recommended screening intervals.",
+            "B": "",
+            "C": "Screening begins well before age 50 in average-risk individuals.",
+            "D": "Pelvic ultrasound does not screen for cervical precancer or cancer."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The 2018 final recommendation remains the published final USPSTF statement and explicitly accepts cytology q3y, hrHPV alone q5y, or cotesting q5y for ages 30–65. The December 2024 draft proposes primary hrHPV q5y but is not final; the USPSTF page says the topic is being updated.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "USPSTF",
+            "claimAssessment": "The patient's age and average-risk status fit the 2018 final recommendation; the draft's proposed primary HPV option is clearly distinguished from final policy."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Annual cytology is not required for average-risk patients when using recommended screening intervals."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "Screening begins well before age 50 in average-risk individuals."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Pelvic ultrasound does not screen for cervical precancer or cancer."
+            }
+          }
         },
         {
           "id": "PANCE-0759",
@@ -16157,16 +16733,46 @@
           "task": "pharmaceutical_therapeutics",
           "stem": "A 29-year-old with bipolar I disorder has 8 days of markedly decreased need for sleep, pressured speech, grandiosity, and risky spending, with severe occupational impairment. There is no psychosis or immediate danger. Which medication class is appropriate for acute mania?",
           "answer": "C",
-          "answerText": "A mood stabilizer such as lithium or valproate, or an evidence-based second-generation antipsychotic",
-          "rationale": "Acute mania in bipolar I disorder is treated with a mood stabilizer and/or an evidence-based antipsychotic; treatment selection depends on severity, prior response, comorbidity, and contraindications.",
+          "answerText": "An antipsychotic such as olanzapine, quetiapine, risperidone, or haloperidol",
+          "rationale": "For an adult with acute mania who is not already taking an antipsychotic or mood stabilizer, NICE recommends offering an antipsychotic such as haloperidol, olanzapine, quetiapine, or risperidone, considering prior response, comorbidity, adverse effects, and patient preference. If an antipsychotic is insufficient, lithium may be added. Valproate is subject to stringent safety restrictions and is not a routine first choice in a 29-year-old.",
           "refs": [
             {
               "organization": "National Institute for Health and Care Excellence",
-              "publicationDate": "",
-              "title": "Bipolar I disorder—acute mania",
-              "url": "https://www.nice.org.uk/guidance/cg185"
+              "publicationDate": "2014-09-24; last updated 2025-09-02",
+              "title": "Bipolar Disorder: Assessment and Management (CG185)",
+              "url": "https://www.nice.org.uk/guidance/cg185/chapter/Recommendations"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Antidepressant monotherapy can precipitate or worsen mania and is not appropriate for acute bipolar mania.",
+            "B": "Stimulants may worsen manic symptoms and do not treat the underlying episode.",
+            "C": "",
+            "D": "Benzodiazepines may be used briefly as adjuncts for agitation or insomnia but do not treat the manic episode as definitive monotherapy."
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "NICE CG185 was last updated September 2, 2025. Recommendation 1.5.3 advises offering haloperidol, olanzapine, quetiapine, or risperidone for acute mania when the person is not already taking an antipsychotic or mood stabilizer. Valproate safety restrictions for people under 55 were added to the rationale.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "NICE",
+            "claimAssessment": "The option was narrowed to the directly recommended acute antipsychotic class; lithium is considered as an add-on if the antipsychotic is insufficient."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Antidepressant monotherapy can precipitate or worsen mania and is not appropriate for acute bipolar mania."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "Stimulants may worsen manic symptoms and do not treat the underlying episode."
+            },
+            "D": {
+              "status": "reviewed",
+              "finding": "Benzodiazepines may be used briefly as adjuncts for agitation or insomnia but do not treat the manic episode as definitive monotherapy."
+            }
+          }
         },
         {
           "id": "PANCE-0760",
@@ -16176,15 +16782,44 @@
           "stem": "A screening test has 95% sensitivity and 95% specificity. It is applied in a population where the disease prevalence is 1%. Which statement about the positive predictive value is most accurate?",
           "answer": "D",
           "answerText": "The positive predictive value will be relatively low because most positive results arise among people without disease",
-          "rationale": "PPV depends on prevalence; with a low-prevalence condition, false positives can outnumber true positives even when sensitivity and specificity are high.",
+          "rationale": "PPV = true positives ÷ all positive tests. In 10,000 people at 1% prevalence, 100 have disease: 95 test positive (true positives). Of 9,900 without disease, 5% test positive (495 false positives). PPV = 95 ÷ (95 + 495) ≈ 16.1%, so most positive results are false positives despite 95% sensitivity and specificity.",
           "refs": [
             {
               "organization": "NCBI Bookshelf",
-              "publicationDate": "",
-              "title": "Diagnostic test—positive predictive value",
-              "url": "https://www.ncbi.nlm.nih.gov/books/NBK557491/"
+              "title": "Appendix: 2×2 Table Used in the Calculation of Test Performance Measures",
+              "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK98249/table/appendix.t1/"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Specificity is the proportion of people without disease who test negative; it is not the PPV.",
+            "B": "PPV changes as pretest probability and prevalence change.",
+            "C": "A positive screening result requires appropriate confirmatory evaluation and does not by itself prove disease.",
+            "D": ""
+          },
+          "sourceCurrentnessAdjudication": {
+            "status": "The NCBI 2×2 test-performance table gives PPV = TP/(TP+FP) and the prevalence-based formula. With prevalence 1%, sensitivity 95%, and specificity 95%, PPV is 95/(95+495)=16.1%. The source page does not display a publication/update date; the formula is a stable statistical definition.",
+            "checkedOn": "2026-12-31",
+            "issuingOrganization": "NCBI Bookshelf",
+            "claimAssessment": "The answer is supported and now includes an explicit 10,000-person calculation (PPV approximately 16.1%)."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and claim-level evidence check completed",
+            "correctAnswerConfirmed": true
+          },
+          "distractorClaimVerification": {
+            "A": {
+              "status": "reviewed",
+              "finding": "Specificity is the proportion of people without disease who test negative; it is not the PPV."
+            },
+            "B": {
+              "status": "reviewed",
+              "finding": "PPV changes as pretest probability and prevalence change."
+            },
+            "C": {
+              "status": "reviewed",
+              "finding": "A positive screening result requires appropriate confirmatory evaluation and does not by itself prove disease."
+            }
+          }
         }
       ]
     },
@@ -24290,14 +24925,14 @@
   "inventorySummary": {
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1266,
-    "uniqueUrls": 996,
+    "referenceRecords": 1272,
+    "uniqueUrls": 1002,
     "missingUrls": 0,
-    "referencesWithoutPublicationDate": 216,
+    "referencesWithoutPublicationDate": 199,
     "pre2020ReferenceRecords": 154,
     "uniquePre2020Urls": 124,
-    "questionLevelAuditsRecorded": 61,
-    "answerRationaleDistractorAuditsRecorded": 61,
+    "questionLevelAuditsRecorded": 81,
+    "answerRationaleDistractorAuditsRecorded": 81,
     "withoutVerifiedPublicationOrCurrentnessMetadata": null,
     "uniqueUrlsWithoutVerifiedMetadata": null,
     "priorBaselineWithoutVerifiedMetadata": {
@@ -24305,6 +24940,6 @@
       "uniqueUrls": 215,
       "asOf": "pre-batch-036 inventory; not yet fully regenerated"
     },
-    "interpretation": "Counts regenerated from 59 batch snapshots after Batch 036 corrections. Five outstanding question-level checks have been completed, bringing the recorded question-level source/claim audit count to 61. Full-bank currentness adjudication remains incomplete; null backlog totals are intentional and missing dates are not treated as evidence of outdatedness."
+    "interpretation": "Counts updated through Batch 037. All 20 questions in Batch 037 received source/currentness and claim-level checks. Two currentness caveats remain explicit: the KDIGO 2026 AKI document is a public-review draft, not a final guideline; USPSTF 2024 cervical-screening statement is a draft, while 2018 remains the final recommendation. One NCBI statistical table has no publication date displayed; no date was inferred."
   }
 }
