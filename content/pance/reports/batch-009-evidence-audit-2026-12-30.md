@@ -18,3 +18,8 @@ A second, full topic-inventory comparison identified overlap between several ini
 
 ## Evidence review
 Current sources were prioritized where available: 2025 ACC pericarditis consensus; CDC 2026 babesiosis care; AUA 2024 overactive bladder guidance; 2025 OCD guidance; 2026 endometriosis guidance; and AHRQ PSNet's 2025 patient-safety review. Publication dates and source URLs are included per item in the JSON and QA register. Older but current online guideline resources are identified by their actual publication dates.
+
+
+## Post-audit structural correction — PANCE-0205 (2027-01-01)
+
+A cross-check of age stated in the clinical stem against the question metadata found that PANCE-0205 describes a 17-year-old but was classified as `population: Adult` with `pediatric: false`. Corrected both fields to `population: Pediatric` and `pediatric: true`. The clinical stem, answer, rationale, distractors, and evidence were not changed. Batch QA pediatric count and Exam 1 cumulative/remaining pediatric allocation were recalculated accordingly. This is a metadata correction, not an independent clinician review.
