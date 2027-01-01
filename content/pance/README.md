@@ -101,3 +101,5 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - 466 reference records across 387 unique URLs still lack verified publication/currentness metadata; 135 records across 108 unique URLs predate 2020 and need individual adjudication.
 - Targeted question-level verification and source corrections are documented in `content/pance/reports/source-claim-verification-progress-2026-12-31.md`; the audit remains **partial**, not complete.
 - Do not treat the question bank as source-current or release-ready until every remaining reference and clinical claim has been checked.
+
+- Continued source audit: Batch 001 (PANCE-0001–0050) question text and distractors inspected; 14 official source-status checks completed; corrected GOLD 2027 COPD antibiotic criteria in PANCE-0007. Batch 001 remains partial pending the remaining source-to-claim checks. See `content/pance/reports/source-claim-verification-progress-2026-12-31.md` and `content/pance/reports/batch-001-qa.json`.
