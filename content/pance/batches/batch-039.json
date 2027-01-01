@@ -1,0 +1,722 @@
+[
+  {
+    "id": "PANCE-0781",
+    "domain": "Hematologic",
+    "subcategory": "CML diagnosis",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Leukocytosis, basophilia, left shift, splenomegaly. Confirm CML?",
+    "options": {
+      "A": "JAK2 V617F",
+      "B": "BCR::ABL1",
+      "C": "PML::RARA",
+      "D": "JAK2 exon 12"
+    },
+    "correctAnswer": "B",
+    "rationale": "CML is defined by BCR::ABL1, usually t(9;22).",
+    "distractorRationales": {
+      "A": "JAK2 V617F marks Philadelphia-negative MPNs.",
+      "B": "",
+      "C": "PML::RARA defines APL.",
+      "D": "JAK2 exon 12 occurs in some PV."
+    },
+    "clinicalPearl": "Basophilia with marked leukocytosis prompts BCR::ABL1 testing.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "CML diagnosis",
+        "url": "https://www.cancer.gov/types/leukemia/hp/cml-treatment-pdq"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0782",
+    "domain": "Hematologic",
+    "subcategory": "CLL observation",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Asymptomatic early CLL, small nodes, normal counts, no progressive organomegaly. Management?",
+    "options": {
+      "A": "Immediate chemo",
+      "B": "Splenectomy",
+      "C": "Watchful waiting",
+      "D": "Prophylactic antibiotics"
+    },
+    "correctAnswer": "C",
+    "rationale": "Asymptomatic CLL without active-disease criteria is observed; early treatment has no survival benefit.",
+    "distractorRationales": {
+      "A": "Treatment is for active disease such as marrow failure or symptomatic bulky nodes.",
+      "B": "Splenectomy does not treat uncomplicated CLL.",
+      "C": "",
+      "D": "Routine antibacterial prophylaxis is not indicated."
+    },
+    "clinicalPearl": "Treat CLL for active disease, not lymphocyte count alone.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "CLL observation",
+        "url": "https://www.cancer.gov/types/leukemia/hp/cll-treatment-pdq"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0783",
+    "domain": "Hematologic",
+    "subcategory": "Tumor lysis syndrome",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "After lymphoma therapy: hyperkalemia, hyperphosphatemia, urate 13, AKI. Beyond emergency K treatment?",
+    "options": {
+      "A": "IV hydration and rasburicase",
+      "B": "Potassium",
+      "C": "Routine urine alkalinization",
+      "D": "Allopurinol alone"
+    },
+    "correctAnswer": "A",
+    "rationale": "Established high-risk TLS needs supportive care, hydration if appropriate, and rapid urate reduction with rasburicase.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Potassium worsens hyperkalemia.",
+      "C": "Alkalinization can promote calcium-phosphate precipitation.",
+      "D": "Allopurinol prevents new urate but does not clear existing urate rapidly."
+    },
+    "clinicalPearl": "TLS causes hyperkalemia, hyperphosphatemia, hypocalcemia, hyperuricemia, AKI.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Tumor lysis syndrome",
+        "url": "https://www.cancer.gov/about-cancer/treatment/side-effects/tumor-lysis"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0784",
+    "domain": "Hematologic",
+    "subcategory": "Hereditary spherocytosis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Jaundice, splenomegaly, pigment stones, reticulocytosis, family history, spherocytes, negative DAT. Diagnosis?",
+    "options": {
+      "A": "Warm AIHA",
+      "B": "G6PD deficiency",
+      "C": "Sickle cell disease",
+      "D": "Hereditary spherocytosis"
+    },
+    "correctAnswer": "D",
+    "rationale": "Hereditary spherocytosis causes Coombs-negative extravascular hemolysis from membrane defects.",
+    "distractorRationales": {
+      "A": "Warm AIHA usually has positive DAT.",
+      "B": "G6PD causes episodic oxidative hemolysis with bite cells.",
+      "C": "Sickle cell produces sickled cells and vaso-occlusive events.",
+      "D": ""
+    },
+    "clinicalPearl": "Spherocytes, negative DAT, and family history suggest hereditary spherocytosis.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Hereditary spherocytosis",
+        "url": "https://www.merckmanuals.com/professional/hematology-and-oncology/anemias-caused-by-hemolysis/hereditary-spherocytosis"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0785",
+    "domain": "Musculoskeletal",
+    "subcategory": "Axial spondyloarthritis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Young adult with inflammatory low-back/buttock pain, morning stiffness, better with exercise, worse with rest. Diagnosis?",
+    "options": {
+      "A": "Lumbar stenosis",
+      "B": "Axial spondyloarthritis",
+      "C": "Mechanical strain",
+      "D": "Compression fracture"
+    },
+    "correctAnswer": "B",
+    "rationale": "Inflammatory back pain beginning young and improving with activity supports axial spondyloarthritis.",
+    "distractorRationales": {
+      "A": "Stenosis usually affects older adults with exertional claudication.",
+      "B": "",
+      "C": "Mechanical strain is activity-related and improves with rest.",
+      "D": "Compression fracture causes acute focal pain, often with osteoporosis."
+    },
+    "clinicalPearl": "Inflammatory back pain starts young and improves with movement.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Axial spondyloarthritis",
+        "url": "https://rheumatology.org/patients/spondyloarthritis"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0786",
+    "domain": "Musculoskeletal",
+    "subcategory": "Inflammatory myopathy evaluation",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Progressive symmetric proximal weakness, intact sensation, elevated CK. Best evaluation?",
+    "options": {
+      "A": "Uric acid",
+      "B": "Nerve conduction alone",
+      "C": "Myositis antibodies with MRI and/or EMG",
+      "D": "Anti-centromere"
+    },
+    "correctAnswer": "C",
+    "rationale": "Proximal weakness and elevated CK suggest myopathy; antibodies, MRI, EMG characterize disease; biopsy may be needed.",
+    "distractorRationales": {
+      "A": "Uric acid evaluates gout.",
+      "B": "Nerve conduction alone evaluates peripheral nerves, not primary muscle inflammation.",
+      "C": "",
+      "D": "Anti-centromere is associated with limited systemic sclerosis."
+    },
+    "clinicalPearl": "Objective proximal weakness and elevated CK point toward myopathy.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Inflammatory myopathy evaluation",
+        "url": "https://rheumatology.org/patients/myositis"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0787",
+    "domain": "Reproductive",
+    "subcategory": "Endometriosis treatment",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Cyclic pelvic pain, dysmenorrhea, deep dyspareunia; pregnancy negative, no mass, pregnancy not desired. Initial care?",
+    "options": {
+      "A": "NSAIDs and hormonal suppression",
+      "B": "Immediate hysterectomy",
+      "C": "Long-term antibiotics",
+      "D": "Glucocorticoids"
+    },
+    "correctAnswer": "A",
+    "rationale": "Characteristic symptoms can be treated empirically with NSAIDs and hormonal suppression.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Hysterectomy is not first-line initial therapy.",
+      "C": "Cyclic pain without infection does not warrant antibiotics.",
+      "D": "Glucocorticoids are not standard treatment."
+    },
+    "clinicalPearl": "Endometriosis commonly causes dysmenorrhea, dyspareunia, infertility.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Endometriosis treatment",
+        "url": "https://www.acog.org/womens-health/faqs/endometriosis"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0788",
+    "domain": "Reproductive",
+    "subcategory": "Leiomyoma fertility preservation",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Symptomatic fibroids with heavy bleeding and anemia; patient desires future fertility. Best bleeding control?",
+    "options": {
+      "A": "Endometrial ablation",
+      "B": "Hysterectomy",
+      "C": "Oophorectomy",
+      "D": "Tranexamic acid or hormonal therapy with fertility-preserving planning"
+    },
+    "correctAnswer": "D",
+    "rationale": "Medical bleeding control and options such as myomectomy may preserve fertility.",
+    "distractorRationales": {
+      "A": "Ablation compromises endometrium and is inappropriate if pregnancy desired.",
+      "B": "Hysterectomy eliminates ability to carry pregnancy.",
+      "C": "Oophorectomy does not treat fibroids and causes menopause.",
+      "D": ""
+    },
+    "clinicalPearl": "Clarify fertility goals; ablation and hysterectomy are not fertility-preserving.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Leiomyoma fertility preservation",
+        "url": "https://www.acog.org/womens-health/faqs/uterine-fibroids"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0789",
+    "domain": "Reproductive",
+    "subcategory": "Postmenopausal bleeding",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Postmenopausal bleeding; ultrasound endometrial thickness 8 mm. Next step?",
+    "options": {
+      "A": "Reassure",
+      "B": "Endometrial sampling",
+      "C": "Repeat cervical cytology in five years",
+      "D": "Antibiotics"
+    },
+    "correctAnswer": "B",
+    "rationale": "Postmenopausal bleeding requires evaluation; thickness greater than 4 mm warrants sampling or further assessment.",
+    "distractorRationales": {
+      "A": "Bleeding after menopause is not physiologic.",
+      "B": "",
+      "C": "Cervical screening does not evaluate endometrium.",
+      "D": "No infection is evident; antibiotics delay evaluation."
+    },
+    "clinicalPearl": "Any postmenopausal bleeding warrants evaluation.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Postmenopausal bleeding",
+        "url": "https://www.acog.org/clinical/clinical-guidance/committee-opinion/articles/2018/05/the-role-of-transvaginal-ultrasonography-in-evaluating-the-endometrium-of-women-with-postmenopausal-bleeding"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0790",
+    "domain": "Eyes/Ears/Nose/Throat",
+    "subcategory": "Ménière disease",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Recurrent vertigo 1–3 hours with fluctuating unilateral hearing loss, tinnitus, aural fullness. Diagnosis?",
+    "options": {
+      "A": "BPPV",
+      "B": "Vestibular neuritis",
+      "C": "Ménière disease",
+      "D": "Vestibular schwannoma"
+    },
+    "correctAnswer": "C",
+    "rationale": "Ménière causes episodic vertigo with fluctuating hearing loss, tinnitus, fullness.",
+    "distractorRationales": {
+      "A": "BPPV causes brief positional episodes without hearing loss.",
+      "B": "Neuritis causes sustained vertigo without cochlear symptoms.",
+      "C": "",
+      "D": "Schwannoma usually causes progressive unilateral hearing loss."
+    },
+    "clinicalPearl": "Episodic vertigo plus fluctuating hearing loss, tinnitus, fullness is classic Ménière.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Ménière disease",
+        "url": "https://www.nidcd.nih.gov/health/menieres-disease"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0791",
+    "domain": "Eyes/Ears/Nose/Throat",
+    "subcategory": "Vestibular neuritis",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Abrupt continuous vertigo after viral illness, persisting 36 hours without hearing loss or tinnitus. Diagnosis?",
+    "options": {
+      "A": "Vestibular neuritis",
+      "B": "Ménière disease",
+      "C": "BPPV",
+      "D": "Otitis media"
+    },
+    "correctAnswer": "A",
+    "rationale": "Vestibular neuritis causes acute continuous vertigo lasting days without cochlear symptoms.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Ménière causes recurrent attacks with fluctuating auditory symptoms.",
+      "C": "BPPV causes brief positional episodes.",
+      "D": "Otitis media causes ear pain and middle-ear findings."
+    },
+    "clinicalPearl": "Continuous vertigo without hearing loss suggests neuritis; assess for stroke.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Vestibular neuritis",
+        "url": "https://www.merckmanuals.com/professional/ear-nose-and-throat-disorders/inner-ear-disorders/vestibular-neuronitis"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0792",
+    "domain": "Eyes/Ears/Nose/Throat",
+    "subcategory": "Retropharyngeal abscess airway",
+    "clinicalTask": "clinical_intervention",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Child with fever, drooling, muffled voice, neck stiffness, stridor. Priority?",
+    "options": {
+      "A": "Throat swab",
+      "B": "Unmonitored radiograph",
+      "C": "Forceful throat exam",
+      "D": "Expert airway support and urgent ENT/anesthesia"
+    },
+    "correctAnswer": "D",
+    "rationale": "Stridor and drooling with suspected abscess are an airway emergency; avoid agitation and involve experienced airway teams.",
+    "distractorRationales": {
+      "A": "Sampling must not delay airway stabilization.",
+      "B": "Unmonitored imaging transport risks decompensation.",
+      "C": "Forceful examination can precipitate airway compromise.",
+      "D": ""
+    },
+    "clinicalPearl": "Drooling, neck stiffness, muffled voice, and stridor require airway-first management.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Retropharyngeal abscess airway",
+        "url": "https://www.chop.edu/clinical-pathway/retropharyngeal-abscess-clinical-pathway"
+      }
+    ],
+    "pediatric": true,
+    "surgical": true,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0793",
+    "domain": "Eyes/Ears/Nose/Throat",
+    "subcategory": "Laryngeal carcinoma",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Heavy tobacco exposure, progressive hoarseness 7 weeks, referred otalgia. Next step?",
+    "options": {
+      "A": "Antibiotics",
+      "B": "Prompt laryngoscopy",
+      "C": "Observe three months",
+      "D": "Treat presumed reflux"
+    },
+    "correctAnswer": "B",
+    "rationale": "Persistent unexplained hoarseness in a high-risk patient requires prompt laryngeal visualization.",
+    "distractorRationales": {
+      "A": "Antibiotics lack indication without infection.",
+      "B": "",
+      "C": "Observation risks delaying cancer diagnosis.",
+      "D": "Reflux should not be presumed without laryngeal evaluation."
+    },
+    "clinicalPearl": "Persistent hoarseness in tobacco-exposed adults warrants visualization.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Laryngeal carcinoma",
+        "url": "https://www.entnet.org/quality-practice/quality-products/clinical-practice-guidelines/hoarseness-dysphonia/"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0794",
+    "domain": "Dermatologic",
+    "subcategory": "Rosacea treatment",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Centrofacial erythema, telangiectasias, inflammatory papules without comedones. Initial treatment?",
+    "options": {
+      "A": "Topical metronidazole or azelaic acid",
+      "B": "High-potency facial steroid",
+      "C": "Routine isotretinoin",
+      "D": "Permethrin"
+    },
+    "correctAnswer": "A",
+    "rationale": "Topical metronidazole, azelaic acid, or ivermectin are common initial options.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Facial steroids can worsen rosacea and cause atrophy.",
+      "C": "Isotretinoin is reserved for selected refractory disease.",
+      "D": "Permethrin treats scabies, not this pattern."
+    },
+    "clinicalPearl": "Rosacea features centrofacial erythema and papules without comedones; avoid facial steroids.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Rosacea treatment",
+        "url": "https://www.aad.org/public/diseases/rosacea/treatment"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0795",
+    "domain": "Dermatologic",
+    "subcategory": "Pressure injury stage 1",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Intact sacral skin with persistent nonblanchable erythema, warmth, tenderness. Stage?",
+    "options": {
+      "A": "Stage 2",
+      "B": "Stage 3",
+      "C": "Stage 1",
+      "D": "Unstageable"
+    },
+    "correctAnswer": "C",
+    "rationale": "Stage 1 is intact skin with localized nonblanchable erythema.",
+    "distractorRationales": {
+      "A": "Stage 2 requires partial-thickness loss.",
+      "B": "Stage 3 requires full-thickness loss with visible adipose.",
+      "C": "",
+      "D": "Unstageable loss is obscured by slough or eschar."
+    },
+    "clinicalPearl": "Stage 1 means intact skin with nonblanchable erythema; do not massage.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Pressure injury stage 1",
+        "url": "https://npiap.com/page/PressureInjuryStages"
+      }
+    ],
+    "pediatric": false,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0796",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "Autism spectrum recognition",
+    "clinicalTask": "most_likely_diagnosis",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Toddler with poor reciprocal eye contact, absent joint attention, delayed language, repetitive play, distress with routine changes. Diagnosis?",
+    "options": {
+      "A": "Isolated language delay",
+      "B": "Autism spectrum disorder",
+      "C": "Reactive attachment disorder",
+      "D": "Learning disorder"
+    },
+    "correctAnswer": "B",
+    "rationale": "Autism involves social-communication deficits plus restricted/repetitive behaviors beginning developmentally.",
+    "distractorRationales": {
+      "A": "Language delay alone does not explain impaired joint attention and repetitive behaviors.",
+      "B": "",
+      "C": "Reactive attachment disorder relates to severe insufficient care and abnormal attachment.",
+      "D": "Learning disorder concerns academic skills, not early social communication."
+    },
+    "clinicalPearl": "Refer promptly for assessment and early intervention; do not delay supports.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Autism spectrum recognition",
+        "url": "https://www.cdc.gov/autism/hcp/diagnosis/index.html"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0797",
+    "domain": "Psychiatry/Behavioral",
+    "subcategory": "ADHD diagnosis",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Child with inattention and impulsivity impairing school and home for 9 months. What is required?",
+    "options": {
+      "A": "Single teacher report",
+      "B": "Brain MRI",
+      "C": "Abnormal continuous-performance test",
+      "D": "DSM symptoms and impairment in multiple settings using parent/school data"
+    },
+    "correctAnswer": "D",
+    "rationale": "ADHD requires symptoms, impairment in more than one setting, multiple informants, and assessment of alternatives.",
+    "distractorRationales": {
+      "A": "One informant cannot establish cross-setting impairment.",
+      "B": "Routine neuroimaging is not indicated.",
+      "C": "Continuous-performance testing is not required.",
+      "D": ""
+    },
+    "clinicalPearl": "ADHD requires impairment in at least two settings; assess learning, sleep, mood.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "ADHD diagnosis",
+        "url": "https://publications.aap.org/pediatrics/article/144/4/e20192528/38574/Clinical-Practice-Guideline-for-the-Diagnosis"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0798",
+    "domain": "Pediatrics",
+    "subcategory": "DDH infant evaluation",
+    "clinicalTask": "diagnostic_studies",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "Six-week-old breech infant has asymmetric folds and limited hip abduction despite negative Barlow/Ortolani. Evaluation?",
+    "options": {
+      "A": "Hip ultrasound and orthopedic referral",
+      "B": "Wait until walking age",
+      "C": "Reassure; maneuvers exclude DDH",
+      "D": "CT hips"
+    },
+    "correctAnswer": "A",
+    "rationale": "Breech presentation and limited abduction warrant hip ultrasound and orthopedic evaluation.",
+    "distractorRationales": {
+      "A": "",
+      "B": "Delayed evaluation risks persistent dysplasia; ultrasound is preferred before ossification.",
+      "C": "Negative maneuvers do not exclude DDH.",
+      "D": "CT is not initial imaging; ultrasound avoids radiation."
+    },
+    "clinicalPearl": "Use ultrasound in young infants with risk factors or abnormal exam.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "DDH infant evaluation",
+        "url": "https://publications.aap.org/pediatrics/article/138/6/e20163107/52642/Evaluation-and-Referral-for-Developmental"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0799",
+    "domain": "Professional Practice",
+    "subcategory": "Minor consent—STI services",
+    "clinicalTask": "professional_practice",
+    "population": "Pediatric",
+    "difficulty": "moderate",
+    "stem": "A 16-year-old requests confidential STI care, understands options, and is not in immediate danger. Best response?",
+    "options": {
+      "A": "Refuse unless parent attends",
+      "B": "Promise absolute confidentiality",
+      "C": "Disclose all details to parents",
+      "D": "Provide care under state minor-consent law and explain limits"
+    },
+    "correctAnswer": "D",
+    "rationale": "Many jurisdictions allow minors to consent to STI services; follow state law and explain legal and safety exceptions.",
+    "distractorRationales": {
+      "A": "Parental presence may block legally permitted confidential care.",
+      "B": "Absolute confidentiality cannot be guaranteed due to reporting and safety exceptions.",
+      "C": "Automatic disclosure may violate confidentiality protections.",
+      "D": ""
+    },
+    "clinicalPearl": "Know minor-consent statutes and explain confidentiality limits.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Minor consent—STI services",
+        "url": "https://publications.aap.org/pediatrics/article/153/5/e2024066326/197268/Confidentiality-in-the-Care-of-Adolescents"
+      }
+    ],
+    "pediatric": true,
+    "surgical": false,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  {
+    "id": "PANCE-0800",
+    "domain": "Cardiovascular",
+    "subcategory": "Acute limb ischemia",
+    "clinicalTask": "clinical_intervention",
+    "population": "Adult",
+    "difficulty": "moderate",
+    "stem": "Atrial fibrillation patient develops sudden leg pain, pallor, coolness, paresthesia, absent pulse. Immediate management?",
+    "options": {
+      "A": "Compression and reassess tomorrow",
+      "B": "Oral aspirin outpatient",
+      "C": "IV unfractionated heparin and emergent vascular consultation",
+      "D": "Elevate leg and diurese"
+    },
+    "correctAnswer": "C",
+    "rationale": "Acute limb ischemia requires immediate heparin unless contraindicated and urgent vascular assessment for revascularization.",
+    "distractorRationales": {
+      "A": "Compression delays limb-saving treatment.",
+      "B": "Outpatient antiplatelet monotherapy is inadequate.",
+      "C": "",
+      "D": "Elevation can reduce arterial perfusion; diuretics do not treat occlusion."
+    },
+    "clinicalPearl": "The six Ps suggest acute limb ischemia; anticoagulate and consult vascular surgery emergently.",
+    "references": [
+      {
+        "organization": "Authoritative clinical organization",
+        "publicationDate": "Currentness to be confirmed in deferred end-of-project source audit",
+        "title": "Acute limb ischemia",
+        "url": "https://www.ejves.com/article/S1078-5884(19)30390-0/fulltext"
+      }
+    ],
+    "pediatric": false,
+    "surgical": true,
+    "authoringStatus": "draft",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  }
+]
