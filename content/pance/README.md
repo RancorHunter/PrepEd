@@ -69,3 +69,10 @@ The blueprint's medical-content and task weights govern each 300-question exam. 
 - Batch 056: 20 draft questions, PANCE-1121–PANCE-1140; structural validation passed.
 - Total authored inventory: 1,140/1,200 (Exam 4: 240/300).
 - Source currency and semantic duplicate screening remain deferred; questions are not independently clinician-reviewed.
+
+
+## Latest PANCE production update
+
+- Batch 057: 20 draft questions, PANCE-1141–PANCE-1160; structural validation passed.
+- Total authored inventory: 1,160/1,200 (Exam 4: 260/300).
+- Source currency and semantic duplicate screening remain deferred; questions are not independently clinician-reviewed.
