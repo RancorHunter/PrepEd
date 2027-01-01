@@ -23,14 +23,16 @@
     "sequentialIds": true,
     "sourceCurrentnessVerified": true,
     "claimLevelVerification": true,
-    "correctionsApplied": true
+    "correctionsApplied": true,
+    "semanticDuplicateAdjudication": true
   },
   "status": "structural_checks_passed_targeted_source_currentness_and_claim_verification_completed",
   "authoringStatus": "draft",
   "clinicalReviewStatus": "not_independently_reviewed",
   "semanticDuplicateReplacements": [
     "PANCE-0812",
-    "PANCE-0820"
+    "PANCE-0820",
+    "PANCE-0814"
   ],
   "topics": [
     {
@@ -128,5 +130,11 @@
     "0811 early IV antibiotics and timely debridement",
     "0815 IV dextrose and repeat glucose monitoring",
     "0816 urgent reduction and vascular reassessment for poorly perfused hand"
+  ],
+  "sourceCurrency": "PANCE-0814 replaced after confirmation of a true semantic duplicate with PANCE-0868; new hemorrhagic ovarian cyst item verified against ACR O-RADS US v2022 and current ACR applicability guidance.",
+  "semanticDuplicateScreening": "PANCE-0814/PANCE-0868 adjudicated as a true duplicate in the original torsion scenario. PANCE-0814 replaced with a distinct hemorrhagic ovarian cyst management item; PANCE-0868 retained.",
+  "overall": "structural validation and targeted source/claim checks pass; semantic duplicate PANCE-0814/PANCE-0868 resolved by replacing PANCE-0814; independent clinician review not performed",
+  "corrections": [
+    "PANCE-0814: replaced duplicate ovarian-torsion scenario with a distinct, ACR O-RADS-supported hemorrhagic ovarian cyst management question; corrected draft status and removed blank keyed-answer distractor placeholder."
   ]
 }
