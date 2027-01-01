@@ -7621,20 +7621,36 @@
         {
           "id": "PANCE-0398",
           "domain": "Endocrine",
-          "topic": "Diabetes mellitus—annual comprehensive foot examination",
+          "topic": "Central precocious puberty—observation for early, slowly progressive thelarche",
           "task": "health_maintenance_prevention",
-          "stem": "A 57-year-old with type 2 diabetes for 9 years has no foot pain or ulcer history. Which examination is recommended to identify loss of protective sensation and peripheral arterial disease?",
+          "stem": "A 7-year-old girl has Tanner stage B2 breast development first noticed 2 months ago. Growth velocity is not accelerated, and she has no headaches, seizures, or visual symptoms. What is the most appropriate next step?",
           "answer": "B",
-          "answerText": "At least annual comprehensive foot evaluation including skin, deformity, pulses, monofilament, and another neurologic test",
-          "rationale": "ADA recommends at least annual comprehensive foot evaluation: skin and deformity inspection, neurologic testing for loss of protective sensation (10-g monofilament plus another neurologic test), and vascular assessment including pedal pulses.",
+          "answerText": "Arrange periodic examinations every 4–6 months to reassess growth velocity and pubertal progression",
+          "rationale": "For girls aged 7.0–8.0 years with initial Tanner B2 development and no evidence of rapid progression or CNS symptoms, the 2026 Endocrine Society guideline suggests watchful waiting with periodic physical examinations every 4–6 months rather than immediate laboratory testing or imaging. Reassess height velocity and Tanner stage; progression to B3, growth acceleration, or neurologic symptoms warrants prompt evaluation.",
           "refs": [
             {
-              "organization": "ADA",
+              "organization": "Endocrine Society",
               "publicationDate": "2026",
-              "title": "Standards of Care in Diabetes—2026: Retinopathy, Neuropathy, and Foot Care",
-              "url": "https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S012"
+              "title": "Central Precocious Puberty: An Endocrine Society Clinical Practice Guideline",
+              "url": "https://www.endocrine.org/clinical-practice-guidelines/central-precocious-puberty"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "Routine immediate MRI and stimulation testing are not recommended for an otherwise well girl with isolated Tanner B2 development and no neurologic findings.",
+            "C": "GnRH agonist therapy should not be started solely on the basis of early breast development before establishing progressive central precocious puberty and discussing treatment indications.",
+            "D": "The guideline favors a period of observation in this specific age and presentation group; testing is appropriate if progression or other concerning features emerge."
+          },
+          "clinicalPearl": "For girls aged 7–8 years with isolated Tanner B2 development, monitor growth and pubertal progression every 4–6 months; investigate promptly if progression accelerates or neurologic symptoms occur.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "For girls aged 7.0–8.0 years with initial Tanner B2 development and no evidence of rapid progression or CNS symptoms, the 2026 Endocrine Society guideline suggests watchful waiting with periodic physical examinations every 4–6 months rather than immediate laboratory testing or imaging. Reassess height velocity and Tanner stage; progression to B3, growth acceleration, or neurologic symptoms warrants prompt evaluation."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "For girls aged 7.0–8.0 years with initial Tanner B2 development and no evidence of rapid progression or CNS symptoms, the 2026 Endocrine Society guideline suggests watchful waiting with periodic physical examinations every 4–6 months rather than immediate laboratory testing or imaging. Reassess height velocity and Tanner stage; progression to B3, growth acceleration, or neurologic symptoms warrants prompt evaluation."
+          }
         },
         {
           "id": "PANCE-0399",
@@ -7657,22 +7673,45 @@
         {
           "id": "PANCE-0400",
           "domain": "Professional Practice",
-          "topic": "Medical documentation—correcting an error in the health record",
+          "topic": "HIPAA right of access—time limit for responding to a records request",
           "task": "professional_practice",
-          "stem": "A clinician notices that a signed electronic note contains an incorrect medication dose. What is the most appropriate action?",
+          "stem": "A patient requests a copy of the protected health information in the designated record set maintained by a covered outpatient practice. No permitted exception to access applies. By when must the practice act on the request under the HIPAA Privacy Rule?",
           "answer": "D",
-          "answerText": "Enter a dated and authenticated correction or addendum that preserves the original entry and audit trail",
-          "rationale": "Correct a signed health record through the organization's approved amendment or addendum process. Preserve the original entry and audit trail; the correction should be dated, authenticated, and transparent.",
+          "answerText": "No later than 30 calendar days; one extension of up to 30 additional days is permitted if written notice of the reason and completion date is provided within the initial period",
+          "rationale": "The HIPAA Privacy Rule generally requires a covered entity to act on an individual's request for access no later than 30 calendar days after receipt. If unable to act within that period, it may take one extension of no more than 30 additional calendar days, but must provide a written statement of the reason for delay and the expected completion date within the initial 30-day period.",
           "refs": [
             {
-              "organization": "CMS",
-              "publicationDate": "2024",
-              "title": "Program Integrity Manual: Documentation and Record Corrections",
-              "url": "https://www.cms.gov/medicare/appeals-grievances/managed-care/medical-review/documentation"
+              "organization": "U.S. Department of Health and Human Services",
+              "publicationDate": "2025",
+              "title": "45 CFR §164.524—Access of Individuals to Protected Health Information",
+              "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xhtml/CFR-2025-title45-vol2-sec164-524.html"
+            },
+            {
+              "organization": "U.S. Department of Health and Human Services",
+              "publicationDate": "2016",
+              "title": "HIPAA FAQ: Timely Response to Individual Requests for Access",
+              "url": "https://www.hhs.gov/hipaa/for-professionals/faq/how-timely-must-a-covered-entity-be/index.html"
             }
-          ]
+          ],
+          "distractorRationales": {
+            "A": "An individual generally has a right to access protected health information in a designated record set without providing a reason or subpoena, subject to limited regulatory exceptions.",
+            "B": "The standard deadline is 30 calendar days, not 90; an extension is limited to one additional period of no more than 30 days and requires timely written notice.",
+            "C": "HIPAA sets a 30-calendar-day outer limit for the initial action and permits one properly noticed extension; it does not impose a universal 10-business-day deadline."
+          },
+          "clinicalPearl": "HIPAA access requests generally require action within 30 calendar days; one additional 30-day extension requires written notice within the initial period.",
+          "sourceCurrentnessAdjudication": {
+            "checkedOn": "2027-01-01",
+            "status": "targeted source-currentness and claim-level check completed",
+            "claimAssessment": "The HIPAA Privacy Rule generally requires a covered entity to act on an individual's request for access no later than 30 calendar days after receipt. If unable to act within that period, it may take one extension of no more than 30 additional calendar days, but must provide a written statement of the reason for delay and the expected completion date within the initial 30-day period."
+          },
+          "answerAndRationaleVerification": {
+            "status": "targeted source and keyed-claim verification completed",
+            "correctAnswerConfirmed": true,
+            "finding": "The HIPAA Privacy Rule generally requires a covered entity to act on an individual's request for access no later than 30 calendar days after receipt. If unable to act within that period, it may take one extension of no more than 30 additional calendar days, but must provide a written statement of the reason for delay and the expected completion date within the initial 30-day period."
+          }
         }
-      ]
+      ],
+      "sourceAuditStatus": "targeted source and claim audit completed for all 20 questions"
     },
     {
       "batch": 20,
@@ -32846,9 +32885,10 @@
       9,
       11,
       17,
-      18
+      18,
+      19
     ],
-    "questionRecordsSynchronized": 130,
-    "note": "130 unique question records synchronized from current batch files 001, 009, 011, 017, and 018; Batch 017 was re-synchronized after answer-position balancing."
+    "questionRecordsSynchronized": 150,
+    "note": "150 unique question records synchronized from current batch files 001, 009, 011, 017, 018, and 019; Batch 019 includes semantic duplicate replacements and refreshed question metadata."
   }
 }
