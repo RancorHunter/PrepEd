@@ -32,7 +32,7 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "All 20 replacement questions received author-level answer-key, rationale, distractor, topic-matched source, and source-currency verification. None has independent clinician review.",
+  "evidenceReview": "Re-audited all 20 current question records against the exact clinical claims, answer keys, rationales, clinical pearls, and all 60 distractor explanations. Updated PANCE-0466 to distinguish whether direct bat contact can be excluded from vaccination status (which determines regimen after exposure); repaired PANCE-0470's empty keyed distractor explanation and undated source metadata; updated PANCE-0479 to ADA Standards of Care 2027. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "Replacement topics were compared with known repeated-decision clusters and recent inventory. Full-bank semantic duplicate review remains outstanding.",
   "correctiveAudit": {
@@ -60,7 +60,23 @@
       "Renal": 2
     },
     "answerPositionsBalanced": true,
-    "sourceVerificationPending": false
+    "sourceVerificationPending": false,
+    "batch23EvidenceReconciliation": {
+      "all20QuestionsRechecked": true,
+      "distractorExplanationsChecked": 60,
+      "corrections": [
+        "PANCE-0466: distinguish possible direct physical contact with bat from prior vaccination status; status determines regimen only after exposure is established.",
+        "PANCE-0470: removed empty distractor rationale incorrectly attached to the keyed answer and supplied DermNet's verified March 2022 page update metadata.",
+        "PANCE-0479: upgraded source to ADA Standards of Care in Diabetes—2027."
+      ],
+      "answerDistribution": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      },
+      "structuralValidation": "PASS"
+    }
   },
   "domainDistribution": {
     "Cardiovascular": 1,
@@ -135,6 +151,18 @@
     {
       "id": "PANCE-0468",
       "note": "Updated pericarditis history to the 2025 ESC myocarditis/pericarditis guideline."
+    },
+    {
+      "id": "PANCE-0466",
+      "change": "Corrected the clinical question to distinguish exposure determination (possible direct bat contact that cannot be excluded) from prior vaccination status, which affects the PEP regimen only after an exposure is established; aligned with CDC 2026 assessment algorithm."
+    },
+    {
+      "id": "PANCE-0470",
+      "change": "Added the DermNet page's verified March 2022 update metadata, removed an erroneous empty distractor rationale attached to the keyed answer, and set authoring status to evidence_based_verified."
+    },
+    {
+      "id": "PANCE-0479",
+      "change": "Updated the CKD monitoring reference from ADA Standards 2026 to ADA Standards of Care in Diabetes—2027; recommendation 11.1 continues annual UACR and eGFR assessment for all people with type 2 diabetes."
     }
   ]
 }
