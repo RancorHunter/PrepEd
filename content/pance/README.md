@@ -222,3 +222,27 @@ These counts do not establish that every dated source is current. All undated an
 | Questions still without a recorded targeted source/claim review | 780 |
 
 These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
+
+
+## Batch 055 — PANCE-1101–PANCE-1120 (2027-01-01)
+
+- 20/20 questions received targeted answer, rationale, distractor, clinical-pearl and source checks.
+- Corrected distractor-rationale alignment in PANCE-1101, 1106–1108, 1110–1115 and 1117–1120.
+- Updated PANCE-1112 to the 2022 NASPGHAN pediatric acute liver failure position paper, PANCE-1115 to ERS 2024 PAP guidance, PANCE-1116 to the 2025 ERS adult bronchiectasis guideline, PANCE-1117 to KDIGO 2024 lupus nephritis guidance, and PANCE-1108 to the 2026 SMFM AFE management checklist.
+- Batch evidence report: `content/pance/reports/batch-055-evidence-audit-2027-01-01.md`; QA: `content/pance/reports/batch-055-qa.json`.
+
+### Regenerated inventory through Batch 055
+
+| Measure | Count |
+|---|---:|
+| Questions | 1,200 |
+| Reference records | 1324 |
+| Unique reference URLs | 1025 |
+| Missing URLs | 0 |
+| References without verified publication-date metadata | 251 |
+| Pre-2020 reference records | 234 |
+| Unique pre-2020 URLs | 171 |
+| Questions with recorded targeted source/claim review | 440 |
+| Questions still without a recorded targeted source/claim review | 760 |
+
+These counts do not establish that every dated source is current. All undated and older sources still require individual adjudication. Independent clinician review has not been performed.
