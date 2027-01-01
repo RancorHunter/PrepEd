@@ -10558,7 +10558,7 @@
         },
         {
           "organization": "ACC/AHA",
-          "publicationDate": "2020",
+          "publicationDate": "2020; next AHA/ACC valvular guideline scheduled Q2 2027",
           "title": "2020 ACC/AHA Guideline for the Management of Patients With Valvular Heart Disease",
           "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000000923",
           "id": "PANCE-0092"
@@ -10642,7 +10642,7 @@
         },
         {
           "organization": "National Institute for Health and Care Excellence",
-          "publicationDate": "2011; current online guideline",
+          "publicationDate": "2011; reviewed 2026; update needed",
           "title": "Generalised Anxiety Disorder and Panic Disorder in Adults: Management (CG113)",
           "url": "https://www.nice.org.uk/guidance/cg113",
           "id": "PANCE-0104"
@@ -10659,6 +10659,13 @@
           "publicationDate": "2021",
           "title": "Clinical Practice Guideline for the Management of Glomerular Diseases",
           "url": "https://kdigo.org/guidelines/gd/",
+          "id": "PANCE-0106"
+        },
+        {
+          "organization": "KDIGO",
+          "publicationDate": "2021 guideline with 2024 chapter updates",
+          "title": "KDIGO 2021 Glomerular Diseases Guideline—2024 Chapter Updates, Chapter 7: Infection-related GN",
+          "url": "https://kdigo.org/wp-content/uploads/2024/05/KDIGO-2021-Glomerular-Diseases-Guideline_English_2024-Chapter-Updates.pdf",
           "id": "PANCE-0106"
         },
         {
@@ -19197,8 +19204,8 @@
     "inventoryPath": "content/pance/reports/source-claim-verification-inventory-2026-12-31.json",
     "questionCount": 1200,
     "batchCount": 59,
-    "referenceRecords": 1257,
-    "uniqueUrls": 991,
+    "referenceRecords": 1258,
+    "uniqueUrls": 992,
     "missingUrls": 0,
     "withoutVerifiedPublicationOrCurrentnessMetadata": 466,
     "uniqueUrlsWithoutVerifiedMetadata": 387,
@@ -19326,6 +19333,24 @@
         ],
         "sourceCurrentnessAndClaimLevelAuditComplete": false,
         "qaPath": "content/pance/reports/batch-003-qa.json"
+      },
+      {
+        "batch": 4,
+        "questionRange": [
+          "PANCE-0091",
+          "PANCE-0110"
+        ],
+        "questionCount": 20,
+        "status": "partial",
+        "questionContentAndDistractorsInspected": 20,
+        "officialSourceStatusChecks": 15,
+        "sourceCorrections": [
+          "PANCE-0092 status metadata",
+          "PANCE-0104 status metadata",
+          "PANCE-0106 updated chapter reference"
+        ],
+        "sourceCurrentnessAndClaimLevelAuditComplete": false,
+        "qaPath": "content/pance/reports/batch-004-qa.json"
       }
     ]
   }
