@@ -37,31 +37,31 @@
   {
     "id": "PANCE-1002",
     "domain": "Gastrointestinal/Nutrition",
-    "subcategory": "Celiac disease—serologic evaluation",
-    "clinicalTask": "diagnostic_studies",
+    "subcategory": "Autoimmune pancreatitis—IgG4-related disease",
+    "clinicalTask": "most_likely_diagnosis",
     "population": "Adult",
     "difficulty": "moderate",
-    "stem": "A patient has chronic diarrhea, iron-deficiency anemia, and weight loss. Still consuming gluten, which initial serologic test is preferred?",
+    "stem": "A 66-year-old man has painless obstructive jaundice, diffuse pancreatic enlargement with a capsule-like rim on imaging, and elevated serum IgG4. Which diagnosis is most likely?",
     "options": {
-      "A": "Anti-mitochondrial antibody",
-      "B": "Anti-smooth-muscle antibody",
-      "C": "IgA tissue transglutaminase with total IgA",
-      "D": "Fecal pancreatic elastase"
+      "A": "Pancreatic adenocarcinoma",
+      "B": "Autoimmune pancreatitis",
+      "C": "Acute gallstone pancreatitis",
+      "D": "Chronic calcific pancreatitis"
     },
-    "correctAnswer": "C",
-    "rationale": "IgA tissue transglutaminase is the preferred initial serologic test in most patients; total IgA identifies deficiency that can cause false-negative IgA assays. Test while consuming gluten.",
+    "correctAnswer": "B",
+    "rationale": "Type 1 autoimmune pancreatitis is an IgG4-related disease that may cause painless jaundice, diffuse pancreatic enlargement, and elevated serum IgG4; malignancy must be carefully excluded before treatment.",
     "distractorRationales": {
-      "A": "Anti-mitochondrial antibody supports primary biliary cholangitis, not celiac disease.",
-      "B": "Anti-smooth-muscle antibody evaluates autoimmune hepatitis.",
-      "C": "",
-      "D": "Fecal elastase evaluates pancreatic insufficiency, not gluten-sensitive enteropathy."
+      "A": "Pancreatic adenocarcinoma can cause painless jaundice but more often produces a focal mass and does not explain the characteristic diffuse enlargement and IgG4-related pattern.",
+      "B": "",
+      "C": "Acute gallstone pancreatitis usually presents with acute epigastric pain and elevated pancreatic enzymes rather than painless obstructive jaundice with diffuse enlargement.",
+      "D": "Chronic calcific pancreatitis is associated with pancreatic calcifications, chronic pain, and exocrine or endocrine insufficiency rather than the described IgG4 pattern."
     },
-    "clinicalPearl": "Do not start a gluten-free diet before testing; reduced gluten exposure can normalize serology and histology.",
+    "clinicalPearl": "Consider IgG4-related autoimmune pancreatitis with painless jaundice and diffuse pancreatic enlargement, but exclude pancreatic malignancy before steroid therapy.",
     "references": [
       {
-        "organization": "Authoritative clinical guidance",
-        "title": "Celiac disease—serologic evaluation",
-        "url": "https://gi.org/guidelines/"
+        "organization": "American College of Gastroenterology",
+        "title": "Clinical Guideline: Diagnosis and Management of Autoimmune Pancreatitis",
+        "url": "https://journals.lww.com/ajg/"
       }
     ],
     "pediatric": false,
