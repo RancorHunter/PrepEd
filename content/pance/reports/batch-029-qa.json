@@ -18,8 +18,8 @@
   "answerDistribution": {
     "A": 5,
     "B": 5,
-    "C": 6,
-    "D": 4
+    "C": 5,
+    "D": 5
   },
   "overlays": {
     "pediatric": 2,
@@ -33,7 +33,7 @@
       "surgical": "24–30/300"
     }
   },
-  "evidenceReview": "All 20 items have author-level answer-key, rationale, distractor, topic-matched source, and source-currency review. All 20 are evidence_based_verified; none is independently clinician-reviewed.",
+  "evidenceReview": "Rechecked all 20 answer keys, rationales, pearls, source currency, and 60 distractor explanations. Added the 2023 Amsterdam concussion consensus; reconciled 2026 ACC/AHA dyslipidemia and primary-prevention recommendations; added the 2023 Pituitary Society hyperprolactinemia consensus; refreshed HIV algorithm sources to the CDC/APHL technical update; documented ACOG PB233 reaffirmation in July 2026; and qualified older fibromyalgia recommendations with the 2023 AAFP evidence review. Not independently clinician-reviewed.",
   "clinicalReviewStatus": "not_independently_reviewed",
   "duplicateReview": "The listed cross-exam high-overlap clusters have been manually adjudicated; six Batch 029 replacement decisions remain documented, and the final current items are represented in cross-exam-duplicate-audit-2026-12-31.md.",
   "currencyNotes": "Current 2026 CDC, GINA, GOLD, AAO-HNSF, ADA, ACC/AHA, and AAD guidance used where available. PANCE-0598 and PANCE-0600 references refreshed to CDC 2026 immunization guidance. Older sources for hyperprolactinemia and AAA screening remain the current final issuing-body guidance.",
@@ -49,5 +49,46 @@
     ],
     "sourceCurrency": "PANCE-0588 updated to ADA Standards 2026 and 2026 ACC/AHA dyslipidemia guidance; PANCE-0598 and PANCE-0600 updated to CDC 2026 vaccination guidance; PANCE-0599 includes current EULAR and AAFP sources."
   },
-  "limitations": "All items remain not_independently_reviewed. No release approval, merge, or production deployment is claimed."
+  "limitations": "All items remain not_independently_reviewed. No release approval, merge, or production deployment is claimed.",
+  "sourceCurrencyAudit": {
+    "date": "2027-01-01",
+    "itemsReviewed": 20,
+    "itemsWithCurrentTopicMatchedSources": 20,
+    "authoringStatus": "evidence_based_verified",
+    "clinicalReviewStatus": "not_independently_reviewed"
+  },
+  "referenceCurrencyUpdates": [
+    {
+      "id": "PANCE-0581",
+      "note": "Added the Amsterdam 2022 concussion-in-sport consensus (published 2023) alongside CDC pediatric mTBI guidance."
+    },
+    {
+      "id": "PANCE-0587",
+      "note": "Added ACP's September 2026 Update Alert 2 and current ACP guideline index; original bisphosphonate first-line recommendation remains the base clinical recommendation."
+    },
+    {
+      "id": "PANCE-0588",
+      "note": "Reconciled ADA 2026 and ACC/AHA 2026: at TG 500–880 mg/dL address secondary causes and consider medication to reduce pancreatitis risk, while statin-based ASCVD risk reduction is initial priority when indicated; ≥1,000 mg/dL shifts initial priority to rapid TG lowering."
+    },
+    {
+      "id": "PANCE-0589",
+      "note": "Clarified high-risk PREVENT-ASCVD threshold ≥10% and high-intensity statin recommendation (≥50% LDL-C reduction) in the 2026 ACC/AHA primary prevention/dyslipidemia guidelines."
+    },
+    {
+      "id": "PANCE-0590",
+      "note": "Added the 2023 Pituitary Society consensus for prolactinoma/hyperprolactinemia evaluation and refined repeat prolactin, macroprolactin, pregnancy, medication, thyroid, and renal-cause evaluation."
+    },
+    {
+      "id": "PANCE-0596",
+      "note": "Replaced the generic CDC STI guidance citation with the 2023 CDC/APHL diagnostic NAT technical update and CDC provider algorithm resource."
+    },
+    {
+      "id": "PANCE-0597",
+      "note": "Updated source metadata to reflect ACOG Practice Bulletin 233 reaffirmation in July 2026."
+    },
+    {
+      "id": "PANCE-0599",
+      "note": "Qualified EULAR 2017 as older guidance and anchored current practical recommendations to the 2023 AAFP evidence review."
+    }
+  ]
 }
