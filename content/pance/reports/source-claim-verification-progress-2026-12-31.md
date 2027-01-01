@@ -753,3 +753,12 @@ These counts do not establish that every dated source is current. All undated an
 - Reconciled all 20 questions: removed empty keyed-answer placeholders from distractor maps, leaving exactly three nonempty explanations mapped only to incorrect options. Corrected the duplicate distractor explanation in PANCE-0995.
 - Batch 049 now has 20/20 targeted source-currentness and claim-level checks closed. ACOG's reaffirmation does not make the 2018 evidence base new; its publication age remains disclosed.
 - No independent clinician review is claimed; full-bank source adjudication and semantic duplicate review remain partial.
+
+
+## ACOG PB 193 source-status reconciliation — Batches 050 and 057 (2027-01-01)
+
+- Confirmed ACOG Practice Bulletin No. 193 (2018) was reaffirmed in 2025. Cross-checked against a current ACOG practice-bulletin index and SASGOG's *Medical Management of Ectopic Pregnancy* clinical pearl (published 2024; minor revision March 2026).
+- PANCE-1015: retained methotrexate for an appropriately selected stable patient; strengthened eligibility qualification, contraindication screening, serial hCG follow-up, and emergency precautions.
+- PANCE-1158: retained expectant management only for carefully selected stable patients with low, declining hCG, no concerning symptoms, and reliable follow-up; serial hCG continues until resolution because rupture remains possible.
+- Removed empty keyed-answer placeholders in all 40 questions across Batches 050 and 057. Each distractor map now has exactly three nonempty explanations mapped to incorrect options.
+- Both batches now record 20/20 source-currentness and claim-level checks closed. Publication age remains disclosed; reaffirmation is not treated as new evidence. Independent clinician review and full-bank source adjudication remain outstanding.
