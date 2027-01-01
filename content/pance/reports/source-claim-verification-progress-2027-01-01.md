@@ -17,8 +17,8 @@
 | Unique URLs without verified publication-date metadata | 221 |
 | Pre-2020 reference records | 234 |
 | Unique pre-2020 URLs | 172 |
-| Questions with recorded targeted source/claim/rationale/distractor checks | 802 |
-| Questions without a recorded complete targeted audit | 398 |
+| Questions with recorded targeted source/claim/rationale/distractor checks | 831 |
+| Questions without a recorded complete targeted audit | 369 |
 
 The machine-readable inventory is `content/pance/reports/source-claim-verification-inventory-2027-01-01.json`. The full-bank audit register is `content/pance/reports/full-bank-audit-2026-12-31.json`.
 
@@ -53,9 +53,12 @@ The machine-readable inventory is `content/pance/reports/source-claim-verificati
 - Completed source-currentness reconciliation for Batches 008–011 (79 new question audits; PANCE-0176 was already in the prior register).
 - Updated ASAM alcohol withdrawal to 2026, added ESC/EACTS 2025 valvular guidance, AO Spine 2025 cervical myelopathy guidance, and ACOEM 2026 Achilles diagnostic recommendations.
 
+- Completed Batch 012 (20/20) and reconciled Batch 013 (10/10) source-currentness checks.
+- Updated diverticulitis to ASCRS 2026, sepsis to Surviving Sepsis Campaign 2026, asthma to GINA 2026, and cervical screening to ACOG/HRSA-WPSI 2026.
+
 ## What the regenerated counts mean
 
-The 802-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 398 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
+The 831-question figure counts questions with a recorded targeted source/claim/rationale/distractor review. The other 369 questions still require a complete targeted audit. Additional source-age/currentness qualifications remain even in audited batches.
 
 The 231 references without verified publication-date metadata include undated online pages and access-date placeholders. A missing publication date does not establish that a source is obsolete. Likewise, a pre-2020 publication date does not by itself establish that a guideline has been superseded. Each source must be checked against the issuing organization's current status and the exact claim used by the question.
 
