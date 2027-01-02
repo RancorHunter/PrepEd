@@ -1289,3 +1289,36 @@ Mapping notes: PANCE-0389 (neonatal hyperbilirubinemia and phototherapy threshol
 This batch covers inpatient invasive strategy for high-risk NSTE-ACS, ACS secondary prevention, type 2 diabetes retinal screening, HCV screening and confirmation, patient-centered OUD communication, asymptomatic bacteriuria, HCC surveillance after HCV cure, subclinical hypothyroidism confirmation, neonatal phototherapy, intussusception reduction, pediatric febrile neutropenia, incarcerated/strangulated inguinal hernia, oral rehydration, complicated adhesive small-bowel obstruction, symptomatic abdominal aortic aneurysm, selective antibiotics for uncomplicated diverticulitis, postmenopausal bleeding evaluation, slowly progressive early thelarche, ACE inhibitor cough, and HIPAA right of access. Related subject areas recur where the tested clinical task differs.
 
 Across Batches 019–062, **880 of 1,260 questions** now have explicit primary taxonomy assignments; **380 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 018 mapping (2027-01-02)
+
+Batch 018 (PANCE-0361–PANCE-0380) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0363 | 1 |
+| PANCE-DERMA-004 — Cutaneous infections and infestations | PANCE-0368 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0367 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0362 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0378 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0364 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0371 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0366 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0369 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0373 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0376 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0372 | 1 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0365 | 1 |
+| PANCE-PROFE-004 — Documentation, coding, and healthcare systems | PANCE-0379 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0380 | 1 |
+| PANCE-PSYCH-006 — Safety, capacity, abuse, and suicide risk | PANCE-0375 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0361, PANCE-0377 | 2 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0374 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0370 | 1 |
+
+Mapping notes: PANCE-0362 (thyrotoxic periodic paralysis) is assigned to thyroid disorders because thyrotoxicosis is the precipitating endocrine disorder, although the taxonomy has no dedicated periodic paralysis/electrolyte-shift syndrome cluster. PANCE-0369 (febrile infant urine culture collection) is assigned to bacterial infections by site, reflecting the diagnostic objective for suspected pediatric UTI; urinary infection is also represented in the renal cluster, but the primary tested task is infectious evaluation. PANCE-0370 (maternal RSV immunization) is assigned to pregnancy assessment/common complications because the decision concerns maternal immunization during pregnancy; the taxonomy does not separately classify maternal immunization strategies. PANCE-0373 (occupational HIV postexposure prophylaxis) is assigned to viral infections and vaccine-preventable disease because HIV exposure management is the clinical focus; occupational exposure is cross-listed in professional responsibilities but is not the principal medical objective. PANCE-0379 (late entry in the medical record) is assigned to documentation/coding/healthcare systems rather than ethics because the question tests record integrity and documentation method. These assignments reflect the primary learning objective, not every cross-cutting context.
+
+This batch covers bronchiolitis severity assessment, thyrotoxic periodic paralysis, stable narrow-complex SVT treatment, equivocal pediatric appendicitis imaging, ischemic stroke thrombolysis, iron-deficiency anemia evaluation in an adult man, cerumen removal with suspected tympanic membrane perforation, herpes zoster antivirals, febrile infant urine culture collection, maternal RSV immunization, positive FIT follow-up, polymyalgia rheumatica treatment, occupational HIV PEP, CKD classification, suicide risk assessment, neurovascularly compromised supracondylar fracture, COPD steroid duration, Cushing syndrome screening, accurate late medical-record entries, and delayed vaccine series catch-up. Repeated subject areas remain where clinical tasks differ.
+
+Across Batches 018–062, **900 of 1,260 questions** now have explicit primary taxonomy assignments; **360 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
