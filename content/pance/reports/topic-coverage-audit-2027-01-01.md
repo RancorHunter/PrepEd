@@ -1388,3 +1388,35 @@ Mapping notes: PANCE-0321 (atrial fibrillation stroke prevention) is assigned to
 This batch covers AF stroke prevention, chronic coronary disease symptom control, adult pneumococcal vaccination, acute asthma treatment, imaging after nondiagnostic appendicitis ultrasound, SGLT2 inhibitor use in albuminuric CKD without diabetes, axial spondyloarthritis treatment, early antiplatelet treatment after high-risk TIA, outpatient PID treatment, average-risk breast cancer screening, prenatal blood-pressure surveillance, febrile infant urine evaluation, rotator cuff examination, suicide risk assessment after a positive depression screen, levothyroxine monitoring, monoclonal protein testing, acute otitis externa treatment, COPD bronchodilator escalation, infected obstructing ureteral stone decompression, and correction of a signed medical record. Repeated subjects remain appropriate when clinical tasks differ.
 
 Across Batches 016–062, **940 of 1,260 questions** now have explicit primary taxonomy assignments; **320 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 015 mapping (2027-01-02)
+
+Batch 015 (PANCE-0301–PANCE-0320) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0301, PANCE-0302 | 2 |
+| PANCE-DERMA-001 — Acneiform, follicular, and inflammatory eruptions | PANCE-0304 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0306 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0305 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0308 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0307 | 1 |
+| PANCE-GENIT-001 — Prostate and lower urinary tract disorders | PANCE-0309 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0310 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0311 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0313, PANCE-0314 | 2 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0315 | 1 |
+| PANCE-PROFE-002 — PA role, scope, supervision, and team practice | PANCE-0303 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0316 | 1 |
+| PANCE-PULMO-002 — Pneumonia and respiratory infections | PANCE-0312 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0317 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0318 | 1 |
+| PANCE-RENAL-005 — Nephrolithiasis, dialysis, and renal replacement care | PANCE-0319 | 1 |
+| PANCE-REPRO-006 — Contraception, infertility, and menopause | PANCE-0320 | 1 |
+
+Mapping notes: PANCE-0301 and PANCE-0302 both address HFpEF but test different learning objectives—clinical history supporting heart failure versus disease-modifying medication therapy—so both are appropriately retained under heart failure. PANCE-0310 (polycythemia vera) is assigned to anemia and red-cell disorders as the closest red-cell disease cluster; this does not mean PV is an anemia. PANCE-0314 (giant cell arteritis with threatened vision) is assigned to rheumatologic/metabolic bone/limb-threatening conditions because the primary decision is urgent treatment of a systemic vasculitis; its ocular manifestation is contextual. PANCE-0317 (idiopathic pulmonary fibrosis) is assigned to diffuse parenchymal disease. PANCE-0318 (obstructive sleep apnea) is assigned to sleep-disordered breathing. These assignments reflect the primary learning objective and do not imply exhaustive condition-level coverage.
+
+This batch covers HFpEF symptom recognition and SGLT2 therapy, PA scope and competence, initial acne combination therapy, biochemical screening for Cushing syndrome, viral conjunctivitis history, spontaneous bacterial peritonitis interpretation, IBS diagnostic history, PSA screening shared decision-making, polycythemia vera molecular findings, recombinant zoster vaccination, outpatient community-acquired pneumonia therapy with comorbidities, polymyalgia rheumatica recognition, giant cell arteritis with threatened vision, essential tremor recognition, chronic insomnia assessment, idiopathic pulmonary fibrosis recognition, positive airway pressure for obstructive sleep apnea, urinary citrate and calcium stone prevention, and menopause-transition endocrine physiology. Repeated subjects remain appropriate when clinical tasks differ.
+
+Across Batches 015–062, **960 of 1,260 questions** now have explicit primary taxonomy assignments; **300 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
