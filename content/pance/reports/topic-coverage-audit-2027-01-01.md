@@ -979,3 +979,28 @@ This batch covers concussion recovery and return-to-activity; pediatric and adul
 PANCE-0584 and PANCE-0592 address recommendations against routine screening in asymptomatic adults; they are assigned to the relevant sleep/obstructive airway clusters rather than treated as duplicates. PANCE-0596 and PANCE-0598 are assigned to the viral infection/vaccine-preventable disease cluster because the primary objectives are HIV diagnostic algorithm and hepatitis B prevention. PANCE-0600 is assigned to public health/immunization policy because the tested decision is routine Tdap vaccination during every pregnancy.
 
 Across Batches 029–062, **680 of 1,260 questions** now have explicit primary taxonomy assignments; **580 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when the clinical scenario or tested objective differs.
+
+## Addendum — Batch 028 mapping (2027-01-02)
+
+Batch 028 (PANCE-0561–PANCE-0580) is mapped by each question's primary tested clinical objective. All 20 questions now have a valid `topicInventoryId` and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0578 | 1 |
+| PANCE-DERMA-002 — Papulosquamous and eczematous disorders | PANCE-0575 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0568 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0566, PANCE-0567, PANCE-0569, PANCE-0570, PANCE-0580 | 5 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0576 | 1 |
+| PANCE-PROFE-003 — Patient safety, quality, and risk management | PANCE-0577 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0563, PANCE-0564, PANCE-0565 | 3 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0562 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0561 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0571, PANCE-0572 | 2 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0574, PANCE-0579 | 2 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0573 | 1 |
+
+This batch covers eating-disorder diagnosis; longitudinal psychosis/mood differentiation; GAD and panic diagnostic history; bipolar screening before antidepressant monotherapy; myasthenia gravis diagnosis, bulbar-risk history, and neuromuscular physiology; MS history; migraine; cerebellar localization; asthma and COPD diagnosis; OSA history; pulmonary embolism diagnosis and V/Q physiology; pityriasis rosea; HIPAA access rights; impaired-colleague patient-safety response; and heart-failure pulmonary edema physiology. Repeated neurologic and respiratory clusters are retained because the questions assess distinct diseases, mechanisms, or clinical decisions.
+
+PANCE-0567 is mapped to the closest neurologic cluster because the taxonomy has no dedicated CNS demyelinating disease category. PANCE-0570's cerebellar localization and PANCE-0580's neuromuscular-junction physiology are also nearest-fit assignments within the current neurologic taxonomy; these do not imply comprehensive coverage of all foundational neuroanatomy or neurophysiology. HIPAA access is assigned to ethics/confidentiality, while impaired-colleague response is assigned to patient safety.
+
+Across Batches 028–062, **700 of 1,260 questions** now have explicit primary taxonomy assignments; **560 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
