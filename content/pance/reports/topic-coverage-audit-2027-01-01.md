@@ -1937,3 +1937,16 @@ A full-text scan of all 62 files under `content/pance/batches/` searched for PA/
 - No additional question was moved based on incidental wording such as "referral," "consultation," or generic references to a care team.
 
 After correction, PANCE-PROFE-002 has **1 directly associated question** against its planning target of 12. Scope/competency is represented narrowly; the other listed concepts remain apparent gaps. The planning target is a taxonomy minimum, not an official NCCPA question quota.
+
+## Condition-coverage finding — PANCE-EENT-006 (2027-01-02)
+
+A full-text scan of all 62 files under `content/pance/batches/` searched for oral cavity/oropharyngeal cancer, tongue and floor-of-mouth cancer, laryngeal and nasopharyngeal cancer, head-and-neck cancer, persistent hoarseness/dysphonia, adult neck mass, thyroglossal duct cyst, branchial cleft cyst, and related congenital neck lesions. Candidate matches were checked against the primary tested objective.
+
+- **PANCE-0793** directly tests the need for prompt laryngoscopy in an adult with heavy tobacco exposure, progressive persistent hoarseness, and referred otalgia. The subcategory is laryngeal carcinoma; the question tests diagnostic evaluation rather than histologic diagnosis or cancer treatment.
+- **PANCE-1205** tests initial evaluation of a persistent, high-risk adult lateral neck mass, including contrast imaging and FNA rather than empiric antibiotics or open biopsy.
+- **PANCE-1220** tests continued evaluation of a persistent cystic adult neck mass after nondiagnostic FNA. This is a later diagnostic decision point, not merely a duplicate of initial workup.
+- **PANCE-1125** tests papillary thyroid carcinoma with cervical nodal spread and remains mapped to PANCE-ENDOC-006; its primary objective is thyroid malignancy diagnosis, not a head-and-neck mass or mucosal neoplasm.
+- Other lexical matches (epiglottitis, epistaxis, croup, tardive dyskinesia, and heart-failure history) were incidental and were not counted.
+- No direct question was identified for oral cavity cancer, nasopharyngeal cancer, thyroglossal duct cyst, or branchial cleft cyst. No question was reassigned, added, or deleted.
+
+PANCE-EENT-006 currently has 3 directly associated questions against its planning target of 12. Current coverage is concentrated in laryngeal-cancer suspicion and adult neck-mass evaluation; congenital neck lesions and other listed mucosal cancer sites remain apparent gaps. The planning target is a taxonomy minimum, not an official NCCPA question quota.
