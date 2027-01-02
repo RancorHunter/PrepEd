@@ -1355,3 +1355,36 @@ Mapping notes: PANCE-0343 (normal pancreatic zymogen activation physiology) is a
 This batch covers outpatient bronchiolitis supportive care, foundational HFrEF therapy, pancreatic zymogen physiology, confirmation of diabetes after an abnormal screening A1c, endocarditis prophylaxis, initial knee osteoarthritis management, acute bacterial prostatitis, Bell palsy treatment and eye protection, IPV screening, proximal DVT anticoagulation, melanoma biopsy, acute bacterial rhinosinusitis treatment, generalized anxiety disorder therapy, prerenal AKI, first recurrent C. difficile treatment, urgent biliary decompression for cholangitis, advance care planning, observation eligibility for acute otitis media, parathyroidectomy criteria, and timing of orchiopexy. Repeated subjects remain appropriate when clinical tasks differ.
 
 Across Batches 017–062, **920 of 1,260 questions** now have explicit primary taxonomy assignments; **340 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 016 mapping (2027-01-02)
+
+Batch 016 (PANCE-0321–PANCE-0340) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-001 — Ischemic heart disease and acute coronary syndromes | PANCE-0322 | 1 |
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0321 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0337 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0335 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0325 | 1 |
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0336 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0332 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0323 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0333 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0327 | 1 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0328 | 1 |
+| PANCE-PROFE-004 — Documentation, coding, and healthcare systems | PANCE-0340 | 1 |
+| PANCE-PSYCH-006 — Safety, capacity, abuse, and suicide risk | PANCE-0334 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0324, PANCE-0338 | 2 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0326 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0339 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0331 | 1 |
+| PANCE-REPRO-004 — Cervical, vaginal, and vulvar disorders | PANCE-0329 | 1 |
+| PANCE-REPRO-005 — Breast disorders and reproductive neoplasms | PANCE-0330 | 1 |
+
+Mapping notes: PANCE-0321 (atrial fibrillation stroke prevention) is assigned to dysrhythmias and conduction disease because AF is the primary diagnosis and anticoagulation is its stroke-prevention strategy. PANCE-0322 (antianginal beta blockade) is assigned to ischemic heart disease. PANCE-0327 (axial spondyloarthritis) is assigned to rheumatologic conditions; this is distinct from degenerative joint disease and regional injury questions in the same bank. PANCE-0329 (pelvic inflammatory disease) is assigned to the closest female lower-genital-tract cluster; the inventory has no dedicated PID/infectious pelvic disease cluster, so this is a nearest-fit assignment rather than proof of full PID coverage. PANCE-0332 (febrile infant urine evaluation) is assigned to bacterial infections by site because the evaluated clinical concern is occult urinary bacterial infection. PANCE-0333 (supraspinatus tear examination) is assigned to sports, overuse, and regional extremity disorders. PANCE-0336 (suspected multiple myeloma testing) is assigned to hematologic malignancies. PANCE-0340 (late documentation addendum) is assigned to documentation, coding, and healthcare systems. These assignments reflect primary learning objectives, not every cross-cutting context.
+
+This batch covers AF stroke prevention, chronic coronary disease symptom control, adult pneumococcal vaccination, acute asthma treatment, imaging after nondiagnostic appendicitis ultrasound, SGLT2 inhibitor use in albuminuric CKD without diabetes, axial spondyloarthritis treatment, early antiplatelet treatment after high-risk TIA, outpatient PID treatment, average-risk breast cancer screening, prenatal blood-pressure surveillance, febrile infant urine evaluation, rotator cuff examination, suicide risk assessment after a positive depression screen, levothyroxine monitoring, monoclonal protein testing, acute otitis externa treatment, COPD bronchodilator escalation, infected obstructing ureteral stone decompression, and correction of a signed medical record. Repeated subjects remain appropriate when clinical tasks differ.
+
+Across Batches 016–062, **940 of 1,260 questions** now have explicit primary taxonomy assignments; **320 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
