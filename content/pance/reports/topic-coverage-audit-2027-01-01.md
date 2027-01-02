@@ -921,3 +921,31 @@ Batch 037 (PANCE-0741–PANCE-0760) is mapped by primary tested clinical objecti
 Taxonomy limitation: PANCE-0760 tests diagnostic-test interpretation (positive predictive value and prevalence), a foundational clinical epidemiology concept with no dedicated cluster. It is provisionally assigned to the nearest public-health/professional-responsibility cluster; this does not mean the question is a professional-practice item. A dedicated clinical epidemiology, biostatistics, and evidence-interpretation cluster should be considered in taxonomy refinement.
 
 Across Batches 037–062, **520 of 1,260 questions** now have explicit primary taxonomy assignments; **740 remain**. Mapping does not establish adequate condition-level coverage or complete coverage of all 164 illustrative headings. Repeated topics remain acceptable where scenarios and tested decisions differ.
+
+
+## Addendum — Batch 030 mapping (2027-01-02)
+
+Batch 030 (PANCE-0601–PANCE-0620) is mapped by each question's primary tested clinical objective. All 20 questions now have a primary `topicInventoryId` and one matching reverse association in the topic inventory.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-DERMA-003 — Vesiculobullous and severe drug reactions | PANCE-0619 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0616, PANCE-0617 | 2 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0608 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0601 | 1 |
+| PANCE-HEMAT-004 — Hematologic malignancies | PANCE-0602, PANCE-0603 | 2 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0618 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0609 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0605 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0611 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0610 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0620 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0612, PANCE-0613 | 2 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0604, PANCE-0614, PANCE-0615 | 3 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0606, PANCE-0607 | 2 |
+
+This batch covers immune TTP emergency treatment; multiple myeloma diagnosis and acute promyelocytic leukemia; lupus nephritis biopsy and vision-threatening GCA; severe preeclampsia and postpartum hemorrhage; pediatric intussusception and slipped capital femoral epiphysis; optic neuritis/MS and ALS; idiopathic pulmonary fibrosis and occupational silicosis; IgA nephropathy and distal renal tubular acidosis; retinal artery occlusion and retinal detachment; babesiosis, DRESS, and medication treatment of opioid use disorder. Repeated renal, neurologic, and pulmonary clusters are retained because the questions test distinct diagnoses or decisions.
+
+PANCE-0610 (optic neuritis in suspected multiple sclerosis) is assigned to the nearest available neurologic cluster; the current taxonomy does not have a dedicated CNS demyelinating disease cluster. This is a taxonomy-granularity gap, not evidence that CNS demyelinating conditions are comprehensively covered. PANCE-0611 (ALS) is assigned to neurodegenerative disorders because the primary task is recognizing a progressive motor-neuron disease pattern.
+
+Across Batches 030–062, **660 of 1,260 questions** now have explicit primary taxonomy assignments; **600 remain**. Primary cluster mapping does not prove condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target, and repeated subjects are appropriate when clinical scenarios or tested objectives differ.
