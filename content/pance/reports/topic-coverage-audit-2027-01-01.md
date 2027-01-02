@@ -1,3 +1,29 @@
+
+## Addendum — Batch 000 mapping (2027-01-02)
+
+Audit unit PANCE-0001–PANCE-0020 is contained in `batch-001.json`. Each question has one primary topic assignment and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-001 — Ischemic heart disease and acute coronary syndromes | PANCE-0001, PANCE-0002 | 2 |
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0003 | 1 |
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0004 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0005 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0013, PANCE-0014 | 2 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0015 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0011, PANCE-0012 | 2 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0016, PANCE-0018 | 2 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0020 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0017 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0019 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0006, PANCE-0007 | 2 |
+| PANCE-PULMO-002 — Pneumonia and respiratory infections | PANCE-0009 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0008, PANCE-0010 | 2 |
+
+Mapping notes: Initial ACS ECG and aspirin loading map to ischemic heart disease; acute congestion to heart failure; unstable AF to dysrhythmias. Pheochromocytoma maps to adrenal disease. Asthma controller and COPD exacerbation map to obstructive airway disease; high-risk pneumonia disposition to respiratory infection; PE and tension pneumothorax to pulmonary vascular/pleural disease. Acute pancreatitis diagnosis and feeding/fluids map to pancreatic disease; unstable upper GI hemorrhage and appendicitis to GI bleeding/acute abdomen; celiac serology to malabsorption. Gout and knee OA map to inflammatory/degenerative joint disease; septic arthritis to bone/joint infection; compartment syndrome to limb-threatening conditions; cauda equina syndrome to spinal disorders. Repeated subjects remain acceptable where the clinical task differs.
+
+Cumulative primary mapping through Batch 000: **1,260 of 1,260 questions**; **0 remain**. This completes primary-cluster assignment only; it does not establish condition-level completeness or coverage of all 164 illustrative headings. The next audit stage must compare actual question content against every original condition/concept and illustrative heading, then identify genuine gaps before authoring additional questions.
+
 ## Addendum — Batch 031 mapping (2027-01-01)
 
 Batch 031 (PANCE-0621–PANCE-0640) is mapped by primary tested clinical objective. All 20 records have a valid `topicInventoryId` and exactly one matching reverse association.
