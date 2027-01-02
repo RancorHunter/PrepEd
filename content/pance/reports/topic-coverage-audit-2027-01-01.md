@@ -1877,3 +1877,10 @@ Cumulative primary mapping through Batch 001: **1,240 of 1,260 questions**; **20
 ## Condition-coverage correction — PANCE-1184 (2027-01-02)
 
 The question on an infected obstructing ureteral stone (PANCE-1184) is assigned to **PANCE-GENIT-003 — Urolithiasis, obstruction, and structural abnormalities**, rather than the renal replacement-care cluster. Its primary learning objective is emergency management of ureteral obstruction with hydronephrosis and infection. The inventory now has one question associated with this cluster. This corrects the prior zero-question cluster gap but does not establish coverage of every listed condition in this cluster (urethral stricture, urethral trauma, posterior urethral valves, and hypospadias still require explicit question-level confirmation).
+
+
+## Condition-coverage correction — PANCE-0419 (2027-01-02)
+
+PANCE-0419 tests traumatic urethral injury after pelvic fracture (blood at the meatus and inability to void), including the need for retrograde urethrography before catheterization. Its prior assignment to PANCE-GENIT-004 (bladder, penile, and urethral disorders) did not match the inventory's listed conditions. Reassigned it to PANCE-GENIT-003 (urolithiasis, obstruction, and structural abnormalities), whose condition list explicitly includes urethral trauma. The cluster now has PANCE-0419 and PANCE-1184 associated. This does not establish coverage of urethral stricture, posterior urethral valves, or hypospadias; those remain unconfirmed and require direct full-bank checks.
+
+The scan also identified three near-identical infected-obstructing-stone source-control questions (PANCE-0339, PANCE-0993, PANCE-1184). They test the same core decision—urgent decompression plus antibiotics—and should remain in the semantic-duplicate adjudication queue rather than being counted as distinct condition coverage. No question was deleted or rewritten in this correction.
