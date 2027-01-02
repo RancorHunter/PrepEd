@@ -1926,3 +1926,14 @@ A full-text scan of all 62 files under `content/pance/batches/` searched for men
 - No question was reassigned, added, or deleted. The finding reflects a full-bank lexical scan plus manual review of candidate matches; it is not a claim that every synonym or implicit association has been exhausted.
 
 The cluster currently has 2 directly associated questions against its planning target of 14. Its meningitis component has additional coverage under the infectious-disease site-based cluster, but the trauma and neoplasm components remain substantial apparent gaps. The planning target is a taxonomy minimum, not an official NCCPA question quota.
+
+## Condition-coverage finding — PANCE-PROFE-002 (2027-01-02)
+
+A full-text scan of all 62 files under `content/pance/batches/` searched for PA/physician-assistant role, scope of practice, delegation, supervision, interprofessional/team-based practice, consultation/referral, credentialing, privileging, and competency terminology. Candidate matches were checked against the actual tested objective; routine clinical referrals and specialist consultations were not counted as PA scope/team-practice questions.
+
+- **PANCE-0303** is the one direct question found for this cluster. It tests a PA's obligation not to perform an unfamiliar invasive procedure without training or demonstrated competency, even when it is not prohibited by the state practice act.
+- **PANCE-1199** was previously assigned here but actually tests reporting an impaired colleague to protect patients. It has been reassigned to **PANCE-PROFE-003 — Patient safety, quality, and risk management**, which explicitly includes patient-safety events and risk management. The question's clinical content was not changed; the inventory reverse association was updated.
+- The scan did not identify direct questions specifically testing delegation/supervision arrangements, interprofessional collaboration/team practice, PA consultation/referral duties, credentialing, or clinical privileging.
+- No additional question was moved based on incidental wording such as "referral," "consultation," or generic references to a care team.
+
+After correction, PANCE-PROFE-002 has **1 directly associated question** against its planning target of 12. Scope/competency is represented narrowly; the other listed concepts remain apparent gaps. The planning target is a taxonomy minimum, not an official NCCPA question quota.
