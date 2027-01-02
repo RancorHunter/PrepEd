@@ -1914,3 +1914,15 @@ A full-text scan of all 62 files under `content/pance/batches/` searched questio
 - No question was reassigned, added, or deleted in this pass. The finding reflects a full-bank lexical scan plus manual review of candidate matches; it is not a claim that every possible synonym or implicit association has been exhausted.
 
 The cluster has 2 associated questions against its planning target of 12. That target is a taxonomy planning minimum, not an official NCCPA question quota. Future questions should broaden condition and task coverage rather than simply repeat the epididymitis scenarios.
+
+## Condition-coverage finding — PANCE-NEURO-006 (2027-01-02)
+
+A full-text scan of all 62 files under `content/pance/batches/` searched for meningitis, meningococcal/pneumococcal disease, encephalitis, brain abscess, concussion, subdural/epidural hematoma, intracranial hemorrhage, brain tumors (including glioma, glioblastoma, and meningioma), cervical spine/cord injury, head trauma, and traumatic brain injury. Candidate matches were checked against the primary clinical objective.
+
+- **PANCE-1130** directly covers suspected HSV encephalitis and the need to start IV acyclovir while PCR is pending.
+- **PANCE-0581** directly covers pediatric sport-related concussion, return-to-learn, and graduated return-to-sport.
+- Several bacterial meningitis questions were found (including PANCE-0422, PANCE-0753, PANCE-0813, and PANCE-0896), but they are intentionally mapped to PANCE-INFEC-002, whose condition list explicitly includes meningitis and whose focus is bacterial infections by site. They were not moved solely to increase the neurologic cluster count; this is an overlapping taxonomy boundary, not an unrecognized question.
+- The scan did not identify direct questions for brain abscess, subdural or epidural hematoma, primary brain tumors, or cervical spine injury. Intracranial hemorrhage references in stroke and hematology questions were not counted as subdural/epidural trauma coverage. PANCE-1027 mentions brain abscess only as a complication clue in a question testing pulmonary arteriovenous malformation and paradoxical embolization, so it was not counted as a brain-abscess management question.
+- No question was reassigned, added, or deleted. The finding reflects a full-bank lexical scan plus manual review of candidate matches; it is not a claim that every synonym or implicit association has been exhausted.
+
+The cluster currently has 2 directly associated questions against its planning target of 14. Its meningitis component has additional coverage under the infectious-disease site-based cluster, but the trauma and neoplasm components remain substantial apparent gaps. The planning target is a taxonomy minimum, not an official NCCPA question quota.
