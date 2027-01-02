@@ -1693,3 +1693,35 @@ Audit unit PANCE-0121–PANCE-0140 spans `batch-005.json` and `batch-006.json`. 
 Mapping notes: Latent syphilis and Rocky Mountain spotted fever map to spirochetal/vector-borne infections. Back-pain malignancy red flags map to spinal disorders; pediatric osteomyelitis to bone/joint infection. Bell palsy maps to peripheral nerve disorders; panic disorder to mood/anxiety disorders; delirium remains distinct from primary psychiatric illness. Bronchiectasis maps to chronic pulmonary/parenchymal disease; asthma exacerbation to obstructive airway disease. CKD/SGLT2 mechanism maps to kidney disease. Cervical screening maps to cervical disease prevention; interpreter use to communication and culturally responsive care. Atrial fibrillation maps to dysrhythmias; aortic regurgitation to valvular disease. Basal cell carcinoma maps to skin neoplasms; thyroid nodule workup to thyroid disease; otitis externa to ear disorders. Cholangitis maps to biliary disease; H. pylori to esophageal/gastric disorders; pyelonephritis in pregnancy to pregnancy complications; warm autoimmune hemolysis to red-cell disorders. Repeated subjects are retained when clinical tasks differ.
 
 Cumulative primary mapping through Batch 006: **1,140 of 1,260 questions**; **120 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 005 mapping (2027-01-02)
+
+Audit unit PANCE-0101–PANCE-0120 spans `batch-004.json` and `batch-005.json`. Each question has one primary topic assignment and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0111 | 1 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0112 | 1 |
+| PANCE-DERMA-002 — Papulosquamous and eczematous disorders | PANCE-0113 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0116 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0114 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0115 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0117 | 1 |
+| PANCE-GENIT-001 — Prostate and lower urinary tract disorders | PANCE-0118 | 1 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0119 | 1 |
+| PANCE-INFEC-001 — Sepsis, bacteremia, and systemic infection | PANCE-0120 | 1 |
+| PANCE-INFEC-005 — Fungal, mycobacterial, and opportunistic infections | PANCE-0101 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0102 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0103 | 1 |
+| PANCE-PROFE-003 — Patient safety, quality, and risk management | PANCE-0110 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0104 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0105 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0107 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0106 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0109 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0108 | 1 |
+
+Mapping notes: Latent TB screening maps to mycobacterial/opportunistic infection; rheumatoid arthritis to inflammatory joint disease; pediatric status epilepticus to seizures; generalized anxiety to mood/anxiety; parapneumonic effusion to pleural disease; poststreptococcal GN to glomerular/tubular disease; CKD-associated anemia management to kidney disease. Placenta previa and hyperemesis are mapped to obstetric and pregnancy complications respectively. Error disclosure maps to patient safety; HCM family risk assessment to cardiomyopathy; Lp(a) screening to vascular/lipid disease; psoriasis to papulosquamous disease; DKA to diabetes; adrenal insufficiency to adrenal disease; acute angle closure to eye emergencies; upper GI bleeding to GI bleeding/acute abdomen; urinary retention to lower urinary tract disorders; ITP to platelet disorders; meningococcal disease to systemic infection. Repeated subjects are retained when the clinical task differs.
+
+Cumulative primary mapping through Batch 005: **1,160 of 1,260 questions**; **100 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
