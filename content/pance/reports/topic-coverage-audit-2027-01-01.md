@@ -1450,3 +1450,35 @@ Mapping notes: PANCE-0281 (Kawasaki disease) and PANCE-0282 (acute rheumatic fev
 This batch covers Kawasaki disease features, acute rheumatic fever history, tamponade physiology, fasting glucagon response, hearing assessment in an at-risk child with middle-ear effusion, preschool vision screening, iron-rich complementary feeding, hereditary hemochromatosis testing, SCFE mechanism, absence seizure history, seizure injury-prevention counseling, ADHD cross-setting assessment, autism diagnostic domains, adolescent substance-use screening, bronchiolitis symptom progression, tobacco cessation support, alveolar ventilation physiology, preconception folic acid, menstrual-cycle physiology, and professional boundaries when asked to treat a family member. Repeated subjects remain appropriate when clinical tasks differ.
 
 Across Batches 014–062, **980 of 1,260 questions** now have explicit primary taxonomy assignments; **280 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 013 mapping (2027-01-02)
+
+Batch 013 is the 20-question audit unit PANCE-0261–PANCE-0280. The repository's source files split this audit unit across two JSON files: PANCE-0261–PANCE-0270 are stored in `batch-012.json`, and PANCE-0271–PANCE-0280 are stored in `batch-013.json`. Both files retain their existing source-file grouping; all 20 questions in the audit unit are mapped below.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0271 | 1 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0273 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0272 | 1 |
+| PANCE-GASTR-001 — Esophageal and gastric disorders | PANCE-0274 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0275 | 1 |
+| PANCE-INFEC-001 — Sepsis, bacteremia, and systemic infection | PANCE-0262 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0261 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0276 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0263 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0264 | 1 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0265 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0277 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0270, PANCE-0280 | 2 |
+| PANCE-PROFE-004 — Documentation, coding, and healthcare systems | PANCE-0269 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0266 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0278 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0267, PANCE-0279 | 2 |
+| PANCE-REPRO-004 — Cervical, vaginal, and vulvar disorders | PANCE-0268 | 1 |
+
+Mapping notes: PANCE-0261 is assigned to spirochetal/vector-borne infections; PANCE-0262 to sepsis/systemic infection; PANCE-0264 rheumatoid arthritis to the rheumatologic cluster; PANCE-0265 transient ischemic attack to cerebrovascular disease; PANCE-0268 cervical screening to cervical/vaginal/vulvar disorders; PANCE-0269 patient access rights to documentation/healthcare systems; PANCE-0270 confidentiality and PANCE-0280 financial conflict disclosure to professional ethics. PANCE-0275 von Willebrand disease is assigned to the hemostasis/coagulation cluster as the closest available fit, not as a thrombotic disorder. These are primary learning-objective assignments and do not imply exhaustive condition-level coverage.
+
+This batch covers Lyme disease recognition, sepsis blood-culture timing, ACL examination, rheumatoid arthritis initial DMARD therapy, TIA assessment, depression screening systems, asthma anti-inflammatory reliever strategy, cervical cancer screening, HIPAA access rights, adult-patient confidentiality, acute aortic syndrome examination, autonomous thyroid nodule physiology, allergic rhinitis history, H. pylori test-of-cure preparation, von Willebrand disease, juvenile idiopathic arthritis history, trigeminal neuralgia, first-episode psychosis assessment, pulmonary rehabilitation, and financial-conflict disclosure. Repeated subjects remain appropriate when clinical tasks differ.
+
+Across the mapped audit batches through Batch 013, **1,000 of 1,260 questions** now have explicit primary taxonomy assignments; **260 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
