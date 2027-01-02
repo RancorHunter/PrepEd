@@ -1603,3 +1603,33 @@ Mapping notes: Alcohol withdrawal maps to substance-use disorders. Acute asthma 
 This unit covers alcohol withdrawal, acute asthma, inducible laryngeal obstruction, type 4 RTA, breast cancer screening, hypertension confirmation and baseline workup, achalasia, cystitis in pregnancy, open tibial fracture, acute pericarditis diagnosis and treatment, rosacea, hypothyroidism management in pregnancy, BPPV diagnosis and treatment, toxic megacolon, overactive bladder, HIT, and babesiosis. Repeated subjects are retained when the clinical task differs.
 
 Cumulative primary mapping through Batch 009: **1,080 of 1,260 questions**; **180 remain**. Mapping does not prove coverage of all 164 illustrative headings or condition-level completeness.
+
+
+## Addendum — Batch 008 mapping (2027-01-02)
+
+Audit unit PANCE-0161–PANCE-0180 spans `batch-007.json` and `batch-008.json`. Each question has one primary topic assignment and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-004 — Hypertension, hypotension, and shock | PANCE-0171, PANCE-0172 | 2 |
+| PANCE-DERMA-006 — Hair, nail, pigment, vascular, and wound disorders | PANCE-0173 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0175 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0174 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0177 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0161, PANCE-0178 | 2 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0162, PANCE-0167 | 2 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0163 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0164 | 1 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0169 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0180 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0165, PANCE-0179 | 2 |
+| PANCE-PROFE-004 — Documentation, coding, and healthcare systems | PANCE-0170 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0166 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0168 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0176 | 1 |
+
+Mapping notes: GAS pharyngitis and cellulitis map to bacterial infections by site; pneumococcal and RSV immunization map to vaccine-preventable disease. Uncomplicated mechanical low-back pain maps to spinal disorders; septic olecranon bursitis to musculoskeletal infection. Guillain–Barré syndrome and carpal tunnel syndrome map to peripheral nerve/neuromuscular disorders. Schizophrenia maps to psychosis. Proximal tubular glucose transport maps to glomerular/tubular disorders. Osteoporosis screening in a higher-risk postmenopausal woman maps to metabolic bone disorders. Medication reconciliation maps to healthcare systems. Both hypertension management and primary-aldosteronism screening map to hypertension because the tested context is evaluation/treatment of resistant or stage 2 hypertension. Erythema nodosum maps to skin vascular disorders; adrenal crisis to adrenal/pituitary disorders; sudden sensorineural hearing loss to ear disorders; uncomplicated cystitis to urinary infection; sickle cell confirmatory testing to red-cell disorders; migraine with aura to headache syndromes. Assignments represent primary objectives, not exhaustive topic coverage.
+
+This batch addresses prevention, diagnostic, and treatment tasks across infection, musculoskeletal, neurologic, psychiatric, pulmonary, renal, reproductive, professional, cardiovascular, dermatologic, endocrine, ENT, and hematologic domains. Repeated subjects are retained where the clinical task differs.
+
+Cumulative primary mapping through Batch 008: **1,100 of 1,260 questions**; **160 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
