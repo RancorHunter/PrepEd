@@ -1511,3 +1511,35 @@ Mapping notes: HIV PrEP, pneumococcal vaccination, and HPV vaccination are assig
 Coverage includes HIV PrEP, inflammatory arthritis history, normal pressure hydrocephalus, alcohol-withdrawal risk, pneumococcal vaccination, OSA assessment, diabetic glomerular hyperfiltration, HPV catch-up vaccination, treating family members, informed consent, ACS symptoms and secondary prevention, diabetic foot examination, euglycemic DKA, epistaxis assessment, diverticulitis, portal hypertension, pregnancy bacteriuria screening, acute chest syndrome, and TTP pathophysiology. Repeated subjects remain appropriate when clinical tasks differ.
 
 Across the mapped audit units through Batch 012, **1,020 of 1,260 questions** now have explicit primary taxonomy assignments; **240 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 011 mapping (2027-01-02)
+
+The 20-question audit unit PANCE-0221–PANCE-0240 is stored across two source files: PANCE-0221–PANCE-0230 in `batch-010.json` and PANCE-0231–PANCE-0240 in `batch-011.json`. All 20 questions are mapped to one primary topic cluster, with exactly one reverse association each.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-004 — Hypertension, hypotension, and shock | PANCE-0232 | 1 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0231 | 1 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0236, PANCE-0237 | 2 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0234 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0235 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0238 | 1 |
+| PANCE-GENIT-002 — Scrotal and testicular emergencies | PANCE-0239 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0240 | 1 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0221 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0233 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0222 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0229 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0230 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0223 | 1 |
+| PANCE-PSYCH-006 — Safety, capacity, abuse, and suicide risk | PANCE-0224 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0225, PANCE-0226 | 2 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0228 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0227 | 1 |
+
+Mapping notes: Guillain–Barré syndrome is assigned to peripheral nerve/neuromuscular disorders. Delirium prevention is assigned to the safety/capacity cluster as a closest-fit clinical safety objective. Pleural infection and fluid classification are both assigned to pulmonary vascular/pleural disease. Hemolytic uremic syndrome is assigned to acute kidney injury because the tested presentation centers on acute renal injury within the thrombotic microangiopathy syndrome. Necrotizing soft-tissue infection is assigned to bone/joint/soft-tissue infection. Adrenal incidentaloma hormonal evaluation is assigned to adrenal/pituitary disorders. Pancreatic cancer screening is assigned to pancreatic disorders as the nearest available cluster; no dedicated pancreatic neoplasm screening cluster exists. G6PD deficiency is assigned to red-cell disorders. These primary assignments do not establish exhaustive condition-level coverage.
+
+Coverage includes degenerative cervical myelopathy, Guillain–Barré syndrome treatment, brief psychotic disorder, delirium prevention, complicated parapneumonic effusion drainage, Light criteria, placenta previa hemorrhage, hemolytic uremic syndrome, adolescent confidentiality, telehealth safety, resistance exercise counseling, orthostatic syncope assessment, necrotizing soft-tissue infection, levothyroxine administration, adrenal incidentaloma evaluation, anterior epistaxis management, pediatric bacterial sinusitis, pancreatic cancer screening, cryptorchidism referral, and G6PD-related oxidative hemolysis. Repeated subjects remain appropriate when clinical tasks differ.
+
+Across the mapped audit units through Batch 011, **1,040 of 1,260 questions** now have explicit primary taxonomy assignments; **220 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
