@@ -1322,3 +1322,36 @@ Mapping notes: PANCE-0362 (thyrotoxic periodic paralysis) is assigned to thyroid
 This batch covers bronchiolitis severity assessment, thyrotoxic periodic paralysis, stable narrow-complex SVT treatment, equivocal pediatric appendicitis imaging, ischemic stroke thrombolysis, iron-deficiency anemia evaluation in an adult man, cerumen removal with suspected tympanic membrane perforation, herpes zoster antivirals, febrile infant urine culture collection, maternal RSV immunization, positive FIT follow-up, polymyalgia rheumatica treatment, occupational HIV PEP, CKD classification, suicide risk assessment, neurovascularly compromised supracondylar fracture, COPD steroid duration, Cushing syndrome screening, accurate late medical-record entries, and delayed vaccine series catch-up. Repeated subject areas remain where clinical tasks differ.
 
 Across Batches 018–062, **900 of 1,260 questions** now have explicit primary taxonomy assignments; **360 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 017 mapping (2027-01-02)
+
+Batch 017 (PANCE-0341–PANCE-0360) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0342 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0345 | 1 |
+| PANCE-DERMA-005 — Skin neoplasms and premalignant lesions | PANCE-0351 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0358 | 1 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0352 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0344 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0359 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0343, PANCE-0356 | 2 |
+| PANCE-GENIT-001 — Prostate and lower urinary tract disorders | PANCE-0347 | 1 |
+| PANCE-GENIT-002 — Scrotal and testicular emergencies | PANCE-0360 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0350 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0355 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0346 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0348 | 1 |
+| PANCE-PROFE-006 — End-of-life care, communication, and cultural humility | PANCE-0357 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0353 | 1 |
+| PANCE-PSYCH-006 — Safety, capacity, abuse, and suicide risk | PANCE-0349 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0341 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0354 | 1 |
+
+Mapping notes: PANCE-0343 (normal pancreatic zymogen activation physiology) is assigned to biliary and pancreatic disorders because the tested mechanism is specific to pancreatic digestive enzyme activation. PANCE-0345 (infective endocarditis dental prophylaxis) is assigned to valvular, congenital, and inflammatory heart disease, where endocarditis is explicitly listed, rather than to general infection management. PANCE-0349 (intimate partner violence screening) is assigned to safety, capacity, abuse, and suicide risk because abuse screening is the primary preventive objective. PANCE-0350 (proximal DVT anticoagulation) is assigned to coagulation and thrombotic disorders, where thrombotic disease and anticoagulant complications are represented. PANCE-0357 (advance care planning) is assigned to end-of-life care, communication, and cultural humility; the task is preference elicitation and planning rather than record documentation alone. PANCE-0360 (cryptorchidism/orchiopexy timing) is assigned to scrotal and testicular disorders as the closest male gonadal cluster; the taxonomy has no explicit cryptorchidism entry. These assignments reflect the primary learning objective and do not imply that every cross-cutting topic is fully represented.
+
+This batch covers outpatient bronchiolitis supportive care, foundational HFrEF therapy, pancreatic zymogen physiology, confirmation of diabetes after an abnormal screening A1c, endocarditis prophylaxis, initial knee osteoarthritis management, acute bacterial prostatitis, Bell palsy treatment and eye protection, IPV screening, proximal DVT anticoagulation, melanoma biopsy, acute bacterial rhinosinusitis treatment, generalized anxiety disorder therapy, prerenal AKI, first recurrent C. difficile treatment, urgent biliary decompression for cholangitis, advance care planning, observation eligibility for acute otitis media, parathyroidectomy criteria, and timing of orchiopexy. Repeated subjects remain appropriate when clinical tasks differ.
+
+Across Batches 017–062, **920 of 1,260 questions** now have explicit primary taxonomy assignments; **340 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
