@@ -1420,3 +1420,33 @@ Mapping notes: PANCE-0301 and PANCE-0302 both address HFpEF but test different l
 This batch covers HFpEF symptom recognition and SGLT2 therapy, PA scope and competence, initial acne combination therapy, biochemical screening for Cushing syndrome, viral conjunctivitis history, spontaneous bacterial peritonitis interpretation, IBS diagnostic history, PSA screening shared decision-making, polycythemia vera molecular findings, recombinant zoster vaccination, outpatient community-acquired pneumonia therapy with comorbidities, polymyalgia rheumatica recognition, giant cell arteritis with threatened vision, essential tremor recognition, chronic insomnia assessment, idiopathic pulmonary fibrosis recognition, positive airway pressure for obstructive sleep apnea, urinary citrate and calcium stone prevention, and menopause-transition endocrine physiology. Repeated subjects remain appropriate when clinical tasks differ.
 
 Across Batches 015–062, **960 of 1,260 questions** now have explicit primary taxonomy assignments; **300 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 014 mapping (2027-01-02)
+
+Batch 014 (PANCE-0281–PANCE-0300) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0281, PANCE-0282, PANCE-0283 | 3 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0286 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0285 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0284 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0287 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0288 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0289 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0290, PANCE-0291 | 2 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0300 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0294 | 1 |
+| PANCE-PSYCH-004 — Neurodevelopmental, disruptive, and behavioral disorders | PANCE-0292, PANCE-0293 | 2 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0296 | 1 |
+| PANCE-PULMO-002 — Pneumonia and respiratory infections | PANCE-0295 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0297 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0298 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0299 | 1 |
+
+Mapping notes: PANCE-0281 (Kawasaki disease) and PANCE-0282 (acute rheumatic fever) are assigned to valvular, congenital, and inflammatory heart disease because their primary clinical content is inflammatory cardiovascular disease; PANCE-0283 (tamponade physiology) is in the same pericardial/inflammatory cardiovascular cluster. PANCE-0288 (hereditary hemochromatosis) is assigned to the nearest hematologic red-cell/iron cluster; the inventory does not contain a dedicated iron-overload disorder cluster, and this nearest-fit mapping is not intended to imply hemochromatosis is an anemia. PANCE-0289 (SCFE) is assigned to regional extremity disorders; this is distinct from acute fracture/dislocation scenarios. PANCE-0297 (alveolar ventilation and PaCO₂ physiology) is assigned to respiratory failure/diffuse pulmonary disease as the closest respiratory physiology cluster. PANCE-0298 (preconception folic acid) is assigned to pregnancy assessment/prevention. These assignments reflect primary learning objectives and do not establish exhaustive condition-level coverage.
+
+This batch covers Kawasaki disease features, acute rheumatic fever history, tamponade physiology, fasting glucagon response, hearing assessment in an at-risk child with middle-ear effusion, preschool vision screening, iron-rich complementary feeding, hereditary hemochromatosis testing, SCFE mechanism, absence seizure history, seizure injury-prevention counseling, ADHD cross-setting assessment, autism diagnostic domains, adolescent substance-use screening, bronchiolitis symptom progression, tobacco cessation support, alveolar ventilation physiology, preconception folic acid, menstrual-cycle physiology, and professional boundaries when asked to treat a family member. Repeated subjects remain appropriate when clinical tasks differ.
+
+Across Batches 014–062, **980 of 1,260 questions** now have explicit primary taxonomy assignments; **280 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
