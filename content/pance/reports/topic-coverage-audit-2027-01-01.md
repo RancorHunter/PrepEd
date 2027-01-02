@@ -1257,3 +1257,35 @@ Mapping notes: PANCE-0401 (factor Xa inhibitor-associated intracerebral hemorrha
 This batch covers factor Xa inhibitor-associated intracerebral hemorrhage reversal, pediatric appendicitis evaluation, noninvasive ventilation for COPD-related hypercapnic respiratory failure, primary-prevention ICD eligibility, acute pyelonephritis evaluation, retained-placenta management, pyloric stenosis stabilization, cholecystectomy timing after mild gallstone pancreatitis, acquired hemophilia A, empiric PID treatment, sickle-cell acute chest syndrome, infantile epileptic spasms, topical NSAIDs for knee osteoarthritis, CPP crystal arthritis, dermatitis herpetiformis diagnosis, anaphylaxis treatment, cholecystokinin physiology, postpartum diabetes screening after gestational diabetes, pediatric urethral injury, and pre-excited atrial fibrillation. Repeated subject areas remain where the tested clinical task differs.
 
 Across Batches 020–062, **860 of 1,260 questions** now have explicit primary taxonomy assignments; **400 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 019 mapping (2027-01-02)
+
+Batch 019 (PANCE-0381–PANCE-0400) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-001 — Ischemic heart disease and acute coronary syndromes | PANCE-0381, PANCE-0382 | 2 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0395 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0383 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0388 | 1 |
+| PANCE-ENDOC-006 — Endocrine neoplasia and reproductive endocrine disorders | PANCE-0398 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0394 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0396 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0387 | 1 |
+| PANCE-GASTR-006 — Colorectal, anorectal, and hernia disorders | PANCE-0392 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0390, PANCE-0393 | 2 |
+| PANCE-HEMAT-003 — White-cell, platelet, and marrow disorders | PANCE-0391 | 1 |
+| PANCE-HEMAT-005 — Transfusion medicine and immunohematology | PANCE-0389 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0384 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0400 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0385 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0399 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0386 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0397 | 1 |
+
+Mapping notes: PANCE-0389 (neonatal hyperbilirubinemia and phototherapy threshold) is assigned to transfusion medicine/immunohematology because the existing hematologic taxonomy includes hemolytic disease of the fetus and newborn but lacks a dedicated neonatal bilirubin/jaundice cluster; this is a nearest-fit assignment, not proof of full neonatal jaundice coverage. PANCE-0391 (febrile neutropenia) is assigned to white-cell, platelet, and marrow disorders, where neutropenia is explicitly represented. PANCE-0393 (oral rehydration for mild-to-moderate dehydration) is assigned to nutrition/obesity/pediatric GI presentations, which explicitly includes dehydration. PANCE-0397 (postmenopausal bleeding workup) is assigned to menstrual, ovarian, and uterine disorders as an abnormal uterine bleeding/uterine evaluation task; the taxonomy does not have a separate postmenopausal bleeding diagnostic pathway. PANCE-0399 (ACE inhibitor-associated cough) is assigned to obstructive airway disease only as the closest pulmonary symptom/medication-effect grouping; the taxonomy lacks a dedicated medication adverse-effect/pharmacovigilance cluster. These nearest-fit assignments do not imply comprehensive coverage of those gaps.
+
+This batch covers inpatient invasive strategy for high-risk NSTE-ACS, ACS secondary prevention, type 2 diabetes retinal screening, HCV screening and confirmation, patient-centered OUD communication, asymptomatic bacteriuria, HCC surveillance after HCV cure, subclinical hypothyroidism confirmation, neonatal phototherapy, intussusception reduction, pediatric febrile neutropenia, incarcerated/strangulated inguinal hernia, oral rehydration, complicated adhesive small-bowel obstruction, symptomatic abdominal aortic aneurysm, selective antibiotics for uncomplicated diverticulitis, postmenopausal bleeding evaluation, slowly progressive early thelarche, ACE inhibitor cough, and HIPAA right of access. Related subject areas recur where the tested clinical task differs.
+
+Across Batches 019–062, **880 of 1,260 questions** now have explicit primary taxonomy assignments; **380 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
