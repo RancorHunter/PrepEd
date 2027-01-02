@@ -949,3 +949,33 @@ This batch covers immune TTP emergency treatment; multiple myeloma diagnosis and
 PANCE-0610 (optic neuritis in suspected multiple sclerosis) is assigned to the nearest available neurologic cluster; the current taxonomy does not have a dedicated CNS demyelinating disease cluster. This is a taxonomy-granularity gap, not evidence that CNS demyelinating conditions are comprehensively covered. PANCE-0611 (ALS) is assigned to neurodegenerative disorders because the primary task is recognizing a progressive motor-neuron disease pattern.
 
 Across Batches 030–062, **660 of 1,260 questions** now have explicit primary taxonomy assignments; **600 remain**. Primary cluster mapping does not prove condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target, and repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 029 mapping (2027-01-02)
+
+Batch 029 (PANCE-0581–PANCE-0600) is mapped by primary tested clinical objective. All 20 questions now have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0589, PANCE-0593 | 2 |
+| PANCE-DERMA-001 — Acneiform, follicular, and inflammatory eruptions | PANCE-0594 | 1 |
+| PANCE-DERMA-002 — Papulosquamous and eczematous disorders | PANCE-0595 | 1 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0582, PANCE-0583 | 2 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0590 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0587 | 1 |
+| PANCE-ENDOC-005 — Metabolic syndrome, obesity, and lipid-endocrine overlap | PANCE-0588 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0597 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0596, PANCE-0598 | 2 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0599 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0586 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0585 | 1 |
+| PANCE-NEURO-006 — CNS infections, trauma, and neoplasms | PANCE-0581 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0600 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0591, PANCE-0592 | 2 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0584 | 1 |
+
+This batch covers concussion recovery and return-to-activity; pediatric and adult bacterial rhinosinusitis; asymptomatic OSA and COPD screening; Parkinson disease and trigeminal neuralgia treatment; osteoporosis pharmacotherapy and severe hypertriglyceridemia; primary ASCVD and AAA prevention; hyperprolactinemia; asthma diagnosis; hidradenitis and contact dermatitis; HIV diagnostic testing; iron-deficiency anemia in pregnancy; hepatitis B and Tdap immunization; and fibromyalgia management. Repeated respiratory and preventive-care clusters are retained because the clinical populations and decisions differ.
+
+PANCE-0584 and PANCE-0592 address recommendations against routine screening in asymptomatic adults; they are assigned to the relevant sleep/obstructive airway clusters rather than treated as duplicates. PANCE-0596 and PANCE-0598 are assigned to the viral infection/vaccine-preventable disease cluster because the primary objectives are HIV diagnostic algorithm and hepatitis B prevention. PANCE-0600 is assigned to public health/immunization policy because the tested decision is routine Tdap vaccination during every pregnancy.
+
+Across Batches 029–062, **680 of 1,260 questions** now have explicit primary taxonomy assignments; **580 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when the clinical scenario or tested objective differs.
