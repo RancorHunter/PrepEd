@@ -1035,3 +1035,33 @@ This batch covers heart-failure pulmonary congestion history and infective endoc
 PANCE-0550 is assigned to the regional extremity/overuse cluster because the tested examination is median nerve entrapment at the wrist; the taxonomy does not have a dedicated peripheral entrapment neuropathy cluster. Renal autoregulation is assigned to the closest renal disease cluster, while aldosterone-mediated potassium excretion is assigned to electrolyte/acid-base disorders. Cervical screening is assigned to the cervical/vaginal/vulvar cluster. These are primary-objective mappings, not claims of exhaustive topic coverage.
 
 Across Batches 027–062, **720 of 1,260 questions** now have explicit primary taxonomy assignments; **540 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 026 mapping (2027-01-02)
+
+Batch 026 (PANCE-0521–PANCE-0540) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-001 — Ischemic heart disease and acute coronary syndromes | PANCE-0521 | 1 |
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0523 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0522 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0525 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0524 | 1 |
+| PANCE-GENIT-002 — Scrotal and testicular emergencies | PANCE-0526 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0538 | 1 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0527, PANCE-0528 | 2 |
+| PANCE-MUSCU-006 — Rheumatologic, metabolic bone, and limb-threatening conditions | PANCE-0529 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0539, PANCE-0540 | 2 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0530 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0531 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0532, PANCE-0533 | 2 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0534, PANCE-0535 | 2 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0536 | 1 |
+| PANCE-REPRO-006 — Contraception, infertility, and menopause | PANCE-0537 | 1 |
+
+Coverage notes: PANCE-0523 (Frank-Starling mechanism) is assigned to the heart-failure/cardiomyopathy cluster as the closest cardiovascular physiology grouping. PANCE-0527 (lumbar spinal stenosis) and PANCE-0528 (adolescent idiopathic scoliosis) are assigned to spinal disorders; their clinical presentations and decisions remain distinct. PANCE-0533 (oxygen-hemoglobin dissociation curve) is assigned to diffuse parenchymal/respiratory disease as the nearest pulmonary physiology cluster, and PANCE-0535 (countercurrent multiplication) to glomerular/tubular disorders as the nearest renal physiology cluster. PANCE-0526 is assigned to the scrotal/testicular cluster, which explicitly includes testicular cancer. PANCE-0537 is assigned to contraception, infertility, and menopause because preconception counseling is the primary prevention objective. PANCE-0539 and PANCE-0540 are assigned to ethics/confidentiality because the tested actions concern conflict disclosure and mandatory child-abuse reporting. These nearest-fit assignments identify taxonomy limitations; they do not imply exhaustive coverage of the associated physiology or professional domains.
+
+This batch covers stable angina history, prosthetic-valve endocarditis workup, cardiac preload physiology, sudden sensorineural hearing-loss assessment, anterior uveitis, testicular malignancy, lumbar stenosis, adolescent scoliosis, inflammatory myopathy history, anorexia nervosa medical-risk assessment, bronchiectasis, sarcoidosis, oxygen delivery physiology, pediatric nephrotic syndrome, renal countercurrent physiology, secondary amenorrhea, preconception folate prevention, G6PD-related oxidative hemolysis, clinician financial conflicts, and suspected child abuse reporting. Repeated subject areas are retained where the tested clinical task differs.
+
+Across Batches 026–062, **740 of 1,260 questions** now have explicit primary taxonomy assignments; **520 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
