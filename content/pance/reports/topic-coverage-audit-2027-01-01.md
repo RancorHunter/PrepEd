@@ -1482,3 +1482,32 @@ Mapping notes: PANCE-0261 is assigned to spirochetal/vector-borne infections; PA
 This batch covers Lyme disease recognition, sepsis blood-culture timing, ACL examination, rheumatoid arthritis initial DMARD therapy, TIA assessment, depression screening systems, asthma anti-inflammatory reliever strategy, cervical cancer screening, HIPAA access rights, adult-patient confidentiality, acute aortic syndrome examination, autonomous thyroid nodule physiology, allergic rhinitis history, H. pylori test-of-cure preparation, von Willebrand disease, juvenile idiopathic arthritis history, trigeminal neuralgia, first-episode psychosis assessment, pulmonary rehabilitation, and financial-conflict disclosure. Repeated subjects remain appropriate when clinical tasks differ.
 
 Across the mapped audit batches through Batch 013, **1,000 of 1,260 questions** now have explicit primary taxonomy assignments; **260 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 012 mapping (2027-01-02)
+
+The 20-question audit unit PANCE-0241–PANCE-0260 is stored across two source files: PANCE-0241–PANCE-0250 in `batch-011.json` and PANCE-0251–PANCE-0260 in `batch-012.json`. All 20 questions are mapped to one primary topic cluster, with exactly one reverse association each.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-001 — Ischemic heart disease and acute coronary syndromes | PANCE-0251, PANCE-0252 | 2 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0255 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0253, PANCE-0254 | 2 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0256 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0257 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0259 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0260 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0241, PANCE-0245, PANCE-0248 | 3 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0242 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0243 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0249, PANCE-0250 | 2 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0244 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0246 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0247 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0258 | 1 |
+
+Mapping notes: HIV PrEP, pneumococcal vaccination, and HPV vaccination are assigned to viral/vaccine-preventable infection prevention. Normal pressure hydrocephalus is assigned to neurodegenerative/movement disorders as the closest available cluster. Diabetic kidney disease hyperfiltration is assigned to glomerular/tubular disorders based on the tested mechanism. Pregnancy asymptomatic-bacteriuria screening is assigned to pregnancy assessment/prevention. Acute chest syndrome in sickle cell disease is assigned to red-cell disorders; TTP is assigned to thrombotic/hemostatic disorders. These primary assignments do not establish exhaustive condition-level coverage.
+
+Coverage includes HIV PrEP, inflammatory arthritis history, normal pressure hydrocephalus, alcohol-withdrawal risk, pneumococcal vaccination, OSA assessment, diabetic glomerular hyperfiltration, HPV catch-up vaccination, treating family members, informed consent, ACS symptoms and secondary prevention, diabetic foot examination, euglycemic DKA, epistaxis assessment, diverticulitis, portal hypertension, pregnancy bacteriuria screening, acute chest syndrome, and TTP pathophysiology. Repeated subjects remain appropriate when clinical tasks differ.
+
+Across the mapped audit units through Batch 012, **1,020 of 1,260 questions** now have explicit primary taxonomy assignments; **240 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
