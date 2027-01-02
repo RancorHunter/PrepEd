@@ -1633,3 +1633,32 @@ Mapping notes: GAS pharyngitis and cellulitis map to bacterial infections by sit
 This batch addresses prevention, diagnostic, and treatment tasks across infection, musculoskeletal, neurologic, psychiatric, pulmonary, renal, reproductive, professional, cardiovascular, dermatologic, endocrine, ENT, and hematologic domains. Repeated subjects are retained where the clinical task differs.
 
 Cumulative primary mapping through Batch 008: **1,100 of 1,260 questions**; **160 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 007 mapping (2027-01-02)
+
+Audit unit PANCE-0141–PANCE-0160 spans `batch-006.json` and `batch-007.json`. Each question has one primary topic assignment and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0152 | 1 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0153 | 1 |
+| PANCE-DERMA-003 — Vesiculobullous and severe drug reactions | PANCE-0154 | 1 |
+| PANCE-EENT-004 — Oropharyngeal, laryngeal, and salivary disorders | PANCE-0156 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0151, PANCE-0155 | 2 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0157, PANCE-0158 | 2 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0160 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0141 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0142 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0143 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0144 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0145 | 1 |
+| PANCE-PSYCH-006 — Safety, capacity, abuse, and suicide risk | PANCE-0150 | 1 |
+| PANCE-PULMO-003 — Pulmonary vascular and pleural disease | PANCE-0146 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0147 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0159 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0148, PANCE-0149 | 2 |
+
+Mapping notes: Pertussis postexposure prophylaxis maps to bacterial infections; Ottawa ankle-rule imaging to acute injuries; Achilles rupture to sports/overuse extremity disorders; cluster headache to headache syndromes; delirium to altered mental status; pulmonary hypertension to pulmonary vascular disease; drug-induced interstitial nephritis to acute kidney injury; PPROM and postpartum endometritis to obstetric emergencies. Suspected elder abuse maps to safety/abuse. Diabetes with established ASCVD and uncomplicated type 2 diabetes pharmacotherapy map to diabetes; heart-failure symptom assessment to heart failure; PAD testing to vascular disease. Erythema multiforme maps to severe skin reactions; pediatric GAS testing to oropharyngeal disorders; acute mesenteric ischemia diagnosis and intervention to acute abdomen; pyelonephritis to urinary infection; TTP confirmation to coagulation/thrombotic disorders. Repeated subjects are retained when their clinical tasks differ.
+
+Cumulative primary mapping through Batch 007: **1,120 of 1,260 questions**; **140 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
