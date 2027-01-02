@@ -1160,3 +1160,35 @@ Mapping notes: PANCE-0470 (pyoderma gangrenosum) is assigned to hair, nail, pigm
 This batch covers epiglottitis, slipped capital femoral epiphysis, childhood absence epilepsy, mechanical bowel obstruction, acute cholecystitis, rabies exposure assessment, adjustment disorder, pericarditis, thyroid feedback physiology, pyoderma gangrenosum, orbital compartment syndrome, chronic rhinosinusitis, aldosterone physiology, hereditary spherocytosis, adult hepatitis B vaccination, HIPAA/law-enforcement disclosures, asymptomatic COPD screening, type 2 diabetes screening, diabetic kidney surveillance, and meniscal injury. Related subject areas recur where clinical decisions and objectives differ.
 
 Across Batches 023–062, **800 of 1,260 questions** now have explicit primary taxonomy assignments; **460 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 022 mapping (2027-01-02)
+
+Batch 022 (PANCE-0441–PANCE-0460) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0445, PANCE-0456 | 2 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0453 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0449 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0457 | 1 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0448 | 1 |
+| PANCE-GENIT-001 — Prostate and lower urinary tract disorders | PANCE-0454 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0443 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0447 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0446 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0458 | 1 |
+| PANCE-INFEC-006 — Parasitic, travel-related, and perinatal infections | PANCE-0444 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0442 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0452 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0455 | 1 |
+| PANCE-PROFE-003 — Patient safety, quality, and risk management | PANCE-0459, PANCE-0460 | 2 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0441 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0451 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0450 | 1 |
+
+Mapping notes: PANCE-0447 (well-appearing febrile infant evaluation) is assigned to bacterial infections by site as the closest pediatric infectious-disease cluster. PANCE-0460 (general sensitivity and negative-result interpretation) is assigned to patient safety/quality/risk management as the nearest cross-cutting clinical-quality cluster; the taxonomy has no dedicated diagnostic-test characteristics, biostatistics, or evidence-interpretation cluster. This nearest-fit assignment is a taxonomy gap, not a claim that diagnostic test interpretation is fully represented. PANCE-0451 is placed in acute/chronic kidney disease for renal autoregulation; this is a physiology assignment, not evidence of complete renal physiology coverage.
+
+This batch covers acute asthma pharmacotherapy, septic arthritis empiric treatment, hereditary spherocytosis testing, prenatal GBS screening, endocarditis blood cultures, influenza vaccination in COPD, febrile-infant evaluation, intussusception imaging, perforated peptic ulcer management, postpartum hemorrhage, renal autoregulation, cluster headache treatment, TSH monitoring after levothyroxine changes, acute prostatitis examination precautions, vulnerable-adult abuse reporting, pericarditis treatment, variceal hemorrhage therapy, latent syphilis treatment, safe handoff, and diagnostic-test sensitivity. Related topics recur where clinical task differs.
+
+Across Batches 022–062, **820 of 1,260 questions** now have explicit primary taxonomy assignments; **440 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
