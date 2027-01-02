@@ -1759,3 +1759,36 @@ Mapping notes: HIV nonoccupational postexposure prophylaxis maps to viral infect
 This unit covers prevention, examination, diagnosis, screening, urgent intervention, and pharmacotherapy across infectious, musculoskeletal, neurologic, psychiatric, pulmonary, renal, reproductive, professional, cardiovascular, dermatologic, endocrine, ENT, GI, GU, and hematologic topics. These assignments represent primary learning objectives, not exhaustive condition-level coverage.
 
 Cumulative primary mapping through Batch 004: **1,180 of 1,260 questions**; **80 remain**. Mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 003 mapping (2027-01-02)
+
+Audit unit PANCE-0061–PANCE-0080 spans `batch-002.json` (0061–0070) and `batch-003.json` (0071–0080). Each question receives one primary topic cluster and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0071 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0072 | 1 |
+| PANCE-DERMA-005 — Skin neoplasms and premalignant lesions | PANCE-0073 | 1 |
+| PANCE-EENT-004 — Oropharyngeal, laryngeal, and salivary disorders | PANCE-0075 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0074 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0076 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0077 | 1 |
+| PANCE-GENIT-005 — Male reproductive infections and sexual health | PANCE-0078 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0079 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0061, PANCE-0080 | 2 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0062 | 1 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0063 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0070 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0064 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0065 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0066 | 1 |
+| PANCE-PULMO-005 — Sleep-disordered breathing and hypoventilation | PANCE-0067 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0068 | 1 |
+| PANCE-REPRO-006 — Contraception, infertility, and menopause | PANCE-0069 | 1 |
+
+Mapping notes: Prenatal syphilis screening and Lyme disease map to spirochetal/vector-borne infections. Open tibial fracture management maps to acute injuries; acute stroke onset history to cerebrovascular emergencies. Depression screening maps to mood disorders. Pediatric asthma controller therapy maps to obstructive airway disease; obstructive-versus-restrictive physiology to diffuse parenchymal/respiratory disorders; OSA testing to sleep-disordered breathing. Distal RTA maps to acid-base disorders; postpartum combined contraception to contraception/reproductive health; gift-related professional boundaries to ethics. HCM risk history maps to cardiomyopathy; endocarditis to valvular/inflammatory heart disease; melanoma to skin neoplasms; thyroid storm to thyroid disorders; epiglottitis to oropharyngeal/laryngeal disease; Crohn disease to intestinal inflammatory disease; acute cholecystitis to biliary disease; epididymitis to male reproductive infection; sickle cell disease to red-cell disorders. Repeated subjects remain appropriate when the clinical task differs.
+
+This unit covers screening, emergency stabilization, diagnostic reasoning, physiology, prevention, professional practice, and pharmacotherapy across the mapped systems. Assignments represent primary learning objectives, not exhaustive condition-level coverage.
+
+Cumulative primary mapping through Batch 003: **1,200 of 1,260 questions**; **60 remain**. Mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
