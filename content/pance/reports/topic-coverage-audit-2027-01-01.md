@@ -1725,3 +1725,37 @@ Audit unit PANCE-0101–PANCE-0120 spans `batch-004.json` and `batch-005.json`. 
 Mapping notes: Latent TB screening maps to mycobacterial/opportunistic infection; rheumatoid arthritis to inflammatory joint disease; pediatric status epilepticus to seizures; generalized anxiety to mood/anxiety; parapneumonic effusion to pleural disease; poststreptococcal GN to glomerular/tubular disease; CKD-associated anemia management to kidney disease. Placenta previa and hyperemesis are mapped to obstetric and pregnancy complications respectively. Error disclosure maps to patient safety; HCM family risk assessment to cardiomyopathy; Lp(a) screening to vascular/lipid disease; psoriasis to papulosquamous disease; DKA to diabetes; adrenal insufficiency to adrenal disease; acute angle closure to eye emergencies; upper GI bleeding to GI bleeding/acute abdomen; urinary retention to lower urinary tract disorders; ITP to platelet disorders; meningococcal disease to systemic infection. Repeated subjects are retained when the clinical task differs.
 
 Cumulative primary mapping through Batch 005: **1,160 of 1,260 questions**; **100 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 004 mapping (2027-01-02)
+
+Audit unit PANCE-0081–PANCE-0100 spans `batch-003.json` (0081–0090) and `batch-004.json` (0091–0100). Each question receives one primary topic cluster and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0092 | 1 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0091 | 1 |
+| PANCE-DERMA-004 — Cutaneous infections and infestations | PANCE-0093 | 1 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0095 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0094 | 1 |
+| PANCE-GASTR-001 — Esophageal and gastric disorders | PANCE-0096 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0097 | 1 |
+| PANCE-GENIT-001 — Prostate and lower urinary tract disorders | PANCE-0098 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0099 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0100 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0081 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0082 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0083 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0090 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0084 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0085 | 1 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0089 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0086 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0088 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0087 | 1 |
+
+Mapping notes: HIV nonoccupational postexposure prophylaxis maps to viral infection prevention; rotator cuff examination to regional extremity disorders; myasthenia gravis to peripheral neuromuscular disease; PTSD to trauma/stressor-related disorders; COPD spirometry to obstructive airway disease; IgA nephropathy to glomerular disease; ovarian torsion to ovarian disorders; gestational diabetes screening to pregnancy assessment; lung cancer screening to thoracic neoplasms; confidentiality exceptions to ethics and professional duties. PAD confirmation maps to vascular disease; aortic stenosis examination to valvular disease; scabies to cutaneous infestation; primary hyperparathyroidism to calcium/parathyroid disease; anterior epistaxis to nasal disorders; GERD alarm features to esophageal disease; variceal hemorrhage to hepatic/portal hypertension; acute prostatitis to prostate disorders; functional B12 deficiency testing to anemia; and C. difficile treatment to bacterial infection. Repeated subjects remain appropriate when the tested clinical task differs.
+
+This unit covers prevention, examination, diagnosis, screening, urgent intervention, and pharmacotherapy across infectious, musculoskeletal, neurologic, psychiatric, pulmonary, renal, reproductive, professional, cardiovascular, dermatologic, endocrine, ENT, GI, GU, and hematologic topics. These assignments represent primary learning objectives, not exhaustive condition-level coverage.
+
+Cumulative primary mapping through Batch 004: **1,180 of 1,260 questions**; **80 remain**. Mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
