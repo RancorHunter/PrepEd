@@ -1901,3 +1901,16 @@ A full-text scan of all 62 files under `content/pance/batches/` (the 1,260-quest
 - No question was reassigned, added, or deleted in this pass. This is a content-coverage finding from a full-bank lexical and manual candidate review, not a claim that every possible synonym or implicit clinical association has been exhausted.
 
 The cluster remains below its planning target (1 associated question versus expectedQuestionCoverage 12). The target is a taxonomy planning minimum, not an official NCCPA question quota. New questions should cover the identified missing objectives with distinct scenarios and tasks; repeated subjects are acceptable when they test genuinely different clinical decisions.
+
+## Condition-coverage finding — PANCE-GENIT-005 (2027-01-02)
+
+A full-text scan of all 62 files under `content/pance/batches/` searched question content for gonorrhea/gonococcal infection, chlamydia, syphilis/treponemal disease, genital herpes/HSV, HPV/human papillomavirus, HIV, urethritis, cervicitis, epididymitis, prostatitis, sexually transmitted infection terminology, trichomoniasis, lymphogranuloma venereum, chancroid, genital ulcers, and pelvic inflammatory disease. Matches were reviewed against the stem and primary learning objective; incidental mentions and female reproductive/infectious-disease questions were not counted as male GU coverage.
+
+- **PANCE-0078** is mapped to PANCE-GENIT-005 and tests recognition of acute epididymitis from gradual unilateral scrotal pain, epididymal tenderness, and urethritis symptoms, while emphasizing urgent exclusion of torsion.
+- **PANCE-0990** is mapped to PANCE-GENIT-005 and tests empiric treatment of likely sexually transmitted epididymitis with ceftriaxone plus doxycycline.
+- These two questions cover different clinical tasks (diagnosis and treatment) within the same condition. They are not treated as duplicates solely because both concern epididymitis.
+- Other STI matches primarily test general infectious-disease prevention/diagnosis, cervical screening or vaccination, pregnancy-related care, or unrelated HIV-associated conditions. They were retained in their existing clusters because they do not directly test male GU infection/sexual-health management.
+- No direct male GU question was found for gonorrhea/chlamydia urethritis or testing/treatment outside the epididymitis context, syphilitic genital disease, genital herpes, male HPV manifestations, or other listed male GU sexual-health presentations. These remain apparent condition-level gaps.
+- No question was reassigned, added, or deleted in this pass. The finding reflects a full-bank lexical scan plus manual review of candidate matches; it is not a claim that every possible synonym or implicit association has been exhausted.
+
+The cluster has 2 associated questions against its planning target of 12. That target is a taxonomy planning minimum, not an official NCCPA question quota. Future questions should broaden condition and task coverage rather than simply repeat the epididymitis scenarios.
