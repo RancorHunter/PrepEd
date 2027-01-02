@@ -1225,3 +1225,35 @@ Mapping notes: PANCE-0422 (suspected bacterial meningitis) is assigned to bacter
 This batch covers second-line treatment of convulsive status epilepticus, empiric antibiotic timing in suspected bacterial meningitis, albumin in spontaneous bacterial peritonitis, cardiac amyloidosis screening, shortened antibiotic duration for stable community-acquired pneumonia, cerebral injury in pediatric DKA, neonatal HSV, nursemaid elbow, rhabdomyolysis, hip-fracture operative timing, endometriosis pain treatment, PTH physiology, mineralocorticoid replacement, acute vestibular syndrome assessment, Graves disease in pregnancy, severe symptomatic hyponatremia, warfarin-associated intracerebral hemorrhage reversal, asymptomatic bacteriuria in pregnancy, adult immunization counseling, and extended anticoagulation after unprovoked DVT. Repeated subject areas remain where the clinical task differs.
 
 Across Batches 021–062, **840 of 1,260 questions** now have explicit primary taxonomy assignments; **420 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 020 mapping (2027-01-02)
+
+Batch 020 (PANCE-0401–PANCE-0420) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0404 | 1 |
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0420 | 1 |
+| PANCE-DERMA-002 — Papulosquamous and eczematous disorders | PANCE-0415 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0418 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0402 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0408, PANCE-0417 | 2 |
+| PANCE-GASTR-008 — Nutrition, obesity, and pediatric GI presentations | PANCE-0407 | 1 |
+| PANCE-GENIT-004 — Bladder, penile, and urethral disorders | PANCE-0419 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0411 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0409 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0413, PANCE-0414 | 2 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0401 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0412 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0403 | 1 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0416 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0405 | 1 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0406 | 1 |
+| PANCE-REPRO-004 — Cervical, vaginal, and vulvar disorders | PANCE-0410 | 1 |
+
+Mapping notes: PANCE-0401 (factor Xa inhibitor-associated intracerebral hemorrhage) is assigned to cerebrovascular disease/intracranial emergencies because the tested decision is acute hemorrhage reversal; this is a nearest neurologic emergency grouping. PANCE-0409 (acquired hemophilia A) is assigned to coagulation/thrombotic disorders because the central objective is identification of an acquired factor inhibitor. PANCE-0410 (pelvic inflammatory disease) is assigned to cervical/vaginal/vulvar disorders as the closest female reproductive-tract cluster; PID is an upper genital tract infection and is not exhaustively represented by that label. PANCE-0415 (dermatitis herpetiformis) is assigned to papulosquamous/eczema disorders as the nearest inflammatory eruption cluster; a dedicated autoimmune blistering/gluten-associated dermatosis subtopic is absent. PANCE-0416 (anaphylaxis) is assigned to thoracic neoplasms/congenital disease/airway emergencies only as the nearest emergency-airway grouping; the taxonomy lacks a dedicated allergy/anaphylaxis cluster. PANCE-0417 (cholecystokinin physiology) is assigned to biliary/pancreatic disorders because the tested hormone directly regulates gallbladder contraction and sphincter of Oddi relaxation. These nearest-fit assignments document taxonomy limitations and do not imply exhaustive coverage of the related conditions or emergency presentations.
+
+This batch covers factor Xa inhibitor-associated intracerebral hemorrhage reversal, pediatric appendicitis evaluation, noninvasive ventilation for COPD-related hypercapnic respiratory failure, primary-prevention ICD eligibility, acute pyelonephritis evaluation, retained-placenta management, pyloric stenosis stabilization, cholecystectomy timing after mild gallstone pancreatitis, acquired hemophilia A, empiric PID treatment, sickle-cell acute chest syndrome, infantile epileptic spasms, topical NSAIDs for knee osteoarthritis, CPP crystal arthritis, dermatitis herpetiformis diagnosis, anaphylaxis treatment, cholecystokinin physiology, postpartum diabetes screening after gestational diabetes, pediatric urethral injury, and pre-excited atrial fibrillation. Repeated subject areas remain where the tested clinical task differs.
+
+Across Batches 020–062, **860 of 1,260 questions** now have explicit primary taxonomy assignments; **400 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
