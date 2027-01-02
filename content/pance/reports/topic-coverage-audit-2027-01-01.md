@@ -1543,3 +1543,32 @@ Mapping notes: Guillain–Barré syndrome is assigned to peripheral nerve/neurom
 Coverage includes degenerative cervical myelopathy, Guillain–Barré syndrome treatment, brief psychotic disorder, delirium prevention, complicated parapneumonic effusion drainage, Light criteria, placenta previa hemorrhage, hemolytic uremic syndrome, adolescent confidentiality, telehealth safety, resistance exercise counseling, orthostatic syncope assessment, necrotizing soft-tissue infection, levothyroxine administration, adrenal incidentaloma evaluation, anterior epistaxis management, pediatric bacterial sinusitis, pancreatic cancer screening, cryptorchidism referral, and G6PD-related oxidative hemolysis. Repeated subjects remain appropriate when clinical tasks differ.
 
 Across the mapped audit units through Batch 011, **1,040 of 1,260 questions** now have explicit primary taxonomy assignments; **220 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 010 mapping (2027-01-02)
+
+The 20-question audit unit PANCE-0201–PANCE-0220 is stored across two source files: PANCE-0201–PANCE-0210 in `batch-009.json` and PANCE-0211–PANCE-0220 in `batch-010.json`. Each question is assigned one primary topic cluster, with exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-004 — Hypertension, hypotension, and shock | PANCE-0207 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0211 | 1 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0212 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0215, PANCE-0216 | 2 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0213, PANCE-0214 | 2 |
+| PANCE-HEMAT-005 — Transfusion medicine and immunohematology | PANCE-0218 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0217 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0201, PANCE-0219, PANCE-0220 | 3 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0202 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0203 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0209 | 1 |
+| PANCE-PROFE-003 — Patient safety, quality, and risk management | PANCE-0210 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0204, PANCE-0205 | 2 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0206 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0208 | 1 |
+
+Mapping notes: PANCE-0201 adhesive capsulitis, PANCE-0219 ACL injury, and PANCE-0220 Achilles tendon rupture are assigned to sports/overuse/regional extremity disorders because the tested objectives are focused shoulder/knee/ankle musculoskeletal assessment. PANCE-0202 papilledema workup is assigned to cerebrovascular/intracranial emergencies. PANCE-0203 epilepsy preconception counseling is assigned to seizures/epilepsy. PANCE-0204 OCD and PANCE-0205 anorexia-related medical risk are assigned to the eating/sleep/OCD cluster. PANCE-0207 renovascular hypertension is assigned to hypertension/hypotension/shock because the primary tested decision is the mechanism of secondary hypertension. PANCE-0209 advance-directive applicability is assigned to ethics/capacity; PANCE-0210 near-miss reporting to patient safety/quality. PANCE-0212 acute limb ischemia is assigned to vascular disorders; PANCE-0218 acute transfusion reaction to transfusion medicine. PANCE-0213 and PANCE-0214 are assigned to adrenal/pituitary disorders for pheochromocytoma and diabetes-insipidus physiology, respectively. These assignments represent the primary learning objective, not exhaustive condition-level coverage.
+
+This batch covers adhesive capsulitis, papilledema/idiopathic intracranial hypertension workup, epilepsy preconception folate counseling, OCD recognition, medical instability assessment in anorexia nervosa, alpha-1 antitrypsin deficiency testing in COPD, renovascular hypertension mechanism, endometriosis recognition, advance-directive interpretation in a currently capable patient, near-miss reporting, aortic stenosis symptoms, acute limb ischemia initial management, pheochromocytoma biochemical testing, central diabetes insipidus physiology, bacterial keratitis, acute angle-closure crisis treatment, acute hepatitis B serology, acute transfusion reaction response, ACL injury history, and Achilles tendon rupture examination. Repeated subjects remain appropriate when the tested clinical task differs.
+
+Across mapped audit units through Batch 010, **1,060 of 1,260 questions** now have explicit primary taxonomy assignments; **200 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
