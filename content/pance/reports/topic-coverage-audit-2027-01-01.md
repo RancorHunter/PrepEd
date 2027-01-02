@@ -1096,3 +1096,34 @@ Mapping notes: PANCE-0507 (asymptomatic carotid screening) is assigned to vascul
 This batch covers social anxiety, hidradenitis suppurativa, aortic stenosis symptom assessment, ECG confirmation of atrial fibrillation, hypertrophic cardiomyopathy physiology, peripheral arterial disease and asymptomatic carotid screening, low-value ECG screening, bullous pemphigoid, pediatric acute otitis media, male lower urinary tract symptoms, septic arthritis, research consent, medication near-miss reporting, teach-back, adolescent confidentiality and suicide safety, acute stress disorder, illness anxiety, mania versus hypomania, and distal renal tubular acidosis. Repeated cardiovascular and psychiatric subjects remain because the tested decisions differ.
 
 Across Batches 025–062, **760 of 1,260 questions** now have explicit primary taxonomy assignments; **500 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 024 mapping (2027-01-02)
+
+Batch 024 (PANCE-0481–PANCE-0500) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-001 — Ischemic heart disease and acute coronary syndromes | PANCE-0500 | 1 |
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0484 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0485 | 1 |
+| PANCE-GENIT-004 — Bladder, penile, and urethral disorders | PANCE-0486 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0498 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0482 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0483, PANCE-0496 | 2 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0481 | 1 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0488 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0489 | 1 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0499 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0490, PANCE-0491 | 2 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0493 | 1 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0492 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0494 | 1 |
+| PANCE-RENAL-005 — Nephrolithiasis, dialysis, and renal replacement care | PANCE-0487 | 1 |
+| PANCE-REPRO-006 — Contraception, infertility, and menopause | PANCE-0495, PANCE-0497 | 2 |
+
+Mapping notes: PANCE-0486 (painless gross hematuria risk assessment) is assigned to bladder/penile/urethral disorders, the closest genitourinary malignancy cluster. PANCE-0492 (hemoptysis history and urgency) is assigned to thoracic neoplasms/airway emergencies because risk stratification and exclusion of serious thoracic causes are central to the question; the taxonomy lacks a dedicated pulmonary symptom/evaluation cluster. PANCE-0494 (vasopressin-mediated collecting-duct water reabsorption) is assigned to electrolyte/acid-base disorders as the nearest renal physiology cluster. PANCE-0500 (diastolic myocardial perfusion) is assigned to ischemic heart disease as the closest coronary physiology cluster. These are primary-objective assignments and do not imply comprehensive coverage of the associated physiology or symptom differentials.
+
+This batch covers Lyme exposure assessment, scarlet fever, infectious mononucleosis, hypertrophic cardiomyopathy family history, mastoiditis, gross hematuria risk assessment, nephrolithiasis, inflammatory back pain/axial spondyloarthritis, carpal tunnel syndrome, OCD, somatic symptom disorder, hemoptysis, alpha-1 antitrypsin deficiency, vasopressin physiology, infertility evaluation, HPV catch-up vaccination, preconception optimization in diabetes, beta-thalassemia trait, trigeminal neuralgia, and coronary perfusion physiology. Repeated subjects remain where the tested task differs.
+
+Across Batches 024–062, **780 of 1,260 questions** now have explicit primary taxonomy assignments; **480 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
