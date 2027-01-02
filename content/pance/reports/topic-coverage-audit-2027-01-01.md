@@ -1127,3 +1127,36 @@ Mapping notes: PANCE-0486 (painless gross hematuria risk assessment) is assigned
 This batch covers Lyme exposure assessment, scarlet fever, infectious mononucleosis, hypertrophic cardiomyopathy family history, mastoiditis, gross hematuria risk assessment, nephrolithiasis, inflammatory back pain/axial spondyloarthritis, carpal tunnel syndrome, OCD, somatic symptom disorder, hemoptysis, alpha-1 antitrypsin deficiency, vasopressin physiology, infertility evaluation, HPV catch-up vaccination, preconception optimization in diabetes, beta-thalassemia trait, trigeminal neuralgia, and coronary perfusion physiology. Repeated subjects remain where the tested task differs.
 
 Across Batches 024–062, **780 of 1,260 questions** now have explicit primary taxonomy assignments; **480 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 023 mapping (2027-01-02)
+
+Batch 023 (PANCE-0461–PANCE-0480) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0468 | 1 |
+| PANCE-DERMA-006 — Hair, nail, pigment, vascular, and wound disorders | PANCE-0470 | 1 |
+| PANCE-EENT-003 — Nasal, sinus, and allergic disorders | PANCE-0472 | 1 |
+| PANCE-EENT-004 — Oropharyngeal, laryngeal, and salivary disorders | PANCE-0461 | 1 |
+| PANCE-EENT-005 — Eye, ear, nose, and throat trauma and foreign bodies | PANCE-0471 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0478, PANCE-0479 | 2 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0469 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0464 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0465 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0474 | 1 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0475 | 1 |
+| PANCE-INFEC-006 — Parasitic, travel-related, and perinatal infections | PANCE-0466 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0462 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0480 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0463 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0476 | 1 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0467 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0477 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0473 | 1 |
+
+Mapping notes: PANCE-0470 (pyoderma gangrenosum) is assigned to hair, nail, pigment, vascular, and wound disorders because the taxonomy has no dedicated neutrophilic dermatosis/inflammatory ulcer cluster. PANCE-0471 (orbital compartment syndrome) is assigned to eye/ENT trauma and foreign bodies because the emergency follows blunt orbital trauma. PANCE-0479 is assigned to diabetes because annual albuminuria/eGFR monitoring is a diabetes complication-surveillance task. These assignments identify taxonomy granularity limits and do not imply that all related conditions or tasks are comprehensively covered.
+
+This batch covers epiglottitis, slipped capital femoral epiphysis, childhood absence epilepsy, mechanical bowel obstruction, acute cholecystitis, rabies exposure assessment, adjustment disorder, pericarditis, thyroid feedback physiology, pyoderma gangrenosum, orbital compartment syndrome, chronic rhinosinusitis, aldosterone physiology, hereditary spherocytosis, adult hepatitis B vaccination, HIPAA/law-enforcement disclosures, asymptomatic COPD screening, type 2 diabetes screening, diabetic kidney surveillance, and meniscal injury. Related subject areas recur where clinical decisions and objectives differ.
+
+Across Batches 023–062, **800 of 1,260 questions** now have explicit primary taxonomy assignments; **460 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
