@@ -1192,3 +1192,36 @@ Mapping notes: PANCE-0447 (well-appearing febrile infant evaluation) is assigned
 This batch covers acute asthma pharmacotherapy, septic arthritis empiric treatment, hereditary spherocytosis testing, prenatal GBS screening, endocarditis blood cultures, influenza vaccination in COPD, febrile-infant evaluation, intussusception imaging, perforated peptic ulcer management, postpartum hemorrhage, renal autoregulation, cluster headache treatment, TSH monitoring after levothyroxine changes, acute prostatitis examination precautions, vulnerable-adult abuse reporting, pericarditis treatment, variceal hemorrhage therapy, latent syphilis treatment, safe handoff, and diagnostic-test sensitivity. Related topics recur where clinical task differs.
 
 Across Batches 022–062, **820 of 1,260 questions** now have explicit primary taxonomy assignments; **440 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 021 mapping (2027-01-02)
+
+Batch 021 (PANCE-0421–PANCE-0440) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0424 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0434 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0426 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0435 | 1 |
+| PANCE-ENDOC-003 — Adrenal and pituitary disorders | PANCE-0433 | 1 |
+| PANCE-ENDOC-004 — Calcium, parathyroid, and bone-mineral disorders | PANCE-0432 | 1 |
+| PANCE-GASTR-004 — Hepatic disorders and portal hypertension | PANCE-0423 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0440 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0422 | 1 |
+| PANCE-INFEC-006 — Parasitic, travel-related, and perinatal infections | PANCE-0427 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0428, PANCE-0430 | 2 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0437 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0421 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0439 | 1 |
+| PANCE-PULMO-002 — Pneumonia and respiratory infections | PANCE-0425 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0429 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0436 | 1 |
+| PANCE-RENAL-004 — Urinary infection, obstruction, and structural disease | PANCE-0438 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0431 | 1 |
+
+Mapping notes: PANCE-0422 (suspected bacterial meningitis) is assigned to bacterial infections by site; the primary task is immediate empiric treatment of a site-specific bacterial infection. PANCE-0424 (cardiac amyloidosis monoclonal-protein screen) is assigned to heart failure/cardiomyopathy as the closest cardiac disease cluster; the taxonomy has no dedicated infiltrative cardiomyopathy/amyloidosis subcluster. PANCE-0429 (rhabdomyolysis fluid management) is assigned to acute/chronic kidney disease because prevention and monitoring of pigment-associated AKI are central to the tested intervention. PANCE-0432 (PTH renal and skeletal physiology) is assigned to calcium/parathyroid/bone-mineral disorders, the direct physiologic topic. PANCE-0434 (HINTS examination) is assigned to ear and vestibular disorders; this is a bedside diagnostic task within acute vestibular syndrome. PANCE-0438 (asymptomatic bacteriuria in pregnancy) is assigned to urinary infection/obstruction/structural disease because the tested decision is treatment of bacteriuria; pregnancy is a population modifier. PANCE-0439 (adult immunization counseling) is assigned to public health/law/professional responsibilities as the nearest prevention and immunization practice cluster. These are primary-objective assignments; nearest-fit mappings identify taxonomy granularity limits and do not imply exhaustive coverage.
+
+This batch covers second-line treatment of convulsive status epilepticus, empiric antibiotic timing in suspected bacterial meningitis, albumin in spontaneous bacterial peritonitis, cardiac amyloidosis screening, shortened antibiotic duration for stable community-acquired pneumonia, cerebral injury in pediatric DKA, neonatal HSV, nursemaid elbow, rhabdomyolysis, hip-fracture operative timing, endometriosis pain treatment, PTH physiology, mineralocorticoid replacement, acute vestibular syndrome assessment, Graves disease in pregnancy, severe symptomatic hyponatremia, warfarin-associated intracerebral hemorrhage reversal, asymptomatic bacteriuria in pregnancy, adult immunization counseling, and extended anticoagulation after unprovoked DVT. Repeated subject areas remain where the clinical task differs.
+
+Across Batches 021–062, **840 of 1,260 questions** now have explicit primary taxonomy assignments; **420 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
