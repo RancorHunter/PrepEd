@@ -1792,3 +1792,31 @@ Mapping notes: Prenatal syphilis screening and Lyme disease map to spirochetal/v
 This unit covers screening, emergency stabilization, diagnostic reasoning, physiology, prevention, professional practice, and pharmacotherapy across the mapped systems. Assignments represent primary learning objectives, not exhaustive condition-level coverage.
 
 Cumulative primary mapping through Batch 003: **1,200 of 1,260 questions**; **60 remain**. Mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 002 mapping (2027-01-02)
+
+Audit unit PANCE-0041–PANCE-0060 spans `batch-001.json` (0041–0050) and `batch-002.json` (0051–0060). Each question has one primary topic assignment and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-004 — Hypertension, hypotension, and shock | PANCE-0051, PANCE-0053 | 2 |
+| PANCE-DERMA-002 — Papulosquamous and eczematous disorders | PANCE-0048, PANCE-0049, PANCE-0054 | 3 |
+| PANCE-DERMA-004 — Cutaneous infections and infestations | PANCE-0047 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0056 | 1 |
+| PANCE-ENDOC-001 — Diabetes mellitus and acute glycemic emergencies | PANCE-0055 | 1 |
+| PANCE-GASTR-002 — Gastrointestinal bleeding and acute abdomen | PANCE-0057 | 1 |
+| PANCE-GASTR-006 — Colorectal, anorectal, and hernia disorders | PANCE-0058 | 1 |
+| PANCE-GENIT-001 — Prostate and lower urinary tract disorders | PANCE-0059 | 1 |
+| PANCE-GENIT-002 — Scrotal and testicular emergencies | PANCE-0045 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0046 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0060 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0050 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0041, PANCE-0042 | 2 |
+| PANCE-REPRO-002 — Obstetric emergencies and intrapartum care | PANCE-0044 | 1 |
+| PANCE-REPRO-004 — Cervical, vaginal, and vulvar disorders | PANCE-0043 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0052 | 1 |
+
+Mapping notes: Ectopic pregnancy and preeclampsia map to pregnancy complications; postpartum uterine atony to obstetric emergencies; cervical screening to cervical disease prevention. Testicular torsion maps to scrotal emergencies. Iron-deficiency anemia maps to red-cell disorders; ITP to coagulation/thrombotic disorders. Herpes zoster maps to cutaneous infections; atopic dermatitis and psoriasis to eczematous/papulosquamous disease; acute uncomplicated urticaria is mapped to inflammatory skin disease. Necrotizing soft-tissue infection maps to bacterial infection by site. Hypertensive emergency and RAAS-mediated blood-pressure physiology map to hypertension; albuminuric diabetic CKD pharmacotherapy maps to CKD. Sudden sensorineural hearing loss maps to ear disorders. Perforated diverticulitis with peritonitis maps to acute abdomen; average-risk colorectal screening to colorectal disorders; BPH to lower urinary tract disorders. Repeated subjects are retained when the clinical task differs.
+
+Cumulative primary mapping through Batch 002: **1,220 of 1,260 questions**; **40 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
