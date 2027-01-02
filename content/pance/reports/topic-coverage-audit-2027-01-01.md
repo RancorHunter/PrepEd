@@ -1572,3 +1572,34 @@ Mapping notes: PANCE-0201 adhesive capsulitis, PANCE-0219 ACL injury, and PANCE-
 This batch covers adhesive capsulitis, papilledema/idiopathic intracranial hypertension workup, epilepsy preconception folate counseling, OCD recognition, medical instability assessment in anorexia nervosa, alpha-1 antitrypsin deficiency testing in COPD, renovascular hypertension mechanism, endometriosis recognition, advance-directive interpretation in a currently capable patient, near-miss reporting, aortic stenosis symptoms, acute limb ischemia initial management, pheochromocytoma biochemical testing, central diabetes insipidus physiology, bacterial keratitis, acute angle-closure crisis treatment, acute hepatitis B serology, acute transfusion reaction response, ACL injury history, and Achilles tendon rupture examination. Repeated subjects remain appropriate when the tested clinical task differs.
 
 Across mapped audit units through Batch 010, **1,060 of 1,260 questions** now have explicit primary taxonomy assignments; **200 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target.
+
+
+## Addendum — Batch 009 mapping (2027-01-02)
+
+Audit unit PANCE-0181–PANCE-0200 is split between `batch-008.json` (0181–0190) and `batch-009.json` (0191–0200). Each question receives one primary topic cluster and one reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-004 — Hypertension, hypotension, and shock | PANCE-0186, PANCE-0187 | 2 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0191, PANCE-0192 | 2 |
+| PANCE-DERMA-001 — Acneiform, follicular, and inflammatory eruptions | PANCE-0193 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0195, PANCE-0196 | 2 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0194 | 1 |
+| PANCE-GASTR-001 — Esophageal and gastric disorders | PANCE-0188 | 1 |
+| PANCE-GASTR-003 — Intestinal, inflammatory, and malabsorptive disorders | PANCE-0197 | 1 |
+| PANCE-GENIT-004 — Bladder, penile, and urethral disorders | PANCE-0198 | 1 |
+| PANCE-HEMAT-002 — Coagulation and thrombotic disorders | PANCE-0199 | 1 |
+| PANCE-INFEC-006 — Parasitic, travel-related, and perinatal infections | PANCE-0200 | 1 |
+| PANCE-MUSCU-002 — Acute injuries, fractures, and dislocations | PANCE-0190 | 1 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0181 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0182 | 1 |
+| PANCE-PULMO-006 — Thoracic neoplasms, congenital disease, and airway emergencies | PANCE-0183 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0184 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0189 | 1 |
+| PANCE-REPRO-005 — Breast disorders and reproductive neoplasms | PANCE-0185 | 1 |
+
+Mapping notes: Alcohol withdrawal maps to substance-use disorders. Acute asthma maps to obstructive airway disease; inducible laryngeal obstruction maps to airway emergencies. Type 4 RTA maps to electrolyte/acid-base disorders. Average-risk breast screening maps to breast disorders/neoplasms. Both hypertension evaluation items map to hypertension because the central tested objective is confirmation and baseline evaluation of elevated blood pressure. Achalasia maps to esophageal/gastric disorders; pregnancy cystitis to pregnancy assessment/complications. Open tibial fracture maps to acute injuries/fractures. Acute pericarditis diagnosis and therapy map to inflammatory heart disease. Rosacea maps to inflammatory eruptions; pregnancy levothyroxine adjustment to thyroid disorders. BPPV diagnosis and treatment map to vestibular disorders. Toxic megacolon in severe ulcerative colitis maps to intestinal/inflammatory disorders. Overactive bladder maps to bladder/urethral disorders. HIT maps to coagulation/thrombosis. Babesiosis maps to parasitic/travel-related infections. These are primary learning-objective assignments, not exhaustive topic coverage.
+
+This unit covers alcohol withdrawal, acute asthma, inducible laryngeal obstruction, type 4 RTA, breast cancer screening, hypertension confirmation and baseline workup, achalasia, cystitis in pregnancy, open tibial fracture, acute pericarditis diagnosis and treatment, rosacea, hypothyroidism management in pregnancy, BPPV diagnosis and treatment, toxic megacolon, overactive bladder, HIT, and babesiosis. Repeated subjects are retained when the clinical task differs.
+
+Cumulative primary mapping through Batch 009: **1,080 of 1,260 questions**; **180 remain**. Mapping does not prove coverage of all 164 illustrative headings or condition-level completeness.
