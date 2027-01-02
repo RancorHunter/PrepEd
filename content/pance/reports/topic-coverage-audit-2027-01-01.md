@@ -1662,3 +1662,34 @@ Audit unit PANCE-0141–PANCE-0160 spans `batch-006.json` and `batch-007.json`. 
 Mapping notes: Pertussis postexposure prophylaxis maps to bacterial infections; Ottawa ankle-rule imaging to acute injuries; Achilles rupture to sports/overuse extremity disorders; cluster headache to headache syndromes; delirium to altered mental status; pulmonary hypertension to pulmonary vascular disease; drug-induced interstitial nephritis to acute kidney injury; PPROM and postpartum endometritis to obstetric emergencies. Suspected elder abuse maps to safety/abuse. Diabetes with established ASCVD and uncomplicated type 2 diabetes pharmacotherapy map to diabetes; heart-failure symptom assessment to heart failure; PAD testing to vascular disease. Erythema multiforme maps to severe skin reactions; pediatric GAS testing to oropharyngeal disorders; acute mesenteric ischemia diagnosis and intervention to acute abdomen; pyelonephritis to urinary infection; TTP confirmation to coagulation/thrombotic disorders. Repeated subjects are retained when their clinical tasks differ.
 
 Cumulative primary mapping through Batch 007: **1,120 of 1,260 questions**; **140 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 006 mapping (2027-01-02)
+
+Audit unit PANCE-0121–PANCE-0140 spans `batch-005.json` and `batch-006.json`. Each question has one primary topic assignment and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0131 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0132 | 1 |
+| PANCE-DERMA-005 — Skin neoplasms and premalignant lesions | PANCE-0133 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0135 | 1 |
+| PANCE-ENDOC-002 — Thyroid disorders | PANCE-0134 | 1 |
+| PANCE-GASTR-001 — Esophageal and gastric disorders | PANCE-0137 | 1 |
+| PANCE-GASTR-005 — Biliary and pancreatic disorders | PANCE-0136 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0139 | 1 |
+| PANCE-INFEC-004 — Spirochetal and vector-borne infections | PANCE-0121, PANCE-0140 | 2 |
+| PANCE-MUSCU-003 — Spinal disorders and back pain | PANCE-0122 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0123 | 1 |
+| PANCE-NEURO-005 — Peripheral nerve, neuromuscular, and spinal cord disorders | PANCE-0124 | 1 |
+| PANCE-PROFE-006 — End-of-life care, communication, and cultural humility | PANCE-0130 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0125 | 1 |
+| PANCE-PULMO-001 — Obstructive airway disease | PANCE-0127 | 1 |
+| PANCE-PULMO-004 — Respiratory failure and diffuse parenchymal disease | PANCE-0126 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0128 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0138 | 1 |
+| PANCE-REPRO-004 — Cervical, vaginal, and vulvar disorders | PANCE-0129 | 1 |
+
+Mapping notes: Latent syphilis and Rocky Mountain spotted fever map to spirochetal/vector-borne infections. Back-pain malignancy red flags map to spinal disorders; pediatric osteomyelitis to bone/joint infection. Bell palsy maps to peripheral nerve disorders; panic disorder to mood/anxiety disorders; delirium remains distinct from primary psychiatric illness. Bronchiectasis maps to chronic pulmonary/parenchymal disease; asthma exacerbation to obstructive airway disease. CKD/SGLT2 mechanism maps to kidney disease. Cervical screening maps to cervical disease prevention; interpreter use to communication and culturally responsive care. Atrial fibrillation maps to dysrhythmias; aortic regurgitation to valvular disease. Basal cell carcinoma maps to skin neoplasms; thyroid nodule workup to thyroid disease; otitis externa to ear disorders. Cholangitis maps to biliary disease; H. pylori to esophageal/gastric disorders; pyelonephritis in pregnancy to pregnancy complications; warm autoimmune hemolysis to red-cell disorders. Repeated subjects are retained when clinical tasks differ.
+
+Cumulative primary mapping through Batch 006: **1,140 of 1,260 questions**; **120 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
