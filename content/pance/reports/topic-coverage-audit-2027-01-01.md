@@ -1950,3 +1950,19 @@ A full-text scan of all 62 files under `content/pance/batches/` searched for ora
 - No direct question was identified for oral cavity cancer, nasopharyngeal cancer, thyroglossal duct cyst, or branchial cleft cyst. No question was reassigned, added, or deleted.
 
 PANCE-EENT-006 currently has 3 directly associated questions against its planning target of 12. Current coverage is concentrated in laryngeal-cancer suspicion and adult neck-mass evaluation; congenital neck lesions and other listed mucosal cancer sites remain apparent gaps. The planning target is a taxonomy minimum, not an official NCCPA question quota.
+
+## Condition-coverage finding — PANCE-DERMA-004 (2027-01-02)
+
+A full-text scan of all 62 files under `content/pance/batches/` searched for impetigo, cellulitis/erysipelas, cutaneous abscesses, furuncles/carbuncles, dermatophyte and Candida infections (including tinea subtypes and onychomycosis), scabies, pediculosis/lice, cutaneous HSV and zoster, molluscum contagiosum, and cutaneous warts/verrucae. Candidate matches were checked against the actual tested objective; incidental mentions and noncutaneous manifestations were excluded.
+
+- The four existing direct associations remain appropriate:
+  - **PANCE-0047:** recognition of classic dermatomal herpes zoster.
+  - **PANCE-0093:** recognition of scabies from nocturnal pruritus, household spread, and burrows.
+  - **PANCE-0368:** antiviral treatment of acute herpes zoster.
+  - **PANCE-0544:** clinical distinction of herpes zoster by dermatomal distribution.
+- These represent three distinct learning tasks (zoster recognition, zoster treatment, and scabies recognition); the two zoster recognition questions are similar in disease but emphasize different discriminating features. They were not removed as duplicates.
+- **PANCE-0023** and **PANCE-0178** test empiric treatment of nonpurulent cellulitis but remain assigned to PANCE-INFEC-002, whose explicit condition list includes cellulitis and whose tested objective is bacterial infection treatment by site. They were not double-counted or reassigned solely to raise the dermatology count.
+- Other matches were incidental or tested a different primary objective: poststreptococcal glomerulonephritis after impetigo (PANCE-0106, PANCE-0836, PANCE-1133), neonatal or CNS HSV infection (PANCE-0427, PANCE-1130), HSV-associated erythema multiforme (PANCE-0154), Lyme disease, and noncutaneous Candida infection. These do not establish direct coverage of the listed cutaneous conditions.
+- No direct question was identified for impetigo, erysipelas, cutaneous abscess, tinea/dermatophytosis, cutaneous candidiasis, pediculosis, molluscum contagiosum, or cutaneous warts. No question was reassigned, added, or deleted.
+
+PANCE-DERMA-004 remains at 4 directly associated questions against its planning target of 8. Current direct coverage is concentrated in herpes zoster and scabies; the other listed cutaneous infection/infestation conditions remain apparent gaps. The planning target is a taxonomy minimum, not an official NCCPA question quota.
