@@ -1820,3 +1820,30 @@ Audit unit PANCE-0041–PANCE-0060 spans `batch-001.json` (0041–0050) and `bat
 Mapping notes: Ectopic pregnancy and preeclampsia map to pregnancy complications; postpartum uterine atony to obstetric emergencies; cervical screening to cervical disease prevention. Testicular torsion maps to scrotal emergencies. Iron-deficiency anemia maps to red-cell disorders; ITP to coagulation/thrombotic disorders. Herpes zoster maps to cutaneous infections; atopic dermatitis and psoriasis to eczematous/papulosquamous disease; acute uncomplicated urticaria is mapped to inflammatory skin disease. Necrotizing soft-tissue infection maps to bacterial infection by site. Hypertensive emergency and RAAS-mediated blood-pressure physiology map to hypertension; albuminuric diabetic CKD pharmacotherapy maps to CKD. Sudden sensorineural hearing loss maps to ear disorders. Perforated diverticulitis with peritonitis maps to acute abdomen; average-risk colorectal screening to colorectal disorders; BPH to lower urinary tract disorders. Repeated subjects are retained when the clinical task differs.
 
 Cumulative primary mapping through Batch 002: **1,220 of 1,260 questions**; **40 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
+
+
+## Addendum — Batch 001 mapping (2027-01-02)
+
+Audit unit PANCE-0021–PANCE-0040 is contained in `batch-001.json`. Each question has one primary topic assignment and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0021 | 1 |
+| PANCE-INFEC-002 — Bacterial infections by site | PANCE-0023, PANCE-0025 | 2 |
+| PANCE-INFEC-003 — Viral infections and vaccine-preventable disease | PANCE-0022, PANCE-0024 | 2 |
+| PANCE-NEURO-001 — Cerebrovascular disease and intracranial emergencies | PANCE-0026, PANCE-0027 | 2 |
+| PANCE-NEURO-002 — Headache and facial pain syndromes | PANCE-0028 | 1 |
+| PANCE-NEURO-003 — Seizures, epilepsy, and altered mental status | PANCE-0030 | 1 |
+| PANCE-NEURO-004 — Neurodegenerative and movement disorders | PANCE-0029 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0034 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0031, PANCE-0033 | 2 |
+| PANCE-PSYCH-003 — Substance use and addictive disorders | PANCE-0035 | 1 |
+| PANCE-PSYCH-006 — Safety, capacity, abuse, and suicide risk | PANCE-0032 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0036, PANCE-0037 | 2 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0040 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0038 | 1 |
+| PANCE-RENAL-005 — Nephrolithiasis, dialysis, and renal replacement care | PANCE-0039 | 1 |
+
+Mapping notes: Acute otitis media maps to ear disease; influenza treatment and routine HIV screening to viral infections/prevention; uncomplicated cellulitis and suspected meningococcal infection to bacterial infection by site. Acute stroke imaging and thunderclap headache evaluation map to cerebrovascular/intracranial emergencies; migraine to headache syndromes; simple febrile seizure to seizure disorders; Parkinson disease to movement disorders. Major depression and mania map to mood disorders; high acute suicide risk to safety; severe alcohol withdrawal to substance use. Informed refusal and capacity map to ethics and consent. Prerenal AKI and persistent eGFR reduction map to kidney disease; nephrotic syndrome to glomerular disease; ECG-toxic hyperkalemia to electrolyte emergencies; ureteral stone imaging to nephrolithiasis. Repeated diagnoses or subjects remain acceptable when distinct clinical tasks are tested.
+
+Cumulative primary mapping through Batch 001: **1,240 of 1,260 questions**; **20 remain**. Primary-cluster mapping does not establish condition-level completeness or coverage of all 164 illustrative headings.
