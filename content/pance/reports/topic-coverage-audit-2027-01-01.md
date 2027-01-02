@@ -1004,3 +1004,34 @@ This batch covers eating-disorder diagnosis; longitudinal psychosis/mood differe
 PANCE-0567 is mapped to the closest neurologic cluster because the taxonomy has no dedicated CNS demyelinating disease category. PANCE-0570's cerebellar localization and PANCE-0580's neuromuscular-junction physiology are also nearest-fit assignments within the current neurologic taxonomy; these do not imply comprehensive coverage of all foundational neuroanatomy or neurophysiology. HIPAA access is assigned to ethics/confidentiality, while impaired-colleague response is assigned to patient safety.
 
 Across Batches 028–062, **700 of 1,260 questions** now have explicit primary taxonomy assignments; **560 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+## Addendum — Batch 027 mapping (2027-01-02)
+
+Batch 027 (PANCE-0541–PANCE-0560) is mapped by each question's primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0541 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0542 | 1 |
+| PANCE-DERMA-004 — Cutaneous infections and infestations | PANCE-0544 | 1 |
+| PANCE-DERMA-005 — Skin neoplasms and premalignant lesions | PANCE-0543 | 1 |
+| PANCE-EENT-001 — Eye emergencies and visual disorders | PANCE-0545 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0546 | 1 |
+| PANCE-HEMAT-001 — Anemia and red-cell disorders | PANCE-0547, PANCE-0548 | 2 |
+| PANCE-MUSCU-001 — Degenerative and inflammatory joint disease | PANCE-0549 | 1 |
+| PANCE-MUSCU-005 — Sports, overuse, and regional extremity disorders | PANCE-0550 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0560 | 1 |
+| PANCE-PROFE-005 — Public health, law, and professional responsibilities | PANCE-0559 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0551 | 1 |
+| PANCE-PSYCH-006 — Safety, capacity, abuse, and suicide risk | PANCE-0552 | 1 |
+| PANCE-RENAL-001 — Acute kidney injury and chronic kidney disease | PANCE-0553 | 1 |
+| PANCE-RENAL-003 — Electrolyte and acid-base disorders | PANCE-0554 | 1 |
+| PANCE-REPRO-001 — Pregnancy assessment and common complications | PANCE-0556 | 1 |
+| PANCE-REPRO-003 — Menstrual, ovarian, and uterine disorders | PANCE-0558 | 1 |
+| PANCE-REPRO-004 — Cervical, vaginal, and vulvar disorders | PANCE-0555, PANCE-0557 | 2 |
+
+This batch covers heart-failure pulmonary congestion history and infective endocarditis; melanoma risk history and herpes zoster; retinal detachment and otitis externa; sideroblastic anemia and hemolysis; gout and carpal tunnel syndrome; cyclothymic disorder and direct suicide-risk assessment; renal autoregulation and potassium handling; pelvic inflammatory disease, ectopic pregnancy, cervical cancer screening, and ovarian torsion; communicable-disease reporting and professional social-media boundaries. Repeated hematology and reproductive clusters reflect distinct conditions and clinical tasks.
+
+PANCE-0550 is assigned to the regional extremity/overuse cluster because the tested examination is median nerve entrapment at the wrist; the taxonomy does not have a dedicated peripheral entrapment neuropathy cluster. Renal autoregulation is assigned to the closest renal disease cluster, while aldosterone-mediated potassium excretion is assigned to electrolyte/acid-base disorders. Cervical screening is assigned to the cervical/vaginal/vulvar cluster. These are primary-objective mappings, not claims of exhaustive topic coverage.
+
+Across Batches 027–062, **720 of 1,260 questions** now have explicit primary taxonomy assignments; **540 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
