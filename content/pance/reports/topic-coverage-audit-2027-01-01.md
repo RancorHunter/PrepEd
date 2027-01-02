@@ -1065,3 +1065,34 @@ Coverage notes: PANCE-0523 (Frank-Starling mechanism) is assigned to the heart-f
 This batch covers stable angina history, prosthetic-valve endocarditis workup, cardiac preload physiology, sudden sensorineural hearing-loss assessment, anterior uveitis, testicular malignancy, lumbar stenosis, adolescent scoliosis, inflammatory myopathy history, anorexia nervosa medical-risk assessment, bronchiectasis, sarcoidosis, oxygen delivery physiology, pediatric nephrotic syndrome, renal countercurrent physiology, secondary amenorrhea, preconception folate prevention, G6PD-related oxidative hemolysis, clinician financial conflicts, and suspected child abuse reporting. Repeated subject areas are retained where the tested clinical task differs.
 
 Across Batches 026–062, **740 of 1,260 questions** now have explicit primary taxonomy assignments; **520 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
+
+
+## Addendum — Batch 025 mapping (2027-01-02)
+
+Batch 025 (PANCE-0501–PANCE-0520) is mapped by primary tested clinical objective. All 20 questions have a valid `topicInventoryId` and exactly one matching reverse association.
+
+| Primary cluster | Question IDs | Count |
+|---|---|---:|
+| PANCE-CARDI-001 — Ischemic heart disease and acute coronary syndromes | PANCE-0508 | 1 |
+| PANCE-CARDI-002 — Heart failure and cardiomyopathy | PANCE-0505 | 1 |
+| PANCE-CARDI-003 — Dysrhythmias and conduction disease | PANCE-0504 | 1 |
+| PANCE-CARDI-005 — Valvular, congenital, and inflammatory heart disease | PANCE-0503 | 1 |
+| PANCE-CARDI-006 — Vascular and lipid disorders | PANCE-0506, PANCE-0507 | 2 |
+| PANCE-DERMA-001 — Acneiform, follicular, and inflammatory eruptions | PANCE-0502 | 1 |
+| PANCE-DERMA-003 — Vesiculobullous and severe drug reactions | PANCE-0509 | 1 |
+| PANCE-EENT-002 — Ear and vestibular disorders | PANCE-0510 | 1 |
+| PANCE-GENIT-001 — Prostate and lower urinary tract disorders | PANCE-0511 | 1 |
+| PANCE-MUSCU-004 — Bone, joint, and soft-tissue infection | PANCE-0512 | 1 |
+| PANCE-PROFE-001 — Ethics, consent, capacity, and confidentiality | PANCE-0513, PANCE-0516 | 2 |
+| PANCE-PROFE-003 — Patient safety, quality, and risk management | PANCE-0514 | 1 |
+| PANCE-PROFE-006 — End-of-life care, communication, and cultural humility | PANCE-0515 | 1 |
+| PANCE-PSYCH-001 — Mood and anxiety disorders | PANCE-0501, PANCE-0519 | 2 |
+| PANCE-PSYCH-002 — Psychosis, trauma, and stressor-related disorders | PANCE-0517 | 1 |
+| PANCE-PSYCH-005 — Eating, sleep, somatic, and obsessive-compulsive disorders | PANCE-0518 | 1 |
+| PANCE-RENAL-002 — Glomerular and tubular disorders | PANCE-0520 | 1 |
+
+Mapping notes: PANCE-0507 (asymptomatic carotid screening) is assigned to vascular disorders because the prevention decision concerns carotid atherosclerotic disease. PANCE-0508 (screening ECG in an asymptomatic low-risk adult) is assigned to ischemic heart disease as the closest cardiovascular prevention cluster; the taxonomy has no dedicated cardiovascular screening/evidence-interpretation cluster. PANCE-0515 (teach-back) is assigned to communication/cultural humility as the nearest professional-practice cluster. PANCE-0516 is assigned to ethics/confidentiality because the primary decision is the safety-related limit of adolescent confidentiality, although suicide-risk assessment is also clinically relevant. PANCE-0520 is assigned to glomerular/tubular disorders, which explicitly includes renal tubular acidosis. These are primary-objective assignments, not exhaustive coverage claims.
+
+This batch covers social anxiety, hidradenitis suppurativa, aortic stenosis symptom assessment, ECG confirmation of atrial fibrillation, hypertrophic cardiomyopathy physiology, peripheral arterial disease and asymptomatic carotid screening, low-value ECG screening, bullous pemphigoid, pediatric acute otitis media, male lower urinary tract symptoms, septic arthritis, research consent, medication near-miss reporting, teach-back, adolescent confidentiality and suicide safety, acute stress disorder, illness anxiety, mania versus hypomania, and distal renal tubular acidosis. Repeated cardiovascular and psychiatric subjects remain because the tested decisions differ.
+
+Across Batches 025–062, **760 of 1,260 questions** now have explicit primary taxonomy assignments; **500 remain**. Primary-cluster mapping does not establish condition-level coverage or coverage of all 164 illustrative headings. The original topic outline remains the target; repeated subjects are appropriate when clinical scenarios or tested objectives differ.
